@@ -70,7 +70,40 @@
             "date": "2026-11-15"
           },
           "votes_verifies": true,
-          "votes_lies": []
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Reconquête (élus au Sénat)",
+              "institution": "Senat",
+              "date": "2023-12-12",
+              "texte": "Projet de loi de finances pour 2024 : vote sur l'ensemble",
+              "scrutin": "Scrutin n° 98, session 2023-2024",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "Vote sur l'ensemble du budget de l'État pour 2024, adopté par 191 voix contre 102. Le vote porte sur l'ensemble du budget et non sur un objectif chiffré de baisse des dépenses.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 98 (session 2023-2024)",
+                "url": "https://www.senat.fr/scrutin-public/2023/scr2023-98.html",
+                "date": "2023-12-12"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Reconquête (élus au Sénat)",
+              "institution": "Senat",
+              "date": "2022-12-06",
+              "texte": "Projet de loi de finances pour 2023 : vote sur l'ensemble",
+              "scrutin": "Scrutin n° 94, session 2022-2023",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "Vote sur l'ensemble du budget de l'État pour 2023, adopté par 197 voix contre 108. Le vote porte sur l'ensemble du budget et non sur un objectif chiffré de baisse des dépenses.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 94 (session 2022-2023)",
+                "url": "https://www.senat.fr/scrutin-public/2022/scr2022-94.html",
+                "date": "2022-12-06"
+              }
+            }
+          ]
         },
         {
           "titre": "Supprimer la CSG sur les revenus d'activité",
@@ -108,7 +141,24 @@
             "date": "2026-11-15"
           },
           "votes_verifies": true,
-          "votes_lies": []
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Reconquête (élus au Sénat)",
+              "institution": "Senat",
+              "date": "2023-03-16",
+              "texte": "Projet de loi de financement rectificative de la sécurité sociale pour 2023 (réforme des retraites) : texte de la commission mixte paritaire",
+              "scrutin": "Scrutin n° 251, session 2022-2023",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "La réforme des retraites de 2023 relevait l'âge légal de départ de 62 à 64 ans dans le système par répartition ; le texte a été adopté par 193 voix contre 114. Il ne portait pas sur la capitalisation.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 251 (session 2022-2023)",
+                "url": "https://www.senat.fr/scrutin-public/2022/scr2022-251.html",
+                "date": "2023-03-16"
+              }
+            }
+          ]
         },
         {
           "titre": "Limiter le RSA à trois ans et réserver aux Français les aides sociales non contributives",
@@ -119,7 +169,56 @@
             "date": "2026-11-15"
           },
           "votes_verifies": true,
-          "votes_lies": []
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Reconquête (élus au Sénat)",
+              "institution": "Senat",
+              "date": "2023-12-19",
+              "texte": "Projet de loi pour contrôler l'immigration, améliorer l'intégration : texte de la commission mixte paritaire",
+              "scrutin": "Scrutin n° 109, session 2023-2024",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "Le texte de CMP subordonnait notamment, pour les étrangers non européens, les prestations familiales et le droit au logement opposable à cinq ans de résidence ou trente mois d'activité ; il a été adopté par 214 voix contre 114. Il ne réservait pas ces aides aux Français.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 109 (session 2023-2024)",
+                "url": "https://www.senat.fr/scrutin-public/2023/scr2023-109.html",
+                "date": "2023-12-19"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Reconquête (élus au Sénat)",
+              "institution": "Senat",
+              "date": "2023-11-14",
+              "texte": "Projet de loi pour contrôler l'immigration, améliorer l'intégration : vote sur l'ensemble en première lecture",
+              "scrutin": "Scrutin n° 43, session 2023-2024",
+              "vote": "abstention",
+              "sens": "nuance",
+              "explication": "Le texte adopté par le Sénat subordonnait notamment les prestations familiales, l'allocation personnalisée d'autonomie et le droit au logement opposable à cinq ans de résidence pour les étrangers non européens ; adopté par 210 voix contre 115. Il ne réservait pas ces aides aux Français.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 43 (session 2023-2024)",
+                "url": "https://www.senat.fr/scrutin-public/2023/scr2023-43.html",
+                "date": "2023-11-14"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Reconquête (élus au Sénat)",
+              "institution": "Senat",
+              "date": "2022-07-28",
+              "texte": "Projet de loi pouvoir d'achat : amendement n° 83 rectifié (Vincent Segouin) à l'article 5",
+              "scrutin": "Scrutin n° 129, session 2021-2022",
+              "vote": "abstention",
+              "sens": "nuance",
+              "explication": "L'amendement limitait à 3,5 % au lieu de 4 % la revalorisation anticipée du RSA et de l'allocation de solidarité spécifique au 1er juillet 2022 ; il a été rejeté (144 pour, 185 contre). Il portait sur le montant du RSA, non sur sa durée.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 129 (session 2021-2022)",
+                "url": "https://www.senat.fr/scrutin-public/2021/scr2021-129.html",
+                "date": "2022-07-28"
+              }
+            }
+          ]
         },
         {
           "titre": "Ne pas renouveler 800 000 emplois dans la fonction publique",
@@ -184,7 +283,56 @@
             "date": "2026-11-10"
           },
           "votes_verifies": true,
-          "votes_lies": []
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Reconquête (élus au Sénat)",
+              "institution": "Senat",
+              "date": "2023-12-19",
+              "texte": "Projet de loi pour contrôler l'immigration, améliorer l'intégration : texte de la commission mixte paritaire",
+              "scrutin": "Scrutin n° 109, session 2023-2024",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "La loi immigration de 2023 durcissait les conditions de séjour, de regroupement familial et d'expulsion ; le texte de CMP a été adopté par 214 voix contre 114. Elle ne fixait pas d'objectif de baisse du nombre d'immigrés.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 109 (session 2023-2024)",
+                "url": "https://www.senat.fr/scrutin-public/2023/scr2023-109.html",
+                "date": "2023-12-19"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Reconquête (élus au Parlement européen)",
+              "institution": "PE",
+              "date": "2026-06-17",
+              "texte": "Règlement établissant un système commun de retour des ressortissants de pays tiers en séjour irrégulier (accord provisoire)",
+              "scrutin": null,
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Le règlement oblige les étrangers visés par une décision de retour à quitter l'UE, élargit la rétention et permet des renvois vers des pays tiers par accord ; adopté par 418 voix contre 218. Il porte sur les étrangers en séjour irrégulier.",
+              "source": {
+                "nom": "HowTheyVote.eu — Vote n° 194134",
+                "url": "https://howtheyvote.eu/votes/194134",
+                "date": "2026-06-17"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Reconquête (élus au Parlement européen)",
+              "institution": "PE",
+              "date": "2024-04-10",
+              "texte": "Règlement relatif à la gestion de l'asile et de la migration (pacte sur la migration et l'asile, accord provisoire)",
+              "scrutin": null,
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "Ce règlement du pacte européen organise la répartition des demandeurs d'asile et un mécanisme de solidarité entre États ; adopté par 322 voix contre 266. Il ne porte pas sur une réduction chiffrée de l'immigration.",
+              "source": {
+                "nom": "HowTheyVote.eu — Vote n° 167531",
+                "url": "https://howtheyvote.eu/votes/167531",
+                "date": "2024-04-10"
+              }
+            }
+          ]
         },
         {
           "titre": "Expulser les étrangers au chômage depuis plus de six mois",
@@ -195,7 +343,40 @@
             "date": "2026-11-10"
           },
           "votes_verifies": true,
-          "votes_lies": []
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Reconquête (élus au Parlement européen)",
+              "institution": "PE",
+              "date": "2026-06-17",
+              "texte": "Règlement établissant un système commun de retour des ressortissants de pays tiers en séjour irrégulier (accord provisoire)",
+              "scrutin": null,
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Le règlement renforce les procédures d'éloignement des étrangers en séjour irrégulier ; adopté par 418 voix contre 218. Il ne vise pas les étrangers en situation régulière au chômage.",
+              "source": {
+                "nom": "HowTheyVote.eu — Vote n° 194134",
+                "url": "https://howtheyvote.eu/votes/194134",
+                "date": "2026-06-17"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Reconquête (élus au Sénat)",
+              "institution": "Senat",
+              "date": "2023-11-14",
+              "texte": "Projet de loi pour contrôler l'immigration, améliorer l'intégration : vote sur l'ensemble en première lecture",
+              "scrutin": "Scrutin n° 43, session 2023-2024",
+              "vote": "abstention",
+              "sens": "nuance",
+              "explication": "Le texte adopté par le Sénat levait notamment certaines protections contre l'expulsion pour les étrangers condamnés à des peines d'au moins trois ans ; adopté par 210 voix contre 115. Il ne prévoyait pas d'expulsion au motif du chômage.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 43 (session 2023-2024)",
+                "url": "https://www.senat.fr/scrutin-public/2023/scr2023-43.html",
+                "date": "2023-11-14"
+              }
+            }
+          ]
         },
         {
           "titre": "Organiser un référendum sur l'immigration",
@@ -206,7 +387,24 @@
             "date": "2026-11-15"
           },
           "votes_verifies": true,
-          "votes_lies": []
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Reconquête (élus au Sénat)",
+              "institution": "Senat",
+              "date": "2023-11-22",
+              "texte": "Proposition de loi constitutionnelle visant à faciliter le déclenchement du référendum d'initiative partagée : vote sur l'ensemble",
+              "scrutin": "Scrutin n° 64, session 2023-2024",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Le texte assouplissait les conditions de déclenchement du référendum d'initiative partagée ; il a été rejeté (102 pour, 224 contre). Il ne portait pas sur l'immigration.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 64 (session 2023-2024)",
+                "url": "https://www.senat.fr/scrutin-public/2023/scr2023-64.html",
+                "date": "2023-11-22"
+              }
+            }
+          ]
         }
       ]
     },
@@ -222,7 +420,56 @@
             "date": "2026-11-15"
           },
           "votes_verifies": true,
-          "votes_lies": []
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Reconquête (élus au Parlement européen)",
+              "institution": "PE",
+              "date": "2023-09-12",
+              "texte": "Directive sur les énergies renouvelables (RED III, accord provisoire)",
+              "scrutin": null,
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "La directive porte à 42,5 % la part des renouvelables dans la consommation d'énergie de l'UE en 2030 et accélère les autorisations ; adoptée par 470 voix contre 120. Elle couvre toutes les énergies renouvelables, pas seulement les énergies intermittentes, et ne porte pas directement sur leur soutien public.",
+              "source": {
+                "nom": "HowTheyVote.eu — Vote n° 157788",
+                "url": "https://howtheyvote.eu/votes/157788",
+                "date": "2023-09-12"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Reconquête (élus au Parlement européen)",
+              "institution": "PE",
+              "date": "2022-12-14",
+              "texte": "Modification des directives énergies renouvelables, performance énergétique des bâtiments et efficacité énergétique (REPowerEU)",
+              "scrutin": null,
+              "vote": "abstention",
+              "sens": "nuance",
+              "explication": "Le texte visait à accélérer le déploiement des énergies renouvelables dans le cadre du plan REPowerEU ; il a été adopté par 407 voix contre 34 et 181 abstentions. Il ne porte pas spécifiquement sur le soutien public aux énergies intermittentes.",
+              "source": {
+                "nom": "HowTheyVote.eu — Vote n° 151046",
+                "url": "https://howtheyvote.eu/votes/151046",
+                "date": "2022-12-14"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Reconquête (élus au Parlement européen)",
+              "institution": "PE",
+              "date": "2022-02-15",
+              "texte": "Résolution sur une stratégie européenne pour les énergies renouvelables en mer",
+              "scrutin": null,
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "La résolution soutenait le développement des énergies renouvelables en mer, dont l'éolien ; adoptée par 518 voix contre 88. Texte non contraignant, qui ne porte pas sur le soutien public national.",
+              "source": {
+                "nom": "HowTheyVote.eu — Vote n° 139867",
+                "url": "https://howtheyvote.eu/votes/139867",
+                "date": "2022-02-15"
+              }
+            }
+          ]
         }
       ]
     },
@@ -281,7 +528,40 @@
             "date": "2026-11-21"
           },
           "votes_verifies": true,
-          "votes_lies": []
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Reconquête (élus au Parlement européen)",
+              "institution": "PE",
+              "date": "2024-03-13",
+              "texte": "Règlement européen sur la liberté des médias (accord provisoire)",
+              "scrutin": null,
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "Le règlement encadre l'indépendance des autorités nationales de régulation des médias, comme l'Arcom, et crée un comité européen qui les réunit ; adopté par 464 voix contre 92. Il ne porte pas sur l'existence de l'Arcom.",
+              "source": {
+                "nom": "HowTheyVote.eu — Vote n° 166183",
+                "url": "https://howtheyvote.eu/votes/166183",
+                "date": "2024-03-13"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Reconquête (élus au Parlement européen)",
+              "institution": "PE",
+              "date": "2022-07-05",
+              "texte": "Règlement sur les services numériques (DSA, accord provisoire)",
+              "scrutin": null,
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Le règlement impose à chaque État de désigner un coordinateur pour les services numériques, rôle confié en France à l'Arcom ; adopté par 539 voix contre 54. Il ne porte pas sur l'existence de l'Arcom.",
+              "source": {
+                "nom": "HowTheyVote.eu — Vote n° 146649",
+                "url": "https://howtheyvote.eu/votes/146649",
+                "date": "2022-07-05"
+              }
+            }
+          ]
         },
         {
           "titre": "Préserver l'anonymat sur internet",
@@ -303,7 +583,24 @@
             "date": "2026-11-10"
           },
           "votes_verifies": true,
-          "votes_lies": []
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Reconquête (élus au Parlement européen)",
+              "institution": "PE",
+              "date": "2024-01-18",
+              "texte": "Résolution sur l'extension de la liste des infractions pénales de l'UE aux discours de haine et aux crimes de haine",
+              "scrutin": null,
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "La résolution demandait d'ajouter les discours et crimes de haine à la liste des infractions relevant d'une harmonisation pénale européenne ; adoptée par 397 voix contre 121. Elle ne porte pas sur la loi française qui fonde ses condamnations.",
+              "source": {
+                "nom": "HowTheyVote.eu — Vote n° 162202",
+                "url": "https://howtheyvote.eu/votes/162202",
+                "date": "2024-01-18"
+              }
+            }
+          ]
         }
       ]
     },
@@ -319,7 +616,56 @@
             "date": "2026-11-15"
           },
           "votes_verifies": true,
-          "votes_lies": []
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Reconquête (élus au Parlement européen)",
+              "institution": "PE",
+              "date": "2026-11-25",
+              "texte": "Instrument « Europe dans le monde » (Global Europe) 2028-2034 : décision d'engager les négociations interinstitutionnelles",
+              "scrutin": null,
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "L'instrument finance l'action extérieure de l'UE, dont l'aide au développement, pour 2028-2034 ; le mandat de négociation a été adopté par 416 voix contre 233. Il s'agit de crédits européens, non de l'aide française.",
+              "source": {
+                "nom": "HowTheyVote.eu — Vote n° 200609",
+                "url": "https://howtheyvote.eu/votes/200609",
+                "date": "2026-11-25"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Reconquête (élus au Parlement européen)",
+              "institution": "PE",
+              "date": "2026-06-16",
+              "texte": "Résolution sur le renforcement de la coopération au développement pour traiter les migrations irrégulières et leurs causes",
+              "scrutin": null,
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "La résolution appelait à renforcer la coopération au développement avec les pays d'origine des migrations irrégulières ; adoptée par 344 voix contre 237. Texte non contraignant, de niveau européen.",
+              "source": {
+                "nom": "HowTheyVote.eu — Vote n° 194357",
+                "url": "https://howtheyvote.eu/votes/194357",
+                "date": "2026-06-16"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Reconquête (élus au Parlement européen)",
+              "institution": "PE",
+              "date": "2023-12-12",
+              "texte": "Résolution sur la mise en œuvre de l'instrument de voisinage, de coopération au développement et de coopération internationale (Europe dans le monde)",
+              "scrutin": null,
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "La résolution jugeait insuffisants les financements de l'instrument européen d'aide au développement et d'action extérieure ; adoptée par 449 voix contre 81. Texte non contraignant, de niveau européen.",
+              "source": {
+                "nom": "HowTheyVote.eu — Vote n° 162183",
+                "url": "https://howtheyvote.eu/votes/162183",
+                "date": "2023-12-12"
+              }
+            }
+          ]
         },
         {
           "titre": "Faire pression sur les pays d'origine par les visas",
@@ -330,7 +676,24 @@
             "date": "2026-11-15"
           },
           "votes_verifies": true,
-          "votes_lies": []
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Reconquête (élus au Parlement européen)",
+              "institution": "PE",
+              "date": "2026-04-28",
+              "texte": "Règlement sur le système de préférences tarifaires généralisées (SPG)",
+              "scrutin": null,
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "Le règlement maintient des préférences commerciales pour les pays en développement et permet de les retirer en cas de défaut de coopération sur la réadmission des migrants irréguliers ; adopté par 459 voix contre 127. Le levier est commercial et non lié aux visas.",
+              "source": {
+                "nom": "HowTheyVote.eu — Vote n° 190095",
+                "url": "https://howtheyvote.eu/votes/190095",
+                "date": "2026-04-28"
+              }
+            }
+          ]
         }
       ]
     }
@@ -507,14 +870,33 @@
     }
   ],
   "representation": {
-    "statut": "non_represente",
-    "detail": "N'a jamais siégé au Parlement. Reconquête n'a de groupe ni à l'Assemblée nationale ni au Sénat ; au Parlement européen, sa seule eurodéputée siège dans le groupe multinational Europe des nations souveraines.",
-    "groupes": [],
+    "statut": "groupe",
+    "detail": "Éric Zemmour n'a jamais siégé au Parlement. Reconquête, fondé fin 2021, n'a pas de groupe propre ; on cite les votes de ses élus pendant leur appartenance au parti : Guillaume Peltier, député (9 janvier – 21 juin 2022) ; Stéphane Ravier, sénateur non inscrit (13 février 2022 – 2 septembre 2024) ; au Parlement européen, Jérôme Rivière (19 janvier 2022 – 12 mars 2023), Gilbert Collard (22 janvier – 30 septembre 2022), Maxette Pirbakas (2 février – 9 juillet 2022), Nicolas Bay (15 février 2022 – 15 juillet 2024) et Sarah Knafo (depuis le 16 juillet 2024, groupe Europe des nations souveraines). Jamais la position des groupes ID, ECR, ENS ou non inscrits.",
+    "groupes": [
+      {
+        "institution": "AN",
+        "nom": "Reconquête (élus à l'Assemblée nationale)",
+        "depuis": "2022-01-09",
+        "jusqu_a": "2022-06-21"
+      },
+      {
+        "institution": "Senat",
+        "nom": "Reconquête (élus au Sénat)",
+        "depuis": "2022-02-13",
+        "jusqu_a": "2024-09-02"
+      },
+      {
+        "institution": "PE",
+        "nom": "Reconquête (élus au Parlement européen)",
+        "depuis": "2022-01-19",
+        "jusqu_a": null
+      }
+    ],
     "source": {
-      "nom": "Assemblée nationale — Effectif des groupes politiques",
-      "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif",
+      "nom": "Parlement européen — Sarah Knafo, historique de la 10e législature (parti national : Reconquête ! depuis le 16-07-2024)",
+      "url": "https://www.europarl.europa.eu/meps/fr/256924/SARAH_KNAFO/history/10",
       "date": "2026-12-14"
     }
   },
-  "mis_a_jour": "2026-12-14T17:31:52+01:00"
+  "mis_a_jour": "2026-12-14T18:01:51+01:00"
 }
