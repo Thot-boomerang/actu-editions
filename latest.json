@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-14T14:10:08+01:00",
+  "genere_le": "2026-12-14T16:37:49+01:00",
   "derniere_edition": {
     "id": "2026-12-14-1700",
     "chemin": "editions/2026-12-14/1700.json",
     "creneau": "1700",
-    "publie_le": "2026-12-14T14:10:08+01:00"
+    "publie_le": "2026-12-14T16:40:00+01:00"
   },
   "editions_recentes": [
     {
       "id": "2026-12-14-1700",
       "chemin": "editions/2026-12-14/1700.json",
       "creneau": "1700",
-      "publie_le": "2026-12-14T14:10:08+01:00"
+      "publie_le": "2026-12-14T16:40:00+01:00"
     },
     {
       "id": "2026-12-14-1230",
