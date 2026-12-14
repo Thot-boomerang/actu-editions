@@ -1,0 +1,470 @@
+{
+  "id": "david-lisnard",
+  "nom": "David Lisnard",
+  "nom_court": "Lisnard",
+  "parti": "Nouvelle Énergie",
+  "couleur": "#7A4FB5",
+  "statut": "declare",
+  "declare_le": "2026-03-31",
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/David_Lisnard_en_2026.jpg",
+  "parrainages": null,
+  "en_bref": "Maire de Cannes depuis 2014 et président de l'Association des maires de France (AMF) depuis 2021, réélu pour un troisième mandat le 25 novembre 2026.\nFondateur du parti Nouvelle Énergie, il a quitté Les Républicains (LR) et s'est déclaré candidat le 31 mars 2026.\nIl présente un projet libéral : 200 milliards d'euros de dépenses publiques en moins sur le quinquennat, suppression de 400 000 postes de fonctionnaires, contrat de travail unique.\nIl défend une primaire ouverte de la droite et du centre, dont le principe a été accepté le 17 novembre 2026 par les équipes de Gabriel Attal et de Bruno Retailleau.",
+  "bio": "Diplômé de Sciences Po Bordeaux, David Lisnard est de 1996 à 1999 directeur de cabinet de Jacques Pélissard, député-maire de Lons-le-Saunier (Jura). Il dirige ensuite la campagne de Bernard Brochand aux municipales de 2001 à Cannes, devient deuxième adjoint au maire, puis premier adjoint après les élections de 2008.\n\nÉlu maire de Cannes en 2014, il est réélu en 2020 puis en mars 2026, avec 81,11 % des voix selon Nice-Matin. Président de l'Association des maires de France (AMF) depuis 2021, où il a succédé à François Baroin, il est réélu en 2023 puis le 25 novembre 2026 avec 72 % des voix face à Philippe Laurent (UDI), maire de Sceaux. Des élus de gauche et du centre lui reprochent un « mélange des genres » entre cette présidence et sa candidature ; son entourage répond qu'il n'y a « aucune incompatibilité ».\n\nNouvelle Énergie, parti créé en 2013 selon son site, est déployé à l'échelle nationale à partir du 9 juin 2021. Le mardi 31 mars 2026, au journal de 20 heures de France 2, David Lisnard annonce qu'il quitte LR, qui selon lui n'a pas quitté « ses ambiguïtés et la macronie », et se déclare candidat avec « un projet libéral, sécuritaire, éducatif et scientifique ». Il réclame une « grande primaire ouverte à droite ». Le 17 novembre 2026, les équipes de Gabriel Attal (Renaissance), Bruno Retailleau (LR) et David Lisnard se sont accordées sur le principe d'une primaire à deux tours en janvier 2027 ; Édouard Philippe (Horizons) refuse d'y participer.\n\nIl tient son premier grand meeting de campagne le dimanche 13 décembre 2026 à Eurexpo, à Chassieu, près de Lyon (environ 15 000 personnes selon son parti). Fin novembre et début décembre 2026, huit députés LR, deux députés du groupe Ensemble pour la République et plusieurs sénateurs ont annoncé le soutenir.",
+  "parcours": [
+    {
+      "debut": "1996",
+      "fin": "1999",
+      "fonction": "Directeur de cabinet de Jacques Pélissard, député-maire de Lons-le-Saunier"
+    },
+    {
+      "debut": "2001",
+      "fin": "2008",
+      "fonction": "Deuxième adjoint au maire de Cannes"
+    },
+    {
+      "debut": "2008",
+      "fin": "2014",
+      "fonction": "Premier adjoint au maire de Cannes"
+    },
+    {
+      "debut": "2013",
+      "fin": null,
+      "fonction": "Fondateur et président de Nouvelle Énergie (parti déployé au niveau national à partir de juin 2021)"
+    },
+    {
+      "debut": "2014",
+      "fin": null,
+      "fonction": "Maire de Cannes (réélu en 2020 et en 2026)"
+    },
+    {
+      "debut": "2021",
+      "fin": null,
+      "fonction": "Président de l'Association des maires de France (réélu en 2023 et le 25 novembre 2026)"
+    }
+  ],
+  "programme": [
+    {
+      "theme": "Économie et pouvoir d'achat",
+      "propositions": [
+        {
+          "titre": "200 milliards d'euros de dépenses publiques en moins",
+          "detail": "Réduire la dépense publique de 200 milliards d'euros sur le quinquennat ; il justifie cet effort en affirmant que, sinon, « on ne versera plus les retraites ».",
+          "source": {
+            "nom": "France 24 — David Lisnard se pose en « meilleur antidote aux extrêmes »",
+            "url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
+            "date": "2026-12-10"
+          }
+        },
+        {
+          "titre": "Suppression de 400 000 postes de fonctionnaires",
+          "detail": "Proposition tirée du programme du parti Nouvelle Énergie, citée par franceinfo, pour réduire la dette.",
+          "source": {
+            "nom": "franceinfo — Invité de « L'Heure de vérité », David Lisnard va défendre son projet libéral",
+            "url": "https://www.franceinfo.fr/elections/ca-sera-un-bon-juge-de-paix-invite-de-l-heure-de-verite-david-lisnard-va-defendre-son-projet-liberal-face-aux-critiques-de-ses-adversaires_8318157.html",
+            "date": "2026-12-10"
+          }
+        },
+        {
+          "titre": "Baisse de la CSG sur les salaires",
+          "detail": "Un proche du candidat cite une baisse « d'un peu moins de 3 % » de la contribution sociale généralisée (CSG) sur les salaires, résumée par la formule « cotiser moins pour gagner plus ».",
+          "source": {
+            "nom": "franceinfo — Invité de « L'Heure de vérité », David Lisnard va défendre son projet libéral",
+            "url": "https://www.franceinfo.fr/elections/ca-sera-un-bon-juge-de-paix-invite-de-l-heure-de-verite-david-lisnard-va-defendre-son-projet-liberal-face-aux-critiques-de-ses-adversaires_8318157.html",
+            "date": "2026-12-10"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Travail et retraites",
+      "propositions": [
+        {
+          "titre": "Contrat de travail unique",
+          "detail": "Pour les nouveaux emplois, un contrat unique fusionnant CDI et CDD, avec des indemnités de licenciement progressives (programme de Nouvelle Énergie, sans chiffrage).",
+          "source": {
+            "nom": "Nouvelle Énergie — Programme : Réussir une nouvelle ambition française (consulté le 14 décembre 2026)",
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "titre": "Recul de l'âge de départ, puis système mixte",
+          "detail": "Augmenter l'âge de départ à la retraite avant une réforme plus globale combinant répartition et capitalisation.",
+          "source": {
+            "nom": "franceinfo — Invité de « L'Heure de vérité », David Lisnard va défendre son projet libéral",
+            "url": "https://www.franceinfo.fr/elections/ca-sera-un-bon-juge-de-paix-invite-de-l-heure-de-verite-david-lisnard-va-defendre-son-projet-liberal-face-aux-critiques-de-ses-adversaires_8318157.html",
+            "date": "2026-12-10"
+          }
+        },
+        {
+          "titre": "Désindexation partielle des pensions au-dessus de 2 200 euros",
+          "detail": "Désindexation « partielle et provisoire » des retraites supérieures à 2 200 euros, qu'il juge « la mesure la moins douloureuse » ; il refuse en revanche la baisse du plafond de l'abattement fiscal de 10 % des retraités.",
+          "source": {
+            "nom": "France 24 — David Lisnard se pose en « meilleur antidote aux extrêmes »",
+            "url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
+            "date": "2026-12-10"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Sécurité et justice",
+      "propositions": [
+        {
+          "titre": "Plan de remise à niveau de la police et de la justice",
+          "detail": "Programme de Nouvelle Énergie : plan de remise à niveau de la police nationale sur 10 ans, budget de la justice porté à la moyenne européenne et doublement du nombre de procureurs (sans montant).",
+          "source": {
+            "nom": "Nouvelle Énergie — Programme : Réussir une nouvelle ambition française (consulté le 14 décembre 2026)",
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+            "date": "2026-12-14"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Immigration",
+      "propositions": [
+        {
+          "titre": "100 000 titres de séjour par an au maximum",
+          "detail": "Limiter les titres de séjour à 100 000 par an ; il rejette la « remigration » défendue par Éric Zemmour.",
+          "source": {
+            "nom": "France 24 — David Lisnard se pose en « meilleur antidote aux extrêmes »",
+            "url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
+            "date": "2026-12-10"
+          }
+        },
+        {
+          "titre": "Retrait de la nationalité en cas de délits graves",
+          "detail": "Retirer la nationalité aux binationaux récemment naturalisés auteurs de délits « graves et répétés » ; il n'exclut pas une « période d'essai » pour les naturalisés.",
+          "source": {
+            "nom": "France 24 — David Lisnard se pose en « meilleur antidote aux extrêmes »",
+            "url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
+            "date": "2026-12-10"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Écologie et énergie",
+      "propositions": [
+        {
+          "titre": "Priorité au nucléaire",
+          "detail": "Selon le site de son parti, « favoriser la production d'énergie décarbonée en s'appuyant sur le nucléaire » et y réinvestir « les sommes économisées sur les énergies renouvelables ». Dans une tribune de 2021, il proposait de prolonger les réacteurs jusqu'à 60 ans et une première série de six EPR.",
+          "source": {
+            "nom": "franceinfo — Que proposent les candidats à la présidentielle sur le nucléaire ?",
+            "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/construire-de-nouveaux-reacteurs-prolonger-la-duree-de-vie-des-centrales-que-proposent-les-candidats-a-la-presidentielle-sur-le-nucleaire_8318088.html",
+            "date": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Santé",
+      "propositions": [
+        {
+          "titre": "Conventionnement différencié selon les territoires",
+          "detail": "Proposition du programme de Nouvelle Énergie pour l'Assurance maladie : un conventionnement différencié selon les zones géographiques.",
+          "source": {
+            "nom": "franceinfo — Invité de « L'Heure de vérité », David Lisnard va défendre son projet libéral",
+            "url": "https://www.franceinfo.fr/elections/ca-sera-un-bon-juge-de-paix-invite-de-l-heure-de-verite-david-lisnard-va-defendre-son-projet-liberal-face-aux-critiques-de-ses-adversaires_8318157.html",
+            "date": "2026-12-10"
+          }
+        },
+        {
+          "titre": "Sécurité sociale : l'exemple néerlandais",
+          "detail": "Il cite en exemple les Pays-Bas, où l'assurance santé est gérée par des assureurs privés, et dit vouloir « veiller à ce qu'on la sauve » ; ses adversaires l'accusent de vouloir la privatiser.",
+          "source": {
+            "nom": "France 24 — David Lisnard se pose en « meilleur antidote aux extrêmes »",
+            "url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
+            "date": "2026-12-10"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Éducation",
+      "propositions": [
+        {
+          "titre": "Fin de la carte scolaire",
+          "detail": "Abroger la carte scolaire et donner de l'autonomie aux chefs d'établissement.",
+          "source": {
+            "nom": "franceinfo — Invité de « L'Heure de vérité », David Lisnard va défendre son projet libéral",
+            "url": "https://www.franceinfo.fr/elections/ca-sera-un-bon-juge-de-paix-invite-de-l-heure-de-verite-david-lisnard-va-defendre-son-projet-liberal-face-aux-critiques-de-ses-adversaires_8318157.html",
+            "date": "2026-12-10"
+          }
+        },
+        {
+          "titre": "Internats et externats d'excellence",
+          "detail": "Programme de Nouvelle Énergie : intensifier les internats d'excellence, créer des externats d'excellence, examens nationaux en français, mathématiques et langue étrangère.",
+          "source": {
+            "nom": "Nouvelle Énergie — Programme : Générer un renouveau civique (consulté le 14 décembre 2026)",
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
+            "date": "2026-12-14"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Institutions et démocratie",
+      "propositions": [
+        {
+          "titre": "Des « Provinces » à la place des départements et des régions",
+          "detail": "Programme de Nouvelle Énergie : un schéma à trois niveaux (État, Provinces, bloc communal), avec « une quarantaine ou cinquantaine » de Provinces, soumis à un référendum constitutionnel.",
+          "source": {
+            "nom": "Nouvelle Énergie — Programme : Générer un renouveau civique (consulté le 14 décembre 2026)",
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "titre": "Transfert de compétences aux collectivités",
+          "detail": "Transférer aux collectivités l'essentiel des compétences de l'État hors domaine régalien, avec un pouvoir normatif local.",
+          "source": {
+            "nom": "Nouvelle Énergie — Programme : Générer un renouveau civique (consulté le 14 décembre 2026)",
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
+            "date": "2026-12-14"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Europe",
+      "propositions": [
+        {
+          "titre": "Traité de démocratisation de l'Europe",
+          "detail": "Programme de Nouvelle Énergie : négocier un traité redistribuant les compétences et renforçant le Conseil européen et le Parlement européen ; permettre un référendum en cas de blocage lié à des règles supranationales.",
+          "source": {
+            "nom": "Nouvelle Énergie — Programme : Être maître de notre destin (consulté le 14 décembre 2026)",
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/",
+            "date": "2026-12-14"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "International et défense",
+      "propositions": [
+        {
+          "titre": "Hausse du budget de la défense",
+          "detail": "Il juge « incontournable » une hausse du budget de la défense et veut que la France puisse soutenir un conflit de haute intensité au-delà d'environ trois semaines, durée qu'il estime actuelle (site de Nouvelle Énergie, sans objectif chiffré).",
+          "source": {
+            "nom": "Nouvelle Énergie — Quel candidat à la présidentielle 2027 veut renforcer l'armée ?",
+            "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-renforcer-l-armee/",
+            "date": "2026-11-27"
+          }
+        }
+      ]
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Primaire de la droite et du centre",
+      "position": "Favorable à une primaire de la droite et du centre, dont il juge la participation d'Édouard Philippe « indispensable » : « Je la propose parce que je crois à la compétition et pas à la compromission. »",
+      "evolution": null,
+      "source": {
+        "nom": "France 24 — Une primaire de la droite et du centre prend forme",
+        "url": "https://www.france24.com/fr/france/20261117-equipes-attal-retailleau-lisnard-avancent-sur-une-primaire-droite-centre-sans-edouard-philippe-presidentielle-2027-election-candidats-lr-nouvelle-energie-renaissance",
+        "date": "2026-11-18"
+      }
+    },
+    {
+      "sujet": "Rassemblement national",
+      "position": "« Je ne gouvernerai pas avec le RN », a-t-il écrit sur X le 22 novembre 2026, en réponse à Marine Le Pen qui critiquait sa proposition sur le Code du travail.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — « Je ne gouvernerai pas avec le RN », déclare David Lisnard",
+        "url": "https://www.franceinfo.fr/elections/je-ne-gouvernerai-pas-avec-le-rn-declare-david-lisnard-candidat-du-parti-nouvelle-energie-a-la-presidentielle_8295167.html",
+        "date": "2026-11-22"
+      }
+    },
+    {
+      "sujet": "Comparaison avec Javier Milei",
+      "position": "Comparé par ses adversaires au président argentin, il répond : « Je préfère être comparé à Milei plutôt qu'à Chavez. »",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Invité de « L'Heure de vérité », David Lisnard va défendre son projet libéral",
+        "url": "https://www.franceinfo.fr/elections/ca-sera-un-bon-juge-de-paix-invite-de-l-heure-de-verite-david-lisnard-va-defendre-son-projet-liberal-face-aux-critiques-de-ses-adversaires_8318157.html",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "sujet": "Budget de la Sécurité sociale",
+      "position": "Opposé à la censure du gouvernement sur ce budget : « vaut mieux un budget, même très mauvais, que pas de budget ».",
+      "evolution": null,
+      "source": {
+        "nom": "France 24 — David Lisnard se pose en « meilleur antidote aux extrêmes »",
+        "url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "sujet": "Les Républicains",
+      "position": "A quitté LR le 31 mars 2026, estimant que le parti n'avait pas quitté « ses ambiguïtés et la macronie ».",
+      "evolution": "Membre de LR jusqu'au 31 mars 2026 ; il avait quitté le bureau politique du parti la semaine précédente.",
+      "source": {
+        "nom": "LCP — « Je suis candidat » : David Lisnard quitte LR",
+        "url": "https://lcp.fr/actualites/je-suis-candidat-david-lisnard-quitte-lr-et-relance-le-debat-sur-une-primaire-a-droite",
+        "date": "2026-04-01"
+      }
+    }
+  ],
+  "controverses": [
+    {
+      "titre": "Propos sur le 17 octobre 1961",
+      "resume": "Le lundi 19 octobre 2026 sur LCI, interrogé par une étudiante proche de La France insoumise sur la répression des manifestants algériens du 17 octobre 1961, il répond notamment « je m'en fous », avant d'ajouter « C'est très grave, c'est dramatique, mais c'était en 61 ». Des maires de gauche, dont André Laignel, premier vice-président de l'AMF, ont critiqué ces propos. Auprès de l'AFP, il a dit avoir voulu refuser « l'utilisation mémorielle d'un drame pour justifier des actes de criminalité contemporains », l'échange portant sur les violences survenues en France depuis le 17 octobre 2026.",
+      "sources": [
+        {
+          "nom": "Le Parisien — « Je m'en fous » : David Lisnard s'agace après avoir été interrogé sur le 17 octobre 1961",
+          "url": "https://www.leparisien.fr/politique/je-men-fous-david-lisnard-sagace-apres-avoir-ete-interroge-sur-le-17-octobre-1961-20-10-2026-67QQ72XSNJGMBHDQG3MQNZYXKM.php",
+          "date": "2026-10-20"
+        },
+        {
+          "nom": "Public Sénat — Avec David Lisnard contesté, il se passe quelque chose… à l'AMF",
+          "url": "https://www.publicsenat.fr/actualites/politique/le-congres-des-maires-de-france-ne-peut-pas-devenir-un-temps-de-la-presidentielle-avec-david-lisnard-conteste-il-se-passe-quelque-chose-a-lamf",
+          "date": "2026-11-02"
+        },
+        {
+          "nom": "L'Info durable (dépêche AFP) — Lisnard assure avoir seulement refusé toute instrumentalisation",
+          "url": "https://www.linfodurable.fr/propos-polemiques-sur-le-17-octobre-1961-lisnard-assure-avoir-seulement-refuse-toute-59511",
+          "date": "2026-10-21"
+        }
+      ]
+    },
+    {
+      "titre": "Visibilité sur les réseaux sociaux",
+      "resume": "Plusieurs médias s'interrogent depuis octobre 2026 sur l'origine de sa forte progression sur les réseaux sociaux. Une étude de l'agence Agoratlas, révélée par Le Canard enchaîné et analysée par franceinfo le 9 décembre 2026, recense 1 524 comptes de soutien déclarés et relève, selon l'agence, des indices d'une forte automatisation de certaines publications, sans usage massif de robots ni trace d'ingérence étrangère ; elle ne permet pas de savoir qui est derrière ces comptes. Sollicitée par franceinfo, son équipe n'avait pas répondu à la publication. Une de ses collaboratrices avait déclaré à Radio France en octobre que cette vague n'était « pas là par hasard », le candidat publiant plusieurs fois par jour.",
+      "sources": [
+        {
+          "nom": "RTL — Existe-t-il vraiment une dynamique David Lisnard ?",
+          "url": "https://www.rtl.fr/actu/politique/il-se-passe-quelque-chose-je-le-sens-je-le-vis-existe-t-il-vraiment-une-dynamique-david-lisnard-pour-la-presidentielle-7900685446",
+          "date": "2026-10-15"
+        },
+        {
+          "nom": "franceinfo — La candidature de David Lisnard n'est pas particulièrement poussée par de faux comptes, selon une étude",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/la-candidature-de-david-lisnard-n-est-pas-particulierement-poussee-par-de-faux-comptes-sur-les-reseaux-sociaux-selon-une-etude_8322144.html",
+          "date": "2026-12-09"
+        }
+      ]
+    }
+  ],
+  "soutiens": [
+    {
+      "nom": "Thierry Liger, Alexandra Martin, Ian Boucard, Josiane Corneloup, Jean-Yves Bony, Jérôme End, Justine Gruet, Éric Pauget",
+      "qualite": "Huit députés du groupe Droite républicaine (LR), tribune publiée sur le site de Paris Match",
+      "date": "2026-11-26",
+      "source": {
+        "nom": "franceinfo — Huit députés des Républicains annoncent leur soutien à David Lisnard",
+        "url": "https://www.franceinfo.fr/elections/huit-deputes-des-republicains-annoncent-leur-soutien-a-david-lisnard-plutot-que-bruno-retailleau-pour-la-presidentielle-2027_8301579.html",
+        "date": "2026-11-26"
+      }
+    },
+    {
+      "nom": "Guillaume Kasbarian",
+      "qualite": "Député d'Eure-et-Loir (groupe Ensemble pour la République), ancien ministre du Logement puis de la Fonction publique ; rejoint Nouvelle Énergie",
+      "date": "2026-12-06",
+      "source": {
+        "nom": "LCP — Guillaume Kasbarian rejoint les rangs de David Lisnard",
+        "url": "https://lcp.fr/actualites/presidentielle-le-depute-et-ancien-ministre-macroniste-guillaume-kasbarian-rejoint-les",
+        "date": "2026-12-07"
+      }
+    },
+    {
+      "nom": "Nicolas Metzdorf",
+      "qualite": "Député de Nouvelle-Calédonie (groupe Ensemble pour la République)",
+      "date": "2026-12-06",
+      "source": {
+        "nom": "LCP — Guillaume Kasbarian rejoint les rangs de David Lisnard",
+        "url": "https://lcp.fr/actualites/presidentielle-le-depute-et-ancien-ministre-macroniste-guillaume-kasbarian-rejoint-les",
+        "date": "2026-12-07"
+      }
+    },
+    {
+      "nom": "Valérie Boyer",
+      "qualite": "Sénatrice LR des Bouches-du-Rhône (soutien annoncé sur X, rapporté par Public Sénat)",
+      "date": "2026-11-27",
+      "source": {
+        "nom": "Public Sénat — De 15 à 20 sénateurs derrière David Lisnard ?",
+        "url": "https://www.publicsenat.fr/actualites/politique/de-15-a-20-senateurs-derriere-david-lisnard-qui-sont-les-soutiens-du-candidat-nouvelle-energie-au-senat",
+        "date": "2026-11-27"
+      }
+    },
+    {
+      "nom": "Alexandra Borchio Fontimp",
+      "qualite": "Sénatrice LR des Alpes-Maritimes, porte-parole de David Lisnard",
+      "date": "2026-11-27",
+      "source": {
+        "nom": "Public Sénat — De 15 à 20 sénateurs derrière David Lisnard ?",
+        "url": "https://www.publicsenat.fr/actualites/politique/de-15-a-20-senateurs-derriere-david-lisnard-qui-sont-les-soutiens-du-candidat-nouvelle-energie-au-senat",
+        "date": "2026-11-27"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "nom": "LCP — « Je suis candidat » : David Lisnard quitte LR",
+      "url": "https://lcp.fr/actualites/je-suis-candidat-david-lisnard-quitte-lr-et-relance-le-debat-sur-une-primaire-a-droite",
+      "date": "2026-04-01"
+    },
+    {
+      "nom": "Public Sénat — David Lisnard largement réélu à la tête de l'AMF",
+      "url": "https://www.publicsenat.fr/actualites/politique/david-lisnard-largement-reelu-a-la-tete-de-lassociation-des-maires-de-france",
+      "date": "2026-11-25"
+    },
+    {
+      "nom": "AMF — Élection des instances : confiance renouvelée au président David Lisnard",
+      "url": "https://www.amf.asso.fr/documents-election-instances-lamfconfiance-renouvelee-au-president-david-lisnard-au-bureau-au-comite-directeur-/41975",
+      "date": "2023-11-22"
+    },
+    {
+      "nom": "Nice-Matin — Municipales 2026 à Cannes : David Lisnard réélu avec 81 % des voix",
+      "url": "https://www.nicematin.com/societe/politique/municipales-2026/municipales-2026-a-cannes-david-lisnard-reelu-avec-81-des-voix-10672754",
+      "date": "2026-03-15"
+    },
+    {
+      "nom": "actu.fr (Voix du Jura) — Les années jurassiennes de David Lisnard",
+      "url": "https://actu.fr/bourgogne-franche-comte/lons-le-saunier_39300/de-lons-le-saunier-a-la-course-a-lelysee-son-ancien-mentor-raconte-les-annees-jurassiennes-de-david-lisnard_65133474.html",
+      "date": "2026-10-22"
+    },
+    {
+      "nom": "Nouvelle Énergie — Découvrir notre parti (consulté le 14 décembre 2026)",
+      "url": "https://www.unenouvelleenergie.fr/decouvrir-notre-parti/",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "France 24 — Une primaire de la droite et du centre prend forme",
+      "url": "https://www.france24.com/fr/france/20261117-equipes-attal-retailleau-lisnard-avancent-sur-une-primaire-droite-centre-sans-edouard-philippe-presidentielle-2027-election-candidats-lr-nouvelle-energie-renaissance",
+      "date": "2026-11-18"
+    },
+    {
+      "nom": "France 24 — À Lyon, le pari libéral de David Lisnard",
+      "url": "https://www.france24.com/fr/france/20261213-il-se-passe-quelque-chose-lyon-electeurs-de-david-lisnard-veulent-croire-nouvel-espoir-presidentielle-2027-france",
+      "date": "2026-12-13"
+    },
+    {
+      "nom": "franceinfo — Huit députés des Républicains annoncent leur soutien à David Lisnard",
+      "url": "https://www.franceinfo.fr/elections/huit-deputes-des-republicains-annoncent-leur-soutien-a-david-lisnard-plutot-que-bruno-retailleau-pour-la-presidentielle-2027_8301579.html",
+      "date": "2026-11-26"
+    },
+    {
+      "nom": "LCP — Guillaume Kasbarian rejoint les rangs de David Lisnard",
+      "url": "https://lcp.fr/actualites/presidentielle-le-depute-et-ancien-ministre-macroniste-guillaume-kasbarian-rejoint-les",
+      "date": "2026-12-07"
+    },
+    {
+      "nom": "Public Sénat — Avec David Lisnard contesté, il se passe quelque chose… à l'AMF",
+      "url": "https://www.publicsenat.fr/actualites/politique/le-congres-des-maires-de-france-ne-peut-pas-devenir-un-temps-de-la-presidentielle-avec-david-lisnard-conteste-il-se-passe-quelque-chose-a-lamf",
+      "date": "2026-11-02"
+    },
+    {
+      "nom": "Public Sénat — David Lisnard annonce sa candidature et quitte officiellement LR",
+      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-david-lisnard-maire-de-cannes-annonce-sa-candidature-et-quitte-officiellement-les-lr",
+      "date": "2026-03-31"
+    },
+    {
+      "nom": "France 24 (AFP) — Lisnard tente « l'échappée solitaire » du peloton LR",
+      "url": "https://www.france24.com/fr/info-en-continu/20260331-lisnard-tente-l-%C3%A9chapp%C3%A9e-solitaire-du-peloton-lr-dans-la-course-%C3%A0-l-elys%C3%A9e",
+      "date": "2026-03-31"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+}

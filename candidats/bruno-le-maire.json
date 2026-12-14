@@ -1,0 +1,25 @@
+{
+  "id": "bruno-le-maire",
+  "nom": "Bruno Le Maire",
+  "nom_court": "Le Maire",
+  "parti": "Sans étiquette (ancien ministre de l'Économie)",
+  "couleur": "#8E3129",
+  "statut": "retire",
+  "declare_le": null,
+  "photo_url": null,
+  "parrainages": null,
+  "en_bref": "Ancien ministre de l'Économie (2017-2024). Testé par certains sondages, il n'a jamais déclaré sa candidature : le 12 novembre 2026, il a présenté un « projet » en précisant que ce n'était « pas une annonce de candidature », puis a déclaré sur LCI le 1er décembre 2026 qu'il n'était pas candidat. Il plaide pour un accord de la droite et du centre sur un projet de gouvernement.",
+  "sources": [
+    {
+      "nom": "Le JDD — Présidentielle 2027 : Bruno Le Maire ne sera pas candidat",
+      "url": "https://www.lejdd.fr/politique/presidentielle-2027-bruno-le-maire-confirme-quil-nest-pas-candidat-190116",
+      "date": "2026-12-01"
+    },
+    {
+      "nom": "Public Sénat — Le projet de Bruno Le Maire, non-candidat à la présidentielle",
+      "url": "https://www.publicsenat.fr/actualites/politique/fin-de-lemploi-a-vie-des-fonctionnaires-hausse-de-la-tva-et-du-salaire-net-ric-suppression-du-departement-et-du-49-3-le-projet-de-bruno-le-maire-non-candidat-a-la-presidentielle",
+      "date": "2026-11-12"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+}

@@ -1,0 +1,538 @@
+{
+  "id": "bruno-retailleau",
+  "nom": "Bruno Retailleau",
+  "nom_court": "Retailleau",
+  "parti": "Les Républicains",
+  "couleur": "#0066CC",
+  "statut": "declare",
+  "declare_le": "2026-02-12",
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Bruno_Retailleau_-_Ministre_de_l%27Int%C3%A9rieur_fran%C3%A7ais_%28cropped%29.jpg",
+  "parrainages": null,
+  "en_bref": "Président des Républicains (LR) depuis mai 2025 et sénateur de la Vendée, il a été ministre de l'Intérieur de septembre 2024 à octobre 2025.\nDéclaré candidat le 12 février 2026, il a été désigné candidat de LR le 19 avril 2026 : 73,4 % des adhérents votants ont choisi cette option plutôt qu'une primaire.\nSon projet met l'accent sur l'immigration, la sécurité et une révision de la Constitution qu'il soumettrait à référendum dès la rentrée 2027.\nAprès avoir jugé une primaire impossible en juillet 2026, son équipe en a accepté le principe le 17 novembre 2026 avec celles de Gabriel Attal et de David Lisnard.",
+  "bio": "Bruno Retailleau est sénateur de la Vendée depuis 2004 : élu le 26 septembre 2004, réélu en 2014 et 2020, puis le 27 septembre 2026. Selon sa fiche du Sénat, il a aussi été député de la Vendée, président du conseil général de la Vendée et président du conseil régional des Pays de la Loire, dont il reste conseiller. Il a présidé le groupe LR au Sénat.\n\nLe 21 septembre 2024, il est nommé ministre de l'Intérieur dans le gouvernement de Michel Barnier ; il quitte alors son siège de sénateur, qu'il retrouve le 13 novembre 2025 après avoir quitté le gouvernement en octobre 2025. Entre-temps, le 18 mai 2025, il est élu président de LR face à Laurent Wauquiez, avec près des trois quarts des voix des adhérents selon Public Sénat.\n\nIl annonce sa candidature le jeudi 12 février 2026 sur les réseaux sociaux : « Je ne veux pas être président de la République par obsession du pouvoir, mais par sens du devoir. » Le 19 avril 2026, les adhérents de LR le désignent candidat (73,4 % des voix, participation de 60,01 % selon le parti). Il propose un « pacte constitutionnel » soumis à référendum dès la rentrée 2027, élargissant le référendum à toute question législative.\n\nLe 1er juillet 2026, il estimait qu'une primaire « n'est plus possible ». Le 17 novembre 2026, son équipe a accepté avec celles de Gabriel Attal (Renaissance) et de David Lisnard (Nouvelle Énergie) le principe d'une primaire à deux tours en janvier 2027. Le 26 novembre 2026, huit députés LR ont annoncé soutenir David Lisnard plutôt que lui.",
+  "parcours": [
+    {
+      "debut": "2004-09-26",
+      "fin": "2024-10-21",
+      "fonction": "Sénateur de la Vendée (réélu en 2014 et 2020)"
+    },
+    {
+      "debut": "2024-09-21",
+      "fin": "2025-10",
+      "fonction": "Ministre de l'Intérieur"
+    },
+    {
+      "debut": "2025-05-18",
+      "fin": null,
+      "fonction": "Président des Républicains"
+    },
+    {
+      "debut": "2025-11-13",
+      "fin": null,
+      "fonction": "Sénateur de la Vendée (reprise du mandat, réélu le 27 septembre 2026)"
+    }
+  ],
+  "programme": [
+    {
+      "theme": "Économie et pouvoir d'achat",
+      "propositions": [
+        {
+          "titre": "Baisse des droits de succession",
+          "detail": "Il promet de baisser les droits de succession « au maximum du possible » pendant le quinquennat ; pas d'impôt de succession sur une entreprise familiale tant que les enfants ne la vendent pas.",
+          "source": {
+            "nom": "Les Républicains — « Je serai le président qui baissera les impôts de succession »",
+            "url": "https://republicains.fr/actualites/2026/08/26/je-serai-le-president-qui-baissera-les-impots-de-succession/",
+            "date": "2026-08-26"
+          }
+        },
+        {
+          "titre": "Non-remplacement de fonctionnaires",
+          "detail": "Ne pas remplacer tous les fonctionnaires partant à la retraite, soit une économie d'« à peu près 250 000 postes » selon lui.",
+          "source": {
+            "nom": "Les Républicains — « Je serai la surprise de cette élection » (entretien)",
+            "url": "https://republicains.fr/actualites/2026/07/01/je-serai-la-surprise-de-cette-election/",
+            "date": "2026-07-01"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Travail et retraites",
+      "propositions": [
+        {
+          "titre": "Seuil « zéro cotisation »",
+          "detail": "Mesure présentée par Les Républicains pour « travailler plus et gagner plus » ; le détail figure dans une note technique du parti.",
+          "source": {
+            "nom": "Les Républicains — Nos propositions (consulté le 14 décembre 2026)",
+            "url": "https://republicains.fr/nos-propositions/",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "titre": "Revenu d'incitation à l'activité et compte social unique",
+          "detail": "Programme des Républicains : un revenu d'incitation à l'activité pour encourager la reprise d'emploi et un compte social unique pour « réduire l'assistance ».",
+          "source": {
+            "nom": "Les Républicains — Nos propositions (consulté le 14 décembre 2026)",
+            "url": "https://republicains.fr/nos-propositions/",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "titre": "Travail des seniors",
+          "detail": "Programme des Républicains : « libérer le travail des seniors qui ont tous leurs trimestres ».",
+          "source": {
+            "nom": "Les Républicains — Nos propositions (consulté le 14 décembre 2026)",
+            "url": "https://republicains.fr/nos-propositions/",
+            "date": "2026-12-14"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Sécurité et justice",
+      "propositions": [
+        {
+          "titre": "Peines minimales obligatoires",
+          "detail": "Une « charte de l'ordre républicain » de valeur constitutionnelle instaurerait un droit à la sécurité et rendrait les peines minimales obligatoires.",
+          "source": {
+            "nom": "Les Républicains — « En France, la seule cour suprême, c'est le peuple » (entretien au Figaro)",
+            "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+            "date": "2026-09-02"
+          }
+        },
+        {
+          "titre": "Cour disciplinaire de la magistrature",
+          "detail": "Remplacer le Conseil supérieur de la magistrature, pour la discipline des magistrats, par une cour comprenant des citoyens tirés au sort, qui pourrait être saisie par les citoyens, les supérieurs hiérarchiques des magistrats ou le ministre de la Justice.",
+          "source": {
+            "nom": "Les Républicains — « Il faut créer une cour disciplinaire de la magistrature » (entretien)",
+            "url": "https://republicains.fr/actualites/2026/06/06/il-faut-creer-une-cour-disciplinaire-de-la-magistrature/",
+            "date": "2026-06-06"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Immigration",
+      "propositions": [
+        {
+          "titre": "Fin du droit du sol",
+          "detail": "Abolir le droit du sol, mettre fin aux naturalisations automatiques et supprimer le droit au mariage pour les étrangers sous obligation de quitter le territoire (OQTF), via la charte de l'ordre républicain.",
+          "source": {
+            "nom": "Les Républicains — « En France, la seule cour suprême, c'est le peuple » (entretien au Figaro)",
+            "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+            "date": "2026-09-02"
+          }
+        },
+        {
+          "titre": "Schengen réservé aux Européens",
+          "detail": "Libre circulation dans l'espace Schengen pour les seuls Européens et « visas territorialisés » limités au pays qui les délivre.",
+          "source": {
+            "nom": "Les Républicains — « L'espace Schengen doit être réservé aux Européens » (entretien au JDD)",
+            "url": "https://republicains.fr/actualites/2026/08/02/lespace-schengen-doit-etre-reserve-aux-europeens/",
+            "date": "2026-08-02"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Écologie et énergie",
+      "propositions": [
+        {
+          "titre": "Centrales nucléaires prolongées à 80 ans",
+          "detail": "Fixer d'emblée un horizon de 80 ans aux centrales et confirmer la commande de huit EPR2 supplémentaires dans les deux premières années, si l'avancement des six premiers est satisfaisant.",
+          "source": {
+            "nom": "franceinfo — Que proposent les candidats à la présidentielle sur le nucléaire ?",
+            "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/construire-de-nouveaux-reacteurs-prolonger-la-duree-de-vie-des-centrales-que-proposent-les-candidats-a-la-presidentielle-sur-le-nucleaire_8318088.html",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "titre": "Fin des subventions aux nouvelles capacités éoliennes et solaires",
+          "detail": "Programme des Républicains : stopper le subventionnement de nouvelles capacités éoliennes et photovoltaïques et contenir les coûts de réseau.",
+          "source": {
+            "nom": "Les Républicains — Nos propositions (consulté le 14 décembre 2026)",
+            "url": "https://republicains.fr/nos-propositions/",
+            "date": "2026-12-14"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Éducation",
+      "propositions": [
+        {
+          "titre": "Mieux payer les professeurs",
+          "detail": "Mesure du programme éducation des Républicains, sans chiffrage sur la page du parti.",
+          "source": {
+            "nom": "Les Républicains — Nos propositions (consulté le 14 décembre 2026)",
+            "url": "https://republicains.fr/nos-propositions/",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "titre": "« Mille écoles libres dans l'école publique »",
+          "detail": "Mesure du programme éducation des Républicains, sans détail sur la page du parti.",
+          "source": {
+            "nom": "Les Républicains — Nos propositions (consulté le 14 décembre 2026)",
+            "url": "https://republicains.fr/nos-propositions/",
+            "date": "2026-12-14"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Institutions et démocratie",
+      "propositions": [
+        {
+          "titre": "Référendum sur un pacte constitutionnel",
+          "detail": "Soumettre à référendum dès la rentrée 2027 une révision de la Constitution : référendum ouvert à toute question législative (article 11) et référendum d'initiative partagée avec moitié moins que les 5 millions de signatures actuelles.",
+          "source": {
+            "nom": "Les Républicains — « En France, la seule cour suprême, c'est le peuple » (entretien au Figaro)",
+            "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+            "date": "2026-09-02"
+          }
+        },
+        {
+          "titre": "« Censurer la censure » du Conseil constitutionnel",
+          "detail": "Quand le Conseil constitutionnel censure une loi, le président pourrait la soumettre au peuple par référendum ou au Parlement réuni en Congrès.",
+          "source": {
+            "nom": "Les Républicains — « En France, la seule cour suprême, c'est le peuple » (entretien au Figaro)",
+            "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+            "date": "2026-09-02"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Europe",
+      "propositions": [
+        {
+          "titre": "Droit européen sous la Constitution",
+          "detail": "Préciser à l'article 88 de la Constitution que le droit européen ne prime sur la loi que s'il respecte la Constitution et la répartition des compétences ; permettre à une loi organique de revenir sur une jurisprudence européenne contraire aux « intérêts fondamentaux » de la France. Il dit ne pas vouloir de « Frexit juridique ».",
+          "source": {
+            "nom": "Les Républicains — « En France, la seule cour suprême, c'est le peuple » (entretien au Figaro)",
+            "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+            "date": "2026-09-02"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "International et défense",
+      "propositions": [
+        {
+          "titre": "100 milliards d'euros pour la défense en fin de quinquennat",
+          "detail": "Nouveau Livre blanc de la défense dès 2027 et loi de programmation militaire avec une trajectoire « sanctuarisée » pour atteindre 100 milliards d'euros à la fin du quinquennat.",
+          "source": {
+            "nom": "Les Républicains — « L'unité nationale, première de nos armes » (tribune de Bruno Retailleau)",
+            "url": "https://republicains.fr/actualites/2026/07/14/lunite-nationale-premiere-de-nos-armes/",
+            "date": "2026-07-14"
+          }
+        },
+        {
+          "titre": "Alliances bilatérales européennes",
+          "detail": "Rester dans l'OTAN en l'européanisant et constituer un réseau d'alliances bilatérales de défense entre Européens, Royaume-Uni compris ; créer une réserve territorialisée.",
+          "source": {
+            "nom": "Les Républicains — « L'unité nationale, première de nos armes » (tribune de Bruno Retailleau)",
+            "url": "https://republicains.fr/actualites/2026/07/14/lunite-nationale-premiere-de-nos-armes/",
+            "date": "2026-07-14"
+          }
+        }
+      ]
+    }
+  ],
+  "votes": [
+    {
+      "date": "2013-04-05",
+      "institution": "Senat",
+      "texte": "Motion tendant à soumettre au référendum le projet de loi ouvrant le mariage aux couples de personnes de même sexe",
+      "vote": "pour",
+      "explication": "Motion qu'il avait déposée avec plusieurs collègues ; le Sénat l'a rejetée (164 pour, 176 contre).",
+      "source": {
+        "nom": "Sénat — Scrutin n° 126 du 5 avril 2013 (motion référendaire, mariage pour tous)",
+        "url": "https://www.senat.fr/scrutin-public/2012/scr2012-126.html",
+        "date": "2013-04-05"
+      }
+    },
+    {
+      "date": "2023-03-16",
+      "institution": "Senat",
+      "texte": "Réforme des retraites : texte de la commission mixte paritaire sur le projet de loi de financement rectificative de la sécurité sociale pour 2023",
+      "vote": "pour",
+      "explication": "Le Sénat a adopté le texte (193 pour, 114 contre).",
+      "source": {
+        "nom": "Sénat — Scrutin n° 251 du 16 mars 2023 (réforme des retraites)",
+        "url": "https://www.senat.fr/scrutin-public/2022/scr2022-251.html",
+        "date": "2023-03-16"
+      }
+    },
+    {
+      "date": "2023-12-19",
+      "institution": "Senat",
+      "texte": "Projet de loi pour contrôler l'immigration, améliorer l'intégration : texte de la commission mixte paritaire",
+      "vote": "pour",
+      "explication": "Le Sénat a adopté le texte (214 pour, 114 contre).",
+      "source": {
+        "nom": "Sénat — Scrutin n° 109 du 19 décembre 2023 (loi immigration)",
+        "url": "https://www.senat.fr/scrutin-public/2023/scr2023-109.html",
+        "date": "2023-12-19"
+      }
+    },
+    {
+      "date": "2024-02-28",
+      "institution": "Senat",
+      "texte": "Projet de loi constitutionnelle relatif à la liberté de recourir à l'interruption volontaire de grossesse",
+      "vote": "contre",
+      "explication": "Le Sénat a adopté le texte (267 pour, 50 contre) ; le groupe LR s'est partagé (72 pour, 41 contre, 13 abstentions).",
+      "source": {
+        "nom": "Sénat — Scrutin n° 136 du 28 février 2024 (IVG dans la Constitution)",
+        "url": "https://www.senat.fr/scrutin-public/2023/scr2023-136.html",
+        "date": "2024-02-28"
+      }
+    },
+    {
+      "date": "2024-03-13",
+      "institution": "Senat",
+      "texte": "Déclaration du Gouvernement sur l'accord de sécurité franco-ukrainien et la situation en Ukraine",
+      "vote": "pour",
+      "explication": "Vote sans portée législative (article 50-1 de la Constitution) ; approuvé par 293 voix contre 22.",
+      "source": {
+        "nom": "Sénat — Scrutin n° 155 du 13 mars 2024 (accord de sécurité avec l'Ukraine)",
+        "url": "https://www.senat.fr/scrutin-public/2023/scr2023-155.html",
+        "date": "2024-03-13"
+      }
+    },
+    {
+      "date": "2025-12-16",
+      "institution": "Senat",
+      "texte": "Proposition de résolution européenne demandant au Gouvernement de saisir la Cour de justice de l'Union européenne pour empêcher la ratification de l'accord avec le Mercosur",
+      "vote": "pour",
+      "explication": "Résolution adoptée par 343 voix contre 1.",
+      "source": {
+        "nom": "Sénat — Scrutin n° 128 du 16 décembre 2025 (accord UE-Mercosur)",
+        "url": "https://www.senat.fr/scrutin-public/2025/scr2025-128.html",
+        "date": "2025-12-16"
+      }
+    },
+    {
+      "date": "2026-06-30",
+      "institution": "Senat",
+      "texte": "Projet de loi actualisant la programmation militaire pour 2024-2030 : texte de la commission mixte paritaire",
+      "vote": "pour",
+      "explication": "Le Sénat a adopté le texte (309 pour, 34 contre).",
+      "source": {
+        "nom": "Sénat — Scrutin n° 323 du 30 juin 2026 (actualisation de la programmation militaire)",
+        "url": "https://www.senat.fr/scrutin-public/2025/scr2025-323.html",
+        "date": "2026-06-30"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "institution": "Senat",
+      "texte": "Projet de loi de finances pour 2027 (ensemble du texte)",
+      "vote": "abstention",
+      "explication": "Il s'est abstenu, comme huit autres sénateurs LR ; le Sénat a adopté le texte (188 pour, 123 contre).",
+      "source": {
+        "nom": "Sénat — Scrutin n° 251 du 9 décembre 2026 (budget 2027)",
+        "url": "https://www.senat.fr/scrutin-public/2026/scr2026-251.html",
+        "date": "2026-12-09"
+      }
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Primaire de la droite et du centre",
+      "position": "Son équipe a accepté le 17 novembre 2026, avec celles de Gabriel Attal et de David Lisnard, le principe d'une primaire à deux tours en janvier 2027 ; selon France 24, le périmètre exclurait les candidats de partis « extrêmes ».",
+      "evolution": "Le 1er juillet 2026, il jugeait qu'une primaire « n'est plus possible » et qu'elle devrait concerner le seul bloc central (entretien publié sur le site des Républicains).",
+      "source": {
+        "nom": "France 24 — Une primaire de la droite et du centre prend forme",
+        "url": "https://www.france24.com/fr/france/20261117-equipes-attal-retailleau-lisnard-avancent-sur-une-primaire-droite-centre-sans-edouard-philippe-presidentielle-2027-election-candidats-lr-nouvelle-energie-renaissance",
+        "date": "2026-11-18"
+      }
+    },
+    {
+      "sujet": "Rassemblement national",
+      "position": "Il refuse « le choix entre la démagogie du RN et l'idéologie de LFI » et qualifie le RN de parti « attrape-tout et girouette », tout en déclarant : « J'assume de m'adresser aux électeurs du RN ».",
+      "evolution": null,
+      "source": {
+        "nom": "Les Républicains — « 2027 est l'élection de la dernière chance » (entretien)",
+        "url": "https://republicains.fr/actualites/2026/07/03/2027-est-lelection-de-la-derniere-chance/",
+        "date": "2026-07-03"
+      }
+    },
+    {
+      "sujet": "Ukraine et OTAN",
+      "position": "Il présente la résistance ukrainienne comme « une leçon et un symbole » et s'oppose à une sortie de l'OTAN, qu'il propose d'européaniser.",
+      "evolution": null,
+      "source": {
+        "nom": "Les Républicains — « L'unité nationale, première de nos armes » (tribune de Bruno Retailleau)",
+        "url": "https://republicains.fr/actualites/2026/07/14/lunite-nationale-premiere-de-nos-armes/",
+        "date": "2026-07-14"
+      }
+    },
+    {
+      "sujet": "Juges et Conseil constitutionnel",
+      "position": "Il dénonce un « gouvernement des juges » et veut donner au peuple « le dernier mot » face aux censures du Conseil constitutionnel.",
+      "evolution": null,
+      "source": {
+        "nom": "Les Républicains — « En France, la seule cour suprême, c'est le peuple » (entretien au Figaro)",
+        "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+        "date": "2026-09-02"
+      }
+    },
+    {
+      "sujet": "Participation aux gouvernements d'Emmanuel Macron",
+      "position": "Il se décrit comme « un ministre de cohabitation avec le chef de l'État », et non comme « un ministre d'Emmanuel Macron ».",
+      "evolution": "Ministre de l'Intérieur de septembre 2024 à octobre 2025 dans des gouvernements nommés par Emmanuel Macron.",
+      "source": {
+        "nom": "Les Républicains — « Je serai la surprise de cette élection » (entretien)",
+        "url": "https://republicains.fr/actualites/2026/07/01/je-serai-la-surprise-de-cette-election/",
+        "date": "2026-07-01"
+      }
+    }
+  ],
+  "controverses": [
+    {
+      "titre": "Propos sur une « régression vers les origines ethniques » (2023)",
+      "resume": "Le 5 juillet 2023 sur franceinfo, après les violences urbaines consécutives à la mort de Nahel, alors président du groupe LR au Sénat, il évoque pour les jeunes de « deuxième » et « troisième génération » « une sorte de régression vers les origines ethniques ». Plusieurs élus de gauche dénoncent des propos « racistes ». Il répond le jour même : « Je ne regrette rien du tout », expliquant viser des adolescents issus de l'immigration qui, selon lui, ne s'intègrent pas au modèle républicain.",
+      "sources": [
+        {
+          "nom": "Public Sénat — Violences urbaines : Bruno Retailleau « ne regrette rien du tout »",
+          "url": "https://www.publicsenat.fr/actualites/societe/violences-urbaines-bruno-retailleau-ne-regrette-rien-du-tout-et-maintient-ses-mots",
+          "date": "2023-07-05"
+        },
+        {
+          "nom": "HuffPost — La semaine où Les Républicains ont parlé comme l'extrême droite identitaire",
+          "url": "https://www.huffingtonpost.fr/politique/article/avec-les-emeutes-les-republicains-parlent-comme-l-extreme-droite-identitaire_220376.html",
+          "date": "2023-07-08"
+        }
+      ]
+    },
+    {
+      "titre": "Consigne de vote dans le Tarn-et-Garonne (2025)",
+      "resume": "Le 7 octobre 2025, avant le second tour d'une législative partielle opposant un candidat de l'UDR (parti d'Éric Ciotti) soutenu par le RN à une candidate socialiste, il demande qu'il n'y ait « pas une voix pour la gauche », ajoutant que « les électeurs se détermineront ». Le Parti socialiste dénonce « l'union de la droite et de l'extrême-droite ». Le candidat UDR l'emporte le 12 octobre avec 52,06 % des voix.",
+      "sources": [
+        {
+          "nom": "Public Sénat — Législative partielle : les socialistes dénoncent l'appel de Bruno Retailleau",
+          "url": "https://www.publicsenat.fr/actualites/politique/legislative-partielle-cest-lunion-des-droites-les-socialistes-denoncent-lappel-de-bruno-retailleau-a-ne-pas-voter-pour-la-gauche-dans-le-tarn-et-garonne",
+          "date": "2025-10-07"
+        },
+        {
+          "nom": "La Croix — Un candidat soutenu par le RN remporte une législative partielle dans le Tarn-et-Garonne",
+          "url": "https://www.la-croix.com/dans-le-tarn-et-garonne-une-election-partielle-au-chevet-du-front-republicain-20251012",
+          "date": "2025-10-12"
+        }
+      ]
+    }
+  ],
+  "soutiens": [
+    {
+      "nom": "Max Brisson",
+      "qualite": "Sénateur LR des Pyrénées-Atlantiques, porte-parole du groupe LR du Sénat",
+      "date": "2026-02-12",
+      "source": {
+        "nom": "Public Sénat — Bruno Retailleau se déclare candidat à la présidentielle de 2027",
+        "url": "https://www.publicsenat.fr/actualites/politique/https-www-publicsenat-fr-actualites-politique-je-serai-le-president-de-lordre-de-la-justice-et-de-la-fierte-francaise-bruno-retailleau-se-declare-candidat-a-la-presidentielle-de-2027",
+        "date": "2026-02-12"
+      }
+    },
+    {
+      "nom": "Les Républicains (adhérents)",
+      "qualite": "Désigné candidat du parti par 73,4 % des adhérents votants",
+      "date": "2026-04-19",
+      "source": {
+        "nom": "franceinfo — Bruno Retailleau largement désigné candidat par les adhérents LR",
+        "url": "https://www.franceinfo.fr/politique/les-republicains/presidentielle-2027-bruno-retailleau-largement-designe-candidat-par-les-adherents-du-parti-les-republicains_7949957.html",
+        "date": "2026-04-19"
+      }
+    },
+    {
+      "nom": "Othman Nasrou",
+      "qualite": "Secrétaire général des Républicains, coordinateur de ses porte-parole",
+      "date": "2026-09-08",
+      "source": {
+        "nom": "Les Républicains — Bruno Retailleau présente son équipe de porte-paroles (communiqué)",
+        "url": "https://republicains.fr/actualites/2026/09/08/bruno-retailleau-presente-son-equipe-de-porte-paroles/",
+        "date": "2026-09-08"
+      }
+    },
+    {
+      "nom": "Agnès Evren",
+      "qualite": "Sénatrice de Paris, porte-parole de campagne",
+      "date": "2026-09-08",
+      "source": {
+        "nom": "Les Républicains — Bruno Retailleau présente son équipe de porte-paroles (communiqué)",
+        "url": "https://republicains.fr/actualites/2026/09/08/bruno-retailleau-presente-son-equipe-de-porte-paroles/",
+        "date": "2026-09-08"
+      }
+    },
+    {
+      "nom": "Céline Imart",
+      "qualite": "Députée européenne, porte-parole de campagne",
+      "date": "2026-09-08",
+      "source": {
+        "nom": "Les Républicains — Bruno Retailleau présente son équipe de porte-paroles (communiqué)",
+        "url": "https://republicains.fr/actualites/2026/09/08/bruno-retailleau-presente-son-equipe-de-porte-paroles/",
+        "date": "2026-09-08"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Sénat — Fiche de M. Bruno Retailleau, sénateur de la Vendée",
+      "url": "https://www.senat.fr/senateur/retailleau_bruno04033b.html",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Public Sénat — Bruno Retailleau se déclare candidat à la présidentielle de 2027",
+      "url": "https://www.publicsenat.fr/actualites/politique/https-www-publicsenat-fr-actualites-politique-je-serai-le-president-de-lordre-de-la-justice-et-de-la-fierte-francaise-bruno-retailleau-se-declare-candidat-a-la-presidentielle-de-2027",
+      "date": "2026-02-12"
+    },
+    {
+      "nom": "franceinfo — Bruno Retailleau largement désigné candidat par les adhérents LR",
+      "url": "https://www.franceinfo.fr/politique/les-republicains/presidentielle-2027-bruno-retailleau-largement-designe-candidat-par-les-adherents-du-parti-les-republicains_7949957.html",
+      "date": "2026-04-19"
+    },
+    {
+      "nom": "Le Figaro — Voici la composition du nouveau gouvernement Barnier",
+      "url": "https://www.lefigaro.fr/flash-actu/retailleau-lecornu-moutchou-barrot-voici-la-composition-du-nouveau-gouvernement-barnier-20240921",
+      "date": "2024-09-21"
+    },
+    {
+      "nom": "Public Sénat — LR : Bruno Retailleau place sa garde rapprochée à la tête du parti",
+      "url": "https://www.publicsenat.fr/actualites/politique/lr-bruno-retailleau-place-sa-garde-rapprochee-a-la-tete-du-parti",
+      "date": "2025-05-22"
+    },
+    {
+      "nom": "France 24 — Une primaire de la droite et du centre prend forme",
+      "url": "https://www.france24.com/fr/france/20261117-equipes-attal-retailleau-lisnard-avancent-sur-une-primaire-droite-centre-sans-edouard-philippe-presidentielle-2027-election-candidats-lr-nouvelle-energie-renaissance",
+      "date": "2026-11-18"
+    },
+    {
+      "nom": "franceinfo — Huit députés des Républicains annoncent leur soutien à David Lisnard",
+      "url": "https://www.franceinfo.fr/elections/huit-deputes-des-republicains-annoncent-leur-soutien-a-david-lisnard-plutot-que-bruno-retailleau-pour-la-presidentielle-2027_8301579.html",
+      "date": "2026-11-26"
+    },
+    {
+      "nom": "Les Républicains — « En France, la seule cour suprême, c'est le peuple » (entretien au Figaro)",
+      "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+      "date": "2026-09-02"
+    },
+    {
+      "nom": "Les Républicains — « Je serai la surprise de cette élection » (entretien)",
+      "url": "https://republicains.fr/actualites/2026/07/01/je-serai-la-surprise-de-cette-election/",
+      "date": "2026-07-01"
+    },
+    {
+      "nom": "France 24 — Bruno Retailleau annonce sa candidature et prend de vitesse ses concurrents",
+      "url": "https://www.france24.com/fr/france/20260212-pr%C3%A9sidentielle-2027-bruno-retailleau-annonce-candidature-prend-de-vitesse-concurrents-lr-bertrand-barnier",
+      "date": "2026-02-12"
+    },
+    {
+      "nom": "Public Sénat — Les adhérents LR désignent Bruno Retailleau comme candidat",
+      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-bruno-retailleau-designe-candidat-par-les-adherents-lr",
+      "date": "2026-04-19"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+}

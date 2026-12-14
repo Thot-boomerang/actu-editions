@@ -1,0 +1,25 @@
+{
+  "id": "francois-ruffin",
+  "nom": "François Ruffin",
+  "nom_court": "Ruffin",
+  "parti": "Debout !",
+  "couleur": "#BF360C",
+  "statut": "retire",
+  "declare_le": null,
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Fran%C3%A7ois_Ruffin_%28cropped%29.jpg",
+  "parrainages": null,
+  "en_bref": "Député de la Somme et ancien membre de LFI, fondateur de Debout !. Il a retiré sa candidature le 21 novembre 2026, faute d'avoir obtenu une primaire de toute la gauche, sans soutenir aucun candidat. Il plafonnait entre 1 et 3 % dans les sondages.",
+  "sources": [
+    {
+      "nom": "France 24 — François Ruffin jette l'éponge face à « l'impasse » de sa campagne",
+      "url": "https://www.france24.com/fr/france/20261121-pr%C3%A9sidentielle-prenant-acte-de-l-impasse-de-sa-campagne-fran%C3%A7ois-ruffin-retire-sa-candidature",
+      "date": "2026-11-21"
+    },
+    {
+      "nom": "franceinfo — François Ruffin retire sa candidature à l'élection présidentielle",
+      "url": "https://www.franceinfo.fr/elections/francois-ruffin-retire-sa-candidature-a-l-election-presidentielle-et-souhaite-bonne-campagne-aux-candidats-de-gauche-encore-en-lice_8294003.html",
+      "date": "2026-11-21"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+}

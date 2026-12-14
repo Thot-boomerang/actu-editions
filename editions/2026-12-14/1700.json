@@ -1,0 +1,638 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-14-1700",
+  "creneau": "1700",
+  "publie_le": "2026-12-14T14:10:08+01:00",
+  "titre_edition": "Le point de 17 h",
+  "notification": {
+    "titre": "Budget de la Sécu : nouveau 49.3, censure rejetée",
+    "texte": "Deux motions de gauche rejetées (130 et 172 voix sur 288). Aussi : Écologistes, G20 de Miami, Iran et 1 autre info."
+  },
+  "essentiel": [
+    {
+      "titre": "Budget de la Sécu : nouveau 49.3 après deux censures rejetées",
+      "texte": "Les motions de gauche ont recueilli 130 et 172 voix, sur 288 nécessaires. Sébastien Lecornu engage un 49.3 sur la troisième et dernière partie du texte.",
+      "article_id": "2026-12-14-budget-secu-49-3"
+    },
+    {
+      "titre": "Écologistes : un départ de plus après le ralliement à Mélenchon",
+      "texte": "L'ex-maire de Bordeaux Pierre Hurmic quitte le parti. Marine Tondelier compte 68 départs et 700 adhésions depuis le 18 novembre.",
+      "article_id": "2026-12-13-ecologistes-ralliement-melenchon"
+    },
+    {
+      "titre": "Le G20 s'ouvre à Miami, sans Zelensky ni l'Afrique du Sud",
+      "texte": "Le sommet se tient lundi 14 et mardi 15 décembre. Vladimir Poutine intervient par vidéo ; un dîner Trump-Xi est prévu mardi, avant l'expiration de leur trêve commerciale en janvier.",
+      "article_id": "2026-12-14-g20-miami"
+    },
+    {
+      "titre": "L'Iran frappe une base aérienne au Koweït",
+      "texte": "Les Gardiens de la révolution affirment avoir visé la base d'Ali Al Salem. Donald Trump a dit que les États-Unis pourraient passer à l'offensive. Le Koweït dénonce une escalade.",
+      "article_id": "2026-12-14-iran-koweit"
+    },
+    {
+      "titre": "Cyberattaques : sanctions de l'UE contre l'Iran, accusation de Londres contre la Russie",
+      "texte": "L'UE sanctionne quatre cibles iraniennes après les attaques contre des réfrigérateurs en France. Le Royaume-Uni attribue à la Russie une cyberattaque contre son énergie.",
+      "article_id": "2026-12-14-ue-sanctions-iran-cyber"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-14-budget-secu-49-3",
+      "rubrique": "coulisses",
+      "importance": 1,
+      "titre": "Budget de la Sécu : deux motions de censure rejetées, Lecornu engage un nouveau 49.3",
+      "chapo": "Les députés ont rejeté lundi 14 décembre les deux motions de censure de gauche déposées après le 49.3 sur la deuxième partie du budget de la Sécurité sociale. Le Premier ministre a aussitôt engagé sa responsabilité sur la troisième et dernière partie.",
+      "resume": "La motion déposée par les députés insoumis, écologistes et communistes a recueilli **130 voix**, celle des députés socialistes **172 voix**, selon LCP. Il en fallait **288** pour renverser le gouvernement : la deuxième partie du projet de loi de financement de la Sécurité sociale (PLFSS) est donc considérée comme adoptée. Le Rassemblement national (RN) avait annoncé qu'il ne voterait pas la censure : sa députée Joëlle Mélin a invoqué l'abandon par le gouvernement de la désindexation partielle des retraites sur l'inflation.\n\nÀ la tribune, l'écologiste Marie Pochon a reproché au gouvernement de n'avoir fait aucun compromis, car il n'en avait « pas besoin » puisqu'il avait, selon elle, le soutien de l'extrême droite. La socialiste Dieynaba Diop a accusé l'exécutif de « céder aux revendications du Rassemblement national ».\n\nLe Premier ministre **Sébastien Lecornu** a dénoncé le « traditionnel bal des faux-culs de la classe politique française » et mis en cause « l'ombre portée de la campagne présidentielle » sur l'hémicycle. Il a visé le « cynisme sans borne » de La France insoumise, ainsi que l'accord électoral entre LFI et les Écologistes, validé ce week-end par les adhérents de ces derniers : « parce que la soupe est bonne et qu'il faut bien sauver quelques circonscriptions ». Il a reproché aux socialistes d'« abîmer le Front républicain » et salué « le courage » de François Hollande et de Raphaël Glucksmann, opposés selon lui à une censure. La cheffe de file des députés LFI, Mathilde Panot, avait appelé les jeunes à faire un « travail de conviction » auprès de leurs grands-parents pour qu'ils votent Jean-Luc Mélenchon.\n\nÀ l'issue du vote, Sébastien Lecornu a annoncé un **nouveau 49.3** sur la troisième partie du texte, afin qu'il achève son parcours à l'Assemblée nationale. Il s'est dit satisfait que la perspective d'une crise financière soit, selon lui, écartée.",
+      "pour_comprendre": "Le **49.3** est un article de la Constitution qui permet au gouvernement de faire adopter un texte sans vote des députés. En contrepartie, les députés peuvent déposer une **motion de censure** : si elle est votée par la majorité absolue de l'Assemblée (288 voix), le gouvernement tombe et le texte est abandonné.\n\nLe **budget de la Sécurité sociale** (PLFSS) est voté en trois parties. Le gouvernement de Sébastien Lecornu n'a pas de majorité propre : son sort dépend de l'attitude des oppositions.\n\nLe débat est lu à travers la présidentielle de 2027 : la gauche est divisée entre une motion portée par La France insoumise et ses alliés, et une motion distincte des socialistes, dont le candidat est Raphaël Glucksmann.",
+      "citations": [
+        {
+          "texte": "traditionnel bal des faux-culs de la classe politique française",
+          "auteur": "Sébastien Lecornu, Premier ministre",
+          "source": {
+            "nom": "LCP — Budget de la Sécu : les deux motions de censure de gauche repoussées, un nouveau 49.3 déclenché par le gouvernement",
+            "url": "https://lcp.fr/actualites/budget-de-la-secu-les-deux-motions-de-censure-de-gauche-repoussees-un-nouveau-493",
+            "date": "2026-12-14"
+          }
+        }
+      ],
+      "candidats": [
+        "jean-luc-melenchon",
+        "raphael-glucksmann"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "LCP — Budget de la Sécu : les deux motions de censure de gauche repoussées, un nouveau 49.3 déclenché par le gouvernement",
+          "url": "https://lcp.fr/actualites/budget-de-la-secu-les-deux-motions-de-censure-de-gauche-repoussees-un-nouveau-493",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "Le Figaro (AFP) — « J'ai bien peur qu'on assiste au traditionnel bal des faux-culs » : Lecornu fustige la classe politique",
+          "url": "https://www.lefigaro.fr/politique/j-ai-bien-peur-qu-on-assiste-au-traditionnel-bal-des-faux-culs-sebastien-lecornu-cible-lfi-et-la-strategie-des-oppositions-sur-le-vote-du-budget-20261214",
+          "date": "2026-12-14"
+        }
+      ],
+      "publie_le": "2026-12-14T11:54:12+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-13-ecologistes-ralliement-melenchon",
+      "rubrique": "coulisses",
+      "importance": 1,
+      "titre": "Les adhérents écologistes approuvent à 67 % le ralliement à Jean-Luc Mélenchon",
+      "chapo": "Les militants des Écologistes ont validé dimanche 13 décembre l'accord de coalition conclu le 30 novembre avec La France insoumise. Marine Tondelier quitte la course à l'Élysée et le parti soutiendra Jean-Luc Mélenchon.",
+      "resume": "Les adhérents des Écologistes ont approuvé à **67 % des suffrages exprimés** l'accord de coalition avec La France insoumise (LFI), contre 33 % d'opposés, avec une **participation de 75 %**. Le vote électronique était ouvert du jeudi 10 décembre à 9 h au dimanche 13 décembre à 9 h. La secrétaire nationale Marine Tondelier a annoncé le résultat en conférence de presse à Paris ; elle renonce à se présenter et le parti soutiendra Jean-Luc Mélenchon.\n\nL'accord prévoit que les Écologistes entrent au gouvernement en cas de victoire de Jean-Luc Mélenchon, avec un Premier ministre issu de LFI, et leur attribue **95 circonscriptions** pour les législatives suivantes. Marine Tondelier a évoqué 60 à 70 départs dans le parti, compensés selon elle par 700 nouvelles adhésions depuis le 18 novembre. L'annonce a été retardée par une trentaine de manifestants du collectif « Nous vivrons », qui accusent Jean-Luc Mélenchon d'antisémitisme.\n\nLe vote intervient quatre jours après une enquête de Mediapart (9 décembre) recensant au moins six publications antisémites ou complotistes relayées entre juin et septembre sur les deux comptes Facebook de Jean-Luc Mélenchon. L'enquête n'établit pas qu'il en est l'auteur. LFI parle d'« erreurs » de ses modérateurs et Jean-Luc Mélenchon a dénoncé sur X une « campagne d'accusation d'antisémitisme ».\n\n**Réactions.** LFI salue un « choix historique ». L'eurodéputée LFI Manon Aubry y voit une « dynamique de rassemblement ». Le sénateur Yannick Jadot, ancien candidat écologiste qui soutient Raphaël Glucksmann, parle d'un « naufrage total ». Prisca Thevenot, porte-parole de Gabriel Attal, évoque une « capitulation ».\n\n**Mise à jour du lundi 14 décembre.** L'ancien maire de Bordeaux Pierre Hurmic, adhérent depuis 1998, a annoncé dimanche son départ du parti, selon 20 Minutes, qui cite Sud Ouest et actu Bordeaux. Il estime que « l'écologie n'est pas soluble dans le caporalisme ». Marine Tondelier assure que le parti a enregistré 68 départs depuis le 18 novembre, contre 700 adhésions, et répète qu'« une coalition, ce n'est pas une fusion ». Yannick Jadot et le député Jérémie Iordanoff avaient quitté le parti dès le 19 novembre pour fonder Écologistes et Démocrates, qui soutient Raphaël Glucksmann.",
+      "pour_comprendre": "**Les Écologistes** (ex-EELV) présentaient jusqu'ici leur propre candidat à la présidentielle. C'est la première fois qu'ils soutiennent un candidat de La France insoumise.\n\nLa gauche part divisée en 2027 : d'un côté **Jean-Luc Mélenchon** (LFI), désormais soutenu par les Écologistes ; de l'autre **Raphaël Glucksmann**, soutenu par le Parti socialiste et Place publique. Les deux camps s'opposent notamment sur l'Europe et sur la ligne vis-à-vis de LFI.\n\nUn accord sur les **circonscriptions** fixe à l'avance où chaque parti présentera un candidat commun aux législatives qui suivent la présidentielle. C'est souvent la contrepartie d'un ralliement.",
+      "citations": [
+        {
+          "texte": "La politique, ça n'est pas seulement une affaire de savoir avec qui on se bat, mais pour qui on se bat",
+          "auteur": "Marine Tondelier, secrétaire nationale des Écologistes",
+          "source": {
+            "nom": "Public Sénat — 67 % des adhérents écologistes approuvent la coalition avec LFI",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "texte": "Un naufrage total !",
+          "auteur": "Yannick Jadot, sénateur écologiste, soutien de Raphaël Glucksmann",
+          "source": {
+            "nom": "Public Sénat — 67 % des adhérents écologistes approuvent la coalition avec LFI",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "texte": "Ça accentue la dynamique de rassemblement, puisque ce n'est pas la première formation politique à nous soutenir",
+          "auteur": "Manon Aubry, eurodéputée LFI, sur RMC",
+          "source": {
+            "nom": "franceinfo — Direct présidentielle 2027 du 14 décembre",
+            "url": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "texte": "Hier encore, les écologistes dénonçaient les dérives de LFI. Aujourd'hui, ils s'y rallient.",
+          "auteur": "Prisca Thevenot, porte-parole de Gabriel Attal, sur X",
+          "source": {
+            "nom": "franceinfo — Direct présidentielle 2027 du 14 décembre",
+            "url": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html",
+            "date": "2026-12-14"
+          }
+        }
+      ],
+      "candidats": [
+        "jean-luc-melenchon",
+        "marine-tondelier",
+        "raphael-glucksmann",
+        "gabriel-attal"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo (AFP) — Les militants des Écologistes approuvent à 67 % le ralliement à Mélenchon",
+          "url": "https://www.franceinfo.fr/elections/les-militants-des-ecologistes-approuvent-a-67-le-ralliement-a-jean-luc-melenchon-pour-la-presidentielle_8327481.html",
+          "date": "2026-12-13"
+        },
+        {
+          "nom": "Public Sénat — 67 % des adhérents écologistes approuvent la coalition avec LFI",
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+          "date": "2026-12-13"
+        },
+        {
+          "nom": "franceinfo — Ce que l'on sait des messages antisémites relayés sur les comptes Facebook de Mélenchon",
+          "url": "https://www.franceinfo.fr/politique/melenchon/ce-que-l-on-sait-des-messages-antisemites-relayes-sur-les-comptes-facebook-de-jean-luc-melenchon_8323215.html",
+          "date": "2026-12-10"
+        },
+        {
+          "nom": "franceinfo — Direct présidentielle 2027 du 14 décembre",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "20 Minutes — L'ex-maire de Bordeaux Pierre Hurmic claque la porte des Écologistes",
+          "url": "https://www.20minutes.fr/politique/4269957-20261214-presidentielle-2027-ex-maire-bordeaux-pierre-hurmic-claque-porte-ecologistes",
+          "date": "2026-12-14"
+        }
+      ],
+      "publie_le": "2026-12-13T10:42:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-12-sondage-elabe-decembre",
+      "rubrique": "sondage",
+      "importance": 2,
+      "titre": "Sondage Elabe : Le Pen en tête, Lisnard et Mélenchon se disputent la deuxième place",
+      "chapo": "Dans l'enquête Elabe pour BFMTV et La Tribune Dimanche publiée le 12 décembre, Marine Le Pen recueille 30 à 38,5 % selon les hypothèses. David Lisnard progresse et devient le seul candidat testé qui la devance au second tour (50,5 %).",
+      "resume": "**Fiche technique.** Institut Elabe, pour BFMTV et La Tribune Dimanche. Terrain les 10 et 11 décembre 2026, en ligne. 1 506 personnes interrogées, dont 1 420 inscrits (notice déposée à la Commission des sondages). Plusieurs hypothèses de candidatures ont été testées.\n\n**Premier tour.** Marine Le Pen (RN) obtient de 30 à 33 % selon les hypothèses, et 38,5 % si Édouard Philippe est le seul candidat du centre et de la droite. Jean-Luc Mélenchon (LFI) est à 17-19 % (20 % dans l'hypothèse sans Raphaël Glucksmann, où François Hollande est testé à sa place). David Lisnard va de 14,5 % (tous les candidats de droite et du centre présents) à 21 % (candidat unique de ce camp). Raphaël Glucksmann est à 11,5-17 %, Édouard Philippe à 6,5-10,5 %. Quand les quatre candidats de la droite et du centre sont testés ensemble : Lisnard 14,5 %, Philippe 6,5 %, Gabriel Attal 3 %, Bruno Retailleau 2,5 %. Par rapport au sondage Elabe du mois précédent, dans une configuration proche, Lisnard gagne 6,5 points ; Philippe en perd 3, Retailleau 1,5, Attal 1 et Le Pen 1.\n\n**Second tour.** Le Pen 56 % / Philippe 44 % ; Le Pen 56 % / Glucksmann 44 % ; Le Pen 67,5 % / Mélenchon 32,5 % ; Lisnard 50,5 % / Le Pen 49,5 % (duel testé pour la première fois, écart dans la marge d'erreur).\n\n**Des choix encore fragiles.** 42 % des personnes exprimant une intention de vote disent pouvoir changer d'avis. Cette part est de 15 % chez les électeurs de Marine Le Pen, 25 % chez ceux de Jean-Luc Mélenchon, 55 % chez ceux de Raphaël Glucksmann, 58 % chez ceux de David Lisnard et 63 % chez ceux d'Édouard Philippe.",
+      "pour_comprendre": "Un sondage d'intentions de vote est une **photographie à un instant donné**, pas une prédiction. À quatre mois du premier tour (prévu le 18 avril 2027), la liste des candidats n'est pas fixée : les instituts testent donc plusieurs **hypothèses** (avec ou sans tel candidat), ce qui explique les fourchettes.\n\nChaque résultat a une **marge d'erreur** de quelques points : un écart de 50,5 contre 49,5 au second tour ne permet pas de désigner un gagnant. Les **duels de second tour** simulent l'affrontement des deux candidats arrivés en tête au premier tour.",
+      "citations": [],
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "david-lisnard",
+        "raphael-glucksmann",
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Elabe — Les Français et l'élection présidentielle 2027 (décembre)",
+          "url": "https://elabe.fr/presidentielle-2027-decembre/",
+          "date": "2026-12-12"
+        },
+        {
+          "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+          "date": "2026-12-12"
+        }
+      ],
+      "publie_le": "2026-12-12T20:00:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-13-meetings-lisnard-melenchon",
+      "rubrique": "discours",
+      "importance": 2,
+      "titre": "Lisnard près de Lyon, Mélenchon en Martinique : un dimanche de meetings et d'attaques croisées",
+      "chapo": "David Lisnard a tenu dimanche 13 décembre son premier grand meeting à Chassieu, près de Lyon. Le même jour, Jean-Luc Mélenchon, en meeting au Robert (Martinique), a consacré une large part de son discours à l'attaquer.",
+      "resume": "**David Lisnard à Chassieu (Eurexpo).** Le maire de Cannes, candidat de Nouvelle Énergie, a réuni près de 15 000 personnes selon les organisateurs (chiffre non vérifié de façon indépendante). Il dit vouloir faire « voler en éclats » le scénario d'un second tour Le Pen-Mélenchon. Parmi ses annonces : sortie du cadre des 35 heures, contrat de travail unique, baisse de la CSG des actifs, étage de retraite par capitalisation obligatoire au-dessus du système par répartition, fin du droit du sol automatique, réduction du regroupement familial via un « test d'assimilation », expulsion systématique des délinquants et criminels étrangers, extension de la déchéance de nationalité, et référendum sur l'immigration ou la justice pénale des mineurs. Il a qualifié Philippe, Attal et Retailleau de « derniers tenants du système » et critiqué le RN comme l'extrême gauche.\n\n**Jean-Luc Mélenchon au Robert.** Devant plus de 3 000 personnes selon LFI, le candidat insoumis a parlé plus d'une heure en ciblant David Lisnard, qu'il qualifie d'ultralibéral et accuse de vouloir démanteler la Sécurité sociale et privatiser l'école. Il lui a attribué la note de « 0/20 » et l'a rapproché de Marine Le Pen. Ce meeting ouvre une tournée d'une semaine aux Antilles, avec un autre meeting prévu le 17 décembre en Guadeloupe.\n\n**Autres réactions.** Au centre, François Bayrou (RTL) a pris ses distances avec un candidat « ultra-libéral », et Bruno Le Maire a jugé « provocation inutile » l'idée de privatiser la Sécurité sociale. Dans l'entourage de Lisnard, le porte-parole Thomas Elexhauser rejette l'idée d'une « bulle » sondagière ; côté LFI, un cadre dément toute panique face à sa progression.",
+      "pour_comprendre": "**David Lisnard**, maire de Cannes, a fondé le parti Nouvelle Énergie. Il défend une ligne libérale en économie et ferme sur l'immigration. Sa forte progression dans les sondages de novembre-décembre en fait un concurrent direct de Jean-Luc Mélenchon pour la deuxième place.\n\n**Droit du sol** : aujourd'hui, un enfant né en France de parents étrangers peut devenir français à sa majorité sous conditions de résidence. **Retraite par capitalisation** : chacun épargne pour sa propre retraite, alors que dans la **répartition** actuelle les cotisations des actifs paient les pensions des retraités.\n\n**Jean-Luc Mélenchon** (LFI) est candidat pour la quatrième fois à la présidentielle.",
+      "citations": [
+        {
+          "texte": "Je n'ai qu'une idéologie, le réalisme",
+          "auteur": "David Lisnard, en meeting à Chassieu",
+          "source": {
+            "nom": "LCP — À Lyon, David Lisnard fait le plein",
+            "url": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "texte": "Nous mettrons fin au droit du sol automatique.",
+          "auteur": "David Lisnard, en meeting à Chassieu",
+          "source": {
+            "nom": "franceinfo (AFP) — En meeting, David Lisnard durcit le ton",
+            "url": "https://www.franceinfo.fr/elections/immigration-fonctionnaires-retraite-en-meeting-david-lisnard-durcit-le-ton_8328036.html",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "texte": "Cet homme a décidé de tout détruire autour de lui",
+          "auteur": "Jean-Luc Mélenchon, en meeting au Robert (Martinique)",
+          "source": {
+            "nom": "franceinfo — En meeting en Martinique, Mélenchon cible David Lisnard",
+            "url": "https://www.franceinfo.fr/politique/melenchon/cet-homme-a-decide-de-tout-detruire-autour-de-lui-en-meeting-en-martinique-jean-luc-melenchon-cible-david-lisnard_8328309.html",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "texte": "Je l'accuse de vouloir saccager la Sécurité sociale",
+          "auteur": "Jean-Luc Mélenchon, en meeting au Robert (Martinique)",
+          "source": {
+            "nom": "franceinfo — Direct présidentielle 2027 du 14 décembre",
+            "url": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html",
+            "date": "2026-12-14"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard",
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "LCP — À Lyon, David Lisnard fait le plein",
+          "url": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel",
+          "date": "2026-12-13"
+        },
+        {
+          "nom": "franceinfo (AFP) — En meeting, David Lisnard durcit le ton",
+          "url": "https://www.franceinfo.fr/elections/immigration-fonctionnaires-retraite-en-meeting-david-lisnard-durcit-le-ton_8328036.html",
+          "date": "2026-12-13"
+        },
+        {
+          "nom": "franceinfo — En meeting en Martinique, Mélenchon cible David Lisnard",
+          "url": "https://www.franceinfo.fr/politique/melenchon/cet-homme-a-decide-de-tout-detruire-autour-de-lui-en-meeting-en-martinique-jean-luc-melenchon-cible-david-lisnard_8328309.html",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "franceinfo — Direct présidentielle 2027 du 14 décembre",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "La France insoumise — Meeting au Robert le 13 décembre",
+          "url": "https://lafranceinsoumise.fr/2026/12/08/meeting-de-melenchon-ce-dimanche-13-decembre-a-17h-au-robert-en-martinique/",
+          "date": "2026-12-08"
+        }
+      ],
+      "publie_le": "2026-12-14T08:30:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-14-le-pen-cassation-qpc",
+      "rubrique": "coulisses",
+      "importance": 2,
+      "titre": "Affaire des assistants du FN : la Cour de cassation examine mercredi les QPC de Marine Le Pen",
+      "chapo": "La chambre criminelle de la Cour de cassation doit dire mercredi 16 décembre si elle transmet au Conseil constitutionnel les questions prioritaires de constitutionnalité de Marine Le Pen. La réponse conditionne la date d'examen de son pourvoi, envisagée le 4 mars 2027.",
+      "resume": "Condamnée en appel en juillet pour détournement de fonds publics européens, avec son parti et dix autres cadres, Marine Le Pen a écopé de trois ans de prison dont un an ferme aménageable sous bracelet électronique, de 100 000 euros d'amende et de **45 mois d'inéligibilité** (dont 15 ferme). Son **pourvoi en cassation suspend la peine**, ce qui lui permet de faire campagne.\n\nL'audience sur les **questions prioritaires de constitutionnalité (QPC)** déposées par la défense est fixée au **mercredi 16 décembre à 10 h** ; la décision est attendue le jour même. Le parquet général préconise de ne pas les transmettre au Conseil constitutionnel.\n\nSi aucune QPC n'est transmise, la Cour de cassation examinerait les pourvois le **4 mars 2027**, avec une décision attendue environ quatre semaines plus tard, vers le début avril. Si une QPC est transmise, le Conseil constitutionnel dispose de trois mois pour statuer et l'examen des pourvois pourrait glisser au début juin 2027, après le second tour. La Cour s'est engagée à rendre sa décision avant la présidentielle.\n\nLes juristes divergent sur la situation actuelle : l'ancien président de chambre Didier Guérin estime que l'inéligibilité de première instance s'applique toujours, tandis que le procureur général Rémy Heitz avait estimé en juillet que le pourvoi ne fait pas « revivre » le jugement de première instance. Marine Le Pen a répété début décembre qu'elle serait candidate.",
+      "pour_comprendre": "La **Cour de cassation** ne rejuge pas les faits : elle vérifie que le droit a été correctement appliqué. Si elle rejette le pourvoi, la condamnation devient définitive.\n\nUne **QPC** permet à un justiciable de contester la conformité à la Constitution d'une loi qui lui est appliquée. Le juge décide d'abord si la question est « nouvelle ou sérieuse » avant de la transmettre au Conseil constitutionnel.\n\nL'**inéligibilité** interdit de se présenter à une élection. C'est le **Conseil constitutionnel** qui publie la liste officielle des candidats à la présidentielle, après vérification des parrainages.",
+      "citations": [],
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Si l'examen du pourvoi de Marine Le Pen se tient le 4 mars 2027, que peut-il se passer ?",
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/si-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-se-tient-le-4-mars-2027-que-peut-il-se-passer-pour-la-candidate-du-rn-a-la-presidentielle_8325306.html",
+          "date": "2026-12-11"
+        },
+        {
+          "nom": "franceinfo (AFP) — Le parquet général préconise de ne pas transmettre les QPC de Marine Le Pen",
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/proces-du-rn-en-cassation-le-parquet-general-preconise-de-ne-pas-transmettre-les-questions-prioritaires-de-constitutionnalite-de-marine-le-pen-au-conseil-constitutionnel_8323371.html",
+          "date": "2026-12-10"
+        }
+      ],
+      "publie_le": "2026-12-11T17:23:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-13-primaire-droite-centre-impasse",
+      "rubrique": "coulisses",
+      "importance": 2,
+      "titre": "Droite et centre : la primaire « moins probable » chaque jour, selon David Lisnard",
+      "chapo": "Le candidat de Nouvelle Énergie juge que la primaire de la droite et du centre s'éloigne et en impute la responsabilité au refus d'Édouard Philippe. Trois des quatre candidats ont en revanche accepté un débat le 12 janvier.",
+      "resume": "Dans un entretien aux journaux du groupe Ebra (dont Le Progrès), publié dimanche 13 décembre, David Lisnard estime que la primaire de la droite et du centre devient « moins probable » à « chaque jour qui passe ». Il dit continuer à proposer une primaire ouverte et attribue l'échec possible au « refus d'Édouard Philippe ».\n\nLe candidat d'Horizons rejette depuis le début le principe d'une primaire, réclamée par Gabriel Attal (Renaissance), Bruno Retailleau (LR) et David Lisnard. Le dîner organisé le 30 novembre au Sénat par Gérard Larcher n'a débouché sur aucun accord. Édouard Philippe, favorable à des débats, propose d'attendre février, mois où « chacun prendra ses responsabilités » ; un porte-parole de Bruno Retailleau a dénoncé sa « logique kamikaze ». Le 3 décembre à Ajaccio, Édouard Philippe avait écarté tout retrait.\n\nÀ la mi-novembre, les équipes d'Attal, Retailleau et Lisnard avaient esquissé une primaire ouverte à deux tours, par vote électronique, en janvier (17 et 24 ou 24 et 31 janvier), sans accord sur la participation éventuelle d'Éric Zemmour. Faute de primaire, 187 parlementaires de la droite et du centre ont appelé les quatre candidats à débattre le **12 janvier** : Philippe, Attal et Retailleau ont accepté ; Lisnard refuse les débats qui ne sont pas suivis d'un vote.",
+      "pour_comprendre": "Une **primaire** est un vote organisé avant la présidentielle pour désigner un candidat unique parmi plusieurs prétendants d'un même camp. Une primaire **ouverte** permet à tout électeur qui le souhaite d'y participer, souvent contre une petite somme et la signature d'une charte. La droite l'avait fait en 2016.\n\nL'enjeu : avec quatre candidats (Philippe, Attal, Retailleau, Lisnard), la droite et le centre risquent de disperser leurs voix et de ne qualifier personne pour le second tour.",
+      "citations": [
+        {
+          "texte": "Je continue de proposer une primaire ouverte",
+          "auteur": "David Lisnard, dans les journaux du groupe Ebra",
+          "source": {
+            "nom": "franceinfo (AFP) — « Chaque jour qui passe » rend la primaire « moins probable », estime Lisnard",
+            "url": "https://franceinfo.fr/elections/chaque-jour-qui-passe-rend-la-primaire-de-la-droite-et-du-centre-moins-probable-estime-david-lisnard_8327472.html",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "texte": "Je considère que la campagne est aujourd'hui pleinement lancée et je vais pleinement la jouer.",
+          "auteur": "Édouard Philippe, à Ajaccio, sur ICI RCFM",
+          "source": {
+            "nom": "franceinfo — Édouard Philippe écarte l'hypothèse d'un retrait",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/edouard-philippe-ecarte-l-hypothese-d-un-retrait-de-la-presidentielle-2027_8313318.html",
+            "date": "2026-12-03"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard",
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo (AFP) — « Chaque jour qui passe » rend la primaire « moins probable », estime Lisnard",
+          "url": "https://franceinfo.fr/elections/chaque-jour-qui-passe-rend-la-primaire-de-la-droite-et-du-centre-moins-probable-estime-david-lisnard_8327472.html",
+          "date": "2026-12-13"
+        },
+        {
+          "nom": "Public Sénat — Primaire de la droite : « les divergences demeurent »",
+          "url": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "Public Sénat — Les équipes d'Attal, Retailleau et Lisnard s'alignent sur un vote en janvier",
+          "url": "https://www.publicsenat.fr/actualites/politique/primaire-les-equipes-dattal-retailleau-et-lisnard-salignent-sur-un-vote-en-janvier-moins-sur-le-cas-deric-zemmour",
+          "date": "2026-11-17"
+        },
+        {
+          "nom": "franceinfo — Édouard Philippe écarte l'hypothèse d'un retrait",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/edouard-philippe-ecarte-l-hypothese-d-un-retrait-de-la-presidentielle-2027_8313318.html",
+          "date": "2026-12-03"
+        }
+      ],
+      "publie_le": "2026-12-13T11:04:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-13-dates-scrutin-consultation-nunez",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Dates de la présidentielle : Laurent Nuñez reçoit les partis mardi",
+      "chapo": "Le ministre de l'Intérieur réunit les formations politiques mardi 15 décembre pour une « nouvelle consultation » sur les dates du scrutin, fixées pour l'instant aux 18 avril et 2 mai 2027.",
+      "resume": "Laurent Nuñez présidera, à la demande du chef de l'État, une réunion avec les partis politiques **mardi 15 décembre en fin d'après-midi** au ministère de l'Intérieur, place Beauvau. Objet : une « nouvelle consultation » sur le calendrier de la présidentielle.\n\nLes dates retenues en juillet placent le **premier tour le 18 avril 2027** et le **second tour le 2 mai**, au lendemain des défilés du 1er mai. Ce choix est critiqué par plusieurs responsables politiques et par des organisations syndicales, qui invoquent un risque de débordements lors des manifestations du 1er mai et une incompatibilité avec la période de réserve électorale, qui commence le vendredi précédant le vote.\n\nLe président du Sénat, Gérard Larcher, et le candidat LR Bruno Retailleau demandent d'avancer le scrutin d'une semaine, aux **11 et 25 avril 2027**. Le gouvernement avait jusqu'ici défendu le calendrier actuel, qui selon lui limite l'effet des vacances scolaires sur la participation.",
+      "pour_comprendre": "Les dates de la présidentielle sont fixées par **décret** du gouvernement, dans une fenêtre prévue par la Constitution avant la fin du mandat du président sortant (Emmanuel Macron ne peut pas se représenter après deux mandats).\n\nLa **réserve électorale** commence la veille du scrutin à zéro heure (donc le vendredi soir à minuit) : plus de propagande, de meetings ni de publication de sondages jusqu'à la fermeture des bureaux de vote.",
+      "citations": [],
+      "candidats": [
+        "bruno-retailleau"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Laurent Nuñez réunira mardi les partis pour une « nouvelle consultation » sur les dates du scrutin",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-2027-laurent-nunez-reunira-mardi-les-partis-politiques-pour-une-nouvelle-consultation-sur-les-dates-du-scrutin_8328072.html",
+          "date": "2026-12-13"
+        }
+      ],
+      "publie_le": "2026-12-13T22:09:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-14-lalanne-meeting-chantilly",
+      "rubrique": "campagne",
+      "importance": 3,
+      "titre": "Le meeting de Francis Lalanne à Chantilly annulé en raison de la venue de Dieudonné",
+      "chapo": "La mairie de Chantilly (Oise) a retiré l'autorisation d'une réunion publique du candidat Francis Lalanne prévue jeudi 17 décembre, après avoir appris la présence annoncée de Dieudonné.",
+      "resume": "Selon 20 Minutes, qui cite Le Parisien, la mairie de Chantilly a publié samedi 12 décembre un communiqué annonçant l'annulation d'une réunion publique de **Francis Lalanne**, candidat déclaré à la présidentielle, prévue jeudi 17 décembre dans une salle municipale. Elle avait d'abord donné son accord.\n\nLa maire, Bénédicte de Cacqueray (divers droite), explique avoir appris par les réseaux sociaux que le polémiste **Dieudonné M'Bala M'Bala** serait présent. Elle y voit « une modification substantielle des conditions dans lesquelles l'autorisation avait été accordée » et cite ses condamnations pour antisémitisme, provocation à la haine raciale et contestation de crimes contre l'humanité. La mairie dit rester attachée à la liberté d'expression, à la liberté de réunion et au pluralisme politique, mais estime que sa venue crée des risques de tensions.\n\nFrancis Lalanne et Dieudonné devront trouver un autre lieu pour le meeting du 17 décembre. Un spectacle de Dieudonné avait déjà été interdit à Chantilly en janvier 2026, rappelle 20 Minutes en citant Le Courrier Picard. Le point de vue de Francis Lalanne n'est pas rapporté dans l'article.",
+      "pour_comprendre": "Francis Lalanne, chanteur, fait partie des candidats déclarés à la présidentielle de 2027. Pour être candidat au scrutin, il devra réunir **500 parrainages** d'élus. Les mairies peuvent refuser ou retirer la mise à disposition d'une salle municipale si les conditions de l'événement changent ; la décision peut être contestée devant le juge administratif.",
+      "citations": [],
+      "candidats": [
+        "francis-lalanne"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Le meeting de Francis Lalanne dans l'Oise annulé à cause de Dieudonné",
+          "url": "https://www.20minutes.fr/politique/4269954-20261214-presidentielle-2027-meeting-francis-lalanne-chantilly-annule-raison-venue-dieudonne",
+          "date": "2026-12-14"
+        }
+      ],
+      "publie_le": "2026-12-14T12:47:36+01:00",
+      "nouveau": true
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-14-g20-miami",
+      "rubrique": "monde",
+      "importance": 1,
+      "titre": "Le G20 s'ouvre à Miami, dans le golf de Donald Trump",
+      "chapo": "Les dirigeants des grandes économies sont réunis lundi et mardi à Doral, en Floride. Vladimir Poutine y participe par vidéo, Volodymyr Zelensky n'est pas invité et l'Afrique du Sud est exclue.",
+      "resume": "Le sommet du **G20** s'est ouvert ce lundi 14 décembre au **Trump National Doral**, le complexe de golf du président américain près de Miami, sous très haute sécurité. Lundi, les dirigeants parlent croissance, compétitivité et **intelligence artificielle** ; mardi, **sécurité énergétique**. Donald Trump reçoit les participants à dîner lundi soir dans sa résidence de Mar-a-Lago, à Palm Beach.\n\nXi Jinping, Lula, Claudia Sheinbaum et Emmanuel Macron sont arrivés dimanche. La Russie est représentée sur place par son ministre des Affaires étrangères **Sergueï Lavrov**, Vladimir Poutine intervenant par visioconférence. Le prince héritier saoudien Mohammed ben Salmane a annulé sa venue. **Volodymyr Zelensky** n'a pas été invité, malgré la demande d'Emmanuel Macron, qui dit avoir appelé Trump avant le sommet pour insister sur le soutien à l'Ukraine. L'**Afrique du Sud**, pourtant membre, a été écartée, tout comme les dirigeants de l'ONU, du FMI et de la Banque mondiale.\n\nLa Maison Blanche ne prévoit pas d'annonce majeure. Le rendez-vous le plus attendu est un **dîner Trump-Xi mardi** : la trêve commerciale entre les deux pays expire en janvier et Pékin reste discret sur sa prolongation. Washington doit aussi signer un accord commercial avec le **Vietnam** et participer à une cérémonie de signature sur un corridor de transit dans le Caucase avec l'Arménie, l'Azerbaïdjan, l'Ouzbékistan et le Kazakhstan. Un responsable américain évoque de « bonnes chances » d'accord commercial avec l'Inde.",
+      "pour_comprendre": "Le **G20** réunit les 19 plus grandes économies du monde, l'Union européenne et l'Union africaine. Né en 1999 après des crises financières, il réunit les chefs d'État depuis la crise de 2008. Ses membres pèsent environ 85 % du PIB mondial et deux tiers de la population. La présidence tourne chaque année : les États-Unis l'ont reprise à l'Afrique du Sud fin 2025 et la passeront au Royaume-Uni pour 2027. Le choix d'un golf appartenant à Trump est critiqué comme un mélange entre fonctions publiques et intérêts privés.",
+      "citations": [
+        {
+          "texte": "J'ai échangé par téléphone avec le président Trump en amont du sommet.",
+          "auteur": "Emmanuel Macron",
+          "source": {
+            "nom": "franceinfo",
+            "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/emmanuel-macron-dit-avoir-insiste-aupres-de-donald-trump-sur-le-soutien-a-l-ukraine-en-amont-du-g20_8328315.html",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "texte": "Le président Poutine travaillera, il participera par Zoom",
+          "auteur": "Donald Trump",
+          "source": {
+            "nom": "France 24",
+            "url": "https://www.france24.com/fr/am%C3%A9riques/20261212-g20-trump-accueille-les-dirigeants-mondiaux-dans-son-golf-%C3%A0-miami-poutine-pr%C3%A9sent-%C3%A0-distance",
+            "date": "2026-12-13"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "etats-unis-trump",
+        "chine-etats-unis-taiwan",
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "France 24 — Le sommet du G20 s'ouvre à Miami sous haute sécurité",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261214-le-sommet-du-g20-s-ouvre-%C3%A0-miami-sous-haute-s%C3%A9curit%C3%A9-la-maison-blanche-temp%C3%A8re-les-attentes",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "Al Jazeera — G20 Miami summit: who's attending, who's not",
+          "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "franceinfo — Macron dit avoir insisté auprès de Trump sur le « soutien » à l'Ukraine",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/emmanuel-macron-dit-avoir-insiste-aupres-de-donald-trump-sur-le-soutien-a-l-ukraine-en-amont-du-g20_8328315.html",
+          "date": "2026-12-14"
+        }
+      ],
+      "publie_le": "2026-12-14T09:35:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-14-iran-koweit",
+      "rubrique": "monde",
+      "importance": 1,
+      "titre": "L'Iran frappe une base au Koweït, Trump n'exclut pas une offensive",
+      "chapo": "Les Gardiens de la révolution iraniens ont visé lundi la base aérienne d'Ali Al Salem, au Koweït. La veille, Donald Trump avait dit que les États-Unis pourraient passer à l'offensive contre l'Iran.",
+      "resume": "Les **Gardiens de la révolution** (CGRI) affirment avoir frappé ce lundi 14 décembre la base aérienne d'**Ali Al Salem**, au Koweït. Ils disent avoir détruit un centre de guidage de drones américains servant, selon eux, la « contrebande de pétrole », en représailles à une tentative de frappe israélo-américaine contre une tour de télécommunications sur l'île iranienne d'Hengam. Aucun bilan humain n'était connu à la mi-journée. Le Koweït dénonce des attaques répétées et criminelles, qui constituent selon lui une escalade dangereuse.\n\nDimanche, **Donald Trump** a dit qu'il mettrait probablement son veto à toute loi de défense limitant les opérations contre l'Iran, ajoutant que les États-Unis pourraient passer à l'offensive pour en finir. Le ministre iranien des Affaires étrangères, **Abbas Araghchi**, se dit ouvert au dialogue, mais affirme que l'Iran ne peut pas être soumis aux sanctions ni au blocus.\n\nDans le **détroit d'Ormuz**, la marine iranienne affirme que trois pétroliers ont pris feu lundi après avoir heurté des mines ; le commandement militaire américain (CENTCOM) avait contesté des affirmations similaires dimanche. En Iran, la pénurie d'énergie s'aggrave : écoles et universités sont fermées dans au moins 16 provinces sur 31 et l'électricité est rationnée.",
+      "pour_comprendre": "Les États-Unis et Israël sont en guerre contre l'Iran depuis le **28 février 2026**. Depuis avril, Washington impose un **blocus des ports iraniens**, et l'Iran bloque de fait le détroit d'Ormuz, passage clé du pétrole mondial. Un accord provisoire signé en juin a expiré en août sans accord final : la situation est décrite comme « ni guerre ni paix ». Le Koweït, voisin de l'Iran, accueille des forces américaines ; la même base avait déjà été touchée en avril.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-iran",
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Why has Iran struck Kuwait's airbase again?",
+          "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "franceinfo — Face aux pénuries d'énergie, l'Iran rationne l'électricité et ferme ses écoles",
+          "url": "https://www.franceinfo.fr/monde/iran/face-aux-penuries-d-energie-l-iran-rationne-l-electricite-et-ferme-temporairement-ses-etablissements-scolaires_8323638.html",
+          "date": "2026-12-10"
+        }
+      ],
+      "publie_le": "2026-12-14T11:38:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-14-ukraine-treves-prisonniers",
+      "rubrique": "monde",
+      "importance": 2,
+      "titre": "Ukraine : 3 404 prisonniers doivent être échangés, deux trêves prévues pour les fêtes",
+      "chapo": "Selon le Kremlin, les prisonniers doivent rentrer chez eux les 15 et 16 décembre. Les trêves de fin d'année annoncées par Donald Trump restent à appliquer, alors que les frappes russes continuent.",
+      "resume": "Après un appel avec Vladimir Poutine le 11 décembre, **Donald Trump** a annoncé deux **trêves des fêtes** en Ukraine : du 31 décembre au 2 janvier, puis du 6 au 8 janvier (Noël orthodoxe). Une pause les 24, 25 et 26 décembre est examinée par les deux parties. Il a aussi annoncé la finalisation d'un **échange de 3 404 prisonniers**, 1 702 de chaque côté, négocié à Abou Dhabi. Selon Iouri Ouchakov, conseiller de Poutine, c'est Moscou qui a proposé ces mesures et les prisonniers doivent rentrer les **15 et 16 décembre**.\n\n**Volodymyr Zelensky** dit soutenir ces trêves après avoir parlé avec Trump. Mais, à la veille du G20, dont il est exclu, il a demandé aux alliés de ne pas oublier qui est l'agresseur et de lui fournir des missiles antibalistiques. Les frappes russes s'intensifient avec le froid : à Zaporijjia, des attaques contre un bus et un taxi collectif le 11 décembre ont fait 27 morts, selon le dernier bilan donné par Zelensky.\n\nSelon l'ONU, les pertes civiles ont augmenté de 76 % en un an (juin-novembre 2026). La France, qui « regrette que la Russie continue pour sa part de se dérober » aux négociations, réunit le 16 décembre à Paris une « coalition antibalistique ».",
+      "pour_comprendre": "La Russie a envahi l'Ukraine le 24 février 2022. Donald Trump tente de négocier la paix, mais les deux camps restent en désaccord sur le territoire : Moscou exige toute la région de Donetsk, Kiev refuse. Les trêves courtes et les échanges de prisonniers sont des gestes limités : lors de précédentes trêves, chaque camp a accusé l'autre de violations.",
+      "citations": [
+        {
+          "texte": "Pour mettre durablement fin à cette guerre, nous ne devons pas oublier qui est véritablement l'agresseur.",
+          "auteur": "Volodymyr Zelensky",
+          "source": {
+            "nom": "franceinfo",
+            "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/avant-le-g20-volodymyr-zelensky-appelle-a-ne-pas-oublier-que-la-russie-est-l-agresseur-en-ukraine_8327706.html",
+            "date": "2026-12-13"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "AP (PBS NewsHour) — Trump says Putin agreed to 2 holiday ceasefires",
+          "url": "https://pbs.org/newshour/world/putin-says-trump-informed-him-of-the-decision-to-free-russian-journalist-arrested-in-the-u-s-earlier-this-month",
+          "date": "2026-12-11"
+        },
+        {
+          "nom": "franceinfo — Avant le G20, Zelensky appelle à « ne pas oublier » que la Russie est l'agresseur",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/avant-le-g20-volodymyr-zelensky-appelle-a-ne-pas-oublier-que-la-russie-est-l-agresseur-en-ukraine_8327706.html",
+          "date": "2026-12-13"
+        },
+        {
+          "nom": "ONU Info — En Ukraine, les pertes civiles au plus haut depuis les premiers mois de l'invasion",
+          "url": "https://news.un.org/fr/story/2026/12/1159987",
+          "date": "2026-12-09"
+        },
+        {
+          "nom": "franceinfo — La France « regrette que la Russie continue de se dérober »",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/prete-a-la-reprise-des-negociations-de-paix-en-ukraine-la-france-regrette-que-la-russie-continue-de-se-derober-selon-emmanuel-macron_8324031.html",
+          "date": "2026-12-10"
+        }
+      ],
+      "publie_le": "2026-12-13T14:42:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-14-israel-enquete-7-octobre",
+      "rubrique": "monde",
+      "importance": 2,
+      "titre": "Israël : le gouvernement Eisenkot lance une commission d'enquête sur le 7-Octobre",
+      "chapo": "Quatre jours après avoir remplacé Benyamin Nétanyahou, Gadi Eisenkot fait approuver une enquête indépendante que son prédécesseur refusait. Son ministre des Affaires étrangères, Yaïr Lapid, change de ton sur les colons mais exclut un État palestinien à court terme.",
+      "resume": "Le gouvernement israélien a approuvé une **commission d'enquête d'État**, indépendante, sur les failles de sécurité qui ont précédé l'attaque du Hamas du 7 octobre 2023. Le Premier ministre **Gadi Eisenkot** en avait informé dimanche le président de la Cour suprême, Yitzhak Amit. Benyamin Nétanyahou refusait une telle commission et lui préférait une enquête menée par le gouvernement. Elle devrait examiner des années de décisions, dont les avertissements que Nétanyahou aurait ignorés et l'entrée de fonds au profit de Gaza. Le Likoud dénonce une commission partiale et politique, dont les conclusions seraient connues d'avance.\n\nDimanche, le nouveau ministre des Affaires étrangères **Yaïr Lapid** a qualifié de « terroristes » les colons qui attaquent des Palestiniens en Cisjordanie et annoncé le retour de la détention administrative contre eux. Il a jugé qu'un **État palestinien** ne verrait pas le jour dans les années à venir, rejeté l'accusation de génocide à Gaza, tout en reconnaissant une tragédie humaine qui ne sert pas la sécurité d'Israël. Il veut renvoyer un ambassadeur en Espagne et rouvrir l'ambassade à Dublin.\n\nÀ Gaza, les frappes israéliennes continuent : au moins 18 Palestiniens ont été tués dans les 48 heures qui ont suivi l'investiture du nouveau gouvernement, selon Al Jazeera.",
+      "pour_comprendre": "Gadi Eisenkot, ancien chef d'état-major de l'armée, a été investi le 10 décembre par la Knesset (58 voix contre 50), après les législatives du 27 octobre. Son gouvernement est minoritaire et rassemble des partis allant de la gauche à la droite nationaliste. Il succède à Benyamin Nétanyahou, au pouvoir de 2009 à 2021 puis de fin 2022 à 2026. À Gaza, un cessez-le-feu est en vigueur depuis octobre 2025, mais Israël contrôle environ 65 % du territoire selon l'ONU.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Israeli cabinet approves state inquiry into October 7 attack failures",
+          "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "Al Jazeera — Israel FM Lapid says violent West Bank settlers are 'terrorists'",
+          "url": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are",
+          "date": "2026-12-13"
+        },
+        {
+          "nom": "Al Jazeera — Eisenkot takes over as strikes hit Gaza's shrinking 'kill zone'",
+          "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill",
+          "date": "2026-12-13"
+        },
+        {
+          "nom": "franceinfo — Comment Gadi Eisenkot a réussi à former un gouvernement",
+          "url": "https://www.franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html",
+          "date": "2026-12-10"
+        }
+      ],
+      "publie_le": "2026-12-14T12:05:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-14-ue-sanctions-iran-cyber",
+      "rubrique": "monde",
+      "importance": 2,
+      "titre": "L'UE sanctionne quatre cibles iraniennes après les cyberattaques contre des réfrigérateurs",
+      "chapo": "L'Union européenne a imposé lundi 14 décembre des sanctions à trois personnes et une entité iraniennes, après une vague de cyberattaques visant des systèmes de réfrigération de la grande distribution, surtout en France.",
+      "resume": "Les sanctions visent l'unité cyber **Shahid Kaveh**, rattachée selon Paris au corps des Gardiens de la révolution, son dirigeant Reza Lashgarian et deux autres hauts responsables, Reza Salarvand et Mahdi Lashgarian. Elles consistent en une interdiction de voyager dans l'UE, un gel des avoirs et une interdiction de toute transaction financière avec les personnes et l'entité visées.\n\nLes attaques ont eu lieu en octobre et ont touché, selon l'AFP, plus de 700 sites de réfrigération en France. Des incidents similaires ont ensuite été signalés début novembre dans au moins onze autres pays européens, dont la Belgique, qui a aussi évoqué une possible implication de l'Iran. Paris a attribué ces attaques à l'Iran très vite ; Téhéran conteste et dénonce des « accusations infondées ».\n\nLe ministre français des Affaires étrangères, Jean-Noël Barrot, s'est félicité de ces sanctions, décidées moins de deux mois après les faits. Il avait présenté en novembre à ses homologues européens les « preuves » rassemblées par la France.",
+      "pour_comprendre": "Les **Gardiens de la révolution** (CGRI) sont l'armée idéologique de la République islamique d'Iran, distincte de l'armée régulière. Les sanctions européennes individuelles (gel d'avoirs, interdiction de visa) sont un outil courant de l'UE ; elles exigent l'unanimité des 27 États membres. Elles s'ajoutent au contexte de la guerre entre les États-Unis, Israël et l'Iran, ouverte le 28 février 2026.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-iran"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (AFP) — L'Union européenne a annoncé imposer des sanctions à l'Iran après des cyberattaques visant des réfrigérateurs en France",
+          "url": "https://www.lefigaro.fr/international/l-union-europeenne-a-annonce-imposer-des-sanctions-a-l-iran-apres-des-cyberattaques-visant-des-refrigerateurs-en-france-20261214",
+          "date": "2026-12-14"
+        }
+      ],
+      "publie_le": "2026-12-14T13:33:11+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-14-royaume-uni-russie-cyberattaque",
+      "rubrique": "monde",
+      "importance": 2,
+      "titre": "Le Royaume-Uni accuse la Russie d'une cyberattaque contre son secteur énergétique",
+      "chapo": "Le Premier ministre britannique Andy Burnham affirme que la Russie est « presque assurément » responsable d'une attaque menée en juin. Moscou rejette des accusations « totalement infondées ».",
+      "resume": "Andy Burnham, Premier ministre travailliste, a attribué lundi 14 décembre l'attaque au **Centre 16**, unité de cyberespionnage du FSB (services de sécurité russes). Il a parlé de « la première attaque sur les infrastructures énergétiques britanniques menée par l'État russe ». Selon un communiqué du gouvernement cité par franceinfo, elle « a eu un impact limité » et n'a à aucun moment menacé l'approvisionnement énergétique ; le gouvernement n'a pas précisé les cibles, la durée ni les sites touchés.\n\nLondres a annoncé des sanctions contre le Centre 16 et promet une « réponse ». Andy Burnham a rapproché cette attaque d'une opération survenue en Pologne en décembre 2025, que le Royaume-Uni et l'UE avaient attribuée au même service en juillet.\n\nLe porte-parole du Kremlin, Dmitri Peskov, rejette ces accusations « totalement infondées » et dit les rejeter catégoriquement. Le Premier ministre britannique s'exprimait en se rendant au sommet du G20 à Miami, où Vladimir Poutine doit intervenir à distance.",
+      "pour_comprendre": "Le FSB est le service de sécurité intérieure russe ; il a aussi des unités de cyberespionnage. Une attribution officielle d'une cyberattaque à un État repose en général sur des éléments que les services ne rendent pas tous publics, d'où le « presque assurément » du vocabulaire britannique, qui indique un haut niveau de confiance sans certitude absolue.",
+      "citations": [
+        {
+          "texte": "L'agression russe ne s'arrête pas aux frontières de l'Ukraine. Cette cyberattaque contre notre secteur énergétique montre jusqu'où le Kremlin est prêt à aller",
+          "auteur": "Andy Burnham, Premier ministre britannique",
+          "source": {
+            "nom": "franceinfo — « Cela montre jusqu'où le Kremlin est prêt à aller » : le Royaume-Uni accuse la Russie d'être responsable d'une cyberattaque ayant visé son secteur énergétique en juin",
+            "url": "https://www.franceinfo.fr/monde/royaume-uni/le-premier-ministre-britannique-andy-burnham-accuse-la-russie-d-etre-responsable-d-une-cyberattaque-ayant-vise-le-secteur-energetique-en-juin_8328357.html",
+            "date": "2026-12-14"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — « Cela montre jusqu'où le Kremlin est prêt à aller » : le Royaume-Uni accuse la Russie d'être responsable d'une cyberattaque ayant visé son secteur énergétique en juin",
+          "url": "https://www.franceinfo.fr/monde/royaume-uni/le-premier-ministre-britannique-andy-burnham-accuse-la-russie-d-etre-responsable-d-une-cyberattaque-ayant-vise-le-secteur-energetique-en-juin_8328357.html",
+          "date": "2026-12-14"
+        }
+      ],
+      "publie_le": "2026-12-14T08:22:26+01:00",
+      "nouveau": true
+    }
+  ]
+}

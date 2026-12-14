@@ -1,0 +1,25 @@
+{
+  "id": "francois-hollande",
+  "nom": "François Hollande",
+  "nom_court": "Hollande",
+  "parti": "Parti socialiste (PS)",
+  "couleur": "#AD1457",
+  "statut": "pressenti",
+  "declare_le": null,
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Fran%C3%A7ois_Hollande_-_Ceremony_of_Honour_for_Jacques_Delors_-_2024.jpg",
+  "parrainages": null,
+  "en_bref": "Ancien président de la République (2012-2017), aujourd'hui député de Corrèze. Il n'a pas déclaré de candidature mais ne l'exclut pas : il juge 2027 « l'élection la plus importante de [sa] vie » et laisse à Raphaël Glucksmann le temps de s'affirmer. Il a repoussé plusieurs fois sa décision, désormais annoncée pour fin janvier ou février 2027. Une tribune d'une trentaine de soutiens l'a appelé à se présenter fin novembre 2026.",
+  "sources": [
+    {
+      "nom": "franceinfo — François Hollande va-t-il être candidat ?",
+      "url": "https://www.franceinfo.fr/elections/francois-hollande-va-t-il-etre-candidat_8307237.html",
+      "date": "2026-11-30"
+    },
+    {
+      "nom": "LCP — Présidentielle 2027 : la liste des candidats déclarés et potentiels",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+      "date": "2026-12-03"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+}

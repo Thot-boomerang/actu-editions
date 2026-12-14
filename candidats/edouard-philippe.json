@@ -1,0 +1,634 @@
+{
+  "id": "edouard-philippe",
+  "nom": "Édouard Philippe",
+  "nom_court": "Philippe",
+  "parti": "Horizons",
+  "couleur": "#008B8B",
+  "statut": "declare",
+  "declare_le": "2024-09-03",
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/%C3%89douard_Philippe_%C3%A0_Ch%C3%A2lons-en-Champagne_en_2023._%28cropped%29.jpg",
+  "parrainages": null,
+  "en_bref": "Maire du Havre, Premier ministre d'Emmanuel Macron de 2017 à 2020 et fondateur du parti Horizons (centre droit), Édouard Philippe est candidat déclaré depuis le 3 septembre 2024. Son programme « Croire en nous », mis en ligne le 30 novembre 2026, propose notamment la retraite à 65 ans avec 45 ans de cotisation, la division par deux de l'immigration légale et aucun nouvel impôt pendant cinq ans. Il refuse une primaire de la droite et du centre, réclamée par Gabriel Attal, Bruno Retailleau et David Lisnard, mais accepte un débat entre les quatre candidats. Distancé par David Lisnard dans plusieurs sondages, il a écarté tout retrait le 3 décembre 2026.",
+  "bio": "Né le 28 novembre 1970 à Rouen, Édouard Philippe est avocat de formation, selon la fiche de l'Assemblée nationale. Haut fonctionnaire, il devient adjoint au maire du Havre en 2001, directeur général de l'UMP en 2002, puis maire du Havre en 2010.\n\nDéputé de la 7e circonscription de Seine-Maritime de mars 2012 à juin 2017, il siège au groupe UMP puis Les Républicains. Emmanuel Macron le nomme Premier ministre en mai 2017 : il le reste jusqu'en juillet 2020, période marquée notamment par la crise du Covid-19.\n\nRéélu maire du Havre en 2020, il fonde Horizons en 2021. Il prend ses distances avec Emmanuel Macron après la dissolution de 2024, puis annonce sa candidature à la présidentielle dans *Le Point* le 3 septembre 2024. Le 1er octobre 2026, il quitte la présidence exécutive d'Horizons pour, selon son équipe, rassembler au-delà de son parti.\n\nEn décembre 2026, il publie le livre *Le Pari de la vérité* (JC Lattès) et dit avoir contracté un prêt personnel de dix millions d'euros pour financer sa campagne, selon franceinfo. Son prochain grand meeting est annoncé le 24 janvier 2027 à Arras.",
+  "parcours": [
+    {
+      "debut": "2010",
+      "fin": "2017",
+      "fonction": "Maire du Havre"
+    },
+    {
+      "debut": "2012-03",
+      "fin": "2017-06",
+      "fonction": "Député de la 7e circonscription de Seine-Maritime (siège en mars 2012 en remplacement d'un député décédé, élu en juin 2012)"
+    },
+    {
+      "debut": "2017-05",
+      "fin": "2020-07",
+      "fonction": "Premier ministre"
+    },
+    {
+      "debut": "2020",
+      "fin": null,
+      "fonction": "Maire du Havre (réélu en 2020)"
+    },
+    {
+      "debut": "2021",
+      "fin": "2026-10-01",
+      "fonction": "Fondateur et président d'Horizons"
+    },
+    {
+      "debut": "2024-09-03",
+      "fin": null,
+      "fonction": "Candidat déclaré à l'élection présidentielle de 2027"
+    }
+  ],
+  "programme": [
+    {
+      "theme": "Économie et pouvoir d'achat",
+      "propositions": [
+        {
+          "titre": "Aucun nouvel impôt pendant cinq ans",
+          "detail": "Pas de nouvel impôt sur le quinquennat, avec un moratoire sur les nouvelles normes et la fin de la surtransposition des règles européennes.",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme, finances publiques",
+            "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+            "date": "2026-11-30"
+          }
+        },
+        {
+          "titre": "50 milliards d'euros d'impôts de production en moins",
+          "detail": "Baisse des impôts de production présentée comme une « politique de l'offre » pour aider les entreprises à investir en France.",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme",
+            "url": "https://www.edouardphilippe.fr/programme",
+            "date": "2026-11-30"
+          }
+        },
+        {
+          "titre": "Allocation familiale de 350 € dès le premier enfant",
+          "detail": "Mesure du volet famille, avec un prêt à taux zéro à chaque naissance.",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme",
+            "url": "https://www.edouardphilippe.fr/programme",
+            "date": "2026-11-30"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Travail et retraites",
+      "propositions": [
+        {
+          "titre": "Départ à 65 ans et 45 ans de cotisation",
+          "detail": "Relèvement progressif « en moins de dix ans », sans hausse de cotisations ni baisse des pensions selon le programme ; maintien des départs anticipés pour carrières longues, handicap, incapacité et invalidité.",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme, retraites",
+            "url": "https://www.edouardphilippe.fr/programme/retraites",
+            "date": "2026-11-30"
+          }
+        },
+        {
+          "titre": "Capitalisation collective pour tous les salariés",
+          "detail": "Une part de capitalisation s'ajouterait à la répartition, et chaque Français recevrait un premier versement de 500 € de l'État sur un plan d'épargne retraite dès son premier emploi.",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme, retraites",
+            "url": "https://www.edouardphilippe.fr/programme/retraites",
+            "date": "2026-11-30"
+          }
+        },
+        {
+          "titre": "Trois jours de carence et chômage limité à 12 mois avant 50 ans",
+          "detail": "Trois jours de carence pour les arrêts maladie dans le privé comme dans le public ; indemnisation du chômage limitée à 12 mois pour les moins de 50 ans.",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme, finances publiques",
+            "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+            "date": "2026-11-30"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Sécurité et justice",
+      "propositions": [
+        {
+          "titre": "État d'urgence contre le narcotrafic",
+          "detail": "Mesure phare du volet sécurité, avec un pouvoir de police renforcé pour les maires.",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme",
+            "url": "https://www.edouardphilippe.fr/programme",
+            "date": "2026-11-30"
+          }
+        },
+        {
+          "titre": "Rétablissement des peines planchers",
+          "detail": "Avec des peines de prison courtes dès la première infraction.",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme",
+            "url": "https://www.edouardphilippe.fr/programme",
+            "date": "2026-11-30"
+          }
+        },
+        {
+          "titre": "30 000 places de prison pour les peines courtes",
+          "detail": "Places dédiées à l'exécution des courtes peines.",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme",
+            "url": "https://www.edouardphilippe.fr/programme",
+            "date": "2026-11-30"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Immigration",
+      "propositions": [
+        {
+          "titre": "Diviser par deux l'immigration légale",
+          "detail": "Objectif de revenir au niveau d'il y a 15 ans, avec des quotas d'immigration de travail.",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme, immigration",
+            "url": "https://www.edouardphilippe.fr/programme/immigration",
+            "date": "2026-11-30"
+          }
+        },
+        {
+          "titre": "Moratoire sur le regroupement familial",
+          "detail": "Suspension pendant toute la durée du quinquennat.",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme, immigration",
+            "url": "https://www.edouardphilippe.fr/programme/immigration",
+            "date": "2026-11-30"
+          }
+        },
+        {
+          "titre": "Dénoncer l'accord franco-algérien de 1968",
+          "detail": "Les ressortissants algériens relèveraient des règles communes ; le programme prévoit aussi des « centres de retour » hors de l'UE dans le cadre du nouveau règlement européen.",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme, immigration",
+            "url": "https://www.edouardphilippe.fr/programme/immigration",
+            "date": "2026-11-30"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Écologie et énergie",
+      "propositions": [
+        {
+          "titre": "Relance du nucléaire",
+          "detail": "Avec une baisse du prix de l'électricité pour les industriels et un soutien au véhicule électrique d'occasion.",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme",
+            "url": "https://www.edouardphilippe.fr/programme",
+            "date": "2026-11-30"
+          }
+        },
+        {
+          "titre": "Grand plan de sécurité climatique",
+          "detail": "Adaptation au changement climatique : climatisation et rénovation des bâtiments publics, stockage et réutilisation de l'eau.",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme",
+            "url": "https://www.edouardphilippe.fr/programme",
+            "date": "2026-11-30"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Santé",
+      "propositions": [
+        {
+          "titre": "Chaque médecin déployé une semaine par an partout en France",
+          "detail": "Mesure contre les déserts médicaux.",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme",
+            "url": "https://www.edouardphilippe.fr/programme",
+            "date": "2026-11-30"
+          }
+        },
+        {
+          "titre": "Nouvelles obligations vaccinales",
+          "detail": "Dont la vaccination contre le HPV, pour éradiquer le cancer du col de l'utérus, dans une politique de prévention pour les femmes et les enfants.",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme",
+            "url": "https://www.edouardphilippe.fr/programme",
+            "date": "2026-11-30"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Éducation",
+      "propositions": [
+        {
+          "titre": "+20 % pour le salaire des professeurs",
+          "detail": "Hausse de rémunération des enseignants.",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme",
+            "url": "https://www.edouardphilippe.fr/programme",
+            "date": "2026-11-30"
+          }
+        },
+        {
+          "titre": "Un statut d'école publique autonome",
+          "detail": "Nouveau statut d'établissement public.",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme",
+            "url": "https://www.edouardphilippe.fr/programme",
+            "date": "2026-11-30"
+          }
+        },
+        {
+          "titre": "Classes de maternelle moins chargées",
+          "detail": "Réduction de la taille des classes en maternelle.",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme",
+            "url": "https://www.edouardphilippe.fr/programme",
+            "date": "2026-11-30"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Institutions et démocratie",
+      "propositions": [
+        {
+          "titre": "Des « votations annuelles »",
+          "detail": "Un article 11 bis de la Constitution, sur le modèle suisse, permettrait aux Français de se prononcer régulièrement sur de grandes orientations dont le Parlement devrait tenir compte.",
+          "source": {
+            "nom": "LCP — Philippe veut des « votations annuelles »",
+            "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les",
+            "date": "2026-12-11"
+          }
+        },
+        {
+          "titre": "Une règle d'or budgétaire adoptée par référendum",
+          "detail": "Inscription dans la Constitution, par référendum en début de quinquennat, d'une trajectoire de rétablissement des comptes ; objectif de déficit sous 2,5 % du PIB, soit près de 150 milliards d'euros d'économies.",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme, finances publiques",
+            "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+            "date": "2026-11-30"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Europe",
+      "propositions": [
+        {
+          "titre": "Un « verrou Schengen » sur les régularisations",
+          "detail": "Aucun État de l'UE ne pourrait régulariser massivement au-delà d'un seuil fixé en commun sans l'accord préalable de ses partenaires.",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme, immigration",
+            "url": "https://www.edouardphilippe.fr/programme/immigration",
+            "date": "2026-11-30"
+          }
+        },
+        {
+          "titre": "Pacte européen de puissance numérique",
+          "detail": "Construire une souveraineté technologique européenne, avec 100 000 ingénieurs formés par an en France.",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme",
+            "url": "https://www.edouardphilippe.fr/programme",
+            "date": "2026-11-30"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "International et défense",
+      "propositions": [
+        {
+          "titre": "Loi de « massification » des armées",
+          "detail": "Passer de 45 000 à 250 000 réservistes, et viser une production de munitions de l'ordre de 700 000 obus par an.",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme, défense",
+            "url": "https://www.edouardphilippe.fr/programme/defense",
+            "date": "2026-11-30"
+          }
+        },
+        {
+          "titre": "Service national obligatoire et universel",
+          "detail": "Pour chaque classe d'âge (environ 600 000 jeunes), avec une option militaire ou plusieurs options civiles ; ce n'est pas un service militaire selon le programme.",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme, défense",
+            "url": "https://www.edouardphilippe.fr/programme/defense",
+            "date": "2026-11-30"
+          }
+        },
+        {
+          "titre": "Soutien à l'Ukraine et adhésion à l'OTAN",
+          "detail": "Soutien financier et opérationnel ; l'Ukraine aurait vocation à rejoindre l'OTAN et à être ancrée à l'UE.",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme, défense",
+            "url": "https://www.edouardphilippe.fr/programme/defense",
+            "date": "2026-11-30"
+          }
+        }
+      ]
+    }
+  ],
+  "votes": [
+    {
+      "date": "2012-10-09",
+      "institution": "AN",
+      "texte": "Ratification du traité sur la stabilité, la coordination et la gouvernance (TSCG)",
+      "vote": "pour",
+      "explication": "Traité européen de discipline budgétaire, ratifié par 477 voix contre 70.",
+      "source": {
+        "nom": "Assemblée nationale — scrutin n° 30 (XIVe législature)",
+        "url": "https://www.assemblee-nationale.fr/dyn/14/scrutins/30",
+        "date": "2012-10-09"
+      }
+    },
+    {
+      "date": "2013-04-23",
+      "institution": "AN",
+      "texte": "Projet de loi ouvrant le mariage aux couples de personnes de même sexe (2e lecture)",
+      "vote": "abstention",
+      "explication": "Texte adopté par 331 voix contre 225, avec 10 abstentions.",
+      "source": {
+        "nom": "Assemblée nationale — scrutin n° 511 (XIVe législature)",
+        "url": "https://www.assemblee-nationale.fr/dyn/14/scrutins/511",
+        "date": "2013-04-23"
+      }
+    },
+    {
+      "date": "2013-06-25",
+      "institution": "AN",
+      "texte": "Projet de loi relatif à la transparence de la vie publique",
+      "vote": "contre",
+      "explication": "Texte créant la Haute Autorité pour la transparence de la vie publique, adopté par 328 voix contre 193.",
+      "source": {
+        "nom": "Assemblée nationale — scrutin n° 536 (XIVe législature)",
+        "url": "https://www.assemblee-nationale.fr/dyn/14/scrutins/536",
+        "date": "2013-06-25"
+      }
+    },
+    {
+      "date": "2013-10-15",
+      "institution": "AN",
+      "texte": "Projet de loi garantissant l'avenir et la justice du système de retraites",
+      "vote": "contre",
+      "explication": "Réforme des retraites du gouvernement Ayrault, adoptée par 270 voix contre 249.",
+      "source": {
+        "nom": "Assemblée nationale — scrutin n° 647 (XIVe législature)",
+        "url": "https://www.assemblee-nationale.fr/dyn/14/scrutins/647",
+        "date": "2013-10-15"
+      }
+    },
+    {
+      "date": "2015-03-17",
+      "institution": "AN",
+      "texte": "Proposition de loi créant de nouveaux droits en faveur des malades et des personnes en fin de vie (1re lecture)",
+      "vote": "pour",
+      "explication": "Texte dit Claeys-Leonetti, adopté par 436 voix contre 34.",
+      "source": {
+        "nom": "Assemblée nationale — scrutin n° 1070 (XIVe législature)",
+        "url": "https://www.assemblee-nationale.fr/dyn/14/scrutins/1070",
+        "date": "2015-03-17"
+      }
+    },
+    {
+      "date": "2015-05-05",
+      "institution": "AN",
+      "texte": "Projet de loi relatif au renseignement (1re lecture)",
+      "vote": "contre",
+      "explication": "Texte encadrant les techniques des services de renseignement, adopté par 438 voix contre 86.",
+      "source": {
+        "nom": "Assemblée nationale — scrutin n° 1109 (XIVe législature)",
+        "url": "https://www.assemblee-nationale.fr/dyn/14/scrutins/1109",
+        "date": "2015-05-05"
+      }
+    },
+    {
+      "date": "2015-11-19",
+      "institution": "AN",
+      "texte": "Projet de loi prorogeant l'état d'urgence (1re lecture)",
+      "vote": "pour",
+      "explication": "Prolongation de l'état d'urgence après les attentats du 13 novembre 2015, adoptée par 551 voix contre 6.",
+      "source": {
+        "nom": "Assemblée nationale — scrutin n° 1191 (XIVe législature)",
+        "url": "https://www.assemblee-nationale.fr/dyn/14/scrutins/1191",
+        "date": "2015-11-19"
+      }
+    },
+    {
+      "date": "2016-02-10",
+      "institution": "AN",
+      "texte": "Projet de loi constitutionnelle de protection de la Nation (1re lecture)",
+      "vote": "contre",
+      "explication": "Révision constitutionnelle sur l'état d'urgence et la déchéance de nationalité, adoptée par 317 voix contre 199.",
+      "source": {
+        "nom": "Assemblée nationale — scrutin n° 1237 (XIVe législature)",
+        "url": "https://www.assemblee-nationale.fr/dyn/14/scrutins/1237",
+        "date": "2016-02-10"
+      }
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Primaire de la droite et du centre",
+      "position": "Opposé à une primaire, il accepte un débat entre les quatre candidats de la droite et du centre et a promis d'être présent à celui proposé pour le 12 janvier 2027 par 187 parlementaires.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — « Débattons, on a du commun », répond Édouard Philippe",
+        "url": "https://www.franceinfo.fr/elections/debattons-on-a-du-commun-repond-edouard-philippe-a-la-proposition-d-un-debat-des-candidats-de-la-droite-et-du-centre_8317164.html",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "sujet": "Emmanuel Macron",
+      "position": "Il juge que le second quinquennat d'Emmanuel Macron « sera le plus raté de la cinquième République ».",
+      "evolution": "Premier ministre d'Emmanuel Macron de 2017 à 2020, il a pris ses distances après la dissolution de 2024 et avait suggéré fin 2025 une démission anticipée du président.",
+      "source": {
+        "nom": "LCP — « Le plus raté de la Ve République »",
+        "url": "https://lcp.fr/actualites/le-plus-rate-de-la-ve-republique-le-jugement-severe-d-edouard-philippe-sur-le-second",
+        "date": "2026-12-03"
+      }
+    },
+    {
+      "sujet": "Rapport à l'extrême droite",
+      "position": "« Ma droite, elle est étanche avec l'extrême droite », a-t-il déclaré le 24 novembre 2026 sur LCI, en reprochant à David Lisnard de ne pas s'être exprimé sur cette « étanchéité ».",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Philippe propose un débat télévisé à David Lisnard",
+        "url": "https://www.franceinfo.fr/elections/edouard-philippe-propose-un-debat-televise-avant-mi-decembre-a-david-lisnard-qu-il-soupconn-de-ne-pas-etre-etanche-avec-l-extreme-droite_8298417.html",
+        "date": "2026-11-24"
+      }
+    },
+    {
+      "sujet": "Rassemblement de la droite et du centre",
+      "position": "Il plaide pour « un nouveau parti » ou « une confédération de partis », avec des candidats uniques par circonscription aux législatives.",
+      "evolution": null,
+      "source": {
+        "nom": "RTL — Philippe quitte la présidence d'Horizons",
+        "url": "https://www.rtl.fr/actu/politique/il-tend-la-main-au-dela-d-horizons-edouard-philippe-quitte-la-presidence-du-parti-et-veut-federer-la-droite-et-le-centre-avant-2027-7900670425",
+        "date": "2026-09-08"
+      }
+    },
+    {
+      "sujet": "Guerre en Ukraine",
+      "position": "Il promet un « soutien inébranlable » à l'Ukraine, qui aurait vocation à rejoindre l'OTAN.",
+      "evolution": null,
+      "source": {
+        "nom": "Avec Édouard 2027 — programme, défense",
+        "url": "https://www.edouardphilippe.fr/programme/defense",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "controverses": [
+    {
+      "titre": "Enquête sur la Cité numérique du Havre : témoin assisté",
+      "resume": "Une ancienne directrice générale adjointe de la communauté urbaine Le Havre Seine Métropole, reconnue lanceuse d'alerte, a dénoncé une convention de 2020 confiant l'animation de la Cité numérique du Havre à l'association LH French Tech, présidée par une adjointe au maire. Le Parquet national financier a ouvert une enquête et mené des perquisitions en avril 2024 ; des juges d'instruction ont été saisis en mai 2026 pour des faits présumés de détournement de fonds publics, favoritisme, prise illégale d'intérêts et concussion. Le 29 octobre 2026, Édouard Philippe a été placé sous le statut de témoin assisté, moins incriminant qu'une mise en examen ; il n'est pas mis en examen et reste présumé innocent. Il conteste les faits ; son avocat, Emmanuel Marsigny, a déclaré que cette décision « confirme qu'il n'y a rien à lui reprocher dans cette affaire ».",
+      "sources": [
+        {
+          "nom": "RTL (AFP) — Philippe placé sous le statut de témoin assisté",
+          "url": "https://www.rtl.fr/actu/justice-faits-divers/edouard-philippe-place-sous-le-statut-de-temoin-assiste-dans-l-enquete-sur-des-soupcons-de-detournement-de-fonds-publics-au-havre-7900690622",
+          "date": "2026-10-29"
+        },
+        {
+          "nom": "BFMTV — Un juge d'instruction va enquêter sur le maire du Havre",
+          "url": "https://www.bfmtv.com/police-justice/edouard-philippe-soupconne-de-detournement-de-fonds-publics-un-juge-d-instruction-va-enqueter-sur-le-maire-du-havre_AD-202605190739.html",
+          "date": "2026-05-19"
+        }
+      ]
+    }
+  ],
+  "soutiens": [
+    {
+      "nom": "Mathieu Lefèvre",
+      "qualite": "Porte-parole du gouvernement par intérim",
+      "date": "2026-12-03",
+      "source": {
+        "nom": "franceinfo — Mathieu Lefèvre défend Édouard Philippe",
+        "url": "https://www.franceinfo.fr/elections/edouard-philippe-est-le-mieux-place-et-a-la-plus-grande-capacite-de-rassemblement-entre-la-droite-et-le-centre-defend-mathieu-lefevre-a-quatre-mois-de-la-presidentielle_8312358.html",
+        "date": "2026-12-03"
+      }
+    },
+    {
+      "nom": "Gérald Darmanin",
+      "qualite": "Ministre, annoncé au comité politique de rassemblement d'Édouard Philippe",
+      "date": "2026-09-08",
+      "source": {
+        "nom": "RTL — Philippe quitte la présidence d'Horizons",
+        "url": "https://www.rtl.fr/actu/politique/il-tend-la-main-au-dela-d-horizons-edouard-philippe-quitte-la-presidence-du-parti-et-veut-federer-la-droite-et-le-centre-avant-2027-7900670425",
+        "date": "2026-09-08"
+      }
+    },
+    {
+      "nom": "Maud Bregeon",
+      "qualite": "Ministre, annoncé au comité politique de rassemblement d'Édouard Philippe",
+      "date": "2026-09-08",
+      "source": {
+        "nom": "RTL — Philippe quitte la présidence d'Horizons",
+        "url": "https://www.rtl.fr/actu/politique/il-tend-la-main-au-dela-d-horizons-edouard-philippe-quitte-la-presidence-du-parti-et-veut-federer-la-droite-et-le-centre-avant-2027-7900670425",
+        "date": "2026-09-08"
+      }
+    },
+    {
+      "nom": "Christophe Béchu",
+      "qualite": "Secrétaire général d'Horizons",
+      "date": "2026-09-08",
+      "source": {
+        "nom": "RTL — Philippe quitte la présidence d'Horizons",
+        "url": "https://www.rtl.fr/actu/politique/il-tend-la-main-au-dela-d-horizons-edouard-philippe-quitte-la-presidence-du-parti-et-veut-federer-la-droite-et-le-centre-avant-2027-7900670425",
+        "date": "2026-09-08"
+      }
+    },
+    {
+      "nom": "Maël de Calan",
+      "qualite": "Porte-parole d'Édouard Philippe",
+      "date": "2026-11-25",
+      "source": {
+        "nom": "franceinfo — Maël de Calan, porte-parole d'Édouard Philippe",
+        "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/il-n-y-aura-qu-un-seul-candidat-de-la-droite-et-du-centre-sur-la-ligne-de-depart-promet-mael-de-calan-le-porte-parole-d-edouard-philippe_8300205.html",
+        "date": "2026-11-25"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Public Sénat — Édouard Philippe candidat à la présidentielle",
+      "url": "https://www.publicsenat.fr/actualites/politique/edouard-philippe-candidat-a-la-presidentielle-ce-que-je-proposerai-sera-massif",
+      "date": "2024-09-04"
+    },
+    {
+      "nom": "France 24 — Gabriel Attal annonce sa candidature",
+      "url": "https://www.france24.com/fr/france/20260522-pr%C3%A9sidentielle-2027-gabriel-attal-annonce-sa-candidature-dans-le-camp-macroniste",
+      "date": "2026-05-22"
+    },
+    {
+      "nom": "Avec Édouard 2027 — biographie",
+      "url": "https://www.edouardphilippe.fr/edouard-philippe",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Assemblée nationale — fiche d'Édouard Philippe",
+      "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA345619",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Assemblée nationale — open data, mandats et fonctions (législature XVII)",
+      "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "RTL — Philippe quitte la présidence d'Horizons",
+      "url": "https://www.rtl.fr/actu/politique/il-tend-la-main-au-dela-d-horizons-edouard-philippe-quitte-la-presidence-du-parti-et-veut-federer-la-droite-et-le-centre-avant-2027-7900670425",
+      "date": "2026-09-08"
+    },
+    {
+      "nom": "franceinfo — Philippe écarte un retrait",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/edouard-philippe-ecarte-l-hypothese-d-un-retrait-de-la-presidentielle-2027_8313318.html",
+      "date": "2026-12-03"
+    },
+    {
+      "nom": "franceinfo — Avec son livre, Philippe veut relancer sa campagne",
+      "url": "https://www.franceinfo.fr/politique/edouard-philippe/avec-son-livre-edouard-philippe-veut-relancer-sa-campagne-et-prone-un-discours-de-verite_8321310.html",
+      "date": "2026-12-09"
+    },
+    {
+      "nom": "franceinfo — Philippe pressé de questions sur le financement de sa campagne",
+      "url": "https://www.franceinfo.fr/replay-radio/le-brief-politique/en-difficulte-dans-les-sondages-edouard-philippe-presse-de-questions-sur-le-financement-de-sa-campagne_8303952.html",
+      "date": "2026-12-12"
+    },
+    {
+      "nom": "LCP — Dîner autour de Gérard Larcher sans accord sur le départage",
+      "url": "https://lcp.fr/actualites/presidentielle-pourquoi-rien-n-a-avance-sur-le-mode-de-selection-d-un-candidat-de-la",
+      "date": "2026-12-01"
+    },
+    {
+      "nom": "franceinfo — Gérard Larcher constate les divergences après le dîner",
+      "url": "https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html",
+      "date": "2026-12-01"
+    },
+    {
+      "nom": "20 Minutes — Direct présidentielle du 13 décembre",
+      "url": "https://www.20minutes.fr/politique/4269651-20261213-direct-presidentielle-2027-melenchon-va-savoir-si-ecologistes-rangent-derriere",
+      "date": "2026-12-13"
+    },
+    {
+      "nom": "Avec Édouard 2027 — programme",
+      "url": "https://www.edouardphilippe.fr/programme",
+      "date": "2026-11-30"
+    },
+    {
+      "nom": "France 24 — En pleine crise politique, Édouard Philippe annonce sa candidature à l'Élysée",
+      "url": "https://www.france24.com/fr/france/20240903-en-pleine-crise-politique-%C3%A9douard-philippe-annonce-sa-candidature-%C3%A0-l-%C3%A9lys%C3%A9e",
+      "date": "2024-09-03"
+    },
+    {
+      "nom": "franceinfo — Présidentielle 2027 : Édouard Philippe se déclare candidat et acte sa rupture avec Emmanuel Macron",
+      "url": "https://www.franceinfo.fr/politique/edouard-philippe/presidentielle-2027-edouard-philippe-se-declare-candidat-et-acte-sa-rupture-avec-emmanuel-macron_6762466.html",
+      "date": "2024-09-03"
+    },
+    {
+      "nom": "franceinfo — Présidentielle 2027 : toujours pas d'accord sur une primaire de la droite et du centre après un dîner au Sénat",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-toujours-pas-d-accord-sur-une-primaire-de-la-droite-et-du-centre-apres-un-diner-au-senat_8308653.html",
+      "date": "2026-11-30"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+}

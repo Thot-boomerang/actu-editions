@@ -1,0 +1,25 @@
+{
+  "id": "francis-lalanne",
+  "nom": "Francis Lalanne",
+  "nom_court": "Lalanne",
+  "parti": "Sans étiquette (« France libre »)",
+  "couleur": "#42298E",
+  "statut": "declare",
+  "declare_le": null,
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Lalanne_2021_%28cropped%29.jpg",
+  "parrainages": null,
+  "en_bref": "Chanteur, il a annoncé sa candidature en août 2026. Il fait campagne avec l'humoriste Dieudonné, plusieurs fois condamné pour provocation à la haine raciale, qu'il voudrait nommer Premier ministre. Plusieurs préfectures ont tenté d'interdire leurs réunions. Il a été condamné le 8 octobre 2026 pour abandon de famille et a fait appel.",
+  "sources": [
+    {
+      "nom": "franceinfo — Le chanteur Francis Lalanne annonce être candidat, premier meeting vendredi à Paris",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-le-chanteur-francis-lalanne-officiellement-candidat-premier-meeting-vendredi-a-paris_8153588.html",
+      "date": "2026-08-19"
+    },
+    {
+      "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+      "date": "2026-12-03"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+}

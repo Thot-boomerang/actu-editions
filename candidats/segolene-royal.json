@@ -1,0 +1,25 @@
+{
+  "id": "segolene-royal",
+  "nom": "Ségolène Royal",
+  "nom_court": "Royal",
+  "parti": "Parti socialiste (PS)",
+  "couleur": "#3A8E29",
+  "statut": "retire",
+  "declare_le": null,
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Royal_Toulouse_2012.JPG",
+  "parrainages": null,
+  "en_bref": "Ancienne ministre et candidate du PS en 2007. Elle avait annoncé en juillet 2026 son intention de concourir, puis a participé à la primaire de la gauche sociale-démocrate, où elle a fini troisième (environ 7,6 %) le 11 octobre 2026.",
+  "sources": [
+    {
+      "nom": "Public Sénat — Primaire de la gauche : Raphaël Glucksmann remporte le scrutin dès le premier tour",
+      "url": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-gauche-raphael-glucksmann-plie-le-match-et-remporte-le-scrutin-des-le-premier-tour-avec-66",
+      "date": "2026-10-11"
+    },
+    {
+      "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+      "date": "2026-12-03"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+}

@@ -1,0 +1,674 @@
+{
+  "id": "gabriel-attal",
+  "nom": "Gabriel Attal",
+  "nom_court": "Attal",
+  "parti": "Renaissance",
+  "couleur": "#B8860B",
+  "statut": "declare",
+  "declare_le": "2026-05-22",
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Gabriel_Attal_2025_%28close_crop%29.jpg",
+  "parrainages": null,
+  "en_bref": "Ancien Premier ministre (janvier-septembre 2024), député des Hauts-de-Seine et chef du parti Renaissance, Gabriel Attal a annoncé sa candidature le 22 mai 2026 à Mur-de-Barrez (Aveyron). Son programme propose notamment de supprimer l'âge légal de départ à la retraite au profit de la durée de cotisation, de supprimer la CSG sur les revenus d'activité et de bâtir des « États-Unis d'Europe ». Il plaide pour une primaire de la droite et du centre, refusée par Édouard Philippe, et s'est donné « jusqu'à Noël » pour trouver un mode de départage ; à défaut, il proposera en janvier une réunion des candidats qui rejettent le RN et LFI. Il a reconnu le 19 novembre 2026 ne pas avoir, « à ce stade », convaincu les Français.",
+  "bio": "Né le 16 mars 1989 à Clamart (Hauts-de-Seine), Gabriel Attal entre en 2012 au cabinet de la ministre de la Santé pendant ses études de droit et de sciences politiques. Il est élu conseiller municipal de Vanves en 2014, puis réélu en 2020 et en 2026.\n\nMembre d'En Marche dès la campagne de 2017, il est élu député de la 10e circonscription des Hauts-de-Seine en juin 2017. Il entre au gouvernement en octobre 2018 comme secrétaire d'État chargé de la Jeunesse, devient porte-parole du gouvernement en juillet 2020, ministre délégué chargé des Comptes publics en mai 2022, puis ministre de l'Éducation nationale en juillet 2023.\n\nNommé Premier ministre en janvier 2024, il quitte Matignon en septembre 2024, après la dissolution de l'Assemblée qu'il présente comme le moment de sa « rupture politique » avec Emmanuel Macron. Réélu député en 2024, il préside depuis le groupe Ensemble pour la République à l'Assemblée et dirige le parti Renaissance comme secrétaire général.\n\nCandidat depuis le 22 mai 2026, il a présenté 74 engagements dans un livret de 70 pages. En décembre 2026, deux députés de son groupe, Guillaume Kasbarian et Nicolas Metzdorf, ont annoncé soutenir David Lisnard.",
+  "parcours": [
+    {
+      "debut": "2014",
+      "fin": null,
+      "fonction": "Conseiller municipal de Vanves (réélu en 2020 et 2026)"
+    },
+    {
+      "debut": "2017-06",
+      "fin": "2018-11",
+      "fonction": "Député de la 10e circonscription des Hauts-de-Seine"
+    },
+    {
+      "debut": "2018-10",
+      "fin": "2020-07",
+      "fonction": "Secrétaire d'État chargé de la Jeunesse"
+    },
+    {
+      "debut": "2020-07",
+      "fin": "2022-05",
+      "fonction": "Secrétaire d'État, porte-parole du gouvernement"
+    },
+    {
+      "debut": "2022-05",
+      "fin": "2023-07",
+      "fonction": "Ministre délégué chargé des Comptes publics"
+    },
+    {
+      "debut": "2023-07",
+      "fin": "2024-01",
+      "fonction": "Ministre de l'Éducation nationale et de la Jeunesse"
+    },
+    {
+      "debut": "2024-01",
+      "fin": "2024-09",
+      "fonction": "Premier ministre"
+    },
+    {
+      "debut": "2024-07",
+      "fin": null,
+      "fonction": "Député de la 10e circonscription des Hauts-de-Seine, président du groupe Ensemble pour la République"
+    },
+    {
+      "debut": "2024-12",
+      "fin": null,
+      "fonction": "Secrétaire général de Renaissance"
+    },
+    {
+      "debut": "2026-05-22",
+      "fin": null,
+      "fonction": "Candidat déclaré à l'élection présidentielle de 2027"
+    }
+  ],
+  "programme": [
+    {
+      "theme": "Économie et pouvoir d'achat",
+      "propositions": [
+        {
+          "titre": "Le « droit au brut »",
+          "detail": "Suppression de la CSG sur les revenus d'activité, pour « jusqu'à 270 € nets de plus par mois » selon le programme.",
+          "source": {
+            "nom": "Attal président — programme, travail",
+            "url": "https://attalpresident.fr/programme/thematiques/travail",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "titre": "Déficit sous 3 % avant 2032, zéro déficit en 2037",
+          "detail": "Avec « aucune hausse d'impôts pendant 5 ans » et 100 000 postes en moins dans l'État et les collectivités.",
+          "source": {
+            "nom": "Attal président — programme, finances publiques",
+            "url": "https://attalpresident.fr/programme/thematiques/finances-publiques",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "titre": "1 000 € versés par l'État à chaque nouveau-né",
+          "detail": "Mesure du volet économie, aux côtés d'une « loi de paix fiscale et normative sur 5 ans ».",
+          "source": {
+            "nom": "Attal président — programme, économie",
+            "url": "https://attalpresident.fr/programme/thematiques/economie",
+            "date": "2026-12-12"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Travail et retraites",
+      "propositions": [
+        {
+          "titre": "Supprimer l'âge légal de départ à la retraite",
+          "detail": "Seule la durée de cotisation compterait, dans un système universel aux mêmes règles pour tous, avec une part de capitalisation et un pilotage confié aux partenaires sociaux.",
+          "source": {
+            "nom": "Attal président — programme, travail",
+            "url": "https://attalpresident.fr/programme/thematiques/travail",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "titre": "Supprimer le plafond légal d'heures supplémentaires",
+          "detail": "Mesure du volet travail.",
+          "source": {
+            "nom": "Attal président — programme, travail",
+            "url": "https://attalpresident.fr/programme/thematiques/travail",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "titre": "Réformer l'assurance chômage",
+          "detail": "Objectif de cinq milliards d'euros d'économies.",
+          "source": {
+            "nom": "Attal président — programme, finances publiques",
+            "url": "https://attalpresident.fr/programme/thematiques/finances-publiques",
+            "date": "2026-12-12"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Sécurité et justice",
+      "propositions": [
+        {
+          "titre": "Une police municipale armée dans chaque ville de plus de 10 000 habitants",
+          "detail": "Avec 47 000 réservistes sur la voie publique.",
+          "source": {
+            "nom": "Attal président — programme, sécurité",
+            "url": "https://attalpresident.fr/programme/thematiques/securite-et-ordre-public",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "titre": "Recruter 3 000 magistrats et greffiers",
+          "detail": "Pour raccourcir les délais de jugement.",
+          "source": {
+            "nom": "Attal président — programme, justice",
+            "url": "https://attalpresident.fr/programme/thematiques/justice",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "titre": "Comparution immédiate pour les mineurs",
+          "detail": "Mesure du volet justice.",
+          "source": {
+            "nom": "Attal président — programme, justice",
+            "url": "https://attalpresident.fr/programme/thematiques/justice",
+            "date": "2026-12-12"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Immigration",
+      "propositions": [
+        {
+          "titre": "Des quotas migratoires votés par le Parlement",
+          "detail": "Révisés tous les deux ans, par métier, zone géographique et nationalité.",
+          "source": {
+            "nom": "Attal président — programme, immigration",
+            "url": "https://attalpresident.fr/programme/thematiques/immigration",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "titre": "Un système d'immigration à points",
+          "detail": "Pour organiser une immigration choisie.",
+          "source": {
+            "nom": "Attal président — programme, immigration",
+            "url": "https://attalpresident.fr/programme/thematiques/immigration",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "titre": "3 000 places de rétention en plus d'ici 2030",
+          "detail": "Construction par une loi d'urgence, présentée comme une opération d'intérêt national.",
+          "source": {
+            "nom": "Attal président — programme, immigration",
+            "url": "https://attalpresident.fr/programme/thematiques/immigration",
+            "date": "2026-12-12"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Écologie et énergie",
+      "propositions": [
+        {
+          "titre": "Réduire de moitié les émissions de gaz à effet de serre en dix ans",
+          "detail": "Avec un plan Eau « sans impôts nouveaux ».",
+          "source": {
+            "nom": "Attal président — programme, écologie",
+            "url": "https://attalpresident.fr/programme/thematiques/ecologie",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "titre": "Stabilité des prix de l'électricité sur cinq ans",
+          "detail": "Garantie de stabilité des prix.",
+          "source": {
+            "nom": "Attal président — programme, énergie",
+            "url": "https://attalpresident.fr/programme/thematiques/energie",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "titre": "Une voiture électrique française à 10 000 euros",
+          "detail": "Mesure du volet énergie.",
+          "source": {
+            "nom": "Attal président — programme, énergie",
+            "url": "https://attalpresident.fr/programme/thematiques/energie",
+            "date": "2026-12-12"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Santé",
+      "propositions": [
+        {
+          "titre": "Une réponse médicale en 48 heures pour chaque Français",
+          "detail": "Mesure d'accès aux soins.",
+          "source": {
+            "nom": "Attal président — programme, santé",
+            "url": "https://attalpresident.fr/programme/thematiques/sante",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "titre": "Diagnostiquer l'endométriose en un an au lieu de sept",
+          "detail": "Mesure du volet santé.",
+          "source": {
+            "nom": "Attal président — programme, santé",
+            "url": "https://attalpresident.fr/programme/thematiques/sante",
+            "date": "2026-12-12"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Éducation",
+      "propositions": [
+        {
+          "titre": "Moins de vingt élèves par classe en primaire d'ici cinq ans",
+          "detail": "Avec un objectif de 100 % de remplacement des professeurs absents.",
+          "source": {
+            "nom": "Attal président — programme, éducation",
+            "url": "https://attalpresident.fr/programme/thematiques/education",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "titre": "200 à 500 € nets de plus par mois pour les enseignants",
+          "detail": "Hausse de rémunération des professeurs.",
+          "source": {
+            "nom": "Attal président — programme, éducation",
+            "url": "https://attalpresident.fr/programme/thematiques/education",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "titre": "Rétablir le redoublement et un certificat d'études en fin de CM2",
+          "detail": "Mesures du volet éducation.",
+          "source": {
+            "nom": "Attal président — programme, éducation",
+            "url": "https://attalpresident.fr/programme/thematiques/education",
+            "date": "2026-12-12"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Institutions et démocratie",
+      "propositions": [
+        {
+          "titre": "Une journée référendaire par an",
+          "detail": "Les Français trancheraient chaque année de grandes orientations ; la réforme institutionnelle serait soumise à référendum.",
+          "source": {
+            "nom": "Attal président — programme, démocratie",
+            "url": "https://attalpresident.fr/programme/thematiques/democratie",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "titre": "350 députés et 200 sénateurs",
+          "detail": "Réduction du nombre de parlementaires.",
+          "source": {
+            "nom": "Attal président — programme, démocratie",
+            "url": "https://attalpresident.fr/programme/thematiques/democratie",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "titre": "Faire du maire « l'élu le plus puissant de France »",
+          "detail": "Pouvoirs renforcés pour les maires et suppression d'un échelon territorial.",
+          "source": {
+            "nom": "Attal président — programme, démocratie",
+            "url": "https://attalpresident.fr/programme/thematiques/democratie",
+            "date": "2026-12-12"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Europe",
+      "propositions": [
+        {
+          "titre": "Bâtir les « États-Unis d'Europe »",
+          "detail": "Intégration économique renforcée autour d'un noyau de huit à dix pays volontaires, selon ses propos sur France 2.",
+          "source": {
+            "nom": "franceinfo — Ce qu'il faut retenir de Gabriel Attal dans « L'Heure de vérité »",
+            "url": "https://www.franceinfo.fr/politique/gabriel-attal/primaire-racisme-referendums-ia-ce-qu-il-faut-retenir-de-l-interview-de-gabriel-attal-dans-l-emission-l-heure-de-verite-sur-france-2_8290544.html",
+            "date": "2026-11-19"
+          }
+        },
+        {
+          "titre": "Préparer le retour du Royaume-Uni dans l'Union européenne",
+          "detail": "Mesure du volet politique étrangère.",
+          "source": {
+            "nom": "Attal président — programme, politique étrangère",
+            "url": "https://attalpresident.fr/programme/thematiques/politique-etrangere",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "titre": "Refuser le traité Mercosur",
+          "detail": "Avec des clauses miroirs dans tous les accords commerciaux et une taxation des produits chinois vendus à perte.",
+          "source": {
+            "nom": "Attal président — programme, politique étrangère",
+            "url": "https://attalpresident.fr/programme/thematiques/politique-etrangere",
+            "date": "2026-12-12"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "International et défense",
+      "propositions": [
+        {
+          "titre": "Effort de défense à 3 % du PIB en 2032, puis 3,5 % en 2035",
+          "detail": "Avec un Livre blanc de la défense publié dès 2027.",
+          "source": {
+            "nom": "Attal président — programme, défense",
+            "url": "https://attalpresident.fr/programme/thematiques/defense",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "titre": "Mobiliser les avoirs russes gelés pour l'Ukraine",
+          "detail": "Pour « faire payer la guerre à la Russie ».",
+          "source": {
+            "nom": "Attal président — programme, politique étrangère",
+            "url": "https://attalpresident.fr/programme/thematiques/politique-etrangere",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "titre": "Étendre le parapluie nucléaire français à l'Europe",
+          "detail": "Avec un bouclier européen contre les missiles et les drones.",
+          "source": {
+            "nom": "Attal président — programme, politique étrangère",
+            "url": "https://attalpresident.fr/programme/thematiques/politique-etrangere",
+            "date": "2026-12-12"
+          }
+        }
+      ]
+    }
+  ],
+  "votes": [
+    {
+      "date": "2025-03-12",
+      "institution": "AN",
+      "texte": "Proposition de résolution européenne appelant au renforcement du soutien à l'Ukraine",
+      "vote": "pour",
+      "explication": "Résolution adoptée par 288 voix contre 54, avec 132 abstentions.",
+      "source": {
+        "nom": "Assemblée nationale — scrutin n° 988 (XVIIe législature)",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/988",
+        "date": "2025-03-12"
+      }
+    },
+    {
+      "date": "2025-05-13",
+      "institution": "AN",
+      "texte": "Proposition de loi visant à renforcer l'autorité de la justice à l'égard des mineurs délinquants et de leurs parents (texte de la CMP)",
+      "vote": "pour",
+      "explication": "Texte porté par le groupe qu'il préside, adopté par 341 voix contre 187.",
+      "source": {
+        "nom": "Assemblée nationale — scrutin n° 1624 (XVIIe législature)",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1624",
+        "date": "2025-05-13"
+      }
+    },
+    {
+      "date": "2025-05-27",
+      "institution": "AN",
+      "texte": "Proposition de loi relative au droit à l'aide à mourir (1re lecture)",
+      "vote": "pour",
+      "explication": "Création d'une aide à mourir encadrée, adoptée par 305 voix contre 199.",
+      "source": {
+        "nom": "Assemblée nationale — scrutin n° 2107 (XVIIe législature)",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2107",
+        "date": "2025-05-27"
+      }
+    },
+    {
+      "date": "2025-10-31",
+      "institution": "AN",
+      "texte": "Amendement instaurant la « taxe Zucman » (projet de loi de finances pour 2026)",
+      "vote": "contre",
+      "explication": "Impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros, rejeté par 228 voix contre 172.",
+      "source": {
+        "nom": "Datan — vote n° 3300 (XVIIe législature)",
+        "url": "https://datan.fr/votes/legislature-17/vote_3300",
+        "date": "2025-10-31"
+      }
+    },
+    {
+      "date": "2025-11-12",
+      "institution": "AN",
+      "texte": "Article 45 bis du PLFSS pour 2026 : suspension de la réforme des retraites",
+      "vote": "abstention",
+      "explication": "Suspension de la réforme de 2023 jusqu'au 1er janvier 2028, adoptée par 255 voix contre 146.",
+      "source": {
+        "nom": "Datan — vote n° 3684 (XVIIe législature)",
+        "url": "https://datan.fr/votes/legislature-17/vote_3684",
+        "date": "2025-11-12"
+      }
+    },
+    {
+      "date": "2025-12-16",
+      "institution": "AN",
+      "texte": "Projet de loi de financement de la sécurité sociale pour 2026 (lecture définitive)",
+      "vote": "pour",
+      "explication": "Budget de la Sécurité sociale adopté par 247 voix contre 232.",
+      "source": {
+        "nom": "Assemblée nationale — scrutin n° 4758 (XVIIe législature)",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4758",
+        "date": "2025-12-16"
+      }
+    },
+    {
+      "date": "2026-05-19",
+      "institution": "AN",
+      "texte": "Projet de loi actualisant la programmation militaire 2024-2030 (1re lecture)",
+      "vote": "pour",
+      "explication": "Actualisation de la loi de programmation militaire, adoptée par 440 voix contre 122.",
+      "source": {
+        "nom": "Assemblée nationale — scrutin n° 6736 (XVIIe législature)",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/6736",
+        "date": "2026-05-19"
+      }
+    },
+    {
+      "date": "2026-07-21",
+      "institution": "AN",
+      "texte": "Proposition de loi visant à protéger les mineurs des risques liés aux réseaux sociaux (texte de la CMP)",
+      "vote": "pour",
+      "explication": "Texte adopté par 279 voix contre 81 ; son programme propose d'interdire les réseaux sociaux aux moins de quinze ans.",
+      "source": {
+        "nom": "Assemblée nationale — scrutin n° 8431 (XVIIe législature)",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8431",
+        "date": "2026-07-21"
+      }
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Primaire de la droite et du centre",
+      "position": "Favorable à une primaire pour désigner un candidat unique, il dit qu'il retirerait sa candidature si David Lisnard était désigné ; il s'est donné « jusqu'à Noël » pour trouver un mode de départage et proposera sinon une réunion en janvier aux candidats qui ne veulent « ni du RN, ni de LFI ».",
+      "evolution": null,
+      "source": {
+        "nom": "LCP — « Jusqu'à Noël pour décider » : Attal et la primaire",
+        "url": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "sujet": "Alliances",
+      "position": "Il juge impossible de gagner et de gouverner sans « une coalition beaucoup plus large », « des sociaux-démocrates jusqu'à la droite républicaine », mais ne se voit pas s'allier avec Raphaël Glucksmann.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Attal plaide pour une coalition « beaucoup plus large »",
+        "url": "https://www.franceinfo.fr/elections/il-est-impossible-de-gagner-la-presidentielle-si-on-ne-cherche-pas-a-construire-une-coalition-beaucoup-plus-large-assure-gabriel-attal_8321307.html",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "sujet": "Emmanuel Macron",
+      "position": "Il le qualifie de « grand président au moment des crises » mais parle d'une « rupture politique » au moment de la dissolution, qu'il juge avoir jeté le pays dans l'instabilité.",
+      "evolution": "Issu du premier cercle d'Emmanuel Macron, il s'en est éloigné après la dissolution de juin 2024.",
+      "source": {
+        "nom": "franceinfo — Ce qu'il faut retenir de Gabriel Attal dans « L'Heure de vérité »",
+        "url": "https://www.franceinfo.fr/politique/gabriel-attal/primaire-racisme-referendums-ia-ce-qu-il-faut-retenir-de-l-interview-de-gabriel-attal-dans-l-emission-l-heure-de-verite-sur-france-2_8290544.html",
+        "date": "2026-11-19"
+      }
+    },
+    {
+      "sujet": "Centres de retour pour migrants",
+      "position": "Il s'oppose aux « hubs » de retour hors de l'UE soutenus par Édouard Philippe et Bruno Retailleau : « ce sont des camps », coûteux et source de dépendance selon lui.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Ce qu'il faut retenir de Gabriel Attal dans « L'Heure de vérité »",
+        "url": "https://www.franceinfo.fr/politique/gabriel-attal/primaire-racisme-referendums-ia-ce-qu-il-faut-retenir-de-l-interview-de-gabriel-attal-dans-l-emission-l-heure-de-verite-sur-france-2_8290544.html",
+        "date": "2026-11-19"
+      }
+    },
+    {
+      "sujet": "Laïcité et voile",
+      "position": "« La laïcité est avant tout une liberté de culte » : il ne met pas en cause le choix individuel de porter le voile, mais juge contraire à la République la pression de groupes ou d'associations.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Ce qu'il faut retenir de Gabriel Attal dans « L'Heure de vérité »",
+        "url": "https://www.franceinfo.fr/politique/gabriel-attal/primaire-racisme-referendums-ia-ce-qu-il-faut-retenir-de-l-interview-de-gabriel-attal-dans-l-emission-l-heure-de-verite-sur-france-2_8290544.html",
+        "date": "2026-11-19"
+      }
+    },
+    {
+      "sujet": "Retraites",
+      "position": "Il propose de supprimer l'âge légal au profit de la seule durée de cotisation, dans un système universel.",
+      "evolution": "Ministre délégué aux Comptes publics lors de l'adoption de la réforme de 2023 (âge porté à 64 ans), il s'est abstenu le 12 novembre 2025 sur la suspension de cette réforme.",
+      "source": {
+        "nom": "franceinfo — Ce qu'il faut retenir de Gabriel Attal dans « L'Heure de vérité »",
+        "url": "https://www.franceinfo.fr/politique/gabriel-attal/primaire-racisme-referendums-ia-ce-qu-il-faut-retenir-de-l-interview-de-gabriel-attal-dans-l-emission-l-heure-de-verite-sur-france-2_8290544.html",
+        "date": "2026-11-19"
+      }
+    }
+  ],
+  "controverses": [],
+  "soutiens": [
+    {
+      "nom": "Franck Riester",
+      "qualite": "Co-directeur de campagne",
+      "date": "2026-12-11",
+      "source": {
+        "nom": "Attal président — l'équipe de campagne",
+        "url": "https://attalpresident.fr/mon-equipe",
+        "date": "2026-12-11"
+      }
+    },
+    {
+      "nom": "Agnès Pannier-Runacher",
+      "qualite": "Co-responsable du programme",
+      "date": "2026-12-11",
+      "source": {
+        "nom": "Attal président — l'équipe de campagne",
+        "url": "https://attalpresident.fr/mon-equipe",
+        "date": "2026-12-11"
+      }
+    },
+    {
+      "nom": "Prisca Thevenot",
+      "qualite": "Directrice de la mobilisation et des territoires de la campagne",
+      "date": "2026-12-11",
+      "source": {
+        "nom": "Attal président — l'équipe de campagne",
+        "url": "https://attalpresident.fr/mon-equipe",
+        "date": "2026-12-11"
+      }
+    },
+    {
+      "nom": "Thomas Cazenave",
+      "qualite": "Président du comité des maires de la campagne",
+      "date": "2026-12-11",
+      "source": {
+        "nom": "Attal président — l'équipe de campagne",
+        "url": "https://attalpresident.fr/mon-equipe",
+        "date": "2026-12-11"
+      }
+    },
+    {
+      "nom": "Julien Cornillet",
+      "qualite": "Maire de Montélimar (divers droite), porte-parole de Gabriel Attal",
+      "date": "2026-11-25",
+      "source": {
+        "nom": "franceinfo — Duel Maël de Calan / Julien Cornillet",
+        "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/il-n-y-aura-qu-un-seul-candidat-de-la-droite-et-du-centre-sur-la-ligne-de-depart-promet-mael-de-calan-le-porte-parole-d-edouard-philippe_8300205.html",
+        "date": "2026-11-25"
+      }
+    },
+    {
+      "nom": "Jad Zahab",
+      "qualite": "Secrétaire national de Renaissance, porte-parole de Gabriel Attal",
+      "date": "2026-12-01",
+      "source": {
+        "nom": "franceinfo — Jad Zahab, porte-parole de Gabriel Attal",
+        "url": "https://www.franceinfo.fr/politique/ceux-qui-refusent-la-primaire-de-la-droite-et-du-centre-sont-irresponsables-estime-jad-zahad-le-porte-parole-de-gabriel-attal_8310090.html",
+        "date": "2026-12-01"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "nom": "France 24 — Gabriel Attal annonce sa candidature",
+      "url": "https://www.france24.com/fr/france/20260522-pr%C3%A9sidentielle-2027-gabriel-attal-annonce-sa-candidature-dans-le-camp-macroniste",
+      "date": "2026-05-22"
+    },
+    {
+      "nom": "Attal président — biographie",
+      "url": "https://attalpresident.fr/gabriel-attal",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Assemblée nationale — fiche de Gabriel Attal",
+      "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA722190",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Assemblée nationale — open data, mandats et fonctions (législature XVII)",
+      "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "LCP — « Jusqu'à Noël pour décider » : Attal et la primaire",
+      "url": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne",
+      "date": "2026-12-02"
+    },
+    {
+      "nom": "LCP — Dîner autour de Gérard Larcher sans accord sur le départage",
+      "url": "https://lcp.fr/actualites/presidentielle-pourquoi-rien-n-a-avance-sur-le-mode-de-selection-d-un-candidat-de-la",
+      "date": "2026-12-01"
+    },
+    {
+      "nom": "franceinfo — Gérard Larcher constate les divergences après le dîner",
+      "url": "https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html",
+      "date": "2026-12-01"
+    },
+    {
+      "nom": "franceinfo — Ce qu'il faut retenir de Gabriel Attal dans « L'Heure de vérité »",
+      "url": "https://www.franceinfo.fr/politique/gabriel-attal/primaire-racisme-referendums-ia-ce-qu-il-faut-retenir-de-l-interview-de-gabriel-attal-dans-l-emission-l-heure-de-verite-sur-france-2_8290544.html",
+      "date": "2026-11-19"
+    },
+    {
+      "nom": "franceinfo — Deux députés macronistes soutiennent David Lisnard",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-deux-deputes-macronistes-annoncent-soutenir-david-lisnard-plutot-que-gabriel-attal-le-president-de-leur-groupe_8316876.html",
+      "date": "2026-12-06"
+    },
+    {
+      "nom": "franceinfo — Attal plaide pour une coalition « beaucoup plus large »",
+      "url": "https://www.franceinfo.fr/elections/il-est-impossible-de-gagner-la-presidentielle-si-on-ne-cherche-pas-a-construire-une-coalition-beaucoup-plus-large-assure-gabriel-attal_8321307.html",
+      "date": "2026-12-09"
+    },
+    {
+      "nom": "franceinfo — Attal propose des débats d'ici Noël",
+      "url": "https://www.franceinfo.fr/elections/edouard-philippe-propose-un-debat-televise-avant-mi-decembre-a-david-lisnard-qu-il-soupconn-de-ne-pas-etre-etanche-avec-l-extreme-droite_8298417.html",
+      "date": "2026-11-24"
+    },
+    {
+      "nom": "Attal président — programme",
+      "url": "https://attalpresident.fr/programme",
+      "date": "2026-12-12"
+    },
+    {
+      "nom": "franceinfo — Gabriel Attal se déclare candidat à l'élection présidentielle de 2027",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/j-aime-passionnement-la-france-et-j-aime-profondement-les-francais-gabriel-attal-se-declare-candidat-a-l-election-presidentielle-de-2027_8020769.html",
+      "date": "2026-05-22"
+    },
+    {
+      "nom": "LCP — Gabriel Attal veut une « grande primaire des démocrates »",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-gabriel-attal-veut-une-grande-primaire-des-democrates-pour-eviter-un",
+      "date": "2026-10-28"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "olivier-faure",
+  "nom": "Olivier Faure",
+  "nom_court": "Faure",
+  "parti": "Parti socialiste (PS)",
+  "couleur": "#35298E",
+  "statut": "retire",
+  "declare_le": null,
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/OF_MATIGNON_-_MAXIME_CLAM_%28cropped%29.png",
+  "parrainages": null,
+  "en_bref": "Premier secrétaire du Parti socialiste. Candidat à la primaire de la gauche sociale-démocrate, il a été largement battu dès le premier tour le 11 octobre 2026 (environ 14,5 %) par Raphaël Glucksmann, qu'il soutient désormais.",
+  "sources": [
+    {
+      "nom": "Public Sénat — Primaire de la gauche : Raphaël Glucksmann remporte le scrutin dès le premier tour",
+      "url": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-gauche-raphael-glucksmann-plie-le-match-et-remporte-le-scrutin-des-le-premier-tour-avec-66",
+      "date": "2026-10-11"
+    },
+    {
+      "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+      "date": "2026-12-03"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+}

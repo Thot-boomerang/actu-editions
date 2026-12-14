@@ -1,0 +1,20 @@
+{
+  "id": "augustin-billetdoux",
+  "nom": "Augustin Billetdoux",
+  "nom_court": "Billetdoux",
+  "parti": "Sans étiquette",
+  "couleur": "#4F8E29",
+  "statut": "declare",
+  "declare_le": null,
+  "photo_url": null,
+  "parrainages": null,
+  "en_bref": "Romancier, il s'est déclaré en septembre 2025 dans une vidéo publiée sur les réseaux sociaux.",
+  "sources": [
+    {
+      "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+      "date": "2026-12-03"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+}

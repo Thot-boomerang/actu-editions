@@ -1,0 +1,191 @@
+{
+  "id": "etats-unis-trump",
+  "titre": "Les États-Unis de Trump et le monde",
+  "region": "Amériques",
+  "type": "theme",
+  "chaud": true,
+  "en_bref": "- Revenu au pouvoir le **20 janvier 2025**, **Donald Trump** mène une politique étrangère de rapports de force : droits de douane, pression militaire, diplomatie directe avec les dirigeants.\n- Les États-Unis sont en **guerre contre l'Iran** depuis février 2026 et médiateurs entre la Russie et l'Ukraine.\n- Les alliés européens sont souvent tenus à l'écart des grandes négociations.\n- Aux élections de mi-mandat du **3 novembre 2026**, les **démocrates** ont gagné les deux chambres du Congrès, qu'ils contrôleront début 2027.\n- Les **14 et 15 décembre 2026**, Trump accueille le **G20** dans son golf de Doral, près de Miami, sans l'Afrique du Sud ni Zelensky.",
+  "contexte": "**« L'Amérique d'abord ».** Depuis son retour à la Maison Blanche en janvier 2025, Donald Trump applique une politique étrangère centrée sur les intérêts américains immédiats. Il utilise les **droits de douane** comme arme diplomatique, y compris contre ses alliés : l'Union européenne a accepté à l'été 2025 un accord commercial fixant à 15 % la plupart des droits sur ses exportations. Il privilégie les tête-à-tête avec les dirigeants, de Vladimir Poutine à Xi Jinping, et se méfie des organisations internationales.\n\n**L'usage de la force.** En juin 2025, les États-Unis ont bombardé des sites nucléaires iraniens. Le 3 janvier 2026, une opération militaire à Caracas a capturé le président vénézuélien Nicolás Maduro. Le 28 février 2026, Washington et Israël ont déclenché une guerre contre l'Iran, suivie d'un blocus des ports iraniens qui dure toujours. Cuba est désormais sous forte pression.\n\n**Le médiateur.** Trump a obtenu un cessez-le-feu à Gaza en octobre 2025 et cherche un accord entre la Russie et l'Ukraine. Il a rencontré Poutine en Alaska en août 2025 puis à Shenzhen en novembre 2026, et a annoncé le 11 décembre 2026 des trêves de fin d'année. Les Européens, principaux soutiens de Kiev, craignent qu'un accord se fasse sans eux et dénoncent un rapprochement avec Moscou ; le Canada cherche à réduire sa dépendance envers son voisin.\n\n**Un président affaibli à l'intérieur.** Les élections de mi-mandat du 3 novembre 2026 ont été une lourde défaite pour le Parti républicain : les démocrates prendront le contrôle de la Chambre des représentants et du Sénat début janvier 2027. Mi-décembre, le Congrès a adopté une prolongation du budget fédéral jusqu'au 19 mars, évitant une paralysie de l'État (« shutdown ») ; Trump avait menacé, en cas d'échec, de retirer des milliers de soldats d'Europe et de suspendre l'aide à l'Ukraine. Les démocrates veulent aussi limiter la guerre en Iran, et Trump promet son veto.\n\n**Le G20 de Miami.** Les États-Unis président le G20 en 2026. Le sommet se tient les 14 et 15 décembre dans le complexe de golf de Trump à Doral. L'Afrique du Sud, pourtant membre, a été exclue ; les dirigeants de l'ONU, du FMI et de la Banque mondiale ne sont pas invités ; Poutine participe par vidéo et Zelensky n'est pas convié. Au programme : croissance, intelligence artificielle et sécurité énergétique. La Maison Blanche ne prévoit pas d'annonce majeure ; un dîner Trump-Xi est attendu mardi.",
+  "acteurs": [
+    {
+      "nom": "Donald Trump",
+      "role": "Président des États-Unis (2017-2021, puis depuis 2025)",
+      "position": "Défend « l'Amérique d'abord » : droits de douane, pression militaire, négociations directes avec Moscou et Pékin."
+    },
+    {
+      "nom": "JD Vance",
+      "role": "Vice-président",
+      "position": "Porte une ligne nationaliste et critique de l'Europe et de la mondialisation."
+    },
+    {
+      "nom": "Marco Rubio",
+      "role": "Secrétaire d'État",
+      "position": "Mène la diplomatie américaine ; en première ligne sur l'Iran, Cuba et l'Ukraine."
+    },
+    {
+      "nom": "Congrès démocrate",
+      "role": "Majoritaire dans les deux chambres à partir de janvier 2027",
+      "position": "Veut encadrer la guerre contre l'Iran et peser sur le budget et l'aide à l'Ukraine."
+    },
+    {
+      "nom": "Union européenne",
+      "role": "Allié et partenaire commercial",
+      "position": "Cherche à préserver le lien transatlantique tout en défendant l'Ukraine et ses intérêts commerciaux."
+    },
+    {
+      "nom": "Emmanuel Macron",
+      "role": "Président de la France",
+      "position": "A demandé à Trump d'inviter Zelensky au G20 ; insiste sur le soutien à l'Ukraine et la régulation de l'IA."
+    },
+    {
+      "nom": "Xi Jinping",
+      "role": "Président de la Chine",
+      "position": "Principal rival stratégique ; une trêve commerciale avec Washington expire le 10 janvier 2027."
+    }
+  ],
+  "chronologie": [
+    {
+      "date": "2025-01-20",
+      "evenement": "Donald Trump entame son second mandat."
+    },
+    {
+      "date": "2025-04-02",
+      "evenement": "Trump annonce des droits de douane sur les importations du monde entier."
+    },
+    {
+      "date": "2025-07",
+      "evenement": "Accord commercial entre les États-Unis et l'Union européenne : 15 % de droits de douane sur la plupart des produits européens."
+    },
+    {
+      "date": "2025-08-15",
+      "evenement": "Sommet Trump-Poutine en Alaska."
+    },
+    {
+      "date": "2025-10-10",
+      "evenement": "Cessez-le-feu à Gaza négocié par Washington."
+    },
+    {
+      "date": "2026-01-03",
+      "evenement": "Opération militaire américaine à Caracas : Nicolás Maduro est capturé."
+    },
+    {
+      "date": "2026-02-28",
+      "evenement": "Les États-Unis et Israël lancent la guerre contre l'Iran."
+    },
+    {
+      "date": "2026-04-13",
+      "evenement": "Début du blocus américain des ports iraniens."
+    },
+    {
+      "date": "2026-11-03",
+      "evenement": "Élections de mi-mandat : les démocrates gagnent la Chambre et le Sénat."
+    },
+    {
+      "date": "2026-11-19",
+      "evenement": "Trump rencontre Poutine et Xi Jinping à Shenzhen, en marge de l'APEC."
+    },
+    {
+      "date": "2026-12",
+      "evenement": "Le Congrès adopte une prolongation du budget jusqu'au 19 mars et évite un « shutdown »."
+    },
+    {
+      "date": "2026-12-14",
+      "evenement": "Ouverture du G20 à Doral (Floride), sans l'Afrique du Sud ni Zelensky."
+    }
+  ],
+  "enjeux": [
+    {
+      "titre": "L'avenir de l'alliance transatlantique",
+      "texte": "Menaces de retrait de troupes, droits de douane, dialogue direct avec Moscou : les Européens doutent de la fiabilité américaine et parlent d'autonomie stratégique."
+    },
+    {
+      "titre": "Les guerres en cours",
+      "texte": "Iran, Ukraine, Gaza : les décisions de Washington pèsent sur toutes les grandes crises. Trump évoque une offensive pour en finir avec l'Iran."
+    },
+    {
+      "titre": "Le commerce mondial",
+      "texte": "Les droits de douane américains et la trêve avec la Chine, qui expire le 10 janvier 2027, conditionnent la croissance mondiale."
+    },
+    {
+      "titre": "Les contre-pouvoirs",
+      "texte": "Avec un Congrès démocrate en 2027, Trump devra composer sur le budget, la guerre en Iran et l'aide à l'Ukraine."
+    },
+    {
+      "titre": "Le multilatéralisme",
+      "texte": "Exclusion de l'Afrique du Sud du G20, absence de l'ONU et du FMI à Miami : Washington remet en cause les règles des grandes enceintes internationales."
+    }
+  ],
+  "carte": {
+    "centre": [
+      38.0,
+      -40.0
+    ],
+    "zoom": 3,
+    "points": [
+      {
+        "nom": "Washington",
+        "lat": 38.9,
+        "lon": -77.04,
+        "note": "Maison Blanche et Congrès."
+      },
+      {
+        "nom": "Doral (Miami)",
+        "lat": 25.81,
+        "lon": -80.34,
+        "note": "Golf de Trump, lieu du G20 les 14 et 15 décembre 2026."
+      },
+      {
+        "nom": "Mar-a-Lago (Palm Beach)",
+        "lat": 26.68,
+        "lon": -80.04,
+        "note": "Résidence de Trump, où il reçoit les dirigeants du G20 à dîner."
+      },
+      {
+        "nom": "Bruxelles",
+        "lat": 50.85,
+        "lon": 4.35,
+        "note": "Siège de l'Union européenne et de l'OTAN."
+      },
+      {
+        "nom": "Pékin",
+        "lat": 39.9,
+        "lon": 116.4,
+        "note": "Capitale de la Chine, principal rival des États-Unis."
+      },
+      {
+        "nom": "Moscou",
+        "lat": 55.76,
+        "lon": 37.62,
+        "note": "Capitale de la Russie ; Trump dialogue directement avec Poutine."
+      }
+    ]
+  },
+  "pour_aller_plus_loin": [
+    {
+      "nom": "France 24 — Le sommet du G20 s'ouvre à Miami sous haute sécurité",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261214-le-sommet-du-g20-s-ouvre-%C3%A0-miami-sous-haute-s%C3%A9curit%C3%A9-la-maison-blanche-temp%C3%A8re-les-attentes",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Al Jazeera — G20 Miami summit: who's attending, who's not and what's on the agenda",
+      "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "France 24 — G20 : Trump accueille les dirigeants mondiaux dans son golf à Miami",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261212-g20-trump-accueille-les-dirigeants-mondiaux-dans-son-golf-%C3%A0-miami-poutine-pr%C3%A9sent-%C3%A0-distance",
+      "date": "2026-12-13"
+    },
+    {
+      "nom": "France 24 — Le Congrès américain adopte un budget et évite un « shutdown » avant Noël",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261210-le-congr%C3%A8s-am%C3%A9ricain-adopte-un-budget-et-%C3%A9vite-un-shutdown-avant-no%C3%ABl",
+      "date": "2026-12-10"
+    },
+    {
+      "nom": "France 24 — Le Canada face à Donald Trump : Ottawa cherche à prendre le large",
+      "url": "https://www.france24.com/fr/%C3%A9missions/aux-avant-postes/20261124-le-canada-face-%C3%A0-donald-trump-ottawa-cherche-%C3%A0-prendre-le-large",
+      "date": "2026-11-24"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:00:00+01:00"
+}

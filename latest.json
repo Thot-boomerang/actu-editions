@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "genere_le": "2026-12-14T14:10:08+01:00",
+  "derniere_edition": {
+    "id": "2026-12-14-1700",
+    "chemin": "editions/2026-12-14/1700.json",
+    "creneau": "1700",
+    "publie_le": "2026-12-14T14:10:08+01:00"
+  },
+  "editions_recentes": [
+    {
+      "id": "2026-12-14-1700",
+      "chemin": "editions/2026-12-14/1700.json",
+      "creneau": "1700",
+      "publie_le": "2026-12-14T14:10:08+01:00"
+    },
+    {
+      "id": "2026-12-14-1230",
+      "chemin": "editions/2026-12-14/1230.json",
+      "creneau": "1230",
+      "publie_le": "2026-12-14T13:13:10+01:00"
+    }
+  ],
+  "versions": {
+    "sondages": "2026-12-14T13:13:30+01:00",
+    "candidats": "2026-12-14T13:13:30+01:00",
+    "dossiers": "2026-12-14T13:13:30+01:00"
+  }
+}

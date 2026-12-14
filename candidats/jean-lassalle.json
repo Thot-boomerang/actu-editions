@@ -1,0 +1,25 @@
+{
+  "id": "jean-lassalle",
+  "nom": "Jean Lassalle",
+  "nom_court": "Lassalle",
+  "parti": "Résistons",
+  "couleur": "#8E2929",
+  "statut": "declare",
+  "declare_le": null,
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Jean_Lassalle.jpg",
+  "parrainages": null,
+  "en_bref": "Ancien député des Pyrénées-Atlantiques (2002-2022) et ancien maire de Lourdios-Ichère, candidat en 2017 (1,21 %) et 2022 (3,13 %). Il veut se présenter de nouveau sous la bannière de son mouvement Résistons, avec le référendum d'initiative citoyenne et la défense de la ruralité. Il fait dépendre sa candidature du financement (cagnotte lancée en juillet 2026) et des 500 parrainages.",
+  "sources": [
+    {
+      "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+      "date": "2026-12-03"
+    },
+    {
+      "nom": "LCP — Présidentielle 2027 : la liste des candidats déclarés et potentiels",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+      "date": "2026-12-03"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+}

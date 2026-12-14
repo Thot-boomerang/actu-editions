@@ -1,0 +1,20 @@
+{
+  "id": "serge-tinland",
+  "nom": "Serge Tinland",
+  "nom_court": "Tinland",
+  "parti": "Sans étiquette",
+  "couleur": "#57298E",
+  "statut": "declare",
+  "declare_le": null,
+  "photo_url": null,
+  "parrainages": null,
+  "en_bref": "Ancien cadre de l'aéronautique, sans parti, il porte un projet présidentiel depuis 2020.",
+  "sources": [
+    {
+      "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+      "date": "2026-12-03"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+}

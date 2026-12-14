@@ -1,0 +1,20 @@
+{
+  "id": "benoit-mathieu",
+  "nom": "Benoît Mathieu",
+  "nom_court": "Mathieu",
+  "parti": "Sans étiquette",
+  "couleur": "#79298E",
+  "statut": "declare",
+  "declare_le": null,
+  "photo_url": null,
+  "parrainages": null,
+  "en_bref": "Ingénieur, sans parti, il parcourt la France à vélo depuis mars 2026 pour recueillir les 500 parrainages.",
+  "sources": [
+    {
+      "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+      "date": "2026-12-03"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+}

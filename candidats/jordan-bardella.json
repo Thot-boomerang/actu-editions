@@ -1,0 +1,381 @@
+{
+  "id": "jordan-bardella",
+  "nom": "Jordan Bardella",
+  "nom_court": "Bardella",
+  "parti": "Rassemblement national",
+  "couleur": "#5A6BD0",
+  "statut": "pressenti",
+  "declare_le": null,
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/MEP_Jordan_Bardella.jpg",
+  "parrainages": null,
+  "en_bref": "Président du Rassemblement national (RN, extrême droite) depuis novembre 2022 et député européen depuis 2019, Jordan Bardella n'est pas candidat à la présidentielle de 2027 : Marine Le Pen est la candidate du RN. Elle annonce qu'elle le nommerait Premier ministre si elle était élue. En avril 2025, il avait déclaré qu'il serait le candidat du RN si Marine Le Pen était empêchée ; la Cour de cassation doit encore statuer sur le pourvoi de celle-ci. Réélu à la tête du RN le 24 octobre 2026, il copréside le groupe Patriotes pour l'Europe au Parlement européen.",
+  "bio": "Jordan Bardella est né le 13 septembre 1995 à Drancy (Seine-Saint-Denis). Il a grandi dans une cité HLM de la périphérie parisienne.\n\nTête de liste du Rassemblement national aux élections européennes de 2019, où le RN arrive en tête, il est élu député européen et siège dans le groupe Identité et démocratie. Président par intérim du RN pendant un an, il est élu président du parti le 5 novembre 2022, à 27 ans, avec environ 85 % des voix des adhérents face à Louis Aliot ; il succède à Marine Le Pen.\n\nRéélu au Parlement européen en 2024, il préside à partir du 16 juillet 2024 le groupe Patriotes pour l'Europe, qu'il copréside depuis le 20 octobre 2026. Le 24 octobre 2026, seul candidat, il est reconduit à la présidence du RN avec 98,98 % des voix lors du congrès d'Orléans.\n\nMarine Le Pen, candidate du RN pour 2027, a confirmé qu'elle le nommerait à Matignon en cas de victoire. Depuis fin septembre 2026, il conteste être l'auteur d'écrits antisémites que lui attribuent Mediapart et Le Monde.",
+  "parcours": [
+    {
+      "debut": "2019",
+      "fin": "2019",
+      "fonction": "Tête de liste du Rassemblement national aux élections européennes"
+    },
+    {
+      "debut": "2019-07-02",
+      "fin": "2024-07-15",
+      "fonction": "Député européen (9e législature), groupe Identité et démocratie"
+    },
+    {
+      "debut": "2021",
+      "fin": "2022-11-05",
+      "fonction": "Président par intérim du Rassemblement national"
+    },
+    {
+      "debut": "2022-11-05",
+      "fin": null,
+      "fonction": "Président du Rassemblement national (réélu le 24 octobre 2026)"
+    },
+    {
+      "debut": "2024-07-16",
+      "fin": null,
+      "fonction": "Député européen (10e législature), membre de la commission des affaires étrangères"
+    },
+    {
+      "debut": "2024-07-16",
+      "fin": "2026-10-19",
+      "fonction": "Président du groupe Patriotes pour l'Europe au Parlement européen"
+    },
+    {
+      "debut": "2026-10-20",
+      "fin": null,
+      "fonction": "Coprésident du groupe Patriotes pour l'Europe au Parlement européen"
+    }
+  ],
+  "programme": [
+    {
+      "theme": "Économie et pouvoir d'achat",
+      "propositions": [
+        {
+          "titre": "TVA à 5,5 % sur l'énergie",
+          "detail": "Dans son discours d'Orléans du 25 octobre 2026, il reprend la proposition du RN de ramener la TVA de 20 % à 5,5 % sur les carburants, le gaz, l'électricité et le fioul.",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
+            "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
+            "date": "2026-10-25"
+          }
+        },
+        {
+          "titre": "TVA supprimée sur cent produits de première nécessité",
+          "detail": "Suppression de la TVA sur cent produits de première nécessité et des impôts de production, annoncée dans le même discours.",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
+            "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
+            "date": "2026-10-25"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Travail et retraites",
+      "propositions": [
+        {
+          "titre": "Pilier de retraite par capitalisation",
+          "detail": "Lors de la présentation de la réforme des retraites de Marine Le Pen le 17 novembre 2026, il a détaillé le pilier de capitalisation obligatoire : selon le RN, un complément d'environ 340 euros par mois pour une carrière complète au Smic.",
+          "source": {
+            "nom": "France 24 — Réforme des retraites de Marine Le Pen : départ à 60 ou 62 ans, capitalisation",
+            "url": "https://www.france24.com/fr/france/20261117-france-presidentielle-2027-reforme-des-retraites-marine-le-pen-depart-a-60-ou-62-ans-capitalisation-conditions-durcies",
+            "date": "2026-11-17"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Sécurité et justice",
+      "propositions": [
+        {
+          "titre": "Présomption de légitime défense pour les forces de l'ordre",
+          "detail": "Présomption de légitime défense pour les policiers et gendarmes, principe du « casseur-payeur ».",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
+            "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
+            "date": "2026-10-25"
+          }
+        },
+        {
+          "titre": "Majorité pénale à 16 ans et peines minimales",
+          "detail": "Abaisser la majorité pénale à 16 ans, instaurer des peines minimales et suspendre les allocations familiales des familles de mineurs récidivistes.",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
+            "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
+            "date": "2026-10-25"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Immigration",
+      "propositions": [
+        {
+          "titre": "Réduire l'immigration légale",
+          "detail": "Il affirme que « La France ne peut plus accueillir 500 000 immigrés légaux par an » et défend l'expulsion systématique des délinquants et criminels étrangers.",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
+            "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
+            "date": "2026-10-25"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Écologie et énergie",
+      "propositions": [
+        {
+          "titre": "Prix national de l'électricité",
+          "detail": "Revenir à un prix national de l'électricité « conforme au prix de production », hors des règles européennes de tarification.",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
+            "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
+            "date": "2026-10-25"
+          }
+        }
+      ]
+    }
+  ],
+  "votes": [
+    {
+      "date": "2024-04-10",
+      "institution": "PE",
+      "texte": "Règlement relatif à la gestion de l'asile et de la migration (pacte européen sur la migration et l'asile)",
+      "vote": "contre",
+      "explication": "Texte adopté par 322 voix contre 266 ; il fonde la gestion de l'asile sur un principe de solidarité entre États membres.",
+      "source": {
+        "nom": "HowTheyVote.eu — Vote n° 167531",
+        "url": "https://howtheyvote.eu/votes/167531",
+        "date": "2024-04-10"
+      }
+    },
+    {
+      "date": "2024-11-27",
+      "institution": "PE",
+      "texte": "Élection de la Commission von der Leyen II",
+      "vote": "contre",
+      "explication": "Commission approuvée par 370 voix contre 282.",
+      "source": {
+        "nom": "HowTheyVote.eu — Vote n° 170611",
+        "url": "https://howtheyvote.eu/votes/170611",
+        "date": "2024-11-27"
+      }
+    },
+    {
+      "date": "2025-05-08",
+      "institution": "PE",
+      "texte": "Assouplissement des normes d'émissions de CO2 des voitures neuves pour 2025-2027",
+      "vote": "pour",
+      "explication": "Texte adopté par 458 voix contre 101.",
+      "source": {
+        "nom": "HowTheyVote.eu — Vote n° 176302",
+        "url": "https://howtheyvote.eu/votes/176302",
+        "date": "2025-05-08"
+      }
+    },
+    {
+      "date": "2025-07-10",
+      "institution": "PE",
+      "texte": "Motion de censure contre la Commission européenne",
+      "vote": "pour",
+      "explication": "Motion rejetée par 360 voix contre 175.",
+      "source": {
+        "nom": "HowTheyVote.eu — Vote n° 178149",
+        "url": "https://howtheyvote.eu/votes/178149",
+        "date": "2025-07-10"
+      }
+    },
+    {
+      "date": "2026-01-21",
+      "institution": "PE",
+      "texte": "Saisine de la Cour de justice de l'UE sur l'accord UE-Mercosur",
+      "vote": "pour",
+      "explication": "Résolution adoptée par 334 voix contre 324 ; elle demande un avis sur la compatibilité de l'accord avec les traités.",
+      "source": {
+        "nom": "HowTheyVote.eu — Vote n° 183884",
+        "url": "https://howtheyvote.eu/votes/183884",
+        "date": "2026-01-21"
+      }
+    },
+    {
+      "date": "2026-02-11",
+      "institution": "PE",
+      "texte": "Prêt de soutien à l'Ukraine pour 2026 et 2027",
+      "vote": "contre",
+      "explication": "Texte adopté par 458 voix contre 140 ; il prévoit 60 milliards d'euros pour la défense ukrainienne et 30 milliards d'aide budgétaire, financés par un emprunt commun.",
+      "source": {
+        "nom": "HowTheyVote.eu — Vote n° 184699",
+        "url": "https://howtheyvote.eu/votes/184699",
+        "date": "2026-02-11"
+      }
+    },
+    {
+      "date": "2026-06-17",
+      "institution": "PE",
+      "texte": "Règlement sur le retour des ressortissants de pays tiers en situation irrégulière (accord provisoire)",
+      "vote": "pour",
+      "explication": "Accord adopté par 418 voix contre 218 ; il permet notamment des retours vers des « plateformes de retour » hors de l'UE.",
+      "source": {
+        "nom": "HowTheyVote.eu — Vote n° 194134",
+        "url": "https://howtheyvote.eu/votes/194134",
+        "date": "2026-06-17"
+      }
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Candidature à la présidentielle",
+      "position": "Il soutient la candidature de Marine Le Pen et avait déclaré en avril 2025 : « si elle devait être empêchée demain, je pense pouvoir dire que je serai son candidat. »",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Jordan Bardella se positionne comme plan B si Marine Le Pen ne peut pas se présenter",
+        "url": "https://www.franceinfo.fr/politique/jordan-bardella/presidentielle-2027-jordan-bardella-se-positionne-comme-plan-b-si-marine-le-pen-ne-peut-pas-se-presenter_7215402.html",
+        "date": "2025-04-28"
+      }
+    },
+    {
+      "sujet": "Son rôle en cas de victoire",
+      "position": "Il se présente comme le futur chef du gouvernement et dit vouloir « accompagner » Marine Le Pen « dans la plus grande bataille de sa vie ».",
+      "evolution": null,
+      "source": {
+        "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
+        "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
+        "date": "2026-10-25"
+      }
+    },
+    {
+      "sujet": "Conseil constitutionnel et référendum",
+      "position": "Après l'opposition de Richard Ferrand à une révision de la Constitution par l'article 11, il lui demande de « respecter son devoir de réserve ».",
+      "evolution": null,
+      "source": {
+        "nom": "France 24 (AFP) — Référendum : le président du Conseil constitutionnel s'oppose aux projets de Le Pen",
+        "url": "https://www.france24.com/fr/info-en-continu/20261013-r%C3%A9f%C3%A9rendum-le-pr%C3%A9sident-du-conseil-constitutionnel-s-oppose-aux-projets-de-le-pen-col%C3%A8re-au-rn",
+        "date": "2026-10-13"
+      }
+    },
+    {
+      "sujet": "Prix des carburants",
+      "position": "Au nom de Marine Le Pen, il juge inefficace « la technique du chèque » du gouvernement et défend une baisse de la fiscalité.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Face à la nouvelle flambée des carburants, que proposent les candidats ?",
+        "url": "https://www.franceinfo.fr/economie/automobile/essence/baisse-des-taxes-blocage-des-prix-hausse-des-aides-ciblees-face-a-la-nouvelle-flambee-des-carburants-que-proposent-les-candidats-a-la-presidentielle_8198603.html",
+        "date": "2026-09-18"
+      }
+    }
+  ],
+  "controverses": [
+    {
+      "titre": "Écrits antisémites attribués à Jordan Bardella",
+      "resume": "Fin septembre 2026, Mediapart publie une enquête attribuant à Jordan Bardella des messages antisémites échangés dans des conversations privées sur Facebook entre 2013 et 2015. Le site affirme les avoir authentifiés par une extraction fournie par Meta et certifiée par un huissier. Le Monde publie ensuite de nouveaux messages issus des mêmes conversations.\n\nJordan Bardella conteste en être l'auteur, dénonce des « faux grossiers » et une « barbouzerie ». Il a porté plainte en diffamation contre Mediapart fin septembre, puis, le 10 novembre, pour faux et usage de faux. Le parquet de Paris a ouvert le 2 décembre 2026 une enquête pour faux et usage de faux. Aucune poursuite ne vise Jordan Bardella dans ce dossier.",
+      "sources": [
+        {
+          "nom": "franceinfo (AFP) — Écrits antisémites attribués à Jordan Bardella : le parquet de Paris ouvre une enquête pour faux et usage de faux",
+          "url": "https://www.franceinfo.fr/politique/jordan-bardella/ecrits-antisemites-attribues-a-jordan-bardella-le-parquet-de-paris-ouvre-une-enquete-pour-faux-et-usage-de-faux-apres-une-plainte-du-president-du-rn_8310981.html",
+          "date": "2026-12-02"
+        },
+        {
+          "nom": "Le Club des juristes — Écrits antisémites : ouverture d'une enquête après la plainte de Jordan Bardella",
+          "url": "https://www.leclubdesjuristes.com/en-bref/ecrits-antisemites-ouverture-dune-enquete-suite-la-plainte-pour-faux-et-usage-de-faux-contre-mediapart-par-jordan-bardella-18800/",
+          "date": "2026-12-02"
+        }
+      ]
+    }
+  ],
+  "soutiens": [
+    {
+      "nom": "Marine Le Pen",
+      "qualite": "Candidate du RN à la présidentielle, annonce qu'elle le nommerait Premier ministre",
+      "date": "2026-07-07",
+      "source": {
+        "nom": "RTS (agences) — Marine Le Pen sera candidate à la présidentielle de 2027",
+        "url": "https://www.rts.ch/info/monde/2026/article/marine-le-pen-sera-candidate-a-la-presidentielle-de-2027-29297057.html",
+        "date": "2026-07-07"
+      }
+    },
+    {
+      "nom": "Adhérents du Rassemblement national",
+      "qualite": "L'ont réélu président du parti avec 98,98 % des voix",
+      "date": "2026-10-24",
+      "source": {
+        "nom": "franceinfo — Congrès du RN à Orléans : Marine Le Pen lance sa campagne présidentielle",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/direct-congres-du-rn-a-orleans-marine-le-pen-lance-sa-campagne-presidentielle-avec-un-premier-meeting-son-discours-prevu-a-15h30_8252842.html",
+        "date": "2026-10-25"
+      }
+    },
+    {
+      "nom": "Groupe Patriotes pour l'Europe",
+      "qualite": "Groupe du Parlement européen qui l'a choisi pour président puis coprésident",
+      "date": "2024-07-16",
+      "source": {
+        "nom": "Parlement européen — Jordan Bardella, historique 10e législature",
+        "url": "https://www.europarl.europa.eu/meps/fr/131580/JORDAN_BARDELLA/history/10",
+        "date": "2026-12-14"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Parlement européen — Jordan Bardella, fiche du député",
+      "url": "https://www.europarl.europa.eu/meps/fr/131580/JORDAN_BARDELLA/home",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Parlement européen — Jordan Bardella, historique 9e législature",
+      "url": "https://www.europarl.europa.eu/meps/fr/131580/JORDAN_BARDELLA/history/9",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Parlement européen — Jordan Bardella, historique 10e législature",
+      "url": "https://www.europarl.europa.eu/meps/fr/131580/JORDAN_BARDELLA/history/10",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Al Jazeera — French far-right RN picks Jordan Bardella as Le Pen successor",
+      "url": "https://www.aljazeera.com/news/2022/11/5/french-far-right-picks-jordan-bardella-as-le-pen-successor",
+      "date": "2022-11-05"
+    },
+    {
+      "nom": "franceinfo — Congrès du RN à Orléans : Marine Le Pen lance sa campagne présidentielle",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/direct-congres-du-rn-a-orleans-marine-le-pen-lance-sa-campagne-presidentielle-avec-un-premier-meeting-son-discours-prevu-a-15h30_8252842.html",
+      "date": "2026-10-25"
+    },
+    {
+      "nom": "franceinfo — Jordan Bardella se positionne comme plan B si Marine Le Pen ne peut pas se présenter",
+      "url": "https://www.franceinfo.fr/politique/jordan-bardella/presidentielle-2027-jordan-bardella-se-positionne-comme-plan-b-si-marine-le-pen-ne-peut-pas-se-presenter_7215402.html",
+      "date": "2025-04-28"
+    },
+    {
+      "nom": "RTS (agences) — Marine Le Pen sera candidate à la présidentielle de 2027",
+      "url": "https://www.rts.ch/info/monde/2026/article/marine-le-pen-sera-candidate-a-la-presidentielle-de-2027-29297057.html",
+      "date": "2026-07-07"
+    },
+    {
+      "nom": "franceinfo — Dans une interview à Valeurs actuelles, Marine Le Pen assure qu'il n'y a « aucune chance » qu'elle ne soit pas candidate",
+      "url": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html",
+      "date": "2026-12-02"
+    },
+    {
+      "nom": "franceinfo — Si l'examen du pourvoi de Marine Le Pen se tient le 4 mars 2027, que peut-il se passer ?",
+      "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/si-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-se-tient-le-4-mars-2027-que-peut-il-se-passer-pour-la-candidate-du-rn-a-la-presidentielle_8325306.html",
+      "date": "2026-12-11"
+    },
+    {
+      "nom": "HowTheyVote.eu — Jordan Bardella, votes",
+      "url": "https://howtheyvote.eu/members/131580",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "franceinfo — Comment Jordan Bardella et la candidate du RN vont-ils faire campagne en binôme en 2027 ?",
+      "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/il-va-accepter-sans-probleme-la-decision-de-marine-le-pen-comment-jordan-bardella-et-la-candidate-du-rn-vont-ils-faire-campagne-en-binome-en-2027_8098388.html",
+      "date": "2026-07-07"
+    },
+    {
+      "nom": "Public Sénat — Présidentielle 2027 : le dernier décompte des candidats",
+      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart",
+      "date": "2026-09-18"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+}

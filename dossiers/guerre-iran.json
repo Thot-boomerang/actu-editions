@@ -1,0 +1,208 @@
+{
+  "id": "guerre-iran",
+  "titre": "Guerre contre l'Iran et détroit d'Ormuz",
+  "region": "Moyen-Orient",
+  "type": "conflit",
+  "chaud": true,
+  "en_bref": "- Le **28 février 2026**, les États-Unis et Israël ont attaqué l'Iran et tué le guide suprême **Ali Khamenei** ; son fils **Mojtaba** lui a succédé.\n- L'Iran bloque en grande partie le **détroit d'Ormuz**, par où passait avant la guerre environ un cinquième des hydrocarbures mondiaux ; Washington impose depuis avril un **blocus des ports iraniens**.\n- Un accord provisoire signé en juin s'est effondré pendant l'été : c'est désormais « ni guerre ni paix », avec des attaques régulières.\n- L'Iran subit une grave **crise énergétique** (écoles fermées, électricité rationnée).\n- Le **14 décembre 2026**, l'Iran a frappé une base au **Koweït** ; la veille, Trump a dit que les États-Unis pourraient passer à l'offensive pour en finir.",
+  "contexte": "**Les origines.** La République islamique d'Iran, née de la révolution de 1979, est en conflit ouvert avec les États-Unis et Israël depuis des décennies. Au cœur du différend : le **programme nucléaire iranien**, que les Occidentaux soupçonnent de viser la bombe, et le réseau d'alliés armés de Téhéran dans la région (Hezbollah libanais, Houthis du Yémen, milices irakiennes). En juin 2025, Israël puis les États-Unis avaient déjà bombardé des sites nucléaires iraniens lors d'une guerre de douze jours.\n\n**La guerre de 2026.** Le 28 février 2026, Israël et les États-Unis lancent une offensive qui tue le guide suprême Ali Khamenei et d'autres hauts dirigeants. L'Iran riposte par des tirs sur Israël et sur les pays du Golfe qui accueillent des bases américaines, et prend le contrôle de fait du **détroit d'Ormuz**, passage maritime vital pour le pétrole et le gaz. En mars, son fils Mojtaba Khamenei est désigné guide suprême. Le 13 avril, Donald Trump annonce un **blocus des ports iraniens**.\n\n**Trêves et accord manqué.** Un cessez-le-feu fragile est conclu le 7 avril, puis des négociations s'ouvrent avec la médiation du Pakistan et du Qatar. Le 17 juin, Trump signe avec l'Iran un accord provisoire de 60 jours censé ouvrir la voie à la fin de la guerre. Mais les attaques reprennent début juillet, Trump déclare le cessez-le-feu « terminé » le 8 juillet, et le protocole expire en août sans accord final.\n\n**Situation au 14 décembre 2026.** Le blocus américain se poursuit et Washington affirme qu'il privera bientôt l'Iran de ses revenus pétroliers. L'Iran pose ses conditions pour rouvrir Ormuz : fin de la guerre sur tous les fronts, déblocage de ses fonds gelés et levée du blocus. Le pays affronte un hiver de pénuries : écoles et universités fermées dans au moins 16 provinces sur 31, électricité rationnée. Les incidents se multiplient dans le détroit (pétroliers touchés par des mines selon l'Iran, ce que les États-Unis contestent en partie), Téhéran annonce qu'à partir du 1er janvier 2027 il interdira Ormuz aux navires ayant fait escale en Israël, et ses Gardiens de la révolution ont frappé le 14 décembre la base aérienne d'Ali Al Salem, au Koweït. Donald Trump a dit qu'il mettrait son veto à toute loi limitant les opérations contre l'Iran.",
+  "acteurs": [
+    {
+      "nom": "Mojtaba Khamenei",
+      "role": "Guide suprême de l'Iran depuis mars 2026",
+      "position": "Fils et successeur d'Ali Khamenei ; n'apparaît pas en public. Il a le dernier mot sur la guerre et les négociations."
+    },
+    {
+      "nom": "Masoud Pezeshkian",
+      "role": "Président de l'Iran",
+      "position": "A prévenu dès novembre que l'hiver serait difficile ; gère la crise énergétique."
+    },
+    {
+      "nom": "Abbas Araghchi",
+      "role": "Ministre iranien des Affaires étrangères",
+      "position": "Se dit ouvert au dialogue mais affirme que l'Iran ne peut pas être soumis aux sanctions ni au blocus."
+    },
+    {
+      "nom": "Mohammad Bagher Ghalibaf",
+      "role": "Président du Parlement et négociateur en chef",
+      "position": "Conditionne la réouverture d'Ormuz à la fin de la guerre, au déblocage des fonds gelés et à la levée du blocus."
+    },
+    {
+      "nom": "Gardiens de la révolution (CGRI)",
+      "role": "Armée idéologique du régime",
+      "position": "Contrôlent le détroit d'Ormuz, attaquent les navires non autorisés et les bases américaines dans le Golfe."
+    },
+    {
+      "nom": "Donald Trump",
+      "role": "Président des États-Unis",
+      "position": "Maintient le blocus et une campagne d'« asphyxie » économique ; évoque une possible offensive pour en finir."
+    },
+    {
+      "nom": "Pays du Golfe (Koweït, Arabie saoudite, Qatar, Bahreïn, Émirats)",
+      "role": "Voisins de l'Iran, alliés des États-Unis",
+      "position": "Ciblés par des frappes iraniennes ou houthies ; le Koweït dénonce une escalade dangereuse. Le Qatar sert de médiateur."
+    },
+    {
+      "nom": "Houthis",
+      "role": "Rebelles yéménites alliés de l'Iran",
+      "position": "Tirent missiles et drones sur l'Arabie saoudite, dont Riyad."
+    }
+  ],
+  "chronologie": [
+    {
+      "date": "1979",
+      "evenement": "Révolution islamique en Iran ; rupture avec les États-Unis."
+    },
+    {
+      "date": "2025-06-13",
+      "evenement": "Israël lance une guerre contre l'Iran (douze jours)."
+    },
+    {
+      "date": "2025-06-22",
+      "evenement": "Les États-Unis bombardent trois sites nucléaires iraniens."
+    },
+    {
+      "date": "2026-02-28",
+      "evenement": "Offensive israélo-américaine : le guide suprême Ali Khamenei est tué. L'Iran riposte et bloque le détroit d'Ormuz."
+    },
+    {
+      "date": "2026-03-02",
+      "evenement": "Le Hezbollah entre en guerre ; Israël occupe une large partie du Sud-Liban."
+    },
+    {
+      "date": "2026-03",
+      "evenement": "Mojtaba Khamenei, fils d'Ali Khamenei, devient guide suprême."
+    },
+    {
+      "date": "2026-04-07",
+      "evenement": "Cessez-le-feu fragile entre Washington et Téhéran."
+    },
+    {
+      "date": "2026-04-13",
+      "evenement": "Trump annonce le blocus des ports iraniens."
+    },
+    {
+      "date": "2026-06-17",
+      "evenement": "Trump signe un accord provisoire avec l'Iran, pour 60 jours."
+    },
+    {
+      "date": "2026-07-08",
+      "evenement": "Après de nouvelles attaques, Trump déclare le cessez-le-feu « terminé »."
+    },
+    {
+      "date": "2026-08",
+      "evenement": "L'accord provisoire expire sans accord final."
+    },
+    {
+      "date": "2026-11-23",
+      "evenement": "L'Iran promet d'utiliser « tous les moyens » contre le blocus américain."
+    },
+    {
+      "date": "2026-12-09",
+      "evenement": "Jour férié national en Iran pour économiser l'énergie ; écoles fermées dans une partie du pays."
+    },
+    {
+      "date": "2026-12-11",
+      "evenement": "Téhéran annonce que les navires ayant fait escale en Israël seront interdits d'Ormuz à partir du 1er janvier 2027, pour 24 mois."
+    },
+    {
+      "date": "2026-12-14",
+      "evenement": "L'Iran frappe la base aérienne d'Ali Al Salem, au Koweït."
+    }
+  ],
+  "enjeux": [
+    {
+      "titre": "Le pétrole et le gaz du monde",
+      "texte": "Ormuz est le principal passage des hydrocarbures du Golfe. Son blocage fait monter les prix de l'énergie jusqu'en Europe, factures de gaz comprises."
+    },
+    {
+      "titre": "L'avenir du régime iranien",
+      "texte": "Privé de revenus pétroliers, frappé par les pénuries, le pouvoir iranien est sous forte pression. Washington mise sur cet étranglement économique."
+    },
+    {
+      "titre": "Le risque d'extension régionale",
+      "texte": "Les frappes iraniennes sur le Koweït ou Bahreïn, les tirs houthis sur l'Arabie saoudite et le front libanais peuvent élargir la guerre."
+    },
+    {
+      "titre": "Le nucléaire",
+      "texte": "La question de l'uranium enrichi iranien, centrale dans l'accord de juin, reste sans solution."
+    },
+    {
+      "titre": "Le contrôle du Congrès américain",
+      "texte": "Les démocrates, majoritaires au Congrès à partir de janvier 2027, cherchent à limiter le financement et les opérations de cette guerre."
+    }
+  ],
+  "carte": {
+    "centre": [
+      28.0,
+      52.0
+    ],
+    "zoom": 5,
+    "points": [
+      {
+        "nom": "Téhéran",
+        "lat": 35.69,
+        "lon": 51.39,
+        "note": "Capitale de l'Iran."
+      },
+      {
+        "nom": "Détroit d'Ormuz",
+        "lat": 26.57,
+        "lon": 56.25,
+        "note": "Passage maritime contrôlé de fait par l'Iran ; navires touchés par des mines selon Téhéran."
+      },
+      {
+        "nom": "Bandar Abbas",
+        "lat": 27.18,
+        "lon": 56.27,
+        "note": "Grand port iranien face au détroit, visé par le blocus américain."
+      },
+      {
+        "nom": "Base d'Ali Al Salem (Koweït)",
+        "lat": 29.35,
+        "lon": 47.52,
+        "note": "Base aérienne frappée par l'Iran le 14 décembre 2026."
+      },
+      {
+        "nom": "Riyad",
+        "lat": 24.71,
+        "lon": 46.68,
+        "note": "Capitale saoudienne visée par des tirs houthis en décembre 2026."
+      },
+      {
+        "nom": "Doha",
+        "lat": 25.29,
+        "lon": 51.53,
+        "note": "Capitale du Qatar, médiateur entre l'Iran et les États-Unis."
+      }
+    ]
+  },
+  "pour_aller_plus_loin": [
+    {
+      "nom": "Al Jazeera — Why has Iran struck Kuwait's airbase again?",
+      "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Al Jazeera — Iran's 24-month Hormuz ban on ships visiting Israeli ports: what we know",
+      "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
+      "date": "2026-12-11"
+    },
+    {
+      "nom": "franceinfo — Face aux pénuries d'énergie, l'Iran rationne l'électricité et ferme ses écoles",
+      "url": "https://www.franceinfo.fr/monde/iran/face-aux-penuries-d-energie-l-iran-rationne-l-electricite-et-ferme-temporairement-ses-etablissements-scolaires_8323638.html",
+      "date": "2026-12-10"
+    },
+    {
+      "nom": "franceinfo — L'Iran dit qu'il usera de « tous les moyens » face au blocus américain",
+      "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/l-iran-dit-qu-il-usera-de-tous-les-moyens-disponibles-face-au-blocus-de-ses-ports-impose-par-les-etats-unis_8295947.html",
+      "date": "2026-11-23"
+    },
+    {
+      "nom": "AP (WTOP) — A timeline of the Iran conflict and talks",
+      "url": "https://wtop.com/national/2026/07/is-an-iran-deal-over-and-war-back-on-a-timeline-of-the-conflict-and-talks/",
+      "date": "2026-07-12"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:00:00+01:00"
+}

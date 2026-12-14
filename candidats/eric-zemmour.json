@@ -1,0 +1,468 @@
+{
+  "id": "eric-zemmour",
+  "nom": "Éric Zemmour",
+  "nom_court": "Zemmour",
+  "parti": "Reconquête",
+  "couleur": "#A0522D",
+  "statut": "declare",
+  "declare_le": "2026-11-10",
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Portrait_d%27%C3%89ric_Zemmour%2C_avril_2022.jpg",
+  "parrainages": null,
+  "en_bref": "Président de **Reconquête**, parti d'extrême droite qu'il a fondé en 2021, ancien journaliste politique et chroniqueur de télévision.\nCandidature officialisée le **10 novembre 2026** au journal de 20 heures de TF1 ; il avait fini 4e de la présidentielle de 2022 (7,07 %).\nPriorités affichées : « deux millions d'immigrés en moins » en un quinquennat et un plan de 280 milliards d'euros d'économies par an.\nCrédité d'environ 3 % des intentions de vote fin novembre 2026 ; il dit avoir 300 à 350 promesses de parrainage sur les 500 nécessaires.\nPlusieurs fois condamné définitivement, notamment pour complicité de provocation à la haine et pour contestation de crime contre l'humanité.",
+  "bio": "Né le 31 août 1958 à Montreuil, diplômé de l'Institut d'études politiques de Paris en 1979, Éric Zemmour a fait carrière dans le journalisme politique : au *Quotidien de Paris* à partir de 1986, puis au *Figaro* à partir de 1996. Il devient un chroniqueur de télévision et de radio connu du grand public, notamment dans « On n'est pas couché » sur France 2 (2006-2011), sur RTL (2010-2019) et dans « Face à l'info » sur CNews (2019-2021). Il est aussi l'auteur d'essais, dont *Le Suicide français* (2014).\n\nEntré en politique en 2021, il fonde le parti **Reconquête** et se présente à la présidentielle de 2022, où il termine quatrième du premier tour avec 7,07 % des voix. Aux législatives de juin 2022, il est battu au premier tour dans le Var. Il n'a jamais exercé de mandat de parlementaire. Aux européennes de 2024, la liste Reconquête, conduite par Marion Maréchal (qui a quitté le parti ensuite), obtient 5,47 % et cinq élus, dont sa compagne Sarah Knafo, vice-présidente du parti.\n\nLe 17 septembre 2026, sur BFMTV, il annonce qu'il sera candidat en 2027, sans déclaration formelle. Il officialise sa candidature le 10 novembre 2026 sur TF1, avec pour objectif de « conserver une France française », et lance sa campagne à Toulon le 21 novembre. Il présente 2027 comme sa « dernière campagne » et décrit une « campagne d'un tandem » avec Sarah Knafo, qui la dirige. Il souhaite participer à une primaire de la droite, ce que refusent Gabriel Attal et Bruno Retailleau.\n\nIl a été condamné à plusieurs reprises, notamment pour provocation à la haine ou injure à caractère raciste. Il se dit « victime d'un harcèlement judiciaire » pour des « délits d'opinions ».",
+  "parcours": [
+    {
+      "debut": "1986",
+      "fin": "1994",
+      "fonction": "Journaliste politique au Quotidien de Paris"
+    },
+    {
+      "debut": "1996",
+      "fin": "2021",
+      "fonction": "Journaliste politique puis éditorialiste au Figaro"
+    },
+    {
+      "debut": "2006",
+      "fin": "2011",
+      "fonction": "Chroniqueur de l'émission « On n'est pas couché » (France 2)"
+    },
+    {
+      "debut": "2010",
+      "fin": "2019",
+      "fonction": "Chroniqueur sur RTL"
+    },
+    {
+      "debut": "2019",
+      "fin": "2021",
+      "fonction": "Éditorialiste de l'émission « Face à l'info » (CNews)"
+    },
+    {
+      "debut": "2021-11",
+      "fin": "2022-04",
+      "fonction": "Candidat à l'élection présidentielle de 2022 (4e du premier tour, 7,07 %)"
+    },
+    {
+      "debut": "2021-12",
+      "fin": null,
+      "fonction": "Fondateur et président de Reconquête"
+    },
+    {
+      "debut": "2022-06",
+      "fin": "2022-06",
+      "fonction": "Candidat aux élections législatives dans le Var, battu au premier tour"
+    },
+    {
+      "debut": "2026-11-10",
+      "fin": null,
+      "fonction": "Candidat à l'élection présidentielle de 2027"
+    }
+  ],
+  "programme": [
+    {
+      "theme": "Économie et pouvoir d'achat",
+      "propositions": [
+        {
+          "titre": "Réduire les dépenses publiques de 280 milliards d'euros par an",
+          "detail": "Plan qui atteindrait 280 milliards d'euros d'économies annuelles « dès 2032 », selon son propre chiffrage : la moitié pour financer des baisses d'impôts, l'autre moitié pour supprimer le déficit. Il cite notamment la suppression de plus d'une centaine d'agences de l'État, dont France Travail et l'Ademe (30 milliards selon lui), et de l'aide publique au développement (14 milliards).",
+          "source": {
+            "nom": "Le JDD — Entretien avec Éric Zemmour",
+            "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
+            "date": "2026-11-15"
+          }
+        },
+        {
+          "titre": "Supprimer la CSG sur les revenus d'activité",
+          "detail": "Annoncée lors de son premier meeting de campagne, à Toulon : suppression de « la CSG pour tous les actifs de France ».",
+          "source": {
+            "nom": "franceinfo — Premier meeting d'Éric Zemmour à Toulon",
+            "url": "https://www.franceinfo.fr/elections/je-serai-le-candidat-de-la-liberte-de-pensee-de-parler-de-dire-ce-que-vous-voyez-clame-eric-zemmour-lors-de-son-premier-meeting-de-campagne-presidentielle_8294024.html",
+            "date": "2026-11-21"
+          }
+        },
+        {
+          "titre": "Supprimer les droits de succession",
+          "detail": "Annoncée au meeting de Toulon du 21 novembre 2026, avec la suppression de la CSG sur les revenus d'activité.",
+          "source": {
+            "nom": "franceinfo — Premier meeting d'Éric Zemmour à Toulon",
+            "url": "https://www.franceinfo.fr/elections/je-serai-le-candidat-de-la-liberte-de-pensee-de-parler-de-dire-ce-que-vous-voyez-clame-eric-zemmour-lors-de-son-premier-meeting-de-campagne-presidentielle_8294024.html",
+            "date": "2026-11-21"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Travail et retraites",
+      "propositions": [
+        {
+          "titre": "Passer à la retraite par capitalisation",
+          "detail": "Il juge le système par répartition « condamné par la démographie » et propose un « plan de transition » pour en sortir.",
+          "source": {
+            "nom": "Le JDD — Entretien avec Éric Zemmour",
+            "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
+            "date": "2026-11-15"
+          }
+        },
+        {
+          "titre": "Limiter le RSA à trois ans et réserver aux Français les aides sociales non contributives",
+          "detail": "Mesures qu'il chiffre respectivement à 5 et 20 milliards d'euros d'économies, dans le cadre de son plan de réduction des dépenses.",
+          "source": {
+            "nom": "Le JDD — Entretien avec Éric Zemmour",
+            "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
+            "date": "2026-11-15"
+          }
+        },
+        {
+          "titre": "Ne pas renouveler 800 000 emplois dans la fonction publique",
+          "detail": "Sans licenciement, par non-remplacement de départs ; 2,2 millions d'emplois seraient « sanctuarisés » (enseignants, militaires, policiers, soignants).",
+          "source": {
+            "nom": "franceinfo — Éric Zemmour veut supprimer 800 000 postes",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
+            "date": "2026-11-12"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Sécurité et justice",
+      "propositions": [
+        {
+          "titre": "Construire 100 000 places de prison et recruter 40 000 surveillants",
+          "detail": "Places construites « très rapidement » en préfabriqué, selon le candidat.",
+          "source": {
+            "nom": "franceinfo — Éric Zemmour veut supprimer 800 000 postes",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
+            "date": "2026-11-12"
+          }
+        },
+        {
+          "titre": "Rétablir des peines planchers et cumuler les peines",
+          "detail": "Peines minimales pour les délinquants et « accumulation des peines » à la place de la confusion des peines.",
+          "source": {
+            "nom": "franceinfo — Éric Zemmour veut supprimer 800 000 postes",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
+            "date": "2026-11-12"
+          }
+        },
+        {
+          "titre": "Supprimer les aménagements de peine",
+          "detail": "Suppression des aménagements décidés par le juge de l'application des peines ; il souhaite aussi que les magistrats soient « responsables de leurs actes ».",
+          "source": {
+            "nom": "franceinfo — Éric Zemmour veut supprimer 800 000 postes",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
+            "date": "2026-11-12"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Immigration",
+      "propositions": [
+        {
+          "titre": "« Deux millions d'immigrés en moins » à la fin du quinquennat",
+          "detail": "Objectif d'« immigration négative » : expulser les délinquants étrangers incarcérés et les étrangers au chômage depuis plus de six mois.",
+          "source": {
+            "nom": "Sud Radio (AFP) — Éric Zemmour officialise sa candidature",
+            "url": "https://www.sudradio.fr/societe/eric-zemmour-annonce-sa-candidature-a-la-presidentielle-pour-conserver-une-france-francaise",
+            "date": "2026-11-10"
+          }
+        },
+        {
+          "titre": "Expulser les étrangers au chômage depuis plus de six mois",
+          "detail": "Y compris lorsqu'ils sont en situation régulière, une position durcie par rapport à ses propositions précédentes.",
+          "source": {
+            "nom": "franceinfo — Éric Zemmour officialise sa candidature",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/eric-zemmour-leader-du-parti-d-extreme-droite-reconquete-officialise-sa-candidature-a-la-presidentielle_8276858.html",
+            "date": "2026-11-10"
+          }
+        },
+        {
+          "titre": "Organiser un référendum sur l'immigration",
+          "detail": "Selon lui, « seul un référendum » peut imposer ces mesures face au Conseil constitutionnel ; il propose aussi de bloquer les visas des dirigeants des pays qui refusent de reprendre leurs ressortissants.",
+          "source": {
+            "nom": "Le JDD — Entretien avec Éric Zemmour",
+            "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
+            "date": "2026-11-15"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Écologie et énergie",
+      "propositions": [
+        {
+          "titre": "Supprimer le soutien public aux énergies intermittentes",
+          "detail": "Mesure qu'il chiffre à « près de 8 milliards » d'euros d'économies par an.",
+          "source": {
+            "nom": "Le JDD — Entretien avec Éric Zemmour",
+            "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
+            "date": "2026-11-15"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Santé",
+      "propositions": [
+        {
+          "titre": "Supprimer le numerus clausus en médecine",
+          "detail": "Suppression du nombre limité de places dans les facultés de médecine.",
+          "source": {
+            "nom": "franceinfo — Éric Zemmour veut supprimer 800 000 postes",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
+            "date": "2026-11-12"
+          }
+        },
+        {
+          "titre": "Exonérer d'impôt sur le revenu les médecins retraités qui reprennent une activité",
+          "detail": "Il propose de solliciter les quelque 100 000 médecins retraités et de permettre aux pharmaciens et infirmiers de traiter les petites affections.",
+          "source": {
+            "nom": "franceinfo — Éric Zemmour veut supprimer 800 000 postes",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
+            "date": "2026-11-12"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Éducation",
+      "propositions": [
+        {
+          "titre": "Mettre fin au collège unique",
+          "detail": "Orientation à partir de la classe de 4e, notamment vers l'enseignement professionnel.",
+          "source": {
+            "nom": "franceinfo — Éric Zemmour veut supprimer 800 000 postes",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
+            "date": "2026-11-12"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Institutions et démocratie",
+      "propositions": [
+        {
+          "titre": "Supprimer l'Arcom",
+          "detail": "Il estime que le régulateur de l'audiovisuel, créé « pour faire respecter la liberté d'expression », « tend, de plus en plus, à l'empêcher ».",
+          "source": {
+            "nom": "franceinfo — Premier meeting d'Éric Zemmour à Toulon",
+            "url": "https://www.franceinfo.fr/elections/je-serai-le-candidat-de-la-liberte-de-pensee-de-parler-de-dire-ce-que-vous-voyez-clame-eric-zemmour-lors-de-son-premier-meeting-de-campagne-presidentielle_8294024.html",
+            "date": "2026-11-21"
+          }
+        },
+        {
+          "titre": "Préserver l'anonymat sur internet",
+          "detail": "Présenté comme une défense de la « liberté numérique » face aux associations, juges, responsables politiques ou modérateurs.",
+          "source": {
+            "nom": "franceinfo — Premier meeting d'Éric Zemmour à Toulon",
+            "url": "https://www.franceinfo.fr/elections/je-serai-le-candidat-de-la-liberte-de-pensee-de-parler-de-dire-ce-que-vous-voyez-clame-eric-zemmour-lors-de-son-premier-meeting-de-campagne-presidentielle_8294024.html",
+            "date": "2026-11-21"
+          }
+        },
+        {
+          "titre": "Abolir la loi sur la base de laquelle il a été condamné",
+          "detail": "Il qualifie de « loi liberticide » le texte qui a fondé ses condamnations pour des propos.",
+          "source": {
+            "nom": "Sud Radio (AFP) — Éric Zemmour officialise sa candidature",
+            "url": "https://www.sudradio.fr/societe/eric-zemmour-annonce-sa-candidature-a-la-presidentielle-pour-conserver-une-france-francaise",
+            "date": "2026-11-10"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "International et défense",
+      "propositions": [
+        {
+          "titre": "Supprimer l'aide publique au développement",
+          "detail": "Mesure qu'il chiffre à 14 milliards d'euros, dans le cadre de son plan d'économies.",
+          "source": {
+            "nom": "Le JDD — Entretien avec Éric Zemmour",
+            "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
+            "date": "2026-11-15"
+          }
+        },
+        {
+          "titre": "Faire pression sur les pays d'origine par les visas",
+          "detail": "Bloquer les visas des dirigeants des pays qui refusent de reprendre leurs ressortissants visés par une obligation de quitter le territoire (OQTF), et envisager la saisie de leurs biens.",
+          "source": {
+            "nom": "Le JDD — Entretien avec Éric Zemmour",
+            "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
+            "date": "2026-11-15"
+          }
+        }
+      ]
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Immigration et « remigration »",
+      "position": "Défend l'« immigration négative » : il veut « inverser les flux » migratoires et non plus seulement réduire l'immigration.",
+      "evolution": "Durcissement : le 17 septembre 2026 sur BFMTV, il fixait à un an la durée de chômage au-delà de laquelle un étranger en situation régulière devrait quitter la France ; le 10 novembre 2026, il a ramené ce seuil à six mois.",
+      "source": {
+        "nom": "franceinfo — Éric Zemmour officialise sa candidature",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/eric-zemmour-leader-du-parti-d-extreme-droite-reconquete-officialise-sa-candidature-a-la-presidentielle_8276858.html",
+        "date": "2026-11-10"
+      }
+    },
+    {
+      "sujet": "« Grand remplacement »",
+      "position": "Considère le « grand remplacement », théorie complotiste selon les médias de référence, comme « l'événement historique majeur » du XXIe siècle et le thème central des élections en Europe.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Le Grand Enjeu avec Éric Zemmour",
+        "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/le-grand-enjeu/presidentielle-2027-eric-zemmour-se-dit-le-seul-a-vouloir-l-union-des-droites_8306058.html",
+        "date": "2026-11-29"
+      }
+    },
+    {
+      "sujet": "Union des droites et primaire",
+      "position": "Se dit « le seul » à vouloir l'union des droites et accepte de participer à une primaire de la droite ; il affirme qu'il ira au premier tour même s'il en est écarté.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Le Grand Enjeu avec Éric Zemmour",
+        "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/le-grand-enjeu/presidentielle-2027-eric-zemmour-se-dit-le-seul-a-vouloir-l-union-des-droites_8306058.html",
+        "date": "2026-11-29"
+      }
+    },
+    {
+      "sujet": "Marine Le Pen et le Rassemblement national",
+      "position": "Juge le programme économique de Marine Le Pen « de gauche », « dirigiste et étatiste », et lui reproche de refuser l'union des droites.",
+      "evolution": "Au second tour de 2022, il avait appelé à voter pour Marine Le Pen face à Emmanuel Macron.",
+      "source": {
+        "nom": "franceinfo — « C'est ma dernière campagne »",
+        "url": "https://www.franceinfo.fr/politique/eric-zemmour/c-est-ma-derniere-campagne-annonce-le-candidat-de-reconquete-a-la-presidentielle-eric-zemmour_8302101.html",
+        "date": "2026-11-26"
+      }
+    },
+    {
+      "sujet": "Liberté d'expression et justice",
+      "position": "Se présente comme « le candidat de la liberté de penser » et dénonce un « totalitarisme d'atmosphère » ; il se dit « victime d'un harcèlement judiciaire » pour des « délits d'opinions ».",
+      "evolution": null,
+      "source": {
+        "nom": "Sud Radio (AFP) — Éric Zemmour officialise sa candidature",
+        "url": "https://www.sudradio.fr/societe/eric-zemmour-annonce-sa-candidature-a-la-presidentielle-pour-conserver-une-france-francaise",
+        "date": "2026-11-10"
+      }
+    }
+  ],
+  "controverses": [
+    {
+      "titre": "Condamnation définitive pour ses propos sur Pétain",
+      "resume": "Pour avoir affirmé sur CNews, en octobre 2019, que le maréchal Pétain « avait sauvé les juifs français », Éric Zemmour a été relaxé en première instance (2021) et en appel (2022), avant que la Cour de cassation n'annule ces décisions. Rejugé, il a été condamné le 2 avril 2025 à 10 000 euros d'amende pour contestation de crime contre l'humanité. La Cour de cassation a rejeté son pourvoi le 24 novembre 2026 : la condamnation est **définitive**. Il avait dénoncé une « justice politique » et affirmé n'avoir « à aucun moment souhaité \"défendre Pétain\" ».",
+      "sources": [
+        {
+          "nom": "franceinfo — Zemmour définitivement condamné (Pétain)",
+          "url": "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-definitivement-condamne-pour-contestation-de-l-existence-de-crime-contre-l-humanite-apres-avoir-affirme-que-le-marechal-petain-avait-sauve-les-juifs-francais_8297988.html",
+          "date": "2026-11-24"
+        },
+        {
+          "nom": "The Times of Israel (AFP) — Zemmour condamné à 10 000 euros d'amende",
+          "url": "https://fr.timesofisrael.com/petain-sauveur-de-juifs-francais-zemmour-condamne-a-10-000-euros-damende/",
+          "date": "2025-04-02"
+        }
+      ]
+    },
+    {
+      "titre": "Condamnation définitive pour ses propos sur les mineurs isolés",
+      "resume": "En septembre 2020 sur CNews, il avait qualifié les mineurs étrangers isolés de « voleurs », « assassins » et « violeurs ». Condamné en appel en septembre 2024 pour complicité d'injure publique et de provocation à la haine (100 jours-amende à 100 euros, soit 10 000 euros), il a vu son pourvoi rejeté par la Cour de cassation le 2 décembre 2025 : la condamnation est **définitive**. Le même jour, sa condamnation pour diffamation envers l'avocat Patrick Klugman (1 000 euros d'amende) est aussi devenue définitive. Éric Zemmour dénonce de manière générale des poursuites pour « délits d'opinions ».",
+      "sources": [
+        {
+          "nom": "Le Club des juristes — La Cour de cassation confirme deux condamnations",
+          "url": "https://www.leclubdesjuristes.com/en-bref/la-cour-de-cassation-confirme-deux-condamnations-deric-zemmour-pour-complicite-dinjure-publique-provocation-a-la-haine-et-pour-diffamation-13229/",
+          "date": "2025-12-03"
+        },
+        {
+          "nom": "Brut (AFP) — Mineurs isolés : Zemmour définitivement condamné",
+          "url": "https://www.brut.media/fr/articles/france/politique/mineurs-isoles-eric-zemmour-definitivement-condamne-pour-complicite-de-provocation-a-la-haine",
+          "date": "2025-12-02"
+        }
+      ]
+    },
+    {
+      "titre": "Enquête sur des prêts de particuliers à Reconquête",
+      "resume": "Une information judiciaire a été ouverte à Paris en janvier 2025, après un signalement de la Commission nationale des comptes de campagne, sur des prêts accordés par des particuliers au parti entre 2021 et 2023. Convoqué en vue d'une éventuelle mise en examen, Éric Zemmour a été placé le 27 novembre 2026 sous le statut de **témoin assisté** : il n'est pas poursuivi à ce stade et reste présumé innocent. Son avocat, Olivier Pardo, indique qu'il « conteste toute infraction pénale ».",
+      "sources": [
+        {
+          "nom": "franceinfo — Zemmour témoin assisté dans l'affaire des prêts",
+          "url": "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-place-sous-le-statut-de-temoin-assiste-dans-l-affaire-des-prets-accordes-au-parti-reconquete_8303232.html",
+          "date": "2026-11-27"
+        },
+        {
+          "nom": "France 24 (AFP) — Prêts consentis à Reconquête",
+          "url": "https://www.france24.com/fr/info-en-continu/20261127-pr%C3%AAts-consentis-au-parti-reconqu%C3%AAte-%C3%A9ric-zemmour-plac%C3%A9-sous-le-statut-de-t%C3%A9moin-assist%C3%A9",
+          "date": "2026-11-27"
+        }
+      ]
+    }
+  ],
+  "soutiens": [
+    {
+      "nom": "Sarah Knafo",
+      "qualite": "Eurodéputée, vice-présidente de Reconquête, directrice de sa campagne",
+      "date": "2026-11-26",
+      "source": {
+        "nom": "franceinfo — « C'est ma dernière campagne »",
+        "url": "https://www.franceinfo.fr/politique/eric-zemmour/c-est-ma-derniere-campagne-annonce-le-candidat-de-reconquete-a-la-presidentielle-eric-zemmour_8302101.html",
+        "date": "2026-11-26"
+      }
+    },
+    {
+      "nom": "Hilaire Bouyé",
+      "qualite": "Porte-parole de Reconquête",
+      "date": "2026-11-11",
+      "source": {
+        "nom": "franceinfo — Le rôle de Sarah Knafo dans la campagne",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/elle-va-apporter-son-capital-popularite-quel-sera-le-role-de-sarah-knafo-aupres-d-eric-zemmour-dans-la-campagne-pour-la-presidentielle_8269433.html",
+        "date": "2026-11-11"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "nom": "franceinfo — Éric Zemmour officialise sa candidature",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/eric-zemmour-leader-du-parti-d-extreme-droite-reconquete-officialise-sa-candidature-a-la-presidentielle_8276858.html",
+      "date": "2026-11-10"
+    },
+    {
+      "nom": "franceinfo — Zemmour annonce qu'il sera candidat (BFMTV)",
+      "url": "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-president-du-parti-d-extreme-droite-reconquete-annonce-sa-candidature-a-l-election-presidentielle_8198141.html",
+      "date": "2026-09-17"
+    },
+    {
+      "nom": "Sud Radio (AFP) — Éric Zemmour officialise sa candidature",
+      "url": "https://www.sudradio.fr/societe/eric-zemmour-annonce-sa-candidature-a-la-presidentielle-pour-conserver-une-france-francaise",
+      "date": "2026-11-10"
+    },
+    {
+      "nom": "franceinfo — Le rôle de Sarah Knafo dans la campagne",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/elle-va-apporter-son-capital-popularite-quel-sera-le-role-de-sarah-knafo-aupres-d-eric-zemmour-dans-la-campagne-pour-la-presidentielle_8269433.html",
+      "date": "2026-11-11"
+    },
+    {
+      "nom": "franceinfo — « C'est ma dernière campagne »",
+      "url": "https://www.franceinfo.fr/politique/eric-zemmour/c-est-ma-derniere-campagne-annonce-le-candidat-de-reconquete-a-la-presidentielle-eric-zemmour_8302101.html",
+      "date": "2026-11-26"
+    },
+    {
+      "nom": "Sud Radio — Biographie et CV politique d'Éric Zemmour",
+      "url": "https://www.sudradio.fr/la-biographie-et-le-cv-deric-zemmour",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Wikimedia Commons — Portrait d'Éric Zemmour, avril 2022 (CC0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Portrait_d%27%C3%89ric_Zemmour,_avril_2022.jpg",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Ouest-France — Éric Zemmour annonce qu'il « sera candidat » en 2027",
+      "url": "https://www.ouest-france.fr/politique/eric-zemmour/presidentielle-eric-zemmour-annonce-quil-sera-candidat-en-2027-pour-le-parti-dextreme-droite-reconquete-aa74f2ae-b2da-11f1-bc32-13ddcee9efa7",
+      "date": "2026-09-17"
+    },
+    {
+      "nom": "Ouest-France — Éric Zemmour annonce officiellement sa candidature",
+      "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-eric-zemmour-annonce-officiellement-sa-candidature-e868a4c6-dd1d-11f1-a62b-776e3051b0df",
+      "date": "2026-11-10"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+}

@@ -1,0 +1,213 @@
+{
+  "id": "soudan",
+  "titre": "Guerre au Soudan",
+  "region": "Afrique",
+  "type": "conflit",
+  "chaud": true,
+  "en_bref": "- Depuis le **15 avril 2023**, l'armée du général **Abdel Fattah al-Burhane** affronte les paramilitaires des **Forces de soutien rapide (FSR)** du général **Mohamed Hamdan Daglo, dit « Hemetti »**.\n- L'armée a repris Khartoum en mars 2025 ; les FSR ont pris El-Fasher, dernier bastion de l'armée au Darfour, fin octobre 2025. En 2026, les combats se concentrent au **Kordofan** et dans le **Nil Bleu**.\n- Plus de **8,5 millions de déplacés** dans le pays et **4,6 millions de réfugiés** à l'étranger (HCR, novembre 2026).\n- Les **drones** sont devenus la première cause de mort des civils.\n- Diplomatie en panne : les **Émirats ont quitté le Quad** le 2 décembre 2026, Washington réclame un **cessez-le-feu de 90 jours**.",
+  "contexte": "**Deux anciens alliés devenus ennemis.** En avril 2019, un soulèvement populaire fait tomber Omar el-Béchir, au pouvoir depuis trente ans. Une transition partagée entre civils et militaires s'ouvre, mais en octobre 2021 les deux généraux, Abdel Fattah al-Burhane (chef de l'armée) et Mohamed Hamdan Daglo, dit « Hemetti » (chef des Forces de soutien rapide, FSR), écartent ensemble les civils par un coup d'État. Ils se brouillent ensuite sur la transition, notamment sur le projet de fondre les FSR dans l'armée sous un commandement unique. Le 15 avril 2023, la guerre éclate à Khartoum.\n\n**Un pays coupé en deux.** Après deux ans de combats, l'armée reprend le palais présidentiel de Khartoum le 21 mars 2025, puis l'aéroport ; al-Burhane déclare la capitale « libérée ». À l'ouest, les FSR assiègent El-Fasher, capitale du Darfour du Nord, à partir de mai 2024. La ville tombe fin octobre 2025 après dix-huit mois de siège, suivie de massacres : une mission d'enquête de l'ONU estime que ces violences présentent les caractéristiques d'un génocide. Depuis juillet 2025, les FSR et leurs alliés ont aussi leur propre « gouvernement » (coalition Tasis), basé à Nyala, ce qui fait craindre une partition de fait du pays.\n\n**2026 : le Kordofan, le Nil Bleu et la guerre des drones.** Le front s'est déplacé vers le centre et le sud-est. El-Obeid, capitale du Kordofan du Nord (environ 600 000 habitants), tenue par l'armée, est partiellement encerclée par les FSR et visée par des drones ; l'ONU a multiplié les alertes pour éviter qu'elle ne devienne « un nouvel El-Fasher ». Elle dénonce aussi des milliers d'arrestations arbitraires par les services de sécurité liés à l'armée dans la ville. Dans le Nil Bleu, à la frontière éthiopienne, la ville de Kurmuk a changé plusieurs fois de mains entre l'armée et l'alliance FSR–SPLM-N. Selon l'ONU, les drones ont causé environ 1 100 des quelque 1 400 morts civils recensés au premier semestre 2026. L'armée accuse les FSR de lancer des drones depuis l'Éthiopie, ce qu'Addis-Abeba a démenti par le passé.\n\n**Une catastrophe humanitaire.** En novembre 2026, le HCR comptait plus de 8,5 millions de déplacés à l'intérieur du pays et 4,6 millions de réfugiés à l'étranger, tandis que plus de 5 millions de personnes étaient rentrées chez elles. Le plan d'aide de l'ONU (2,9 milliards de dollars) n'était financé qu'à 47 %. Le bilan humain reste inconnu : l'ONG ACLED a recensé plus de 58 000 morts signalés, et le bilan réel est probablement compris entre 150 000 et 400 000, selon des estimations citées par Al Jazeera. Le Tchad voisin accueille à lui seul environ 1,54 million de réfugiés soudanais et de Tchadiens revenus du Soudan.\n\n**Une diplomatie au point mort (situation au 14 décembre 2026).** Le Quad (États-Unis, Arabie saoudite, Égypte, Émirats arabes unis) avait proposé en septembre 2025 une trêve de trois mois puis une transition civile ; l'armée l'a rejetée en accusant les Émirats de soutenir les FSR, ce qu'Abou Dhabi dément. Le 2 décembre 2026, les Émirats ont quitté le Quad. Le 10 décembre, le secrétaire d'État américain Marco Rubio a réclamé un cessez-le-feu immédiat de 90 jours. Le 11 décembre, le Conseil de sécurité de l'ONU s'est contenté de prolonger de deux mois l'embargo sur les armes limité au Darfour : un projet américain plus ambitieux (interdiction des drones armés et des mercenaires) a été retiré faute de consensus. Le même jour, l'ONU relayait les accusations du Tchad, qui attribue à l'armée soudanaise des frappes de drones sur son territoire.",
+  "acteurs": [
+    {
+      "nom": "Forces armées soudanaises (FAS)",
+      "role": "Armée régulière, dirigée par le général Abdel Fattah al-Burhane, dirigeant de fait du pays",
+      "position": "Veut une victoire militaire et exige que les FSR désarment ; a rejeté le plan de trêve du Quad en 2025 en le jugeant partial. Contrôle Khartoum et El-Obeid. Accusée par l'ONU d'arrestations arbitraires et par le Tchad de frappes de drones."
+    },
+    {
+      "nom": "Forces de soutien rapide (FSR)",
+      "role": "Paramilitaires dirigés par Mohamed Hamdan Daglo, dit « Hemetti »",
+      "position": "Contrôlent le Darfour depuis la prise d'El-Fasher (octobre 2025) et ont formé un gouvernement parallèle basé à Nyala. Avaient accepté la trêve proposée par le Quad en novembre 2025, sans que les combats cessent. Accusées de massacres et de violences sexuelles de masse."
+    },
+    {
+      "nom": "SPLM-N (Abdelaziz al-Hilu)",
+      "role": "Mouvement armé du Kordofan du Sud et du Nil Bleu, allié des FSR",
+      "position": "Son chef est vice-président du conseil de la coalition Tasis formée avec les FSR. Combat l'armée aux côtés des FSR, notamment autour de Kurmuk (Nil Bleu)."
+    },
+    {
+      "nom": "Émirats arabes unis",
+      "role": "Puissance du Golfe accusée de soutenir les FSR",
+      "position": "Démentent tout soutien aux FSR, alors qu'un rapport de l'ONU de 2024 faisait état de livraisons d'armes. Ont quitté le Quad le 2 décembre 2026, en disant défendre un cessez-le-feu immédiat et sans condition."
+    },
+    {
+      "nom": "Égypte",
+      "role": "Voisin du nord, membre du Quad",
+      "position": "Soutient l'armée régulière. Selon le chercheur Roland Marchal (Le Grand Continent), elle utilise depuis juin 2025 une base de drones dans son sud-ouest contre les convois des FSR venant de Libye."
+    },
+    {
+      "nom": "États-Unis",
+      "role": "Principal médiateur, au sein du Quad avec l'Arabie saoudite et l'Égypte",
+      "position": "Marco Rubio réclame un cessez-le-feu immédiat de 90 jours et parle d'une « guerre par procuration ». Ont porté à l'ONU un projet de sanctions élargies, retiré en décembre 2026 faute de consensus."
+    },
+    {
+      "nom": "Éthiopie",
+      "role": "Voisin de l'est, frontalier du Nil Bleu",
+      "position": "L'armée soudanaise l'accuse de laisser les FSR lancer des drones depuis son territoire et a porté plainte à l'ONU et à l'Union africaine en novembre 2026. Addis-Abeba a démenti ces accusations par le passé."
+    },
+    {
+      "nom": "Tchad",
+      "role": "Voisin de l'ouest, principal pays d'accueil des réfugiés du Darfour",
+      "position": "Accueille environ 1,54 million de réfugiés soudanais et de Tchadiens revenus du Soudan. Accuse l'armée soudanaise de frappes de drones sur son sol et a renforcé sa frontière."
+    }
+  ],
+  "chronologie": [
+    {
+      "date": "2019-04",
+      "evenement": "Un soulèvement populaire fait tomber le président Omar el-Béchir ; début d'une transition entre civils et militaires."
+    },
+    {
+      "date": "2021-10",
+      "evenement": "Coup d'État : les généraux al-Burhane et Hemetti, alors alliés, écartent les civils du pouvoir."
+    },
+    {
+      "date": "2023-04-15",
+      "evenement": "La guerre éclate à Khartoum entre l'armée et les FSR."
+    },
+    {
+      "date": "2024-05",
+      "evenement": "Début du siège d'El-Fasher, capitale du Darfour du Nord, par les FSR."
+    },
+    {
+      "date": "2025-03-21",
+      "evenement": "L'armée reprend le palais présidentiel de Khartoum, puis l'aéroport cinq jours plus tard."
+    },
+    {
+      "date": "2025-07",
+      "evenement": "Les FSR et leurs alliés forment un gouvernement parallèle (coalition Tasis), basé à Nyala."
+    },
+    {
+      "date": "2025-09",
+      "evenement": "Le Quad propose une trêve humanitaire de trois mois suivie d'une transition civile ; l'armée la rejette en novembre."
+    },
+    {
+      "date": "2025-10-26",
+      "evenement": "Les FSR revendiquent la prise d'El-Fasher ; l'armée annonce son retrait le lendemain. Massacres signalés."
+    },
+    {
+      "date": "2026-03",
+      "evenement": "Les FSR s'emparent de Kurmuk, dans le Nil Bleu : ouverture d'un nouveau front à la frontière éthiopienne."
+    },
+    {
+      "date": "2026-07",
+      "evenement": "L'ONU lance une « alerte rouge » sur El-Obeid, ville tenue par l'armée et menacée par les FSR."
+    },
+    {
+      "date": "2026-10-16",
+      "evenement": "À l'ONU, Rosemary DiCarlo constate que les belligérants « misent toujours sur la guerre » ; les drones ont causé la majorité des morts civils du premier semestre."
+    },
+    {
+      "date": "2026-11",
+      "evenement": "Le Soudan porte plainte à l'ONU et à l'Union africaine contre l'Éthiopie, accusée d'abriter des tirs de drones des FSR."
+    },
+    {
+      "date": "2026-12-02",
+      "evenement": "Les Émirats arabes unis quittent le Quad, réduit aux États-Unis, à l'Arabie saoudite et à l'Égypte."
+    },
+    {
+      "date": "2026-12-10",
+      "evenement": "Marco Rubio réclame un cessez-le-feu immédiat de 90 jours."
+    },
+    {
+      "date": "2026-12-11",
+      "evenement": "Le Conseil de sécurité prolonge l'embargo sur les armes au Darfour jusqu'au 12 février 2027, sans l'élargir."
+    }
+  ],
+  "enjeux": [
+    {
+      "titre": "Une catastrophe humanitaire massive",
+      "texte": "Des millions de déplacés et de réfugiés, un plan d'aide financé à moins de la moitié et des villes coupées de l'eau et de l'électricité par les frappes. Marco Rubio la qualifie de « pire crise humanitaire au monde ». Sans trêve, l'aide n'atteint qu'une petite partie des personnes qui en ont besoin."
+    },
+    {
+      "titre": "La guerre des drones",
+      "texte": "Les deux camps utilisent massivement des drones, qui frappent marchés, camps de déplacés, centrales électriques et convois humanitaires. Selon l'ONU, ils sont devenus la première cause de mort des civils en 2026. L'ONU demande aux États de stopper les transferts d'armes et de technologies de drones."
+    },
+    {
+      "titre": "Le risque de partition",
+      "texte": "Avec un gouvernement lié à l'armée d'un côté et un gouvernement des FSR basé à Nyala de l'autre, le Soudan a désormais deux autorités rivales. Des analystes y voient le risque d'une partition de fait du pays."
+    },
+    {
+      "titre": "Une guerre devenue régionale",
+      "texte": "Émirats, Égypte, Turquie, Arabie saoudite, Russie ou Iran sont soupçonnés ou accusés d'aider l'un ou l'autre camp. Les voisins sont touchés : drones signalés au Tchad, accusations contre l'Éthiopie, incursions en Centrafrique. L'ONU juge que la guerre menace de déstabiliser toute l'Afrique centrale."
+    },
+    {
+      "titre": "Justice et impunité",
+      "texte": "Les massacres d'El-Fasher présentent, selon une mission d'enquête de l'ONU, les caractéristiques d'un génocide. Les deux camps sont accusés de crimes graves. L'ONU insiste pour que ces atrocités ne restent pas impunies, mais le Conseil de sécurité reste divisé sur les sanctions."
+    }
+  ],
+  "carte": {
+    "centre": [
+      14.0,
+      30.0
+    ],
+    "zoom": 5,
+    "points": [
+      {
+        "nom": "Khartoum",
+        "lat": 15.5,
+        "lon": 32.56,
+        "note": "Capitale, reprise par l'armée en mars 2025 ; encore visée par des drones attribués aux FSR."
+      },
+      {
+        "nom": "El-Fasher",
+        "lat": 13.63,
+        "lon": 25.35,
+        "note": "Capitale du Darfour du Nord, prise par les FSR fin octobre 2025 après 18 mois de siège."
+      },
+      {
+        "nom": "Nyala",
+        "lat": 12.05,
+        "lon": 24.88,
+        "note": "Grande ville du Darfour du Sud, siège du gouvernement parallèle des FSR."
+      },
+      {
+        "nom": "El-Obeid",
+        "lat": 13.18,
+        "lon": 30.22,
+        "note": "Capitale du Kordofan du Nord, tenue par l'armée, partiellement encerclée par les FSR."
+      },
+      {
+        "nom": "Kurmuk",
+        "lat": 10.55,
+        "lon": 34.28,
+        "note": "Ville frontalière de l'Éthiopie (Nil Bleu), disputée en 2026."
+      },
+      {
+        "nom": "Damazin",
+        "lat": 11.79,
+        "lon": 34.36,
+        "note": "Capitale du Nil Bleu, frappée par des drones en novembre 2026."
+      }
+    ]
+  },
+  "pour_aller_plus_loin": [
+    {
+      "nom": "ONU Info — Soudan : le Conseil de sécurité reconduit les sanctions, faute d'accord sur leur élargissement",
+      "url": "https://news.un.org/fr/story/2026/12/1160000",
+      "date": "2026-12-11"
+    },
+    {
+      "nom": "ONU Info — La guerre au Soudan menace de déstabiliser l'Afrique centrale",
+      "url": "https://news.un.org/fr/story/2026/12/1159998",
+      "date": "2026-12-11"
+    },
+    {
+      "nom": "Al Jazeera — US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+      "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan",
+      "date": "2026-12-10"
+    },
+    {
+      "nom": "Al Jazeera — US urges Sudan ceasefire as UAE withdraws from Quad group set up to end war",
+      "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan",
+      "date": "2026-12-02"
+    },
+    {
+      "nom": "ONU Info — Soudan : faute de financements, des millions de déplacés risquent de se retrouver sans abri",
+      "url": "https://news.un.org/fr/story/2026/11/1159799",
+      "date": "2026-11-06"
+    },
+    {
+      "nom": "Le Grand Continent — Soudan : comment la guerre civile est devenue régionale",
+      "url": "https://legrandcontinent.eu/fr/2026/02/17/soudan-guerre-civile-conflit-regional/",
+      "date": "2026-02-17"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:00:00+01:00"
+}

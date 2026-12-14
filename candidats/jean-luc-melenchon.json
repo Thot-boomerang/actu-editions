@@ -1,0 +1,596 @@
+{
+  "id": "jean-luc-melenchon",
+  "nom": "Jean-Luc Mélenchon",
+  "nom_court": "Mélenchon",
+  "parti": "La France insoumise",
+  "couleur": "#C9302C",
+  "statut": "declare",
+  "declare_le": "2026-05-03",
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Jean_Luc_M%C3%A9lenchon_en_mai_2026-_55261894422_%28cropped%29.jpg",
+  "parrainages": null,
+  "en_bref": "Fondateur de La France insoumise (LFI, gauche radicale), Jean-Luc Mélenchon se présente pour la quatrième fois à l'élection présidentielle. Il est candidat déclaré depuis le 3 mai 2026.\n\nSon programme, **L'Avenir en commun** (version publiée le 6 novembre 2026), prévoit notamment un SMIC à 1 700 euros net, le retour progressif de la retraite à 60 ans et une 6e République. Le parti Les Écologistes le soutient depuis le vote de ses adhérents du 13 décembre 2026.",
+  "bio": "Jean-Luc Mélenchon est né le 19 août 1951 à Tanger (Maroc). Professeur de profession, il fait carrière au Parti socialiste (PS) : élu sénateur de l'Essonne en 1986, réélu en 1995, il entre en 2000 au gouvernement de Lionel Jospin comme ministre délégué, jusqu'en 2002. Réélu sénateur en 2004, il quitte le PS en novembre 2008.\n\nÉlu député européen en 2009 sous l'étiquette du Front de gauche, il siège au Parlement européen jusqu'en 2017 dans le groupe de la Gauche unitaire européenne. Candidat à la présidentielle en 2012 (près de 4 millions de voix), en 2017 (19,58 %) puis en 2022 (environ 22 %, troisième, à quelque 420 000 voix du second tour), il fonde La France insoumise. Député des Bouches-du-Rhône de 2017 à 2022, il préside le groupe LFI à l'Assemblée nationale de juin 2017 à octobre 2021.\n\nIl annonce sa candidature pour 2027 le 3 mai 2026 sur TF1, après sa désignation par les élus insoumis, et désigne le Rassemblement national comme « adversaire principal ». La nouvelle version de son programme, présentée au Bourget le 7 novembre 2026, compte 1 069 mesures selon LFI. Il a reçu le soutien d'une partie des députés du groupe communiste et ultramarin (5 novembre), du FLNKS en Nouvelle-Calédonie (6 novembre), puis des Écologistes, dont les adhérents ont approuvé le 13 décembre 2026, à 67 %, un accord de coalition avec LFI.",
+  "parcours": [
+    {
+      "debut": "1986-09-28",
+      "fin": "2000-04-27",
+      "fonction": "Sénateur de l'Essonne (élu en 1986, réélu en 1995)"
+    },
+    {
+      "debut": "2000",
+      "fin": "2002",
+      "fonction": "Ministre délégué à l'Enseignement professionnel (gouvernement de Lionel Jospin)"
+    },
+    {
+      "debut": "2004-09-26",
+      "fin": "2010-01-07",
+      "fonction": "Sénateur de l'Essonne"
+    },
+    {
+      "debut": "2009-07-14",
+      "fin": "2017-06-18",
+      "fonction": "Député européen (groupe de la Gauche unitaire européenne)"
+    },
+    {
+      "debut": "2017-06-21",
+      "fin": "2022-06-21",
+      "fonction": "Député de la 4e circonscription des Bouches-du-Rhône"
+    },
+    {
+      "debut": "2017-06-27",
+      "fin": "2021-10-11",
+      "fonction": "Président du groupe La France insoumise à l'Assemblée nationale"
+    },
+    {
+      "debut": "2026-05-03",
+      "fin": null,
+      "fonction": "Candidat de La France insoumise à l'élection présidentielle de 2027"
+    }
+  ],
+  "programme": [
+    {
+      "theme": "Économie et pouvoir d'achat",
+      "propositions": [
+        {
+          "titre": "SMIC à 1 700 euros net",
+          "detail": "Porter immédiatement le SMIC mensuel à 1 700 euros net et indexer les salaires sur l'inflation, dans le privé comme dans la fonction publique.",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « Partager les richesses »",
+            "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+            "date": "2026-11-06"
+          }
+        },
+        {
+          "titre": "ISF climatique et héritage maximal",
+          "detail": "Rétablir un impôt sur la fortune avec un volet climatique, créer un impôt sur le revenu à 14 tranches, supprimer la flat tax et instaurer un héritage maximal de 12 millions d'euros.",
+          "source": {
+            "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+            "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+            "date": "2026-11-06"
+          }
+        },
+        {
+          "titre": "Encadrer les prix de première nécessité",
+          "detail": "Encadrer le prix des produits alimentaires de première nécessité, interdire la « réduflation » et créer une garantie d'autonomie au niveau du seuil de pauvreté (1 337 euros pour une personne seule).",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « À chacun selon ses besoins »",
+            "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+            "date": "2026-11-06"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Travail et retraites",
+      "propositions": [
+        {
+          "titre": "Abroger la retraite à 64 ans, puis revenir à 60 ans",
+          "detail": "Abroger la réforme portant l'âge de départ à 64 ans, puis abaisser l'âge jusqu'à restaurer la retraite à 60 ans à taux plein pour 40 annuités de cotisation.",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « À chacun selon ses besoins »",
+            "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+            "date": "2026-11-06"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Sécurité et justice",
+      "propositions": [
+        {
+          "titre": "Police de proximité, fin des BAC et de la BRAV-M",
+          "detail": "Rétablir la police de proximité et démanteler les brigades anticriminalité (BAC) et les brigades de répression des actions violentes motorisées (BRAV-M).",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « Libertés publiques et sûreté »",
+            "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+            "date": "2026-11-06"
+          }
+        },
+        {
+          "titre": "Remplacer l'IGPN par une autorité indépendante",
+          "detail": "Supprimer les inspections générales de la police et de la gendarmerie (IGPN, IGGN) au profit d'une autorité indépendante rattachée au Défenseur des droits, dotée d'un pouvoir de sanction disciplinaire.",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « Libertés publiques et sûreté »",
+            "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+            "date": "2026-11-06"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Immigration",
+      "propositions": [
+        {
+          "titre": "Régularisations ciblées",
+          "detail": "Régulariser les travailleurs, les étudiants et les parents d'enfants scolarisés sans papiers ; faire de la carte de séjour de dix ans le titre de référence.",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « Les nouvelles coopérations de la diplomatie altermondialiste »",
+            "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+            "date": "2026-11-06"
+          }
+        },
+        {
+          "titre": "Refus du pacte européen sur la migration et l'asile",
+          "detail": "Refuser l'application du pacte européen sur la migration et l'asile et abroger les dernières lois sur l'asile et l'immigration ainsi que la circulaire dite « Retailleau ».",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « Les nouvelles coopérations de la diplomatie altermondialiste »",
+            "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+            "date": "2026-11-06"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Écologie et énergie",
+      "propositions": [
+        {
+          "titre": "Sortie progressive du nucléaire",
+          "detail": "Sortir progressivement du nucléaire et atteindre 100 % d'énergies renouvelables « au plus tard en 2060 » ; réduire de 65 % les émissions de gaz à effet de serre d'ici 2033.",
+          "source": {
+            "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+            "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+            "date": "2026-11-06"
+          }
+        },
+        {
+          "titre": "Interdire les vols de nuit",
+          "detail": "Interdire les vols de nuit dans tous les aéroports français entre 23 heures et 6 heures (mesure nouvelle du programme 2027).",
+          "source": {
+            "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+            "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+            "date": "2026-11-06"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Santé",
+      "propositions": [
+        {
+          "titre": "« 100 % Sécu »",
+          "detail": "Rembourser à 100 % les soins de santé prescrits en intégrant les assurances maladie complémentaires dans la Sécurité sociale.",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « À chacun selon ses besoins »",
+            "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+            "date": "2026-11-06"
+          }
+        },
+        {
+          "titre": "Psychothérapie remboursée pour les moins de 26 ans",
+          "detail": "Rembourser les séances de psychothérapie pour les moins de 26 ans (mesure nouvelle du programme 2027).",
+          "source": {
+            "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+            "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+            "date": "2026-11-06"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Éducation",
+      "propositions": [
+        {
+          "titre": "Gratuité réelle de l'école publique",
+          "detail": "Rendre gratuits la cantine, le transport, les activités périscolaires, les manuels et les fournitures ; étendre la scolarité obligatoire à 18 ans.",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « Élever le niveau d'éducation et de savoirs »",
+            "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+            "date": "2026-11-06"
+          }
+        },
+        {
+          "titre": "Fin de Parcoursup",
+          "detail": "Garantir à tous les bacheliers l'accès sans sélection à la formation de leur choix en démantelant Parcoursup.",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « Élever le niveau d'éducation et de savoirs »",
+            "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+            "date": "2026-11-06"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Institutions et démocratie",
+      "propositions": [
+        {
+          "titre": "Constituante pour une 6e République",
+          "detail": "Convoquer une Assemblée constituante, par référendum, pour rédiger une nouvelle Constitution elle-même soumise à référendum.",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « Le pouvoir au peuple »",
+            "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+            "date": "2026-11-06"
+          }
+        },
+        {
+          "titre": "Proportionnelle et fin du 49.3",
+          "detail": "Élire l'Assemblée nationale à la proportionnelle et abolir les procédures de « votes forcés » comme l'article 49.3.",
+          "source": {
+            "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+            "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+            "date": "2026-11-06"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Europe",
+      "propositions": [
+        {
+          "titre": "Désobéir aux règles européennes jugées bloquantes",
+          "detail": "Faire voter par le Parlement français un moratoire sur certaines règles de l'UE (libre circulation sans limite des capitaux, règles de concurrence appliquées aux services publics, accords de libre-échange), sans sortir de l'UE ni de la zone euro.",
+          "source": {
+            "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+            "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+            "date": "2026-11-06"
+          }
+        },
+        {
+          "titre": "Réformer le rôle de la BCE",
+          "detail": "Proposer de modifier les traités et le statut de la Banque centrale européenne pour lui permettre d'acheter directement de la dette publique, et « geler » la part de dette française qu'elle détient.",
+          "source": {
+            "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+            "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+            "date": "2026-11-06"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "International et défense",
+      "propositions": [
+        {
+          "titre": "Sortie de l'OTAN",
+          "detail": "Se retirer immédiatement du commandement intégré de l'OTAN puis, par étapes, de l'organisation elle-même.",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « Une France indépendante au service de la paix »",
+            "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+            "date": "2026-11-06"
+          }
+        },
+        {
+          "titre": "Refus des 5 % du PIB pour la défense",
+          "detail": "Rejeter l'objectif de 5 % du PIB consacré aux dépenses de défense, présenté comme exigé par les États-Unis.",
+          "source": {
+            "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+            "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+            "date": "2026-11-06"
+          }
+        }
+      ]
+    }
+  ],
+  "votes": [
+    {
+      "date": "2017-07-13",
+      "institution": "AN",
+      "texte": "Projet de loi d'habilitation à réformer le code du travail par ordonnances (première lecture)",
+      "vote": "contre",
+      "explication": "Ce texte autorisait le gouvernement à réformer le droit du travail par ordonnances.",
+      "source": {
+        "nom": "NosDéputés.fr — Scrutin n° 49",
+        "url": "https://2017-2022.nosdeputes.fr/15/scrutin/49",
+        "date": "2017-07-13"
+      }
+    },
+    {
+      "date": "2018-04-22",
+      "institution": "AN",
+      "texte": "Projet de loi pour une immigration maîtrisée, un droit d'asile effectif et une intégration réussie (première lecture)",
+      "vote": "contre",
+      "explication": "Loi asile et immigration portée par le ministre de l'Intérieur Gérard Collomb.",
+      "source": {
+        "nom": "NosDéputés.fr — Scrutin n° 578",
+        "url": "https://2017-2022.nosdeputes.fr/15/scrutin/578",
+        "date": "2018-04-22"
+      }
+    },
+    {
+      "date": "2019-07-23",
+      "institution": "AN",
+      "texte": "Ratification de l'accord commercial entre l'Union européenne et le Canada (CETA)",
+      "vote": "contre",
+      "explication": "Ce texte autorisait la ratification par la France de l'accord de libre-échange UE-Canada.",
+      "source": {
+        "nom": "NosDéputés.fr — Scrutin n° 2059",
+        "url": "https://2017-2022.nosdeputes.fr/15/scrutin/2059",
+        "date": "2019-07-23"
+      }
+    },
+    {
+      "date": "2020-03-03",
+      "institution": "AN",
+      "texte": "Motion de censure de la gauche après le recours au 49.3 sur la réforme des retraites",
+      "vote": "pour",
+      "explication": "Motion déposée par les groupes communiste, insoumis et socialiste contre le gouvernement d'Édouard Philippe après l'usage du 49.3 sur le système universel de retraite.",
+      "source": {
+        "nom": "NosDéputés.fr — Scrutin n° 2707",
+        "url": "https://2017-2022.nosdeputes.fr/15/scrutin/2707",
+        "date": "2020-03-03"
+      }
+    },
+    {
+      "date": "2020-11-24",
+      "institution": "AN",
+      "texte": "Proposition de loi relative à la sécurité globale (première lecture)",
+      "vote": "contre",
+      "explication": "Ce texte encadrait notamment la diffusion d'images de policiers et l'usage des drones.",
+      "source": {
+        "nom": "NosDéputés.fr — Scrutin n° 3254",
+        "url": "https://2017-2022.nosdeputes.fr/15/scrutin/3254",
+        "date": "2020-11-24"
+      }
+    },
+    {
+      "date": "2021-02-16",
+      "institution": "AN",
+      "texte": "Projet de loi confortant le respect des principes de la République (première lecture)",
+      "vote": "contre",
+      "explication": "Loi dite « séparatisme » sur les associations, les cultes et l'instruction en famille.",
+      "source": {
+        "nom": "NosDéputés.fr — Scrutin n° 3421",
+        "url": "https://2017-2022.nosdeputes.fr/15/scrutin/3421",
+        "date": "2021-02-16"
+      }
+    },
+    {
+      "date": "2021-06-29",
+      "institution": "AN",
+      "texte": "Projet de loi relatif à la bioéthique (lecture définitive)",
+      "vote": "pour",
+      "explication": "Ce texte ouvrait la procréation médicalement assistée (PMA) aux couples de femmes et aux femmes seules.",
+      "source": {
+        "nom": "NosDéputés.fr — Scrutin n° 3855",
+        "url": "https://2017-2022.nosdeputes.fr/15/scrutin/3855",
+        "date": "2021-06-29"
+      }
+    },
+    {
+      "date": "2022-01-05",
+      "institution": "AN",
+      "texte": "Projet de loi renforçant les outils de gestion de la crise sanitaire (première lecture)",
+      "vote": "contre",
+      "explication": "Ce texte transformait le passe sanitaire en passe vaccinal.",
+      "source": {
+        "nom": "NosDéputés.fr — Scrutin n° 4279",
+        "url": "https://2017-2022.nosdeputes.fr/15/scrutin/4279",
+        "date": "2022-01-05"
+      }
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Guerre en Ukraine",
+      "position": "Condamne l'invasion russe et propose un cadre diplomatique pour obtenir un cessez-le-feu, le retrait des troupes russes et des négociations de paix reposant sur des garanties de sécurité collective.",
+      "evolution": null,
+      "source": {
+        "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+        "date": "2026-11-06"
+      }
+    },
+    {
+      "sujet": "OTAN et défense",
+      "position": "Veut sortir la France du commandement intégré de l'OTAN puis de l'organisation, et rejette l'objectif de 5 % du PIB pour la défense.",
+      "evolution": null,
+      "source": {
+        "nom": "Mélenchon 2027 — L'Avenir en commun, « Une France indépendante au service de la paix »",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "date": "2026-11-06"
+      }
+    },
+    {
+      "sujet": "Israël et Palestine",
+      "position": "Défend la souveraineté de l'État de Palestine sur l'ensemble des territoires occupés depuis 1967.",
+      "evolution": "Le programme 2027 ajoute la possibilité d'autres solutions, comme un « État binational égalitaire », absente de la version de 2022 selon LCP.",
+      "source": {
+        "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+        "date": "2026-11-06"
+      }
+    },
+    {
+      "sujet": "Nucléaire et énergie",
+      "position": "Prône une sortie progressive du nucléaire et 100 % d'énergies renouvelables.",
+      "evolution": "L'échéance du 100 % renouvelable passe de 2050 (programme 2022) à « au plus tard en 2060 » dans le programme 2027.",
+      "source": {
+        "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+        "date": "2026-11-06"
+      }
+    },
+    {
+      "sujet": "Union européenne",
+      "position": "Ne veut sortir ni de l'UE ni de la zone euro, mais appliquer son programme même lorsque les traités ne le permettent pas.",
+      "evolution": null,
+      "source": {
+        "nom": "Mélenchon 2027 — L'Avenir en commun, « Se libérer du libéralisme en Europe »",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+        "date": "2026-11-06"
+      }
+    },
+    {
+      "sujet": "Nouvelle-Calédonie",
+      "position": "Propose l'accession de la Kanaky-Nouvelle-Calédonie à l'indépendance au 1er janvier 2028, par un référendum national ouvrant la voie à une consultation locale.",
+      "evolution": null,
+      "source": {
+        "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+        "date": "2026-11-06"
+      }
+    }
+  ],
+  "controverses": [
+    {
+      "titre": "Messages antisémites relayés sur ses comptes Facebook (décembre 2026)",
+      "resume": "Le 9 décembre 2026, Mediapart a publié une enquête recensant au moins six messages antisémites ou complotistes relayés entre juin et septembre 2026 sur les comptes Facebook officiel et personnel de Jean-Luc Mélenchon ; la plupart ont été supprimés. L'enquête n'établit pas qu'il en est l'auteur. LFI parle d'« erreurs » de partage commises par ses modérateurs, sans intention malveillante, et Jean-Luc Mélenchon a dénoncé une « campagne d'accusation d'antisémitisme ».",
+      "sources": [
+        {
+          "nom": "franceinfo — Ce que l'on sait des messages antisémites relayés sur les comptes Facebook de Jean-Luc Mélenchon",
+          "url": "https://www.franceinfo.fr/politique/melenchon/ce-que-l-on-sait-des-messages-antisemites-relayes-sur-les-comptes-facebook-de-jean-luc-melenchon_8323215.html",
+          "date": "2026-12-10"
+        },
+        {
+          "nom": "Public Sénat — 67 % des adhérents écologistes approuvent la coalition avec LFI",
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "titre": "Condamnation après la perquisition au siège de LFI (2018-2019)",
+      "resume": "Lors des perquisitions du 16 octobre 2018 au siège de La France insoumise, menées dans le cadre d'enquêtes judiciaires, des altercations ont opposé des insoumis aux policiers et au parquet. Le 9 décembre 2019, le tribunal correctionnel de Bobigny a condamné Jean-Luc Mélenchon à trois mois de prison avec sursis et 8 000 euros d'amende pour intimidation et rébellion. Il a dénoncé « un jugement politique ».",
+      "sources": [
+        {
+          "nom": "Le Parisien — Jean-Luc Mélenchon condamné à trois mois de prison avec sursis pour rébellion et provocation",
+          "url": "https://www.leparisien.fr/politique/jean-luc-melenchon-condamne-a-trois-mois-de-prison-avec-sursis-pour-rebellion-et-provocation-09-12-2019-8212674.php",
+          "date": "2019-12-09"
+        },
+        {
+          "nom": "20 Minutes — Des altercations entre Insoumis et policiers pendant les perquisitions",
+          "url": "https://www.20minutes.fr/politique/2355687-20181017-video-perquisitions-chez-melenchon-lfi-images-altercations-policiers",
+          "date": "2018-10-17"
+        }
+      ]
+    }
+  ],
+  "soutiens": [
+    {
+      "nom": "Stéphane Peu et une partie du groupe GDR",
+      "qualite": "Président du groupe Gauche démocrate et républicaine (communistes et ultramarins) à l'Assemblée ; quatre des huit députés communistes et cinq élus ultramarins ont signé l'appel",
+      "date": "2026-11-05",
+      "source": {
+        "nom": "LCP — La moitié des députés communistes choisit Jean-Luc Mélenchon plutôt que Fabien Roussel",
+        "url": "https://lcp.fr/actualites/presidentielle-la-moitie-des-deputes-communistes-choisit-jean-luc-melenchon-plutot-que",
+        "date": "2026-11-05"
+      }
+    },
+    {
+      "nom": "FLNKS",
+      "qualite": "Front de libération nationale kanak et socialiste (Nouvelle-Calédonie), après l'Union calédonienne",
+      "date": "2026-11-06",
+      "source": {
+        "nom": "Outre-mer La 1ère — Le FLNKS annonce son soutien à Jean-Luc Mélenchon",
+        "url": "https://la1ere.franceinfo.fr/nouvellecaledonie/le-flnks-annonce-apres-l-uc-son-soutien-a-jean-luc-melenchon-pour-l-election-presidentielle-2027-1755039.html",
+        "date": "2026-11-06"
+      }
+    },
+    {
+      "nom": "Les Écologistes",
+      "qualite": "Parti écologiste dirigé par Marine Tondelier ; accord de coalition approuvé par 67 % des adhérents votants, Marine Tondelier renonce à sa candidature",
+      "date": "2026-12-13",
+      "source": {
+        "nom": "Public Sénat — 67 % des adhérents écologistes approuvent la coalition avec LFI",
+        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+        "date": "2026-12-13"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "nom": "ICI (AFP) — Jean-Luc Mélenchon annonce sa candidature",
+      "url": "https://www.ici.fr/infos/politique/presidentielle-2027-le-leader-de-la-france-insoumise-jean-luc-melenchon-annonce-sa-candidature-4996007",
+      "date": "2026-05-03"
+    },
+    {
+      "nom": "Sénat — Fiche d'ancien sénateur de Jean-Luc Mélenchon",
+      "url": "https://www.senat.fr/senateur/melenchon_jean_luc86039k.html",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Assemblée nationale — Fiche de Jean-Luc Mélenchon",
+      "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA2150",
+      "date": "2022-06-21"
+    },
+    {
+      "nom": "Assemblée nationale — Fonctions de Jean-Luc Mélenchon (15e législature)",
+      "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA2150/fonctions?archive=oui",
+      "date": "2022-06-21"
+    },
+    {
+      "nom": "Parlement européen — Historique de Jean-Luc Mélenchon (7e législature)",
+      "url": "https://www.europarl.europa.eu/meps/fr/96742/JEAN-LUC_MELENCHON/history/7",
+      "date": "2014-06-30"
+    },
+    {
+      "nom": "Parlement européen — Historique de Jean-Luc Mélenchon (8e législature)",
+      "url": "https://www.europarl.europa.eu/meps/fr/96742/JEAN-LUC_MELENCHON/history/8",
+      "date": "2017-06-18"
+    },
+    {
+      "nom": "Le Monde — Jean-Luc Mélenchon quitte le PS",
+      "url": "https://www.lemonde.fr/politique/article/2008/11/07/jean-luc-melenchon-quitte-le-ps_1115955_823448.html",
+      "date": "2008-11-07"
+    },
+    {
+      "nom": "Conseil constitutionnel — Décision n° 2012-152 PDR (résultats du premier tour 2012)",
+      "url": "https://www.conseil-constitutionnel.fr/decision/2012/2012152PDR.htm",
+      "date": "2012-04-25"
+    },
+    {
+      "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+      "date": "2026-11-06"
+    },
+    {
+      "nom": "LCP — La moitié des députés communistes choisit Jean-Luc Mélenchon plutôt que Fabien Roussel",
+      "url": "https://lcp.fr/actualites/presidentielle-la-moitie-des-deputes-communistes-choisit-jean-luc-melenchon-plutot-que",
+      "date": "2026-11-05"
+    },
+    {
+      "nom": "Outre-mer La 1ère — Le FLNKS annonce son soutien à Jean-Luc Mélenchon",
+      "url": "https://la1ere.franceinfo.fr/nouvellecaledonie/le-flnks-annonce-apres-l-uc-son-soutien-a-jean-luc-melenchon-pour-l-election-presidentielle-2027-1755039.html",
+      "date": "2026-11-06"
+    },
+    {
+      "nom": "Public Sénat — 67 % des adhérents écologistes approuvent la coalition avec LFI",
+      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+      "date": "2026-12-13"
+    },
+    {
+      "nom": "franceinfo (AFP) — Les militants des Écologistes approuvent à 67 % le ralliement à Mélenchon",
+      "url": "https://www.franceinfo.fr/elections/les-militants-des-ecologistes-approuvent-a-67-le-ralliement-a-jean-luc-melenchon-pour-la-presidentielle_8327481.html",
+      "date": "2026-12-13"
+    },
+    {
+      "nom": "Mélenchon 2027 — Les accords de coalition",
+      "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+      "date": "2026-12-01"
+    },
+    {
+      "nom": "franceinfo — En meeting en Martinique, Mélenchon cible David Lisnard",
+      "url": "https://www.franceinfo.fr/politique/melenchon/cet-homme-a-decide-de-tout-detruire-autour-de-lui-en-meeting-en-martinique-jean-luc-melenchon-cible-david-lisnard_8328309.html",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "France 24 — Jean-Luc Mélenchon officialise sa candidature à l'élection présidentielle de 2027",
+      "url": "https://www.france24.com/fr/france/20260503-jean-luc-m%C3%A9lenchon-lfi-officialise-sa-candidature-%C3%A0-l-%C3%A9lection-pr%C3%A9sidentielle-de-2027",
+      "date": "2026-05-03"
+    },
+    {
+      "nom": "franceinfo — « Oui, je suis candidat », annonce Jean-Luc Mélenchon",
+      "url": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-invite-du-20-heures-de-tf1-dimanche-doit-officialiser-sa-candidature-pour-la-presidentielle-2027_7980578.html",
+      "date": "2026-05-03"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+}

@@ -1,0 +1,219 @@
+{
+  "id": "rdc-est-ebola",
+  "titre": "RDC : guerre dans l'Est et épidémie d'Ebola",
+  "region": "Afrique",
+  "type": "conflit",
+  "chaud": true,
+  "en_bref": "- L'est de la République démocratique du Congo (Nord-Kivu, Sud-Kivu, Ituri) cumule **guerre** et **épidémie d'Ebola**.\n- Le **M23**, soutenu par le Rwanda selon l'ONU, tient **Goma et Bukavu** depuis début 2025. Depuis le 12 octobre 2026, il fait partie du **FRN**, dirigé par l'ancien président **Joseph Kabila**.\n- Le FRN avance vers **Uvira** : au moins **156 000 déplacés** depuis le 20 novembre 2026.\n- **Ebola** (souche Bundibugyo, sans vaccin homologué) : **13 037 cas confirmés et 6 495 décès** depuis mai 2026.\n- Les accords de **Washington** (RDC-Rwanda) et de **Doha** (RDC-M23) n'ont pas arrêté les combats ; l'**OMS réclame une trêve de six mois**.",
+  "contexte": "**Une région en guerre depuis trente ans.** L'est de la RDC, riche en minerais et frontalier du Rwanda, de l'Ouganda et du Burundi, connaît des conflits à répétition depuis le génocide de 1994 au Rwanda. Des dizaines de groupes armés s'y affrontent, souvent financés par le trafic de minerais selon l'ONU. Le Rwanda dit se sentir menacé par les FDLR, un groupe armé formé en 2000 à partir d'anciens soldats rwandais et de miliciens Interahamwe impliqués dans le génocide. Kinshasa et l'ONU accusent de leur côté le Rwanda de soutenir la rébellion du M23, ce que Kigali dément.\n\n**2025 : l'offensive du M23 et les accords de paix.** Fin janvier 2025, l'AFC/M23 s'empare de Goma, capitale du Nord-Kivu, puis le 16 février de Bukavu, capitale du Sud-Kivu, avec l'appui de l'armée rwandaise selon l'ONU. Deux médiations s'ouvrent : à Washington entre la RDC et le Rwanda (accord de paix du 27 juin 2025, puis « accords de Washington » signés par les présidents Tshisekedi et Kagame le 4 décembre 2025, avec un partenariat sur les minerais) ; à Doha, sous l'égide du Qatar, entre Kinshasa et le M23 (accord-cadre du 15 novembre 2025). Sur le terrain, les combats continuent : en décembre 2025, le M23 prend Uvira, avant de s'en retirer en janvier 2026 sous la pression internationale.\n\n**2026 : des accords bloqués et un nouveau mouvement, le FRN.** La RDC et le Rwanda ne s'entendent pas sur l'application des accords : Kigali rejette le protocole de désarmement conclu le 28 juillet 2026 par Kinshasa avec une faction des FDLR. Les États-Unis sanctionnent l'armée rwandaise en mars 2026, puis le ministère rwandais de la Défense le 28 octobre, ce que Kigali conteste. Le 12 octobre 2026, à Goma, l'AFC/M23 se fond dans le Front pour la refondation de la nation (FRN), présidé par Joseph Kabila, ex-président (2001-2019) condamné à mort par contumace en septembre 2025 pour trahison et crimes de guerre. Fin novembre, le FRN avance dans la plaine de la Ruzizi vers Uvira : au moins 156 000 personnes ont fui depuis le 20 novembre. En Ituri, la Convention pour la révolution populaire (CRP) de Thomas Lubanga affronte l'armée près de Bunia, et les ADF, liées à l'État islamique, ont tué plus de 200 civils en novembre selon la mission de l'ONU (MONUSCO).\n\n**Une épidémie d'Ebola hors de contrôle.** Le 15 mai 2026, une épidémie d'Ebola due au virus Bundibugyo est confirmée en Ituri, dans les zones de santé de Bunia, Rwampara et Mongbwalu (zone minière). Le 17 mai, l'OMS la déclare urgence de santé publique de portée internationale. Il n'existe ni vaccin ni traitement homologué contre cette souche ; un essai de vaccin candidat a démarré le 30 novembre 2026. Au 11 décembre, les autorités congolaises comptaient 13 037 cas confirmés et 6 495 décès (une létalité proche de 50 %) dans huit provinces. L'Ituri et le Nord-Kivu concentrent 94 % des cas. Des cas sans transmission locale ont aussi été confirmés au Kenya et au Nigeria.\n\n**Quand la guerre nourrit l'épidémie (situation au 14 décembre 2026).** Selon l'OMS, la transmission est stoppée dans quatre des huit provinces touchées, mais continue dans les quatre où l'on se bat. Centres de santé fermés ou déplacés, routes coupées, 119 attaques contre des services de santé recensées : la riposte est entravée. Le 9 décembre, le directeur général de l'OMS a demandé au Conseil de sécurité une trêve humanitaire d'au moins six mois, en affirmant que « le meilleur traitement, c'est la paix ». La RDC comptait plus de 6 millions de déplacés fin juin 2026, et 18,5 millions de personnes ont besoin d'aide humanitaire.",
+  "acteurs": [
+    {
+      "nom": "Gouvernement congolais (président Félix Tshisekedi)",
+      "role": "Pouvoir central à Kinshasa et armée congolaise (FARDC)",
+      "position": "Accuse le Rwanda de soutenir le M23. A signé les accords de Washington et de Doha. Considère le FRN comme la simple continuation de la coalition AFC/M23."
+    },
+    {
+      "nom": "FRN (Front pour la refondation de la nation, ex-AFC/M23)",
+      "role": "Mouvement politico-militaire créé le 12 octobre 2026 à Goma, présidé par Joseph Kabila",
+      "position": "Veut renverser le pouvoir de Kinshasa « par tous les moyens y compris la force ». Contrôle Goma et Bukavu, avance vers Uvira. Dit reprendre les engagements de l'AFC/M23 dans le processus de Doha."
+    },
+    {
+      "nom": "Rwanda (président Paul Kagame)",
+      "role": "Voisin de l'est, soutien du M23 selon l'ONU et les États-Unis",
+      "position": "Dément soutenir le M23 et rejette les sanctions américaines. Conditionne son désengagement à la neutralisation des FDLR, qu'il juge menaçantes pour sa sécurité."
+    },
+    {
+      "nom": "FDLR",
+      "role": "Groupe armé hutu rwandais présent en RDC, formé en 2000",
+      "position": "Au cœur du désaccord RDC-Rwanda : Kinshasa a signé un protocole de désarmement avec une de ses factions en juillet 2026, Kigali exige sa neutralisation complète."
+    },
+    {
+      "nom": "CRP (Convention pour la révolution populaire)",
+      "role": "Groupe armé de l'Ituri fondé par Thomas Lubanga, condamné par la CPI en 2012 pour l'enrôlement d'enfants soldats",
+      "position": "A lancé une offensive en novembre 2026 jusqu'aux portes de Bunia, puis a suspendu sa marche le 24 novembre en invoquant une médiation ougandaise ; les combats ont repris depuis, au cœur de la zone d'Ebola."
+    },
+    {
+      "nom": "ADF (Forces démocratiques alliées)",
+      "role": "Groupe armé affilié à l'organisation État islamique, actif au Nord-Kivu et en Ituri",
+      "position": "Hors de tout processus de paix. Plus de 200 civils tués en novembre 2026 selon la MONUSCO."
+    },
+    {
+      "nom": "OMS (directeur général Tedros Adhanom Ghebreyesus)",
+      "role": "Coordonne la riposte internationale à Ebola",
+      "position": "Juge l'épidémie impossible à enrayer dans les zones de combat et réclame une trêve humanitaire d'au moins six mois."
+    },
+    {
+      "nom": "États-Unis et Qatar",
+      "role": "Médiateurs : Washington entre la RDC et le Rwanda, Doha entre Kinshasa et le M23",
+      "position": "Défendent leurs accords malgré la poursuite des combats. Les États-Unis ont sanctionné l'armée et le ministère de la Défense rwandais, ainsi que Joseph Kabila, et ont signé un partenariat minier avec Kinshasa."
+    }
+  ],
+  "chronologie": [
+    {
+      "date": "2025-01-27",
+      "evenement": "L'AFC/M23 s'empare de Goma, capitale du Nord-Kivu."
+    },
+    {
+      "date": "2025-02-16",
+      "evenement": "Le M23 prend Bukavu, capitale du Sud-Kivu."
+    },
+    {
+      "date": "2025-06-27",
+      "evenement": "Accord de paix entre la RDC et le Rwanda, sous l'égide des États-Unis."
+    },
+    {
+      "date": "2025-11-15",
+      "evenement": "Kinshasa et le M23 signent à Doha un accord-cadre de paix, sous médiation du Qatar."
+    },
+    {
+      "date": "2025-12-04",
+      "evenement": "Félix Tshisekedi et Paul Kagame signent les « accords de Washington » à la Maison-Blanche."
+    },
+    {
+      "date": "2025-12",
+      "evenement": "Le M23 s'empare d'Uvira, puis s'en retire en janvier 2026 sous la pression internationale."
+    },
+    {
+      "date": "2026-05-15",
+      "evenement": "Confirmation d'une épidémie d'Ebola (virus Bundibugyo) en Ituri."
+    },
+    {
+      "date": "2026-05-17",
+      "evenement": "L'OMS déclare l'épidémie urgence de santé publique de portée internationale."
+    },
+    {
+      "date": "2026-07-28",
+      "evenement": "Kinshasa signe un protocole de désarmement avec une faction des FDLR ; Kigali le rejette."
+    },
+    {
+      "date": "2026-10-12",
+      "evenement": "Création à Goma du FRN, présidé par Joseph Kabila, qui absorbe l'AFC/M23."
+    },
+    {
+      "date": "2026-10-28",
+      "evenement": "Les États-Unis sanctionnent le ministère rwandais de la Défense pour son soutien présumé au M23."
+    },
+    {
+      "date": "2026-11-20",
+      "evenement": "Début d'une vague de déplacements dans le territoire d'Uvira face à l'avancée du FRN (au moins 156 000 personnes)."
+    },
+    {
+      "date": "2026-11-24",
+      "evenement": "En Ituri, la CRP de Thomas Lubanga suspend sa marche sur Bunia ; les combats reprennent ensuite."
+    },
+    {
+      "date": "2026-12-09",
+      "evenement": "Devant le Conseil de sécurité, l'OMS réclame une trêve humanitaire d'au moins six mois."
+    },
+    {
+      "date": "2026-12-11",
+      "evenement": "Ebola dépasse les 13 000 cas confirmés : 13 037 cas et 6 495 décès."
+    }
+  ],
+  "enjeux": [
+    {
+      "titre": "Arrêter Ebola en pleine guerre",
+      "texte": "Sans vaccin homologué contre la souche Bundibugyo, la riposte repose sur le dépistage, le suivi des contacts et l'isolement des malades, impossibles là où l'on se bat. L'OMS estime qu'une trêve est la condition pour enrayer l'épidémie, qui menace aussi les pays voisins."
+    },
+    {
+      "titre": "Le face-à-face RDC-Rwanda",
+      "texte": "Les accords de Washington devaient régler la question des FDLR et le retrait des forces rwandaises. Un an après, chacun accuse l'autre de ne pas tenir ses engagements, et les sanctions américaines contre le Rwanda n'ont pas changé la situation sur le terrain."
+    },
+    {
+      "titre": "Kabila et le FRN : une crise politique nationale",
+      "texte": "En prenant la tête de l'ex-M23, un ancien président transforme une rébellion régionale en défi direct au pouvoir de Kinshasa. Cela complique les négociations de Doha et fait craindre une extension de la guerre."
+    },
+    {
+      "titre": "Les minerais, carburant du conflit",
+      "texte": "Le trafic des minerais de l'Est finance les groupes armés selon l'ONU. Les États-Unis ont lié la paix à un partenariat sur les minerais critiques avec Kinshasa, ce qui fait de la région un enjeu économique international."
+    },
+    {
+      "titre": "Une urgence humanitaire géante",
+      "texte": "Plus de 6 millions de déplacés, 18,5 millions de personnes ayant besoin d'aide, un plan d'aide 2026 financé à 53 % : les violences coupent l'accès aux soins, et des réfugiés passent au Burundi depuis la région d'Uvira."
+    }
+  ],
+  "carte": {
+    "centre": [
+      -0.8,
+      29.5
+    ],
+    "zoom": 6,
+    "points": [
+      {
+        "nom": "Goma",
+        "lat": -1.68,
+        "lon": 29.22,
+        "note": "Capitale du Nord-Kivu, aux mains du M23 depuis janvier 2025 ; lieu de création du FRN."
+      },
+      {
+        "nom": "Bukavu",
+        "lat": -2.51,
+        "lon": 28.86,
+        "note": "Capitale du Sud-Kivu, prise par le M23 en février 2025."
+      },
+      {
+        "nom": "Uvira",
+        "lat": -3.4,
+        "lon": 29.14,
+        "note": "Ville du Sud-Kivu, à la frontière du Burundi, menacée par l'avancée du FRN."
+      },
+      {
+        "nom": "Bunia",
+        "lat": 1.56,
+        "lon": 30.25,
+        "note": "Capitale de l'Ituri, épicentre d'Ebola, proche des combats entre l'armée et la CRP."
+      },
+      {
+        "nom": "Mongbwalu",
+        "lat": 1.95,
+        "lon": 30.04,
+        "note": "Zone minière de l'Ituri, l'un des premiers foyers de l'épidémie en mai 2026."
+      },
+      {
+        "nom": "Beni",
+        "lat": 0.49,
+        "lon": 29.47,
+        "note": "Nord-Kivu : foyer d'Ebola et zone d'attaques des ADF."
+      },
+      {
+        "nom": "Kigali",
+        "lat": -1.95,
+        "lon": 30.06,
+        "note": "Capitale du Rwanda, accusé de soutenir le M23."
+      }
+    ]
+  },
+  "pour_aller_plus_loin": [
+    {
+      "nom": "ONU Info — RDC : Ebola dépasse les 13.000 cas, les violences compliquent la riposte",
+      "url": "https://news.un.org/fr/story/2026/12/1159996",
+      "date": "2026-12-11"
+    },
+    {
+      "nom": "ONU Info — Ebola en RDC : face à une épidémie hors de contrôle, l'OMS réclame six mois de trêve",
+      "url": "https://news.un.org/fr/story/2026/12/1159983",
+      "date": "2026-12-09"
+    },
+    {
+      "nom": "Al Jazeera — Fears of another rebel takeover in DRC grow as fighting nears Uvira",
+      "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira",
+      "date": "2026-12-06"
+    },
+    {
+      "nom": "OMS — Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+      "date": "2026-12-04"
+    },
+    {
+      "nom": "Al Jazeera — Rwanda and DRC: What is holding up the Washington peace process?",
+      "url": "https://www.aljazeera.com/news/2026/11/18/rwanda-and-drc-what-is-holding-up-the-washington-peace-process",
+      "date": "2026-11-18"
+    },
+    {
+      "nom": "France 24 — RD Congo : l'ex-président Joseph Kabila et l'AFC/M23 s'allient dans un mouvement politico-militaire",
+      "url": "https://www.france24.com/fr/afrique/20261012-rd-congo-ex-president-joseph-kabila-m23-alliance-front-refondation-nation-tshisekedi",
+      "date": "2026-10-12"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:00:00+01:00"
+}

@@ -1,0 +1,202 @@
+{
+  "id": "israel-gaza-liban",
+  "titre": "Israël, Gaza et Liban",
+  "region": "Moyen-Orient",
+  "type": "conflit",
+  "chaud": true,
+  "en_bref": "- Après l'attaque du Hamas du **7 octobre 2023**, Israël a mené une guerre dévastatrice à Gaza ; un **cessez-le-feu** est en vigueur depuis le **10 octobre 2025**, mais les frappes continuent.\n- Israël contrôle environ **65 % de la bande de Gaza** selon l'ONU ; le désarmement du Hamas et le déploiement d'une force internationale avancent lentement.\n- Le **10 décembre 2026**, **Gadi Eisenkot**, ancien chef d'état-major, a remplacé **Benyamin Nétanyahou** comme Premier ministre, à la tête d'un gouvernement minoritaire.\n- Son gouvernement lance une **commission d'enquête d'État sur le 7-Octobre**, que Nétanyahou refusait.\n- Au **Liban**, Israël occupe une partie du sud et le **Hezbollah** est en bras de fer avec le gouvernement libanais sur son désarmement.",
+  "contexte": "**Les origines.** Le conflit israélo-palestinien oppose depuis 1948 deux peuples sur la même terre. La bande de Gaza, territoire palestinien de quelque 2 millions d'habitants, est dirigée depuis 2007 par le **Hamas**, mouvement islamiste armé. Le 7 octobre 2023, le Hamas lance une attaque sur le sud d'Israël : au moins 1 139 personnes sont tuées, en majorité des civils, et 250 sont enlevées. Israël répond par une guerre qui ravage Gaza ; selon le décompte cité par Al Jazeera, au moins 74 893 Palestiniens ont été tués depuis octobre 2023.\n\n**Le cessez-le-feu et le plan Trump.** Le 10 octobre 2025, un cessez-le-feu négocié par Donald Trump entre en vigueur. Il trace une « ligne jaune » provisoire entre zones contrôlées par Israël et par les Palestiniens. En janvier 2026, Trump crée un **Conseil de la paix** chargé de superviser l'après-guerre. Le 31 juillet 2026, le Hamas accepte une deuxième phase centrée sur son **désarmement**, en échange d'un retrait israélien progressif. Mais Israël refuse de se retirer avant le désarmement complet. Selon l'ONU (OCHA), la zone sous contrôle israélien est passée de 53 % à 65 % de Gaza depuis la trêve. Le 29 novembre 2026, Israël a approuvé un premier déploiement « pilote » de la **Force internationale de stabilisation** (soldats marocains et ougandais). Les frappes israéliennes se poursuivent et l'hiver aggrave la situation humanitaire.\n\n**Le front libanais.** Le 2 mars 2026, au début de la guerre contre l'Iran, le **Hezbollah**, allié de Téhéran, tire des roquettes sur Israël, qui envahit et occupe une large partie du Sud-Liban. L'armée israélienne y reste présente et y frappe régulièrement. À Beyrouth, le gouvernement de **Nawaf Salam** veut désarmer le Hezbollah ; depuis début décembre, le mouvement organise des manifestations massives et a bloqué le palais du gouvernement le 10 décembre.\n\n**Un nouveau pouvoir en Israël.** Aux législatives du 27 octobre 2026, le parti de centre droit **Yashar** de Gadi Eisenkot arrive en tête. Le 10 décembre, la Knesset investit son gouvernement par 58 voix contre 50, sans majorité absolue : une coalition hétéroclite, de la gauche à la droite nationaliste, avec un parti ultra-orthodoxe et le soutien extérieur du parti arabe Ra'am. Yaïr Lapid devient ministre des Affaires étrangères et Avigdor Liberman ministre de la Défense. Le nouveau gouvernement annonce une commission d'enquête d'État sur les failles du 7-Octobre et promet de lutter contre les violences de colons en Cisjordanie, tout en excluant un État palestinien dans les années à venir. Les partisans de Nétanyahou manifestent contre lui.",
+  "acteurs": [
+    {
+      "nom": "Gadi Eisenkot",
+      "role": "Premier ministre d'Israël depuis le 10 décembre 2026",
+      "position": "Ancien chef d'état-major ; promet une enquête sur le 7-Octobre et dit appliquer le plan Trump, sans « période de grâce » pour les ennemis d'Israël."
+    },
+    {
+      "nom": "Benyamin Nétanyahou",
+      "role": "Ancien Premier ministre, chef du Likoud",
+      "position": "Dans l'opposition ; ses partisans manifestent contre le nouveau gouvernement, son parti dénonce une commission politique et partiale."
+    },
+    {
+      "nom": "Yaïr Lapid",
+      "role": "Ministre israélien des Affaires étrangères",
+      "position": "Qualifie de « terroristes » les colons violents ; juge un État palestinien impossible à court terme ; veut renouer avec l'Espagne et l'Irlande."
+    },
+    {
+      "nom": "Hamas",
+      "role": "Mouvement islamiste armé palestinien",
+      "position": "A accepté un désarmement supervisé par une force internationale, à condition d'un retrait israélien progressif."
+    },
+    {
+      "nom": "Conseil de la paix",
+      "role": "Organe créé par Trump en janvier 2026",
+      "position": "Supervise le cessez-le-feu et l'après-guerre à Gaza ; son haut représentant pour Gaza est Nickolay Mladenov."
+    },
+    {
+      "nom": "Hezbollah",
+      "role": "Mouvement chiite armé libanais, allié de l'Iran",
+      "position": "Refuse de discuter de ses armes tant qu'Israël occupe le Sud-Liban ; manifeste contre le gouvernement."
+    },
+    {
+      "nom": "Nawaf Salam",
+      "role": "Premier ministre du Liban",
+      "position": "Veut le désarmement du Hezbollah et refuse de céder à la pression de la rue."
+    }
+  ],
+  "chronologie": [
+    {
+      "date": "2007",
+      "evenement": "Le Hamas prend le contrôle de la bande de Gaza."
+    },
+    {
+      "date": "2023-10-07",
+      "evenement": "Attaque du Hamas en Israël : au moins 1 139 morts et 250 otages. Début de la guerre à Gaza."
+    },
+    {
+      "date": "2025-10-10",
+      "evenement": "Entrée en vigueur du cessez-le-feu à Gaza négocié par Donald Trump."
+    },
+    {
+      "date": "2026-01",
+      "evenement": "Trump crée le Conseil de la paix pour superviser l'après-guerre à Gaza."
+    },
+    {
+      "date": "2026-03-02",
+      "evenement": "Le Hezbollah tire sur Israël au début de la guerre contre l'Iran ; Israël envahit le Sud-Liban."
+    },
+    {
+      "date": "2026-07-31",
+      "evenement": "Le Hamas accepte la deuxième phase du plan : désarmement contre retrait israélien progressif."
+    },
+    {
+      "date": "2026-10-27",
+      "evenement": "Élections législatives en Israël : le parti Yashar de Gadi Eisenkot arrive en tête."
+    },
+    {
+      "date": "2026-11-29",
+      "evenement": "Israël approuve un premier déploiement « pilote » de la force internationale à Gaza."
+    },
+    {
+      "date": "2026-12",
+      "evenement": "Au Liban, le Hezbollah lance des manifestations quotidiennes contre le gouvernement Salam."
+    },
+    {
+      "date": "2026-12-10",
+      "evenement": "Gadi Eisenkot investi Premier ministre (58 voix contre 50) : fin de l'ère Nétanyahou."
+    },
+    {
+      "date": "2026-12-13",
+      "evenement": "Yaïr Lapid qualifie de « terroristes » les colons violents et exclut un État palestinien à court terme."
+    },
+    {
+      "date": "2026-12-14",
+      "evenement": "Le gouvernement approuve une commission d'enquête d'État sur les failles du 7-Octobre."
+    }
+  ],
+  "enjeux": [
+    {
+      "titre": "Le désarmement du Hamas",
+      "texte": "C'est la condition posée par Israël à tout retrait de Gaza. Sans lui, la deuxième phase du plan Trump reste bloquée."
+    },
+    {
+      "titre": "La situation humanitaire à Gaza",
+      "texte": "Environ deux millions de Palestiniens vivent entassés dans la partie non occupée, souvent sous des tentes, en plein hiver."
+    },
+    {
+      "titre": "La stabilité du gouvernement Eisenkot",
+      "texte": "Minoritaire et hétéroclite, il dépend du soutien extérieur d'un parti arabe et d'un parti ultra-orthodoxe. Sa durée de vie est incertaine."
+    },
+    {
+      "titre": "Le Liban au bord de la crise",
+      "texte": "Le bras de fer entre le Hezbollah et le gouvernement, sur fond d'occupation israélienne du Sud, menace la stabilité du pays."
+    },
+    {
+      "titre": "Les relations avec l'Europe et les États-Unis",
+      "texte": "Le nouveau gouvernement veut réparer l'image d'Israël en Europe tout en restant proche de Donald Trump."
+    }
+  ],
+  "carte": {
+    "centre": [
+      32.3,
+      35.0
+    ],
+    "zoom": 6,
+    "points": [
+      {
+        "nom": "Jérusalem",
+        "lat": 31.78,
+        "lon": 35.22,
+        "note": "Siège du gouvernement et de la Knesset."
+      },
+      {
+        "nom": "Tel-Aviv",
+        "lat": 32.08,
+        "lon": 34.78,
+        "note": "Manifestations de partisans de Nétanyahou contre le nouveau gouvernement."
+      },
+      {
+        "nom": "Gaza (ville)",
+        "lat": 31.5,
+        "lon": 34.47,
+        "note": "Bande de Gaza : environ 65 % sous contrôle israélien selon l'ONU."
+      },
+      {
+        "nom": "Khan Younès",
+        "lat": 31.34,
+        "lon": 34.3,
+        "note": "Sud de Gaza, où Israël a creusé tranchées et remblais au-delà de la ligne jaune."
+      },
+      {
+        "nom": "Ramallah (Cisjordanie)",
+        "lat": 31.9,
+        "lon": 35.2,
+        "note": "Cisjordanie occupée, marquée par les violences de colons."
+      },
+      {
+        "nom": "Beyrouth",
+        "lat": 33.89,
+        "lon": 35.5,
+        "note": "Capitale du Liban, théâtre des manifestations du Hezbollah."
+      },
+      {
+        "nom": "Sud-Liban",
+        "lat": 33.27,
+        "lon": 35.4,
+        "note": "Zone en partie occupée par l'armée israélienne depuis mars 2026."
+      }
+    ]
+  },
+  "pour_aller_plus_loin": [
+    {
+      "nom": "franceinfo — Comment le novice Gadi Eisenkot a réussi à former un gouvernement",
+      "url": "https://www.franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html",
+      "date": "2026-12-10"
+    },
+    {
+      "nom": "Al Jazeera — Israeli cabinet approves state inquiry into October 7 attack failures",
+      "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Al Jazeera — Eisenkot takes over as strikes hit Gaza's shrinking 'kill zone'",
+      "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill",
+      "date": "2026-12-13"
+    },
+    {
+      "nom": "France 24 — Trump réunit son Conseil de la paix pour faire avancer ses projets pour Gaza",
+      "url": "https://www.france24.com/fr/moyen-orient/20261130-gaza-trump-r%C3%A9unit-conseil-paix-pour-faire-avancer-projets-isf",
+      "date": "2026-11-30"
+    },
+    {
+      "nom": "France 24 — Ce que l'on sait de l'accord de désarmement du Hamas",
+      "url": "https://www.france24.com/fr/moyen-orient/20260731-ce-que-l-on-sait-accord-de-d%C3%A9sarmement-du-hamas-bande-gaza-isra%C3%ABl-%C3%A9tats-unis-cessez-le-feu-trump",
+      "date": "2026-07-31"
+    },
+    {
+      "nom": "Al Jazeera — Hezbollah and government positions harden in Lebanon",
+      "url": "https://www.aljazeera.com/news/2026/12/11/hezbollah-government-lebanon-positions-harden",
+      "date": "2026-12-11"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:00:00+01:00"
+}

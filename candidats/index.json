@@ -1,0 +1,510 @@
+{
+  "schema_version": 1,
+  "mis_a_jour": "2026-12-14T13:13:10+01:00",
+  "candidats": [
+    {
+      "id": "marine-le-pen",
+      "nom": "Marine Le Pen",
+      "nom_court": "Le Pen",
+      "parti": "Rassemblement national",
+      "couleur": "#1B2A6B",
+      "statut": "declare",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Marine_Le_Pen_2025_%28cropped%29.jpg"
+    },
+    {
+      "id": "jean-luc-melenchon",
+      "nom": "Jean-Luc Mélenchon",
+      "nom_court": "Mélenchon",
+      "parti": "La France insoumise",
+      "couleur": "#C9302C",
+      "statut": "declare",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Jean_Luc_M%C3%A9lenchon_en_mai_2026-_55261894422_%28cropped%29.jpg"
+    },
+    {
+      "id": "david-lisnard",
+      "nom": "David Lisnard",
+      "nom_court": "Lisnard",
+      "parti": "Nouvelle Énergie",
+      "couleur": "#7A4FB5",
+      "statut": "declare",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/David_Lisnard_en_2026.jpg"
+    },
+    {
+      "id": "raphael-glucksmann",
+      "nom": "Raphaël Glucksmann",
+      "nom_court": "Glucksmann",
+      "parti": "Place publique",
+      "couleur": "#D6336C",
+      "statut": "declare",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg"
+    },
+    {
+      "id": "edouard-philippe",
+      "nom": "Édouard Philippe",
+      "nom_court": "Philippe",
+      "parti": "Horizons",
+      "couleur": "#008B8B",
+      "statut": "declare",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/%C3%89douard_Philippe_%C3%A0_Ch%C3%A2lons-en-Champagne_en_2023._%28cropped%29.jpg"
+    },
+    {
+      "id": "bruno-retailleau",
+      "nom": "Bruno Retailleau",
+      "nom_court": "Retailleau",
+      "parti": "Les Républicains",
+      "couleur": "#0066CC",
+      "statut": "declare",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Bruno_Retailleau_-_Ministre_de_l%27Int%C3%A9rieur_fran%C3%A7ais_%28cropped%29.jpg"
+    },
+    {
+      "id": "eric-zemmour",
+      "nom": "Éric Zemmour",
+      "nom_court": "Zemmour",
+      "parti": "Reconquête",
+      "couleur": "#A0522D",
+      "statut": "declare",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Portrait_d%27%C3%89ric_Zemmour%2C_avril_2022.jpg"
+    },
+    {
+      "id": "gabriel-attal",
+      "nom": "Gabriel Attal",
+      "nom_court": "Attal",
+      "parti": "Renaissance",
+      "couleur": "#B8860B",
+      "statut": "declare",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Gabriel_Attal_2025_%28close_crop%29.jpg"
+    },
+    {
+      "id": "dominique-de-villepin",
+      "nom": "Dominique de Villepin",
+      "nom_court": "Villepin",
+      "parti": "La France humaniste",
+      "couleur": "#5E7D1E",
+      "statut": "declare",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_2_cropped.jpg"
+    },
+    {
+      "id": "teddy-riner",
+      "nom": "Teddy Riner",
+      "nom_court": "Riner",
+      "parti": "Sans étiquette (« La France qu'on veut »)",
+      "couleur": "#D35400",
+      "statut": "declare",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Teddy_Riner_Cannes_2016.jpg"
+    },
+    {
+      "id": "nicolas-dupont-aignan",
+      "nom": "Nicolas Dupont-Aignan",
+      "nom_court": "Dupont-Aignan",
+      "parti": "Debout la France (DLF)",
+      "couleur": "#34495E",
+      "statut": "declare",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Nicolas_Dupont-Aignan%2C_homme_politique_fran%C3%A7ais.jpg"
+    },
+    {
+      "id": "fabien-roussel",
+      "nom": "Fabien Roussel",
+      "nom_court": "Roussel",
+      "parti": "Parti communiste français (PCF)",
+      "couleur": "#8E1B1B",
+      "statut": "declare",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Roussel_Fabien_1.jpg"
+    },
+    {
+      "id": "natacha-polony",
+      "nom": "Natacha Polony",
+      "nom_court": "Polony",
+      "parti": "Sans étiquette (« Nous sommes la France »)",
+      "couleur": "#8E44AD",
+      "statut": "declare",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Natacha_Polony_Cannes_2015.jpg"
+    },
+    {
+      "id": "nathalie-arthaud",
+      "nom": "Nathalie Arthaud",
+      "nom_court": "Arthaud",
+      "parti": "Lutte ouvrière (LO)",
+      "couleur": "#6E2C00",
+      "statut": "declare",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Nathalie_Arthaud_%28LO%29_19-05-2024.jpg"
+    },
+    {
+      "id": "anasse-kazib",
+      "nom": "Anasse Kazib",
+      "nom_court": "Kazib",
+      "parti": "Révolution permanente",
+      "couleur": "#648E29",
+      "statut": "declare",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Anasse_Kazib%2C_d%C3%A9cembre_2021.jpg"
+    },
+    {
+      "id": "antoine-mikolajczak",
+      "nom": "Antoine Mikolajczak",
+      "nom_court": "Mikolajczak",
+      "parti": "Équinoxe",
+      "couleur": "#868E29",
+      "statut": "declare",
+      "photo_url": null
+    },
+    {
+      "id": "augustin-billetdoux",
+      "nom": "Augustin Billetdoux",
+      "nom_court": "Billetdoux",
+      "parti": "Sans étiquette",
+      "couleur": "#4F8E29",
+      "statut": "declare",
+      "photo_url": null
+    },
+    {
+      "id": "benjamin-lucas",
+      "nom": "Benjamin Lucas",
+      "nom_court": "Lucas",
+      "parti": "Génération.s",
+      "couleur": "#298E4E",
+      "statut": "retire",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/20210819_lucas.benjamin_5936.jpg"
+    },
+    {
+      "id": "benoit-mathieu",
+      "nom": "Benoît Mathieu",
+      "nom_court": "Mathieu",
+      "parti": "Sans étiquette",
+      "couleur": "#79298E",
+      "statut": "declare",
+      "photo_url": null
+    },
+    {
+      "id": "bernard-cazeneuve",
+      "nom": "Bernard Cazeneuve",
+      "nom_court": "Cazeneuve",
+      "parti": "La Convention",
+      "couleur": "#8E2936",
+      "statut": "pressenti",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Bernard_Cazeneuve%2C_%2842399145362%29_%28cropped%29.jpg"
+    },
+    {
+      "id": "bruno-le-maire",
+      "nom": "Bruno Le Maire",
+      "nom_court": "Le Maire",
+      "parti": "Sans étiquette (ancien ministre de l'Économie)",
+      "couleur": "#8E3129",
+      "statut": "retire",
+      "photo_url": null
+    },
+    {
+      "id": "christian-collovati",
+      "nom": "Christian Collovati",
+      "nom_court": "Collovati",
+      "parti": "Sans étiquette (« Le Peuple français »)",
+      "couleur": "#298A8E",
+      "statut": "declare",
+      "photo_url": null
+    },
+    {
+      "id": "christine-lagarde",
+      "nom": "Christine Lagarde",
+      "nom_court": "Lagarde",
+      "parti": "Sans étiquette",
+      "couleur": "#298E39",
+      "statut": "pressenti",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Lagarde_ECB_Portrait_2019.jpg"
+    },
+    {
+      "id": "clara-egger",
+      "nom": "Clara Egger",
+      "nom_court": "Egger",
+      "parti": "Solution démocratique",
+      "couleur": "#8E294B",
+      "statut": "declare",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clara_Egger.jpg"
+    },
+    {
+      "id": "clementine-autain",
+      "nom": "Clémentine Autain",
+      "nom_court": "Autain",
+      "parti": "L'Après",
+      "couleur": "#8E5329",
+      "statut": "retire",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/20210821_autin.c_6679_%28cropped%29.jpg"
+    },
+    {
+      "id": "delphine-batho",
+      "nom": "Delphine Batho",
+      "nom_court": "Batho",
+      "parti": "Génération écologie (GE)",
+      "couleur": "#1E8449",
+      "statut": "declare",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Delphine_Batho_%28cropped-2%29.png"
+    },
+    {
+      "id": "elisabeth-borne",
+      "nom": "Élisabeth Borne",
+      "nom_court": "Borne",
+      "parti": "Renaissance",
+      "couleur": "#718E29",
+      "statut": "pressenti",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/La_Premi%C3%A8re_ministre_fran%C3%A7aise_%C3%89lisabeth_Borne_%28cropped%29.jpg"
+    },
+    {
+      "id": "emmanuel-maurel",
+      "nom": "Emmanuel Maurel",
+      "nom_court": "Maurel",
+      "parti": "Gauche républicaine et socialiste (GRS)",
+      "couleur": "#29758E",
+      "statut": "retire",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Emmanuel_Maurel_en_2016.jpg"
+    },
+    {
+      "id": "erwan-rohou",
+      "nom": "Erwan Rohou",
+      "nom_court": "Rohou",
+      "parti": "Mouvement écologiste indépendant (MEI)",
+      "couleur": "#8E7429",
+      "statut": "declare",
+      "photo_url": null
+    },
+    {
+      "id": "florian-philippot",
+      "nom": "Florian Philippot",
+      "nom_court": "Philippot",
+      "parti": "Les Patriotes",
+      "couleur": "#283747",
+      "statut": "declare",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/2022-04-16_16-49-26_MAM-Paris_02.jpg"
+    },
+    {
+      "id": "francis-lalanne",
+      "nom": "Francis Lalanne",
+      "nom_court": "Lalanne",
+      "parti": "Sans étiquette (« France libre »)",
+      "couleur": "#42298E",
+      "statut": "declare",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Lalanne_2021_%28cropped%29.jpg"
+    },
+    {
+      "id": "francois-asselineau",
+      "nom": "François Asselineau",
+      "nom_court": "Asselineau",
+      "parti": "Union populaire républicaine (UPR)",
+      "couleur": "#29468E",
+      "statut": "declare",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Fran%C3%A7ois_ASSELINEAU.jpg"
+    },
+    {
+      "id": "francois-hollande",
+      "nom": "François Hollande",
+      "nom_court": "Hollande",
+      "parti": "Parti socialiste (PS)",
+      "couleur": "#AD1457",
+      "statut": "pressenti",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Fran%C3%A7ois_Hollande_-_Ceremony_of_Honour_for_Jacques_Delors_-_2024.jpg"
+    },
+    {
+      "id": "francois-ruffin",
+      "nom": "François Ruffin",
+      "nom_court": "Ruffin",
+      "parti": "Debout !",
+      "couleur": "#BF360C",
+      "statut": "retire",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Fran%C3%A7ois_Ruffin_%28cropped%29.jpg"
+    },
+    {
+      "id": "gilles-platret",
+      "nom": "Gilles Platret",
+      "nom_court": "Platret",
+      "parti": "Sans étiquette (divers droite, ex-LR)",
+      "couleur": "#8E5F29",
+      "statut": "declare",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/GPlatret.jpg"
+    },
+    {
+      "id": "jean-lassalle",
+      "nom": "Jean Lassalle",
+      "nom_court": "Lassalle",
+      "parti": "Résistons",
+      "couleur": "#8E2929",
+      "statut": "declare",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Jean_Lassalle.jpg"
+    },
+    {
+      "id": "jean-francois-legendre",
+      "nom": "Jean-François Legendre",
+      "nom_court": "Legendre",
+      "parti": "À nous maintenant",
+      "couleur": "#29318E",
+      "statut": "declare",
+      "photo_url": null
+    },
+    {
+      "id": "jerome-guedj",
+      "nom": "Jérôme Guedj",
+      "nom_court": "Guedj",
+      "parti": "Parti socialiste (PS)",
+      "couleur": "#8E2957",
+      "statut": "retire",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/J%C3%A9r%C3%B4me_Guedj_2010.jpg"
+    },
+    {
+      "id": "joel-cheve",
+      "nom": "Joël Chevé",
+      "nom_court": "Chevé",
+      "parti": "La France adulte",
+      "couleur": "#8E296C",
+      "statut": "declare",
+      "photo_url": null
+    },
+    {
+      "id": "jordan-bardella",
+      "nom": "Jordan Bardella",
+      "nom_court": "Bardella",
+      "parti": "Rassemblement national",
+      "couleur": "#5A6BD0",
+      "statut": "pressenti",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/MEP_Jordan_Bardella.jpg"
+    },
+    {
+      "id": "juan-branco",
+      "nom": "Juan Branco",
+      "nom_court": "Branco",
+      "parti": "Les Ruches",
+      "couleur": "#2D8E29",
+      "statut": "declare",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/2019_-_Centre_Stage_-_Day_2_VJR21625_%2849024215596%29.jpg"
+    },
+    {
+      "id": "karim-bouamrane",
+      "nom": "Karim Bouamrane",
+      "nom_court": "Bouamrane",
+      "parti": "Parti socialiste (PS)",
+      "couleur": "#298E70",
+      "statut": "retire",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Karim_Bouamrane_en_2026_%28cropped%29.jpg"
+    },
+    {
+      "id": "lydie-massard",
+      "nom": "Lydie Massard",
+      "nom_court": "Massard",
+      "parti": "Union démocratique bretonne (UDB)",
+      "couleur": "#8E8929",
+      "statut": "retire",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Member_of_the_European_Parliament_for_France_Lydie_Massard.jpg"
+    },
+    {
+      "id": "manolo-mlekuz",
+      "nom": "Manolo Mlekuz",
+      "nom_court": "Mlekuz",
+      "parti": "Trajectoire",
+      "couleur": "#8E3E29",
+      "statut": "declare",
+      "photo_url": null
+    },
+    {
+      "id": "marine-tondelier",
+      "nom": "Marine Tondelier",
+      "nom_court": "Tondelier",
+      "parti": "Les Écologistes",
+      "couleur": "#2E7D32",
+      "statut": "retire",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Huma2023MarineTondelier_%28cropped%29.jpg"
+    },
+    {
+      "id": "matthieu-pigasse",
+      "nom": "Matthieu Pigasse",
+      "nom_court": "Pigasse",
+      "parti": "Sans étiquette",
+      "couleur": "#8D298E",
+      "statut": "pressenti",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Eurocks2026_TDM_MP_NathanFabry.jpg"
+    },
+    {
+      "id": "mira-markovic",
+      "nom": "Mira Markovic",
+      "nom_court": "Markovic",
+      "parti": "Parti animaliste",
+      "couleur": "#29688E",
+      "statut": "declare",
+      "photo_url": null
+    },
+    {
+      "id": "olivier-becht",
+      "nom": "Olivier Becht",
+      "nom_court": "Becht",
+      "parti": "Sans étiquette (divers centre)",
+      "couleur": "#298E7D",
+      "statut": "declare",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Olivier_Becht_2023_%28cropped%29.jpg"
+    },
+    {
+      "id": "olivier-faure",
+      "nom": "Olivier Faure",
+      "nom_court": "Faure",
+      "parti": "Parti socialiste (PS)",
+      "couleur": "#35298E",
+      "statut": "retire",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/OF_MATIGNON_-_MAXIME_CLAM_%28cropped%29.png"
+    },
+    {
+      "id": "philippe-poutou",
+      "nom": "Philippe Poutou",
+      "nom_court": "Poutou",
+      "parti": "NPA-L'Anticapitaliste",
+      "couleur": "#6C298E",
+      "statut": "retire",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Philippe_Poutou_2020_%28cropped%29.png"
+    },
+    {
+      "id": "segolene-royal",
+      "nom": "Ségolène Royal",
+      "nom_court": "Royal",
+      "parti": "Parti socialiste (PS)",
+      "couleur": "#3A8E29",
+      "statut": "retire",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Royal_Toulouse_2012.JPG"
+    },
+    {
+      "id": "selma-labib",
+      "nom": "Selma Labib",
+      "nom_court": "Labib",
+      "parti": "NPA-Révolutionnaires",
+      "couleur": "#8E2981",
+      "statut": "declare",
+      "photo_url": null
+    },
+    {
+      "id": "serge-tinland",
+      "nom": "Serge Tinland",
+      "nom_court": "Tinland",
+      "parti": "Sans étiquette",
+      "couleur": "#57298E",
+      "statut": "declare",
+      "photo_url": null
+    },
+    {
+      "id": "sylvain-durif",
+      "nom": "Sylvain Durif",
+      "nom_court": "Durif",
+      "parti": "Sans étiquette (Elvita)",
+      "couleur": "#298E5B",
+      "statut": "declare",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Sylvain_Durif%2C_sur_une_aire_d%27autoroute%2C_en_2013.png"
+    },
+    {
+      "id": "thierry-breton",
+      "nom": "Thierry Breton",
+      "nom_court": "Breton",
+      "parti": "Sans étiquette",
+      "couleur": "#29538E",
+      "statut": "pressenti",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Hearing_of_Commissioner-designate_Thierry_Breton_%2849068069128%29_%28cropped%29.jpg"
+    },
+    {
+      "id": "xavier-bertrand",
+      "nom": "Xavier Bertrand",
+      "nom_court": "Bertrand",
+      "parti": "Nous France (membre de LR)",
+      "couleur": "#1565C0",
+      "statut": "pressenti",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Xavier_Bertrand_-_2025_%28cropped%29.jpg"
+    }
+  ]
+}

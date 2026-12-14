@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "mis_a_jour": "2026-12-14T13:00:00+01:00",
+  "dossiers": [
+    {
+      "id": "guerre-iran",
+      "titre": "Guerre contre l'Iran et détroit d'Ormuz",
+      "region": "Moyen-Orient",
+      "type": "conflit",
+      "chaud": true
+    },
+    {
+      "id": "guerre-ukraine",
+      "titre": "Guerre en Ukraine",
+      "region": "Europe",
+      "type": "conflit",
+      "chaud": true
+    },
+    {
+      "id": "israel-gaza-liban",
+      "titre": "Israël, Gaza et Liban",
+      "region": "Moyen-Orient",
+      "type": "conflit",
+      "chaud": true
+    },
+    {
+      "id": "etats-unis-trump",
+      "titre": "Les États-Unis de Trump et le monde",
+      "region": "Amériques",
+      "type": "theme",
+      "chaud": true
+    },
+    {
+      "id": "chine-etats-unis-taiwan",
+      "titre": "Chine, États-Unis et Taïwan",
+      "region": "Asie",
+      "type": "theme",
+      "chaud": true
+    },
+    {
+      "id": "cuba-venezuela",
+      "titre": "Cuba et Venezuela face à Washington",
+      "region": "Amériques",
+      "type": "theme",
+      "chaud": true
+    },
+    {
+      "id": "rdc-est-ebola",
+      "titre": "RDC : guerre dans l'Est et épidémie d'Ebola",
+      "region": "Afrique",
+      "type": "conflit",
+      "chaud": true
+    },
+    {
+      "id": "soudan",
+      "titre": "Guerre au Soudan",
+      "region": "Afrique",
+      "type": "conflit",
+      "chaud": true
+    }
+  ]
+}

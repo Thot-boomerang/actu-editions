@@ -1,0 +1,201 @@
+{
+  "id": "guerre-ukraine",
+  "titre": "Guerre en Ukraine",
+  "region": "Europe",
+  "type": "conflit",
+  "chaud": true,
+  "en_bref": "- Depuis le **24 février 2022**, la Russie mène une invasion à grande échelle de l'Ukraine ; elle occupait déjà la Crimée depuis 2014.\n- Le front bouge peu, mais les frappes russes sur les villes et l'énergie s'intensifient : les pertes civiles sont au plus haut depuis 2022 selon l'ONU.\n- Les **États-Unis de Donald Trump** servent de médiateur (pourparlers d'Abou Dhabi, appels Trump-Poutine), sans accord de paix à ce stade.\n- Le **11 décembre 2026**, Trump a annoncé deux **trêves des fêtes** (31 décembre-2 janvier, 6-8 janvier) et un **échange de 3 404 prisonniers**, prévu les 15 et 16 décembre.\n- **Volodymyr Zelensky** n'est pas invité au G20 de Miami, où **Vladimir Poutine** intervient par vidéo.",
+  "contexte": "**Les origines.** En 2014, après la révolution de Maïdan qui renverse le président prorusse Viktor Ianoukovitch, la Russie annexe la **Crimée** et soutient des séparatistes armés dans le **Donbass** (est de l'Ukraine). Le 24 février 2022, Vladimir Poutine lance une invasion à grande échelle. L'armée russe échoue à prendre Kiev, puis l'Ukraine reprend une partie du territoire à l'automne 2022. Depuis, la guerre est devenue une guerre d'usure le long d'un front de plus de mille kilomètres, dans l'est et le sud du pays.\n\n**Une guerre de drones et de frappes.** Les drones dominent désormais le champ de bataille. Selon le Haut-Commissariat de l'ONU aux droits de l'homme, entre juin et novembre 2026, au moins **2 087 civils ont été tués et 12 390 blessés** dans les zones contrôlées par Kiev, une hausse de 76 % en un an ; juillet 2026 a été le mois le plus meurtrier depuis mars 2022. Depuis fin septembre, la Russie frappe presque chaque jour les installations énergétiques, ce qui impose des coupures de courant tournantes. L'Ukraine frappe de son côté des raffineries, des ports et d'autres sites en Russie.\n\n**Sur le front.** Les avancées russes sont lentes. Le Donbass reste le cœur des combats, notamment autour de **Kostiantynivka**, dans la région de Donetsk, que se disputent les deux armées. La région de **Zaporijjia**, dans le sud, est aussi régulièrement frappée : le 11 décembre 2026, deux frappes russes sur un bus et un taxi collectif y ont fait 27 morts selon le dernier bilan cité par Zelensky.\n\n**Les négociations.** Revenu au pouvoir en janvier 2025, Donald Trump veut mettre fin à la guerre rapidement. Il a rencontré Poutine en Alaska (août 2025) puis à Shenzhen, en Chine (novembre 2026). Des pourparlers entre Russes, Ukrainiens et Américains se tiennent par intermittence à Abou Dhabi. Le point de blocage principal reste territorial : Moscou exige que Kiev lui cède le reste de la région de Donetsk, ce que l'Ukraine refuse ; Kiev propose de geler le conflit sur la ligne de front actuelle. Les garanties de sécurité pour l'Ukraine après un éventuel accord sont l'autre grand sujet.\n\n**Situation au 14 décembre 2026.** Après un appel avec Poutine le 11 décembre (le septième de l'année selon le Kremlin), Trump a annoncé deux trêves pour les fêtes et un échange de 3 404 prisonniers (1 702 de chaque côté). Zelensky a soutenu ces trêves. Le G20 s'ouvre à Miami avec Poutine en visioconférence et sans Zelensky, malgré la demande d'Emmanuel Macron de l'inviter. La France, qui dit regretter que la Russie « continue de se dérober », réunit le 16 décembre à Paris une « coalition antibalistique » consacrée à la défense aérienne de l'Ukraine.",
+  "acteurs": [
+    {
+      "nom": "Volodymyr Zelensky",
+      "role": "Président de l'Ukraine",
+      "position": "Refuse de céder le reste du Donbass, demande des garanties de sécurité et des missiles antibalistiques ; soutient les trêves des fêtes."
+    },
+    {
+      "nom": "Vladimir Poutine",
+      "role": "Président de la Russie",
+      "position": "Exige le retrait ukrainien de toute la région de Donetsk ; propose des trêves courtes et des échanges de prisonniers, sans cessez-le-feu général."
+    },
+    {
+      "nom": "Donald Trump",
+      "role": "Président des États-Unis, médiateur",
+      "position": "Veut un accord rapide ; refuse de nouvelles sanctions contre Moscou, dialogue directement avec Poutine et n'a pas invité Zelensky au G20."
+    },
+    {
+      "nom": "Steve Witkoff et Jared Kushner",
+      "role": "Émissaires américains",
+      "position": "Mènent les pourparlers avec Moscou et Kiev, notamment à Abou Dhabi ; défendent une garantie de sécurité pour l'Ukraine inspirée de l'OTAN."
+    },
+    {
+      "nom": "Emmanuel Macron",
+      "role": "Président de la France",
+      "position": "Soutient l'Ukraine, accuse la Russie de se dérober aux négociations, a demandé que Zelensky soit invité au G20."
+    },
+    {
+      "nom": "Union européenne",
+      "role": "Principal soutien financier de l'Ukraine",
+      "position": "Adopte des sanctions successives contre la Russie (nouveau paquet le 11 décembre 2026) et veut être associée aux négociations."
+    },
+    {
+      "nom": "Iouri Ouchakov",
+      "role": "Conseiller diplomatique de Poutine",
+      "position": "Porte-parole du Kremlin sur les échanges avec Washington ; a confirmé les trêves et l'échange de prisonniers."
+    }
+  ],
+  "chronologie": [
+    {
+      "date": "2014-03",
+      "evenement": "La Russie annexe la Crimée ; la guerre commence dans le Donbass avec des séparatistes soutenus par Moscou."
+    },
+    {
+      "date": "2022-02-24",
+      "evenement": "Invasion à grande échelle de l'Ukraine par la Russie."
+    },
+    {
+      "date": "2022-09-30",
+      "evenement": "La Russie proclame l'annexion de quatre régions ukrainiennes (Donetsk, Louhansk, Zaporijjia, Kherson), qu'elle ne contrôle pas entièrement."
+    },
+    {
+      "date": "2025-01-20",
+      "evenement": "Retour de Donald Trump à la Maison Blanche, avec la promesse de mettre fin rapidement à la guerre."
+    },
+    {
+      "date": "2025-08-15",
+      "evenement": "Sommet Trump-Poutine en Alaska, sans accord."
+    },
+    {
+      "date": "2026-01",
+      "evenement": "Premières négociations à trois (Russie, Ukraine, États-Unis) à Abou Dhabi."
+    },
+    {
+      "date": "2026-10-27",
+      "evenement": "Début d'une trêve locale à Oleshky (région de Kherson), jusqu'au 1er novembre : environ 800 habitants évacués."
+    },
+    {
+      "date": "2026-11-10",
+      "evenement": "Reprise des pourparlers à trois à Abou Dhabi ; pas de percée, mais accord sur un échange de prisonniers."
+    },
+    {
+      "date": "2026-11-19",
+      "evenement": "Trump rencontre Poutine à Shenzhen (Chine), en marge du sommet de l'APEC ; Zelensky critique une rencontre sans l'Ukraine."
+    },
+    {
+      "date": "2026-12-09",
+      "evenement": "L'ONU constate des pertes civiles au plus haut depuis les premiers mois de l'invasion."
+    },
+    {
+      "date": "2026-12-11",
+      "evenement": "Appel Trump-Poutine : deux trêves des fêtes et échange de 3 404 prisonniers annoncés ; frappes russes sur un bus et un taxi collectif à Zaporijjia."
+    },
+    {
+      "date": "2026-12-13",
+      "evenement": "Zelensky appelle à « ne pas oublier » que la Russie est l'agresseur, à la veille du G20."
+    },
+    {
+      "date": "2026-12-14",
+      "evenement": "Ouverture du G20 à Miami : Poutine y participe par vidéo, Zelensky n'est pas invité."
+    }
+  ],
+  "enjeux": [
+    {
+      "titre": "Le territoire",
+      "texte": "Moscou veut tout le Donbass, Kiev refuse d'abandonner des villes qu'elle tient encore. C'est le principal obstacle à un accord."
+    },
+    {
+      "titre": "Les garanties de sécurité",
+      "texte": "Sans protection solide après un accord, Kiev craint une nouvelle attaque russe. Washington évoque une garantie inspirée de l'article 5 de l'OTAN ; les Européens veulent y être associés."
+    },
+    {
+      "titre": "La protection des civils et de l'énergie",
+      "texte": "Les frappes sur les centrales et les réseaux en plein hiver visent à épuiser la population. L'Ukraine réclame davantage de défense antiaérienne et antimissile."
+    },
+    {
+      "titre": "Le rôle de l'Europe",
+      "texte": "L'UE finance l'essentiel de l'aide à l'Ukraine mais reste en marge des discussions entre Washington et Moscou. Sa capacité à peser est en jeu."
+    },
+    {
+      "titre": "Des trêves qui tiennent ?",
+      "texte": "Les trêves des fêtes et l'échange de prisonniers seront un test de confiance. Lors de précédentes trêves, chaque camp a accusé l'autre de violations."
+    }
+  ],
+  "carte": {
+    "centre": [
+      48.5,
+      33.5
+    ],
+    "zoom": 5,
+    "points": [
+      {
+        "nom": "Kiev",
+        "lat": 50.45,
+        "lon": 30.52,
+        "note": "Capitale de l'Ukraine, visée par des frappes de drones et de missiles."
+      },
+      {
+        "nom": "Moscou",
+        "lat": 55.76,
+        "lon": 37.62,
+        "note": "Capitale de la Russie."
+      },
+      {
+        "nom": "Kostiantynivka",
+        "lat": 48.53,
+        "lon": 37.71,
+        "note": "Ville de la région de Donetsk, au cœur des combats en décembre 2026."
+      },
+      {
+        "nom": "Zaporijjia",
+        "lat": 47.84,
+        "lon": 35.14,
+        "note": "Grande ville du sud ; 27 morts dans des frappes sur des transports le 11 décembre 2026."
+      },
+      {
+        "nom": "Donetsk",
+        "lat": 48.0,
+        "lon": 37.8,
+        "note": "Capitale régionale occupée par la Russie depuis 2014."
+      },
+      {
+        "nom": "Sébastopol (Crimée)",
+        "lat": 44.62,
+        "lon": 33.52,
+        "note": "Péninsule annexée par la Russie en 2014."
+      },
+      {
+        "nom": "Abou Dhabi",
+        "lat": 24.45,
+        "lon": 54.38,
+        "note": "Lieu des pourparlers à trois (Russie, Ukraine, États-Unis)."
+      }
+    ]
+  },
+  "pour_aller_plus_loin": [
+    {
+      "nom": "AP (PBS NewsHour) — Trump says Putin agreed to 2 holiday ceasefires",
+      "url": "https://pbs.org/newshour/world/putin-says-trump-informed-him-of-the-decision-to-free-russian-journalist-arrested-in-the-u-s-earlier-this-month",
+      "date": "2026-12-11"
+    },
+    {
+      "nom": "franceinfo — Avant le G20, Zelensky appelle à « ne pas oublier » que la Russie est l'agresseur",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/avant-le-g20-volodymyr-zelensky-appelle-a-ne-pas-oublier-que-la-russie-est-l-agresseur-en-ukraine_8327706.html",
+      "date": "2026-12-13"
+    },
+    {
+      "nom": "ONU Info — En Ukraine, les pertes civiles au plus haut depuis les premiers mois de l'invasion",
+      "url": "https://news.un.org/fr/story/2026/12/1159987",
+      "date": "2026-12-09"
+    },
+    {
+      "nom": "franceinfo — La France « regrette que la Russie continue de se dérober »",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/prete-a-la-reprise-des-negociations-de-paix-en-ukraine-la-france-regrette-que-la-russie-continue-de-se-derober-selon-emmanuel-macron_8324031.html",
+      "date": "2026-12-10"
+    },
+    {
+      "nom": "franceinfo — Macron dit avoir insisté auprès de Trump sur le « soutien » à l'Ukraine",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/emmanuel-macron-dit-avoir-insiste-aupres-de-donald-trump-sur-le-soutien-a-l-ukraine-en-amont-du-g20_8328315.html",
+      "date": "2026-12-14"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:00:00+01:00"
+}

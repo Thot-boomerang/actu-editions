@@ -1,0 +1,25 @@
+{
+  "id": "antoine-mikolajczak",
+  "nom": "Antoine Mikolajczak",
+  "nom_court": "Mikolajczak",
+  "parti": "Équinoxe",
+  "couleur": "#868E29",
+  "statut": "declare",
+  "declare_le": null,
+  "photo_url": null,
+  "parrainages": null,
+  "en_bref": "Ingénieur de 28 ans, candidat d'Équinoxe, parti écologiste et pro-nucléaire né en 2021 qui prône un renouveau démocratique et la sobriété. Il fait campagne avec deux « suppléants ».",
+  "sources": [
+    {
+      "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+      "date": "2026-12-03"
+    },
+    {
+      "nom": "LCP — Présidentielle 2027 : la liste des candidats déclarés et potentiels",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+      "date": "2026-12-03"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+}

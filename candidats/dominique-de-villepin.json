@@ -1,0 +1,538 @@
+{
+  "id": "dominique-de-villepin",
+  "nom": "Dominique de Villepin",
+  "nom_court": "Villepin",
+  "parti": "La France humaniste",
+  "couleur": "#5E7D1E",
+  "statut": "declare",
+  "declare_le": "2026-11-20",
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_2_cropped.jpg",
+  "parrainages": null,
+  "en_bref": "Ancien **Premier ministre** de Jacques Chirac (2005-2007) et ancien ministre des Affaires étrangères, figure du « non » français à la guerre en Irak en 2003.\nFondateur en juin 2025 du mouvement **La France humaniste** ; candidature annoncée le **20 novembre 2026** à Paris.\nProgramme « Réussir à nouveau » : 258 propositions, dont le rétablissement de l'ISF, la nationalisation des autoroutes et le droit de vote à 16 ans.\nN'a jamais exercé de mandat électif ; crédité de 1 à 3 % des intentions de vote ; environ 300 promesses de parrainage selon son équipe.",
+  "bio": "Né le 14 novembre 1953 à Rabat (Maroc), Dominique de Villepin entre au ministère des Affaires étrangères en 1980. Il est en poste à l'ambassade de France aux États-Unis dans les années 1980, puis à New Delhi, avant de diriger le cabinet d'Alain Juppé au ministère des Affaires étrangères (1993-1995). En 1995, Jacques Chirac le nomme secrétaire général de l'Élysée.\n\nMinistre des Affaires étrangères de 2002 à 2004, il incarne l'opposition de la France à l'intervention américaine en Irak en 2003. Il devient ensuite ministre de l'Intérieur (2004-2005), puis Premier ministre de mai 2005 à mai 2007, période marquée par les violences urbaines de l'automne 2005 et la crise du contrat première embauche (CPE). Mis en cause dans l'affaire Clearstream, il est relaxé en 2010, relaxe confirmée en appel en 2011. Il quitte l'UMP en 2011 ; sa candidature à la présidentielle de 2012 échoue faute de parrainages suffisants.\n\nIl revient dans le débat public en condamnant la guerre à Gaza, publie *Le Pouvoir de dire non* au printemps 2025 et fonde en juin 2025 La France humaniste, qui revendique environ 80 000 adhérents. Il annonce sa candidature le 20 novembre 2026 à la Maison de l'Amérique latine, à Paris, refuse toute primaire et se dit « au service de l'intérêt général », sans vouloir « rentrer dans une case ». Il n'a jamais été élu au suffrage universel.",
+  "parcours": [
+    {
+      "debut": "1984",
+      "fin": "1989",
+      "fonction": "Premier secrétaire puis directeur du service de presse à l'ambassade de France aux États-Unis"
+    },
+    {
+      "debut": "1990",
+      "fin": "1992",
+      "fonction": "Premier conseiller à l'ambassade de France à New Delhi"
+    },
+    {
+      "debut": "1993",
+      "fin": "1995",
+      "fonction": "Directeur du cabinet d'Alain Juppé, ministre des Affaires étrangères"
+    },
+    {
+      "debut": "1995-05",
+      "fin": "2002-05",
+      "fonction": "Secrétaire général de la présidence de la République"
+    },
+    {
+      "debut": "2002-05",
+      "fin": "2004-03",
+      "fonction": "Ministre des Affaires étrangères"
+    },
+    {
+      "debut": "2004-03",
+      "fin": "2005-05",
+      "fonction": "Ministre de l'Intérieur"
+    },
+    {
+      "debut": "2005-05",
+      "fin": "2007-05",
+      "fonction": "Premier ministre"
+    },
+    {
+      "debut": "2025-06",
+      "fin": null,
+      "fonction": "Fondateur du mouvement La France humaniste"
+    },
+    {
+      "debut": "2026-11-20",
+      "fin": null,
+      "fonction": "Candidat à l'élection présidentielle de 2027"
+    }
+  ],
+  "programme": [
+    {
+      "theme": "Économie et pouvoir d'achat",
+      "propositions": [
+        {
+          "titre": "Ramener le déficit public sous 3 % en 2031",
+          "detail": "Trajectoire visant 2,9 % du PIB en 2031, avec une hypothèse de croissance de 0,8 % les premières années, encadrée par une règle pluriannuelle fixée par loi organique (propositions 1 et 2 du programme).",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 1",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "titre": "Rétablir l'impôt sur la fortune",
+          "detail": "Barème « proche de celui de 2016 », dans un impôt unique sur le patrimoine visant les 1 % les plus riches, biens professionnels exonérés (proposition 10).",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 1",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "titre": "Passer de plus de 400 taxes à neuf impôts",
+          "detail": "« Big bang fiscal » : impôt progressif sur le revenu, impôt unique sur le patrimoine, droits de succession réformés, impôt sur les sociétés absorbant les impôts de production, TVA, CSG élargie aux usages de l'intelligence artificielle, entre autres (proposition 48).",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 5",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-5.html",
+            "date": "2026-11-20"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Travail et retraites",
+      "propositions": [
+        {
+          "titre": "Un système de retraite à trois étages, avec un régime par points",
+          "detail": "Un minimum garanti par l'État, un étage majoritaire par répartition et par points géré par les partenaires sociaux, où « chacun part à l'âge qu'il souhaite » selon une formule universelle, et un étage de capitalisation publique à rendement fixe (15 milliards d'euros par an) (proposition 162).",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 16",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "titre": "Un référendum sur les retraites en avril 2028",
+          "detail": "Méthode de consensus d'un an : commission d'experts et de citoyens, conférence sociale, convention citoyenne tirée au sort, débat parlementaire, puis référendum (proposition 161).",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 16",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "titre": "Inscrire une Charte des droits sociaux dans la Constitution",
+          "detail": "Avec un domaine réservé aux partenaires sociaux comprenant la durée du travail et la fixation des salaires, y compris la revalorisation annuelle du SMIC (proposition 153).",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 16",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+            "date": "2026-11-20"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Sécurité et justice",
+      "propositions": [
+        {
+          "titre": "Créer une agence de renseignement contre le narcotrafic",
+          "detail": "Sur le modèle de la DEA américaine, réunissant enquête, renseignement financier et coopération internationale pour viser les têtes de réseau et saisir les avoirs (proposition 67).",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 7",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-7.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "titre": "Créer un parquet national contre les violences faites aux femmes et aux enfants",
+          "detail": "Chargé des affaires itinérantes ou en série, avec des pôles « protection famille » et un parcours d'accompagnement des victimes (proposition 69).",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 7",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-7.html",
+            "date": "2026-11-20"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Immigration",
+      "propositions": [
+        {
+          "titre": "Augmenter les réadmissions des étrangers sous OQTF",
+          "detail": "Traités bilatéraux avec les pays d'origine liant visas et laissez-passer consulaires, priorité à l'expulsion des personnes sous obligation de quitter le territoire (OQTF) représentant un trouble à l'ordre public, aides au retour volontaire (propositions 53 et 54).",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 6",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "titre": "Enregistrement biométrique obligatoire des étrangers sans titre de séjour",
+          "detail": "Pour « connaître et accompagner » les personnes présentes sur le territoire sans titre (proposition 55).",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 6",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "titre": "Une loi de programmation pluriannuelle de l'immigration",
+          "detail": "Précédée d'un Livre blanc issu d'une conférence d'un an, avec des objectifs annuels par catégorie (travail, regroupement familial, étudiants) publiés et évalués (proposition 56).",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 6",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+            "date": "2026-11-20"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Écologie et énergie",
+      "propositions": [
+        {
+          "titre": "Nucléaire et renouvelables contre les énergies fossiles",
+          "detail": "Poursuivre le programme des six réacteurs EPR2, en évaluant coûts et options avant de lancer les tranches suivantes (proposition 6).",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 1",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "titre": "Encadrer le prix des carburants entre 1,75 et 2,50 euros le litre",
+          "detail": "Baisse des accises au-delà de 2,50 euros, hausse en dessous de 1,75 euro, pour donner un « signal prix » durable ; prix du gaz encadré par rapport à celui de l'électricité (proposition 4).",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 1",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "titre": "Inscrire la neutralité carbone 2050 dans la Constitution",
+          "detail": "Avec un plafond d'empreinte carbone de 2 tonnes équivalent CO2 par habitant, via une mise à jour de la Charte de l'environnement (proposition 5).",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 1",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+            "date": "2026-11-20"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Santé",
+      "propositions": [
+        {
+          "titre": "Garantir un accès rapide à un professionnel de santé",
+          "detail": "Maillage renforcé de maisons de santé, téléconsultation et réorganisation des urgences avec tri et orientation systématiques des patients (proposition 122).",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 13",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "titre": "Plafonner le reste à charge selon les revenus",
+          "detail": "Plafond annuel des dépenses de santé restant à la charge des assurés, fonction de leur niveau de revenu (proposition 126).",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 13",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html",
+            "date": "2026-11-20"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Éducation",
+      "propositions": [
+        {
+          "titre": "Revaloriser les métiers pédagogiques d'au moins 10 %",
+          "detail": "Avec une conférence sociale des métiers pédagogiques pour faire évoluer le cadre du métier (proposition 189).",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 20",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
+            "date": "2026-11-20"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Institutions et démocratie",
+      "propositions": [
+        {
+          "titre": "Droit de vote à 16 ans",
+          "detail": "Les 16-18 ans voteraient dans leur établissement scolaire, avec des modules d'éducation civique (proposition 75).",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 8",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "titre": "Vote obligatoire sans sanction et prise en compte du vote blanc",
+          "detail": "Si le vote blanc atteint 50 %, une nouvelle élection serait organisée (proposition 76).",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 8",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "titre": "Créer un référendum d'initiative citoyenne",
+          "detail": "Sur pétition d'une proportion significative d'électeurs validée par le Conseil constitutionnel, dans le champ de l'article 11, après un an de débat (proposition 74).",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 8",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+            "date": "2026-11-20"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Europe",
+      "propositions": [
+        {
+          "titre": "Un Pacte de souveraineté européen",
+          "detail": "Créer un « conseil de sécurité européen » avec les États volontaires, en principe l'Allemagne, l'Espagne, l'Italie et la Pologne, qui voteraient en commun sur les enjeux de souveraineté (proposition 87).",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 10",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "titre": "Un « Buy European Act »",
+          "detail": "Orienter la commande publique selon des critères de souveraineté et de durabilité (proposition 91).",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 10",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+            "date": "2026-11-20"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "International et défense",
+      "propositions": [
+        {
+          "titre": "Créer un pilier européen au sein de l'OTAN",
+          "detail": "Réformer l'Alliance atlantique pour y inscrire un pilier de défense européen avec un état-major européen (proposition 88).",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 10",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "titre": "Une conférence pour la paix en Palestine dès 2027",
+          "detail": "Avec les partenaires européens, en conditionnant le maintien des clauses de l'accord d'association UE-Israël à des avancées concrètes (proposition 97).",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 11",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "titre": "Pérenniser le soutien à l'Ukraine",
+          "detail": "Soutien financier et de défense durable et rapprochement avec l'Union européenne par une « adhésion à droits graduels » (proposition 98).",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 11",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html",
+            "date": "2026-11-20"
+          }
+        }
+      ]
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Rôle du président de la République",
+      "position": "Veut rompre avec « l'hyper-président », qu'il juge devenu un « président fantôme », pour « retrouver un président arbitre » guidé par l'intérêt général.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — « Je ne veux pas rentrer dans une case » (France 2)",
+        "url": "https://www.franceinfo.fr/politique/je-ne-veux-pas-rentrer-dans-une-case-affirme-dominique-de-villepin-candidat-a-l-election-presidentielle_8296812.html",
+        "date": "2026-11-23"
+      }
+    },
+    {
+      "sujet": "Rassemblement national et La France insoumise",
+      "position": "Refuse de mettre un signe égal entre Marine Le Pen et Jean-Luc Mélenchon : selon lui, l'« héritage raciste, xénophobe et antisémite » du RN « ne saurait être mis à égalité avec d'autres partis ». Il ne dit pas ce qu'il ferait en cas de second tour entre les deux.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — « Je ne veux pas rentrer dans une case » (France 2)",
+        "url": "https://www.franceinfo.fr/politique/je-ne-veux-pas-rentrer-dans-une-case-affirme-dominique-de-villepin-candidat-a-l-election-presidentielle_8296812.html",
+        "date": "2026-11-23"
+      }
+    },
+    {
+      "sujet": "Primaire de la droite et du centre",
+      "position": "Refuse de prendre la tête d'un camp et de participer à une primaire avec les héritiers du macronisme ou avec des alliés de l'extrême droite.",
+      "evolution": null,
+      "source": {
+        "nom": "LCP — Dominique de Villepin officiellement candidat",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372",
+        "date": "2026-11-20"
+      }
+    },
+    {
+      "sujet": "Guerre à Gaza",
+      "position": "Condamne fermement la guerre à Gaza ; c'est par cette prise de position qu'il est revenu dans le débat public.",
+      "evolution": null,
+      "source": {
+        "nom": "Sud Radio (AFP) — Villepin lance son pari présidentiel",
+        "url": "https://www.sudradio.fr/societe/villepin-lance-son-pari-presidentiel",
+        "date": "2026-11-20"
+      }
+    },
+    {
+      "sujet": "Positionnement politique",
+      "position": "Se dit pour « la justice sociale, ce qui me met à gauche » et pour « l'ordre républicain, ce qui me met à droite » ; son conseiller résume sa ligne comme un « gaullisme social ».",
+      "evolution": "Ancien Premier ministre issu de la droite, il s'entoure en 2026 d'une équipe venue en partie de la gauche et a débattu avec François Ruffin, candidat de gauche.",
+      "source": {
+        "nom": "franceinfo — Villepin se lance malgré les embûches",
+        "url": "https://www.franceinfo.fr/elections/vu-a-quel-niveau-sont-les-autres-on-n-est-pas-si-loin-dominique-de-villepin-se-lance-dans-la-course-presidentielle-malgre-les-embuches_8288267.html",
+        "date": "2026-11-20"
+      }
+    }
+  ],
+  "controverses": [
+    {
+      "titre": "Affaire des statuettes reçues au Quai d'Orsay (classée sans suite)",
+      "resume": "Dans « Complément d'enquête » (France 2, 30 avril 2026), le lobbyiste Robert Bourgi a affirmé avoir servi d'intermédiaire pour offrir à Dominique de Villepin, alors ministre des Affaires étrangères (2002-2004), deux statuettes de Napoléon payées par Blaise Compaoré, alors président du Burkina Faso, et par un homme d'affaires italien. Après la diffusion, il les a rendues au Quai d'Orsay ; il a reconnu « une erreur » tout en dénonçant une « volonté de nuire » de l'entourage de Nicolas Sarkozy. Le parquet national financier a ouvert une enquête préliminaire le 19 mai 2026 pour recel de détournement de fonds publics, puis l'a **classée sans suite** le 4 décembre 2026, aucune infraction ne pouvant être caractérisée « avec une force probante suffisante ».",
+      "sources": [
+        {
+          "nom": "franceinfo — Enquête ouverte sur les statuettes",
+          "url": "https://www.franceinfo.fr/faits-divers/statuettes-recues-au-quai-d-orsay-par-dominique-de-villepin-une-enquete-ouverte-pour-recel-de-detournement-de-fonds-publics_8016425.html",
+          "date": "2026-05-20"
+        },
+        {
+          "nom": "France 24 (AFP) — Villepin a rendu les statuettes",
+          "url": "https://www.france24.com/fr/info-en-continu/20260504-villepin-a-rendu-les-statuettes-qu-il-avait-re%C3%A7ues-en-cadeau-au-quai-d-orsay-selon-son-entourage",
+          "date": "2026-05-04"
+        },
+        {
+          "nom": "CNews — L'enquête classée sans suite",
+          "url": "https://www.cnews.fr/france/2026-12-04/affaire-des-statuettes-lenquete-visant-dominique-de-villepin-classee-sans-suite",
+          "date": "2026-12-04"
+        },
+        {
+          "nom": "Ouest-France — L'enquête classée sans suite",
+          "url": "https://www.ouest-france.fr/politique/dominique-de-villepin/affaire-des-statuettes-lenquete-visant-dominique-de-villepin-lorsquil-etait-ministre-des-affaires-etrangeres-a-ete-classee-sans-suite-b77e99e0-efda-11f1-bc2f-c3f38f7e51a5",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "titre": "Affaire Clearstream (relaxé)",
+      "resume": "Dominique de Villepin était poursuivi pour complicité dans une machination visant à faire croire, à l'aide de listings bancaires falsifiés, que Nicolas Sarkozy détenait des comptes occultes. Il a été **relaxé** par le tribunal correctionnel de Paris le 28 janvier 2010, relaxe confirmée par la cour d'appel de Paris le 14 septembre 2011. Il dénonçait un « procès politique » et s'est dit, après l'appel, « plus fort qu'avant ».",
+      "sources": [
+        {
+          "nom": "MoneyVox (AFP) — Clearstream : Villepin relaxé",
+          "url": "https://www.moneyvox.fr/actu/14701/clearstream-villepin-relaxe-gergorin-juge-coupable",
+          "date": "2010-01-28"
+        },
+        {
+          "nom": "Arab News (Reuters) — Appeals court clears Villepin",
+          "url": "https://www.arabnews.com/node/391015",
+          "date": "2011-09-14"
+        },
+        {
+          "nom": "Slate — Clearstream : Villepin relaxé en appel",
+          "url": "https://www.slate.fr/story/43691/clearstream-villepin-relaxe-en-appel",
+          "date": "2011-09-14"
+        }
+      ]
+    }
+  ],
+  "soutiens": [
+    {
+      "nom": "Laurent de Gaulle",
+      "qualite": "Maire de Valmondois (Val-d'Oise), petit-neveu du général de Gaulle ; lui a apporté sa promesse de parrainage",
+      "date": "2026-11-20",
+      "source": {
+        "nom": "franceinfo — « Je ne veux pas rentrer dans une case » (France 2)",
+        "url": "https://www.franceinfo.fr/politique/je-ne-veux-pas-rentrer-dans-une-case-affirme-dominique-de-villepin-candidat-a-l-election-presidentielle_8296812.html",
+        "date": "2026-11-23"
+      }
+    },
+    {
+      "nom": "Benoît Jimenez",
+      "qualite": "Maire divers centre de Garges-lès-Gonesse (Val-d'Oise), président de La France humaniste",
+      "date": "2026-11-20",
+      "source": {
+        "nom": "franceinfo — Villepin se lance malgré les embûches",
+        "url": "https://www.franceinfo.fr/elections/vu-a-quel-niveau-sont-les-autres-on-n-est-pas-si-loin-dominique-de-villepin-se-lance-dans-la-course-presidentielle-malgre-les-embuches_8288267.html",
+        "date": "2026-11-20"
+      }
+    },
+    {
+      "nom": "Olivier Girardin",
+      "qualite": "Maire de La Chapelle-Saint-Luc (Aube), proche de Benoît Hamon",
+      "date": "2026-11-20",
+      "source": {
+        "nom": "franceinfo — Villepin se lance malgré les embûches",
+        "url": "https://www.franceinfo.fr/elections/vu-a-quel-niveau-sont-les-autres-on-n-est-pas-si-loin-dominique-de-villepin-se-lance-dans-la-course-presidentielle-malgre-les-embuches_8288267.html",
+        "date": "2026-11-20"
+      }
+    },
+    {
+      "nom": "Guillaume Balas",
+      "qualite": "Ancien eurodéputé socialiste, contributeur du programme sur l'économie circulaire",
+      "date": "2026-11-20",
+      "source": {
+        "nom": "franceinfo — Villepin se lance malgré les embûches",
+        "url": "https://www.franceinfo.fr/elections/vu-a-quel-niveau-sont-les-autres-on-n-est-pas-si-loin-dominique-de-villepin-se-lance-dans-la-course-presidentielle-malgre-les-embuches_8288267.html",
+        "date": "2026-11-20"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "nom": "LCP — Dominique de Villepin officiellement candidat",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372",
+      "date": "2026-11-20"
+    },
+    {
+      "nom": "Sud Radio (AFP) — Villepin lance son pari présidentiel",
+      "url": "https://www.sudradio.fr/societe/villepin-lance-son-pari-presidentiel",
+      "date": "2026-11-20"
+    },
+    {
+      "nom": "franceinfo — Villepin se lance malgré les embûches",
+      "url": "https://www.franceinfo.fr/elections/vu-a-quel-niveau-sont-les-autres-on-n-est-pas-si-loin-dominique-de-villepin-se-lance-dans-la-course-presidentielle-malgre-les-embuches_8288267.html",
+      "date": "2026-11-20"
+    },
+    {
+      "nom": "franceinfo — « Je ne veux pas rentrer dans une case » (France 2)",
+      "url": "https://www.franceinfo.fr/politique/je-ne-veux-pas-rentrer-dans-une-case-affirme-dominique-de-villepin-candidat-a-l-election-presidentielle_8296812.html",
+      "date": "2026-11-23"
+    },
+    {
+      "nom": "info.gouv.fr — Les anciens Premiers ministres : Dominique de Villepin",
+      "url": "https://www.info.gouv.fr/les-anciens-premiers-et-premieres-ministres-de-la-ve-republique/dominique-de-villepin",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Larousse — Dominique Galouzeau de Villepin",
+      "url": "https://www.larousse.fr/encyclopedie/personnage/Dominique_Galouzeau_de_Villepin/149004",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Euronews — Villepin lance un parti humaniste",
+      "url": "https://www.euronews.com/2025/06/25/former-french-prime-minister-dominique-de-villepin-launches-humanist-political-party",
+      "date": "2025-06-25"
+    },
+    {
+      "nom": "La France humaniste — Programme « Réussir à nouveau »",
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "date": "2026-11-20"
+    },
+    {
+      "nom": "Wikimedia Commons — Dominique de Villepin, Salon du livre de Paris 2010 (CC BY-SA 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_2_cropped.jpg",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "France 24 (AFP) — Villepin lance son pari présidentiel",
+      "url": "https://www.france24.com/fr/info-en-continu/20261120-villepin-lance-son-pari-pr%C3%A9sidentiel",
+      "date": "2026-11-20"
+    },
+    {
+      "nom": "franceinfo — Dominique de Villepin annonce sa candidature à l'élection présidentielle",
+      "url": "https://www.franceinfo.fr/elections/dominique-de-villepin-annonce-sa-candidature-a-l-election-presidentielle-evoquant-une-decision-lourde-difficile_8292431.html",
+      "date": "2026-11-20"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+}

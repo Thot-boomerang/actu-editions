@@ -1,0 +1,20 @@
+{
+  "id": "clara-egger",
+  "nom": "Clara Egger",
+  "nom_court": "Egger",
+  "parti": "Solution démocratique",
+  "couleur": "#8E294B",
+  "statut": "declare",
+  "declare_le": null,
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clara_Egger.jpg",
+  "parrainages": null,
+  "en_bref": "Politologue, elle porte la candidature de Solution démocratique, mouvement qui milite pour le référendum d'initiative citoyenne. Elle a déclaré une nouvelle candidature en 2026.",
+  "sources": [
+    {
+      "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+      "date": "2026-12-03"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+}

@@ -1,0 +1,575 @@
+{
+  "id": "marine-le-pen",
+  "nom": "Marine Le Pen",
+  "nom_court": "Le Pen",
+  "parti": "Rassemblement national",
+  "couleur": "#1B2A6B",
+  "statut": "declare",
+  "declare_le": "2026-07-07",
+  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Marine_Le_Pen_2025_%28cropped%29.jpg",
+  "parrainages": null,
+  "en_bref": "Députée du Pas-de-Calais depuis 2017 et ancienne présidente du Front national, devenu Rassemblement national (RN, extrême droite), Marine Le Pen est la candidate du RN à la présidentielle de 2027. Elle a annoncé sa candidature le 7 juillet 2026 sur TF1, après sa condamnation en appel dans l'affaire des assistants parlementaires du FN. Son pourvoi en cassation suspend sa peine ; la Cour de cassation examine ses questions prioritaires de constitutionnalité le mercredi 16 décembre 2026. Elle a déjà atteint le second tour en 2017 et en 2022, et annonce qu'elle nommerait Jordan Bardella Premier ministre.",
+  "bio": "Marine Le Pen est née le 5 août 1968 à Neuilly-sur-Seine (Hauts-de-Seine). Avocate de formation, elle est la fille de Jean-Marie Le Pen, fondateur du Front national (FN), avec qui elle a ensuite rompu.\n\nDéputée européenne de 2004 à 2017, elle prend la tête du FN en 2011 et le rebaptise Rassemblement national. Elle quitte la présidence du parti en 2021 ; Jordan Bardella lui succède en novembre 2022. Candidate à l'élection présidentielle, elle accède au second tour en 2017 puis en 2022, où elle obtient 41,45 % des suffrages exprimés face à Emmanuel Macron.\n\nÉlue députée de la 11e circonscription du Pas-de-Calais en 2017, réélue en 2022 et en 2024, elle préside le groupe RN à l'Assemblée nationale de juin 2022 à octobre 2026, date à laquelle Sébastien Chenu prend la présidence du groupe.\n\nLe 7 juillet 2026, la cour d'appel de Paris la condamne pour détournement de fonds publics européens à trois ans de prison dont un an ferme aménageable, 100 000 euros d'amende et 45 mois d'inéligibilité dont 15 ferme. Elle se pourvoit en cassation, annonce sa candidature le soir même sur TF1 et lance sa campagne au congrès du RN à Orléans, les 24 et 25 octobre 2026.",
+  "parcours": [
+    {
+      "debut": "2004-07-20",
+      "fin": "2017-06-18",
+      "fonction": "Députée européenne (Front national), coprésidente du groupe Europe des Nations et des Libertés de juin 2015 à juin 2017"
+    },
+    {
+      "debut": "2011",
+      "fin": "2021",
+      "fonction": "Présidente du Front national, renommé Rassemblement national"
+    },
+    {
+      "debut": "2017",
+      "fin": "2017",
+      "fonction": "Candidate à l'élection présidentielle, qualifiée pour le second tour"
+    },
+    {
+      "debut": "2017-06",
+      "fin": null,
+      "fonction": "Députée de la 11e circonscription du Pas-de-Calais (réélue en 2022 et 2024)"
+    },
+    {
+      "debut": "2022",
+      "fin": "2022",
+      "fonction": "Candidate à l'élection présidentielle, 41,45 % au second tour"
+    },
+    {
+      "debut": "2022-06-29",
+      "fin": "2026-10",
+      "fonction": "Présidente du groupe Rassemblement national à l'Assemblée nationale"
+    },
+    {
+      "debut": "2026-07-07",
+      "fin": null,
+      "fonction": "Candidate du Rassemblement national à l'élection présidentielle de 2027"
+    }
+  ],
+  "programme": [
+    {
+      "theme": "Économie et pouvoir d'achat",
+      "propositions": [
+        {
+          "titre": "TVA à 5,5 % sur l'énergie",
+          "detail": "Ramener la TVA de 20 % à 5,5 % sur les carburants, le fioul, le gaz et l'électricité. Selon franceinfo, la baisse sur les carburants se heurte au droit européen, qui fixe un plancher de 15 %.",
+          "source": {
+            "nom": "franceinfo — Face à la nouvelle flambée des carburants, que proposent les candidats ?",
+            "url": "https://www.franceinfo.fr/economie/automobile/essence/baisse-des-taxes-blocage-des-prix-hausse-des-aides-ciblees-face-a-la-nouvelle-flambee-des-carburants-que-proposent-les-candidats-a-la-presidentielle_8198603.html",
+            "date": "2026-09-18"
+          }
+        },
+        {
+          "titre": "Supprimer trois impôts de production",
+          "detail": "Suppression de la CFE, de la CVAE et de la C3S, annoncée lors du Grand Oral de la Construction le 19 novembre 2026.",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Plan pour le logement (Grand Oral de la Construction)",
+            "url": "https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
+            "date": "2026-11-19"
+          }
+        },
+        {
+          "titre": "Abroger les lois SRU et ZAN",
+          "detail": "Supprimer les lois SRU et ZAN (zéro artificialisation nette), ne plus permettre au DPE d'interdire la location et viser 100 000 logements sociaux par an.",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Plan pour le logement (Grand Oral de la Construction)",
+            "url": "https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
+            "date": "2026-11-19"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Travail et retraites",
+      "propositions": [
+        {
+          "titre": "Départ entre 60 et 62 ans selon l'âge du premier emploi",
+          "detail": "Âge légal à 60 ans avec 40 annuités pour un premier emploi stable avant 20 ans, jusqu'à 62 ans avec 42 annuités à partir de 23 ans ; abrogation de la réforme de 2023 au 1er janvier 2028. Présenté le 17 novembre 2026.",
+          "source": {
+            "nom": "France 24 — Réforme des retraites de Marine Le Pen : départ à 60 ou 62 ans, capitalisation",
+            "url": "https://www.france24.com/fr/france/20261117-france-presidentielle-2027-reforme-des-retraites-marine-le-pen-depart-a-60-ou-62-ans-capitalisation-conditions-durcies",
+            "date": "2026-11-17"
+          }
+        },
+        {
+          "titre": "Pilier de retraite par capitalisation obligatoire",
+          "detail": "Second pilier obligatoire, d'abord pour les actifs de 52 ans au plus ; le RN vise un fonds d'environ 900 milliards d'euros en une génération, sans que le mécanisme soit précisé selon Public Sénat.",
+          "source": {
+            "nom": "Public Sénat — Que contient la réforme des retraites présentée par Marine Le Pen ?",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
+            "date": "2026-11-17"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Sécurité et justice",
+      "propositions": [
+        {
+          "titre": "Expulsion automatique des étrangers délinquants",
+          "detail": "Expulsion automatique et définitive des étrangers délinquants, annoncée dans le discours d'Orléans du 25 octobre 2026.",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Discours de Marine Le Pen à Orléans",
+            "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
+            "date": "2026-10-25"
+          }
+        },
+        {
+          "titre": "Cartels considérés comme organisations terroristes",
+          "detail": "Traiter les cartels de la drogue comme des organisations terroristes et appliquer le principe du « casseur-payeur ».",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Discours de Marine Le Pen à Orléans",
+            "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
+            "date": "2026-10-25"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Immigration",
+      "propositions": [
+        {
+          "titre": "Référendum sur l'immigration par l'article 11",
+          "detail": "Réviser la Constitution par référendum (article 11) pour mettre fin au droit du sol et au regroupement familial et instaurer la priorité nationale dans l'accès aux aides sociales. Le président du Conseil constitutionnel, Richard Ferrand, estime que cette voie « n'existe pas ».",
+          "source": {
+            "nom": "France 24 (AFP) — Référendum : le président du Conseil constitutionnel s'oppose aux projets de Le Pen",
+            "url": "https://www.france24.com/fr/info-en-continu/20261013-r%C3%A9f%C3%A9rendum-le-pr%C3%A9sident-du-conseil-constitutionnel-s-oppose-aux-projets-de-le-pen-col%C3%A8re-au-rn",
+            "date": "2026-10-13"
+          }
+        },
+        {
+          "titre": "Suspendre l'aide au développement aux Comores",
+          "detail": "Suspendre l'aide au développement aux Comores tant qu'elles ne reprennent pas leurs ressortissants, dans le programme pour les outre-mer présenté le 27 novembre 2026.",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — La France au grand large : une vision pour l'Outre-mer",
+            "url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
+            "date": "2026-11-27"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Écologie et énergie",
+      "propositions": [
+        {
+          "titre": "Remplacer le principe de précaution",
+          "detail": "Retirer de la Constitution le principe de précaution, au profit d'un « principe de réparation », par référendum.",
+          "source": {
+            "nom": "France 24 (AFP) — Le Pen veut un référendum pour retirer le « principe de précaution » de la Constitution",
+            "url": "https://www.france24.com/fr/info-en-continu/20261202-environnement-le-pen-veut-un-r%C3%A9f%C3%A9rendum-pour-retirer-le-principe-de-pr%C3%A9caution-de-la-constitution",
+            "date": "2026-12-02"
+          }
+        },
+        {
+          "titre": "Prix national de l'électricité",
+          "detail": "La France fixerait seule son prix intérieur de l'électricité et négocierait ses ventes ; relance du traité Euratom pour construire des réacteurs.",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Déplacement à Bruxelles, « Pour une Renaissance européenne »",
+            "url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
+            "date": "2026-10-14"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Santé",
+      "propositions": [
+        {
+          "titre": "Un hôpital pédiatrique à Mayotte",
+          "detail": "Un hôpital pédiatrique doté d'urgences pédiatriques à Mayotte, promis lors de son déplacement du 13 décembre 2026, sans chiffrage.",
+          "source": {
+            "nom": "France 24 (AFP) — Hôpital pédiatrique, port de pêche : à Mayotte, Le Pen multiplie les promesses",
+            "url": "https://www.france24.com/fr/info-en-continu/20261213-h%C3%B4pital-p%C3%A9diatrique-port-de-p%C3%AAche-%C3%A0-mayotte-le-pen-multiplie-les-promesses",
+            "date": "2026-12-13"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Institutions et démocratie",
+      "propositions": [
+        {
+          "titre": "Proportionnelle avec prime majoritaire",
+          "detail": "Instaurer un scrutin proportionnel avec prime majoritaire et rétablir le recours au référendum.",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Discours de Marine Le Pen à Orléans",
+            "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
+            "date": "2026-10-25"
+          }
+        },
+        {
+          "titre": "Gouvernement d'union nationale",
+          "detail": "Nommer Jordan Bardella à Matignon à la tête d'un gouvernement « d'union nationale » ouvert à d'autres formations que le RN.",
+          "source": {
+            "nom": "franceinfo — Dans une interview à Valeurs actuelles, Marine Le Pen assure qu'il n'y a « aucune chance » qu'elle ne soit pas candidate",
+            "url": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html",
+            "date": "2026-12-02"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Europe",
+      "propositions": [
+        {
+          "titre": "Plafonner la contribution nette au budget européen",
+          "detail": "Plafonnement strict de la contribution nette de la France à 5 milliards d'euros.",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Déplacement à Bruxelles, « Pour une Renaissance européenne »",
+            "url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
+            "date": "2026-10-14"
+          }
+        },
+        {
+          "titre": "Refus de tout élargissement",
+          "detail": "Refuser tout nouvel élargissement de l'Union européenne et appliquer une préférence européenne dans la commande publique.",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Déplacement à Bruxelles, « Pour une Renaissance européenne »",
+            "url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
+            "date": "2026-10-14"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "International et défense",
+      "propositions": [
+        {
+          "titre": "Arrêt de l'aide financière à l'Ukraine",
+          "detail": "Dans son discours de Rome du 6 décembre 2026, elle plaide pour un arrêt de l'aide financière à Kiev.",
+          "source": {
+            "nom": "Toute l'Europe — À Rome, Marine Le Pen et Giorgia Meloni plaident pour un rapprochement des droites européennes",
+            "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/a-rome-marine-le-pen-et-giorgia-meloni-plaident-pour-un-rapprochement-des-droites-europeennes/",
+            "date": "2026-12-06"
+          }
+        },
+        {
+          "titre": "Dissuasion nucléaire exclusivement nationale",
+          "detail": "Une armée nationale sans mutualisation et la « disposition exclusive » de l'arme nucléaire.",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Discours de Marine Le Pen à Orléans",
+            "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
+            "date": "2026-10-25"
+          }
+        }
+      ]
+    }
+  ],
+  "votes": [
+    {
+      "date": "2025-10-30",
+      "institution": "AN",
+      "texte": "Proposition de résolution du RN visant à dénoncer les accords franco-algériens de 1968",
+      "vote": "pour",
+      "explication": "Résolution adoptée de justesse (49 % pour, 49 % contre) ; elle invite le gouvernement à dénoncer l'accord qui encadre l'immigration algérienne.",
+      "source": {
+        "nom": "Datan — Scrutin n° 3260 (17e législature)",
+        "url": "https://datan.fr/votes/legislature-17/vote_3260",
+        "date": "2025-10-30"
+      }
+    },
+    {
+      "date": "2025-10-31",
+      "institution": "AN",
+      "texte": "Amendement instaurant la taxe Zucman sur les patrimoines de plus de 100 millions d'euros (projet de loi de finances pour 2026)",
+      "vote": "contre",
+      "explication": "Amendement rejeté ; il prévoyait un impôt minimum sur les très hauts patrimoines.",
+      "source": {
+        "nom": "Datan — Scrutin n° 3300 (17e législature)",
+        "url": "https://datan.fr/votes/legislature-17/vote_3300",
+        "date": "2025-10-31"
+      }
+    },
+    {
+      "date": "2025-11-12",
+      "institution": "AN",
+      "texte": "Article 45 bis du projet de loi de financement de la sécurité sociale pour 2026 (suspension de la réforme des retraites)",
+      "vote": "pour",
+      "explication": "Article adopté, qui suspend la réforme des retraites de 2023.",
+      "source": {
+        "nom": "Datan — Scrutin n° 3684 (17e législature)",
+        "url": "https://datan.fr/votes/legislature-17/vote_3684",
+        "date": "2025-11-12"
+      }
+    },
+    {
+      "date": "2026-04-14",
+      "institution": "AN",
+      "texte": "Amendement du gouvernement maintenant les zones à faibles émissions (ZFE) en les rendant facultatives (projet de loi de simplification de la vie économique)",
+      "vote": "contre",
+      "explication": "Amendement rejeté ; le RN demande la suppression des ZFE.",
+      "source": {
+        "nom": "Datan — Scrutin n° 6183 (17e législature)",
+        "url": "https://datan.fr/votes/legislature-17/vote_6183",
+        "date": "2026-04-14"
+      }
+    },
+    {
+      "date": "2026-07-07",
+      "institution": "AN",
+      "texte": "Proposition de loi reconnaissant une présomption de légitime défense pour les forces de l'ordre",
+      "vote": "pour",
+      "explication": "Texte adopté en première lecture.",
+      "source": {
+        "nom": "Datan — Scrutin n° 7987 (17e législature)",
+        "url": "https://datan.fr/votes/legislature-17/vote_7987",
+        "date": "2026-07-07"
+      }
+    },
+    {
+      "date": "2026-07-15",
+      "institution": "AN",
+      "texte": "Proposition de loi relative au droit à l'aide à mourir (lecture définitive)",
+      "vote": "contre",
+      "explication": "Texte adopté définitivement.",
+      "source": {
+        "nom": "Datan — Scrutin n° 8280 (17e législature)",
+        "url": "https://datan.fr/votes/legislature-17/vote_8280",
+        "date": "2026-07-15"
+      }
+    },
+    {
+      "date": "2026-07-20",
+      "institution": "AN",
+      "texte": "Projet de loi d'urgence pour la protection et la souveraineté agricoles (texte de la commission mixte paritaire)",
+      "vote": "pour",
+      "explication": "Texte adopté ; selon Datan, il rend possible la réautorisation de l'acétamipride.",
+      "source": {
+        "nom": "Datan — Scrutin n° 8427 (17e législature)",
+        "url": "https://datan.fr/votes/legislature-17/vote_8427",
+        "date": "2026-07-20"
+      }
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Révision de la Constitution par référendum",
+      "position": "Elle estime que « si les Français décident de modifier leur Constitution, personne ne peut les empêcher » et que « le Conseil constitutionnel n'est pas un contre-pouvoir au peuple ». Elle veut réviser la Constitution par référendum au titre de l'article 11, voie que Richard Ferrand, président du Conseil constitutionnel, juge inexistante.",
+      "evolution": null,
+      "source": {
+        "nom": "France 24 (AFP) — Référendum : le président du Conseil constitutionnel s'oppose aux projets de Le Pen",
+        "url": "https://www.france24.com/fr/info-en-continu/20261013-r%C3%A9f%C3%A9rendum-le-pr%C3%A9sident-du-conseil-constitutionnel-s-oppose-aux-projets-de-le-pen-col%C3%A8re-au-rn",
+        "date": "2026-10-13"
+      }
+    },
+    {
+      "sujet": "Son éligibilité",
+      "position": "Elle affirme : « Une cassation reconnaîtrait que le droit a été mal appliqué », et juge que sa peine serait « purgée » si l'arrêt d'appel est confirmé.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Dans une interview à Valeurs actuelles, Marine Le Pen assure qu'il n'y a « aucune chance » qu'elle ne soit pas candidate",
+        "url": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "sujet": "Union européenne",
+      "position": "Elle veut transformer l'UE en « Europe des nations » et propose une alliance de la France, de l'Italie et de l'Espagne pour peser au Conseil, avec la perspective d'une minorité de blocage.",
+      "evolution": null,
+      "source": {
+        "nom": "Toute l'Europe — À Rome, Marine Le Pen et Giorgia Meloni plaident pour un rapprochement des droites européennes",
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/a-rome-marine-le-pen-et-giorgia-meloni-plaident-pour-un-rapprochement-des-droites-europeennes/",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "sujet": "Normes environnementales",
+      "position": "Elle dénonce une « idéologie de l'écologie punitive » et juge que de nombreux problèmes environnementaux seront réglés par le progrès technologique.",
+      "evolution": null,
+      "source": {
+        "nom": "France 24 (AFP) — Le Pen veut un référendum pour retirer le « principe de précaution » de la Constitution",
+        "url": "https://www.france24.com/fr/info-en-continu/20261202-environnement-le-pen-veut-un-r%C3%A9f%C3%A9rendum-pour-retirer-le-principe-de-pr%C3%A9caution-de-la-constitution",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "sujet": "Immigration en outre-mer",
+      "position": "À Mayotte, elle défend la fin du droit du sol, « zéro régularisation » et menace de couper l'aide au développement aux Comores.",
+      "evolution": null,
+      "source": {
+        "nom": "France 24 (AFP) — Marine Le Pen en déplacement à Mayotte pour relancer le thème de l'immigration",
+        "url": "https://www.france24.com/fr/france/20261212-marine-le-pen-en-d%C3%A9placement-%C3%A0-mayotte-pour-relancer-le-th%C3%A8me-de-l-immigration",
+        "date": "2026-12-12"
+      }
+    }
+  ],
+  "controverses": [
+    {
+      "titre": "Affaire des assistants parlementaires du FN au Parlement européen",
+      "resume": "Le 31 mars 2025, le tribunal correctionnel de Paris condamne Marine Le Pen à quatre ans de prison dont deux ferme, 100 000 euros d'amende et cinq ans d'inéligibilité avec exécution provisoire. Le 7 juillet 2026, la cour d'appel de Paris la déclare coupable de détournement de fonds publics européens, avec dix autres cadres et le RN, et réduit sa peine : trois ans de prison dont un an ferme aménageable sous bracelet électronique, 100 000 euros d'amende et 45 mois d'inéligibilité dont 15 ferme. Selon LCP, ces 15 mois ont déjà été purgés au titre de l'exécution provisoire.\n\nElle s'est pourvue en cassation, ce qui suspend la peine : la condamnation n'est pas définitive et elle reste présumée innocente. Les juristes divergent : le procureur général Rémy Heitz estime que le pourvoi ne fait pas « revivre » le jugement de première instance, le magistrat honoraire Didier Guérin soutient qu'elle reste inéligible jusqu'à la décision de la Cour de cassation.\n\nLa Cour de cassation examine ses questions prioritaires de constitutionnalité (QPC) le mercredi 16 décembre 2026 ; le parquet général préconise de ne pas les transmettre. Sans transmission, les pourvois seraient examinés le 4 mars 2027, avec une décision attendue environ quatre semaines plus tard ; la liste officielle des candidats doit être publiée au plus tard le 26 mars 2027.\n\nMarine Le Pen a toujours contesté les accusations et dénonce une décision politique ; elle soutient que les assistants travaillaient dans le cadre de l'activité politique des eurodéputés et dit utiliser les voies de recours pour défendre son innocence.",
+      "sources": [
+        {
+          "nom": "LCP — Marine Le Pen condamnée en appel, reste éligible pour 2027",
+          "url": "https://lcp.fr/actualites/marine-le-pen-condamnee-dans-l-affaire-des-assistants-parlementaires-reste-eligible-pour",
+          "date": "2026-07-07"
+        },
+        {
+          "nom": "RTS (agences) — Marine Le Pen sera candidate à la présidentielle de 2027",
+          "url": "https://www.rts.ch/info/monde/2026/article/marine-le-pen-sera-candidate-a-la-presidentielle-de-2027-29297057.html",
+          "date": "2026-07-07"
+        },
+        {
+          "nom": "franceinfo — Si l'examen du pourvoi de Marine Le Pen se tient le 4 mars 2027, que peut-il se passer ?",
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/si-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-se-tient-le-4-mars-2027-que-peut-il-se-passer-pour-la-candidate-du-rn-a-la-presidentielle_8325306.html",
+          "date": "2026-12-11"
+        },
+        {
+          "nom": "franceinfo (AFP) — Le parquet général préconise de ne pas transmettre les QPC de Marine Le Pen",
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/proces-du-rn-en-cassation-le-parquet-general-preconise-de-ne-pas-transmettre-les-questions-prioritaires-de-constitutionnalite-de-marine-le-pen-au-conseil-constitutionnel_8323371.html",
+          "date": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "soutiens": [
+    {
+      "nom": "Jordan Bardella",
+      "qualite": "Président du Rassemblement national, qu'elle annonce vouloir nommer Premier ministre",
+      "date": "2026-07-07",
+      "source": {
+        "nom": "RTS (agences) — Marine Le Pen sera candidate à la présidentielle de 2027",
+        "url": "https://www.rts.ch/info/monde/2026/article/marine-le-pen-sera-candidate-a-la-presidentielle-de-2027-29297057.html",
+        "date": "2026-07-07"
+      }
+    },
+    {
+      "nom": "Julien Sanchez",
+      "qualite": "Directeur de campagne",
+      "date": "2026-10-19",
+      "source": {
+        "nom": "Site de campagne de Marine Le Pen — Nominations dans l'équipe de campagne (19 octobre 2026)",
+        "url": "https://marinelepen.com/actualites/nouvelles-nominations-au-sein-de-lequipe-de-campagne-de-marine-le-pen-19-octobre-2026",
+        "date": "2026-10-19"
+      }
+    },
+    {
+      "nom": "Maxime Michelet",
+      "qualite": "Député UDR de la Marne, coordinateur du pôle Éducation et Enseignement supérieur de la campagne",
+      "date": "2026-10-19",
+      "source": {
+        "nom": "Site de campagne de Marine Le Pen — Nominations dans l'équipe de campagne (19 octobre 2026)",
+        "url": "https://marinelepen.com/actualites/nouvelles-nominations-au-sein-de-lequipe-de-campagne-de-marine-le-pen-19-octobre-2026",
+        "date": "2026-10-19"
+      }
+    },
+    {
+      "nom": "Jean-Paul Garraud",
+      "qualite": "Eurodéputé, président de la délégation RN au Parlement européen, coordinateur du pôle Sécurité et Immigration",
+      "date": "2026-10-19",
+      "source": {
+        "nom": "Site de campagne de Marine Le Pen — Nominations dans l'équipe de campagne (19 octobre 2026)",
+        "url": "https://marinelepen.com/actualites/nouvelles-nominations-au-sein-de-lequipe-de-campagne-de-marine-le-pen-19-octobre-2026",
+        "date": "2026-10-19"
+      }
+    },
+    {
+      "nom": "Éric Ciotti",
+      "qualite": "Président de l'UDR, présent à la présentation de sa réforme des retraites",
+      "date": "2026-11-17",
+      "source": {
+        "nom": "France 24 — Réforme des retraites de Marine Le Pen : départ à 60 ou 62 ans, capitalisation",
+        "url": "https://www.france24.com/fr/france/20261117-france-presidentielle-2027-reforme-des-retraites-marine-le-pen-depart-a-60-ou-62-ans-capitalisation-conditions-durcies",
+        "date": "2026-11-17"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "nom": "RTS (agences) — Marine Le Pen sera candidate à la présidentielle de 2027",
+      "url": "https://www.rts.ch/info/monde/2026/article/marine-le-pen-sera-candidate-a-la-presidentielle-de-2027-29297057.html",
+      "date": "2026-07-07"
+    },
+    {
+      "nom": "LCP — Marine Le Pen condamnée en appel, reste éligible pour 2027",
+      "url": "https://lcp.fr/actualites/marine-le-pen-condamnee-dans-l-affaire-des-assistants-parlementaires-reste-eligible-pour",
+      "date": "2026-07-07"
+    },
+    {
+      "nom": "franceinfo — Si l'examen du pourvoi de Marine Le Pen se tient le 4 mars 2027, que peut-il se passer ?",
+      "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/si-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-se-tient-le-4-mars-2027-que-peut-il-se-passer-pour-la-candidate-du-rn-a-la-presidentielle_8325306.html",
+      "date": "2026-12-11"
+    },
+    {
+      "nom": "franceinfo — Dans une interview à Valeurs actuelles, Marine Le Pen assure qu'il n'y a « aucune chance » qu'elle ne soit pas candidate",
+      "url": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html",
+      "date": "2026-12-02"
+    },
+    {
+      "nom": "franceinfo — Congrès du RN à Orléans : Marine Le Pen lance sa campagne présidentielle",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/direct-congres-du-rn-a-orleans-marine-le-pen-lance-sa-campagne-presidentielle-avec-un-premier-meeting-son-discours-prevu-a-15h30_8252842.html",
+      "date": "2026-10-25"
+    },
+    {
+      "nom": "Site de campagne de Marine Le Pen — Biographie",
+      "url": "https://marinelepen.com/biographie",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Assemblée nationale — Fiche de Mme Marine Le Pen",
+      "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA720614",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Datan — Marine Le Pen, députée du Pas-de-Calais",
+      "url": "https://datan.fr/deputes/pas-de-calais-62/depute_marine-lepen",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Datan — Groupe Rassemblement national (16e législature)",
+      "url": "https://datan.fr/groupes/legislature-16/rn",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Datan — Groupe Rassemblement national (17e législature)",
+      "url": "https://datan.fr/groupes/legislature-17/rn",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Parlement européen — Marine Le Pen, historique 6e législature",
+      "url": "https://www.europarl.europa.eu/meps/fr/28210/MARINE_LE+PEN/history/6",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Parlement européen — Marine Le Pen, historique 7e législature",
+      "url": "https://www.europarl.europa.eu/meps/fr/28210/MARINE_LE+PEN/history/7",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Parlement européen — Marine Le Pen, historique 8e législature",
+      "url": "https://www.europarl.europa.eu/meps/fr/28210/MARINE_LE+PEN/history/8",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Al Jazeera — French far-right RN picks Jordan Bardella as Le Pen successor",
+      "url": "https://www.aljazeera.com/news/2022/11/5/french-far-right-picks-jordan-bardella-as-le-pen-successor",
+      "date": "2022-11-05"
+    },
+    {
+      "nom": "Public Sénat — « Ce soir, je suis candidate » : Marine Le Pen se lance et se pourvoit en cassation",
+      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-marine-le-pen-est-candidate-et-se-pourvoit-en-cassation",
+      "date": "2026-07-07"
+    },
+    {
+      "nom": "franceinfo — Marine Le Pen condamnée en appel à trois ans de prison, dont un an sous bracelet, mais éligible en 2027",
+      "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-condamnee-en-appel-a-trois-ans-de-prison-dont-un-an-sous-bracelet-electronique-mais-eligible-en-2027_8097896.html",
+      "date": "2026-07-07"
+    },
+    {
+      "nom": "France 24 (AFP) — Procès RN : l'examen du pourvoi de Le Pen pourrait se tenir le 4 mars",
+      "url": "https://www.france24.com/fr/info-en-continu/20261210-proc%C3%A8s-rn-l-examen-du-pourvoi-de-le-pen-pourrait-se-tenir-le-4-mars-avec-une-d%C3%A9cision-avant-la-pr%C3%A9sidentielle",
+      "date": "2026-12-10"
+    },
+    {
+      "nom": "Public Sénat — Le calendrier judiciaire de Marine Le Pen laisse au Conseil constitutionnel le soin de trancher",
+      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-calendrier-judiciaire-de-marine-le-pen-laisse-au-conseil-constitutionnel-le-soin-de-trancher-la-question-de-son-ineligibilite",
+      "date": "2026-12-11"
+    },
+    {
+      "nom": "LCP — Qui est Sébastien Chenu, qui va succéder à Marine Le Pen à la présidence du groupe RN",
+      "url": "https://lcp.fr/actualites/qui-est-sebastien-chenu-qui-va-succeder-a-marine-le-pen-a-la-presidence-du-groupe-rn-a-l",
+      "date": "2026-10-24"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+}

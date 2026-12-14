@@ -1,0 +1,199 @@
+{
+  "id": "chine-etats-unis-taiwan",
+  "titre": "Chine, États-Unis et Taïwan",
+  "region": "Asie",
+  "type": "theme",
+  "chaud": true,
+  "en_bref": "- Les **États-Unis** et la **Chine**, les deux premières économies du monde, se livrent depuis 2025 une guerre commerciale, suspendue par une **trêve qui expire le 10 janvier 2027**.\n- **Donald Trump** et **Xi Jinping** se voient pour la 4e fois de l'année au **G20 de Miami** (14-15 décembre 2026) : un dîner à deux est prévu le mardi 15.\n- **Taïwan**, île démocratique que Pékin revendique comme partie de son territoire, est le sujet le plus sensible : l'armée chinoise multiplie les manœuvres autour d'elle.\n- Une vente d'**armes américaines de 14 milliards de dollars** à Taïwan attend toujours le feu vert de Trump, qui la présente comme une possible monnaie d'échange avec Pékin.\n- Le **Japon** est aussi en crise avec la Chine depuis que sa Première ministre a évoqué, en novembre 2025, une possible intervention en cas d'attaque contre Taïwan.",
+  "contexte": "**Une île, deux pouvoirs.** En 1949, à la fin de la guerre civile chinoise, les communistes de Mao Zedong prennent le pouvoir à Pékin et les nationalistes du Kuomintang se replient sur l'île de Taïwan. Depuis, Taïwan s'est dotée de son propre gouvernement, de son armée et de sa monnaie, et elle est devenue une démocratie avec des élections libres. Pékin considère pourtant l'île comme une partie de la Chine et n'exclut pas d'en prendre le contrôle par la force. En 1979, les États-Unis reconnaissent officiellement le gouvernement de Pékin, mais une loi américaine, le Taiwan Relations Act, les engage à fournir à Taïwan des armes pour se défendre. Washington est longtemps resté volontairement flou sur une éventuelle intervention militaire en cas d'attaque.\n\n**La guerre commerciale et sa trêve.** Revenu à la Maison-Blanche en janvier 2025, Donald Trump relance la guerre commerciale avec la Chine. En avril 2025, la surenchère porte les droits de douane américains sur les produits chinois jusqu'à 145 %, et les droits chinois sur les produits américains à 125 %. Pékin riposte aussi en restreignant ses exportations de terres rares, des métaux indispensables à l'électronique, aux voitures électriques et à l'armement, dont la Chine domine la production. Le 30 octobre 2025, à Busan (Corée du Sud), Trump et Xi concluent une trêve : Washington baisse ses droits de douane et suspend certaines mesures, Pékin suspend ses restrictions sur les terres rares et s'engage à acheter davantage de soja américain. Cette trêve, qui devait finir le 10 novembre 2026, a été prolongée en septembre jusqu'au 10 janvier 2027.\n\n**2026, une année de sommets.** Trump se rend à Pékin les 13 et 14 mai 2026 ; les deux pays qualifient alors leur relation de « constructive, stratégique et stable », et Xi rappelle que Taïwan est à ses yeux « la question la plus importante ». Xi effectue à son tour une visite d'État aux États-Unis à partir du 23 septembre, sa première à la Maison-Blanche depuis plus de dix ans. Le 19 novembre, à Shenzhen, en marge du sommet de l'APEC, Trump, Xi et Vladimir Poutine tiennent un sommet à trois inédit : leur déclaration, non contraignante, affirme qu'une guerre nucléaire ne peut pas être gagnée. Mais quelques jours plus tard, Washington annonce de nouveaux droits de douane visant 14 partenaires commerciaux, dont 20 % pour la Chine, et Pékin se réserve le droit de riposter. La technologie reste un point de friction : le 12 novembre, Jensen Huang quitte la direction de Nvidia, le géant américain des puces d'intelligence artificielle, sur fond d'enquête du FBI sur sa relation avec une femme soupçonnée de travailler pour le renseignement chinois (Pékin dément).\n\n**Taïwan sous pression.** Le président taïwanais Lai Ching-te, élu en 2024 sous l'étiquette du Parti démocrate progressiste (DPP), défend la souveraineté de l'île ; Pékin le qualifie de « séparatiste » et refuse de lui parler. Fin décembre 2025, l'armée chinoise lance l'exercice « Mission Justice 2025 », à munitions réelles, quelques jours après l'approbation par Washington d'une vente d'armes record de 11,1 milliards de dollars à Taïwan. Début novembre 2026, une nouvelle manœuvre, non annoncée, simule un encerclement de l'île : le 3 novembre, Taipei signale environ 100 navires de la marine et des garde-côtes chinois, sans que le trafic civil soit bloqué. Taïwan veut un nouveau paquet d'armes américaines de 14 milliards de dollars (missiles Patriot, radars), financé par un budget spécial de 25 milliards de dollars voté en mai par le Parlement, que contrôle l'opposition. Aux élections locales du 28 novembre 2026, le DPP de Lai remporte 10 des 22 mairies et comtés, deux fois plus qu'en 2022.\n\n**Où en est-on au 14 décembre 2026 ?** Le sommet du G20 s'est ouvert lundi 14 décembre au golf de Donald Trump à Doral, près de Miami. Xi Jinping, arrivé la veille, doit dîner avec Trump mardi 15 décembre. Trump assure que la trêve commerciale sera prolongée, mais Pékin ne l'a pas confirmé, et les responsables américains n'attendent pas d'annonce majeure. L'année 2027 s'annonce plus agitée : les démocrates, qui ont gagné les élections de mi-mandat de novembre, prendront le contrôle du Congrès le 3 janvier et sont poussés à adopter une ligne plus dure envers la Chine, tandis que Xi Jinping devrait obtenir un quatrième mandat à la tête du Parti communiste en 2027.",
+  "acteurs": [
+    {
+      "nom": "Xi Jinping",
+      "role": "Président de la République populaire de Chine et chef du Parti communiste",
+      "position": "Veut la « réunification » avec Taïwan et refuse toute indépendance de l'île ; cherche la stabilité commerciale avec Washington tout en gardant en réserve l'arme des terres rares."
+    },
+    {
+      "nom": "Donald Trump",
+      "role": "Président des États-Unis depuis janvier 2025",
+      "position": "Alterne droits de douane et diplomatie personnelle avec Xi (quatre rencontres en 2026) ; laisse en suspens la vente d'armes à Taïwan, qu'il a présentée comme une possible monnaie d'échange."
+    },
+    {
+      "nom": "Lai Ching-te",
+      "role": "Président de Taïwan depuis 2024 (Parti démocrate progressiste, DPP)",
+      "position": "Défend la souveraineté de l'île et veut augmenter fortement les dépenses militaires ; Pékin le qualifie de « séparatiste » et refuse tout dialogue avec lui."
+    },
+    {
+      "nom": "Kuomintang (KMT)",
+      "role": "Principal parti d'opposition à Taïwan",
+      "position": "Plus favorable au dialogue avec Pékin que le DPP ; l'opposition contrôle le Parlement et donc le vote des budgets de défense. Le KMT a conservé la mairie de Taipei en novembre 2026."
+    },
+    {
+      "nom": "Sanae Takaichi",
+      "role": "Première ministre du Japon",
+      "position": "A affirmé en novembre 2025 qu'un conflit à Taïwan toucherait à la sécurité nationale du Japon ; Pékin a riposté par des contrôles à l'exportation et des boycotts culturels."
+    },
+    {
+      "nom": "Congrès des États-Unis",
+      "role": "Parlement américain, à majorité démocrate dans les deux chambres à partir du 3 janvier 2027",
+      "position": "Des projets de loi visent à durcir les exportations de puces avancées vers la Chine ; la nouvelle majorité est poussée à une ligne plus ferme envers Pékin."
+    }
+  ],
+  "chronologie": [
+    {
+      "date": "1949",
+      "evenement": "Victoire des communistes en Chine continentale ; les nationalistes du Kuomintang se replient sur Taïwan."
+    },
+    {
+      "date": "1979",
+      "evenement": "Les États-Unis reconnaissent le gouvernement de Pékin et adoptent le Taiwan Relations Act, qui prévoit de fournir des armes défensives à Taïwan."
+    },
+    {
+      "date": "2025-04",
+      "evenement": "Trump annonce des droits de douane massifs : la surenchère porte les taxes américaines sur les produits chinois jusqu'à 145 %, et les taxes chinoises à 125 %."
+    },
+    {
+      "date": "2025-10-30",
+      "evenement": "À Busan (Corée du Sud), Trump et Xi concluent une trêve commerciale : baisse des droits de douane, suspension des restrictions chinoises sur les terres rares."
+    },
+    {
+      "date": "2025-11",
+      "evenement": "La Première ministre japonaise Sanae Takaichi lie un conflit à Taïwan à la sécurité du Japon : début d'une crise durable avec Pékin."
+    },
+    {
+      "date": "2025-12",
+      "evenement": "Washington approuve une vente d'armes record de 11,1 milliards de dollars à Taïwan."
+    },
+    {
+      "date": "2025-12-29",
+      "evenement": "La Chine lance « Mission Justice 2025 », des manœuvres à munitions réelles autour de Taïwan."
+    },
+    {
+      "date": "2026-05-13",
+      "evenement": "Trump en visite à Pékin (13-14 mai) : les deux pays qualifient leur relation de « constructive, stratégique et stable »."
+    },
+    {
+      "date": "2026-09-23",
+      "evenement": "Début de la visite d'État de Xi Jinping aux États-Unis ; la trêve commerciale est prolongée jusqu'au 10 janvier 2027."
+    },
+    {
+      "date": "2026-11-03",
+      "evenement": "Pic d'une vaste manœuvre chinoise non annoncée autour de Taïwan : environ 100 navires selon Taipei, sans blocus du trafic civil."
+    },
+    {
+      "date": "2026-11-12",
+      "evenement": "Nvidia annonce le départ de son PDG Jensen Huang, visé par une enquête du FBI liée à une espionne chinoise présumée."
+    },
+    {
+      "date": "2026-11-19",
+      "evenement": "Sommet inédit Trump-Xi-Poutine à Shenzhen, en marge de l'APEC : déclaration non contraignante sur le risque nucléaire."
+    },
+    {
+      "date": "2026-11-28",
+      "evenement": "Élections locales à Taïwan : le DPP du président Lai remporte 10 des 22 mairies et comtés."
+    },
+    {
+      "date": "2026-12-14",
+      "evenement": "Ouverture du G20 au golf de Trump à Doral, près de Miami ; un dîner Trump-Xi est prévu le 15 décembre."
+    }
+  ],
+  "enjeux": [
+    {
+      "titre": "La trêve commerciale survivra-t-elle ?",
+      "texte": "La trêve expire le 10 janvier 2027. Trump assure qu'elle sera prolongée, Pékin ne l'a pas confirmé. Si elle tombe, les droits de douane pourraient remonter et la Chine pourrait rétablir ses restrictions sur les terres rares, avec des effets sur les prix et les chaînes de production dans le monde entier."
+    },
+    {
+      "titre": "Taïwan : dissuader sans provoquer",
+      "texte": "Les manœuvres chinoises se rapprochent de l'île et simulent des encerclements. Taïwan augmente son budget militaire et attend 14 milliards de dollars d'armes américaines. Pour Pékin, ces ventes sont une ligne rouge ; pour Taipei, elles prouvent que l'île n'est pas seule. Le choix de Trump sera scruté."
+    },
+    {
+      "titre": "La bataille des puces et des terres rares",
+      "texte": "La rivalité est aussi technologique : Washington limite l'accès de la Chine aux puces d'intelligence artificielle les plus avancées, la Chine contrôle l'essentiel des terres rares. L'affaire Nvidia pousse le Congrès à durcir les contrôles à l'exportation."
+    },
+    {
+      "titre": "Le Japon et l'équilibre en Asie",
+      "texte": "La crise entre Tokyo et Pékin, ouverte en novembre 2025, montre qu'un conflit autour de Taïwan ne concernerait pas seulement la Chine et les États-Unis, mais aussi leurs voisins et alliés."
+    },
+    {
+      "titre": "Une année 2027 plus rude",
+      "texte": "Un Congrès américain à majorité démocrate à partir de janvier et un quatrième mandat attendu pour Xi Jinping en 2027 pourraient compliquer la diplomatie personnelle entre les deux dirigeants."
+    }
+  ],
+  "carte": {
+    "centre": [
+      30.0,
+      124.0
+    ],
+    "zoom": 4,
+    "points": [
+      {
+        "nom": "Pékin",
+        "lat": 39.9,
+        "lon": 116.41,
+        "note": "Capitale de la Chine ; Trump y a été reçu les 13 et 14 mai 2026."
+      },
+      {
+        "nom": "Taipei",
+        "lat": 25.03,
+        "lon": 121.57,
+        "note": "Capitale de Taïwan, siège du président Lai Ching-te."
+      },
+      {
+        "nom": "Détroit de Taïwan",
+        "lat": 24.3,
+        "lon": 119.8,
+        "note": "Bras de mer entre la Chine continentale et Taïwan, au cœur des manœuvres militaires chinoises."
+      },
+      {
+        "nom": "Shenzhen",
+        "lat": 22.54,
+        "lon": 114.06,
+        "note": "Sommet de l'APEC et rencontre Trump-Xi-Poutine le 19 novembre 2026."
+      },
+      {
+        "nom": "Busan",
+        "lat": 35.18,
+        "lon": 129.08,
+        "note": "Ville sud-coréenne où la trêve commerciale a été conclue le 30 octobre 2025."
+      },
+      {
+        "nom": "Tokyo",
+        "lat": 35.68,
+        "lon": 139.69,
+        "note": "Capitale du Japon, en crise diplomatique avec Pékin depuis novembre 2025."
+      }
+    ]
+  },
+  "pour_aller_plus_loin": [
+    {
+      "nom": "France 24 — Le sommet du G20 s'ouvre à Miami",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261214-le-sommet-du-g20-s-ouvre-%C3%A0-miami-sous-haute-s%C3%A9curit%C3%A9-la-maison-blanche-temp%C3%A8re-les-attentes",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Al Jazeera — Trump embraced Xi, then slapped new tariffs on China",
+      "url": "https://www.aljazeera.com/features/2026/11/27/trump-embraced-xi-then-slapped-new-tariffs-on-china-whats-his-game-plan",
+      "date": "2026-11-27"
+    },
+    {
+      "nom": "France 24 — Ce que l'on sait des exercices chinois autour de Taïwan",
+      "url": "https://www.france24.com/fr/asie-pacifique/20261110-ce-que-l-on-sait-sur-les-exercices-de-l-arm%C3%A9e-chinoise-autour-de-ta%C3%AFwan",
+      "date": "2026-11-10"
+    },
+    {
+      "nom": "France 24 — What's holding up Washington's $14bn arms sale to Taiwan?",
+      "url": "https://www.france24.com/en/live-news/20261022-what-s-holding-up-washington-s-14-bn-arms-sale-to-taiwan",
+      "date": "2026-10-22"
+    },
+    {
+      "nom": "France 24 — Trump reçoit Xi Jinping aux États-Unis",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20260923-donald-trump-re%C3%A7oit-xi-jinping-aux-%C3%A9tats-unis-avec-des-%C3%A9gards-exceptionnels",
+      "date": "2026-09-23"
+    },
+    {
+      "nom": "France 24 — Pourquoi la Chine sort l'artillerie lourde autour de Taïwan",
+      "url": "https://www.france24.com/fr/asie-pacifique/20251229-taiwan-chine-exercices-mission-justice-armee-blocus",
+      "date": "2025-12-29"
+    }
+  ],
+  "mis_a_jour": "2026-12-14T13:00:00+01:00"
+}
