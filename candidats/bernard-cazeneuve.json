@@ -27,17 +27,47 @@
     }
   ],
   "positionnement": {
-    "echelle": null,
+    "echelle": 4.0,
+    "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
     "famille": "centre_gauche",
     "etiquette": "Centre gauche",
+    "methode_etiquette": "publiee",
     "source_etiquette": {
       "nom": "Wikipédia — La Convention (infobox, positionnement)",
       "url": "https://fr.wikipedia.org/w/index.php?title=La_Convention&oldid=242157793",
       "date": "2026-12-10"
     },
+    "justification": "Ancien Premier ministre socialiste, il a quitté le PS en 2022 lors de l'alliance avec LFI. Il veut agir sur la durée de cotisation plutôt que sur l'âge légal de départ, revenir au septennat, limiter le 49.3 et mettre fin à l'unanimité dans l'UE. Il est placé un peu à droite du PS, avec des points communs avec Renaissance sur les institutions et l'Europe.",
+    "reperes": [
+      {
+        "parti": "Parti socialiste",
+        "echelle": 3.5
+      },
+      {
+        "parti": "Renaissance",
+        "echelle": 6.3
+      }
+    ],
+    "sources_estimation": [
+      {
+        "nom": "LCP — Pour Bernard Cazeneuve, LFI n'est pas « en situation de gouverner »",
+        "url": "https://lcp.fr/actualites/presidentielle-pour-bernard-cazeneuve-lfi-n-est-pas-en-situation-de-gouverner-439773",
+        "date": "2026-07-20"
+      },
+      {
+        "nom": "franceinfo — « Si je peux être utile, je le serai » : Bernard Cazeneuve s'adresse aux Français",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/si-je-peux-etre-utile-je-le-serai-bernard-cazeneuve-s-adresse-aux-francais-mais-maintient-le-suspense-sur-une-candidature-a-la-presidentielle-2027_8110241.html",
+        "date": "2026-07-17"
+      },
+      {
+        "nom": "France 24 (AFP) — « Mon objectif est de devenir président de la République »",
+        "url": "https://www.france24.com/fr/info-en-continu/20260730-mon-objectif-est-de-devenir-pr%C3%A9sident-de-la-r%C3%A9publique-dit-bernard-cazeneuve",
+        "date": "2026-07-30"
+      }
+    ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }

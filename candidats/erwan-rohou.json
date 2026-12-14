@@ -17,17 +17,47 @@
     }
   ],
   "positionnement": {
-    "echelle": null,
+    "echelle": 4.5,
+    "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
     "famille": "centre",
     "etiquette": "Centre",
+    "methode_etiquette": "publiee",
     "source_etiquette": {
       "nom": "Wikipédia — Mouvement écologiste indépendant (infobox, positionnement)",
       "url": "https://fr.wikipedia.org/w/index.php?title=Mouvement_%C3%A9cologiste_ind%C3%A9pendant&oldid=242041926",
       "date": "2026-12-07"
     },
+    "justification": "Son mouvement défend une écologie « ni de droite ni de gauche », favorable au nucléaire et critique envers l'éolien et le photovoltaïque. Il veut une Europe politique, le RIC, une représentation plus proportionnelle et la maîtrise des finances publiques. Il est placé entre Les Écologistes et Renaissance.",
+    "reperes": [
+      {
+        "parti": "Les Écologistes",
+        "echelle": 2.3
+      },
+      {
+        "parti": "Renaissance",
+        "echelle": 6.3
+      }
+    ],
+    "sources_estimation": [
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déclarés ? (liste au 03/12/2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      },
+      {
+        "nom": "Mouvement écologiste indépendant (site officiel) — Décarboner sans dénaturer (page sans date, consultée le 14/12/2026)",
+        "url": "https://les-ecologistes-mei.org/decarboner-sans-denaturer-refonder-la-politique-energetique-francaise/",
+        "date": "2026-12-14"
+      },
+      {
+        "nom": "Mouvement écologiste indépendant (site officiel) — Projet politique du MEI pour 2027 (page sans date, consultée le 14/12/2026)",
+        "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+        "date": "2026-12-14"
+      }
+    ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }

@@ -1,0 +1,3137 @@
+{
+  "schema_version": 1,
+  "mis_a_jour": "2026-12-14T23:23:49+01:00",
+  "questions": [
+    {
+      "id": "aide-militaire-ukraine",
+      "axe": "international",
+      "sujet": "Ukraine",
+      "question": "Faut-il poursuivre l'aide militaire de la France à l'Ukraine ?",
+      "options": [
+        {
+          "id": "augmenter",
+          "libelle": "L'augmenter"
+        },
+        {
+          "id": "maintenir",
+          "libelle": "La maintenir"
+        },
+        {
+          "id": "reduire",
+          "libelle": "La réduire ou la conditionner"
+        },
+        {
+          "id": "arreter",
+          "libelle": "L'arrêter"
+        }
+      ],
+      "ordonnee": true,
+      "reponses": [
+        {
+          "candidat": "marine-le-pen",
+          "option": "maintenir",
+          "precision": "Elle maintiendrait la formation, les armes défensives et l'aide humanitaire, mais arrêterait l'aide financière bilatérale dans les six mois.",
+          "statut": "position",
+          "source": {
+            "nom": "Toute l'Europe — Programmes de la présidentielle 2027 : l'Europe des nations de Marine Le Pen",
+            "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/",
+            "date": "2026-12-09"
+          }
+        },
+        {
+          "candidat": "jean-luc-melenchon",
+          "option": "maintenir",
+          "precision": "Selon l'accord LFI-Écologistes conclu pour soutenir sa candidature : aide financière et livraison d'armes tant que dure la guerre.",
+          "statut": "position",
+          "source": {
+            "nom": "LCP — Ce que contient l'accord entre les insoumis et les écologistes",
+            "url": "https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les",
+            "date": "2026-12-01"
+          }
+        },
+        {
+          "candidat": "raphael-glucksmann",
+          "option": "augmenter",
+          "precision": "Avec un bouclier antiaérien et l'usage des avoirs russes gelés.",
+          "statut": "position",
+          "source": {
+            "nom": "Toute l'Europe — Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
+            "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+            "date": "2026-12-08"
+          },
+          "vote": {
+            "qui": "candidat",
+            "institution": "PE",
+            "date": "2024-09-19",
+            "texte": "Résolution sur la poursuite du soutien financier et militaire des États membres à l'Ukraine",
+            "scrutin": null,
+            "vote": "pour",
+            "source": {
+              "nom": "HowTheyVote.eu — Continued financial and military support to Ukraine",
+              "url": "https://howtheyvote.eu/votes/169676",
+              "date": "2024-09-19"
+            }
+          }
+        },
+        {
+          "candidat": "edouard-philippe",
+          "option": "maintenir",
+          "precision": "Le programme promet un « soutien inébranlable » à l'Ukraine, sans chiffrer de hausse de l'aide.",
+          "statut": "position",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme, défense",
+            "url": "https://www.edouardphilippe.fr/programme/defense",
+            "date": "2026-11-18"
+          }
+        },
+        {
+          "candidat": "gabriel-attal",
+          "option": "maintenir",
+          "precision": "Le soutien serait financé par les avoirs russes gelés ; pas de hausse chiffrée de l'aide militaire.",
+          "statut": "position",
+          "source": {
+            "nom": "Attal président — programme, politique étrangère",
+            "url": "https://attalpresident.fr/programme/thematiques/politique-etrangere",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "candidat": "dominique-de-villepin",
+          "option": "maintenir",
+          "precision": "Pérenniser le soutien financier et de défense, dans le cadre d'un conseil de sécurité européen (proposition 98).",
+          "statut": "position",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 11",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "candidat": "teddy-riner",
+          "precision": "Le 25 novembre 2026, il veut arrêter « de donner de l'argent » à l'Ukraine ; le 29, il dit ne pas vouloir cesser de l'aider.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "franceinfo (France 2) — Teddy Riner : « Je ne dis pas que la France ne va pas aider l'Ukraine »",
+            "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/teddy-riner-je-ne-dis-pas-que-la-france-ne-va-pas-aider-l-ukraine_8306163.html",
+            "date": "2026-11-29"
+          }
+        },
+        {
+          "candidat": "nicolas-dupont-aignan",
+          "option": "arreter",
+          "precision": "Mettre fin aux aides à l'Ukraine, chiffrées à 7 milliards d'euros par an.",
+          "statut": "position",
+          "source": {
+            "nom": "Debout la France — Programme et plan de financement économique",
+            "url": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+            "date": "2026-11-16"
+          }
+        },
+        {
+          "candidat": "florian-philippot",
+          "option": "arreter",
+          "precision": "Cesser d'« entretenir la guerre » et couper les financements à l'Ukraine.",
+          "statut": "position",
+          "source": {
+            "nom": "Les Patriotes — Projet pour la France, édition 2026-2027 (PDF)",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+            "date": "2026-09-30"
+          }
+        },
+        {
+          "candidat": "francois-asselineau",
+          "option": "arreter",
+          "precision": "Arrêt de tout versement financier et de toute livraison d'armes dès son élection.",
+          "statut": "position",
+          "source": {
+            "nom": "UPR — François Asselineau invité de TV Finance (30/11/2026)",
+            "url": "https://upr.fr/medias/francois-asselineau-invite-de-f-lissak-j-delamorte-sur-tv-finance-30-11-2026",
+            "date": "2026-11-30"
+          }
+        },
+        {
+          "candidat": "jordan-bardella",
+          "precision": "Il veut « aider l'Ukraine » sans envoyer d'argent, sans préciser la forme de l'aide, militaire comprise.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "France 24 (AFP) — Bardella veut « aider l'Ukraine », mais sans lui « envoyer l'argent que la France n'a pas »",
+            "url": "https://www.france24.com/fr/info-en-continu/20260521-bardella-veut-aider-l-ukraine-mais-sans-lui-envoyer-l-argent-que-la-france-n-a-pas",
+            "date": "2026-05-21"
+          }
+        }
+      ]
+    },
+    {
+      "id": "otan",
+      "axe": "international",
+      "sujet": "OTAN",
+      "question": "Quelle place pour la France dans l'OTAN ?",
+      "options": [
+        {
+          "id": "sortir-organisation",
+          "libelle": "Quitter l'OTAN"
+        },
+        {
+          "id": "sortir-commandement",
+          "libelle": "Quitter le commandement intégré"
+        },
+        {
+          "id": "rester-pilier-europeen",
+          "libelle": "Rester, en y renforçant un pilier européen"
+        },
+        {
+          "id": "rester",
+          "libelle": "Rester comme aujourd'hui"
+        }
+      ],
+      "ordonnee": true,
+      "reponses": [
+        {
+          "candidat": "marine-le-pen",
+          "option": "sortir-commandement",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Jean-Noël Barrot dénonce la volonté de Jean-Luc Mélenchon et de Marine Le Pen de « faire sortir » la France de l'Otan",
+            "url": "https://www.franceinfo.fr/monde/otan/deux-candidats-bloques-dans-les-annees-70-jean-noel-barrot-barrot-denonce-la-volonte-de-jean-luc-melenchon-et-de-marine-le-pen-de-faire-sortir-la-france-de-l-otan_8310789.html",
+            "date": "2026-12-02"
+          }
+        },
+        {
+          "candidat": "jean-luc-melenchon",
+          "option": "sortir-organisation",
+          "precision": "D'abord le commandement intégré, immédiatement, puis l'organisation par étapes.",
+          "statut": "position",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « Une France indépendante au service de la paix »",
+            "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+            "date": "2026-11-06"
+          }
+        },
+        {
+          "candidat": "edouard-philippe",
+          "option": "rester-pilier-europeen",
+          "precision": "Il propose que les membres européens de l'OTAN consacrent au moins 1 % de leur PIB à des équipements produits en Europe.",
+          "statut": "position",
+          "source": {
+            "nom": "Le Grand Continent — tribune d'Édouard Philippe, « moment gaullien »",
+            "url": "https://legrandcontinent.eu/fr/2026/06/18/philippe-moment-gaullien/",
+            "date": "2026-06-18"
+          }
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "option": "rester-pilier-europeen",
+          "precision": "Rester dans l'OTAN en l'européanisant, avec des alliances bilatérales de défense entre Européens.",
+          "statut": "position",
+          "source": {
+            "nom": "Les Républicains — « L'unité nationale, première de nos armes » (tribune de Bruno Retailleau)",
+            "url": "https://republicains.fr/actualites/2026/07/14/lunite-nationale-premiere-de-nos-armes/",
+            "date": "2026-07-14"
+          }
+        },
+        {
+          "candidat": "eric-zemmour",
+          "option": "sortir-commandement",
+          "precision": "Position de sa campagne de 2022, sans déclaration plus récente trouvée.",
+          "statut": "position",
+          "source": {
+            "nom": "Public Sénat — Otan : les propositions des candidats (2022)",
+            "url": "https://www.publicsenat.fr/actualites/politique/otan-les-propositions-des-candidats-a-la-presidentielle-200136",
+            "date": "2022-03-25"
+          }
+        },
+        {
+          "candidat": "dominique-de-villepin",
+          "option": "rester-pilier-europeen",
+          "precision": "Avec un état-major européen (proposition 88).",
+          "statut": "position",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 10",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "candidat": "nicolas-dupont-aignan",
+          "option": "sortir-commandement",
+          "statut": "position",
+          "source": {
+            "nom": "Debout la France — Projet : Défense nationale (livret du 15/04/2025)",
+            "url": "https://www.debout-la-france.fr/projet/defense/",
+            "date": "2025-04-15"
+          }
+        },
+        {
+          "candidat": "fabien-roussel",
+          "precision": "Il a demandé en 2025 tantôt la sortie du commandement intégré, tantôt la sortie de l'OTAN ; en janvier 2026, il vise « l'OTAN, son commandement militaire ».",
+          "statut": "ambigu",
+          "source": {
+            "nom": "PCF — Rapport de Fabien Roussel au Conseil national du 10 janvier 2026",
+            "url": "https://www.pcf.fr/rapport_introductif_de_fabien_roussel_au_cn_du_10_01_2026",
+            "date": "2026-01-19"
+          }
+        },
+        {
+          "candidat": "florian-philippot",
+          "option": "sortir-organisation",
+          "statut": "position",
+          "source": {
+            "nom": "Les Patriotes — Projet pour la France, édition 2026-2027 (PDF)",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+            "date": "2026-09-30"
+          }
+        },
+        {
+          "candidat": "francois-asselineau",
+          "option": "sortir-organisation",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déclarés ?",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "candidat": "jordan-bardella",
+          "option": "rester",
+          "precision": "Déclaration de mars 2024 : il refuse une sortie du commandement intégré tant que la guerre en Ukraine dure.",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Jordan Bardella contre une sortie du commandement intégré de l'Otan « en période de guerre »",
+            "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-jordan-bardella-contre-une-sortie-du-commandement-integre-de-l-otan-en-periode-de-guerre_6453899.html",
+            "date": "2024-03-28"
+          }
+        }
+      ]
+    },
+    {
+      "id": "union-europeenne",
+      "axe": "international",
+      "sujet": "Union européenne",
+      "question": "Quel avenir pour la France dans l'Union européenne ?",
+      "options": [
+        {
+          "id": "quitter",
+          "libelle": "Quitter l'Union européenne"
+        },
+        {
+          "id": "moins-integration",
+          "libelle": "Rendre des compétences aux États"
+        },
+        {
+          "id": "cadre-actuel",
+          "libelle": "Garder le cadre actuel"
+        },
+        {
+          "id": "plus-integration",
+          "libelle": "Aller vers plus d'intégration"
+        }
+      ],
+      "ordonnee": true,
+      "reponses": [
+        {
+          "candidat": "marine-le-pen",
+          "option": "moins-integration",
+          "precision": "Elle ne propose pas de quitter l'UE.",
+          "statut": "position",
+          "source": {
+            "nom": "Toute l'Europe — Programmes de la présidentielle 2027 : l'Europe des nations de Marine Le Pen",
+            "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/",
+            "date": "2026-12-09"
+          }
+        },
+        {
+          "candidat": "jean-luc-melenchon",
+          "option": "moins-integration",
+          "precision": "Sans sortir de l'UE ni de l'euro : le Parlement votera la suspension de certaines règles européennes.",
+          "statut": "position",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « Se libérer du libéralisme en Europe »",
+            "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+            "date": "2026-11-06"
+          }
+        },
+        {
+          "candidat": "david-lisnard",
+          "option": "moins-integration",
+          "precision": "Négocier un traité redéfinissant les compétences de l'UE, sans fédéralisme ni repli national ; il exclut de sortir de l'UE.",
+          "statut": "position",
+          "source": {
+            "nom": "Nouvelle Énergie — Programme : Être maître de notre destin (consulté le 14 décembre 2026)",
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "candidat": "raphael-glucksmann",
+          "option": "plus-integration",
+          "precision": "Majorité qualifiée étendue au Conseil de l'UE, dont la politique étrangère et la fiscalité.",
+          "statut": "position",
+          "source": {
+            "nom": "Toute l'Europe — Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
+            "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+            "date": "2026-12-08"
+          },
+          "vote": {
+            "qui": "candidat",
+            "groupe": "Alliance progressiste des socialistes et démocrates (S&D)",
+            "institution": "PE",
+            "date": "2023-11-22",
+            "texte": "Résolution sur les propositions du Parlement européen pour la modification des traités",
+            "scrutin": "Vote par appel nominal, A9-0337/2023",
+            "vote": "pour",
+            "source": {
+              "nom": "HowTheyVote.eu — Proposals of the European Parliament for the amendment of the Treaties",
+              "url": "https://howtheyvote.eu/votes/160487",
+              "date": "2023-11-22"
+            }
+          }
+        },
+        {
+          "candidat": "edouard-philippe",
+          "precision": "Il refuse de choisir entre fédéralisme et souverainisme et propose une « subsidiarité stratégique » : choisir l'Europe quand la France est plus forte avec elle.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Le Grand Continent — tribune d'Édouard Philippe, « moment gaullien »",
+            "url": "https://legrandcontinent.eu/fr/2026/06/18/philippe-moment-gaullien/",
+            "date": "2026-06-18"
+          }
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "option": "moins-integration",
+          "precision": "Il veut que le droit européen ne prime sur la loi que s'il respecte la Constitution et la répartition des compétences ; il écarte un « Frexit juridique ».",
+          "statut": "position",
+          "source": {
+            "nom": "Les Républicains — « En France, la seule cour suprême, c'est le peuple » (entretien au Figaro)",
+            "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+            "date": "2026-09-02"
+          }
+        },
+        {
+          "candidat": "eric-zemmour",
+          "option": "moins-integration",
+          "precision": "Programme de 2022 : faire primer les lois nationales sur le droit européen et soumettre à référendum les traités européens et l'élargissement.",
+          "statut": "position",
+          "source": {
+            "nom": "Public Sénat — Zemmour détaille son programme (2022)",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2022-eric-zemmour-detaille-son-programme-et-assume-le-terme",
+            "date": "2022-03-23"
+          }
+        },
+        {
+          "candidat": "gabriel-attal",
+          "option": "plus-integration",
+          "precision": "Des « États-Unis d'Europe » avec un fédéralisme assumé sur l'économie, autour de huit à dix pays volontaires.",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Ce qu'il faut retenir de Gabriel Attal dans « L'Heure de vérité »",
+            "url": "https://www.franceinfo.fr/politique/gabriel-attal/primaire-racisme-referendums-ia-ce-qu-il-faut-retenir-de-l-interview-de-gabriel-attal-dans-l-emission-l-heure-de-verite-sur-france-2_8290544.html",
+            "date": "2026-11-19"
+          }
+        },
+        {
+          "candidat": "dominique-de-villepin",
+          "option": "plus-integration",
+          "precision": "Par un pacte entre États volontaires : un « conseil de sécurité européen » votant en commun sur la souveraineté (proposition 87).",
+          "statut": "position",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 10",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "candidat": "nicolas-dupont-aignan",
+          "option": "quitter",
+          "precision": "Propose une dissolution de l'UE avec d'autres États plutôt qu'une sortie isolée.",
+          "statut": "position",
+          "source": {
+            "nom": "Debout la France — Programme et plan de financement économique",
+            "url": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+            "date": "2026-11-16"
+          }
+        },
+        {
+          "candidat": "florian-philippot",
+          "option": "quitter",
+          "precision": "Sortie de l'UE et de l'euro (Frexit).",
+          "statut": "position",
+          "source": {
+            "nom": "Les Patriotes — Projet pour la France, édition 2026-2027 (PDF)",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+            "date": "2026-09-30"
+          }
+        },
+        {
+          "candidat": "francois-asselineau",
+          "option": "quitter",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déclarés ?",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "candidat": "jordan-bardella",
+          "option": "moins-integration",
+          "precision": "Il propose de réduire de moitié la contribution nette de la France au budget de l'UE.",
+          "statut": "position",
+          "source": {
+            "nom": "Public Sénat — Jordan Bardella en Pologne : un déplacement qui ne lève pas les ambiguïtés du RN",
+            "url": "https://www.publicsenat.fr/actualites/politique/jordan-bardella-en-pologne-un-deplacement-qui-ne-leve-pas-les-ambiguites-du-rn-sur-lukraine-et-leurope",
+            "date": "2026-06-19"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dissuasion-europe",
+      "axe": "international",
+      "sujet": "Dissuasion nucléaire",
+      "question": "La dissuasion nucléaire française doit-elle couvrir aussi les partenaires européens ?",
+      "options": [
+        {
+          "id": "oui",
+          "libelle": "Oui, l'étendre aux partenaires européens"
+        },
+        {
+          "id": "dialogue",
+          "libelle": "En discuter avec eux, sans partage de la décision"
+        },
+        {
+          "id": "non",
+          "libelle": "Non, elle reste strictement nationale"
+        }
+      ],
+      "ordonnee": true,
+      "reponses": [
+        {
+          "candidat": "marine-le-pen",
+          "option": "non",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Discours de Marine Le Pen à Orléans",
+            "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
+            "date": "2026-10-25"
+          }
+        },
+        {
+          "candidat": "raphael-glucksmann",
+          "option": "oui",
+          "precision": "L'article ne dit pas s'il partagerait la décision.",
+          "statut": "position",
+          "source": {
+            "nom": "Toute l'Europe — Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
+            "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "candidat": "gabriel-attal",
+          "option": "oui",
+          "precision": "La décision resterait française : selon la fiche de la mesure, la France reste « seule maîtresse de sa dissuasion ».",
+          "statut": "position",
+          "source": {
+            "nom": "Attal président — programme, politique étrangère",
+            "url": "https://attalpresident.fr/programme/thematiques/politique-etrangere",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "candidat": "florian-philippot",
+          "option": "non",
+          "statut": "position",
+          "source": {
+            "nom": "Les Patriotes — Projet pour la France, édition 2026-2027 (PDF)",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+            "date": "2026-09-30"
+          }
+        },
+        {
+          "candidat": "jordan-bardella",
+          "option": "non",
+          "precision": "Communiqué commun avec Marine Le Pen, réservé sur la « dissuasion avancée » annoncée par Emmanuel Macron.",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — « La dissuasion engage la nation, elle ne se délègue pas », réagit le Rassemblement national",
+            "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-emmanuel-macron-s-exprime-sur-la-dissuasion-nucleaire-francaise-et-la-securite-europeenne_7840541.html",
+            "date": "2026-03-02"
+          }
+        }
+      ]
+    },
+    {
+      "id": "age-depart-retraite",
+      "axe": "economie_emploi",
+      "sujet": "Retraites",
+      "question": "À quel âge peut-on partir à la retraite ?",
+      "options": [
+        {
+          "id": "60",
+          "libelle": "60 ans"
+        },
+        {
+          "id": "62",
+          "libelle": "62 ans"
+        },
+        {
+          "id": "64",
+          "libelle": "64 ans"
+        },
+        {
+          "id": "65-plus",
+          "libelle": "65 ans ou plus"
+        },
+        {
+          "id": "autre",
+          "libelle": "Autre système (sans âge légal unique, par points…)"
+        }
+      ],
+      "ordonnee": true,
+      "reponses": [
+        {
+          "candidat": "marine-le-pen",
+          "option": "62",
+          "precision": "60 ans et 40 annuités pour un premier emploi stable avant 20 ans ; 62 ans et 42 annuités à partir de 23 ans.",
+          "statut": "position",
+          "source": {
+            "nom": "France 24 — Réforme des retraites de Marine Le Pen : départ à 60 ou 62 ans, capitalisation",
+            "url": "https://www.france24.com/fr/france/20261117-france-presidentielle-2027-reforme-des-retraites-marine-le-pen-depart-a-60-ou-62-ans-capitalisation-conditions-durcies",
+            "date": "2026-11-17"
+          },
+          "vote": {
+            "qui": "candidat",
+            "groupe": "Rassemblement National",
+            "institution": "AN",
+            "date": "2024-10-31",
+            "texte": "Ensemble de la proposition de loi visant à restaurer un système de retraite plus juste en annulant les dernières réformes portant sur l'âge de départ et le nombre d'annuités (première lecture)",
+            "scrutin": "Scrutin n° 217, 17e législature",
+            "vote": "pour",
+            "source": {
+              "nom": "Assemblée nationale — Scrutin n° 217 (17e législature)",
+              "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/217",
+              "date": "2024-10-31"
+            }
+          }
+        },
+        {
+          "candidat": "jean-luc-melenchon",
+          "option": "60",
+          "precision": "À taux plein pour 40 annuités de cotisation, après abrogation de la réforme portant l'âge à 64 ans.",
+          "statut": "position",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « À chacun selon ses besoins »",
+            "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+            "date": "2026-11-06"
+          },
+          "vote": {
+            "qui": "groupe",
+            "groupe": "La France insoumise - Nouveau Front Populaire",
+            "institution": "AN",
+            "date": "2025-06-05",
+            "texte": "Proposition de résolution visant à abroger la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023, dite réforme des retraites",
+            "scrutin": "Scrutin n° 2257, 17e législature",
+            "vote": "pour",
+            "source": {
+              "nom": "Assemblée nationale — Scrutin n° 2257 (17e législature)",
+              "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2257",
+              "date": "2025-06-05"
+            }
+          }
+        },
+        {
+          "candidat": "david-lisnard",
+          "option": "65-plus",
+          "precision": "Âge légal à 65 ans, avant une réforme combinant répartition et capitalisation.",
+          "statut": "position",
+          "source": {
+            "nom": "Nouvelle Énergie — Quel âge de départ à la retraite David Lisnard défend-il ?",
+            "url": "https://www.unenouvelleenergie.fr/questions/quel-age-de-depart-a-la-retraite-david-lisnard-defend-il/",
+            "date": "2026-11-27"
+          },
+          "vote": {
+            "qui": "groupe",
+            "groupe": "Nouvelle Énergie (élus au Sénat)",
+            "institution": "Senat",
+            "date": "2026-11-16",
+            "texte": "Amendements identiques n° 323 (commission des affaires sociales), 694 et 1358 rectifié bis portant article additionnel après l'article 35 du projet de loi de financement de la sécurité sociale pour 2027",
+            "scrutin": "Scrutin n° 112, Sénat, session 2026-2027",
+            "vote": "pour",
+            "source": {
+              "nom": "Sénat — Scrutin n° 112 (session 2026-2027)",
+              "url": "https://www.senat.fr/scrutin-public/2026/scr2026-112.html",
+              "date": "2026-11-16"
+            }
+          }
+        },
+        {
+          "candidat": "raphael-glucksmann",
+          "option": "autre",
+          "precision": "Abroger la réforme de 2023 et ne plus se focaliser sur l'âge légal ; départ modulé selon l'espérance de vie en bonne santé.",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Retraites : que proposent les principaux candidats à la présidentielle",
+            "url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/changement-de-systeme-passage-a-60-ou-a-65-ans-capitalisation-que-proposent-les-principaux-candidats-a-l-election-presidentielle-pour-les-retraites_8215784.html",
+            "date": "2026-09-30"
+          }
+        },
+        {
+          "candidat": "edouard-philippe",
+          "option": "65-plus",
+          "precision": "65 ans et 45 ans de cotisation, relèvement progressif en moins de dix ans.",
+          "statut": "position",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme, retraites",
+            "url": "https://www.edouardphilippe.fr/programme/retraites",
+            "date": "2026-11-18"
+          },
+          "vote": {
+            "qui": "groupe",
+            "groupe": "Horizons & Indépendants",
+            "institution": "AN",
+            "date": "2025-11-12",
+            "texte": "Article 45 bis du projet de loi de financement de la sécurité sociale pour 2026 (première lecture)",
+            "scrutin": "Scrutin n° 3684, 17e législature",
+            "vote": "contre",
+            "source": {
+              "nom": "Assemblée nationale — Scrutin n° 3684 (17e législature)",
+              "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3684",
+              "date": "2025-11-12"
+            }
+          }
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "option": "autre",
+          "precision": "Âge minimal de départ à 63 ans avec une décote de 7 % par an, taux plein à 65 ans lié à l'espérance de vie, part de capitalisation pour les jeunes.",
+          "statut": "position",
+          "source": {
+            "nom": "LCP — Retraites : Bruno Retailleau veut un âge minimal de départ à 63 ans et un taux plein à 65 ans",
+            "url": "https://lcp.fr/actualites/retraites-bruno-retailleau-veut-un-age-minimal-de-depart-a-63-ans-et-un-taux-plein-a-65",
+            "date": "2026-09-23"
+          },
+          "vote": {
+            "qui": "candidat",
+            "groupe": "Les Républicains",
+            "institution": "Senat",
+            "date": "2023-03-16",
+            "texte": "Projet de loi de financement rectificative de la sécurité sociale pour 2023 (réforme des retraites) : texte de la commission mixte paritaire",
+            "scrutin": "Scrutin n° 251, session 2022-2023",
+            "vote": "pour",
+            "source": {
+              "nom": "Sénat — Scrutin n° 251 (réforme des retraites)",
+              "url": "https://www.senat.fr/scrutin-public/2022/scr2022-251.html",
+              "date": "2023-03-16"
+            }
+          }
+        },
+        {
+          "candidat": "eric-zemmour",
+          "option": "65-plus",
+          "precision": "« 64 voire 65 ans », avec un passage progressif à la retraite par capitalisation.",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Que proposent les candidats pour les retraites ?",
+            "url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/changement-de-systeme-passage-a-60-ou-a-65-ans-capitalisation-que-proposent-les-principaux-candidats-a-l-election-presidentielle-pour-les-retraites_8215784.html",
+            "date": "2026-09-30"
+          },
+          "vote": {
+            "qui": "groupe",
+            "groupe": "Reconquête (élus au Sénat)",
+            "institution": "Senat",
+            "date": "2023-03-16",
+            "texte": "Projet de loi de financement rectificative de la sécurité sociale pour 2023 (réforme des retraites) : texte de la commission mixte paritaire",
+            "scrutin": "Scrutin n° 251, session 2022-2023",
+            "vote": "contre",
+            "source": {
+              "nom": "Sénat — Scrutin n° 251 (session 2022-2023)",
+              "url": "https://www.senat.fr/scrutin-public/2022/scr2022-251.html",
+              "date": "2023-03-16"
+            }
+          }
+        },
+        {
+          "candidat": "gabriel-attal",
+          "option": "autre",
+          "precision": "Suppression de l'âge légal au profit de la seule durée de cotisation, dans un système universel.",
+          "statut": "position",
+          "source": {
+            "nom": "Attal président — programme, travail",
+            "url": "https://attalpresident.fr/programme/thematiques/travail",
+            "date": "2026-12-12"
+          },
+          "vote": {
+            "qui": "candidat",
+            "groupe": "Ensemble pour la République",
+            "institution": "AN",
+            "date": "2025-11-12",
+            "texte": "L'article 45 bis (examen prioritaire) du projet de loi de financement de la sécurité sociale pour 2026 (première lecture)",
+            "scrutin": "Scrutin n° 3684, 17e législature",
+            "vote": "abstention",
+            "source": {
+              "nom": "Assemblée nationale — Scrutin n° 3684 (17e législature)",
+              "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3684",
+              "date": "2025-11-12"
+            }
+          }
+        },
+        {
+          "candidat": "dominique-de-villepin",
+          "option": "autre",
+          "precision": "Régime par points où « chacun part à l'âge qu'il souhaite » ; réforme soumise à référendum en 2028 (propositions 161 et 162).",
+          "statut": "position",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 16",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "candidat": "nicolas-dupont-aignan",
+          "option": "62",
+          "precision": "L'âge resterait au niveau actuel de 62 ans et 9 mois.",
+          "statut": "position",
+          "source": {
+            "nom": "Debout la France — Projet : Économie et finances",
+            "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+            "date": "2026-11-16"
+          }
+        },
+        {
+          "candidat": "fabien-roussel",
+          "option": "60",
+          "precision": "Abroger la réforme des 64 ans, avec un « horizon » de 60 ans.",
+          "statut": "position",
+          "source": {
+            "nom": "PCF — 80 ans de la Sécurité sociale, introduction de Fabien Roussel",
+            "url": "https://www.pcf.fr/introduction_de_fabien_roussel_securite_sociale",
+            "date": "2025-10-02"
+          }
+        },
+        {
+          "candidat": "anasse-kazib",
+          "option": "60",
+          "precision": "55 ans pour les métiers pénibles, sans condition d'annuités.",
+          "statut": "position",
+          "source": {
+            "nom": "Révolution permanente — 28h, expropriation… : premières mesures de la candidature",
+            "url": "https://www.revolutionpermanente.fr/28h-expropriation-des-secteurs-strategiques-RP-presente-les-premieres-mesures-de-sa-candidature",
+            "date": "2026-09-16"
+          }
+        },
+        {
+          "candidat": "florian-philippot",
+          "precision": "Le programme veut « baisser l'âge de départ » sans fixer d'âge.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Les Patriotes — Projet pour la France, édition 2026-2027 (PDF)",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+            "date": "2026-09-30"
+          }
+        },
+        {
+          "candidat": "jordan-bardella",
+          "option": "62",
+          "precision": "Il a coprésenté la réforme de Marine Le Pen : 60 ans pour un premier emploi stable avant 20 ans, 62 ans à partir de 23 ans.",
+          "statut": "position",
+          "source": {
+            "nom": "France 24 — Réforme des retraites de Marine Le Pen : départ à 60 ou 62 ans, capitalisation",
+            "url": "https://www.france24.com/fr/france/20261117-france-presidentielle-2027-reforme-des-retraites-marine-le-pen-depart-a-60-ou-62-ans-capitalisation-conditions-durcies",
+            "date": "2026-11-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "smic",
+      "axe": "economie_emploi",
+      "sujet": "Salaires",
+      "question": "Faut-il augmenter le SMIC par la loi, au-delà de sa revalorisation automatique ?",
+      "options": [
+        {
+          "id": "forte-hausse",
+          "libelle": "Oui, nettement (SMIC à 1 600 € net ou plus)"
+        },
+        {
+          "id": "hausse",
+          "libelle": "Oui, par un coup de pouce"
+        },
+        {
+          "id": "non",
+          "libelle": "Non, augmenter le salaire net autrement (baisse des cotisations…)"
+        }
+      ],
+      "ordonnee": true,
+      "reponses": [
+        {
+          "candidat": "marine-le-pen",
+          "option": "non",
+          "precision": "Elle propose d'exonérer de cotisations patronales pendant cinq ans les hausses de salaire de 10 % jusqu'à trois Smic.",
+          "statut": "position",
+          "source": {
+            "nom": "France 24 (AFP) — Hausse du Smic : « c'est pas l'URSS », rétorque Mélenchon à Le Pen",
+            "url": "https://www.france24.com/fr/info-en-continu/20261116-hausse-du-smic-c-est-pas-l-urss-r%C3%A9torque-m%C3%A9lenchon-%C3%A0-le-pen",
+            "date": "2026-11-16"
+          }
+        },
+        {
+          "candidat": "jean-luc-melenchon",
+          "option": "forte-hausse",
+          "precision": "SMIC à 1 700 euros net par mois.",
+          "statut": "position",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « Partager les richesses »",
+            "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+            "date": "2026-11-06"
+          },
+          "vote": {
+            "qui": "groupe",
+            "groupe": "La France insoumise - NUPES",
+            "institution": "AN",
+            "date": "2022-07-20",
+            "texte": "Amendement n° 844 de Mme Guetté après l'article 4 du projet de loi portant mesures d'urgence pour la protection du pouvoir d'achat (première lecture)",
+            "scrutin": "Scrutin n° 43, 16e législature",
+            "vote": "pour",
+            "source": {
+              "nom": "Assemblée nationale — Scrutin n° 43 (16e législature)",
+              "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/43",
+              "date": "2022-07-20"
+            }
+          }
+        },
+        {
+          "candidat": "david-lisnard",
+          "option": "non",
+          "precision": "Augmenter le salaire net par une baisse des cotisations patronales et salariales financée par des économies ; la page ne mentionne pas le Smic.",
+          "statut": "position",
+          "source": {
+            "nom": "Nouvelle Énergie — Comment David Lisnard veut-il augmenter les salaires sans augmenter le coût du travail ?",
+            "url": "https://www.unenouvelleenergie.fr/questions/comment-david-lisnard-veut-il-augmenter-les-salaires-sans-augmenter-le-cout-du-travail/",
+            "date": "2026-11-27"
+          }
+        },
+        {
+          "candidat": "raphael-glucksmann",
+          "option": "forte-hausse",
+          "precision": "SMIC à 1 700 euros net.",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Raphaël Glucksmann va diffuser un tract présentant dix propositions",
+            "url": "https://www.franceinfo.fr/replay-radio/le-brief-politique/info-franceinfo-raphael-glucksmann-va-diffuser-ce-week-end-un-tract-presentant-dix-propositions-pour-sortir-de-la-crise_8261228.html",
+            "date": "2026-11-14"
+          }
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "option": "non",
+          "precision": "Il propose de « massivement baisser les charges » plutôt que d'augmenter le Smic.",
+          "statut": "position",
+          "source": {
+            "nom": "La DH (dépêche AFP) — Lecornu donne un coup de pouce au Smic",
+            "url": "https://www.dhnet.be/dernieres-depeches/2026/11/09/sans-latitude-lecornu-tente-de-repondre-a-la-colere-sociale-KWCY3XBQXBFR3JX7E55UFVXLVQ/",
+            "date": "2026-11-09"
+          }
+        },
+        {
+          "candidat": "eric-zemmour",
+          "option": "non",
+          "precision": "Il propose de supprimer la CSG sur les revenus d'activité, sans se prononcer sur le SMIC lui-même.",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Premier meeting d'Éric Zemmour à Toulon",
+            "url": "https://www.franceinfo.fr/elections/je-serai-le-candidat-de-la-liberte-de-pensee-de-parler-de-dire-ce-que-vous-voyez-clame-eric-zemmour-lors-de-son-premier-meeting-de-campagne-presidentielle_8294024.html",
+            "date": "2026-11-21"
+          }
+        },
+        {
+          "candidat": "dominique-de-villepin",
+          "option": "non",
+          "precision": "Basculer plus de 200 milliards de cotisations vers la CSG : plus de 100 euros nets par mois au salaire minimum ; revalorisation du SMIC confiée aux partenaires sociaux.",
+          "statut": "position",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 12",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "candidat": "nicolas-dupont-aignan",
+          "option": "non",
+          "precision": "Porter le SMIC à 1 600 € net par une baisse des cotisations salariales, « pour ne pas pénaliser les entreprises ».",
+          "statut": "position",
+          "source": {
+            "nom": "Debout la France — Programme et plan de financement économique",
+            "url": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+            "date": "2026-11-16"
+          }
+        },
+        {
+          "candidat": "fabien-roussel",
+          "option": "forte-hausse",
+          "precision": "SMIC à 2 200 euros brut, indexé sur l'inflation.",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Premier grand meeting de campagne de Fabien Roussel",
+            "url": "https://www.franceinfo.fr/elections/il-nous-faut-une-gauche-qui-sache-rassembler-plaide-le-communiste-fabien-roussel-pour-son-premier-grand-meeting-de-campagne_8317218.html",
+            "date": "2026-12-06"
+          }
+        },
+        {
+          "candidat": "nathalie-arthaud",
+          "option": "forte-hausse",
+          "precision": "SMIC à 2 200 € net, indexé sur l'inflation.",
+          "statut": "position",
+          "source": {
+            "nom": "Lutte ouvrière — Dépliant de campagne de Nathalie Arthaud",
+            "url": "https://www.nathalie-arthaud.info/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+            "date": "2026-11-03"
+          }
+        },
+        {
+          "candidat": "anasse-kazib",
+          "option": "forte-hausse",
+          "precision": "SMIC à 2 000 € net, indexé sur l'inflation.",
+          "statut": "position",
+          "source": {
+            "nom": "Anasse Kazib 2027 — Notre programme (site de campagne)",
+            "url": "https://anasse2027.fr/programme",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "candidat": "jordan-bardella",
+          "option": "non",
+          "precision": "Il propose des hausses de salaire de 10 % exonérées de cotisations patronales.",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — « Un sparadrap sur une plaie immense » : Jordan Bardella critique la hausse du smic annoncée par le gouvernement",
+            "url": "https://www.franceinfo.fr/economie/pouvoir-achat/un-sparadrap-sur-une-plaie-immense-jordan-bardella-critique-la-hausse-du-smic-annoncee-par-le-gouvernement_8276999.html",
+            "date": "2026-11-10"
+          }
+        }
+      ]
+    },
+    {
+      "id": "impot-fortune",
+      "axe": "economie_emploi",
+      "sujet": "Fiscalité",
+      "question": "Faut-il un impôt sur la fortune ?",
+      "options": [
+        {
+          "id": "renforcer",
+          "libelle": "Oui, plus large que l'ancien ISF ou visant les très hauts patrimoines"
+        },
+        {
+          "id": "retablir-isf",
+          "libelle": "Oui, rétablir l'ISF"
+        },
+        {
+          "id": "garder-ifi",
+          "libelle": "Garder l'impôt actuel sur la fortune immobilière"
+        },
+        {
+          "id": "supprimer",
+          "libelle": "Supprimer aussi l'impôt sur la fortune immobilière"
+        }
+      ],
+      "ordonnee": true,
+      "reponses": [
+        {
+          "candidat": "marine-le-pen",
+          "precision": "Aucune des options ne correspond : elle veut remplacer l'impôt sur la fortune immobilière par un impôt sur la fortune financière, hors résidence principale et biens professionnels.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Public Sénat — L'impôt sur la fortune financière proposé par le RN",
+            "url": "https://www.publicsenat.fr/actualites/economie/limpot-sur-la-fortune-financiere-propose-par-le-rn-une-mesure-pour-faire-plaisir-aux-proprietaires",
+            "date": "2025-09-16"
+          },
+          "vote": {
+            "qui": "candidat",
+            "institution": "AN",
+            "date": "2025-10-31",
+            "texte": "Amendement instaurant la taxe Zucman sur les patrimoines de plus de 100 millions d'euros (projet de loi de finances pour 2026)",
+            "scrutin": null,
+            "vote": "contre",
+            "source": {
+              "nom": "Datan — Scrutin n° 3300 (17e législature)",
+              "url": "https://datan.fr/votes/legislature-17/vote_3300",
+              "date": "2025-10-31"
+            }
+          }
+        },
+        {
+          "candidat": "jean-luc-melenchon",
+          "option": "renforcer",
+          "precision": "Rétablir et renforcer l'ISF avec un volet climatique.",
+          "statut": "position",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « Partager les richesses »",
+            "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+            "date": "2026-11-06"
+          },
+          "vote": {
+            "qui": "candidat",
+            "groupe": "La France insoumise",
+            "institution": "AN",
+            "date": "2017-10-20",
+            "texte": "Article 12 du projet de loi de finances pour 2018 (première lecture)",
+            "scrutin": "Scrutin n° 169, 15e législature",
+            "vote": "contre",
+            "source": {
+              "nom": "Assemblée nationale — Scrutin n° 169 (15e législature)",
+              "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/169",
+              "date": "2017-10-20"
+            }
+          }
+        },
+        {
+          "candidat": "david-lisnard",
+          "option": "supprimer",
+          "precision": "Il propose aussi de supprimer les droits de mutation et les droits de succession en ligne directe.",
+          "statut": "position",
+          "source": {
+            "nom": "Nouvelle Énergie — Quel candidat à la présidentielle 2027 veut supprimer les droits de succession ?",
+            "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-droits-de-succession/",
+            "date": "2026-11-27"
+          }
+        },
+        {
+          "candidat": "raphael-glucksmann",
+          "option": "renforcer",
+          "precision": "Contribution exceptionnelle, une seule année, sur les plus hauts patrimoines (50 milliards d'euros attendus).",
+          "statut": "position",
+          "source": {
+            "nom": "Campagne Glucksmann — Révolution écologique, « 200 milliards d'euros sur cinq ans »",
+            "url": "https://glucks2027.fr/revolution-ecologique/200-milliards/",
+            "date": "2026-11-09"
+          }
+        },
+        {
+          "candidat": "dominique-de-villepin",
+          "option": "retablir-isf",
+          "precision": "Barème « proche de celui de 2016 », dans un impôt unique sur le patrimoine, biens professionnels exonérés (proposition 10).",
+          "statut": "position",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 1",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "candidat": "fabien-roussel",
+          "option": "retablir-isf",
+          "precision": "Il ajoute qu'un ISF seul ne suffira pas à financer ses investissements.",
+          "statut": "position",
+          "source": {
+            "nom": "PCF — Fête de l'Humanité 2025, discours de Fabien Roussel",
+            "url": "https://www.pcf.fr/huma_25_discours_fr",
+            "date": "2025-09-17"
+          }
+        }
+      ]
+    },
+    {
+      "id": "reduction-deficit",
+      "axe": "economie_emploi",
+      "sujet": "Dette et déficit",
+      "question": "Comment réduire le déficit public ?",
+      "options": [
+        {
+          "id": "recettes",
+          "libelle": "Surtout par de nouvelles recettes (impôts sur les plus aisés…)"
+        },
+        {
+          "id": "mixte",
+          "libelle": "Par des économies et des recettes nouvelles"
+        },
+        {
+          "id": "depenses",
+          "libelle": "Surtout par la baisse des dépenses, sans hausse d'impôts"
+        }
+      ],
+      "ordonnee": true,
+      "reponses": [
+        {
+          "candidat": "marine-le-pen",
+          "option": "depenses",
+          "precision": "Elle vise 140 milliards d'euros d'économies nettes d'ici 2032 et 30 milliards de baisses d'impôts.",
+          "statut": "position",
+          "source": {
+            "nom": "France 24 (AFP) — « 140 milliards » d'économies : ce qu'il faut retenir de l'intervention de Marine Le Pen",
+            "url": "https://www.france24.com/fr/info-en-continu/20261006-140-milliards-d-%C3%A9conomies-ce-qu-il-faut-retenir-de-l-intervention-de-marine-le-pen",
+            "date": "2026-10-06"
+          }
+        },
+        {
+          "candidat": "jean-luc-melenchon",
+          "option": "recettes",
+          "precision": "Contre-budget 2027 : 106,4 milliards d'euros de recettes nouvelles, 81,7 milliards de dépenses nouvelles, 25 milliards affectés à la dette.",
+          "statut": "position",
+          "source": {
+            "nom": "Public Sénat — Mélenchon table sur 106 milliards de recettes supplémentaires et 82 milliards de dépenses nouvelles",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027",
+            "date": "2026-10-14"
+          }
+        },
+        {
+          "candidat": "david-lisnard",
+          "option": "depenses",
+          "precision": "Baisse des dépenses d'abord, avec baisse des cotisations et des impôts de production ; 40 milliards d'euros d'économies affectés à la dette.",
+          "statut": "position",
+          "source": {
+            "nom": "Nouvelle Énergie — David Lisnard veut-il baisser les impôts ?",
+            "url": "https://www.unenouvelleenergie.fr/questions/david-lisnard-veut-il-baisser-les-impots/",
+            "date": "2026-11-27"
+          }
+        },
+        {
+          "candidat": "raphael-glucksmann",
+          "precision": "Vise la stabilisation de la dette en 2032 en demandant d'abord des efforts aux plus hauts patrimoines, sans détailler la part des économies.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Campagne Glucksmann — Révolution écologique, « 200 milliards d'euros sur cinq ans »",
+            "url": "https://glucks2027.fr/revolution-ecologique/200-milliards/",
+            "date": "2026-11-09"
+          }
+        },
+        {
+          "candidat": "edouard-philippe",
+          "option": "depenses",
+          "precision": "Près de 150 milliards d'euros d'économies et aucun nouvel impôt pendant le quinquennat.",
+          "statut": "position",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme, finances publiques",
+            "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+            "date": "2026-11-18"
+          }
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "option": "depenses",
+          "precision": "Plan de 197 milliards d'euros d'économies sur cinq ans, dont 56 milliards rendus en baisses d'impôts et de cotisations.",
+          "statut": "position",
+          "source": {
+            "nom": "Public Sénat — Bruno Retailleau s'engage sur un plan d'économies de près de 200 milliards d'euros",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu",
+            "date": "2026-10-12"
+          }
+        },
+        {
+          "candidat": "gabriel-attal",
+          "option": "depenses",
+          "precision": "150 milliards d'euros d'économies, aucune hausse d'impôts pendant le mandat.",
+          "statut": "position",
+          "source": {
+            "nom": "Attal président — programme, finances publiques",
+            "url": "https://attalpresident.fr/programme/thematiques/finances-publiques",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "candidat": "dominique-de-villepin",
+          "precision": "Le programme vise 2,9 % de déficit en 2031 et affecte au déficit un tiers des gains de la suppression des niches, sans chiffrer d'économies de dépenses.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 5",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-5.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "candidat": "teddy-riner",
+          "option": "depenses",
+          "precision": "Veut « dépenser moins et réinjecter mieux » et alléger les charges des entreprises.",
+          "statut": "position",
+          "source": {
+            "nom": "LCP — Retraites, salaires, sécurité : que propose Teddy Riner ?",
+            "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+            "date": "2026-11-10"
+          }
+        },
+        {
+          "candidat": "nicolas-dupont-aignan",
+          "option": "mixte",
+          "precision": "100 milliards d'économies et 40 milliards de recettes nouvelles (fraude, multinationales, taxes), avec des baisses d'impôts.",
+          "statut": "position",
+          "source": {
+            "nom": "Debout la France — Programme et plan de financement économique",
+            "url": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+            "date": "2026-11-16"
+          }
+        },
+        {
+          "candidat": "florian-philippot",
+          "option": "depenses",
+          "precision": "Économies (dont la sortie de l'UE), sans hausse du niveau d'imposition.",
+          "statut": "position",
+          "source": {
+            "nom": "Les Patriotes — Projet pour la France, édition 2026-2027 (PDF)",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+            "date": "2026-09-30"
+          }
+        },
+        {
+          "candidat": "jordan-bardella",
+          "option": "depenses",
+          "precision": "Il promet aussi de supprimer des impôts de production.",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
+            "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
+            "date": "2026-10-25"
+          }
+        }
+      ]
+    },
+    {
+      "id": "temps-travail",
+      "axe": "economie_emploi",
+      "sujet": "Temps de travail",
+      "question": "Faut-il changer la durée légale du travail (35 heures) ?",
+      "options": [
+        {
+          "id": "baisser",
+          "libelle": "La baisser (32 heures…)"
+        },
+        {
+          "id": "garder",
+          "libelle": "Garder les 35 heures"
+        },
+        {
+          "id": "assouplir",
+          "libelle": "L'assouplir ou la supprimer"
+        }
+      ],
+      "ordonnee": true,
+      "reponses": [
+        {
+          "candidat": "jean-luc-melenchon",
+          "option": "garder",
+          "precision": "Rétablir les 35 heures effectives (heures supplémentaires majorées) et passer aux 32 heures dans les métiers pénibles ou de nuit.",
+          "statut": "position",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « À chacun selon ses besoins »",
+            "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+            "date": "2026-11-06"
+          }
+        },
+        {
+          "candidat": "david-lisnard",
+          "option": "assouplir",
+          "precision": "Chaque entreprise pourrait s'écarter de la durée légale par accord, avec un repos minimum de onze heures ; il ne propose pas de supprimer les 35 heures.",
+          "statut": "position",
+          "source": {
+            "nom": "Nouvelle Énergie — Quel candidat à la présidentielle 2027 veut assouplir les 35 heures ?",
+            "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-assouplir-les-35-heures/",
+            "date": "2026-11-27"
+          }
+        },
+        {
+          "candidat": "edouard-philippe",
+          "option": "assouplir",
+          "precision": "Les 35 heures ne seraient plus obligatoires ; le temps de travail serait fixé par accord d'entreprise.",
+          "statut": "position",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme, travail et salaires",
+            "url": "https://www.edouardphilippe.fr/programme/travail",
+            "date": "2026-11-18"
+          }
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "option": "assouplir",
+          "precision": "Annualiser le temps de travail en passant de 1 607 à 1 623 heures par an, avec « zéro cotisation et zéro impôt » au-delà (hors CSG et CRDS).",
+          "statut": "position",
+          "source": {
+            "nom": "Public Sénat — « La fête est finie » : Bruno Retailleau veut supprimer les 35 heures",
+            "url": "https://www.publicsenat.fr/actualites/politique/la-fete-est-finie-bruno-retailleau-veut-supprimer-les-35-heures-inciter-a-la-reprise-dactivite-et-plafonner-les-aides-sociales-pour-relancer-lemploi",
+            "date": "2026-01-07"
+          }
+        },
+        {
+          "candidat": "dominique-de-villepin",
+          "precision": "Le programme veut confier la durée du travail aux partenaires sociaux, dans une Charte des droits sociaux (proposition 153).",
+          "statut": "sans_position",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 16",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "candidat": "teddy-riner",
+          "option": "assouplir",
+          "precision": "« Sortir du carcan figé des 35 heures, mais sans le remettre en question ».",
+          "statut": "position",
+          "source": {
+            "nom": "LCP — Retraites, salaires, sécurité : que propose Teddy Riner ?",
+            "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+            "date": "2026-11-10"
+          }
+        },
+        {
+          "candidat": "nathalie-arthaud",
+          "option": "baisser",
+          "precision": "Répartition du travail entre tous sans perte de salaire, sans durée chiffrée.",
+          "statut": "position",
+          "source": {
+            "nom": "Lutte ouvrière — Dépliant de campagne de Nathalie Arthaud",
+            "url": "https://www.nathalie-arthaud.info/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+            "date": "2026-11-03"
+          }
+        },
+        {
+          "candidat": "anasse-kazib",
+          "option": "baisser",
+          "precision": "Semaine de 28 heures sans baisse de salaire.",
+          "statut": "position",
+          "source": {
+            "nom": "Révolution permanente — 28h, expropriation… : premières mesures de la candidature",
+            "url": "https://www.revolutionpermanente.fr/28h-expropriation-des-secteurs-strategiques-RP-presente-les-premieres-mesures-de-sa-candidature",
+            "date": "2026-09-16"
+          }
+        }
+      ]
+    },
+    {
+      "id": "deserts-medicaux",
+      "axe": "services_publics",
+      "sujet": "Santé",
+      "question": "Faut-il imposer aux médecins de s'installer ou d'exercer dans les zones qui en manquent ?",
+      "options": [
+        {
+          "id": "reguler",
+          "libelle": "Oui, réguler l'installation"
+        },
+        {
+          "id": "obligation-partielle",
+          "libelle": "Une obligation limitée (quelques jours par an, premières années…)"
+        },
+        {
+          "id": "incitations",
+          "libelle": "Non, seulement des incitations"
+        }
+      ],
+      "ordonnee": true,
+      "reponses": [
+        {
+          "candidat": "jean-luc-melenchon",
+          "option": "reguler",
+          "statut": "position",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « Faire de la santé un enjeu global »",
+            "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+            "date": "2026-11-06"
+          }
+        },
+        {
+          "candidat": "david-lisnard",
+          "option": "incitations",
+          "precision": "Liberté d'installation, exonérations fiscales et sociales en zone sous-dense et conventionnement différencié.",
+          "statut": "position",
+          "source": {
+            "nom": "Nouvelle Énergie — Comment David Lisnard compte-t-il lutter contre les déserts médicaux ?",
+            "url": "https://www.unenouvelleenergie.fr/questions/comment-david-lisnard-compte-t-il-lutter-contre-les-deserts-medicaux/",
+            "date": "2026-11-27"
+          },
+          "vote": {
+            "qui": "groupe",
+            "groupe": "Nouvelle Énergie (élus au Sénat)",
+            "institution": "Senat",
+            "date": "2025-05-13",
+            "texte": "Ensemble de la proposition de loi visant à améliorer l'accès aux soins dans les territoires",
+            "scrutin": "Scrutin n° 277, Sénat, session 2024-2025",
+            "vote": "pour",
+            "source": {
+              "nom": "Sénat — Scrutin n° 277 (session 2024-2025)",
+              "url": "https://www.senat.fr/scrutin-public/2024/scr2024-277.html",
+              "date": "2025-05-13"
+            }
+          }
+        },
+        {
+          "candidat": "edouard-philippe",
+          "option": "obligation-partielle",
+          "precision": "Une semaine par an pour chaque médecin ; si la négociation échoue en un an, nouvelle installation en zone dense conditionnée au départ d'un confrère.",
+          "statut": "position",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme, santé",
+            "url": "https://www.edouardphilippe.fr/programme/sante",
+            "date": "2026-11-18"
+          },
+          "vote": {
+            "qui": "groupe",
+            "groupe": "Horizons & Indépendants",
+            "institution": "AN",
+            "date": "2025-05-07",
+            "texte": "Proposition de loi visant à lutter contre les déserts médicaux, d'initiative transpartisane (première lecture), vote sur l'ensemble",
+            "scrutin": "Scrutin n° 1607, 17e législature",
+            "vote": "pour",
+            "source": {
+              "nom": "Assemblée nationale — Scrutin n° 1607 (17e législature)",
+              "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1607",
+              "date": "2025-05-07"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "uniforme-ecole",
+      "axe": "services_publics",
+      "sujet": "École",
+      "question": "Faut-il une tenue commune (uniforme) à l'école ?",
+      "options": [
+        {
+          "id": "generaliser",
+          "libelle": "Oui, la généraliser"
+        },
+        {
+          "id": "experimenter",
+          "libelle": "L'expérimenter ou laisser chaque établissement choisir"
+        },
+        {
+          "id": "non",
+          "libelle": "Non"
+        }
+      ],
+      "ordonnee": true,
+      "reponses": [
+        {
+          "candidat": "jean-luc-melenchon",
+          "option": "non",
+          "precision": "Mettre fin à l'expérimentation de l'uniforme.",
+          "statut": "position",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « Élever le niveau d'éducation et de savoirs »",
+            "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+            "date": "2026-11-06"
+          }
+        },
+        {
+          "candidat": "edouard-philippe",
+          "option": "experimenter",
+          "precision": "Chaque établissement choisirait d'imposer ou non l'uniforme.",
+          "statut": "position",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme, école",
+            "url": "https://www.edouardphilippe.fr/programme/ecole",
+            "date": "2026-11-18"
+          }
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "option": "generaliser",
+          "precision": "Cosignataire en 2022 d'une proposition de loi rendant obligatoire une tenue scolaire ; aucune déclaration plus récente trouvée.",
+          "statut": "position",
+          "source": {
+            "nom": "Public Sénat — Uniformes obligatoires à l'école : une proposition de loi déposée au Sénat",
+            "url": "https://www.publicsenat.fr/actualites/politique/uniformes-obligatoires-a-l-ecole-une-proposition-de-loi-deposee-au-senat-231733",
+            "date": "2023-01-05"
+          }
+        },
+        {
+          "candidat": "jordan-bardella",
+          "option": "generaliser",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
+            "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
+            "date": "2026-10-25"
+          }
+        }
+      ]
+    },
+    {
+      "id": "parcoursup",
+      "axe": "services_publics",
+      "sujet": "Université",
+      "question": "Que faire de Parcoursup ?",
+      "options": [
+        {
+          "id": "supprimer",
+          "libelle": "Le supprimer"
+        },
+        {
+          "id": "reformer",
+          "libelle": "Le réformer"
+        },
+        {
+          "id": "garder",
+          "libelle": "Le garder"
+        }
+      ],
+      "ordonnee": true,
+      "reponses": [
+        {
+          "candidat": "jean-luc-melenchon",
+          "option": "supprimer",
+          "precision": "Accès sans sélection de tous les bacheliers à la formation de leur choix.",
+          "statut": "position",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « Élever le niveau d'éducation et de savoirs »",
+            "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+            "date": "2026-11-06"
+          },
+          "vote": {
+            "qui": "candidat",
+            "groupe": "La France insoumise",
+            "institution": "AN",
+            "date": "2017-12-19",
+            "texte": "Ensemble du projet de loi relatif à l'orientation et à la réussite des étudiants (première lecture)",
+            "scrutin": "Scrutin n° 351, 15e législature",
+            "vote": "contre",
+            "source": {
+              "nom": "Assemblée nationale — Scrutin n° 351 (15e législature)",
+              "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/351",
+              "date": "2017-12-19"
+            }
+          }
+        },
+        {
+          "candidat": "raphael-glucksmann",
+          "option": "supprimer",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Raphaël Glucksmann va diffuser un tract présentant dix propositions",
+            "url": "https://www.franceinfo.fr/replay-radio/le-brief-politique/info-franceinfo-raphael-glucksmann-va-diffuser-ce-week-end-un-tract-presentant-dix-propositions-pour-sortir-de-la-crise_8261228.html",
+            "date": "2026-11-14"
+          }
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "option": "supprimer",
+          "precision": "Il veut le remplacer par une nouvelle plateforme assumant une sélection à l'université fondée sur le mérite.",
+          "statut": "position",
+          "source": {
+            "nom": "LCP — Parcoursup : suppression, remplacement, réforme... Ce que proposent les candidats",
+            "url": "https://lcp.fr/actualites/parcoursup-suppression-remplacement-reforme-ce-que-proposent-les-candidats-a-la",
+            "date": "2026-10-26"
+          }
+        },
+        {
+          "candidat": "gabriel-attal",
+          "option": "reformer",
+          "precision": "En faire un outil d'accompagnement plus précoce ; la mesure écarte sa suppression.",
+          "statut": "position",
+          "source": {
+            "nom": "Attal président — mesure « Faire de Parcoursup un vrai outil d'accompagnement »",
+            "url": "https://www.attalpresident.fr/programme/mesures/parcoursup-outil-accompagnement",
+            "date": "2026-10-10"
+          }
+        },
+        {
+          "candidat": "dominique-de-villepin",
+          "option": "reformer",
+          "precision": "Parcoursup « recalibré en instrument d'aide à la décision » des conseillers d'orientation (proposition 196).",
+          "statut": "position",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 20",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "candidat": "anasse-kazib",
+          "option": "supprimer",
+          "statut": "position",
+          "source": {
+            "nom": "Anasse Kazib 2027 — Notre programme (site de campagne)",
+            "url": "https://anasse2027.fr/programme",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "candidat": "jordan-bardella",
+          "option": "reformer",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
+            "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
+            "date": "2026-10-25"
+          }
+        }
+      ]
+    },
+    {
+      "id": "peines-planchers",
+      "axe": "securite",
+      "sujet": "Justice",
+      "question": "Faut-il des peines minimales obligatoires (peines planchers) ?",
+      "options": [
+        {
+          "id": "oui",
+          "libelle": "Oui"
+        },
+        {
+          "id": "non",
+          "libelle": "Non"
+        }
+      ],
+      "ordonnee": true,
+      "reponses": [
+        {
+          "candidat": "david-lisnard",
+          "option": "oui",
+          "precision": "Rétablir les peines planchers pour les récidivistes.",
+          "statut": "position",
+          "source": {
+            "nom": "Nouvelle Énergie — Quelles sont les propositions de David Lisnard sur la sécurité ?",
+            "url": "https://www.unenouvelleenergie.fr/questions/quelles-sont-les-propositions-de-david-lisnard-sur-la-securite/",
+            "date": "2026-11-27"
+          }
+        },
+        {
+          "candidat": "edouard-philippe",
+          "option": "oui",
+          "precision": "Le programme prévoit aussi des peines de prison courtes dès la première infraction.",
+          "statut": "position",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme",
+            "url": "https://www.edouardphilippe.fr/programme",
+            "date": "2026-11-18"
+          },
+          "vote": {
+            "qui": "groupe",
+            "groupe": "Horizons & Indépendants",
+            "institution": "AN",
+            "date": "2026-07-09",
+            "texte": "Amendement n° 672 de M. Guitton après l'article 3 du projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (première lecture)",
+            "scrutin": "Scrutin n° 8073, 17e législature",
+            "vote": "contre",
+            "source": {
+              "nom": "Assemblée nationale — Scrutin n° 8073 (17e législature)",
+              "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8073",
+              "date": "2026-07-09"
+            }
+          }
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "option": "oui",
+          "precision": "Peines minimales rendues obligatoires par une « charte de l'ordre républicain » de valeur constitutionnelle.",
+          "statut": "position",
+          "source": {
+            "nom": "Les Républicains — « En France, la seule cour suprême, c'est le peuple » (entretien au Figaro)",
+            "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+            "date": "2026-09-02"
+          },
+          "vote": {
+            "qui": "candidat",
+            "groupe": "Les Républicains",
+            "institution": "Senat",
+            "date": "2026-12-10",
+            "texte": "Proposition de loi visant à instaurer des peines planchers pour les crimes et délits commis contre les membres de la force publique et les pompiers : amendements de suppression de l'article unique",
+            "scrutin": "Scrutin n° 260, session 2026-2027",
+            "vote": "pour",
+            "source": {
+              "nom": "Sénat — Scrutin n° 260 (peines planchers, forces de l'ordre)",
+              "url": "https://www.senat.fr/scrutin-public/2026/scr2026-260.html",
+              "date": "2026-12-10"
+            }
+          }
+        },
+        {
+          "candidat": "eric-zemmour",
+          "option": "oui",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Éric Zemmour veut supprimer 800 000 postes",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
+            "date": "2026-11-12"
+          }
+        },
+        {
+          "candidat": "nicolas-dupont-aignan",
+          "option": "oui",
+          "precision": "Pour les agressions contre policiers, gendarmes, pompiers, enseignants et soignants.",
+          "statut": "position",
+          "source": {
+            "nom": "Debout la France — Projet : Justice (livret du 10/06/2026)",
+            "url": "https://www.debout-la-france.fr/projet/justice/",
+            "date": "2026-06-10"
+          }
+        },
+        {
+          "candidat": "florian-philippot",
+          "option": "oui",
+          "statut": "position",
+          "source": {
+            "nom": "Les Patriotes — Projet pour la France, édition 2026-2027 (PDF)",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+            "date": "2026-09-30"
+          }
+        },
+        {
+          "candidat": "jordan-bardella",
+          "option": "oui",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
+            "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
+            "date": "2026-10-25"
+          },
+          "vote": {
+            "qui": "groupe",
+            "groupe": "Rassemblement National",
+            "institution": "AN",
+            "date": "2023-03-02",
+            "texte": "Article premier de la proposition de loi visant à mieux lutter contre la récidive (première lecture)",
+            "scrutin": "Scrutin n° 1105, 16e législature",
+            "vote": "pour",
+            "source": {
+              "nom": "Assemblée nationale — Scrutin n° 1105 (16e législature)",
+              "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/1105",
+              "date": "2023-03-02"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "places-prison",
+      "axe": "securite",
+      "sujet": "Prisons",
+      "question": "Faut-il construire plus de places de prison que prévu ?",
+      "options": [
+        {
+          "id": "forte-hausse",
+          "libelle": "Oui, nettement plus"
+        },
+        {
+          "id": "plan-actuel",
+          "libelle": "S'en tenir au programme prévu"
+        },
+        {
+          "id": "alternatives",
+          "libelle": "Non, développer les peines hors prison"
+        }
+      ],
+      "ordonnee": true,
+      "reponses": [
+        {
+          "candidat": "jean-luc-melenchon",
+          "option": "alternatives",
+          "precision": "Sortir du « tout carcéral » et mettre fin à la surpopulation par une régulation carcérale contraignante.",
+          "statut": "position",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « Libertés publiques et sûreté »",
+            "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+            "date": "2026-11-06"
+          }
+        },
+        {
+          "candidat": "david-lisnard",
+          "option": "forte-hausse",
+          "precision": "Il promet 20 000 places de prison ; le plan de l'État en prévoit 15 000.",
+          "statut": "position",
+          "source": {
+            "nom": "Nouvelle Énergie — Quel candidat à la présidentielle 2027 propose de construire des places de prison ?",
+            "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-construire-des-places-de-prison/",
+            "date": "2026-11-27"
+          }
+        },
+        {
+          "candidat": "edouard-philippe",
+          "option": "forte-hausse",
+          "precision": "30 000 places de prison pour les peines courtes, avec une loi d'accélération ; le programme ne les compare pas au plan en cours.",
+          "statut": "position",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme",
+            "url": "https://www.edouardphilippe.fr/programme",
+            "date": "2026-11-18"
+          }
+        },
+        {
+          "candidat": "eric-zemmour",
+          "option": "forte-hausse",
+          "precision": "100 000 places construites en préfabriqué et 40 000 surveillants recrutés.",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Éric Zemmour veut supprimer 800 000 postes",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
+            "date": "2026-11-12"
+          }
+        },
+        {
+          "candidat": "dominique-de-villepin",
+          "precision": "Le programme prévoit des incarcérations courtes systématiques en centres à sécurité réduite et des places de semi-liberté, sans chiffre, avec des alternatives (bracelet, travaux d'intérêt général).",
+          "statut": "ambigu",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 3",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "candidat": "nicolas-dupont-aignan",
+          "option": "forte-hausse",
+          "precision": "40 000 places de prison.",
+          "statut": "position",
+          "source": {
+            "nom": "Sud Radio — Nicolas Dupont-Aignan : « Les règles de l'UE sont devenues une prison pour la France »",
+            "url": "https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-les-regles-de-lue-sont-devenues-une-prison-pour-la-france",
+            "date": "2026-05-18"
+          }
+        },
+        {
+          "candidat": "florian-philippot",
+          "option": "forte-hausse",
+          "precision": "Construire « les dizaines de milliers de places de prison qui manquent ».",
+          "statut": "position",
+          "source": {
+            "nom": "Les Patriotes — Projet pour la France, édition 2026-2027 (PDF)",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+            "date": "2026-09-30"
+          }
+        },
+        {
+          "candidat": "jordan-bardella",
+          "precision": "Il promet que des places de prison seront créées, sans chiffre ni comparaison avec le programme prévu.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
+            "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
+            "date": "2026-10-25"
+          }
+        }
+      ]
+    },
+    {
+      "id": "legitime-defense-police",
+      "axe": "securite",
+      "sujet": "Police",
+      "question": "Faut-il une présomption de légitime défense pour les policiers et gendarmes ?",
+      "options": [
+        {
+          "id": "oui",
+          "libelle": "Oui"
+        },
+        {
+          "id": "non",
+          "libelle": "Non"
+        }
+      ],
+      "ordonnee": true,
+      "reponses": [
+        {
+          "candidat": "marine-le-pen",
+          "option": "oui",
+          "statut": "position",
+          "source": {
+            "nom": "Datan — Scrutin n° 7987 (17e législature)",
+            "url": "https://datan.fr/votes/legislature-17/vote_7987",
+            "date": "2026-07-07"
+          },
+          "vote": {
+            "qui": "candidat",
+            "institution": "AN",
+            "date": "2026-07-07",
+            "texte": "Proposition de loi reconnaissant une présomption de légitime défense pour les forces de l'ordre",
+            "scrutin": null,
+            "vote": "pour",
+            "source": {
+              "nom": "Datan — Scrutin n° 7987 (17e législature)",
+              "url": "https://datan.fr/votes/legislature-17/vote_7987",
+              "date": "2026-07-07"
+            }
+          }
+        },
+        {
+          "candidat": "jean-luc-melenchon",
+          "option": "non",
+          "precision": "Abroger la loi qui instaure cette présomption.",
+          "statut": "position",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « Libertés publiques et sûreté »",
+            "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+            "date": "2026-11-06"
+          }
+        },
+        {
+          "candidat": "eric-zemmour",
+          "option": "oui",
+          "precision": "Programme de 2022, sans déclaration plus récente trouvée.",
+          "statut": "position",
+          "source": {
+            "nom": "Public Sénat — Zemmour détaille son programme (2022)",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2022-eric-zemmour-detaille-son-programme-et-assume-le-terme",
+            "date": "2022-03-23"
+          }
+        },
+        {
+          "candidat": "nicolas-dupont-aignan",
+          "option": "oui",
+          "statut": "position",
+          "source": {
+            "nom": "Debout la France — Projet : Sécurité (livret du 31/10/2025)",
+            "url": "https://www.debout-la-france.fr/projet/securite/",
+            "date": "2025-10-31"
+          }
+        },
+        {
+          "candidat": "jordan-bardella",
+          "option": "oui",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
+            "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
+            "date": "2026-10-25"
+          },
+          "vote": {
+            "qui": "groupe",
+            "groupe": "Rassemblement National",
+            "institution": "AN",
+            "date": "2026-07-07",
+            "texte": "Ensemble de la proposition de loi visant à reconnaître une présomption de légitime défense pour les forces de l'ordre, dans l'exercice de leurs fonctions (première lecture)",
+            "scrutin": "Scrutin n° 7987, 17e législature",
+            "vote": "pour",
+            "source": {
+              "nom": "Assemblée nationale — Scrutin n° 7987 (17e législature)",
+              "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7987",
+              "date": "2026-07-07"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "nucleaire",
+      "axe": "ecologie",
+      "sujet": "Nucléaire",
+      "question": "Que faire des centrales nucléaires ?",
+      "options": [
+        {
+          "id": "sortir",
+          "libelle": "En sortir progressivement"
+        },
+        {
+          "id": "maintenir",
+          "libelle": "Garder le parc existant, sans nouveaux réacteurs"
+        },
+        {
+          "id": "relancer",
+          "libelle": "Construire de nouveaux réacteurs"
+        }
+      ],
+      "ordonnee": true,
+      "reponses": [
+        {
+          "candidat": "jean-luc-melenchon",
+          "option": "sortir",
+          "precision": "Fermeture progressive, pas de prolongation au-delà de 60 ans, arrêt du programme EPR2 ; 100 % renouvelables au plus tard en 2060.",
+          "statut": "position",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « Les grands chantiers de la bifurcation écologique »",
+            "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+            "date": "2026-11-06"
+          },
+          "vote": {
+            "qui": "groupe",
+            "groupe": "La France insoumise - NUPES",
+            "institution": "AN",
+            "date": "2023-05-16",
+            "texte": "Ensemble du projet de loi relatif à l'accélération des procédures liées à la construction de nouvelles installations nucléaires à proximité de sites nucléaires existants et au fonctionnement des installations existantes (texte de la commission mixte paritaire)",
+            "scrutin": "Scrutin n° 1533, 16e législature",
+            "vote": "contre",
+            "source": {
+              "nom": "Assemblée nationale — Scrutin n° 1533 (16e législature)",
+              "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/1533",
+              "date": "2023-05-16"
+            }
+          }
+        },
+        {
+          "candidat": "david-lisnard",
+          "option": "relancer",
+          "precision": "Construction d'EPR de nouvelle génération et de mini-réacteurs, financés par les sommes économisées sur les renouvelables.",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Que proposent les candidats à la présidentielle sur le nucléaire ?",
+            "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/construire-de-nouveaux-reacteurs-prolonger-la-duree-de-vie-des-centrales-que-proposent-les-candidats-a-la-presidentielle-sur-le-nucleaire_8318088.html",
+            "date": "2026-12-08"
+          },
+          "vote": {
+            "qui": "groupe",
+            "groupe": "Nouvelle Énergie (élus au Sénat)",
+            "institution": "Senat",
+            "date": "2025-07-08",
+            "texte": "Ensemble de la proposition de loi portant programmation nationale et simplification normative dans le secteur économique de l'énergie (deuxième lecture)",
+            "scrutin": "Scrutin n° 347, Sénat, session 2024-2025",
+            "vote": "pour",
+            "source": {
+              "nom": "Sénat — Scrutin n° 347 (session 2024-2025)",
+              "url": "https://www.senat.fr/scrutin-public/2024/scr2024-347.html",
+              "date": "2025-07-08"
+            }
+          }
+        },
+        {
+          "candidat": "raphael-glucksmann",
+          "precision": "Prévoit de prolonger les réacteurs existants et la « pérennisation » du nucléaire, sans se prononcer sur de nouveaux réacteurs.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Campagne Glucksmann — Révolution écologique, « Sortir des fossiles pour retrouver notre souveraineté »",
+            "url": "https://glucks2027.fr/revolution-ecologique/souverainete/",
+            "date": "2026-11-09"
+          }
+        },
+        {
+          "candidat": "edouard-philippe",
+          "option": "relancer",
+          "precision": "Le programme détaillé prévoit 8 réacteurs EPR en plus des 6 déjà prévus.",
+          "statut": "position",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme",
+            "url": "https://www.edouardphilippe.fr/programme",
+            "date": "2026-11-18"
+          },
+          "vote": {
+            "qui": "groupe",
+            "groupe": "Horizons et apparentés",
+            "institution": "AN",
+            "date": "2023-05-16",
+            "texte": "Projet de loi relatif à l'accélération des procédures liées à la construction de nouvelles installations nucléaires à proximité de sites nucléaires existants et au fonctionnement des installations existantes (texte de la commission mixte paritaire), vote sur l'ensemble",
+            "scrutin": "Scrutin n° 1533, 16e législature",
+            "vote": "pour",
+            "source": {
+              "nom": "Assemblée nationale — Scrutin n° 1533 (16e législature)",
+              "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/1533",
+              "date": "2023-05-16"
+            }
+          }
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "option": "relancer",
+          "precision": "Centrales prolongées à 80 ans et commande de huit EPR2 supplémentaires si l'avancement des six premiers est satisfaisant.",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Que proposent les candidats à la présidentielle sur le nucléaire ?",
+            "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/construire-de-nouveaux-reacteurs-prolonger-la-duree-de-vie-des-centrales-que-proposent-les-candidats-a-la-presidentielle-sur-le-nucleaire_8318088.html",
+            "date": "2026-12-08"
+          },
+          "vote": {
+            "qui": "candidat",
+            "groupe": "Les Républicains",
+            "institution": "Senat",
+            "date": "2023-05-09",
+            "texte": "Projet de loi d'accélération des procédures liées à la construction de nouvelles installations nucléaires : texte de la commission mixte paritaire",
+            "scrutin": "Scrutin n° 281, session 2022-2023",
+            "vote": "pour",
+            "source": {
+              "nom": "Sénat — Scrutin n° 281 (accélération du nucléaire, CMP)",
+              "url": "https://www.senat.fr/scrutin-public/2022/scr2022-281.html",
+              "date": "2023-05-09"
+            }
+          }
+        },
+        {
+          "candidat": "eric-zemmour",
+          "option": "relancer",
+          "precision": "Programme de 2022 : 14 nouveaux EPR et annulation de la fermeture de douze réacteurs.",
+          "statut": "position",
+          "source": {
+            "nom": "Public Sénat — Zemmour détaille son programme (2022)",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2022-eric-zemmour-detaille-son-programme-et-assume-le-terme",
+            "date": "2022-03-23"
+          }
+        },
+        {
+          "candidat": "gabriel-attal",
+          "option": "relancer",
+          "precision": "Plan « Messmer II » avec six EPR2 de plus que le programme déjà lancé.",
+          "statut": "position",
+          "source": {
+            "nom": "Attal président — programme, énergie",
+            "url": "https://attalpresident.fr/programme/thematiques/energie",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "candidat": "dominique-de-villepin",
+          "option": "relancer",
+          "precision": "Poursuivre les six EPR2, en évaluant coûts et options avant les tranches suivantes (proposition 6).",
+          "statut": "position",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 1",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "candidat": "nicolas-dupont-aignan",
+          "option": "relancer",
+          "precision": "Accélérer les EPR2 et les petits réacteurs modulaires.",
+          "statut": "position",
+          "source": {
+            "nom": "Debout la France — Programme et plan de financement économique",
+            "url": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+            "date": "2026-11-16"
+          }
+        },
+        {
+          "candidat": "fabien-roussel",
+          "option": "relancer",
+          "precision": "Production de 20 nouvelles centrales nucléaires.",
+          "statut": "position",
+          "source": {
+            "nom": "PCF — Université d'été 2025, discours de Fabien Roussel",
+            "url": "https://www.pcf.fr/ue_25_discours_fr",
+            "date": "2025-08-26"
+          }
+        },
+        {
+          "candidat": "natacha-polony",
+          "precision": "Elle demande une « politique urgente de défense du nucléaire » sans dire s'il faut de nouveaux réacteurs.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Sud Radio — Natacha Polony : « Je lance un appel aux orphelins de la politique »",
+            "url": "https://www.sudradio.fr/sud-radio/natacha-polony-je-lance-un-appel-aux-orphelins-de-la-politique",
+            "date": "2026-09-15"
+          }
+        },
+        {
+          "candidat": "florian-philippot",
+          "option": "relancer",
+          "statut": "position",
+          "source": {
+            "nom": "Les Patriotes — Projet pour la France, édition 2026-2027 (PDF)",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+            "date": "2026-09-30"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eolien",
+      "axe": "ecologie",
+      "sujet": "Éolien",
+      "question": "Faut-il continuer à développer l'éolien ?",
+      "options": [
+        {
+          "id": "accelerer",
+          "libelle": "Oui, l'accélérer"
+        },
+        {
+          "id": "poursuivre",
+          "libelle": "Oui, au rythme prévu ou plus lentement"
+        },
+        {
+          "id": "arreter",
+          "libelle": "Non, arrêter les nouveaux projets ou leurs aides"
+        }
+      ],
+      "ordonnee": true,
+      "reponses": [
+        {
+          "candidat": "marine-le-pen",
+          "option": "arreter",
+          "precision": "Elle veut cesser les subventions aux énergies intermittentes.",
+          "statut": "position",
+          "source": {
+            "nom": "France 24 (AFP) — « 140 milliards » d'économies : ce qu'il faut retenir de l'intervention de Marine Le Pen",
+            "url": "https://www.france24.com/fr/info-en-continu/20261006-140-milliards-d-%C3%A9conomies-ce-qu-il-faut-retenir-de-l-intervention-de-marine-le-pen",
+            "date": "2026-10-06"
+          }
+        },
+        {
+          "candidat": "jean-luc-melenchon",
+          "option": "accelerer",
+          "precision": "Vise 100 % d'énergies renouvelables en 2060, avec l'éolien terrestre et en mer.",
+          "statut": "position",
+          "source": {
+            "nom": "Mélenchon 2027 — Réponse aux mensonges de Terra Nova sur notre programme énergie",
+            "url": "https://melenchon2027.fr/actualites/reponse-aux-mensonges-de-terra-nova-sur-notre-programme-energie/",
+            "date": "2026-11-26"
+          }
+        },
+        {
+          "candidat": "david-lisnard",
+          "precision": "Il veut réinvestir dans le nucléaire les sommes économisées sur les renouvelables « dérogatoires », mais dit n'avoir rien contre l'éolien choisi localement pour l'autoconsommation.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Nouvelle Énergie — Quel candidat à la présidentielle 2027 défend une écologie pragmatique et non punitive ?",
+            "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-une-ecologie-pragmatique-et-non-punitive/",
+            "date": "2026-11-27"
+          }
+        },
+        {
+          "candidat": "raphael-glucksmann",
+          "option": "accelerer",
+          "precision": "Au moins doubler d'ici 2035 les capacités renouvelables installées, sans objectif propre à l'éolien.",
+          "statut": "position",
+          "source": {
+            "nom": "Campagne Glucksmann — Révolution écologique, « Sortir des fossiles pour retrouver notre souveraineté »",
+            "url": "https://glucks2027.fr/revolution-ecologique/souverainete/",
+            "date": "2026-11-09"
+          }
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "option": "arreter",
+          "precision": "Il demande d'arrêter les subventions publiques à l'éolien et au photovoltaïque.",
+          "statut": "position",
+          "source": {
+            "nom": "Public Sénat — Fin des subventions aux éoliennes et au photovoltaïque : la tribune de Bruno Retailleau",
+            "url": "https://www.publicsenat.fr/actualites/politique/fin-des-subventions-aux-eoliennes-et-au-photovoltaique-la-tribune-de-bruno-retailleau-met-le-socle-commun-en-surchauffe",
+            "date": "2025-07-03"
+          }
+        },
+        {
+          "candidat": "gabriel-attal",
+          "option": "accelerer",
+          "precision": "L'éolien figure parmi les renouvelables qui doivent accélérer, avec l'hydraulique, le solaire et la géoénergie.",
+          "statut": "position",
+          "source": {
+            "nom": "Attal président — mesure « Plan Messmer II »",
+            "url": "https://attalpresident.fr/programme/mesures/plan-messmer-2",
+            "date": "2026-09-23"
+          }
+        },
+        {
+          "candidat": "dominique-de-villepin",
+          "precision": "Le programme défend « nucléaire et renouvelable » sans se prononcer sur le rythme de l'éolien.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 1",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "candidat": "nicolas-dupont-aignan",
+          "option": "arreter",
+          "precision": "Supprimer les aides de l'État aux éoliennes et panneaux solaires.",
+          "statut": "position",
+          "source": {
+            "nom": "Debout la France — Programme et plan de financement économique",
+            "url": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+            "date": "2026-11-16"
+          }
+        },
+        {
+          "candidat": "florian-philippot",
+          "option": "arreter",
+          "precision": "Moratoire total sur les éoliennes et plan de démantèlement.",
+          "statut": "position",
+          "source": {
+            "nom": "Les Patriotes — Projet pour la France, édition 2026-2027 (PDF)",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+            "date": "2026-09-30"
+          }
+        },
+        {
+          "candidat": "jordan-bardella",
+          "option": "arreter",
+          "precision": "Programme des législatives de 2024 : moratoire sur les chantiers éoliens.",
+          "statut": "position",
+          "source": {
+            "nom": "LCP — Législatives 2024 : Jordan Bardella dévoile le programme du RN",
+            "url": "https://lcp.fr/actualites/legislatives-2024-pouvoir-d-achat-immigration-ecole-jordan-bardella-devoile-le-programme",
+            "date": "2024-06-24"
+          }
+        }
+      ]
+    },
+    {
+      "id": "thermique-2035",
+      "axe": "ecologie",
+      "sujet": "Automobile",
+      "question": "Faut-il maintenir la fin des ventes de voitures neuves thermiques en 2035 ?",
+      "options": [
+        {
+          "id": "maintenir",
+          "libelle": "Oui"
+        },
+        {
+          "id": "assouplir",
+          "libelle": "L'assouplir ou la reporter"
+        },
+        {
+          "id": "abandonner",
+          "libelle": "Non, l'abandonner"
+        }
+      ],
+      "ordonnee": true,
+      "reponses": [
+        {
+          "candidat": "raphael-glucksmann",
+          "option": "maintenir",
+          "precision": "Vote de 2023 au Parlement européen ; pas de déclaration plus récente trouvée.",
+          "statut": "position",
+          "source": {
+            "nom": "HowTheyVote.eu — CO2 emission standards for cars and vans",
+            "url": "https://howtheyvote.eu/votes/152544",
+            "date": "2023-02-14"
+          },
+          "vote": {
+            "qui": "candidat",
+            "institution": "PE",
+            "date": "2023-02-14",
+            "texte": "Normes d'émissions de CO2 des voitures et camionnettes neuves (accord avec le Conseil)",
+            "scrutin": null,
+            "vote": "pour",
+            "source": {
+              "nom": "HowTheyVote.eu — CO2 emission standards for cars and vans",
+              "url": "https://howtheyvote.eu/votes/152544",
+              "date": "2023-02-14"
+            }
+          }
+        },
+        {
+          "candidat": "nicolas-dupont-aignan",
+          "option": "abandonner",
+          "statut": "position",
+          "source": {
+            "nom": "Debout la France — Projet : Automobilistes et motards (livret du 02/01/2026)",
+            "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+            "date": "2026-01-02"
+          }
+        },
+        {
+          "candidat": "florian-philippot",
+          "option": "abandonner",
+          "statut": "position",
+          "source": {
+            "nom": "Les Patriotes — Projet pour la France, édition 2026-2027 (PDF)",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+            "date": "2026-09-30"
+          }
+        }
+      ]
+    },
+    {
+      "id": "immigration-legale",
+      "axe": "autres",
+      "sujet": "Immigration",
+      "question": "Quel niveau pour l'immigration légale ?",
+      "options": [
+        {
+          "id": "plus-ouverte",
+          "libelle": "Faciliter l'immigration et les régularisations"
+        },
+        {
+          "id": "stable",
+          "libelle": "Garder le niveau actuel"
+        },
+        {
+          "id": "baisse",
+          "libelle": "La réduire"
+        },
+        {
+          "id": "forte-baisse",
+          "libelle": "La réduire fortement (division par deux ou plus, moratoire)"
+        }
+      ],
+      "ordonnee": true,
+      "reponses": [
+        {
+          "candidat": "jean-luc-melenchon",
+          "option": "plus-ouverte",
+          "precision": "Régulariser travailleurs, étudiants et parents d'enfants scolarisés sans papiers ; faciliter l'accès aux visas.",
+          "statut": "position",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « Les nouvelles coopérations de la diplomatie altermondialiste »",
+            "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+            "date": "2026-11-06"
+          },
+          "vote": {
+            "qui": "candidat",
+            "groupe": "La France insoumise",
+            "institution": "AN",
+            "date": "2018-04-22",
+            "texte": "Amendement n° 999 de Mme Obono après l'article 33 bis du projet de loi pour une immigration maîtrisée, un droit d'asile effectif et une intégration réussie (première lecture)",
+            "scrutin": "Scrutin n° 574, 15e législature",
+            "vote": "pour",
+            "source": {
+              "nom": "Assemblée nationale — Scrutin n° 574 (15e législature)",
+              "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/574",
+              "date": "2018-04-22"
+            }
+          }
+        },
+        {
+          "candidat": "david-lisnard",
+          "option": "forte-baisse",
+          "precision": "Limiter les titres de séjour à 100 000 par an.",
+          "statut": "position",
+          "source": {
+            "nom": "France 24 — David Lisnard se pose en « meilleur antidote aux extrêmes »",
+            "url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
+            "date": "2026-12-10"
+          }
+        },
+        {
+          "candidat": "raphael-glucksmann",
+          "precision": "Juge l'« immigration zéro » ni souhaitable ni possible et renvoie le sujet à une convention citoyenne.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "LCP — Raphaël Glucksmann dévoile les premières lignes de son possible programme",
+            "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
+            "date": "2026-05-26"
+          }
+        },
+        {
+          "candidat": "edouard-philippe",
+          "option": "forte-baisse",
+          "precision": "Diviser par deux l'immigration légale, pour revenir au niveau d'il y a 15 ans.",
+          "statut": "position",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme, immigration",
+            "url": "https://www.edouardphilippe.fr/programme/immigration",
+            "date": "2026-11-18"
+          }
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "option": "forte-baisse",
+          "precision": "Il veut « réduire drastiquement l'immigration », sans objectif chiffré, par une loi soumise à référendum.",
+          "statut": "position",
+          "source": {
+            "nom": "Public Sénat — Référendum sur l'immigration, primauté du droit national : le projet de Bruno Retailleau est-il faisable ?",
+            "url": "https://www.publicsenat.fr/actualites/politique/referendum-sur-limmigration-primaute-du-droit-national-le-projet-de-bruno-retailleau-est-il-faisable",
+            "date": "2026-02-13"
+          }
+        },
+        {
+          "candidat": "eric-zemmour",
+          "option": "forte-baisse",
+          "precision": "Objectif de « deux millions d'immigrés en moins » à la fin du quinquennat (« immigration négative »).",
+          "statut": "position",
+          "source": {
+            "nom": "Sud Radio (AFP) — Éric Zemmour officialise sa candidature",
+            "url": "https://www.sudradio.fr/societe/eric-zemmour-annonce-sa-candidature-a-la-presidentielle-pour-conserver-une-france-francaise",
+            "date": "2026-11-10"
+          }
+        },
+        {
+          "candidat": "gabriel-attal",
+          "option": "baisse",
+          "precision": "Quotas limitatifs votés par le Parlement tous les deux ans, sans chiffre de baisse.",
+          "statut": "position",
+          "source": {
+            "nom": "Attal président — mesure « Quotas migratoires révisés tous les deux ans »",
+            "url": "https://attalpresident.fr/programme/mesures/quotas-migratoires-revises",
+            "date": "2026-09-06"
+          }
+        },
+        {
+          "candidat": "dominique-de-villepin",
+          "precision": "Le niveau serait fixé après un Livre blanc issu d'une conférence d'un an, par une loi de programmation avec objectifs annuels par catégorie (proposition 56).",
+          "statut": "sans_position",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 6",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "candidat": "anasse-kazib",
+          "option": "plus-ouverte",
+          "precision": "Régularisation de tous les sans-papiers.",
+          "statut": "position",
+          "source": {
+            "nom": "Révolution permanente — 28h, expropriation… : premières mesures de la candidature",
+            "url": "https://www.revolutionpermanente.fr/28h-expropriation-des-secteurs-strategiques-RP-presente-les-premieres-mesures-de-sa-candidature",
+            "date": "2026-09-16"
+          }
+        },
+        {
+          "candidat": "florian-philippot",
+          "option": "forte-baisse",
+          "precision": "Flux « extrêmement limités » et fin de l'immigration de travail.",
+          "statut": "position",
+          "source": {
+            "nom": "Les Patriotes — Projet pour la France, édition 2026-2027 (PDF)",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+            "date": "2026-09-30"
+          }
+        },
+        {
+          "candidat": "jordan-bardella",
+          "option": "baisse",
+          "precision": "Sans objectif chiffré.",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
+            "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
+            "date": "2026-10-25"
+          },
+          "vote": {
+            "qui": "candidat",
+            "groupe": "Patriotes pour l'Europe",
+            "institution": "PE",
+            "date": "2026-03-10",
+            "texte": "Création d'une réserve européenne de talents (accord provisoire)",
+            "scrutin": null,
+            "vote": "contre",
+            "source": {
+              "nom": "HowTheyVote.eu — Vote n° 186921",
+              "url": "https://howtheyvote.eu/votes/186921",
+              "date": "2026-03-10"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "droit-du-sol",
+      "axe": "autres",
+      "sujet": "Nationalité",
+      "question": "Faut-il garder le droit du sol ?",
+      "options": [
+        {
+          "id": "garder",
+          "libelle": "Le garder"
+        },
+        {
+          "id": "restreindre",
+          "libelle": "Le restreindre"
+        },
+        {
+          "id": "supprimer",
+          "libelle": "Le supprimer"
+        }
+      ],
+      "ordonnee": true,
+      "reponses": [
+        {
+          "candidat": "marine-le-pen",
+          "option": "supprimer",
+          "precision": "Par une révision de la Constitution par référendum (article 11).",
+          "statut": "position",
+          "source": {
+            "nom": "France 24 (AFP) — Référendum : le président du Conseil constitutionnel s'oppose aux projets de Le Pen",
+            "url": "https://www.france24.com/fr/info-en-continu/20261013-r%C3%A9f%C3%A9rendum-le-pr%C3%A9sident-du-conseil-constitutionnel-s-oppose-aux-projets-de-le-pen-col%C3%A8re-au-rn",
+            "date": "2026-10-13"
+          }
+        },
+        {
+          "candidat": "jean-luc-melenchon",
+          "option": "garder",
+          "statut": "position",
+          "source": {
+            "nom": "Le Petit Journal (AFP) — « En France, le suprémacisme est porté par le RN », accuse Mélenchon",
+            "url": "https://lepetitjournal.com/fil-afp/en-france-le-supremacisme-est-porte-par-le-rn-accuse-melenchon-pendant-son-premier-meeting-de",
+            "date": "2026-06-07"
+          }
+        },
+        {
+          "candidat": "david-lisnard",
+          "option": "restreindre",
+          "precision": "Mettre fin à l'automaticité du droit du sol.",
+          "statut": "position",
+          "source": {
+            "nom": "Nouvelle Énergie — Que propose David Lisnard sur l'immigration ?",
+            "url": "https://www.unenouvelleenergie.fr/questions/que-propose-david-lisnard-sur-l-immigration/",
+            "date": "2026-11-27"
+          }
+        },
+        {
+          "candidat": "edouard-philippe",
+          "option": "restreindre",
+          "precision": "Sans supprimer le droit du sol, il veut que l'acquisition de la nationalité ne soit plus jamais automatique, et le suspendre à Mayotte.",
+          "statut": "position",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme, immigration",
+            "url": "https://www.edouardphilippe.fr/programme/immigration",
+            "date": "2026-11-18"
+          }
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "option": "supprimer",
+          "precision": "Abolir le droit du sol via la charte de l'ordre républicain.",
+          "statut": "position",
+          "source": {
+            "nom": "Les Républicains — « En France, la seule cour suprême, c'est le peuple » (entretien au Figaro)",
+            "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+            "date": "2026-09-02"
+          },
+          "vote": {
+            "qui": "candidat",
+            "groupe": "Les Républicains",
+            "institution": "Senat",
+            "date": "2023-11-08",
+            "texte": "Projet de loi immigration : amendement n° 344 rectifié (Valérie Boyer) à l'article 2 bis, cosigné par Bruno Retailleau",
+            "scrutin": "Scrutin n° 25, session 2023-2024",
+            "vote": "pour",
+            "source": {
+              "nom": "Sénat — Scrutin n° 25 (amendement 344, droit du sol)",
+              "url": "https://www.senat.fr/scrutin-public/2023/scr2023-25.html",
+              "date": "2023-11-08"
+            }
+          }
+        },
+        {
+          "candidat": "eric-zemmour",
+          "option": "supprimer",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Droit du sol : « Il faut le supprimer dans toute la France »",
+            "url": "https://www.franceinfo.fr/france/mayotte/fin-du-droit-du-sol-a-mayotte-il-faut-le-supprimer-dans-toute-la-france-estime-eric-zemmour-president-de-reconquete_6360988.html",
+            "date": "2024-02-12"
+          }
+        },
+        {
+          "candidat": "dominique-de-villepin",
+          "option": "garder",
+          "statut": "position",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 6",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "candidat": "nicolas-dupont-aignan",
+          "option": "supprimer",
+          "precision": "Par référendum.",
+          "statut": "position",
+          "source": {
+            "nom": "Debout la France — Projet : Immigration et assimilation (livret du 03/03/2026)",
+            "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+            "date": "2026-03-03"
+          }
+        },
+        {
+          "candidat": "jordan-bardella",
+          "option": "supprimer",
+          "precision": "Programme des législatives de 2024.",
+          "statut": "position",
+          "source": {
+            "nom": "LCP — Législatives 2024 : Jordan Bardella dévoile le programme du RN",
+            "url": "https://lcp.fr/actualites/legislatives-2024-pouvoir-d-achat-immigration-ecole-jordan-bardella-devoile-le-programme",
+            "date": "2024-06-24"
+          }
+        }
+      ]
+    },
+    {
+      "id": "aide-medicale-etat",
+      "axe": "autres",
+      "sujet": "Immigration",
+      "question": "Faut-il garder l'aide médicale d'État (AME) pour les étrangers sans papiers ?",
+      "options": [
+        {
+          "id": "garder",
+          "libelle": "La garder"
+        },
+        {
+          "id": "restreindre",
+          "libelle": "La réduire aux soins urgents ou essentiels"
+        },
+        {
+          "id": "supprimer",
+          "libelle": "La supprimer"
+        }
+      ],
+      "ordonnee": true,
+      "reponses": [
+        {
+          "candidat": "jean-luc-melenchon",
+          "option": "garder",
+          "precision": "Propose de l'intégrer au régime général de la Sécurité sociale.",
+          "statut": "position",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « À chacun selon ses besoins »",
+            "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+            "date": "2026-11-06"
+          }
+        },
+        {
+          "candidat": "david-lisnard",
+          "option": "restreindre",
+          "precision": "Il dit supprimer l'AME et la remplacer par une aide d'urgence ciblée sur les soins vitaux.",
+          "statut": "position",
+          "source": {
+            "nom": "Nouvelle Énergie — Quel candidat à la présidentielle 2027 propose de supprimer l'aide médicale d'État ?",
+            "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-supprimer-l-aide-medicale-d-etat/",
+            "date": "2026-11-27"
+          }
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "option": "restreindre",
+          "precision": "Il recommande de réduire le panier de soins de l'AME, selon le rapport Evin-Stefanini (déclaration de janvier 2025, alors ministre).",
+          "statut": "position",
+          "source": {
+            "nom": "Le Club des juristes — Bruno Retailleau veut « toucher » à l'aide médicale d'État",
+            "url": "https://www.leclubdesjuristes.com/en-bref/bruno-retailleau-veut-toucher-a-laide-medicale-detat-8859/",
+            "date": "2025-01-20"
+          }
+        },
+        {
+          "candidat": "eric-zemmour",
+          "option": "supprimer",
+          "precision": "Programme de 2022, sans déclaration plus récente trouvée.",
+          "statut": "position",
+          "source": {
+            "nom": "Public Sénat — Zemmour détaille son programme (2022)",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2022-eric-zemmour-detaille-son-programme-et-assume-le-terme",
+            "date": "2022-03-23"
+          }
+        },
+        {
+          "candidat": "nicolas-dupont-aignan",
+          "option": "supprimer",
+          "precision": "Remplacée par des dispensaires d'urgence dans chaque département.",
+          "statut": "position",
+          "source": {
+            "nom": "Debout la France — Projet : Immigration et assimilation (livret du 03/03/2026)",
+            "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+            "date": "2026-03-03"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ric",
+      "axe": "autres",
+      "sujet": "Institutions",
+      "question": "Faut-il un référendum d'initiative citoyenne (RIC) ?",
+      "options": [
+        {
+          "id": "oui",
+          "libelle": "Oui"
+        },
+        {
+          "id": "referendum-elargi",
+          "libelle": "Élargir le référendum, sans RIC"
+        },
+        {
+          "id": "non",
+          "libelle": "Non"
+        }
+      ],
+      "ordonnee": true,
+      "reponses": [
+        {
+          "candidat": "jean-luc-melenchon",
+          "option": "oui",
+          "precision": "RIC pour proposer ou abroger une loi, modifier la Constitution et révoquer des élus.",
+          "statut": "position",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « Le pouvoir au peuple »",
+            "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+            "date": "2026-11-06"
+          }
+        },
+        {
+          "candidat": "david-lisnard",
+          "option": "oui",
+          "precision": "Il propose « un véritable référendum d'initiative populaire » sur le modèle suisse et un référendum élargi.",
+          "statut": "position",
+          "source": {
+            "nom": "Nouvelle Énergie — Quel candidat à la présidentielle 2027 propose des référendums ?",
+            "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-des-referendums/",
+            "date": "2026-10-16"
+          }
+        },
+        {
+          "candidat": "edouard-philippe",
+          "option": "referendum-elargi",
+          "precision": "Des « votations annuelles » sur de grandes orientations, par un nouvel article 11 bis de la Constitution ; le RIC n'est pas évoqué.",
+          "statut": "position",
+          "source": {
+            "nom": "LCP — Philippe veut des « votations annuelles »",
+            "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les",
+            "date": "2026-12-11"
+          }
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "option": "referendum-elargi",
+          "precision": "Référendum ouvert à toute question législative (article 11) et référendum d'initiative partagée avec moitié moins que les 5 millions de signatures.",
+          "statut": "position",
+          "source": {
+            "nom": "Les Républicains — « En France, la seule cour suprême, c'est le peuple » (entretien au Figaro)",
+            "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+            "date": "2026-09-02"
+          }
+        },
+        {
+          "candidat": "gabriel-attal",
+          "option": "referendum-elargi",
+          "precision": "Une journée référendaire par an sur les grandes orientations ; le RIC n'est pas évoqué.",
+          "statut": "position",
+          "source": {
+            "nom": "Attal président — programme, démocratie",
+            "url": "https://attalpresident.fr/programme/thematiques/democratie",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "candidat": "dominique-de-villepin",
+          "option": "oui",
+          "precision": "Sur pétition validée par le Conseil constitutionnel, dans le champ de l'article 11, après un an de débat (proposition 74).",
+          "statut": "position",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 8",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "candidat": "nicolas-dupont-aignan",
+          "option": "oui",
+          "precision": "RIC constituant, dès un million de soutiens d'inscrits.",
+          "statut": "position",
+          "source": {
+            "nom": "Debout la France — Projet : Refonder et moraliser notre démocratie (livret du 10/12/2026)",
+            "url": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
+            "date": "2026-12-10"
+          }
+        },
+        {
+          "candidat": "florian-philippot",
+          "option": "oui",
+          "precision": "RIC sur tout sujet, inscrit dans la Constitution.",
+          "statut": "position",
+          "source": {
+            "nom": "Les Patriotes — Projet pour la France, édition 2026-2027 (PDF)",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+            "date": "2026-09-30"
+          }
+        },
+        {
+          "candidat": "francois-asselineau",
+          "option": "oui",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déclarés ?",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+            "date": "2026-12-03"
+          }
+        },
+        {
+          "candidat": "jean-lassalle",
+          "option": "oui",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Jean Lassalle, candidat à l'élection présidentielle 2027 (page candidat)",
+            "url": "https://www.franceinfo.fr/politique/jean-lassalle/",
+            "date": "2026-12-14"
+          }
+        }
+      ]
+    },
+    {
+      "id": "proportionnelle",
+      "axe": "autres",
+      "sujet": "Institutions",
+      "question": "Faut-il élire les députés à la proportionnelle ?",
+      "options": [
+        {
+          "id": "integrale",
+          "libelle": "Oui, à la proportionnelle intégrale"
+        },
+        {
+          "id": "partielle",
+          "libelle": "En partie, ou avec une prime majoritaire"
+        },
+        {
+          "id": "non",
+          "libelle": "Non, garder le scrutin majoritaire"
+        }
+      ],
+      "ordonnee": true,
+      "reponses": [
+        {
+          "candidat": "marine-le-pen",
+          "option": "partielle",
+          "precision": "Proportionnelle avec prime majoritaire.",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Discours de Marine Le Pen à Orléans",
+            "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
+            "date": "2026-10-25"
+          }
+        },
+        {
+          "candidat": "jean-luc-melenchon",
+          "option": "integrale",
+          "precision": "Le programme 2027 dit « scrutin proportionnel » sans préciser ; il a voté en 2021 pour la proportionnelle intégrale.",
+          "statut": "position",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « Le pouvoir au peuple »",
+            "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+            "date": "2026-11-06"
+          },
+          "vote": {
+            "qui": "candidat",
+            "groupe": "La France insoumise",
+            "institution": "AN",
+            "date": "2021-05-06",
+            "texte": "Article unique de la proposition de loi visant à instaurer la proportionnelle intégrale au scrutin législatif (première lecture)",
+            "scrutin": "Scrutin n° 3749, 15e législature",
+            "vote": "pour",
+            "source": {
+              "nom": "Assemblée nationale — Scrutin n° 3749 (15e législature)",
+              "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/3749",
+              "date": "2021-05-06"
+            }
+          }
+        },
+        {
+          "candidat": "raphael-glucksmann",
+          "precision": "Promet de faire voter la proportionnelle aux législatives dès son élection, sans en préciser la forme.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "franceinfo — S'il est élu, Raphaël Glucksmann promet l'instauration de la proportionnelle",
+            "url": "https://www.franceinfo.fr/politique/raphael-glucksmann/video-s-il-est-elu-raphael-glucksmann-promet-l-instauration-de-la-proportionnelle-avant-de-dissoudre-l-assemblee-nationale_8317320.html",
+            "date": "2026-12-06"
+          }
+        },
+        {
+          "candidat": "edouard-philippe",
+          "option": "non",
+          "precision": "Il défend le scrutin majoritaire et ne soutiendrait la proportionnelle que si le cumul avec un mandat exécutif local était rétabli.",
+          "statut": "position",
+          "source": {
+            "nom": "LCP — Proportionnelle : François Bayrou consulte, les avis divergent",
+            "url": "https://lcp.fr/index%2ephp/actualites/proportionnelle-aux-legislatives-francois-bayrou-consulte-les-avis-divergent-sur-le",
+            "date": "2025-04-30"
+          }
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "option": "non",
+          "precision": "Position exprimée en juin 2025, alors ministre de l'Intérieur, face au projet de François Bayrou.",
+          "statut": "position",
+          "source": {
+            "nom": "Public Sénat — Hostile à la proportionnelle, Bruno Retailleau n'écarte pas une démission du gouvernement",
+            "url": "https://www.publicsenat.fr/actualites/politique/hostile-a-la-proportionnelle-bruno-retailleau-necarte-pas-une-demission-du-gouvernement",
+            "date": "2025-06-02"
+          }
+        }
+      ]
+    },
+    {
+      "id": "aide-a-mourir",
+      "axe": "autres",
+      "sujet": "Fin de vie",
+      "question": "Faut-il autoriser une aide à mourir ?",
+      "options": [
+        {
+          "id": "pour",
+          "libelle": "Oui"
+        },
+        {
+          "id": "referendum",
+          "libelle": "Par référendum"
+        },
+        {
+          "id": "contre",
+          "libelle": "Non"
+        }
+      ],
+      "ordonnee": false,
+      "reponses": [
+        {
+          "candidat": "marine-le-pen",
+          "option": "contre",
+          "statut": "position",
+          "source": {
+            "nom": "Datan — Scrutin n° 8280 (17e législature)",
+            "url": "https://datan.fr/votes/legislature-17/vote_8280",
+            "date": "2026-07-15"
+          },
+          "vote": {
+            "qui": "candidat",
+            "institution": "AN",
+            "date": "2026-07-15",
+            "texte": "Proposition de loi relative au droit à l'aide à mourir (lecture définitive)",
+            "scrutin": null,
+            "vote": "contre",
+            "source": {
+              "nom": "Datan — Scrutin n° 8280 (17e législature)",
+              "url": "https://datan.fr/votes/legislature-17/vote_8280",
+              "date": "2026-07-15"
+            }
+          }
+        },
+        {
+          "candidat": "jean-luc-melenchon",
+          "option": "pour",
+          "precision": "Inscrire dans la Constitution le droit de mourir dans la dignité, y compris avec assistance.",
+          "statut": "position",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « Une République de l'égalité réelle et des droits nouveaux »",
+            "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+            "date": "2026-11-06"
+          }
+        },
+        {
+          "candidat": "david-lisnard",
+          "precision": "Il « n'écarte pas » un référendum sur la fin de vie, sans dire s'il est pour ou contre l'aide à mourir.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "France 24 — David Lisnard se pose en « meilleur antidote aux extrêmes »",
+            "url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
+            "date": "2026-12-10"
+          }
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "option": "contre",
+          "precision": "Il a aussi appelé à un référendum sur la fin de vie après le rejet du texte par le Sénat le 12 mai 2026.",
+          "statut": "position",
+          "source": {
+            "nom": "Public Sénat — Fin de vie : le Sénat vote un texte vidé de sa substance",
+            "url": "https://www.publicsenat.fr/actualites/politique/fin-de-vie-le-senat-vote-un-texte-vide-de-sa-substance-la-gauche-denonce-un-sabotage-de-la-droite",
+            "date": "2026-01-22"
+          }
+        },
+        {
+          "candidat": "gabriel-attal",
+          "option": "pour",
+          "precision": "Position tirée de son vote de député du 27 mai 2025.",
+          "statut": "position",
+          "source": {
+            "nom": "Assemblée nationale — scrutin n° 2107 (XVIIe législature)",
+            "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2107",
+            "date": "2025-05-27"
+          },
+          "vote": {
+            "qui": "candidat",
+            "institution": "AN",
+            "date": "2025-05-27",
+            "texte": "Proposition de loi relative au droit à l'aide à mourir (1re lecture)",
+            "scrutin": null,
+            "vote": "pour",
+            "source": {
+              "nom": "Assemblée nationale — scrutin n° 2107 (XVIIe législature)",
+              "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2107",
+              "date": "2025-05-27"
+            }
+          }
+        },
+        {
+          "candidat": "nicolas-dupont-aignan",
+          "option": "contre",
+          "statut": "position",
+          "source": {
+            "nom": "Sud Radio — « Aide à mourir : c'est de l'eugénisme », dénonce Nicolas Dupont-Aignan",
+            "url": "https://www.sudradio.fr/linvite-politique/aide-a-mourir-cest-de-leugenisme-on-liquidera-ceux-qui-coutent-trop-cher-denonce-nicolas-dupont-aignan",
+            "date": "2025-05-30"
+          }
+        },
+        {
+          "candidat": "delphine-batho",
+          "option": "pour",
+          "precision": "Vote pour lors de la lecture définitive du 15 juillet 2026.",
+          "statut": "position",
+          "source": {
+            "nom": "Assemblée nationale — Scrutin n°8280, aide à mourir (lecture définitive)",
+            "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8280",
+            "date": "2026-07-15"
+          }
+        }
+      ]
+    }
+  ]
+}

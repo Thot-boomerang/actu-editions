@@ -17,12 +17,37 @@
     }
   ],
   "positionnement": {
-    "echelle": null,
+    "echelle": 1.5,
+    "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
-    "famille": "inclassable",
-    "etiquette": "Non classé",
+    "famille": "gauche_radicale",
+    "etiquette": "Gauche radicale souverainiste",
+    "methode_etiquette": "estimation",
+    "justification": "Il veut nationaliser l'électricité, l'eau, la santé, les télécoms et les autoroutes, rétablir l'ISF et augmenter la TVA sur les produits de luxe, des propositions proches de LFI et du PCF. Il propose aussi, par référendum, la sortie de l'Union européenne, de l'euro et de l'OTAN, et de conditionner le regroupement familial, ce qu'aucun parti noté ne propose. Il est placé au niveau du PCF.",
+    "reperes": [
+      {
+        "parti": "La France insoumise",
+        "echelle": 0.8
+      },
+      {
+        "parti": "Parti communiste français",
+        "echelle": 1.7
+      }
+    ],
+    "sources_estimation": [
+      {
+        "nom": "Les Ruches (site officiel) — La Voie, programme complet (page sans date, consultée le 14/12/2026)",
+        "url": "https://ruches.org/le-projet",
+        "date": "2026-12-14"
+      },
+      {
+        "nom": "Sud Radio — L'avocat Juan Branco candidat à la présidentielle",
+        "url": "https://www.sudradio.fr/sud-radio/lavocat-juan-branco-candidat-a-la-presidentielle",
+        "date": "2025-12-19"
+      }
+    ],
     "note": "Les Ruches : parti non noté par la Chapel Hill Expert Survey 2024 et sans classement publié (pas de page Wikipédia)."
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }

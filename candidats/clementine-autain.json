@@ -22,17 +22,52 @@
     }
   ],
   "positionnement": {
-    "echelle": null,
+    "echelle": 1.0,
+    "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
     "famille": "gauche",
     "etiquette": "Gauche à gauche radicale",
+    "methode_etiquette": "publiee",
     "source_etiquette": {
       "nom": "Wikipédia — L'Après (infobox, positionnement)",
       "url": "https://fr.wikipedia.org/w/index.php?title=L%27Apr%C3%A8s&oldid=242231635",
       "date": "2026-12-12"
     },
+    "justification": "Ancienne de LFI et fondatrice de L'Après, elle appelle à soutenir la candidature de Jean-Luc Mélenchon avec un accord programmatique. Elle défend l'union des gauches et refuse une alliance avec le MoDem et les macronistes. Elle est placée au plus près de LFI.",
+    "reperes": [
+      {
+        "parti": "La France insoumise",
+        "echelle": 0.8
+      },
+      {
+        "parti": "Les Écologistes",
+        "echelle": 2.3
+      }
+    ],
+    "sources_estimation": [
+      {
+        "nom": "LCP — Clémentine Autain appelle à soutenir la candidature de Jean-Luc Mélenchon",
+        "url": "https://lcp.fr/actualites/presidentielle-clementine-autain-appelle-a-soutenir-la-candidature-de-jean-luc-melenchon",
+        "date": "2026-11-20"
+      },
+      {
+        "nom": "Public Sénat — « François Hollande veut l'union des centres, nous voulons l'union de la gauche »",
+        "url": "https://www.publicsenat.fr/actualites/politique/francois-hollande-veut-lunion-des-centres-nous-voulons-lunion-de-la-gauche-estime-clementine-autain",
+        "date": "2026-05-12"
+      },
+      {
+        "nom": "franceinfo — Clémentine Autain retire sa candidature",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-la-deputee-clementine-autain-retire-sa-candidature-denoncant-l-empilement-des-candidatures-a-gauche_8103848.html",
+        "date": "2026-07-11"
+      },
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ?",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      }
+    ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }

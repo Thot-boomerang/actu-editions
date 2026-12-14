@@ -22,17 +22,38 @@
     }
   ],
   "positionnement": {
-    "echelle": null,
+    "echelle": 0.5,
+    "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
     "famille": "extreme_gauche",
     "etiquette": "Extrême gauche",
+    "methode_etiquette": "publiee",
     "source_etiquette": {
       "nom": "Wikipédia — Nouveau Parti anticapitaliste (infobox, positionnement)",
       "url": "https://fr.wikipedia.org/w/index.php?title=Nouveau_Parti_anticapitaliste&oldid=242037529",
       "date": "2026-12-07"
     },
+    "justification": "Elle appelle à renverser le capitalisme pour construire une société communiste et propose d'interdire les licenciements. Son parti rejette les gouvernements « de droite et de gauche » et a proposé une campagne commune à Lutte ouvrière. Elle est placée à gauche de LFI, le parti noté le plus à gauche.",
+    "reperes": [
+      {
+        "parti": "La France insoumise",
+        "echelle": 0.8
+      }
+    ],
+    "sources_estimation": [
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déclarés ? (liste au 03/12/2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      },
+      {
+        "nom": "NPA-Révolutionnaires (site officiel) — Communiqué : Selma Labib, une candidature ouvrière et révolutionnaire",
+        "url": "https://npa-revolutionnaires.org/articles/communique-presidentielle-2027-selma-labib-une-candidature-ouvriere-et-revolutionnaire-soutenue-par-gael-quirante",
+        "date": "2026-06-17"
+      }
+    ],
     "note": "Le NPA-Révolutionnaires est issu de la scission du NPA en 2022 ; étiquette de la page du NPA."
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }

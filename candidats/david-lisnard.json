@@ -857,17 +857,52 @@
     }
   ],
   "positionnement": {
-    "echelle": null,
+    "echelle": 7.5,
+    "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
     "famille": "droite",
     "etiquette": "Droite",
+    "methode_etiquette": "publiee",
     "source_etiquette": {
       "nom": "Wikipédia — Nouvelle Énergie (infobox, positionnement)",
       "url": "https://fr.wikipedia.org/w/index.php?title=Nouvelle_%C3%89nergie&oldid=242312803",
       "date": "2026-12-14"
     },
+    "justification": "Il propose 200 milliards d'euros de baisse des dépenses publiques sur le quinquennat, la suppression de 400 000 postes de fonctionnaires, un recul de l'âge de départ à la retraite avec une part de capitalisation et un contrat de travail unique. Ces propositions sont proches de celles de LR, qu'il a quitté en mars 2026. Il exclut de gouverner avec le RN.",
+    "reperes": [
+      {
+        "parti": "Horizons",
+        "echelle": 6.6
+      },
+      {
+        "parti": "Les Républicains",
+        "echelle": 7.7
+      }
+    ],
+    "sources_estimation": [
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ?",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      },
+      {
+        "nom": "franceinfo — David Lisnard va défendre son projet libéral (L'Heure de vérité)",
+        "url": "https://www.franceinfo.fr/elections/ca-sera-un-bon-juge-de-paix-invite-de-l-heure-de-verite-david-lisnard-va-defendre-son-projet-liberal-face-aux-critiques-de-ses-adversaires_8318157.html",
+        "date": "2026-12-10"
+      },
+      {
+        "nom": "Nouvelle Énergie — Programme : Réussir une nouvelle ambition française (consulté)",
+        "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+        "date": "2026-12-14"
+      },
+      {
+        "nom": "franceinfo — « Je ne gouvernerai pas avec le RN », déclare David Lisnard",
+        "url": "https://www.franceinfo.fr/elections/je-ne-gouvernerai-pas-avec-le-rn-declare-david-lisnard-candidat-du-parti-nouvelle-energie-a-la-presidentielle_8295167.html",
+        "date": "2026-11-22"
+      }
+    ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }

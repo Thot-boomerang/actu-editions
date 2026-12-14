@@ -1370,6 +1370,7 @@
   ],
   "positionnement": {
     "echelle": 6.6,
+    "methode_echelle": "experts",
     "base": "parti",
     "parti_reference": "Horizons (Horizons, n° 631 dans l'enquête)",
     "source_echelle": {
@@ -1385,5 +1386,5 @@
       "date": "2026-11-27"
     }
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }

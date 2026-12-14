@@ -22,17 +22,47 @@
     }
   ],
   "positionnement": {
-    "echelle": null,
+    "echelle": 0.5,
+    "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
     "famille": "extreme_gauche",
     "etiquette": "Extrême gauche",
+    "methode_etiquette": "publiee",
     "source_etiquette": {
       "nom": "Wikipédia — Lutte ouvrière (infobox, positionnement)",
       "url": "https://fr.wikipedia.org/w/index.php?title=Lutte_ouvri%C3%A8re&oldid=241880497",
       "date": "2026-12-02"
     },
+    "justification": "Elle propose un SMIC à 2 200 euros net, l'expropriation des capitalistes et une économie planifiée, et se dit communiste et internationaliste. Ces propositions vont au-delà de celles de LFI, le parti noté le plus à gauche.",
+    "reperes": [
+      {
+        "parti": "La France insoumise",
+        "echelle": 0.8
+      },
+      {
+        "parti": "Parti communiste français",
+        "echelle": 1.7
+      }
+    ],
+    "sources_estimation": [
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ?",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      },
+      {
+        "nom": "Lutte ouvrière (journal) — « Un système insoutenable ! »",
+        "url": "https://lutte-ouvriere.org/portail/journal/systeme-insoutenable-210551.html",
+        "date": "2026-12-09"
+      },
+      {
+        "nom": "Site de campagne de Nathalie Arthaud (consulté)",
+        "url": "https://www.nathalie-arthaud.info",
+        "date": "2026-12-14"
+      }
+    ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }

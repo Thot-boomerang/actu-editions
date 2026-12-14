@@ -22,17 +22,37 @@
     }
   ],
   "positionnement": {
-    "echelle": null,
+    "echelle": 5.0,
+    "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
-    "famille": "inclassable",
-    "etiquette": "Attrape-tout",
-    "source_etiquette": {
-      "nom": "Wikipédia — Union populaire républicaine (2007) (infobox, positionnement)",
-      "url": "https://fr.wikipedia.org/w/index.php?title=Union_populaire_r%C3%A9publicaine_%282007%29&oldid=242048842",
-      "date": "2026-12-07"
-    },
+    "famille": "centre",
+    "etiquette": "Souverainiste hors clivage",
+    "methode_etiquette": "estimation",
+    "justification": "Il prône la sortie de l'Union européenne, de l'euro et de l'OTAN, et l'instauration du RIC. Son parti défend la protection des services publics et se déclare ni de gauche ni de droite. Ses positions sur l'Europe rejoignent celles du RN et sa défense des services publics celles du PCF, d'où un placement au centre de l'échelle.",
+    "reperes": [
+      {
+        "parti": "Parti communiste français",
+        "echelle": 1.7
+      },
+      {
+        "parti": "Rassemblement national",
+        "echelle": 8.8
+      }
+    ],
+    "sources_estimation": [
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ?",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      },
+      {
+        "nom": "UPR — site officiel (page d'accueil, consultée)",
+        "url": "https://www.upr.fr/",
+        "date": "2026-12-14"
+      }
+    ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }

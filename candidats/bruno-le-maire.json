@@ -22,12 +22,37 @@
     }
   ],
   "positionnement": {
-    "echelle": null,
+    "echelle": 7.0,
+    "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
-    "famille": "inclassable",
-    "etiquette": "Non classé",
+    "famille": "centre_droit",
+    "etiquette": "Centre droit libéral",
+    "methode_etiquette": "estimation",
+    "justification": "Il propose la fin de l'emploi à vie dans la fonction publique hors fonctions régaliennes, une hausse de la TVA pour augmenter le salaire net, un référendum sur une « charte de l'immigration » et une fédération européenne d'États-nations. Il plaide pour un accord de gouvernement entre la droite et le centre. Il est placé entre Horizons et LR.",
+    "reperes": [
+      {
+        "parti": "Horizons",
+        "echelle": 6.6
+      },
+      {
+        "parti": "Les Républicains",
+        "echelle": 7.7
+      }
+    ],
+    "sources_estimation": [
+      {
+        "nom": "Public Sénat — Le projet de Bruno Le Maire, non-candidat à la présidentielle",
+        "url": "https://www.publicsenat.fr/actualites/politique/fin-de-lemploi-a-vie-des-fonctionnaires-hausse-de-la-tva-et-du-salaire-net-ric-suppression-du-departement-et-du-49-3-le-projet-de-bruno-le-maire-non-candidat-a-la-presidentielle",
+        "date": "2026-11-12"
+      },
+      {
+        "nom": "Le JDD — Bruno Le Maire ne sera pas candidat",
+        "url": "https://www.lejdd.fr/politique/presidentielle-2027-bruno-le-maire-confirme-quil-nest-pas-candidat-190116",
+        "date": "2026-12-01"
+      }
+    ],
     "note": "Candidat sans étiquette : pas de note d'experts ni de classement de parti."
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }

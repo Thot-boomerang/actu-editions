@@ -22,17 +22,47 @@
     }
   ],
   "positionnement": {
-    "echelle": null,
+    "echelle": 5.0,
+    "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
     "famille": "centre",
     "etiquette": "Centre à centre droit",
+    "methode_etiquette": "publiee",
     "source_etiquette": {
       "nom": "Wikipédia — Résistons (infobox, positionnement)",
       "url": "https://fr.wikipedia.org/w/index.php?title=R%C3%A9sistons&oldid=241700472",
       "date": "2026-11-26"
     },
+    "justification": "Ancien député MoDem, il propose de soutenir financièrement les conjoints d'agriculteurs ; en 2017, il voulait faire sortir l'Europe de l'OTAN. À l'Assemblée, il a rejoint en 2020 le groupe Libertés et territoires. Les éléments sur 2027 sont peu nombreux : il est placé au centre, entre le PS et Renaissance.",
+    "reperes": [
+      {
+        "parti": "Parti socialiste",
+        "echelle": 3.5
+      },
+      {
+        "parti": "Renaissance",
+        "echelle": 6.3
+      }
+    ],
+    "sources_estimation": [
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ?",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      },
+      {
+        "nom": "Public Sénat — Jean Lassalle publie son programme-manifeste « Résistons ! »",
+        "url": "https://www.publicsenat.fr/actualites/politique/jean-lassalle-publie-son-programme-manifeste-resistons-58566",
+        "date": "2017-04-11"
+      },
+      {
+        "nom": "Public Sénat — Jean Lassalle rejoint le groupe Libertés et territoires",
+        "url": "https://www.publicsenat.fr/actualites/politique/assemblee-jean-lassalle-rejoint-le-groupe-libertes-et-territoires-180275",
+        "date": "2020-01-28"
+      }
+    ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }

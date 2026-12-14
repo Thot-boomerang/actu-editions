@@ -17,17 +17,38 @@
     }
   ],
   "positionnement": {
-    "echelle": null,
+    "echelle": 0.5,
+    "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
     "famille": "extreme_gauche",
     "etiquette": "Extrême gauche",
+    "methode_etiquette": "publiee",
     "source_etiquette": {
       "nom": "Wikipédia — Nouveau Parti anticapitaliste (infobox, positionnement)",
       "url": "https://fr.wikipedia.org/w/index.php?title=Nouveau_Parti_anticapitaliste&oldid=242037529",
       "date": "2026-12-07"
     },
+    "justification": "Son parti, le NPA-l'Anticapitaliste, que franceinfo et LCP classent à l'extrême gauche, ne présente pas de candidat en 2027 et soutient Jean-Luc Mélenchon. Il appelle à une « candidature de rassemblement de la gauche de rupture ». Il est placé à gauche de LFI, comme les autres partis d'extrême gauche.",
+    "reperes": [
+      {
+        "parti": "La France insoumise",
+        "echelle": 0.8
+      }
+    ],
+    "sources_estimation": [
+      {
+        "nom": "LCP — Philippe Poutou renonce à se présenter et se range derrière Jean-Luc Mélenchon",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-philippe-poutou-renonce-a-se-presenter-et-se-range-derriere-jean-luc",
+        "date": "2026-06-29"
+      },
+      {
+        "nom": "franceinfo — Le NPA-l'Anticapitaliste soutiendra Jean-Luc Mélenchon à l'élection présidentielle de 2027",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/le-npa-anticapitaliste-renonce-a-presenter-un-candidat-a-l-election-presidentielle-2027-et-annonce-soutenir-jean-luc-melenchon_8084936.html",
+        "date": "2026-06-29"
+      }
+    ],
     "note": "Le NPA-L'Anticapitaliste est issu de la scission du NPA en 2022 ; étiquette de la page du NPA."
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }

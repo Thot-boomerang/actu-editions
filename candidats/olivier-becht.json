@@ -22,12 +22,42 @@
     }
   ],
   "positionnement": {
-    "echelle": null,
+    "echelle": 6.5,
+    "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
-    "famille": "inclassable",
-    "etiquette": "Non classé",
+    "famille": "centre",
+    "etiquette": "Centre",
+    "methode_etiquette": "publiee",
+    "source_etiquette": {
+      "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déclarés ? (classement par famille politique)",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+      "date": "2026-12-03"
+    },
+    "justification": "Ancien ministre d'Élisabeth Borne, il se définit comme d'« extrême centre ». Il veut plus de fédéralisme dans la République, un noyau dur européen de six à huit États et un contrat social conditionné à un emploi, une formation ou du bénévolat. Il est placé au niveau de Renaissance et d'Horizons.",
+    "reperes": [
+      {
+        "parti": "Renaissance",
+        "echelle": 6.3
+      },
+      {
+        "parti": "Horizons",
+        "echelle": 6.6
+      }
+    ],
+    "sources_estimation": [
+      {
+        "nom": "Sud Radio — Olivier Becht : « Je suis candidat à l'élection présidentielle et j'irai jusqu'au bout »",
+        "url": "https://www.sudradio.fr/politique/olivier-becht-je-suis-candidat-a-lelection-presidentielle-et-jirai-jusquau-bout",
+        "date": "2026-10-11"
+      },
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ?",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      }
+    ],
     "note": "Candidat sans étiquette : pas de note d'experts ni de classement de parti."
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }

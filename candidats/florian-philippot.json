@@ -22,17 +22,42 @@
     }
   ],
   "positionnement": {
-    "echelle": null,
+    "echelle": 9.0,
+    "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
     "famille": "droite",
     "etiquette": "Droite à extrême droite",
+    "methode_etiquette": "publiee",
     "source_etiquette": {
       "nom": "Wikipédia — Les Patriotes (parti politique) (infobox, positionnement)",
       "url": "https://fr.wikipedia.org/w/index.php?title=Les_Patriotes_%28parti_politique%29&oldid=241380210",
       "date": "2026-11-15"
     },
+    "justification": "Ancien vice-président du FN, il veut faire sortir la France de l'Union européenne et de l'OTAN. franceinfo classe Les Patriotes à l'extrême droite. Il est placé au niveau du RN, dont il est issu.",
+    "reperes": [
+      {
+        "parti": "Rassemblement national",
+        "echelle": 8.8
+      },
+      {
+        "parti": "Reconquête",
+        "echelle": 9.7
+      }
+    ],
+    "sources_estimation": [
+      {
+        "nom": "franceinfo — Le souverainiste Florian Philippot annonce sa candidature",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-le-souverainiste-florian-philippot-annonce-sa-candidature-a-l-elysee_7993346.html",
+        "date": "2026-05-09"
+      },
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ?",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      }
+    ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }

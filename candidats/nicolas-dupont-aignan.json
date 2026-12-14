@@ -27,17 +27,47 @@
     }
   ],
   "positionnement": {
-    "echelle": null,
+    "echelle": 8.5,
+    "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
     "famille": "droite",
     "etiquette": "Droite à extrême droite",
+    "methode_etiquette": "publiee",
     "source_etiquette": {
       "nom": "Wikipédia — Debout la France (infobox, positionnement)",
       "url": "https://fr.wikipedia.org/w/index.php?title=Debout_la_France&oldid=241605469",
       "date": "2026-11-23"
     },
+    "justification": "Il propose de sortir de l'Union européenne s'il est élu et demandait en 2023 de sortir de Schengen et de rétablir les frontières nationales. Il s'était allié à Marine Le Pen au second tour de 2017, avant de prendre ses distances. Il est placé entre LR et le RN, plus près du RN.",
+    "reperes": [
+      {
+        "parti": "Les Républicains",
+        "echelle": 7.7
+      },
+      {
+        "parti": "Rassemblement national",
+        "echelle": 8.8
+      }
+    ],
+    "sources_estimation": [
+      {
+        "nom": "franceinfo — Le souverainiste Nicolas Dupont-Aignan se lance pour la 4e fois",
+        "url": "https://www.franceinfo.fr/politique/nicolas-dupont-aignan/le-souverainiste-nicolas-dupont-aignan-se-lance-pour-la-4e-fois-dans-la-course-a-l-elysee_7118136.html",
+        "date": "2025-03-08"
+      },
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ?",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      },
+      {
+        "nom": "Public Sénat — Annecy : « on ne tire jamais les leçons de l'absence de frontières »",
+        "url": "https://www.publicsenat.fr/actualites/politique/annecy-drame-apres-drame-on-ne-tire-jamais-les-lecons-de-labsence-de-frontieres-alerte-nicolas-dupont-aignan",
+        "date": "2023-06-19"
+      }
+    ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }

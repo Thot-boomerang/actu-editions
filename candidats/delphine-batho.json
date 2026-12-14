@@ -27,17 +27,42 @@
     }
   ],
   "positionnement": {
-    "echelle": null,
+    "echelle": 3.0,
+    "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
     "famille": "centre_gauche",
     "etiquette": "Centre gauche",
+    "methode_etiquette": "publiee",
     "source_etiquette": {
       "nom": "Wikipédia — Génération écologie (infobox, positionnement)",
       "url": "https://fr.wikipedia.org/w/index.php?title=G%C3%A9n%C3%A9ration_%C3%A9cologie&oldid=242308804",
       "date": "2026-12-14"
     },
+    "justification": "Ancienne ministre socialiste de l'Écologie, elle veut une « écologie capable de gouverner » et s'est opposée à la primaire de la gauche. Elle craint que l'écologie devienne un « satellite de l'extrême gauche ». Elle est placée entre Les Écologistes et le PS.",
+    "reperes": [
+      {
+        "parti": "Les Écologistes",
+        "echelle": 2.3
+      },
+      {
+        "parti": "Parti socialiste",
+        "echelle": 3.5
+      }
+    ],
+    "sources_estimation": [
+      {
+        "nom": "France 24 (AFP) — L'ex-ministre Delphine Batho candidate à la présidentielle",
+        "url": "https://www.france24.com/fr/info-en-continu/20251125-l-ex-ministre-delphine-batho-candidate-%C3%A0-la-pr%C3%A9sidentielle-pour-conjurer-la-rikikisation-de-l-%C3%A9cologie",
+        "date": "2025-11-25"
+      },
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ?",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      }
+    ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }

@@ -22,12 +22,47 @@
     }
   ],
   "positionnement": {
-    "echelle": null,
+    "echelle": 3.5,
+    "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
-    "famille": "inclassable",
-    "etiquette": "Non classé",
+    "famille": "gauche",
+    "etiquette": "Gauche",
+    "methode_etiquette": "publiee",
+    "source_etiquette": {
+      "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déclarés ? (classement par famille politique)",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+      "date": "2026-12-03"
+    },
+    "justification": "Il propose une taxe carbone sur les énergies fossiles dont 80 % des recettes seraient reversées aux ménages, l'élection des députés en partie à la proportionnelle et la reconnaissance du vote blanc. Son parti, Équinoxe, est écologiste et favorable au nucléaire. Il est placé au niveau du PS.",
+    "reperes": [
+      {
+        "parti": "Les Écologistes",
+        "echelle": 2.3
+      },
+      {
+        "parti": "Parti socialiste",
+        "echelle": 3.5
+      }
+    ],
+    "sources_estimation": [
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déclarés ? (liste au 03/12/2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      },
+      {
+        "nom": "Équinoxe (site officiel) — Programme 2027 (page sans date, consultée le 14/12/2026)",
+        "url": "https://parti-equinoxe.fr/programme-2027/",
+        "date": "2026-12-14"
+      },
+      {
+        "nom": "Reporterre — Équinoxe, quand des ingénieurs pronucléaires se lancent en politique",
+        "url": "https://reporterre.net/Equinoxe-quand-des-ingenieurs-pronucleaires-se-lancent-en-politique",
+        "date": "2024-05-31"
+      }
+    ],
     "note": "Équinoxe : parti non noté par la Chapel Hill Expert Survey 2024 et sans classement publié (pas de page Wikipédia)."
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }

@@ -23,6 +23,7 @@
   ],
   "positionnement": {
     "echelle": 7.7,
+    "methode_echelle": "experts",
     "base": "parti",
     "parti_reference": "Les Républicains (LR, n° 609 dans l'enquête)",
     "source_echelle": {
@@ -39,5 +40,5 @@
     },
     "note": "Xavier Bertrand est membre des Républicains depuis 2021 ; son parti Nous France, associé à LR, n'est ni noté par l'enquête ni classé à part."
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }

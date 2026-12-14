@@ -942,17 +942,52 @@
     }
   ],
   "positionnement": {
-    "echelle": null,
+    "echelle": 3.5,
+    "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
     "famille": "centre_gauche",
     "etiquette": "Centre gauche",
+    "methode_etiquette": "publiee",
     "source_etiquette": {
       "nom": "Wikipédia — Place publique (parti politique) (infobox, positionnement)",
       "url": "https://fr.wikipedia.org/w/index.php?title=Place_publique_%28parti_politique%29&oldid=242157805",
       "date": "2026-12-10"
     },
+    "justification": "Il est le candidat du PS, de Place publique et de la GRS, désigné par la primaire du 11 octobre 2026. Il veut mettre fin à la « sécession des ultrariches », prolonger le parc nucléaire, un « saut fédéral » européen et la saisie des avoirs russes gelés pour l'Ukraine. Il exclut tout accord avec LFI. Il est placé au niveau du PS, son parti de soutien noté par les experts.",
+    "reperes": [
+      {
+        "parti": "Les Écologistes",
+        "echelle": 2.3
+      },
+      {
+        "parti": "Parti socialiste",
+        "echelle": 3.5
+      }
+    ],
+    "sources_estimation": [
+      {
+        "nom": "Public Sénat — Primaire de la gauche : Raphaël Glucksmann remporte le scrutin dès le premier tour",
+        "url": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-gauche-raphael-glucksmann-plie-le-match-et-remporte-le-scrutin-des-le-premier-tour-avec-66",
+        "date": "2026-10-11"
+      },
+      {
+        "nom": "LCP — Raphaël Glucksmann officialise sa candidature",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-officialise-sa-candidature-et-participera-a-la",
+        "date": "2026-08-23"
+      },
+      {
+        "nom": "LCP — Raphaël Glucksmann dévoile les premières lignes de son possible programme",
+        "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
+        "date": "2026-05-26"
+      },
+      {
+        "nom": "Toute l'Europe — Programmes de la présidentielle 2027 : l'« Europe puissante » de Raphaël Glucksmann",
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+        "date": "2026-12-08"
+      }
+    ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }

@@ -17,12 +17,37 @@
     }
   ],
   "positionnement": {
-    "echelle": null,
+    "echelle": 5.0,
+    "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
-    "famille": "inclassable",
-    "etiquette": "Non classé",
+    "famille": "centre",
+    "etiquette": "Centre participatif",
+    "methode_etiquette": "estimation",
+    "justification": "Il veut des budgets votés à l'équilibre en maîtrisant les dépenses, mesure proche de Renaissance, et la lutte contre la spéculation et l'optimisation fiscale, mesure proche du PS. Il propose le RIC et critique un « modèle ultra-libéral à bout de souffle ». Il est placé au centre de l'échelle.",
+    "reperes": [
+      {
+        "parti": "Parti socialiste",
+        "echelle": 3.5
+      },
+      {
+        "parti": "Renaissance",
+        "echelle": 6.3
+      }
+    ],
+    "sources_estimation": [
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déclarés ? (liste au 03/12/2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      },
+      {
+        "nom": "À nous maintenant (site du mouvement) — page d'accueil (consultée le 14/12/2026)",
+        "url": "https://www.anousmaintenant.fr",
+        "date": "2026-12-14"
+      }
+    ],
     "note": "À nous maintenant : parti non noté par la Chapel Hill Expert Survey 2024 et sans classement publié (pas de page Wikipédia)."
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }

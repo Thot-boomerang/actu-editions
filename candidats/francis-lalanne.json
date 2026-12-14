@@ -22,12 +22,37 @@
     }
   ],
   "positionnement": {
-    "echelle": null,
+    "echelle": 5.0,
+    "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
-    "famille": "inclassable",
-    "etiquette": "Non classé",
+    "famille": "centre",
+    "etiquette": "Souverainiste anti-UE",
+    "methode_etiquette": "estimation",
+    "justification": "Il défend la sortie de l'Union européenne et de l'OTAN, le retour au franc et « l'amitié franco-russe », des thèmes à comparer à ceux du RN. Il propose aussi la gratuité des transports publics, mesure proche de LFI. Aucun parti noté ne porte cet ensemble : il est placé au centre de l'échelle.",
+    "reperes": [
+      {
+        "parti": "La France insoumise",
+        "echelle": 0.8
+      },
+      {
+        "parti": "Rassemblement national",
+        "echelle": 8.8
+      }
+    ],
+    "sources_estimation": [
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déclarés ? (liste au 03/12/2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      },
+      {
+        "nom": "franceinfo — Le chanteur Francis Lalanne annonce être candidat",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-le-chanteur-francis-lalanne-officiellement-candidat-premier-meeting-vendredi-a-paris_8153588.html",
+        "date": "2026-08-19"
+      }
+    ],
     "note": "Candidat sans étiquette : pas de note d'experts ni de classement de parti."
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }

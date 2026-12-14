@@ -22,12 +22,42 @@
     }
   ],
   "positionnement": {
-    "echelle": null,
+    "echelle": 6.5,
+    "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
-    "famille": "inclassable",
-    "etiquette": "Non classé",
+    "famille": "centre",
+    "etiquette": "Centre libéral",
+    "methode_etiquette": "estimation",
+    "justification": "Il veut assouplir les 35 heures, alléger les charges sur le travail, réformer les retraites sans exclure une part de capitalisation et « dépenser moins ». Ces propositions recoupent celles de Renaissance et d'Horizons. Il se dit « ni de droite, ni de gauche » et n'a pas publié de programme complet.",
+    "reperes": [
+      {
+        "parti": "Renaissance",
+        "echelle": 6.3
+      },
+      {
+        "parti": "Horizons",
+        "echelle": 6.6
+      }
+    ],
+    "sources_estimation": [
+      {
+        "nom": "LCP — Retraites, salaires, sécurité : que propose Teddy Riner ?",
+        "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+        "date": "2026-11-10"
+      },
+      {
+        "nom": "LCP — Le judoka Teddy Riner annonce sa candidature",
+        "url": "https://lcp.fr/actualites/le-judoka-teddy-riner-annonce-sa-candidature-a-l-election-presidentielle-de-2027-444920",
+        "date": "2026-11-09"
+      },
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ?",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      }
+    ],
     "note": "Candidat sans étiquette : pas de note d'experts ni de classement de parti."
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }

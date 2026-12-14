@@ -22,12 +22,42 @@
     }
   ],
   "positionnement": {
-    "echelle": null,
+    "echelle": 5.0,
+    "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
-    "famille": "inclassable",
-    "etiquette": "Non classé",
+    "famille": "centre",
+    "etiquette": "Souverainiste gaulliste sociale",
+    "methode_etiquette": "estimation",
+    "justification": "Elle propose un « état d'urgence de la production », la priorité aux produits français dans la commande publique et une hausse de 20 à 30 % de la rémunération des enseignants. Elle s'est engagée au début des années 2000 au Mouvement des citoyens de Jean-Pierre Chevènement et son mouvement se réclame du « gaullisme social ». Ses thèmes (production nationale, souveraineté) rejoignent à la fois le PCF et le RN, d'où un placement au centre de l'échelle.",
+    "reperes": [
+      {
+        "parti": "Parti communiste français",
+        "echelle": 1.7
+      },
+      {
+        "parti": "Rassemblement national",
+        "echelle": 8.8
+      }
+    ],
+    "sources_estimation": [
+      {
+        "nom": "LCP — « Oui, je suis candidate », annonce Natacha Polony",
+        "url": "https://lcp.fr/actualites/natacha-polony-annonce-sa-candidature-a-l-election-presidentielle-443808",
+        "date": "2026-10-14"
+      },
+      {
+        "nom": "franceinfo — L'essayiste Natacha Polony annonce sa candidature",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/l-essayiste-natacha-polony-annonce-sa-candidature-a-l-election-presidentielle_8236714.html",
+        "date": "2026-10-14"
+      },
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ?",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      }
+    ],
     "note": "Candidat sans étiquette : pas de note d'experts ni de classement de parti."
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }

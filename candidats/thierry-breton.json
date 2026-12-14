@@ -22,12 +22,42 @@
     }
   ],
   "positionnement": {
-    "echelle": null,
+    "echelle": 6.5,
+    "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
-    "famille": "inclassable",
-    "etiquette": "Non classé",
+    "famille": "centre",
+    "etiquette": "Centre pro-européen",
+    "methode_etiquette": "estimation",
+    "justification": "Il défend « une Europe forte », un pilier européen de l'OTAN et une baisse du coût de l'énergie en Europe. Il attend de voir ce qui émerge dans le « bloc central » et François Bayrou le cite comme figure possible d'une candidature commune. Il est placé au niveau de Renaissance et d'Horizons.",
+    "reperes": [
+      {
+        "parti": "Renaissance",
+        "echelle": 6.3
+      },
+      {
+        "parti": "Horizons",
+        "echelle": 6.6
+      }
+    ],
+    "sources_estimation": [
+      {
+        "nom": "franceinfo — Thierry Breton « ne ferme pas la porte » à une candidature",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/thierry-breton-ne-ferme-pas-la-porte-a-une-candidature-pour-l-election-presidentielle-en-2027_8274176.html",
+        "date": "2026-11-09"
+      },
+      {
+        "nom": "franceinfo — « Un programme providentiel, c'est ce sur quoi j'essaye de travailler », explique Thierry Breton",
+        "url": "https://www.franceinfo.fr/politique/presidentielle-2027-un-programme-providentiel-et-non-pas-un-homme-providentiel-c-est-sur-quoi-j-essaye-de-travailler-modestement-a-mon-niveau-explique-thierry-breton-ex-commissaire-europeen-au-marche-interieur_7808978.html",
+        "date": "2026-02-16"
+      },
+      {
+        "nom": "franceinfo — François Bayrou souhaite une grande primaire entre « tous ceux qui rejettent les extrêmes »",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/pour-la-presidentielle-de-2027-francois-bayrou-souhaite-une-grande-primaire-entre-tous-ceux-qui-rejettent-les-extremes-pour-designer-un-candidat-unique_8141312.html",
+        "date": "2026-08-10"
+      }
+    ],
     "note": "Candidat sans étiquette : pas de note d'experts ni de classement de parti."
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }

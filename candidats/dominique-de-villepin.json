@@ -631,12 +631,47 @@
     }
   ],
   "positionnement": {
-    "echelle": null,
+    "echelle": 5.0,
+    "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
-    "famille": "inclassable",
-    "etiquette": "Non classé",
+    "famille": "centre",
+    "etiquette": "Centre gaulliste social",
+    "methode_etiquette": "estimation",
+    "justification": "Il propose de rétablir un impôt sur la fortune, de nationaliser les autoroutes à la fin des concessions et de supprimer des niches fiscales, mesures proches du PS. Il propose aussi de construire de nouvelles centrales nucléaires, un pilier européen dans l'OTAN et des accords pour augmenter les réadmissions d'étrangers sous OQTF, mesures proches de Renaissance. Il se dit à gauche par la justice sociale et à droite par l'ordre républicain.",
+    "reperes": [
+      {
+        "parti": "Parti socialiste",
+        "echelle": 3.5
+      },
+      {
+        "parti": "Renaissance",
+        "echelle": 6.3
+      }
+    ],
+    "sources_estimation": [
+      {
+        "nom": "franceinfo — Dominique de Villepin se lance dans la course présidentielle malgré les embûches",
+        "url": "https://www.franceinfo.fr/elections/vu-a-quel-niveau-sont-les-autres-on-n-est-pas-si-loin-dominique-de-villepin-se-lance-dans-la-course-presidentielle-malgre-les-embuches_8288267.html",
+        "date": "2026-11-20"
+      },
+      {
+        "nom": "La France humaniste — Programme « Réussir à nouveau », chapitre 1",
+        "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+        "date": "2026-11-20"
+      },
+      {
+        "nom": "La France humaniste — Programme « Réussir à nouveau », chapitre 10",
+        "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+        "date": "2026-11-20"
+      },
+      {
+        "nom": "La France humaniste — Programme « Réussir à nouveau », chapitre 6",
+        "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+        "date": "2026-11-20"
+      }
+    ],
     "note": "La France humaniste : parti non noté par la Chapel Hill Expert Survey 2024 et sans classement publié (pas de page Wikipédia)."
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }

@@ -17,17 +17,42 @@
     }
   ],
   "positionnement": {
-    "echelle": null,
+    "echelle": 1.5,
+    "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
     "famille": "gauche",
     "etiquette": "Gauche",
+    "methode_etiquette": "publiee",
     "source_etiquette": {
       "nom": "Wikipédia — Génération.s (infobox, positionnement)",
       "url": "https://fr.wikipedia.org/w/index.php?title=G%C3%A9n%C3%A9ration.s&oldid=242262079",
       "date": "2026-12-13"
     },
+    "justification": "Il codirige Génération.s, qui soutient Jean-Luc Mélenchon dans le cadre d'un accord sur le programme L'Avenir en commun. Il siège au groupe Écologiste et social à l'Assemblée nationale. Il est placé entre LFI et Les Écologistes.",
+    "reperes": [
+      {
+        "parti": "La France insoumise",
+        "echelle": 0.8
+      },
+      {
+        "parti": "Les Écologistes",
+        "echelle": 2.3
+      }
+    ],
+    "sources_estimation": [
+      {
+        "nom": "France 3 Hauts-de-France — Benjamin Lucas annonce sa candidature à une éventuelle primaire de la gauche",
+        "url": "https://france3-regions.franceinfo.fr/hauts-de-france/somme/le-depute-des-yvelines-benjamin-lucas-originaire-d-amiens-annonce-sa-candidature-a-une-eventuelle-primaire-de-la-gauche-3351217.html",
+        "date": "2026-05-15"
+      },
+      {
+        "nom": "LCP — Présidentielle : Génération.s officialise son soutien à Jean-Luc Mélenchon",
+        "url": "https://lcp.fr/actualites/presidentielle-generations-officialise-son-soutien-a-jean-luc-melenchon-445502",
+        "date": "2026-11-23"
+      }
+    ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }

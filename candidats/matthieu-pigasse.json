@@ -22,12 +22,42 @@
     }
   ],
   "positionnement": {
-    "echelle": null,
+    "echelle": 2.0,
+    "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
-    "famille": "inclassable",
-    "etiquette": "Non classé",
+    "famille": "gauche_radicale",
+    "etiquette": "Gauche radicale",
+    "methode_etiquette": "estimation",
+    "justification": "Il dit vouloir une « gauche radicale de gouvernement » et propose une hausse du SMIC de 20 %. Il revendique des « convergences » avec LFI, dont l'annulation partielle de la dette publique, et travaille à l'union de la gauche. Il est placé entre LFI et le PS.",
+    "reperes": [
+      {
+        "parti": "La France insoumise",
+        "echelle": 0.8
+      },
+      {
+        "parti": "Parti socialiste",
+        "echelle": 3.5
+      }
+    ],
+    "sources_estimation": [
+      {
+        "nom": "franceinfo — Matthieu Pigasse se dit « prêt » à être candidat si la gauche a besoin de lui",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/matthieu-pigasse-se-dit-pret-a-etre-candidat-a-la-presidentielle-si-la-gauche-a-besoin-de-lui_8056535.html",
+        "date": "2026-06-11"
+      },
+      {
+        "nom": "France 24 (AFP) — Vacances luxueuses, primaire : les ambitions présidentielles de Pigasse contrariées",
+        "url": "https://www.france24.com/fr/info-en-continu/20260924-vacances-luxueuses-primaire-les-ambitions-pr%C3%A9sidentielles-de-pigasse-contrari%C3%A9es",
+        "date": "2026-09-24"
+      },
+      {
+        "nom": "LCP — Présidentielle 2027 : la liste des candidats déclarés et potentiels",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+        "date": "2026-12-03"
+      }
+    ],
     "note": "Candidat sans étiquette : pas de note d'experts ni de classement de parti."
   },
-  "mis_a_jour": "2026-12-14T22:55:01+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00"
 }
