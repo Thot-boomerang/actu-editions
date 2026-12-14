@@ -73,7 +73,26 @@
             "nom": "Attal président — programme, travail",
             "url": "https://attalpresident.fr/programme/thematiques/travail",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "La République en Marche",
+              "institution": "AN",
+              "date": "2017-10-31",
+              "texte": "L'ensemble du projet de loi de financement de la sécurité sociale pour 2018 (première lecture)",
+              "scrutin": "Scrutin n° 208, 15e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Le budget de la Sécurité sociale pour 2018 relevait la CSG de 1,7 point et supprimait en contrepartie des cotisations salariales maladie et chômage. Le texte touche la fiscalité des revenus d'activité mais allait dans le sens d'une hausse de la CSG, et non de sa suppression.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 208 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/208",
+                "date": "2017-10-31"
+              }
+            }
+          ]
         },
         {
           "titre": "Déficit sous 3 % avant 2032, zéro déficit en 2037",
@@ -82,7 +101,42 @@
             "nom": "Attal président — programme, finances publiques",
             "url": "https://attalpresident.fr/programme/thematiques/finances-publiques",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "La République en Marche",
+              "institution": "AN",
+              "date": "2017-10-24",
+              "texte": "L'ensemble du projet de loi de programmation des finances publiques pour les années 2018 à 2022 (première lecture)",
+              "scrutin": "Scrutin n° 183, 15e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "La loi de programmation des finances publiques 2018-2022 fixait une trajectoire de réduction du déficit public. Le calendrier et les objectifs chiffrés diffèrent de la proposition.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 183 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/183",
+                "date": "2017-10-24"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Renaissance",
+              "institution": "AN",
+              "date": "2022-10-25",
+              "texte": "L'ensemble du projet de loi de programmation des finances publiques pour les années 2023 à 2027 (première lecture)",
+              "scrutin": "Scrutin n° 361, 16e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "La loi de programmation des finances publiques 2023-2027 prévoyait un retour du déficit public sous 3 % du PIB en 2027 ; le texte a été rejeté par 309 voix contre 243. Les échéances diffèrent de la proposition.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 361 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/361",
+                "date": "2022-10-25"
+              }
+            }
+          ]
         },
         {
           "titre": "1 000 € versés par l'État à chaque nouveau-né",
@@ -91,7 +145,9 @@
             "nom": "Attal président — programme, économie",
             "url": "https://attalpresident.fr/programme/thematiques/economie",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         }
       ]
     },
@@ -105,7 +161,58 @@
             "nom": "Attal président — programme, travail",
             "url": "https://attalpresident.fr/programme/thematiques/travail",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Ensemble pour la République",
+              "institution": "AN",
+              "date": "2024-10-31",
+              "texte": "L'ensemble de la proposition de loi visant à restaurer un système de retraite plus juste en annulant les dernières réformes portant sur l’âge de départ et le nombre d’annuités (première lecture)",
+              "scrutin": "Scrutin n° 217, 17e législature",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "Proposition de loi visant à annuler les dernières réformes sur l'âge de départ et la durée de cotisation, rejetée par 197 voix contre 119. Le vote porte sur le niveau de l'âge légal, non sur sa suppression.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 217 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/217",
+                "date": "2024-10-31"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Ensemble pour la République",
+              "institution": "AN",
+              "date": "2025-11-12",
+              "texte": "L'article 45 bis (examen prioritaire) du projet de loi de financement de la sécurité sociale pour 2026 (première lecture)",
+              "scrutin": "Scrutin n° 3684, 17e législature",
+              "vote": "abstention",
+              "sens": "nuance",
+              "explication": "L'article 45 bis du budget de la Sécurité sociale pour 2026 suspendait la réforme des retraites de 2023 jusqu'au 1er janvier 2028 ; il a été adopté par 255 voix contre 146. Le vote touche le calendrier de l'âge légal, sans porter sur sa suppression.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3684 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3684",
+                "date": "2025-11-12"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "La République en Marche",
+              "institution": "AN",
+              "date": "2020-03-05",
+              "texte": "L'ensemble du projet de loi organique relatif au système universel de retraite (première lecture)",
+              "scrutin": "Scrutin n° 2732, 15e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Projet de loi organique accompagnant la création d'un système universel de retraite, adopté par 98 voix contre 1. Le système universel figure dans la proposition, mais ce texte ne supprimait pas l'âge légal.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2732 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/2732",
+                "date": "2020-03-05"
+              }
+            }
+          ]
         },
         {
           "titre": "Supprimer le plafond légal d'heures supplémentaires",
@@ -114,7 +221,42 @@
             "nom": "Attal président — programme, travail",
             "url": "https://attalpresident.fr/programme/thematiques/travail",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Renaissance",
+              "institution": "AN",
+              "date": "2022-08-04",
+              "texte": "L'ensemble du projet de loi de finances rectificative pour 2022 (texte de la commission mixte paritaire)",
+              "scrutin": "Scrutin n° 191, 16e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "La loi de finances rectificative d'août 2022 portait de 5 000 à 7 500 euros le plafond annuel d'exonération d'impôt sur le revenu des heures supplémentaires. Il s'agit d'un plafond fiscal, distinct du plafond légal d'heures supplémentaires visé par la proposition.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 191 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/191",
+                "date": "2022-08-04"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "La République en Marche",
+              "institution": "AN",
+              "date": "2018-12-20",
+              "texte": "L'ensemble du projet de loi portant mesures d'urgence économiques et sociales (première lecture)",
+              "scrutin": "Scrutin n° 1613, 15e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "La loi portant mesures d'urgence économiques et sociales de décembre 2018 exonérait d'impôt et de cotisations salariales les heures supplémentaires. Elle ne modifiait pas le plafond légal d'heures supplémentaires.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1613 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/1613",
+                "date": "2018-12-20"
+              }
+            }
+          ]
         },
         {
           "titre": "Réformer l'assurance chômage",
@@ -123,7 +265,58 @@
             "nom": "Attal président — programme, finances publiques",
             "url": "https://attalpresident.fr/programme/thematiques/finances-publiques",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Ensemble pour la République",
+              "institution": "AN",
+              "date": "2026-06-02",
+              "texte": "L'ensemble du projet de loi portant transposition de l'avenant n° 3 du 25 février 2026 au protocole d'accord du 10 novembre 2023 relatif à l'assurance chômage (deuxième lecture)",
+              "scrutin": "Scrutin n° 7260, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Ce texte transpose un avenant de 2026 à l'accord des partenaires sociaux sur l'assurance chômage, qui réduit la durée d'indemnisation après une rupture conventionnelle. Il s'agit d'une réforme des règles d'indemnisation, comme la proposition.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 7260 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7260",
+                "date": "2026-06-02"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "La République en Marche",
+              "institution": "AN",
+              "date": "2018-08-01",
+              "texte": "L'ensemble du projet de loi pour la liberté de choisir son avenir professionnel (lecture définitive)",
+              "scrutin": "Scrutin n° 1116, 15e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "La loi pour la liberté de choisir son avenir professionnel de 2018 modifiait notamment l'assurance chômage (ouverture aux démissionnaires et aux indépendants) ainsi que la formation professionnelle. Le texte est plus large que la proposition et ne visait pas d'économies chiffrées.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1116 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/1116",
+                "date": "2018-08-01"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Renaissance",
+              "institution": "AN",
+              "date": "2022-11-15",
+              "texte": "L'ensemble du projet de loi portant mesures d'urgence relatives au fonctionnement du marché du travail en vue du plein emploi (texte de la commission mixte paritaire)",
+              "scrutin": "Scrutin n° 567, 16e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "La loi de 2022 sur le fonctionnement du marché du travail permettait de moduler les règles d'indemnisation chômage selon la situation de l'emploi. Il s'agit d'une réforme de l'assurance chômage, comme la proposition.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 567 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/567",
+                "date": "2022-11-15"
+              }
+            }
+          ]
         }
       ]
     },
@@ -137,7 +330,26 @@
             "nom": "Attal président — programme, sécurité",
             "url": "https://attalpresident.fr/programme/thematiques/securite-et-ordre-public",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "La République en Marche",
+              "institution": "AN",
+              "date": "2021-04-15",
+              "texte": "L'ensemble de la proposition de loi pour une sécurité globale préservant les libertés (texte de la commission mixte paritaire)",
+              "scrutin": "Scrutin n° 3658, 15e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "La loi pour une sécurité globale élargissait les prérogatives des polices municipales. Elle ne prévoyait ni armement obligatoire ni création de polices municipales dans les villes de plus de 10 000 habitants.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3658 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/3658",
+                "date": "2021-04-15"
+              }
+            }
+          ]
         },
         {
           "titre": "Recruter 3 000 magistrats et greffiers",
@@ -146,7 +358,42 @@
             "nom": "Attal président — programme, justice",
             "url": "https://attalpresident.fr/programme/thematiques/justice",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Renaissance",
+              "institution": "AN",
+              "date": "2023-10-10",
+              "texte": "L'ensemble du projet de loi d'orientation et de programmation du ministère de la justice 2023-2027 (texte de la commission mixte paritaire)",
+              "scrutin": "Scrutin n° 2719, 16e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "La loi d'orientation et de programmation de la justice 2023-2027 prévoyait notamment le recrutement de 1 500 magistrats supplémentaires. La mesure est de même nature que la proposition.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2719 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/2719",
+                "date": "2023-10-10"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "La République en Marche",
+              "institution": "AN",
+              "date": "2019-01-23",
+              "texte": "L'ensemble du projet de loi de programmation 2018-2022 et de réforme pour la justice (nouvelle lecture)",
+              "scrutin": "Scrutin n° 1633, 15e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "La loi de programmation 2018-2022 et de réforme pour la justice fixait la hausse des moyens et des emplois du ministère de la Justice. Le texte est plus large que la proposition.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1633 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/1633",
+                "date": "2019-01-23"
+              }
+            }
+          ]
         },
         {
           "titre": "Comparution immédiate pour les mineurs",
@@ -155,7 +402,42 @@
             "nom": "Attal président — programme, justice",
             "url": "https://attalpresident.fr/programme/thematiques/justice",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Ensemble pour la République",
+              "institution": "AN",
+              "date": "2025-05-13",
+              "texte": "L'ensemble de la proposition de loi visant à renforcer l'autorité de la justice à l'égard des mineurs délinquants et de leurs parents (texte de la commission mixte paritaire)",
+              "scrutin": "Scrutin n° 1624, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Texte final de la proposition de loi déposée par Gabriel Attal, qui prévoyait une comparution immédiate pour certains mineurs d'au moins 16 ans. Cette disposition a ensuite été censurée par le Conseil constitutionnel le 19 juin 2025.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1624 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1624",
+                "date": "2025-05-13"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Ensemble pour la République",
+              "institution": "AN",
+              "date": "2025-02-13",
+              "texte": "L'ensemble de la proposition de loi visant à restaurer l'autorité de la justice à l'égard des mineurs délinquants et de leurs parents (première lecture)",
+              "scrutin": "Scrutin n° 805, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Première lecture de la même proposition de loi sur la justice des mineurs, qui comportait la procédure de comparution immédiate pour certains mineurs d'au moins 16 ans.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 805 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/805",
+                "date": "2025-02-13"
+              }
+            }
+          ]
         }
       ]
     },
@@ -169,7 +451,26 @@
             "nom": "Attal président — programme, immigration",
             "url": "https://attalpresident.fr/programme/thematiques/immigration",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Renaissance",
+              "institution": "AN",
+              "date": "2023-12-19",
+              "texte": "L'ensemble du projet de loi pour contrôler l'immigration, améliorer l'intégration (texte de la commission mixte paritaire)",
+              "scrutin": "Scrutin n° 3213, 16e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "La loi immigration de 2023 prévoyait un débat annuel au Parlement fixant des objectifs chiffrés d'admission des étrangers ; cette disposition a été censurée par le Conseil constitutionnel en janvier 2024. Le texte est plus large que la proposition.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3213 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/3213",
+                "date": "2023-12-19"
+              }
+            }
+          ]
         },
         {
           "titre": "Un système d'immigration à points",
@@ -178,7 +479,9 @@
             "nom": "Attal président — programme, immigration",
             "url": "https://attalpresident.fr/programme/thematiques/immigration",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         },
         {
           "titre": "3 000 places de rétention en plus d'ici 2030",
@@ -187,7 +490,58 @@
             "nom": "Attal président — programme, immigration",
             "url": "https://attalpresident.fr/programme/thematiques/immigration",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Ensemble pour la République",
+              "institution": "AN",
+              "date": "2026-06-16",
+              "texte": "L'ensemble de la proposition de loi visant à renforcer la sécurité, la rétention administrative et la prévention des risques d’attentat (texte de la commission mixte paritaire)",
+              "scrutin": "Scrutin n° 7405, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "La loi de 2026 sur la sécurité, la rétention administrative et la prévention des risques d'attentat allonge notamment la durée maximale de rétention de certains étrangers jugés dangereux. Elle porte sur la durée de rétention, pas sur le nombre de places.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 7405 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7405",
+                "date": "2026-06-16"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Ensemble pour la République",
+              "institution": "AN",
+              "date": "2025-07-08",
+              "texte": "L'ensemble de la proposition de loi visant à faciliter le maintien en rétention des personnes condamnées pour des faits d’une particulière gravité et présentant de forts risques de récidive (première lecture)",
+              "scrutin": "Scrutin n° 2958, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Proposition de loi visant à faciliter le maintien en rétention administrative d'étrangers condamnés pour des faits d'une particulière gravité. Elle porte sur la durée de rétention, pas sur le nombre de places.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2958 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2958",
+                "date": "2025-07-08"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "La République en Marche",
+              "institution": "AN",
+              "date": "2018-04-22",
+              "texte": "L'ensemble du projet de loi pour une immigration maîtrisée, un droit d'asile effectif et une intégration réussie (première lecture)",
+              "scrutin": "Scrutin n° 578, 15e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "La loi asile et immigration de 2018 portait notamment de 45 à 90 jours la durée maximale de rétention administrative. Le texte est plus large que la proposition et ne prévoyait pas de places supplémentaires.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 578 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/578",
+                "date": "2018-04-22"
+              }
+            }
+          ]
         }
       ]
     },
@@ -201,7 +555,58 @@
             "nom": "Attal président — programme, écologie",
             "url": "https://attalpresident.fr/programme/thematiques/ecologie",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Ensemble pour la République",
+              "institution": "AN",
+              "date": "2025-06-24",
+              "texte": "L'ensemble de la proposition de loi portant programmation nationale pour l'énergie et le climat pour les années 2025 à 2035 (première lecture)",
+              "scrutin": "Scrutin n° 2653, 17e législature",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "Proposition de loi de programmation nationale pour l'énergie et le climat 2025-2035, rejetée par 377 voix contre 142. Le texte fixait des orientations énergétiques plus larges que la proposition.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2653 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2653",
+                "date": "2025-06-24"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "La République en Marche",
+              "institution": "AN",
+              "date": "2017-10-10",
+              "texte": "L'ensemble du projet de loi mettant fin à la recherche ainsi qu'à l'exploitation des hydrocarbures conventionnels et non conventionnels et portant diverses dispositions relatives à l'environnement (première lecture)",
+              "scrutin": "Scrutin n° 139, 15e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "La loi de 2017 mettait fin à la recherche et à l'exploitation des hydrocarbures en France d'ici 2040. Elle touche à la réduction des énergies fossiles, sans objectif chiffré d'émissions sur dix ans.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 139 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/139",
+                "date": "2017-10-10"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "La République en Marche",
+              "institution": "AN",
+              "date": "2021-07-20",
+              "texte": "L'ensemble du projet de loi portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets (texte de la commission mixte paritaire)",
+              "scrutin": "Scrutin n° 3891, 15e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "La loi Climat et résilience de 2021 regroupait des mesures de réduction des émissions dans plusieurs secteurs. Les objectifs et le calendrier diffèrent de la proposition.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3891 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/3891",
+                "date": "2021-07-20"
+              }
+            }
+          ]
         },
         {
           "titre": "Stabilité des prix de l'électricité sur cinq ans",
@@ -210,7 +615,42 @@
             "nom": "Attal président — programme, énergie",
             "url": "https://attalpresident.fr/programme/thematiques/energie",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Renaissance",
+              "institution": "AN",
+              "date": "2024-02-29",
+              "texte": "L'ensemble de la proposition de loi visant à protéger le groupe Électricité de France d'un démembrement (troisième lecture)",
+              "scrutin": "Scrutin n° 3373, 16e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "La loi visant à protéger EDF d'un démembrement ouvrait aussi les tarifs réglementés de l'électricité à toutes les très petites entreprises et petites communes. Elle touche aux prix de l'électricité sans garantir leur stabilité sur cinq ans.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3373 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/3373",
+                "date": "2024-02-29"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Renaissance",
+              "institution": "AN",
+              "date": "2023-05-04",
+              "texte": "L'ensemble de la proposition de loi visant à protéger le groupe Électricité de France d'un démembrement (deuxième lecture)",
+              "scrutin": "Scrutin n° 1482, 16e législature",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "Deuxième lecture du même texte sur EDF, adoptée par 127 voix contre 89. Le vote porte sur l'ensemble du texte, dont le volet sur les tarifs réglementés.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1482 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/1482",
+                "date": "2023-05-04"
+              }
+            }
+          ]
         },
         {
           "titre": "Une voiture électrique française à 10 000 euros",
@@ -219,7 +659,9 @@
             "nom": "Attal président — programme, énergie",
             "url": "https://attalpresident.fr/programme/thematiques/energie",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         }
       ]
     },
@@ -233,7 +675,58 @@
             "nom": "Attal président — programme, santé",
             "url": "https://attalpresident.fr/programme/thematiques/sante",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Ensemble pour la République",
+              "institution": "AN",
+              "date": "2025-05-07",
+              "texte": "L'ensemble de la proposition de loi visant à lutter contre les déserts médicaux, d'initiative transpartisane (première lecture)",
+              "scrutin": "Scrutin n° 1607, 17e législature",
+              "vote": "partage",
+              "sens": "nuance",
+              "explication": "Proposition de loi transpartisane contre les déserts médicaux, prévoyant une régulation de l'installation des médecins, adoptée par 99 voix contre 9. Le groupe s'est partagé (4 pour, 4 contre).",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1607 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1607",
+                "date": "2025-05-07"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Renaissance",
+              "institution": "AN",
+              "date": "2023-12-12",
+              "texte": "L'ensemble de la proposition de loi visant à améliorer l'accès aux soins par l'engagement territorial des professionnels (texte de la commission mixte paritaire)",
+              "scrutin": "Scrutin n° 3206, 16e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "La loi de 2023 visant à améliorer l'accès aux soins par l'engagement territorial des professionnels portait sur l'organisation des soins dans les territoires. Elle ne fixait pas de délai de réponse médicale.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3206 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/3206",
+                "date": "2023-12-12"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Renaissance",
+              "institution": "AN",
+              "date": "2023-05-10",
+              "texte": "L'ensemble de la proposition de loi portant amélioration de l'accès aux soins par la confiance aux personnels de santé (texte de la commission mixte paritaire)",
+              "scrutin": "Scrutin n° 1488, 16e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "La loi de 2023 sur l'accès aux soins ouvrait l'accès direct à certains professionnels de santé sans passer par un médecin. Elle ne fixait pas de délai de réponse médicale.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1488 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/1488",
+                "date": "2023-05-10"
+              }
+            }
+          ]
         },
         {
           "titre": "Diagnostiquer l'endométriose en un an au lieu de sept",
@@ -242,7 +735,26 @@
             "nom": "Attal président — programme, santé",
             "url": "https://attalpresident.fr/programme/thematiques/sante",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "La République en Marche",
+              "institution": "AN",
+              "date": "2022-01-13",
+              "texte": "La proposition de résolution visant à reconnaître l'endométriose comme une affection longue durée (article 34-1 de la Constitution)",
+              "scrutin": "Scrutin n° 4288, 15e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Résolution invitant à reconnaître l'endométriose comme une affection de longue durée, adoptée sans opposition. Elle porte sur la prise en charge, pas sur le délai de diagnostic.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 4288 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/4288",
+                "date": "2022-01-13"
+              }
+            }
+          ]
         }
       ]
     },
@@ -256,7 +768,9 @@
             "nom": "Attal président — programme, éducation",
             "url": "https://attalpresident.fr/programme/thematiques/education",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         },
         {
           "titre": "200 à 500 € nets de plus par mois pour les enseignants",
@@ -265,7 +779,9 @@
             "nom": "Attal président — programme, éducation",
             "url": "https://attalpresident.fr/programme/thematiques/education",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         },
         {
           "titre": "Rétablir le redoublement et un certificat d'études en fin de CM2",
@@ -274,7 +790,9 @@
             "nom": "Attal président — programme, éducation",
             "url": "https://attalpresident.fr/programme/thematiques/education",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         }
       ]
     },
@@ -288,7 +806,9 @@
             "nom": "Attal président — programme, démocratie",
             "url": "https://attalpresident.fr/programme/thematiques/democratie",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         },
         {
           "titre": "350 députés et 200 sénateurs",
@@ -297,7 +817,9 @@
             "nom": "Attal président — programme, démocratie",
             "url": "https://attalpresident.fr/programme/thematiques/democratie",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         },
         {
           "titre": "Faire du maire « l'élu le plus puissant de France »",
@@ -306,7 +828,58 @@
             "nom": "Attal président — programme, démocratie",
             "url": "https://attalpresident.fr/programme/thematiques/democratie",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Ensemble pour la République",
+              "institution": "AN",
+              "date": "2025-12-08",
+              "texte": "L'ensemble de la proposition de loi portant création d'un statut de l'élu local (deuxième lecture)",
+              "scrutin": "Scrutin n° 4691, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Proposition de loi créant un statut de l'élu local, adoptée en deuxième lecture par 109 voix contre 0. Elle porte sur les conditions d'exercice des mandats locaux, pas sur les pouvoirs du maire.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 4691 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4691",
+                "date": "2025-12-08"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "La République en Marche",
+              "institution": "AN",
+              "date": "2019-12-19",
+              "texte": "L'ensemble du projet de loi relatif à l'engagement dans la vie locale et à la proximité de l'action publique (texte de la commission mixte paritaire)",
+              "scrutin": "Scrutin n° 2408, 15e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "La loi Engagement et proximité de 2019 renforçait notamment les pouvoirs de police du maire et les droits des élus locaux. Le texte est plus large que la proposition.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2408 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/2408",
+                "date": "2019-12-19"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "La République en Marche",
+              "institution": "AN",
+              "date": "2022-02-03",
+              "texte": "La proposition de résolution pour la création du conseiller territorial (article 34-1 de la Constitution)",
+              "scrutin": "Scrutin n° 4358, 15e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Résolution pour la création du conseiller territorial, élu siégeant à la fois au département et à la région. Elle touche à l'organisation des échelons territoriaux, sans supprimer d'échelon.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 4358 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/4358",
+                "date": "2022-02-03"
+              }
+            }
+          ]
         }
       ]
     },
@@ -320,7 +893,9 @@
             "nom": "franceinfo — Ce qu'il faut retenir de Gabriel Attal dans « L'Heure de vérité »",
             "url": "https://www.franceinfo.fr/politique/gabriel-attal/primaire-racisme-referendums-ia-ce-qu-il-faut-retenir-de-l-interview-de-gabriel-attal-dans-l-emission-l-heure-de-verite-sur-france-2_8290544.html",
             "date": "2026-11-19"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         },
         {
           "titre": "Préparer le retour du Royaume-Uni dans l'Union européenne",
@@ -329,7 +904,9 @@
             "nom": "Attal président — programme, politique étrangère",
             "url": "https://attalpresident.fr/programme/thematiques/politique-etrangere",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         },
         {
           "titre": "Refuser le traité Mercosur",
@@ -338,7 +915,58 @@
             "nom": "Attal président — programme, politique étrangère",
             "url": "https://attalpresident.fr/programme/thematiques/politique-etrangere",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Ensemble pour la République",
+              "institution": "AN",
+              "date": "2024-11-26",
+              "texte": "La déclaration du Gouvernement portant sur les négociations en cours relatives à l'accord d'association entre l'Union européenne et le Mercosur (application de l'article 50-1 de la Constitution)",
+              "scrutin": "Scrutin n° 456, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Vote sur la déclaration du Gouvernement relative aux négociations de l'accord entre l'Union européenne et le Mercosur, auquel le Gouvernement se déclarait opposé en l'état. Déclaration approuvée par 485 voix contre 69.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 456 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/456",
+                "date": "2024-11-26"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Ensemble pour la République",
+              "institution": "AN",
+              "date": "2025-11-27",
+              "texte": "La proposition de résolution invitant le Gouvernement de la République française à s’opposer à l’adoption de l’accord commercial entre l’Union européenne et le Mercosur (article 34-1 de la Constitution)",
+              "scrutin": "Scrutin n° 4244, 17e législature",
+              "vote": "abstention",
+              "sens": "nuance",
+              "explication": "Résolution invitant le Gouvernement à s'opposer à l'adoption de l'accord avec le Mercosur, adoptée par 244 voix contre 1. Les cinq votants du groupe se sont abstenus.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 4244 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4244",
+                "date": "2025-11-27"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Renaissance",
+              "institution": "AN",
+              "date": "2023-06-13",
+              "texte": "La proposition de résolution relative à l'accord commercial entre l'Union européenne et le Mercosur (article 34-1 de la Constitution)",
+              "scrutin": "Scrutin n° 1804, 16e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Résolution relative à l'accord commercial entre l'Union européenne et le Mercosur, adoptée par 281 voix contre 58. Le texte porte sur le même accord que la proposition.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1804 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/1804",
+                "date": "2023-06-13"
+              }
+            }
+          ]
         }
       ]
     },
@@ -352,7 +980,58 @@
             "nom": "Attal président — programme, défense",
             "url": "https://attalpresident.fr/programme/thematiques/defense",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Ensemble pour la République",
+              "institution": "AN",
+              "date": "2026-07-01",
+              "texte": "L'ensemble du projet de loi actualisant la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense (texte de la commission mixte paritaire)",
+              "scrutin": "Scrutin n° 7905, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Texte final de l'actualisation de la loi de programmation militaire 2024-2030, adopté par 375 voix contre 113. Il porte sur la hausse des moyens de défense, sans reprendre les objectifs de 3 % et 3,5 % du PIB.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 7905 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7905",
+                "date": "2026-07-01"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "La République en Marche",
+              "institution": "AN",
+              "date": "2018-03-27",
+              "texte": "L'ensemble du projet de loi relatif à la programmation militaire pour les années 2019 à 2025 et portant diverses dispositions intéressant la défense (première lecture)",
+              "scrutin": "Scrutin n° 433, 15e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "La loi de programmation militaire 2019-2025 fixait l'objectif de porter l'effort de défense à 2 % du PIB en 2025. Il s'agit d'une hausse de l'effort de défense, avec un objectif inférieur à celui de la proposition.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 433 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/433",
+                "date": "2018-03-27"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Renaissance",
+              "institution": "AN",
+              "date": "2023-07-12",
+              "texte": "L'ensemble du projet de loi relatif à la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense (texte de la commission mixte paritaire)",
+              "scrutin": "Scrutin n° 2256, 16e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "La loi de programmation militaire 2024-2030 prévoyait une hausse des crédits de défense sur la période. Les objectifs chiffrés diffèrent de la proposition.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2256 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/2256",
+                "date": "2023-07-12"
+              }
+            }
+          ]
         },
         {
           "titre": "Mobiliser les avoirs russes gelés pour l'Ukraine",
@@ -361,7 +1040,42 @@
             "nom": "Attal président — programme, politique étrangère",
             "url": "https://attalpresident.fr/programme/thematiques/politique-etrangere",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Ensemble pour la République",
+              "institution": "AN",
+              "date": "2025-03-12",
+              "texte": "L'article unique de la proposition de résolution européenne appelant au renforcement du soutien à l'Ukraine",
+              "scrutin": "Scrutin n° 988, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Résolution européenne appelant au renforcement du soutien à l'Ukraine ; le texte adopté demande à l'Union européenne et à ses États membres de saisir les avoirs russes gelés pour financer ce soutien.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 988 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/988",
+                "date": "2025-03-12"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Ensemble pour la République",
+              "institution": "AN",
+              "date": "2025-03-12",
+              "texte": "L'amendement n° 5 de Mme Le Grip à l'article unique de la proposition de résolution européenne appelant au renforcement du soutien à l'Ukraine",
+              "scrutin": "Scrutin n° 981, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Amendement, cosigné par Gabriel Attal, exhortant l'Union européenne et ses États membres à saisir sans délai les avoirs russes gelés pour financer le soutien militaire à l'Ukraine ; adopté par 150 voix contre 103. Gabriel Attal ne figure pas parmi les votants de ce scrutin.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 981 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/981",
+                "date": "2025-03-12"
+              }
+            }
+          ]
         },
         {
           "titre": "Étendre le parapluie nucléaire français à l'Europe",
@@ -370,7 +1084,9 @@
             "nom": "Attal président — programme, politique étrangère",
             "url": "https://attalpresident.fr/programme/thematiques/politique-etrangere",
             "date": "2026-12-12"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         }
       ]
     }
@@ -670,5 +1386,34 @@
       "date": "2026-10-28"
     }
   ],
-  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+  "representation": {
+    "statut": "elu",
+    "detail": "Gabriel Attal a été député des Hauts-de-Seine de juin 2017 à novembre 2018 (groupe La République en Marche), puis de nouveau depuis juillet 2024, comme président du groupe Ensemble pour la République ; ses propres votes sont cités en premier, puis ceux du groupe de son parti à l'Assemblée nationale.",
+    "groupes": [
+      {
+        "institution": "AN",
+        "nom": "La République en Marche",
+        "depuis": "2017-06-21",
+        "jusqu_a": "2022-06-21"
+      },
+      {
+        "institution": "AN",
+        "nom": "Renaissance",
+        "depuis": "2022-06-22",
+        "jusqu_a": "2024-06-09"
+      },
+      {
+        "institution": "AN",
+        "nom": "Ensemble pour la République",
+        "depuis": "2024-07-19",
+        "jusqu_a": null
+      }
+    ],
+    "source": {
+      "nom": "Assemblée nationale — fiche de Gabriel Attal, fonctions et mandats",
+      "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA722190/fonctions?archive=oui",
+      "date": "2026-12-14"
+    }
+  },
+  "mis_a_jour": "2026-12-14T17:49:10+01:00"
 }
