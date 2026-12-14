@@ -53,7 +53,42 @@
             "nom": "Avec Édouard 2027 — programme, finances publiques",
             "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
             "date": "2026-11-30"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Horizons & Indépendants",
+              "institution": "AN",
+              "date": "2025-10-31",
+              "texte": "Amendement n° 1 de Mme Sas après l'article 3 du projet de loi de finances pour 2026 (impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros)",
+              "scrutin": "Scrutin n° 3299, 17e législature",
+              "vote": "contre",
+              "sens": "meme_sens",
+              "explication": "L'amendement créait un impôt plancher de 2 % sur les patrimoines nets supérieurs à 100 millions d'euros (taxe dite Zucman). Il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3299 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3299",
+                "date": "2025-10-31"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Horizons & Indépendants",
+              "institution": "AN",
+              "date": "2025-02-20",
+              "texte": "Proposition de loi instaurant un impôt plancher de 2 % sur le patrimoine des ultra riches (première lecture), vote sur l'ensemble",
+              "scrutin": "Scrutin n° 881, 17e législature",
+              "vote": "contre",
+              "sens": "meme_sens",
+              "explication": "Le texte créait un nouvel impôt minimal de 2 % sur les très grands patrimoines. Il a été adopté en première lecture.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 881 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/881",
+                "date": "2025-02-20"
+              }
+            }
+          ]
         },
         {
           "titre": "50 milliards d'euros d'impôts de production en moins",
@@ -62,7 +97,26 @@
             "nom": "Avec Édouard 2027 — programme",
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-30"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Horizons & Indépendants",
+              "institution": "AN",
+              "date": "2025-10-27",
+              "texte": "Amendements de suppression n° 237 et identiques à l'article 11 du projet de loi de finances pour 2026 (première lecture)",
+              "scrutin": "Scrutin n° 3154, 17e législature",
+              "vote": "contre",
+              "sens": "meme_sens",
+              "explication": "L'article 11 avançait de 2030 à 2028 la suppression complète de la cotisation sur la valeur ajoutée des entreprises (CVAE), un impôt de production ; les amendements visaient à supprimer cet article et ont été rejetés.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3154 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3154",
+                "date": "2025-10-27"
+              }
+            }
+          ]
         },
         {
           "titre": "Allocation familiale de 350 € dès le premier enfant",
@@ -71,7 +125,42 @@
             "nom": "Avec Édouard 2027 — programme",
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-30"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Horizons & Indépendants",
+              "institution": "AN",
+              "date": "2025-06-05",
+              "texte": "Proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lecture), vote sur l'ensemble",
+              "scrutin": "Scrutin n° 2272, 17e législature",
+              "vote": "contre",
+              "sens": "sens_contraire",
+              "explication": "Le texte, déposé par le groupe GDR, étendait les allocations familiales aux familles d'un seul enfant, sans fixer le montant de 350 € du programme. Il a été adopté en première lecture.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2272 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2272",
+                "date": "2025-06-05"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Horizons & Indépendants",
+              "institution": "AN",
+              "date": "2025-06-05",
+              "texte": "Article premier de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lecture)",
+              "scrutin": "Scrutin n° 2266, 17e législature",
+              "vote": "contre",
+              "sens": "sens_contraire",
+              "explication": "L'article premier ouvrait le droit aux allocations familiales dès le premier enfant.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2266 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2266",
+                "date": "2025-06-05"
+              }
+            }
+          ]
         }
       ]
     },
@@ -85,7 +174,58 @@
             "nom": "Avec Édouard 2027 — programme, retraites",
             "url": "https://www.edouardphilippe.fr/programme/retraites",
             "date": "2026-11-30"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Horizons & Indépendants",
+              "institution": "AN",
+              "date": "2025-11-12",
+              "texte": "Article 45 bis du projet de loi de financement de la sécurité sociale pour 2026 (première lecture)",
+              "scrutin": "Scrutin n° 3684, 17e législature",
+              "vote": "contre",
+              "sens": "meme_sens",
+              "explication": "L'article suspendait jusqu'à l'élection présidentielle le relèvement de l'âge légal de départ prévu par la réforme de 2023. Il a été adopté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3684 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3684",
+                "date": "2025-11-12"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Horizons & Indépendants",
+              "institution": "AN",
+              "date": "2024-10-31",
+              "texte": "Proposition de loi visant à restaurer un système de retraite plus juste en annulant les dernières réformes portant sur l'âge de départ et le nombre d'annuités (première lecture), vote sur l'ensemble",
+              "scrutin": "Scrutin n° 217, 17e législature",
+              "vote": "contre",
+              "sens": "meme_sens",
+              "explication": "Le texte abrogeait les relèvements de l'âge de départ et de la durée de cotisation des dernières réformes. Il n'a pas été adopté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 217 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/217",
+                "date": "2024-10-31"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Horizons & Indépendants",
+              "institution": "AN",
+              "date": "2025-06-05",
+              "texte": "Proposition de résolution visant à abroger la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023 dite réforme des retraites",
+              "scrutin": "Scrutin n° 2257, 17e législature",
+              "vote": "contre",
+              "sens": "meme_sens",
+              "explication": "Résolution sans portée contraignante demandant l'abrogation de la réforme de 2023 qui portait l'âge légal à 64 ans. Elle a été adoptée.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2257 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2257",
+                "date": "2025-06-05"
+              }
+            }
+          ]
         },
         {
           "titre": "Capitalisation collective pour tous les salariés",
@@ -94,7 +234,9 @@
             "nom": "Avec Édouard 2027 — programme, retraites",
             "url": "https://www.edouardphilippe.fr/programme/retraites",
             "date": "2026-11-30"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         },
         {
           "titre": "Trois jours de carence et chômage limité à 12 mois avant 50 ans",
@@ -103,7 +245,42 @@
             "nom": "Avec Édouard 2027 — programme, finances publiques",
             "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
             "date": "2026-11-30"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Horizons & Indépendants",
+              "institution": "AN",
+              "date": "2026-06-02",
+              "texte": "Projet de loi portant transposition de l'avenant n° 3 du 25 février 2026 au protocole d'accord du 10 novembre 2023 relatif à l'assurance chômage (deuxième lecture), vote sur l'ensemble",
+              "scrutin": "Scrutin n° 7260, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Le texte permet de réduire la durée d'indemnisation des demandeurs d'emploi après une rupture conventionnelle. Il touche la durée d'indemnisation, sans limite générale à 12 mois.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 7260 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7260",
+                "date": "2026-06-02"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Horizons et apparentés",
+              "institution": "AN",
+              "date": "2022-11-15",
+              "texte": "Projet de loi portant mesures d'urgence relatives au fonctionnement du marché du travail en vue du plein emploi (texte de la commission mixte paritaire), vote sur l'ensemble",
+              "scrutin": "Scrutin n° 567, 16e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Le texte permet de moduler les règles d'indemnisation du chômage selon la conjoncture du marché du travail. Il ne fixe pas de durée maximale de 12 mois.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 567 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/567",
+                "date": "2022-11-15"
+              }
+            }
+          ]
         }
       ]
     },
@@ -117,7 +294,58 @@
             "nom": "Avec Édouard 2027 — programme",
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-30"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Horizons & Indépendants",
+              "institution": "AN",
+              "date": "2025-04-29",
+              "texte": "Proposition de loi visant à sortir la France du piège du narcotrafic (texte de la commission mixte paritaire), vote sur l'ensemble",
+              "scrutin": "Scrutin n° 1473, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Loi de lutte contre le narcotrafic (parquet national dédié, renforcement des moyens d'enquête et du régime carcéral). Elle ne crée pas d'état d'urgence.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1473 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1473",
+                "date": "2025-04-29"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Horizons & Indépendants",
+              "institution": "AN",
+              "date": "2025-04-01",
+              "texte": "Proposition de loi visant à sortir la France du piège du narcotrafic (première lecture), vote sur l'ensemble",
+              "scrutin": "Scrutin n° 1194, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Même texte en première lecture.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1194 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1194",
+                "date": "2025-04-01"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Horizons & Indépendants",
+              "institution": "AN",
+              "date": "2025-12-17",
+              "texte": "Déclaration du Gouvernement portant sur la lutte contre le narcotrafic et la criminalité organisée (article 50-1 de la Constitution)",
+              "scrutin": "Scrutin n° 4802, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Vote d'approbation d'une déclaration du Gouvernement sur sa politique contre le narcotrafic, sans mesure législative précise.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 4802 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4802",
+                "date": "2025-12-17"
+              }
+            }
+          ]
         },
         {
           "titre": "Rétablissement des peines planchers",
@@ -126,7 +354,42 @@
             "nom": "Avec Édouard 2027 — programme",
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-30"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Horizons & Indépendants",
+              "institution": "AN",
+              "date": "2025-04-03",
+              "texte": "Proposition de loi visant à faire exécuter les peines d'emprisonnement ferme (première lecture), vote sur l'ensemble",
+              "scrutin": "Scrutin n° 1262, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Texte déposé par des députés Horizons : il rétablit la possibilité de prononcer de très courtes peines de prison ferme et supprime la quasi-obligation d'aménager les peines de moins d'un an. Il ne rétablit pas les peines planchers.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1262 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1262",
+                "date": "2025-04-03"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Horizons & Indépendants",
+              "institution": "AN",
+              "date": "2026-07-09",
+              "texte": "Amendement n° 672 de M. Guitton après l'article 3 du projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (première lecture)",
+              "scrutin": "Scrutin n° 8073, 17e législature",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "L'amendement instaurait des peines minimales pour le refus d'obtempérer et les rodéos motorisés. Il a été rejeté ; seuls six membres du groupe ont voté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 8073 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8073",
+                "date": "2026-07-09"
+              }
+            }
+          ]
         },
         {
           "titre": "30 000 places de prison pour les peines courtes",
@@ -135,7 +398,58 @@
             "nom": "Avec Édouard 2027 — programme",
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-30"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Horizons & Indépendants",
+              "institution": "AN",
+              "date": "2025-04-03",
+              "texte": "Proposition de loi visant à faire exécuter les peines d'emprisonnement ferme (première lecture), vote sur l'ensemble",
+              "scrutin": "Scrutin n° 1262, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Le texte porte sur l'exécution effective des courtes peines de prison ferme, pas sur la création de places de prison.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1262 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1262",
+                "date": "2025-04-03"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Horizons et apparentés",
+              "institution": "AN",
+              "date": "2023-10-10",
+              "texte": "Projet de loi d'orientation et de programmation du ministère de la justice 2023-2027 (texte de la commission mixte paritaire), vote sur l'ensemble",
+              "scrutin": "Scrutin n° 2719, 16e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Loi qui programme les moyens de la justice pour 2023-2027, dont ceux de l'administration pénitentiaire. Elle est plus large que la mesure.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2719 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/2719",
+                "date": "2023-10-10"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Horizons et apparentés",
+              "institution": "AN",
+              "date": "2023-07-18",
+              "texte": "Projet de loi d'orientation et de programmation du ministère de la justice 2023-2027 (première lecture), vote sur l'ensemble",
+              "scrutin": "Scrutin n° 2356, 16e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Même texte en première lecture.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2356 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/2356",
+                "date": "2023-07-18"
+              }
+            }
+          ]
         }
       ]
     },
@@ -149,7 +463,42 @@
             "nom": "Avec Édouard 2027 — programme, immigration",
             "url": "https://www.edouardphilippe.fr/programme/immigration",
             "date": "2026-11-30"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Horizons et apparentés",
+              "institution": "AN",
+              "date": "2023-12-19",
+              "texte": "Projet de loi pour contrôler l'immigration, améliorer l'intégration (texte de la commission mixte paritaire), vote sur l'ensemble",
+              "scrutin": "Scrutin n° 3213, 16e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Loi durcissant plusieurs conditions d'entrée et de séjour, qui prévoyait aussi un débat parlementaire sur des quotas migratoires ; plusieurs dispositions ont ensuite été censurées par le Conseil constitutionnel. Elle ne fixe pas d'objectif chiffré de baisse.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3213 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/3213",
+                "date": "2023-12-19"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Horizons et apparentés",
+              "institution": "AN",
+              "date": "2023-12-11",
+              "texte": "Motion de rejet préalable, déposée par Mme Cyrielle Chatelain, du projet de loi pour contrôler l'immigration, améliorer l'intégration (première lecture)",
+              "scrutin": "Scrutin n° 3203, 16e législature",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "La motion, adoptée, rejetait le projet de loi sans débat en première lecture ; le groupe a voté contre ce rejet.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3203 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/3203",
+                "date": "2023-12-11"
+              }
+            }
+          ]
         },
         {
           "titre": "Moratoire sur le regroupement familial",
@@ -158,7 +507,26 @@
             "nom": "Avec Édouard 2027 — programme, immigration",
             "url": "https://www.edouardphilippe.fr/programme/immigration",
             "date": "2026-11-30"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Horizons et apparentés",
+              "institution": "AN",
+              "date": "2023-12-19",
+              "texte": "Projet de loi pour contrôler l'immigration, améliorer l'intégration (texte de la commission mixte paritaire), vote sur l'ensemble",
+              "scrutin": "Scrutin n° 3213, 16e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Le texte de la commission mixte paritaire durcissait les conditions du regroupement familial, sans le suspendre ; ces dispositions ont ensuite été censurées par le Conseil constitutionnel.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3213 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/3213",
+                "date": "2023-12-19"
+              }
+            }
+          ]
         },
         {
           "titre": "Dénoncer l'accord franco-algérien de 1968",
@@ -167,7 +535,42 @@
             "nom": "Avec Édouard 2027 — programme, immigration",
             "url": "https://www.edouardphilippe.fr/programme/immigration",
             "date": "2026-11-30"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Horizons & Indépendants",
+              "institution": "AN",
+              "date": "2025-10-30",
+              "texte": "Proposition de résolution visant à dénoncer les accords franco-algériens du 27 décembre 1968 (article 34-1 de la Constitution)",
+              "scrutin": "Scrutin n° 3260, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Résolution sans portée contraignante invitant à dénoncer l'accord de 1968. Elle a été adoptée par 185 voix contre 184.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3260 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3260",
+                "date": "2025-10-30"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Horizons et apparentés",
+              "institution": "AN",
+              "date": "2023-12-07",
+              "texte": "Proposition de résolution appelant à la dénonciation, par les autorités françaises, de l'accord franco-algérien du 27 décembre 1968 (art. 34-1 de la Constitution)",
+              "scrutin": "Scrutin n° 3183, 16e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Résolution sans portée contraignante demandant la dénonciation de l'accord de 1968. Elle n'a pas été adoptée.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3183 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/3183",
+                "date": "2023-12-07"
+              }
+            }
+          ]
         }
       ]
     },
@@ -181,7 +584,58 @@
             "nom": "Avec Édouard 2027 — programme",
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-30"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Horizons et apparentés",
+              "institution": "AN",
+              "date": "2023-05-16",
+              "texte": "Projet de loi relatif à l'accélération des procédures liées à la construction de nouvelles installations nucléaires à proximité de sites nucléaires existants et au fonctionnement des installations existantes (texte de la commission mixte paritaire), vote sur l'ensemble",
+              "scrutin": "Scrutin n° 1533, 16e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Loi qui simplifie les procédures de construction de nouveaux réacteurs près des sites existants. Elle ne traite pas du prix de l'électricité.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1533 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/1533",
+                "date": "2023-05-16"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Horizons et apparentés",
+              "institution": "AN",
+              "date": "2023-03-21",
+              "texte": "Projet de loi relatif à l'accélération des procédures liées à la construction de nouvelles installations nucléaires à proximité de sites nucléaires existants et au fonctionnement des installations existantes (première lecture), vote sur l'ensemble",
+              "scrutin": "Scrutin n° 1243, 16e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Même texte en première lecture.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1243 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/1243",
+                "date": "2023-03-21"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Horizons et apparentés",
+              "institution": "AN",
+              "date": "2024-04-09",
+              "texte": "Projet de loi relatif à l'organisation de la gouvernance de la sûreté nucléaire et de la radioprotection pour répondre au défi de la relance de la filière nucléaire (texte de la commission mixte paritaire), vote sur l'ensemble",
+              "scrutin": "Scrutin n° 3662, 16e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Loi qui réorganise les autorités de sûreté nucléaire dans le cadre de la relance de la filière.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3662 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/3662",
+                "date": "2024-04-09"
+              }
+            }
+          ]
         },
         {
           "titre": "Grand plan de sécurité climatique",
@@ -190,7 +644,26 @@
             "nom": "Avec Édouard 2027 — programme",
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-30"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Horizons et apparentés",
+              "institution": "AN",
+              "date": "2024-05-30",
+              "texte": "Proposition de résolution visant à adapter et mutualiser nos politiques publiques au changement climatique, notamment à destination des villes côtières et insulaires (art. 34-1 de la Constitution)",
+              "scrutin": "Scrutin n° 3990, 16e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Résolution sans portée contraignante sur l'adaptation au changement climatique, centrée sur les villes côtières et insulaires. Adoptée sans voix contre.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3990 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/3990",
+                "date": "2024-05-30"
+              }
+            }
+          ]
         }
       ]
     },
@@ -204,7 +677,42 @@
             "nom": "Avec Édouard 2027 — programme",
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-30"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Horizons et apparentés",
+              "institution": "AN",
+              "date": "2023-12-12",
+              "texte": "Proposition de loi visant à améliorer l'accès aux soins par l'engagement territorial des professionnels (texte de la commission mixte paritaire), vote sur l'ensemble",
+              "scrutin": "Scrutin n° 3206, 16e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Texte sur l'accès aux soins dans les territoires, fondé sur l'engagement territorial des professionnels de santé. Il ne prévoit pas de déploiement obligatoire d'une semaine par an.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3206 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/3206",
+                "date": "2023-12-12"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Horizons & Indépendants",
+              "institution": "AN",
+              "date": "2025-05-07",
+              "texte": "Proposition de loi visant à lutter contre les déserts médicaux, d'initiative transpartisane (première lecture), vote sur l'ensemble",
+              "scrutin": "Scrutin n° 1607, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Texte qui encadre l'installation des médecins dans les zones déjà bien dotées. Seuls six membres du groupe ont voté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1607 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1607",
+                "date": "2025-05-07"
+              }
+            }
+          ]
         },
         {
           "titre": "Nouvelles obligations vaccinales",
@@ -213,7 +721,26 @@
             "nom": "Avec Édouard 2027 — programme",
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-30"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Horizons et apparentés",
+              "institution": "AN",
+              "date": "2023-05-04",
+              "texte": "Proposition de loi portant abrogation de l'obligation vaccinale contre la covid-19 dans les secteurs médicaux, paramédicaux et d'aide à la personne et visant à la réintégration des professionnels et étudiants suspendus (première lecture), vote sur l'ensemble",
+              "scrutin": "Scrutin n° 1462, 16e législature",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "Le texte supprimait l'obligation vaccinale contre la covid-19 des soignants. Il concerne une autre vaccination que celles du programme.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1462 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/1462",
+                "date": "2023-05-04"
+              }
+            }
+          ]
         }
       ]
     },
@@ -227,7 +754,9 @@
             "nom": "Avec Édouard 2027 — programme",
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-30"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         },
         {
           "titre": "Un statut d'école publique autonome",
@@ -236,7 +765,9 @@
             "nom": "Avec Édouard 2027 — programme",
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-30"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         },
         {
           "titre": "Classes de maternelle moins chargées",
@@ -245,7 +776,9 @@
             "nom": "Avec Édouard 2027 — programme",
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-30"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         }
       ]
     },
@@ -259,7 +792,9 @@
             "nom": "LCP — Philippe veut des « votations annuelles »",
             "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les",
             "date": "2026-12-11"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         },
         {
           "titre": "Une règle d'or budgétaire adoptée par référendum",
@@ -268,7 +803,26 @@
             "nom": "Avec Édouard 2027 — programme, finances publiques",
             "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
             "date": "2026-11-30"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Horizons et apparentés",
+              "institution": "AN",
+              "date": "2022-10-25",
+              "texte": "Projet de loi de programmation des finances publiques pour les années 2023 à 2027 (première lecture), vote sur l'ensemble",
+              "scrutin": "Scrutin n° 361, 16e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Le texte fixait une trajectoire pluriannuelle de réduction du déficit, sans inscription dans la Constitution ni référendum. Il n'a pas été adopté en première lecture.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 361 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/361",
+                "date": "2022-10-25"
+              }
+            }
+          ]
         }
       ]
     },
@@ -282,7 +836,26 @@
             "nom": "Avec Édouard 2027 — programme, immigration",
             "url": "https://www.edouardphilippe.fr/programme/immigration",
             "date": "2026-11-30"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Horizons & Indépendants",
+              "institution": "AN",
+              "date": "2026-10-08",
+              "texte": "Proposition de résolution visant à refonder l'espace Schengen en instaurant une double frontière nationale et européenne (article 34-1 de la Constitution)",
+              "scrutin": "Scrutin n° 8611, 17e législature",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "Résolution sur la réforme de l'espace Schengen par un contrôle aux frontières nationales et européennes ; elle ne traite pas des régularisations. Elle n'a pas été adoptée ; seuls cinq membres du groupe ont voté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 8611 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8611",
+                "date": "2026-10-08"
+              }
+            }
+          ]
         },
         {
           "titre": "Pacte européen de puissance numérique",
@@ -291,7 +864,9 @@
             "nom": "Avec Édouard 2027 — programme",
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-30"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         }
       ]
     },
@@ -305,7 +880,58 @@
             "nom": "Avec Édouard 2027 — programme, défense",
             "url": "https://www.edouardphilippe.fr/programme/defense",
             "date": "2026-11-30"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Horizons & Indépendants",
+              "institution": "AN",
+              "date": "2026-07-01",
+              "texte": "Projet de loi actualisant la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense (texte de la commission mixte paritaire), vote sur l'ensemble",
+              "scrutin": "Scrutin n° 7905, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Loi qui actualise la programmation des moyens des armées jusqu'en 2030. Elle ne reprend pas les objectifs chiffrés du programme (250 000 réservistes, 700 000 obus par an).",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 7905 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7905",
+                "date": "2026-07-01"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Horizons & Indépendants",
+              "institution": "AN",
+              "date": "2026-05-19",
+              "texte": "Projet de loi actualisant la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense (première lecture), vote sur l'ensemble",
+              "scrutin": "Scrutin n° 6736, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Même texte en première lecture.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 6736 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/6736",
+                "date": "2026-05-19"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Horizons et apparentés",
+              "institution": "AN",
+              "date": "2023-07-12",
+              "texte": "Projet de loi relatif à la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense (texte de la commission mixte paritaire), vote sur l'ensemble",
+              "scrutin": "Scrutin n° 2256, 16e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Loi de programmation militaire 2024-2030, qui fixe les moyens des armées, dont ceux de la réserve.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2256 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/2256",
+                "date": "2023-07-12"
+              }
+            }
+          ]
         },
         {
           "titre": "Service national obligatoire et universel",
@@ -314,7 +940,9 @@
             "nom": "Avec Édouard 2027 — programme, défense",
             "url": "https://www.edouardphilippe.fr/programme/defense",
             "date": "2026-11-30"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         },
         {
           "titre": "Soutien à l'Ukraine et adhésion à l'OTAN",
@@ -323,7 +951,58 @@
             "nom": "Avec Édouard 2027 — programme, défense",
             "url": "https://www.edouardphilippe.fr/programme/defense",
             "date": "2026-11-30"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Horizons & Indépendants",
+              "institution": "AN",
+              "date": "2025-03-12",
+              "texte": "Article unique de la proposition de résolution européenne appelant au renforcement du soutien à l'Ukraine",
+              "scrutin": "Scrutin n° 988, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Résolution européenne appelant à renforcer le soutien à l'Ukraine. Elle a été adoptée.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 988 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/988",
+                "date": "2025-03-12"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Horizons et apparentés",
+              "institution": "AN",
+              "date": "2024-03-12",
+              "texte": "Déclaration du Gouvernement relative au débat sur l'accord de sécurité franco-ukrainien et la situation en Ukraine (article 50-1 de la Constitution)",
+              "scrutin": "Scrutin n° 3461, 16e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Vote d'approbation de l'accord bilatéral de sécurité conclu entre la France et l'Ukraine. Il ne porte pas sur l'adhésion à l'OTAN.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3461 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/3461",
+                "date": "2024-03-12"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Horizons et apparentés",
+              "institution": "AN",
+              "date": "2022-11-30",
+              "texte": "Proposition de résolution affirmant le soutien de l'Assemblée nationale à l'Ukraine et condamnant la guerre menée par la Fédération de Russie (art. 34-1 de la Constitution)",
+              "scrutin": "Scrutin n° 652, 16e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Résolution de soutien à l'Ukraine, adoptée par 303 voix contre 1.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 652 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/652",
+                "date": "2022-11-30"
+              }
+            }
+          ]
         }
       ]
     }
@@ -630,5 +1309,28 @@
       "date": "2026-11-30"
     }
   ],
-  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+  "representation": {
+    "statut": "groupe",
+    "detail": "Édouard Philippe n'a pas siégé au Parlement depuis juin 2017 (Premier ministre de 2017 à 2020, puis maire du Havre) ; on cite le groupe de son parti Horizons à l'Assemblée nationale.",
+    "groupes": [
+      {
+        "institution": "AN",
+        "nom": "Horizons et apparentés",
+        "depuis": "2022-06-28",
+        "jusqu_a": "2024-06-09"
+      },
+      {
+        "institution": "AN",
+        "nom": "Horizons & Indépendants",
+        "depuis": "2024-07-18",
+        "jusqu_a": null
+      }
+    ],
+    "source": {
+      "nom": "Datan — groupe Horizons & Indépendants (17e législature)",
+      "url": "https://datan.fr/groupes/legislature-17/hor",
+      "date": "2026-12-14"
+    }
+  },
+  "mis_a_jour": "2026-12-14T17:47:13+01:00"
 }
