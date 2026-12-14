@@ -60,6 +60,7 @@
   "programme": [
     {
       "theme": "Économie et pouvoir d'achat",
+      "axe": "economie_emploi",
       "propositions": [
         {
           "titre": "Ramener le déficit public sous 3 % en 2031",
@@ -98,6 +99,7 @@
     },
     {
       "theme": "Travail et retraites",
+      "axe": "economie_emploi",
       "propositions": [
         {
           "titre": "Un système de retraite à trois étages, avec un régime par points",
@@ -136,6 +138,7 @@
     },
     {
       "theme": "Sécurité et justice",
+      "axe": "securite",
       "propositions": [
         {
           "titre": "Créer une agence de renseignement contre le narcotrafic",
@@ -163,6 +166,7 @@
     },
     {
       "theme": "Immigration",
+      "axe": "autres",
       "propositions": [
         {
           "titre": "Augmenter les réadmissions des étrangers sous OQTF",
@@ -201,6 +205,7 @@
     },
     {
       "theme": "Écologie et énergie",
+      "axe": "ecologie",
       "propositions": [
         {
           "titre": "Nucléaire et renouvelables contre les énergies fossiles",
@@ -239,6 +244,7 @@
     },
     {
       "theme": "Santé",
+      "axe": "services_publics",
       "propositions": [
         {
           "titre": "Garantir un accès rapide à un professionnel de santé",
@@ -266,6 +272,7 @@
     },
     {
       "theme": "Éducation",
+      "axe": "services_publics",
       "propositions": [
         {
           "titre": "Revaloriser les métiers pédagogiques d'au moins 10 %",
@@ -282,6 +289,7 @@
     },
     {
       "theme": "Institutions et démocratie",
+      "axe": "autres",
       "propositions": [
         {
           "titre": "Droit de vote à 16 ans",
@@ -320,6 +328,7 @@
     },
     {
       "theme": "Europe",
+      "axe": "international",
       "propositions": [
         {
           "titre": "Un Pacte de souveraineté européen",
@@ -347,6 +356,7 @@
     },
     {
       "theme": "International et défense",
+      "axe": "international",
       "propositions": [
         {
           "titre": "Créer un pilier européen au sein de l'OTAN",
@@ -594,5 +604,39 @@
       "date": "2026-12-10"
     }
   },
-  "mis_a_jour": "2026-12-14T18:07:16+01:00"
+  "axes": [
+    {
+      "axe": "international",
+      "resume": "Un conseil de sécurité européen entre États volontaires, un « Buy European Act » et un pilier européen au sein de l'OTAN. Une conférence pour la paix en Palestine dès 2027 et un soutien durable à l'Ukraine."
+    },
+    {
+      "axe": "economie_emploi",
+      "resume": "Ramener le déficit sous 3 % en 2031, rétablir l'impôt sur la fortune et passer de plus de 400 taxes à neuf impôts. Retraite à trois étages avec un régime par points, référendum sur les retraites en 2028 et Charte des droits sociaux dans la Constitution."
+    },
+    {
+      "axe": "services_publics",
+      "resume": "Garantir un accès rapide à un professionnel de santé et plafonner le reste à charge selon les revenus. Revaloriser les métiers pédagogiques d'au moins 10 %."
+    },
+    {
+      "axe": "securite",
+      "resume": "Créer une agence de renseignement contre le narcotrafic et un parquet national contre les violences faites aux femmes et aux enfants."
+    },
+    {
+      "axe": "ecologie",
+      "resume": "Poursuivre les six réacteurs EPR2, encadrer le prix des carburants entre 1,75 et 2,50 euros le litre et inscrire la neutralité carbone 2050 dans la Constitution."
+    },
+    {
+      "axe": "autres",
+      "resume": "Augmenter les réadmissions des étrangers sous OQTF, enregistrer les étrangers sans titre et voter une loi de programmation de l'immigration. Droit de vote à 16 ans, vote obligatoire sans sanction avec prise en compte du vote blanc et référendum d'initiative citoyenne."
+    }
+  ],
+  "positionnement": {
+    "echelle": null,
+    "base": "parti",
+    "parti_reference": null,
+    "famille": "inclassable",
+    "etiquette": "Non classé",
+    "note": "La France humaniste : parti non noté par la Chapel Hill Expert Survey 2024 et sans classement publié (pas de page Wikipédia)."
+  },
+  "mis_a_jour": "2026-12-14T22:55:01+01:00"
 }

@@ -45,6 +45,7 @@
   "programme": [
     {
       "theme": "Économie et pouvoir d'achat",
+      "axe": "economie_emploi",
       "propositions": [
         {
           "titre": "200 milliards d'euros de dépenses publiques en moins",
@@ -83,6 +84,7 @@
     },
     {
       "theme": "Travail et retraites",
+      "axe": "economie_emploi",
       "propositions": [
         {
           "titre": "Contrat de travail unique",
@@ -219,6 +221,7 @@
     },
     {
       "theme": "Sécurité et justice",
+      "axe": "securite",
       "propositions": [
         {
           "titre": "Plan de remise à niveau de la police et de la justice",
@@ -268,6 +271,7 @@
     },
     {
       "theme": "Immigration",
+      "axe": "autres",
       "propositions": [
         {
           "titre": "100 000 titres de séjour par an au maximum",
@@ -328,6 +332,7 @@
     },
     {
       "theme": "Écologie et énergie",
+      "axe": "ecologie",
       "propositions": [
         {
           "titre": "Priorité au nucléaire",
@@ -393,6 +398,7 @@
     },
     {
       "theme": "Santé",
+      "axe": "services_publics",
       "propositions": [
         {
           "titre": "Conventionnement différencié selon les territoires",
@@ -453,6 +459,7 @@
     },
     {
       "theme": "Éducation",
+      "axe": "services_publics",
       "propositions": [
         {
           "titre": "Fin de la carte scolaire",
@@ -480,6 +487,7 @@
     },
     {
       "theme": "Institutions et démocratie",
+      "axe": "autres",
       "propositions": [
         {
           "titre": "Des « Provinces » à la place des départements et des régions",
@@ -507,6 +515,7 @@
     },
     {
       "theme": "Europe",
+      "axe": "international",
       "propositions": [
         {
           "titre": "Traité de démocratisation de l'Europe",
@@ -523,6 +532,7 @@
     },
     {
       "theme": "International et défense",
+      "axe": "international",
       "propositions": [
         {
           "titre": "Hausse du budget de la défense",
@@ -820,5 +830,44 @@
       "date": "2026-11-27"
     }
   },
-  "mis_a_jour": "2026-12-14T18:07:16+01:00"
+  "axes": [
+    {
+      "axe": "international",
+      "resume": "Négocier un traité redistribuant les compétences dans l'UE, avec un référendum possible en cas de blocage, et augmenter le budget de la défense."
+    },
+    {
+      "axe": "economie_emploi",
+      "resume": "Réduire la dépense publique de 200 milliards d'euros sur le quinquennat, supprimer 400 000 postes de fonctionnaires et baisser la CSG sur les salaires. Contrat de travail unique, recul de l'âge de départ puis système mixte, désindexation partielle des pensions au-dessus de 2 200 euros."
+    },
+    {
+      "axe": "services_publics",
+      "resume": "Conventionnement des médecins différencié selon les territoires et le modèle néerlandais d'assurance santé cité en exemple. Fin de la carte scolaire et internats et externats d'excellence."
+    },
+    {
+      "axe": "securite",
+      "resume": "Plan de remise à niveau de la police sur dix ans, budget de la justice porté à la moyenne européenne et doublement du nombre de procureurs."
+    },
+    {
+      "axe": "ecologie",
+      "resume": "Donner la priorité au nucléaire en y réinvestissant les sommes consacrées aux énergies renouvelables."
+    },
+    {
+      "axe": "autres",
+      "resume": "Limiter les titres de séjour à 100 000 par an et retirer la nationalité aux binationaux récemment naturalisés auteurs de délits graves et répétés. Remplacer départements et régions par des « Provinces » et transférer aux collectivités l'essentiel des compétences non régaliennes."
+    }
+  ],
+  "positionnement": {
+    "echelle": null,
+    "base": "parti",
+    "parti_reference": null,
+    "famille": "droite",
+    "etiquette": "Droite",
+    "source_etiquette": {
+      "nom": "Wikipédia — Nouvelle Énergie (infobox, positionnement)",
+      "url": "https://fr.wikipedia.org/w/index.php?title=Nouvelle_%C3%89nergie&oldid=242312803",
+      "date": "2026-12-14"
+    },
+    "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
+  },
+  "mis_a_jour": "2026-12-14T22:55:01+01:00"
 }

@@ -21,5 +21,22 @@
       "date": "2026-12-14"
     }
   ],
-  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+  "positionnement": {
+    "echelle": 2.3,
+    "base": "parti",
+    "parti_reference": "Les Écologistes (LE/EELV, n° 605 dans l'enquête)",
+    "source_echelle": {
+      "nom": "Chapel Hill Expert Survey 2024 (vague 2024), fichier CHES_2024_final_v2, variable lrgen",
+      "url": "https://github.com/chesdata/chesdata.github.io/releases/download/ches-europe/CHES_2024_final_v2.csv",
+      "date": "2026-12-14"
+    },
+    "famille": "centre_gauche",
+    "etiquette": "Centre gauche à gauche radicale",
+    "source_etiquette": {
+      "nom": "Wikipédia — Les Écologistes (infobox, positionnement)",
+      "url": "https://fr.wikipedia.org/w/index.php?title=Les_%C3%89cologistes&oldid=242306983",
+      "date": "2026-12-14"
+    }
+  },
+  "mis_a_jour": "2026-12-14T22:55:01+01:00"
 }

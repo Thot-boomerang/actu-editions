@@ -65,6 +65,7 @@
   "programme": [
     {
       "theme": "Économie et pouvoir d'achat",
+      "axe": "economie_emploi",
       "propositions": [
         {
           "titre": "Le « droit au brut »",
@@ -153,6 +154,7 @@
     },
     {
       "theme": "Travail et retraites",
+      "axe": "economie_emploi",
       "propositions": [
         {
           "titre": "Supprimer l'âge légal de départ à la retraite",
@@ -322,6 +324,7 @@
     },
     {
       "theme": "Sécurité et justice",
+      "axe": "securite",
       "propositions": [
         {
           "titre": "Une police municipale armée dans chaque ville de plus de 10 000 habitants",
@@ -443,6 +446,7 @@
     },
     {
       "theme": "Immigration",
+      "axe": "autres",
       "propositions": [
         {
           "titre": "Des quotas migratoires votés par le Parlement",
@@ -547,6 +551,7 @@
     },
     {
       "theme": "Écologie et énergie",
+      "axe": "ecologie",
       "propositions": [
         {
           "titre": "Réduire de moitié les émissions de gaz à effet de serre en dix ans",
@@ -667,6 +672,7 @@
     },
     {
       "theme": "Santé",
+      "axe": "services_publics",
       "propositions": [
         {
           "titre": "Une réponse médicale en 48 heures pour chaque Français",
@@ -760,6 +766,7 @@
     },
     {
       "theme": "Éducation",
+      "axe": "services_publics",
       "propositions": [
         {
           "titre": "Moins de vingt élèves par classe en primaire d'ici cinq ans",
@@ -798,6 +805,7 @@
     },
     {
       "theme": "Institutions et démocratie",
+      "axe": "autres",
       "propositions": [
         {
           "titre": "Une journée référendaire par an",
@@ -885,6 +893,7 @@
     },
     {
       "theme": "Europe",
+      "axe": "international",
       "propositions": [
         {
           "titre": "Bâtir les « États-Unis d'Europe »",
@@ -972,6 +981,7 @@
     },
     {
       "theme": "International et défense",
+      "axe": "international",
       "propositions": [
         {
           "titre": "Effort de défense à 3 % du PIB en 2032, puis 3,5 % en 2035",
@@ -1415,5 +1425,48 @@
       "date": "2026-12-14"
     }
   },
-  "mis_a_jour": "2026-12-14T17:49:10+01:00"
+  "axes": [
+    {
+      "axe": "international",
+      "resume": "Bâtir des « États-Unis d'Europe » autour d'un noyau de pays volontaires, préparer le retour du Royaume-Uni dans l'UE et refuser le traité Mercosur. Défense à 3 % du PIB en 2032, avoirs russes gelés pour l'Ukraine et parapluie nucléaire étendu à l'Europe."
+    },
+    {
+      "axe": "economie_emploi",
+      "resume": "Supprimer la CSG sur les revenus d'activité, ramener le déficit sous 3 % avant 2032 sans hausse d'impôts et verser 1 000 euros à chaque nouveau-né. Supprimer l'âge légal de départ à la retraite, le plafond d'heures supplémentaires et réformer l'assurance chômage."
+    },
+    {
+      "axe": "services_publics",
+      "resume": "Une réponse médicale en 48 heures et un diagnostic de l'endométriose en un an. Moins de vingt élèves par classe en primaire, hausse de salaire des enseignants, retour du redoublement et d'un certificat d'études."
+    },
+    {
+      "axe": "securite",
+      "resume": "Une police municipale armée dans chaque ville de plus de 10 000 habitants, 3 000 magistrats et greffiers de plus et la comparution immédiate pour les mineurs."
+    },
+    {
+      "axe": "ecologie",
+      "resume": "Réduire de moitié les émissions de gaz à effet de serre en dix ans, stabiliser les prix de l'électricité sur cinq ans et une voiture électrique française à 10 000 euros."
+    },
+    {
+      "axe": "autres",
+      "resume": "Quotas migratoires votés par le Parlement, immigration à points et 3 000 places de rétention en plus. Une journée référendaire par an, 350 députés et 200 sénateurs, et des pouvoirs renforcés pour les maires."
+    }
+  ],
+  "positionnement": {
+    "echelle": 6.3,
+    "base": "parti",
+    "parti_reference": "Renaissance (RE, n° 626 dans l'enquête)",
+    "source_echelle": {
+      "nom": "Chapel Hill Expert Survey 2024 (vague 2024), fichier CHES_2024_final_v2, variable lrgen",
+      "url": "https://github.com/chesdata/chesdata.github.io/releases/download/ches-europe/CHES_2024_final_v2.csv",
+      "date": "2026-12-14"
+    },
+    "famille": "centre",
+    "etiquette": "Centre à droite",
+    "source_etiquette": {
+      "nom": "Wikipédia — Renaissance (parti) (infobox, positionnement)",
+      "url": "https://fr.wikipedia.org/w/index.php?title=Renaissance_%28parti%29&oldid=242170954",
+      "date": "2026-12-11"
+    }
+  },
+  "mis_a_jour": "2026-12-14T22:55:01+01:00"
 }

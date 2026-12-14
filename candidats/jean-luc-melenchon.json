@@ -50,6 +50,7 @@
   "programme": [
     {
       "theme": "Économie et pouvoir d'achat",
+      "axe": "economie_emploi",
       "propositions": [
         {
           "titre": "SMIC à 1 700 euros net",
@@ -203,6 +204,7 @@
     },
     {
       "theme": "Travail et retraites",
+      "axe": "economie_emploi",
       "propositions": [
         {
           "titre": "Abroger la retraite à 64 ans, puis revenir à 60 ans",
@@ -268,6 +270,7 @@
     },
     {
       "theme": "Sécurité et justice",
+      "axe": "securite",
       "propositions": [
         {
           "titre": "Police de proximité, fin des BAC et de la BRAV-M",
@@ -328,6 +331,7 @@
     },
     {
       "theme": "Immigration",
+      "axe": "autres",
       "propositions": [
         {
           "titre": "Régularisations ciblées",
@@ -437,6 +441,7 @@
     },
     {
       "theme": "Écologie et énergie",
+      "axe": "ecologie",
       "propositions": [
         {
           "titre": "Sortie progressive du nucléaire",
@@ -513,6 +518,7 @@
     },
     {
       "theme": "Santé",
+      "axe": "services_publics",
       "propositions": [
         {
           "titre": "« 100 % Sécu »",
@@ -540,6 +546,7 @@
     },
     {
       "theme": "Éducation",
+      "axe": "services_publics",
       "propositions": [
         {
           "titre": "Gratuité réelle de l'école publique",
@@ -617,6 +624,7 @@
     },
     {
       "theme": "Institutions et démocratie",
+      "axe": "autres",
       "propositions": [
         {
           "titre": "Constituante pour une 6e République",
@@ -694,6 +702,7 @@
     },
     {
       "theme": "Europe",
+      "axe": "international",
       "propositions": [
         {
           "titre": "Désobéir aux règles européennes jugées bloquantes",
@@ -787,6 +796,7 @@
     },
     {
       "theme": "International et défense",
+      "axe": "international",
       "propositions": [
         {
           "titre": "Sortie de l'OTAN",
@@ -1221,5 +1231,48 @@
       "date": "2026-12-14"
     }
   },
-  "mis_a_jour": "2026-12-14T17:44:11+01:00"
+  "axes": [
+    {
+      "axe": "international",
+      "resume": "Suspendre par un vote du Parlement certaines règles de l'UE et modifier le statut de la BCE pour qu'elle achète directement de la dette publique. Sortir du commandement intégré de l'OTAN puis de l'organisation, et rejeter l'objectif de 5 % du PIB pour la défense."
+    },
+    {
+      "axe": "economie_emploi",
+      "resume": "SMIC à 1 700 euros net, salaires indexés sur l'inflation, impôt sur la fortune climatique, héritage maximal de 12 millions d'euros et encadrement des prix de première nécessité. Abroger la retraite à 64 ans puis revenir à 60 ans avec 40 annuités."
+    },
+    {
+      "axe": "services_publics",
+      "resume": "Rembourser à 100 % les soins prescrits en intégrant les complémentaires à la Sécurité sociale, et la psychothérapie pour les moins de 26 ans. Gratuité de la cantine, du transport et des fournitures scolaires, scolarité obligatoire jusqu'à 18 ans et fin de Parcoursup."
+    },
+    {
+      "axe": "securite",
+      "resume": "Rétablir la police de proximité, démanteler les BAC et la BRAV-M et remplacer l'IGPN et l'IGGN par une autorité indépendante."
+    },
+    {
+      "axe": "ecologie",
+      "resume": "Sortir progressivement du nucléaire pour 100 % d'énergies renouvelables au plus tard en 2060, et interdire les vols de nuit."
+    },
+    {
+      "axe": "autres",
+      "resume": "Régulariser des travailleurs, étudiants et parents d'élèves sans papiers et refuser le pacte européen sur la migration et l'asile. Assemblée constituante pour une 6e République, proportionnelle et fin du 49.3."
+    }
+  ],
+  "positionnement": {
+    "echelle": 0.8,
+    "base": "parti",
+    "parti_reference": "La France insoumise (FI, n° 627 dans l'enquête)",
+    "source_echelle": {
+      "nom": "Chapel Hill Expert Survey 2024 (vague 2024), fichier CHES_2024_final_v2, variable lrgen",
+      "url": "https://github.com/chesdata/chesdata.github.io/releases/download/ches-europe/CHES_2024_final_v2.csv",
+      "date": "2026-12-14"
+    },
+    "famille": "gauche",
+    "etiquette": "Gauche à gauche radicale",
+    "source_etiquette": {
+      "nom": "Wikipédia — La France insoumise (infobox, positionnement)",
+      "url": "https://fr.wikipedia.org/w/index.php?title=La_France_insoumise&oldid=242305439",
+      "date": "2026-12-14"
+    }
+  },
+  "mis_a_jour": "2026-12-14T22:55:01+01:00"
 }

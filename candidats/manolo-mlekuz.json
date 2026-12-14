@@ -16,5 +16,13 @@
       "date": "2026-12-03"
     }
   ],
-  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+  "positionnement": {
+    "echelle": null,
+    "base": "parti",
+    "parti_reference": null,
+    "famille": "inclassable",
+    "etiquette": "Non classé",
+    "note": "Trajectoire : parti non noté par la Chapel Hill Expert Survey 2024 et sans classement publié (pas de page Wikipédia)."
+  },
+  "mis_a_jour": "2026-12-14T22:55:01+01:00"
 }

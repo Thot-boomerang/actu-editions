@@ -21,5 +21,18 @@
       "date": "2026-04-01"
     }
   ],
-  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+  "positionnement": {
+    "echelle": null,
+    "base": "parti",
+    "parti_reference": null,
+    "famille": "gauche",
+    "etiquette": "Gauche",
+    "source_etiquette": {
+      "nom": "Wikipédia — Union démocratique bretonne (infobox, positionnement)",
+      "url": "https://fr.wikipedia.org/w/index.php?title=Union_d%C3%A9mocratique_bretonne&oldid=241857005",
+      "date": "2026-12-01"
+    },
+    "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
+  },
+  "mis_a_jour": "2026-12-14T22:55:01+01:00"
 }

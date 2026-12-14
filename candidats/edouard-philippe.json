@@ -45,6 +45,7 @@
   "programme": [
     {
       "theme": "Économie et pouvoir d'achat",
+      "axe": "economie_emploi",
       "propositions": [
         {
           "titre": "Aucun nouvel impôt pendant cinq ans",
@@ -166,6 +167,7 @@
     },
     {
       "theme": "Travail et retraites",
+      "axe": "economie_emploi",
       "propositions": [
         {
           "titre": "Départ à 65 ans et 45 ans de cotisation",
@@ -286,6 +288,7 @@
     },
     {
       "theme": "Sécurité et justice",
+      "axe": "securite",
       "propositions": [
         {
           "titre": "État d'urgence contre le narcotrafic",
@@ -455,6 +458,7 @@
     },
     {
       "theme": "Immigration",
+      "axe": "autres",
       "propositions": [
         {
           "titre": "Diviser par deux l'immigration légale",
@@ -576,6 +580,7 @@
     },
     {
       "theme": "Écologie et énergie",
+      "axe": "ecologie",
       "propositions": [
         {
           "titre": "Relance du nucléaire",
@@ -669,6 +674,7 @@
     },
     {
       "theme": "Santé",
+      "axe": "services_publics",
       "propositions": [
         {
           "titre": "Chaque médecin déployé une semaine par an partout en France",
@@ -746,6 +752,7 @@
     },
     {
       "theme": "Éducation",
+      "axe": "services_publics",
       "propositions": [
         {
           "titre": "+20 % pour le salaire des professeurs",
@@ -784,6 +791,7 @@
     },
     {
       "theme": "Institutions et démocratie",
+      "axe": "autres",
       "propositions": [
         {
           "titre": "Des « votations annuelles »",
@@ -828,6 +836,7 @@
     },
     {
       "theme": "Europe",
+      "axe": "international",
       "propositions": [
         {
           "titre": "Un « verrou Schengen » sur les régularisations",
@@ -872,6 +881,7 @@
     },
     {
       "theme": "International et défense",
+      "axe": "international",
       "propositions": [
         {
           "titre": "Loi de « massification » des armées",
@@ -1332,5 +1342,48 @@
       "date": "2026-12-14"
     }
   },
-  "mis_a_jour": "2026-12-14T17:47:13+01:00"
+  "axes": [
+    {
+      "axe": "international",
+      "resume": "Un « verrou Schengen » sur les régularisations et un pacte européen de puissance numérique. Passer à 250 000 réservistes, créer un service national obligatoire et soutenir l'entrée de l'Ukraine dans l'OTAN."
+    },
+    {
+      "axe": "economie_emploi",
+      "resume": "Aucun nouvel impôt pendant cinq ans, 50 milliards d'euros d'impôts de production en moins et une allocation familiale de 350 euros dès le premier enfant. Retraite à 65 ans avec 45 ans de cotisation, part de capitalisation, trois jours de carence et chômage limité à 12 mois avant 50 ans."
+    },
+    {
+      "axe": "services_publics",
+      "resume": "Déployer chaque médecin une semaine par an dans les déserts médicaux et ajouter des obligations vaccinales. Hausse de 20 % du salaire des professeurs, statut d'école publique autonome et classes de maternelle moins chargées."
+    },
+    {
+      "axe": "securite",
+      "resume": "État d'urgence contre le narcotrafic, peines planchers et 30 000 places de prison pour les peines courtes."
+    },
+    {
+      "axe": "ecologie",
+      "resume": "Relancer le nucléaire avec une électricité moins chère pour l'industrie, et un plan d'adaptation au changement climatique."
+    },
+    {
+      "axe": "autres",
+      "resume": "Diviser par deux l'immigration légale, suspendre le regroupement familial pendant le quinquennat et dénoncer l'accord franco-algérien de 1968. Votations annuelles sur le modèle suisse et règle d'or budgétaire adoptée par référendum."
+    }
+  ],
+  "positionnement": {
+    "echelle": 6.6,
+    "base": "parti",
+    "parti_reference": "Horizons (Horizons, n° 631 dans l'enquête)",
+    "source_echelle": {
+      "nom": "Chapel Hill Expert Survey 2024 (vague 2024), fichier CHES_2024_final_v2, variable lrgen",
+      "url": "https://github.com/chesdata/chesdata.github.io/releases/download/ches-europe/CHES_2024_final_v2.csv",
+      "date": "2026-12-14"
+    },
+    "famille": "centre_droit",
+    "etiquette": "Centre droit",
+    "source_etiquette": {
+      "nom": "Wikipédia — Horizons (infobox, positionnement)",
+      "url": "https://fr.wikipedia.org/w/index.php?title=Horizons&oldid=241738774",
+      "date": "2026-11-27"
+    }
+  },
+  "mis_a_jour": "2026-12-14T22:55:01+01:00"
 }

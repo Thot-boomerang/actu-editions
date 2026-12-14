@@ -16,5 +16,18 @@
       "date": "2026-12-03"
     }
   ],
-  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+  "positionnement": {
+    "echelle": null,
+    "base": "parti",
+    "parti_reference": null,
+    "famille": "centre",
+    "etiquette": "Centre",
+    "source_etiquette": {
+      "nom": "Wikipédia — Mouvement écologiste indépendant (infobox, positionnement)",
+      "url": "https://fr.wikipedia.org/w/index.php?title=Mouvement_%C3%A9cologiste_ind%C3%A9pendant&oldid=242041926",
+      "date": "2026-12-07"
+    },
+    "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
+  },
+  "mis_a_jour": "2026-12-14T22:55:01+01:00"
 }

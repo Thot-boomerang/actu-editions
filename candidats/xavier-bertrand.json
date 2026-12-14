@@ -21,5 +21,23 @@
       "date": "2026-12-03"
     }
   ],
-  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+  "positionnement": {
+    "echelle": 7.7,
+    "base": "parti",
+    "parti_reference": "Les Républicains (LR, n° 609 dans l'enquête)",
+    "source_echelle": {
+      "nom": "Chapel Hill Expert Survey 2024 (vague 2024), fichier CHES_2024_final_v2, variable lrgen",
+      "url": "https://github.com/chesdata/chesdata.github.io/releases/download/ches-europe/CHES_2024_final_v2.csv",
+      "date": "2026-12-14"
+    },
+    "famille": "droite",
+    "etiquette": "Droite",
+    "source_etiquette": {
+      "nom": "Wikipédia — Les Républicains (infobox, positionnement)",
+      "url": "https://fr.wikipedia.org/w/index.php?title=Les_R%C3%A9publicains&oldid=241580360",
+      "date": "2026-11-22"
+    },
+    "note": "Xavier Bertrand est membre des Républicains depuis 2021 ; son parti Nous France, associé à LR, n'est ni noté par l'enquête ni classé à part."
+  },
+  "mis_a_jour": "2026-12-14T22:55:01+01:00"
 }

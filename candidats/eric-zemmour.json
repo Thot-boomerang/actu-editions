@@ -60,6 +60,7 @@
   "programme": [
     {
       "theme": "Économie et pouvoir d'achat",
+      "axe": "economie_emploi",
       "propositions": [
         {
           "titre": "Réduire les dépenses publiques de 280 milliards d'euros par an",
@@ -131,6 +132,7 @@
     },
     {
       "theme": "Travail et retraites",
+      "axe": "economie_emploi",
       "propositions": [
         {
           "titre": "Passer à la retraite par capitalisation",
@@ -235,6 +237,7 @@
     },
     {
       "theme": "Sécurité et justice",
+      "axe": "securite",
       "propositions": [
         {
           "titre": "Construire 100 000 places de prison et recruter 40 000 surveillants",
@@ -273,6 +276,7 @@
     },
     {
       "theme": "Immigration",
+      "axe": "autres",
       "propositions": [
         {
           "titre": "« Deux millions d'immigrés en moins » à la fin du quinquennat",
@@ -410,6 +414,7 @@
     },
     {
       "theme": "Écologie et énergie",
+      "axe": "ecologie",
       "propositions": [
         {
           "titre": "Supprimer le soutien public aux énergies intermittentes",
@@ -475,6 +480,7 @@
     },
     {
       "theme": "Santé",
+      "axe": "services_publics",
       "propositions": [
         {
           "titre": "Supprimer le numerus clausus en médecine",
@@ -502,6 +508,7 @@
     },
     {
       "theme": "Éducation",
+      "axe": "services_publics",
       "propositions": [
         {
           "titre": "Mettre fin au collège unique",
@@ -518,6 +525,7 @@
     },
     {
       "theme": "Institutions et démocratie",
+      "axe": "autres",
       "propositions": [
         {
           "titre": "Supprimer l'Arcom",
@@ -606,6 +614,7 @@
     },
     {
       "theme": "International et défense",
+      "axe": "international",
       "propositions": [
         {
           "titre": "Supprimer l'aide publique au développement",
@@ -898,5 +907,48 @@
       "date": "2026-12-14"
     }
   },
-  "mis_a_jour": "2026-12-14T18:07:16+01:00"
+  "axes": [
+    {
+      "axe": "international",
+      "resume": "Supprimer l'aide publique au développement et bloquer les visas des dirigeants des pays qui ne reprennent pas leurs ressortissants."
+    },
+    {
+      "axe": "economie_emploi",
+      "resume": "Réduire les dépenses publiques de 280 milliards d'euros par an, supprimer la CSG sur les revenus d'activité et les droits de succession. Passer à la retraite par capitalisation, limiter le RSA à trois ans, réserver aux Français les aides non contributives et ne pas renouveler 800 000 emplois publics."
+    },
+    {
+      "axe": "services_publics",
+      "resume": "Supprimer le numerus clausus en médecine et exonérer d'impôt les médecins retraités qui reprennent une activité. Mettre fin au collège unique."
+    },
+    {
+      "axe": "securite",
+      "resume": "Construire 100 000 places de prison, recruter 40 000 surveillants, rétablir des peines planchers et supprimer les aménagements de peine."
+    },
+    {
+      "axe": "ecologie",
+      "resume": "Supprimer le soutien public aux énergies intermittentes."
+    },
+    {
+      "axe": "autres",
+      "resume": "Viser « deux millions d'immigrés en moins » en expulsant notamment les étrangers au chômage depuis plus de six mois, par référendum. Supprimer l'Arcom, préserver l'anonymat sur internet et abolir la loi qui a fondé ses condamnations."
+    }
+  ],
+  "positionnement": {
+    "echelle": 9.7,
+    "base": "parti",
+    "parti_reference": "Reconquête (REC, n° 630 dans l'enquête)",
+    "source_echelle": {
+      "nom": "Chapel Hill Expert Survey 2024 (vague 2024), fichier CHES_2024_final_v2, variable lrgen",
+      "url": "https://github.com/chesdata/chesdata.github.io/releases/download/ches-europe/CHES_2024_final_v2.csv",
+      "date": "2026-12-14"
+    },
+    "famille": "extreme_droite",
+    "etiquette": "Extrême droite",
+    "source_etiquette": {
+      "nom": "Wikipédia — Reconquête (parti politique) (infobox, positionnement)",
+      "url": "https://fr.wikipedia.org/w/index.php?title=Reconqu%C3%AAte_%28parti_politique%29&oldid=241605654",
+      "date": "2026-11-23"
+    }
+  },
+  "mis_a_jour": "2026-12-14T22:55:01+01:00"
 }

@@ -21,5 +21,18 @@
       "date": "2026-12-03"
     }
   ],
-  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+  "positionnement": {
+    "echelle": null,
+    "base": "parti",
+    "parti_reference": null,
+    "famille": "gauche",
+    "etiquette": "Gauche",
+    "source_etiquette": {
+      "nom": "Wikipédia — Gauche républicaine et socialiste (infobox, positionnement)",
+      "url": "https://fr.wikipedia.org/w/index.php?title=Gauche_r%C3%A9publicaine_et_socialiste&oldid=241230920",
+      "date": "2026-11-11"
+    },
+    "note": "Wikipédia écrit « Centre gauche puis gauche » : on retient le positionnement actuel."
+  },
+  "mis_a_jour": "2026-12-14T22:55:01+01:00"
 }

@@ -50,6 +50,7 @@
   "programme": [
     {
       "theme": "Économie et pouvoir d'achat",
+      "axe": "economie_emploi",
       "propositions": [
         {
           "titre": "TVA à 5,5 % sur l'énergie",
@@ -175,6 +176,7 @@
     },
     {
       "theme": "Travail et retraites",
+      "axe": "economie_emploi",
       "propositions": [
         {
           "titre": "Pilier de retraite par capitalisation",
@@ -191,6 +193,7 @@
     },
     {
       "theme": "Sécurité et justice",
+      "axe": "securite",
       "propositions": [
         {
           "titre": "Présomption de légitime défense pour les forces de l'ordre",
@@ -300,6 +303,7 @@
     },
     {
       "theme": "Immigration",
+      "axe": "autres",
       "propositions": [
         {
           "titre": "Réduire l'immigration légale",
@@ -365,6 +369,7 @@
     },
     {
       "theme": "Écologie et énergie",
+      "axe": "ecologie",
       "propositions": [
         {
           "titre": "Prix national de l'électricité",
@@ -704,5 +709,40 @@
       "date": "2026-12-14"
     }
   },
-  "mis_a_jour": "2026-12-14T17:54:12+01:00"
+  "axes": [
+    {
+      "axe": "economie_emploi",
+      "resume": "Ramener la TVA à 5,5 % sur l'énergie, la supprimer sur cent produits de première nécessité et supprimer des impôts de production. Un pilier de retraite par capitalisation obligatoire."
+    },
+    {
+      "axe": "securite",
+      "resume": "Présomption de légitime défense pour les forces de l'ordre, majorité pénale à 16 ans et peines minimales."
+    },
+    {
+      "axe": "ecologie",
+      "resume": "Revenir à un prix national de l'électricité, hors des règles européennes de tarification."
+    },
+    {
+      "axe": "autres",
+      "resume": "Réduire l'immigration légale et expulser systématiquement les délinquants et criminels étrangers."
+    }
+  ],
+  "positionnement": {
+    "echelle": 8.8,
+    "base": "parti",
+    "parti_reference": "Rassemblement national (RN, n° 610 dans l'enquête)",
+    "source_echelle": {
+      "nom": "Chapel Hill Expert Survey 2024 (vague 2024), fichier CHES_2024_final_v2, variable lrgen",
+      "url": "https://github.com/chesdata/chesdata.github.io/releases/download/ches-europe/CHES_2024_final_v2.csv",
+      "date": "2026-12-14"
+    },
+    "famille": "extreme_droite",
+    "etiquette": "Extrême droite",
+    "source_etiquette": {
+      "nom": "Wikipédia — Rassemblement national (infobox, positionnement)",
+      "url": "https://fr.wikipedia.org/w/index.php?title=Rassemblement_national&oldid=242170564",
+      "date": "2026-12-11"
+    }
+  },
+  "mis_a_jour": "2026-12-14T22:55:01+01:00"
 }

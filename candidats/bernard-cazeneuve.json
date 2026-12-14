@@ -26,5 +26,18 @@
       "date": "2026-07-30"
     }
   ],
-  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+  "positionnement": {
+    "echelle": null,
+    "base": "parti",
+    "parti_reference": null,
+    "famille": "centre_gauche",
+    "etiquette": "Centre gauche",
+    "source_etiquette": {
+      "nom": "Wikipédia — La Convention (infobox, positionnement)",
+      "url": "https://fr.wikipedia.org/w/index.php?title=La_Convention&oldid=242157793",
+      "date": "2026-12-10"
+    },
+    "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
+  },
+  "mis_a_jour": "2026-12-14T22:55:01+01:00"
 }

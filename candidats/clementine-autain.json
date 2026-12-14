@@ -21,5 +21,18 @@
       "date": "2026-11-19"
     }
   ],
-  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+  "positionnement": {
+    "echelle": null,
+    "base": "parti",
+    "parti_reference": null,
+    "famille": "gauche",
+    "etiquette": "Gauche à gauche radicale",
+    "source_etiquette": {
+      "nom": "Wikipédia — L'Après (infobox, positionnement)",
+      "url": "https://fr.wikipedia.org/w/index.php?title=L%27Apr%C3%A8s&oldid=242231635",
+      "date": "2026-12-12"
+    },
+    "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
+  },
+  "mis_a_jour": "2026-12-14T22:55:01+01:00"
 }

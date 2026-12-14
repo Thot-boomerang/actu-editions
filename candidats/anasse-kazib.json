@@ -21,5 +21,18 @@
       "date": "2026-12-03"
     }
   ],
-  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+  "positionnement": {
+    "echelle": null,
+    "base": "parti",
+    "parti_reference": null,
+    "famille": "extreme_gauche",
+    "etiquette": "Extrême gauche",
+    "source_etiquette": {
+      "nom": "Wikipédia — Révolution permanente (parti politique) (infobox, positionnement)",
+      "url": "https://fr.wikipedia.org/w/index.php?title=R%C3%A9volution_permanente_%28parti_politique%29&oldid=242301731",
+      "date": "2026-12-14"
+    },
+    "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
+  },
+  "mis_a_jour": "2026-12-14T22:55:01+01:00"
 }

@@ -50,6 +50,7 @@
   "programme": [
     {
       "theme": "Économie et pouvoir d'achat",
+      "axe": "economie_emploi",
       "propositions": [
         {
           "titre": "Nouveau contrat social et fiscal",
@@ -159,6 +160,7 @@
     },
     {
       "theme": "Travail et retraites",
+      "axe": "economie_emploi",
       "propositions": [
         {
           "titre": "Âge de départ selon l'espérance de vie en bonne santé",
@@ -175,6 +177,7 @@
     },
     {
       "theme": "Immigration",
+      "axe": "autres",
       "propositions": [
         {
           "titre": "Convention citoyenne sur l'immigration",
@@ -191,6 +194,7 @@
     },
     {
       "theme": "Écologie et énergie",
+      "axe": "ecologie",
       "propositions": [
         {
           "titre": "Doubler les renouvelables, prolonger le nucléaire",
@@ -316,6 +320,7 @@
     },
     {
       "theme": "Éducation",
+      "axe": "services_publics",
       "propositions": [
         {
           "titre": "Revaloriser les enseignants",
@@ -343,6 +348,7 @@
     },
     {
       "theme": "Europe",
+      "axe": "international",
       "propositions": [
         {
           "titre": "Fin de l'unanimité",
@@ -528,6 +534,7 @@
     },
     {
       "theme": "International et défense",
+      "axe": "international",
       "propositions": [
         {
           "titre": "Parapluie nucléaire français pour l'Europe",
@@ -912,5 +919,40 @@
       "date": "2026-12-14"
     }
   },
-  "mis_a_jour": "2026-12-14T17:46:11+01:00"
+  "axes": [
+    {
+      "axe": "international",
+      "resume": "Étendre la majorité qualifiée au Conseil de l'UE, instaurer une préférence européenne dans la commande publique et lancer un plan européen pour l'IA. Étendre le parapluie nucléaire français à l'Europe et financer l'Ukraine avec les avoirs russes gelés."
+    },
+    {
+      "axe": "economie_emploi",
+      "resume": "Rééquilibrer la taxation entre travail, capital, retraite et héritage, et proclamer un état d'urgence industrielle face aux importations chinoises. Âge de départ à la retraite fondé sur l'espérance de vie en bonne santé."
+    },
+    {
+      "axe": "services_publics",
+      "resume": "Augmenter le salaire des enseignants et le nombre d'adultes face aux élèves, et instaurer un service civique obligatoire de dix mois."
+    },
+    {
+      "axe": "ecologie",
+      "resume": "Doubler les capacités d'énergies renouvelables d'ici 2035 et prolonger le parc nucléaire existant. Taxer davantage l'aérien, les jets privés et les yachts."
+    },
+    {
+      "axe": "autres",
+      "resume": "Réunir une convention de citoyens tirés au sort sur l'immigration, dont les propositions seraient soumises au Parlement."
+    }
+  ],
+  "positionnement": {
+    "echelle": null,
+    "base": "parti",
+    "parti_reference": null,
+    "famille": "centre_gauche",
+    "etiquette": "Centre gauche",
+    "source_etiquette": {
+      "nom": "Wikipédia — Place publique (parti politique) (infobox, positionnement)",
+      "url": "https://fr.wikipedia.org/w/index.php?title=Place_publique_%28parti_politique%29&oldid=242157805",
+      "date": "2026-12-10"
+    },
+    "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
+  },
+  "mis_a_jour": "2026-12-14T22:55:01+01:00"
 }

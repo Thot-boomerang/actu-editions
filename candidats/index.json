@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-14T13:13:10+01:00",
+  "mis_a_jour": "2026-12-14T22:55:01+01:00",
   "candidats": [
     {
       "id": "marine-le-pen",
@@ -9,7 +9,9 @@
       "parti": "Rassemblement national",
       "couleur": "#1B2A6B",
       "statut": "declare",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Marine_Le_Pen_2025_%28cropped%29.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Marine_Le_Pen_2025_%28cropped%29.jpg",
+      "echelle": 8.8,
+      "famille": "extreme_droite"
     },
     {
       "id": "jean-luc-melenchon",
@@ -18,7 +20,9 @@
       "parti": "La France insoumise",
       "couleur": "#C9302C",
       "statut": "declare",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Jean_Luc_M%C3%A9lenchon_en_mai_2026-_55261894422_%28cropped%29.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Jean_Luc_M%C3%A9lenchon_en_mai_2026-_55261894422_%28cropped%29.jpg",
+      "echelle": 0.8,
+      "famille": "gauche"
     },
     {
       "id": "david-lisnard",
@@ -27,7 +31,9 @@
       "parti": "Nouvelle Énergie",
       "couleur": "#7A4FB5",
       "statut": "declare",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/David_Lisnard_en_2026.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/David_Lisnard_en_2026.jpg",
+      "echelle": null,
+      "famille": "droite"
     },
     {
       "id": "raphael-glucksmann",
@@ -36,7 +42,9 @@
       "parti": "Place publique",
       "couleur": "#D6336C",
       "statut": "declare",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg",
+      "echelle": null,
+      "famille": "centre_gauche"
     },
     {
       "id": "edouard-philippe",
@@ -45,7 +53,9 @@
       "parti": "Horizons",
       "couleur": "#008B8B",
       "statut": "declare",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/%C3%89douard_Philippe_%C3%A0_Ch%C3%A2lons-en-Champagne_en_2023._%28cropped%29.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/%C3%89douard_Philippe_%C3%A0_Ch%C3%A2lons-en-Champagne_en_2023._%28cropped%29.jpg",
+      "echelle": 6.6,
+      "famille": "centre_droit"
     },
     {
       "id": "bruno-retailleau",
@@ -54,7 +64,9 @@
       "parti": "Les Républicains",
       "couleur": "#0066CC",
       "statut": "declare",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Bruno_Retailleau_-_Ministre_de_l%27Int%C3%A9rieur_fran%C3%A7ais_%28cropped%29.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Bruno_Retailleau_-_Ministre_de_l%27Int%C3%A9rieur_fran%C3%A7ais_%28cropped%29.jpg",
+      "echelle": 7.7,
+      "famille": "droite"
     },
     {
       "id": "eric-zemmour",
@@ -63,7 +75,9 @@
       "parti": "Reconquête",
       "couleur": "#A0522D",
       "statut": "declare",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Portrait_d%27%C3%89ric_Zemmour%2C_avril_2022.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Portrait_d%27%C3%89ric_Zemmour%2C_avril_2022.jpg",
+      "echelle": 9.7,
+      "famille": "extreme_droite"
     },
     {
       "id": "gabriel-attal",
@@ -72,7 +86,9 @@
       "parti": "Renaissance",
       "couleur": "#B8860B",
       "statut": "declare",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Gabriel_Attal_2025_%28close_crop%29.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Gabriel_Attal_2025_%28close_crop%29.jpg",
+      "echelle": 6.3,
+      "famille": "centre"
     },
     {
       "id": "dominique-de-villepin",
@@ -81,7 +97,9 @@
       "parti": "La France humaniste",
       "couleur": "#5E7D1E",
       "statut": "declare",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_2_cropped.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_2_cropped.jpg",
+      "echelle": null,
+      "famille": "inclassable"
     },
     {
       "id": "teddy-riner",
@@ -90,7 +108,9 @@
       "parti": "Sans étiquette (« La France qu'on veut »)",
       "couleur": "#D35400",
       "statut": "declare",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Teddy_Riner_Cannes_2016.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Teddy_Riner_Cannes_2016.jpg",
+      "echelle": null,
+      "famille": "inclassable"
     },
     {
       "id": "nicolas-dupont-aignan",
@@ -99,7 +119,9 @@
       "parti": "Debout la France (DLF)",
       "couleur": "#34495E",
       "statut": "declare",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Nicolas_Dupont-Aignan%2C_homme_politique_fran%C3%A7ais.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Nicolas_Dupont-Aignan%2C_homme_politique_fran%C3%A7ais.jpg",
+      "echelle": null,
+      "famille": "droite"
     },
     {
       "id": "fabien-roussel",
@@ -108,7 +130,9 @@
       "parti": "Parti communiste français (PCF)",
       "couleur": "#8E1B1B",
       "statut": "declare",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Roussel_Fabien_1.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Roussel_Fabien_1.jpg",
+      "echelle": 1.7,
+      "famille": "gauche_radicale"
     },
     {
       "id": "natacha-polony",
@@ -117,7 +141,9 @@
       "parti": "Sans étiquette (« Nous sommes la France »)",
       "couleur": "#8E44AD",
       "statut": "declare",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Natacha_Polony_Cannes_2015.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Natacha_Polony_Cannes_2015.jpg",
+      "echelle": null,
+      "famille": "inclassable"
     },
     {
       "id": "nathalie-arthaud",
@@ -126,7 +152,9 @@
       "parti": "Lutte ouvrière (LO)",
       "couleur": "#6E2C00",
       "statut": "declare",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Nathalie_Arthaud_%28LO%29_19-05-2024.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Nathalie_Arthaud_%28LO%29_19-05-2024.jpg",
+      "echelle": null,
+      "famille": "extreme_gauche"
     },
     {
       "id": "anasse-kazib",
@@ -135,7 +163,9 @@
       "parti": "Révolution permanente",
       "couleur": "#648E29",
       "statut": "declare",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Anasse_Kazib%2C_d%C3%A9cembre_2021.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Anasse_Kazib%2C_d%C3%A9cembre_2021.jpg",
+      "echelle": null,
+      "famille": "extreme_gauche"
     },
     {
       "id": "antoine-mikolajczak",
@@ -144,7 +174,9 @@
       "parti": "Équinoxe",
       "couleur": "#868E29",
       "statut": "declare",
-      "photo_url": null
+      "photo_url": null,
+      "echelle": null,
+      "famille": "inclassable"
     },
     {
       "id": "augustin-billetdoux",
@@ -153,7 +185,9 @@
       "parti": "Sans étiquette",
       "couleur": "#4F8E29",
       "statut": "declare",
-      "photo_url": null
+      "photo_url": null,
+      "echelle": null,
+      "famille": "inclassable"
     },
     {
       "id": "benjamin-lucas",
@@ -162,7 +196,9 @@
       "parti": "Génération.s",
       "couleur": "#298E4E",
       "statut": "retire",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/20210819_lucas.benjamin_5936.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/20210819_lucas.benjamin_5936.jpg",
+      "echelle": null,
+      "famille": "gauche"
     },
     {
       "id": "benoit-mathieu",
@@ -171,7 +207,9 @@
       "parti": "Sans étiquette",
       "couleur": "#79298E",
       "statut": "declare",
-      "photo_url": null
+      "photo_url": null,
+      "echelle": null,
+      "famille": "inclassable"
     },
     {
       "id": "bernard-cazeneuve",
@@ -180,7 +218,9 @@
       "parti": "La Convention",
       "couleur": "#8E2936",
       "statut": "pressenti",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Bernard_Cazeneuve%2C_%2842399145362%29_%28cropped%29.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Bernard_Cazeneuve%2C_%2842399145362%29_%28cropped%29.jpg",
+      "echelle": null,
+      "famille": "centre_gauche"
     },
     {
       "id": "bruno-le-maire",
@@ -189,7 +229,9 @@
       "parti": "Sans étiquette (ancien ministre de l'Économie)",
       "couleur": "#8E3129",
       "statut": "retire",
-      "photo_url": null
+      "photo_url": null,
+      "echelle": null,
+      "famille": "inclassable"
     },
     {
       "id": "christian-collovati",
@@ -198,7 +240,9 @@
       "parti": "Sans étiquette (« Le Peuple français »)",
       "couleur": "#298A8E",
       "statut": "declare",
-      "photo_url": null
+      "photo_url": null,
+      "echelle": null,
+      "famille": "inclassable"
     },
     {
       "id": "christine-lagarde",
@@ -207,7 +251,9 @@
       "parti": "Sans étiquette",
       "couleur": "#298E39",
       "statut": "pressenti",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Lagarde_ECB_Portrait_2019.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Lagarde_ECB_Portrait_2019.jpg",
+      "echelle": null,
+      "famille": "inclassable"
     },
     {
       "id": "clara-egger",
@@ -216,7 +262,9 @@
       "parti": "Solution démocratique",
       "couleur": "#8E294B",
       "statut": "declare",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clara_Egger.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clara_Egger.jpg",
+      "echelle": null,
+      "famille": "inclassable"
     },
     {
       "id": "clementine-autain",
@@ -225,7 +273,9 @@
       "parti": "L'Après",
       "couleur": "#8E5329",
       "statut": "retire",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/20210821_autin.c_6679_%28cropped%29.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/20210821_autin.c_6679_%28cropped%29.jpg",
+      "echelle": null,
+      "famille": "gauche"
     },
     {
       "id": "delphine-batho",
@@ -234,7 +284,9 @@
       "parti": "Génération écologie (GE)",
       "couleur": "#1E8449",
       "statut": "declare",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Delphine_Batho_%28cropped-2%29.png"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Delphine_Batho_%28cropped-2%29.png",
+      "echelle": null,
+      "famille": "centre_gauche"
     },
     {
       "id": "elisabeth-borne",
@@ -243,7 +295,9 @@
       "parti": "Renaissance",
       "couleur": "#718E29",
       "statut": "pressenti",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/La_Premi%C3%A8re_ministre_fran%C3%A7aise_%C3%89lisabeth_Borne_%28cropped%29.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/La_Premi%C3%A8re_ministre_fran%C3%A7aise_%C3%89lisabeth_Borne_%28cropped%29.jpg",
+      "echelle": 6.3,
+      "famille": "centre"
     },
     {
       "id": "emmanuel-maurel",
@@ -252,7 +306,9 @@
       "parti": "Gauche républicaine et socialiste (GRS)",
       "couleur": "#29758E",
       "statut": "retire",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Emmanuel_Maurel_en_2016.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Emmanuel_Maurel_en_2016.jpg",
+      "echelle": null,
+      "famille": "gauche"
     },
     {
       "id": "erwan-rohou",
@@ -261,7 +317,9 @@
       "parti": "Mouvement écologiste indépendant (MEI)",
       "couleur": "#8E7429",
       "statut": "declare",
-      "photo_url": null
+      "photo_url": null,
+      "echelle": null,
+      "famille": "centre"
     },
     {
       "id": "florian-philippot",
@@ -270,7 +328,9 @@
       "parti": "Les Patriotes",
       "couleur": "#283747",
       "statut": "declare",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/2022-04-16_16-49-26_MAM-Paris_02.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/2022-04-16_16-49-26_MAM-Paris_02.jpg",
+      "echelle": null,
+      "famille": "droite"
     },
     {
       "id": "francis-lalanne",
@@ -279,7 +339,9 @@
       "parti": "Sans étiquette (« France libre »)",
       "couleur": "#42298E",
       "statut": "declare",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Lalanne_2021_%28cropped%29.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Lalanne_2021_%28cropped%29.jpg",
+      "echelle": null,
+      "famille": "inclassable"
     },
     {
       "id": "francois-asselineau",
@@ -288,7 +350,9 @@
       "parti": "Union populaire républicaine (UPR)",
       "couleur": "#29468E",
       "statut": "declare",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Fran%C3%A7ois_ASSELINEAU.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Fran%C3%A7ois_ASSELINEAU.jpg",
+      "echelle": null,
+      "famille": "inclassable"
     },
     {
       "id": "francois-hollande",
@@ -297,7 +361,9 @@
       "parti": "Parti socialiste (PS)",
       "couleur": "#AD1457",
       "statut": "pressenti",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Fran%C3%A7ois_Hollande_-_Ceremony_of_Honour_for_Jacques_Delors_-_2024.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Fran%C3%A7ois_Hollande_-_Ceremony_of_Honour_for_Jacques_Delors_-_2024.jpg",
+      "echelle": 3.5,
+      "famille": "centre_gauche"
     },
     {
       "id": "francois-ruffin",
@@ -306,7 +372,9 @@
       "parti": "Debout !",
       "couleur": "#BF360C",
       "statut": "retire",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Fran%C3%A7ois_Ruffin_%28cropped%29.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Fran%C3%A7ois_Ruffin_%28cropped%29.jpg",
+      "echelle": null,
+      "famille": "gauche"
     },
     {
       "id": "gilles-platret",
@@ -315,7 +383,9 @@
       "parti": "Sans étiquette (divers droite, ex-LR)",
       "couleur": "#8E5F29",
       "statut": "declare",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/GPlatret.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/GPlatret.jpg",
+      "echelle": null,
+      "famille": "inclassable"
     },
     {
       "id": "jean-lassalle",
@@ -324,7 +394,9 @@
       "parti": "Résistons",
       "couleur": "#8E2929",
       "statut": "declare",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Jean_Lassalle.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Jean_Lassalle.jpg",
+      "echelle": null,
+      "famille": "centre"
     },
     {
       "id": "jean-francois-legendre",
@@ -333,7 +405,9 @@
       "parti": "À nous maintenant",
       "couleur": "#29318E",
       "statut": "declare",
-      "photo_url": null
+      "photo_url": null,
+      "echelle": null,
+      "famille": "inclassable"
     },
     {
       "id": "jerome-guedj",
@@ -342,7 +416,9 @@
       "parti": "Parti socialiste (PS)",
       "couleur": "#8E2957",
       "statut": "retire",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/J%C3%A9r%C3%B4me_Guedj_2010.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/J%C3%A9r%C3%B4me_Guedj_2010.jpg",
+      "echelle": 3.5,
+      "famille": "centre_gauche"
     },
     {
       "id": "joel-cheve",
@@ -351,7 +427,9 @@
       "parti": "La France adulte",
       "couleur": "#8E296C",
       "statut": "declare",
-      "photo_url": null
+      "photo_url": null,
+      "echelle": null,
+      "famille": "inclassable"
     },
     {
       "id": "jordan-bardella",
@@ -360,7 +438,9 @@
       "parti": "Rassemblement national",
       "couleur": "#5A6BD0",
       "statut": "pressenti",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/MEP_Jordan_Bardella.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/MEP_Jordan_Bardella.jpg",
+      "echelle": 8.8,
+      "famille": "extreme_droite"
     },
     {
       "id": "juan-branco",
@@ -369,7 +449,9 @@
       "parti": "Les Ruches",
       "couleur": "#2D8E29",
       "statut": "declare",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/2019_-_Centre_Stage_-_Day_2_VJR21625_%2849024215596%29.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/2019_-_Centre_Stage_-_Day_2_VJR21625_%2849024215596%29.jpg",
+      "echelle": null,
+      "famille": "inclassable"
     },
     {
       "id": "karim-bouamrane",
@@ -378,7 +460,9 @@
       "parti": "Parti socialiste (PS)",
       "couleur": "#298E70",
       "statut": "retire",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Karim_Bouamrane_en_2026_%28cropped%29.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Karim_Bouamrane_en_2026_%28cropped%29.jpg",
+      "echelle": 3.5,
+      "famille": "centre_gauche"
     },
     {
       "id": "lydie-massard",
@@ -387,7 +471,9 @@
       "parti": "Union démocratique bretonne (UDB)",
       "couleur": "#8E8929",
       "statut": "retire",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Member_of_the_European_Parliament_for_France_Lydie_Massard.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Member_of_the_European_Parliament_for_France_Lydie_Massard.jpg",
+      "echelle": null,
+      "famille": "gauche"
     },
     {
       "id": "manolo-mlekuz",
@@ -396,7 +482,9 @@
       "parti": "Trajectoire",
       "couleur": "#8E3E29",
       "statut": "declare",
-      "photo_url": null
+      "photo_url": null,
+      "echelle": null,
+      "famille": "inclassable"
     },
     {
       "id": "marine-tondelier",
@@ -405,7 +493,9 @@
       "parti": "Les Écologistes",
       "couleur": "#2E7D32",
       "statut": "retire",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Huma2023MarineTondelier_%28cropped%29.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Huma2023MarineTondelier_%28cropped%29.jpg",
+      "echelle": 2.3,
+      "famille": "centre_gauche"
     },
     {
       "id": "matthieu-pigasse",
@@ -414,7 +504,9 @@
       "parti": "Sans étiquette",
       "couleur": "#8D298E",
       "statut": "pressenti",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Eurocks2026_TDM_MP_NathanFabry.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Eurocks2026_TDM_MP_NathanFabry.jpg",
+      "echelle": null,
+      "famille": "inclassable"
     },
     {
       "id": "mira-markovic",
@@ -423,7 +515,9 @@
       "parti": "Parti animaliste",
       "couleur": "#29688E",
       "statut": "declare",
-      "photo_url": null
+      "photo_url": null,
+      "echelle": null,
+      "famille": "inclassable"
     },
     {
       "id": "olivier-becht",
@@ -432,7 +526,9 @@
       "parti": "Sans étiquette (divers centre)",
       "couleur": "#298E7D",
       "statut": "declare",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Olivier_Becht_2023_%28cropped%29.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Olivier_Becht_2023_%28cropped%29.jpg",
+      "echelle": null,
+      "famille": "inclassable"
     },
     {
       "id": "olivier-faure",
@@ -441,7 +537,9 @@
       "parti": "Parti socialiste (PS)",
       "couleur": "#35298E",
       "statut": "retire",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/OF_MATIGNON_-_MAXIME_CLAM_%28cropped%29.png"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/OF_MATIGNON_-_MAXIME_CLAM_%28cropped%29.png",
+      "echelle": 3.5,
+      "famille": "centre_gauche"
     },
     {
       "id": "philippe-poutou",
@@ -450,7 +548,9 @@
       "parti": "NPA-L'Anticapitaliste",
       "couleur": "#6C298E",
       "statut": "retire",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Philippe_Poutou_2020_%28cropped%29.png"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Philippe_Poutou_2020_%28cropped%29.png",
+      "echelle": null,
+      "famille": "extreme_gauche"
     },
     {
       "id": "segolene-royal",
@@ -459,7 +559,9 @@
       "parti": "Parti socialiste (PS)",
       "couleur": "#3A8E29",
       "statut": "retire",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Royal_Toulouse_2012.JPG"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Royal_Toulouse_2012.JPG",
+      "echelle": 3.5,
+      "famille": "centre_gauche"
     },
     {
       "id": "selma-labib",
@@ -468,7 +570,9 @@
       "parti": "NPA-Révolutionnaires",
       "couleur": "#8E2981",
       "statut": "declare",
-      "photo_url": null
+      "photo_url": null,
+      "echelle": null,
+      "famille": "extreme_gauche"
     },
     {
       "id": "serge-tinland",
@@ -477,7 +581,9 @@
       "parti": "Sans étiquette",
       "couleur": "#57298E",
       "statut": "declare",
-      "photo_url": null
+      "photo_url": null,
+      "echelle": null,
+      "famille": "inclassable"
     },
     {
       "id": "sylvain-durif",
@@ -486,7 +592,9 @@
       "parti": "Sans étiquette (Elvita)",
       "couleur": "#298E5B",
       "statut": "declare",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Sylvain_Durif%2C_sur_une_aire_d%27autoroute%2C_en_2013.png"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Sylvain_Durif%2C_sur_une_aire_d%27autoroute%2C_en_2013.png",
+      "echelle": null,
+      "famille": "inclassable"
     },
     {
       "id": "thierry-breton",
@@ -495,7 +603,9 @@
       "parti": "Sans étiquette",
       "couleur": "#29538E",
       "statut": "pressenti",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Hearing_of_Commissioner-designate_Thierry_Breton_%2849068069128%29_%28cropped%29.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Hearing_of_Commissioner-designate_Thierry_Breton_%2849068069128%29_%28cropped%29.jpg",
+      "echelle": null,
+      "famille": "inclassable"
     },
     {
       "id": "xavier-bertrand",
@@ -504,7 +614,9 @@
       "parti": "Nous France (membre de LR)",
       "couleur": "#1565C0",
       "statut": "pressenti",
-      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Xavier_Bertrand_-_2025_%28cropped%29.jpg"
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Xavier_Bertrand_-_2025_%28cropped%29.jpg",
+      "echelle": 7.7,
+      "famille": "droite"
     }
   ]
 }

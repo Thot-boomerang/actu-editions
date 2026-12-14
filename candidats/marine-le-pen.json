@@ -50,6 +50,7 @@
   "programme": [
     {
       "theme": "Économie et pouvoir d'achat",
+      "axe": "economie_emploi",
       "propositions": [
         {
           "titre": "TVA à 5,5 % sur l'énergie",
@@ -219,6 +220,7 @@
     },
     {
       "theme": "Travail et retraites",
+      "axe": "economie_emploi",
       "propositions": [
         {
           "titre": "Départ entre 60 et 62 ans selon l'âge du premier emploi",
@@ -295,6 +297,7 @@
     },
     {
       "theme": "Sécurité et justice",
+      "axe": "securite",
       "propositions": [
         {
           "titre": "Expulsion automatique des étrangers délinquants",
@@ -404,6 +407,7 @@
     },
     {
       "theme": "Immigration",
+      "axe": "autres",
       "propositions": [
         {
           "titre": "Référendum sur l'immigration par l'article 11",
@@ -497,6 +501,7 @@
     },
     {
       "theme": "Écologie et énergie",
+      "axe": "ecologie",
       "propositions": [
         {
           "titre": "Remplacer le principe de précaution",
@@ -573,6 +578,7 @@
     },
     {
       "theme": "Santé",
+      "axe": "services_publics",
       "propositions": [
         {
           "titre": "Un hôpital pédiatrique à Mayotte",
@@ -606,6 +612,7 @@
     },
     {
       "theme": "Institutions et démocratie",
+      "axe": "autres",
       "propositions": [
         {
           "titre": "Proportionnelle avec prime majoritaire",
@@ -633,6 +640,7 @@
     },
     {
       "theme": "Europe",
+      "axe": "international",
       "propositions": [
         {
           "titre": "Plafonner la contribution nette au budget européen",
@@ -742,6 +750,7 @@
     },
     {
       "theme": "International et défense",
+      "axe": "international",
       "propositions": [
         {
           "titre": "Arrêt de l'aide financière à l'Ukraine",
@@ -1188,5 +1197,48 @@
       "date": "2026-12-14"
     }
   },
-  "mis_a_jour": "2026-12-14T17:54:12+01:00"
+  "axes": [
+    {
+      "axe": "international",
+      "resume": "Plafonner la contribution nette de la France au budget européen à 5 milliards d'euros et refuser tout nouvel élargissement de l'UE. Arrêter l'aide financière à l'Ukraine et garder une dissuasion nucléaire exclusivement nationale."
+    },
+    {
+      "axe": "economie_emploi",
+      "resume": "Ramener la TVA à 5,5 % sur l'énergie, supprimer trois impôts de production et abroger les lois SRU et ZAN. Retraite entre 60 et 62 ans selon l'âge du premier emploi, avec un pilier de capitalisation obligatoire."
+    },
+    {
+      "axe": "services_publics",
+      "resume": "Construire un hôpital pédiatrique doté d'urgences pédiatriques à Mayotte."
+    },
+    {
+      "axe": "securite",
+      "resume": "Expulser automatiquement les étrangers délinquants et traiter les cartels de la drogue comme des organisations terroristes."
+    },
+    {
+      "axe": "ecologie",
+      "resume": "Retirer de la Constitution le principe de précaution au profit d'un « principe de réparation ». Fixer un prix national de l'électricité et construire des réacteurs."
+    },
+    {
+      "axe": "autres",
+      "resume": "Référendum (article 11) pour mettre fin au droit du sol et au regroupement familial et instaurer la priorité nationale, et suspension de l'aide au développement aux Comores. Proportionnelle avec prime majoritaire et gouvernement « d'union nationale » dirigé par Jordan Bardella."
+    }
+  ],
+  "positionnement": {
+    "echelle": 8.8,
+    "base": "parti",
+    "parti_reference": "Rassemblement national (RN, n° 610 dans l'enquête)",
+    "source_echelle": {
+      "nom": "Chapel Hill Expert Survey 2024 (vague 2024), fichier CHES_2024_final_v2, variable lrgen",
+      "url": "https://github.com/chesdata/chesdata.github.io/releases/download/ches-europe/CHES_2024_final_v2.csv",
+      "date": "2026-12-14"
+    },
+    "famille": "extreme_droite",
+    "etiquette": "Extrême droite",
+    "source_etiquette": {
+      "nom": "Wikipédia — Rassemblement national (infobox, positionnement)",
+      "url": "https://fr.wikipedia.org/w/index.php?title=Rassemblement_national&oldid=242170564",
+      "date": "2026-12-11"
+    }
+  },
+  "mis_a_jour": "2026-12-14T22:55:01+01:00"
 }
