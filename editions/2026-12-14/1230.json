@@ -394,6 +394,7 @@
     {
       "id": "2026-12-14-g20-miami",
       "rubrique": "monde",
+      "region": "Monde",
       "importance": 1,
       "titre": "Le G20 s'ouvre à Miami, dans le golf de Donald Trump",
       "chapo": "Les dirigeants des grandes économies sont réunis lundi et mardi à Doral, en Floride. Vladimir Poutine y participe par vidéo, Volodymyr Zelensky n'est pas invité et l'Afrique du Sud est exclue.",
@@ -448,6 +449,7 @@
     {
       "id": "2026-12-14-iran-koweit",
       "rubrique": "monde",
+      "region": "Moyen-Orient",
       "importance": 1,
       "titre": "L'Iran frappe une base au Koweït, Trump n'exclut pas une offensive",
       "chapo": "Les Gardiens de la révolution iraniens ont visé lundi la base aérienne d'Ali Al Salem, au Koweït. La veille, Donald Trump avait dit que les États-Unis pourraient passer à l'offensive contre l'Iran.",
@@ -477,6 +479,7 @@
     {
       "id": "2026-12-14-ukraine-treves-prisonniers",
       "rubrique": "monde",
+      "region": "Europe",
       "importance": 2,
       "titre": "Ukraine : 3 404 prisonniers doivent être échangés, deux trêves prévues pour les fêtes",
       "chapo": "Selon le Kremlin, les prisonniers doivent rentrer chez eux les 15 et 16 décembre. Les trêves de fin d'année annoncées par Donald Trump restent à appliquer, alors que les frappes russes continuent.",
@@ -525,6 +528,7 @@
     {
       "id": "2026-12-14-israel-enquete-7-octobre",
       "rubrique": "monde",
+      "region": "Moyen-Orient",
       "importance": 2,
       "titre": "Israël : le gouvernement Eisenkot lance une commission d'enquête sur le 7-Octobre",
       "chapo": "Quatre jours après avoir remplacé Benyamin Nétanyahou, Gadi Eisenkot fait approuver une enquête indépendante que son prédécesseur refusait. Son ministre des Affaires étrangères, Yaïr Lapid, change de ton sur les colons mais exclut un État palestinien à court terme.",
@@ -563,6 +567,7 @@
     {
       "id": "2026-12-14-cuba-pression",
       "rubrique": "monde",
+      "region": "Amériques",
       "importance": 3,
       "titre": "Cuba : Washington accentue la pression, La Havane dénonce des « fables »",
       "chapo": "Selon le New York Times, l'administration Trump a proposé l'exil en Turquie à plusieurs dirigeants cubains. Le gouvernement cubain dément et accuse les États-Unis d'agression.",

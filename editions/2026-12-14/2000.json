@@ -412,6 +412,7 @@
     {
       "id": "2026-12-14-g20-miami",
       "rubrique": "monde",
+      "region": "Monde",
       "importance": 1,
       "titre": "G20 de Miami : Trump voit des « signaux » de paix en Ukraine, Poutine intervient par vidéo",
       "chapo": "Le sommet s'est ouvert lundi 14 décembre. Donald Trump affirme que la Russie et l'Ukraine « veulent parvenir à un accord » ; Vladimir Poutine a parlé par visioconférence, Sergueï Lavrov était absent de la photo de famille.",
@@ -467,6 +468,7 @@
     {
       "id": "2026-12-14-ukraine-treves-prisonniers",
       "rubrique": "monde",
+      "region": "Europe",
       "importance": 1,
       "titre": "Ukraine : la Russie confirme trois trêves pour les fêtes, 3 404 prisonniers doivent être échangés",
       "chapo": "Le ministère russe de la Défense a confirmé lundi 14 décembre trois cessez-le-feu : du 24 au 26 décembre, du 31 décembre au 2 janvier et du 6 au 8 janvier.",
@@ -520,6 +522,7 @@
     {
       "id": "2026-12-14-israel-commission-enquete-7-octobre",
       "rubrique": "monde",
+      "region": "Moyen-Orient",
       "importance": 2,
       "titre": "Israël : le gouvernement Eisenkot approuve une commission d'enquête d'État sur le 7-Octobre",
       "chapo": "Le gouvernement israélien a approuvé à l'unanimité, lundi 14 décembre, la création de la commission d'enquête sur l'attaque du Hamas du 7 octobre 2023. Ses travaux examineront aussi les choix de Benyamin Nétanyahou.",
@@ -558,6 +561,7 @@
     {
       "id": "2026-12-14-iran-koweit",
       "rubrique": "monde",
+      "region": "Moyen-Orient",
       "importance": 2,
       "titre": "L'Iran frappe une base au Koweït, Trump n'exclut pas une offensive",
       "chapo": "Les Gardiens de la révolution iraniens ont visé lundi la base aérienne d'Ali Al Salem, au Koweït. La veille, Donald Trump avait dit que les États-Unis pourraient passer à l'offensive contre l'Iran.",
@@ -587,6 +591,7 @@
     {
       "id": "2026-12-14-serbie-explosion-baric",
       "rubrique": "monde",
+      "region": "Europe",
       "importance": 2,
       "titre": "Serbie : l'explosion d'une usine d'explosifs à Barič fait au moins 14 morts et près de 2 000 blessés",
       "chapo": "Deux jours après la déflagration près de Belgrade, une enquête criminelle est ouverte ; l'origine du drame, sabotage ou erreur humaine, n'est pas connue.",
@@ -613,6 +618,7 @@
     {
       "id": "2026-12-14-bresil-deces-raoni",
       "rubrique": "monde",
+      "region": "Amériques",
       "importance": 3,
       "titre": "Brésil : mort du chef indigène Raoni, défenseur emblématique de l'Amazonie",
       "chapo": "Le cacique kayapo Raoni Metuktire est mort lundi 14 décembre à 94 ans, a annoncé le ministre brésilien des Peuples indigènes.",
