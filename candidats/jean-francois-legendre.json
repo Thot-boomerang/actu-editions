@@ -6,7 +6,7 @@
   "couleur": "#29318E",
   "statut": "declare",
   "declare_le": null,
-  "photo_url": null,
+  "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/jean-francois-legendre.jpg",
   "parrainages": null,
   "en_bref": "Ancien chef d'entreprise, candidat du mouvement À nous maintenant.",
   "sources": [
@@ -49,5 +49,6 @@
     ],
     "note": "À nous maintenant : parti non noté par la Chapel Hill Expert Survey 2024 et sans classement publié (pas de page Wikipédia)."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "photo_source": "Photo fournie à la rédaction (source d'origine non précisée)"
 }

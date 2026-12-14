@@ -189,7 +189,7 @@
       "parti": "Équinoxe",
       "couleur": "#868E29",
       "statut": "declare",
-      "photo_url": null,
+      "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/antoine-mikolajczak.jpg",
       "echelle": 3.5,
       "famille": "gauche",
       "methode_echelle": "estimation"
@@ -201,7 +201,7 @@
       "parti": "Sans étiquette",
       "couleur": "#4F8E29",
       "statut": "declare",
-      "photo_url": null,
+      "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/augustin-billetdoux.jpg",
       "echelle": null,
       "famille": "inclassable"
     },
@@ -224,7 +224,7 @@
       "parti": "Sans étiquette",
       "couleur": "#79298E",
       "statut": "declare",
-      "photo_url": null,
+      "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/benoit-mathieu.jpg",
       "echelle": null,
       "famille": "inclassable"
     },
@@ -247,7 +247,7 @@
       "parti": "Sans étiquette (ancien ministre de l'Économie)",
       "couleur": "#8E3129",
       "statut": "retire",
-      "photo_url": null,
+      "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/bruno-le-maire.jpg",
       "echelle": 7.0,
       "famille": "centre_droit",
       "methode_echelle": "estimation"
@@ -259,7 +259,7 @@
       "parti": "Sans étiquette (« Le Peuple français »)",
       "couleur": "#298A8E",
       "statut": "declare",
-      "photo_url": null,
+      "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/christian-collovati.jpg",
       "echelle": null,
       "famille": "inclassable"
     },
@@ -340,7 +340,7 @@
       "parti": "Mouvement écologiste indépendant (MEI)",
       "couleur": "#8E7429",
       "statut": "declare",
-      "photo_url": null,
+      "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/erwan-rohou.jpg",
       "echelle": 4.5,
       "famille": "centre",
       "methode_echelle": "estimation"
@@ -436,7 +436,7 @@
       "parti": "À nous maintenant",
       "couleur": "#29318E",
       "statut": "declare",
-      "photo_url": null,
+      "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/jean-francois-legendre.jpg",
       "echelle": 5.0,
       "famille": "centre",
       "methode_echelle": "estimation"
@@ -460,7 +460,7 @@
       "parti": "La France adulte",
       "couleur": "#8E296C",
       "statut": "declare",
-      "photo_url": null,
+      "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/joel-cheve.jpg",
       "echelle": null,
       "famille": "inclassable"
     },
@@ -519,7 +519,7 @@
       "parti": "Trajectoire",
       "couleur": "#8E3E29",
       "statut": "declare",
-      "photo_url": null,
+      "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/manolo-mlekuz.jpg",
       "echelle": null,
       "famille": "inclassable"
     },
@@ -554,7 +554,7 @@
       "parti": "Parti animaliste",
       "couleur": "#29688E",
       "statut": "declare",
-      "photo_url": null,
+      "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/mira-markovic.jpg",
       "echelle": null,
       "famille": "inclassable"
     },
@@ -613,7 +613,7 @@
       "parti": "NPA-Révolutionnaires",
       "couleur": "#8E2981",
       "statut": "declare",
-      "photo_url": null,
+      "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/selma-labib.jpg",
       "echelle": 0.5,
       "famille": "extreme_gauche",
       "methode_echelle": "estimation"
@@ -625,7 +625,7 @@
       "parti": "Sans étiquette",
       "couleur": "#57298E",
       "statut": "declare",
-      "photo_url": null,
+      "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/serge-tinland.jpg",
       "echelle": null,
       "famille": "inclassable"
     },

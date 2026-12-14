@@ -6,7 +6,7 @@
   "couleur": "#8E2981",
   "statut": "declare",
   "declare_le": null,
-  "photo_url": null,
+  "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/selma-labib.jpg",
   "parrainages": null,
   "en_bref": "Porte-parole du NPA-Révolutionnaires, conductrice de bus, tête de liste de son parti aux européennes de 2024 (0,15 %). Elle a été désignée candidate en juin 2026. Elle reconnaît que son manque de notoriété est un handicap pour réunir les 500 parrainages.",
   "sources": [
@@ -55,5 +55,6 @@
     ],
     "note": "Le NPA-Révolutionnaires est issu de la scission du NPA en 2022 ; étiquette de la page du NPA."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "photo_source": "Photo fournie à la rédaction (source d'origine non précisée)"
 }

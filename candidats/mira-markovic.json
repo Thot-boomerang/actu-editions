@@ -6,7 +6,7 @@
   "couleur": "#29688E",
   "statut": "declare",
   "declare_le": "2026-10-02",
-  "photo_url": null,
+  "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/mira-markovic.jpg",
   "parrainages": null,
   "en_bref": "Psychologue et élue municipale à Paris, elle a été désignée candidate du Parti animaliste, annoncée le 2 octobre 2026. Elle propose notamment un ministère de la Condition animale indépendant et l'interdiction de la corrida et de la chasse. En 2022, la candidate du parti n'avait réuni que 139 parrainages.",
   "sources": [
@@ -34,5 +34,6 @@
     },
     "note": "Parti monothématique (cause animale) qui se dit transpartisan : pas de position connue sur l'économie, l'immigration ou l'Europe pour la placer."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "photo_source": "Photo fournie à la rédaction (source d'origine non précisée)"
 }

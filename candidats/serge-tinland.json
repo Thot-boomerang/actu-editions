@@ -6,7 +6,7 @@
   "couleur": "#57298E",
   "statut": "declare",
   "declare_le": null,
-  "photo_url": null,
+  "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/serge-tinland.jpg",
   "parrainages": null,
   "en_bref": "Ancien cadre de l'aéronautique, sans parti, il porte un projet présidentiel depuis 2020.",
   "sources": [
@@ -24,5 +24,6 @@
     "etiquette": "Non classé",
     "note": "Une seule source sur ses positions : pas d'estimation possible."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "photo_source": "Photo fournie à la rédaction (source d'origine non précisée)"
 }

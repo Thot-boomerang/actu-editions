@@ -6,7 +6,7 @@
   "couleur": "#4F8E29",
   "statut": "declare",
   "declare_le": null,
-  "photo_url": null,
+  "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/augustin-billetdoux.jpg",
   "parrainages": null,
   "en_bref": "Romancier, il s'est déclaré en septembre 2025 dans une vidéo publiée sur les réseaux sociaux.",
   "sources": [
@@ -24,5 +24,6 @@
     "etiquette": "Non classé",
     "note": "Une seule source sur ses positions : pas d'estimation possible."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "photo_source": "Photo fournie à la rédaction (source d'origine non précisée)"
 }

@@ -6,7 +6,7 @@
   "couleur": "#8E3E29",
   "statut": "declare",
   "declare_le": null,
-  "photo_url": null,
+  "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/manolo-mlekuz.jpg",
   "parrainages": null,
   "en_bref": "Candidat de 20 ans du mouvement Trajectoire, il fait campagne en van à travers la France.",
   "sources": [
@@ -24,5 +24,6 @@
     "etiquette": "Non classé",
     "note": "Seule position connue : une Assemblée constituante. Pas assez d'éléments pour le placer."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "photo_source": "Photo fournie à la rédaction (source d'origine non précisée)"
 }

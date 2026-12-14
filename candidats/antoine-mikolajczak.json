@@ -6,7 +6,7 @@
   "couleur": "#868E29",
   "statut": "declare",
   "declare_le": null,
-  "photo_url": null,
+  "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/antoine-mikolajczak.jpg",
   "parrainages": null,
   "en_bref": "Ingénieur de 28 ans, candidat d'Équinoxe, parti écologiste et pro-nucléaire né en 2021 qui prône un renouveau démocratique et la sobriété. Il fait campagne avec deux « suppléants ».",
   "sources": [
@@ -64,5 +64,6 @@
     ],
     "note": "Équinoxe : parti non noté par la Chapel Hill Expert Survey 2024 et sans classement publié (pas de page Wikipédia)."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "photo_source": "Photo fournie à la rédaction (source d'origine non précisée)"
 }
