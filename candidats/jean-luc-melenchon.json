@@ -58,7 +58,42 @@
             "nom": "Mélenchon 2027 — L'Avenir en commun, « Partager les richesses »",
             "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
             "date": "2026-11-06"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "La France insoumise - NUPES",
+              "institution": "AN",
+              "date": "2022-07-20",
+              "texte": "Amendement n° 844 de Mme Guetté après l'article 4 du projet de loi portant mesures d'urgence pour la protection du pouvoir d'achat (première lecture)",
+              "scrutin": "Scrutin n° 43, 16e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Cet amendement du groupe insoumis proposait de porter le SMIC à 1 500 euros net mensuels, avec un fonds de péréquation entre entreprises. Il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 43 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/43",
+                "date": "2022-07-20"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "La France insoumise - NUPES",
+              "institution": "AN",
+              "date": "2022-07-20",
+              "texte": "Amendement n° 756 de M. Ruffin après l'article 4 du projet de loi portant mesures d'urgence pour la protection du pouvoir d'achat (première lecture)",
+              "scrutin": "Scrutin n° 41, 16e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Cet amendement proposait d'indexer les salaires du secteur privé sur l'inflation, sans fixer de montant du SMIC. Il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 41 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/41",
+                "date": "2022-07-20"
+              }
+            }
+          ]
         },
         {
           "titre": "ISF climatique et héritage maximal",
@@ -67,7 +102,58 @@
             "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
             "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
             "date": "2026-11-06"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "La France insoumise",
+              "institution": "AN",
+              "date": "2017-10-20",
+              "texte": "Article 12 du projet de loi de finances pour 2018 (première lecture)",
+              "scrutin": "Scrutin n° 169, 15e législature",
+              "vote": "contre",
+              "sens": "meme_sens",
+              "explication": "L'article 12 supprimait l'impôt de solidarité sur la fortune (ISF) et créait l'impôt sur la fortune immobilière (IFI). Jean-Luc Mélenchon a voté contre cet article, adopté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 169 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/169",
+                "date": "2017-10-20"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "La France insoumise",
+              "institution": "AN",
+              "date": "2020-10-16",
+              "texte": "Amendement n° 1909 de M. Roussel après l'article 8 du projet de loi de finances pour 2021 (première lecture)",
+              "scrutin": "Scrutin n° 2975, 15e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Cet amendement communiste visait à réintroduire une imposition globale du patrimoine. Il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2975 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/2975",
+                "date": "2020-10-16"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "La France insoumise - NUPES",
+              "institution": "AN",
+              "date": "2022-10-17",
+              "texte": "Amendement n° 2657 de M. Philippe Brun après l'article 3 du projet de loi de finances pour 2023 (première lecture)",
+              "scrutin": "Scrutin n° 325, 16e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Cet amendement socialiste visait à rétablir l'impôt de solidarité sur la fortune. Il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 325 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/325",
+                "date": "2022-10-17"
+              }
+            }
+          ]
         },
         {
           "titre": "Encadrer les prix de première nécessité",
@@ -76,7 +162,42 @@
             "nom": "Mélenchon 2027 — L'Avenir en commun, « À chacun selon ses besoins »",
             "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
             "date": "2026-11-06"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "La France insoumise",
+              "institution": "AN",
+              "date": "2022-01-13",
+              "texte": "Article premier de la proposition de loi visant au blocage des prix (première lecture)",
+              "scrutin": "Scrutin n° 4289, 15e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Ce texte proposait de bloquer les prix de certains produits de première nécessité. L'article premier a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 4289 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/4289",
+                "date": "2022-01-13"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "La France insoumise - Nouveau Front Populaire",
+              "institution": "AN",
+              "date": "2025-03-17",
+              "texte": "Amendement n° 20 de Mme Manon Meunier à l'article premier de la proposition de loi visant à renforcer la stabilité économique et la compétitivité du secteur agroalimentaire (première lecture)",
+              "scrutin": "Scrutin n° 1020, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Cet amendement du groupe insoumis visait à plafonner à 40 % les marges de la grande distribution sur les denrées alimentaires. Il porte sur les marges et non directement sur les prix ; il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1020 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1020",
+                "date": "2025-03-17"
+              }
+            }
+          ]
         }
       ]
     },
@@ -90,7 +211,58 @@
             "nom": "Mélenchon 2027 — L'Avenir en commun, « À chacun selon ses besoins »",
             "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
             "date": "2026-11-06"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "La France insoumise",
+              "institution": "AN",
+              "date": "2020-03-03",
+              "texte": "Motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. André Chassaigne, M. Jean-Luc Mélenchon, Mme Valérie Rabault et 60 membres de l'Assemblée",
+              "scrutin": "Scrutin n° 2707, 15e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Cette motion de censure répondait à l'usage du 49.3 sur le projet de système universel de retraite par points, une autre réforme que celle portant l'âge légal à 64 ans. Elle a été rejetée.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2707 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/2707",
+                "date": "2020-03-03"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "La France insoumise - Nouveau Front Populaire",
+              "institution": "AN",
+              "date": "2025-06-05",
+              "texte": "Proposition de résolution visant à abroger la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023, dite réforme des retraites",
+              "scrutin": "Scrutin n° 2257, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Cette résolution, sans portée contraignante, invitait à abroger la réforme de 2023 qui porte l'âge légal à 64 ans. Elle a été adoptée.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2257 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2257",
+                "date": "2025-06-05"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "La France insoumise - Nouveau Front Populaire",
+              "institution": "AN",
+              "date": "2025-11-12",
+              "texte": "Article 45 bis (examen prioritaire) du projet de loi de financement de la sécurité sociale pour 2026 (première lecture)",
+              "scrutin": "Scrutin n° 3684, 17e législature",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "Cet article suspendait jusqu'au 1er janvier 2028 la hausse de l'âge de départ prévue par la réforme de 2023, sans l'abroger. Il a été adopté ; le groupe insoumis a voté contre.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3684 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3684",
+                "date": "2025-11-12"
+              }
+            }
+          ]
         }
       ]
     },
@@ -104,7 +276,42 @@
             "nom": "Mélenchon 2027 — L'Avenir en commun, « Libertés publiques et sûreté »",
             "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
             "date": "2026-11-06"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "La France insoumise",
+              "institution": "AN",
+              "date": "2020-11-24",
+              "texte": "Ensemble de la proposition de loi relative à la sécurité globale (première lecture)",
+              "scrutin": "Scrutin n° 3254, 15e législature",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "Ce texte encadrait notamment la diffusion d'images de policiers et l'usage des drones par les forces de l'ordre. Il ne portait pas sur la police de proximité ni sur les BAC et la BRAV-M.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3254 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/3254",
+                "date": "2020-11-24"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "La France insoumise - NUPES",
+              "institution": "AN",
+              "date": "2022-11-22",
+              "texte": "Ensemble du projet de loi d'orientation et de programmation du ministère de l'intérieur (première lecture)",
+              "scrutin": "Scrutin n° 623, 16e législature",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "Ce texte fixait la programmation des moyens du ministère de l'Intérieur pour 2023-2027, dont ceux de la police et de la gendarmerie. Il était plus large que la proposition.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 623 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/623",
+                "date": "2022-11-22"
+              }
+            }
+          ]
         },
         {
           "titre": "Remplacer l'IGPN par une autorité indépendante",
@@ -113,7 +320,9 @@
             "nom": "Mélenchon 2027 — L'Avenir en commun, « Libertés publiques et sûreté »",
             "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
             "date": "2026-11-06"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         }
       ]
     },
@@ -127,7 +336,58 @@
             "nom": "Mélenchon 2027 — L'Avenir en commun, « Les nouvelles coopérations de la diplomatie altermondialiste »",
             "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
             "date": "2026-11-06"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "La France insoumise",
+              "institution": "AN",
+              "date": "2018-04-22",
+              "texte": "Amendement n° 999 de Mme Obono après l'article 33 bis du projet de loi pour une immigration maîtrisée, un droit d'asile effectif et une intégration réussie (première lecture)",
+              "scrutin": "Scrutin n° 574, 15e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Cet amendement insoumis visait à faciliter la régularisation des travailleurs sans papiers, dans l'esprit de la circulaire dite « Valls » de 2012. Il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 574 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/574",
+                "date": "2018-04-22"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "La France insoumise",
+              "institution": "AN",
+              "date": "2018-04-22",
+              "texte": "Amendement n° 1000 de Mme Obono après l'article 33 bis du projet de loi pour une immigration maîtrisée, un droit d'asile effectif et une intégration réussie (première lecture)",
+              "scrutin": "Scrutin n° 575, 15e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Cet amendement insoumis visait à rétablir la carte de séjour de dix ans comme titre de séjour de référence. Il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 575 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/575",
+                "date": "2018-04-22"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "La France insoumise - Nouveau Front Populaire",
+              "institution": "AN",
+              "date": "2025-12-11",
+              "texte": "Ensemble de la proposition de loi visant à garantir un renouvellement automatique des titres de séjour de longue durée (première lecture)",
+              "scrutin": "Scrutin n° 4754, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Ce texte prévoyait le renouvellement automatique des titres de séjour de longue durée. Il touche à la stabilité du séjour, pas aux régularisations ; il a été adopté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 4754 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4754",
+                "date": "2025-12-11"
+              }
+            }
+          ]
         },
         {
           "titre": "Refus du pacte européen sur la migration et l'asile",
@@ -136,7 +396,42 @@
             "nom": "Mélenchon 2027 — L'Avenir en commun, « Les nouvelles coopérations de la diplomatie altermondialiste »",
             "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
             "date": "2026-11-06"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "La France insoumise",
+              "institution": "AN",
+              "date": "2018-04-22",
+              "texte": "Ensemble du projet de loi pour une immigration maîtrisée, un droit d'asile effectif et une intégration réussie (première lecture)",
+              "scrutin": "Scrutin n° 578, 15e législature",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "Cette loi de 2018 sur l'asile et l'immigration réduisait notamment les délais de demande d'asile et allongeait la durée maximale de rétention. Elle est antérieure au pacte européen.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 578 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/578",
+                "date": "2018-04-22"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "La France insoumise - NUPES",
+              "institution": "AN",
+              "date": "2023-12-19",
+              "texte": "Ensemble du projet de loi pour contrôler l'immigration, améliorer l'intégration (texte de la commission mixte paritaire)",
+              "scrutin": "Scrutin n° 3213, 16e législature",
+              "vote": "contre",
+              "sens": "meme_sens",
+              "explication": "Il s'agit de la dernière loi sur l'immigration adoptée, dont la proposition prévoit l'abrogation. Elle a été adoptée.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3213 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/3213",
+                "date": "2023-12-19"
+              }
+            }
+          ]
         }
       ]
     },
@@ -150,7 +445,58 @@
             "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
             "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
             "date": "2026-11-06"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "La France insoumise - NUPES",
+              "institution": "AN",
+              "date": "2023-05-16",
+              "texte": "Ensemble du projet de loi relatif à l'accélération des procédures liées à la construction de nouvelles installations nucléaires à proximité de sites nucléaires existants et au fonctionnement des installations existantes (texte de la commission mixte paritaire)",
+              "scrutin": "Scrutin n° 1533, 16e législature",
+              "vote": "contre",
+              "sens": "meme_sens",
+              "explication": "Ce texte simplifiait les procédures de construction de nouveaux réacteurs nucléaires. Il a été adopté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1533 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/1533",
+                "date": "2023-05-16"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "La France insoumise - NUPES",
+              "institution": "AN",
+              "date": "2023-03-13",
+              "texte": "Amendement n° 327 de M. Bex et amendement identique à l'article 1er A du projet de loi relatif à l'accélération des procédures liées à la construction de nouvelles installations nucléaires (première lecture)",
+              "scrutin": "Scrutin n° 1158, 16e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Cet amendement insoumis visait à maintenir dans la loi l'objectif de réduction de la part du nucléaire dans la production d'électricité, supprimé par le Sénat. Il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1158 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/1158",
+                "date": "2023-03-13"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "La France insoumise - Nouveau Front Populaire",
+              "institution": "AN",
+              "date": "2025-06-24",
+              "texte": "Ensemble de la proposition de loi portant programmation nationale pour l'énergie et le climat pour les années 2025 à 2035 (première lecture)",
+              "scrutin": "Scrutin n° 2653, 17e législature",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "Ce texte fixait les objectifs de la politique énergétique pour 2025-2035, au-delà de la seule question du nucléaire. Il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2653 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2653",
+                "date": "2025-06-24"
+              }
+            }
+          ]
         },
         {
           "titre": "Interdire les vols de nuit",
@@ -159,7 +505,9 @@
             "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
             "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
             "date": "2026-11-06"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         }
       ]
     },
@@ -173,7 +521,9 @@
             "nom": "Mélenchon 2027 — L'Avenir en commun, « À chacun selon ses besoins »",
             "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
             "date": "2026-11-06"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         },
         {
           "titre": "Psychothérapie remboursée pour les moins de 26 ans",
@@ -182,7 +532,9 @@
             "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
             "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
             "date": "2026-11-06"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         }
       ]
     },
@@ -196,7 +548,26 @@
             "nom": "Mélenchon 2027 — L'Avenir en commun, « Élever le niveau d'éducation et de savoirs »",
             "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
             "date": "2026-11-06"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "La France insoumise",
+              "institution": "AN",
+              "date": "2019-02-19",
+              "texte": "Ensemble du projet de loi pour une école de la confiance (première lecture)",
+              "scrutin": "Scrutin n° 1709, 15e législature",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "Ce texte abaissait l'âge de l'instruction obligatoire à 3 ans et instaurait une obligation de formation jusqu'à 18 ans, parmi d'autres mesures. Il ne portait pas sur la gratuité de l'école.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1709 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/1709",
+                "date": "2019-02-19"
+              }
+            }
+          ]
         },
         {
           "titre": "Fin de Parcoursup",
@@ -205,7 +576,42 @@
             "nom": "Mélenchon 2027 — L'Avenir en commun, « Élever le niveau d'éducation et de savoirs »",
             "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
             "date": "2026-11-06"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "La France insoumise",
+              "institution": "AN",
+              "date": "2017-12-19",
+              "texte": "Ensemble du projet de loi relatif à l'orientation et à la réussite des étudiants (première lecture)",
+              "scrutin": "Scrutin n° 351, 15e législature",
+              "vote": "contre",
+              "sens": "meme_sens",
+              "explication": "Cette loi a créé la procédure d'admission dans l'enseignement supérieur mise en œuvre par Parcoursup. Elle a été adoptée.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 351 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/351",
+                "date": "2017-12-19"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "La France insoumise",
+              "institution": "AN",
+              "date": "2021-12-02",
+              "texte": "Article premier de la proposition de loi visant à atténuer les inégalités d'accès à l'enseignement supérieur générées par Parcoursup (première lecture)",
+              "scrutin": "Scrutin n° 4222, 15e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Cette proposition de loi du groupe communiste modifiait le fonctionnement de Parcoursup sans le supprimer. L'article premier a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 4222 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/4222",
+                "date": "2021-12-02"
+              }
+            }
+          ]
         }
       ]
     },
@@ -219,7 +625,42 @@
             "nom": "Mélenchon 2027 — L'Avenir en commun, « Le pouvoir au peuple »",
             "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
             "date": "2026-11-06"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "La France insoumise",
+              "institution": "AN",
+              "date": "2018-07-11",
+              "texte": "Amendement n° 1246 de M. Mélenchon avant l'article premier du projet de loi constitutionnelle pour une démocratie plus représentative, responsable et efficace (première lecture)",
+              "scrutin": "Scrutin n° 1010, 15e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Cet amendement de Jean-Luc Mélenchon permettait à un cinquième des électeurs de demander un référendum sur la convocation d'une Assemblée constituante. Il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1010 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/1010",
+                "date": "2018-07-11"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "La France insoumise",
+              "institution": "AN",
+              "date": "2018-07-11",
+              "texte": "Amendement n° 1248 de M. Mélenchon avant l'article premier du projet de loi constitutionnelle pour une démocratie plus représentative, responsable et efficace (première lecture)",
+              "scrutin": "Scrutin n° 1011, 15e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Cet amendement permettait à l'Assemblée nationale de convoquer une Assemblée constituante, dont le projet de Constitution serait soumis à référendum. Il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1011 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/1011",
+                "date": "2018-07-11"
+              }
+            }
+          ]
         },
         {
           "titre": "Proportionnelle et fin du 49.3",
@@ -228,7 +669,26 @@
             "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
             "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
             "date": "2026-11-06"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "La France insoumise",
+              "institution": "AN",
+              "date": "2021-05-06",
+              "texte": "Article unique de la proposition de loi visant à instaurer la proportionnelle intégrale au scrutin législatif (première lecture)",
+              "scrutin": "Scrutin n° 3749, 15e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Ce texte prévoyait l'élection des députés à la proportionnelle intégrale. Il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3749 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/3749",
+                "date": "2021-05-06"
+              }
+            }
+          ]
         }
       ]
     },
@@ -242,7 +702,58 @@
             "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
             "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
             "date": "2026-11-06"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "La France insoumise",
+              "institution": "AN",
+              "date": "2019-07-23",
+              "texte": "Ensemble du projet de loi autorisant la ratification de l'accord économique et commercial global entre l'Union européenne et le Canada (CETA) et de l'accord de partenariat stratégique UE-Canada (première lecture)",
+              "scrutin": "Scrutin n° 2059, 15e législature",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "Ce texte autorisait la ratification par la France de l'accord de libre-échange entre l'Union européenne et le Canada. Il porte sur un accord précis et non sur un moratoire des règles européennes.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2059 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/2059",
+                "date": "2019-07-23"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "La France insoumise - Nouveau Front Populaire",
+              "institution": "AN",
+              "date": "2025-11-27",
+              "texte": "Proposition de résolution invitant le Gouvernement à s'opposer à l'adoption de l'accord commercial entre l'Union européenne et le Mercosur",
+              "scrutin": "Scrutin n° 4244, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Cette résolution invitait le gouvernement à s'opposer à l'accord de libre-échange UE-Mercosur. Elle a été adoptée.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 4244 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4244",
+                "date": "2025-11-27"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "La France insoumise - Nouveau Front Populaire",
+              "institution": "AN",
+              "date": "2025-01-30",
+              "texte": "Article unique de la proposition de résolution européenne invitant le Gouvernement à refuser la ratification de l'accord commercial entre l'Union européenne et le Mercosur",
+              "scrutin": "Scrutin n° 691, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Cette résolution européenne, déposée par le député insoumis Arnaud Le Gall, invitait le gouvernement à refuser la ratification de l'accord UE-Mercosur. Elle a été adoptée.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 691 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/691",
+                "date": "2025-01-30"
+              }
+            }
+          ]
         },
         {
           "titre": "Réformer le rôle de la BCE",
@@ -251,7 +762,26 @@
             "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
             "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
             "date": "2026-11-06"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "La France insoumise",
+              "institution": "AN",
+              "date": "2020-06-04",
+              "texte": "Proposition de résolution déclarant la nécessité du rachat de la dette publique par la Banque centrale européenne et de sa transformation en dette perpétuelle (article 34-1 de la Constitution)",
+              "scrutin": "Scrutin n° 2752, 15e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Cette résolution du groupe insoumis appelait la Banque centrale européenne à racheter de la dette publique et à la transformer en dette perpétuelle. Elle a été rejetée.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2752 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/2752",
+                "date": "2020-06-04"
+              }
+            }
+          ]
         }
       ]
     },
@@ -265,7 +795,26 @@
             "nom": "Mélenchon 2027 — L'Avenir en commun, « Une France indépendante au service de la paix »",
             "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
             "date": "2026-11-06"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "La France insoumise - NUPES",
+              "institution": "AN",
+              "date": "2022-08-02",
+              "texte": "Ensemble du projet de loi autorisant la ratification des protocoles au Traité de l'Atlantique Nord sur l'accession de la Finlande et de la Suède (première lecture)",
+              "scrutin": "Scrutin n° 184, 16e législature",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "Ce texte autorisait la ratification de l'adhésion de la Finlande et de la Suède à l'OTAN. Il porte sur l'élargissement de l'Alliance et non sur la place de la France en son sein ; il a été adopté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 184 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/184",
+                "date": "2022-08-02"
+              }
+            }
+          ]
         },
         {
           "titre": "Refus des 5 % du PIB pour la défense",
@@ -274,7 +823,58 @@
             "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
             "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
             "date": "2026-11-06"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "La France insoumise",
+              "institution": "AN",
+              "date": "2018-03-27",
+              "texte": "Ensemble du projet de loi relatif à la programmation militaire pour les années 2019 à 2025 (première lecture)",
+              "scrutin": "Scrutin n° 433, 15e législature",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "Cette loi programmait la hausse des crédits militaires pour 2019-2025. Elle ne portait pas sur l'objectif de 5 % du PIB.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 433 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/433",
+                "date": "2018-03-27"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "La France insoumise - Nouveau Front Populaire",
+              "institution": "AN",
+              "date": "2026-07-01",
+              "texte": "Ensemble du projet de loi actualisant la programmation militaire pour les années 2024 à 2030 (texte de la commission mixte paritaire)",
+              "scrutin": "Scrutin n° 7905, 17e législature",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "Ce texte actualisait la programmation militaire 2024-2030 et augmentait les crédits des armées. Il ne fixait pas l'objectif de 5 % du PIB ; il a été adopté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 7905 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7905",
+                "date": "2026-07-01"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "La France insoumise - NUPES",
+              "institution": "AN",
+              "date": "2023-06-07",
+              "texte": "Ensemble du projet de loi relatif à la programmation militaire pour les années 2024 à 2030 (première lecture)",
+              "scrutin": "Scrutin n° 1778, 16e législature",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "Cette loi programmait les dépenses militaires pour 2024-2030. Elle ne portait pas sur l'objectif de 5 % du PIB ; elle a été adoptée.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1778 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/1778",
+                "date": "2023-06-07"
+              }
+            }
+          ]
         }
       ]
     }
@@ -592,5 +1192,34 @@
       "date": "2026-05-03"
     }
   ],
-  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+  "representation": {
+    "statut": "elu",
+    "detail": "Député des Bouches-du-Rhône de juin 2017 à juin 2022, président du groupe La France insoumise ; pour les votes ultérieurs, on cite le groupe insoumis de l'Assemblée nationale.",
+    "groupes": [
+      {
+        "institution": "AN",
+        "nom": "La France insoumise",
+        "depuis": "2017-06-27",
+        "jusqu_a": "2022-06-21"
+      },
+      {
+        "institution": "AN",
+        "nom": "La France insoumise - NUPES",
+        "depuis": "2022-06-28",
+        "jusqu_a": "2024-06-09"
+      },
+      {
+        "institution": "AN",
+        "nom": "La France insoumise - Nouveau Front Populaire",
+        "depuis": "2024-07-18",
+        "jusqu_a": null
+      }
+    ],
+    "source": {
+      "nom": "Datan — Jean-Luc Mélenchon (15e législature)",
+      "url": "https://datan.fr/deputes/bouches-du-rhone-13/depute_jeanluc-melenchon/legislature-15",
+      "date": "2026-12-14"
+    }
+  },
+  "mis_a_jour": "2026-12-14T17:44:11+01:00"
 }
