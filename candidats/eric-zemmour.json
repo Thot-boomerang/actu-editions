@@ -871,7 +871,7 @@
   ],
   "representation": {
     "statut": "groupe",
-    "detail": "Éric Zemmour n'a jamais siégé au Parlement. Reconquête, fondé fin 2021, n'a pas de groupe propre ; on cite les votes de ses élus pendant leur appartenance au parti : Guillaume Peltier, député (9 janvier – 21 juin 2022) ; Stéphane Ravier, sénateur non inscrit (13 février 2022 – 2 septembre 2024) ; au Parlement européen, Jérôme Rivière (19 janvier 2022 – 12 mars 2023), Gilbert Collard (22 janvier – 30 septembre 2022), Maxette Pirbakas (2 février – 9 juillet 2022), Nicolas Bay (15 février 2022 – 15 juillet 2024) et Sarah Knafo (depuis le 16 juillet 2024, groupe Europe des nations souveraines). Jamais la position des groupes ID, ECR, ENS ou non inscrits.",
+    "detail": "N'a jamais siégé au Parlement ; Reconquête, fondé fin 2021, n'a pas de groupe, on cite donc ses élus pendant leur appartenance au parti (un député en 2022, un sénateur de 2022 à 2024, des députés européens depuis 2022, dont Sarah Knafo depuis 2024).",
     "groupes": [
       {
         "institution": "AN",
@@ -898,5 +898,5 @@
       "date": "2026-12-14"
     }
   },
-  "mis_a_jour": "2026-12-14T18:01:51+01:00"
+  "mis_a_jour": "2026-12-14T18:07:16+01:00"
 }

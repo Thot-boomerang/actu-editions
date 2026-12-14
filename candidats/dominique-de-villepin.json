@@ -586,13 +586,13 @@
   ],
   "representation": {
     "statut": "non_represente",
-    "detail": "N'a jamais exercé de mandat parlementaire. La France humaniste, fondée en juin 2025, n'a pas de groupe à l'Assemblée nationale, au Sénat ni au Parlement européen.",
+    "detail": "Dominique de Villepin n'a jamais exercé de mandat parlementaire, et aucun député, sénateur ou député européen n'est identifié comme membre de La France humaniste, fondée en juin 2025 : aucun sénateur n'y est rattaché dans les déclarations pour 2027 et aucun député n'y est rattaché selon datan.fr.",
     "groupes": [],
     "source": {
-      "nom": "Assemblée nationale — Effectif des groupes politiques",
-      "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif",
-      "date": "2026-12-14"
+      "nom": "Sénat — Déclarations de rattachement des sénateurs à un parti ou groupement politique pour 2027 (liste au 30 novembre 2026)",
+      "url": "https://www.senat.fr/fileadmin/cru-1796113076/Senateurs/Declaration_rattachement_parti/Declarations_rattachement_2027.pdf",
+      "date": "2026-12-10"
     }
   },
-  "mis_a_jour": "2026-12-14T17:31:52+01:00"
+  "mis_a_jour": "2026-12-14T18:07:16+01:00"
 }

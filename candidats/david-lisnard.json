@@ -104,7 +104,56 @@
             "date": "2026-12-10"
           },
           "votes_verifies": true,
-          "votes_lies": []
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Nouvelle Énergie (élus au Sénat)",
+              "institution": "Senat",
+              "date": "2026-11-16",
+              "texte": "Amendements identiques n° 323 (commission des affaires sociales), 694 et 1358 rectifié bis portant article additionnel après l'article 35 du projet de loi de financement de la sécurité sociale pour 2027",
+              "scrutin": "Scrutin n° 112, Sénat, session 2026-2027",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Ces amendements rétablissent le calendrier de relèvement de l'âge d'ouverture des droits et de la durée d'assurance prévu par la réforme des retraites de 2023, suspendue jusqu'en 2028. Le texte ne porte pas sur un système mixte.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 112 (session 2026-2027)",
+                "url": "https://www.senat.fr/scrutin-public/2026/scr2026-112.html",
+                "date": "2026-11-16"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Nouvelle Énergie (élus au Sénat)",
+              "institution": "Senat",
+              "date": "2025-11-25",
+              "texte": "Amendements identiques n° 128 rectifié nonies, 155 rectifié ter, 716 (commission des affaires sociales) et 1512 rectifié ter supprimant l'article 45 bis du projet de loi de financement de la sécurité sociale pour 2026",
+              "scrutin": "Scrutin n° 59, Sénat, session 2025-2026",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "L'article 45 bis suspendait la réforme des retraites de 2023 ; sa suppression maintenait le relèvement progressif de l'âge légal à 64 ans.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 59 (session 2025-2026)",
+                "url": "https://www.senat.fr/scrutin-public/2025/scr2025-59.html",
+                "date": "2025-11-25"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Nouvelle Énergie (élus à l'Assemblée nationale)",
+              "institution": "AN",
+              "date": "2025-11-12",
+              "texte": "Article 45 bis (suspension de la réforme des retraites de 2023) du projet de loi de financement de la sécurité sociale pour 2026, première lecture",
+              "scrutin": "Scrutin n° 3684, 17e législature",
+              "vote": "contre",
+              "sens": "meme_sens",
+              "explication": "L'article suspendait jusqu'au 1er janvier 2028 le relèvement de l'âge légal de départ prévu par la réforme de 2023 ; il a été adopté par 255 voix contre 146.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3684 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3684",
+                "date": "2025-11-12"
+              }
+            }
+          ]
         },
         {
           "titre": "Désindexation partielle des pensions au-dessus de 2 200 euros",
@@ -115,7 +164,56 @@
             "date": "2026-12-10"
           },
           "votes_verifies": true,
-          "votes_lies": []
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Nouvelle Énergie (élus au Sénat)",
+              "institution": "Senat",
+              "date": "2026-11-16",
+              "texte": "Amendements identiques n° 444 rectifié, 794, 960, 1248, 1617 et 1761 (commission des affaires sociales) supprimant l'article 35 du projet de loi de financement de la sécurité sociale pour 2027",
+              "scrutin": "Scrutin n° 111, Sénat, session 2026-2027",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "L'article 35 prévoyait pour 2027 un gel de la revalorisation des pensions de retraite au-delà d'un seuil de 1 260 euros ; les amendements le suppriment. Le seuil diffère de celui de la proposition (2 200 euros).",
+              "source": {
+                "nom": "Sénat — Scrutin n° 111 (session 2026-2027)",
+                "url": "https://www.senat.fr/scrutin-public/2026/scr2026-111.html",
+                "date": "2026-11-16"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Nouvelle Énergie (élus au Sénat)",
+              "institution": "Senat",
+              "date": "2025-11-25",
+              "texte": "Amendements identiques n° 126 rectifié septies, 715 rectifié (commission des affaires sociales) et 1258 rectifié ter rétablissant l'article 44 du projet de loi de financement de la sécurité sociale pour 2026",
+              "scrutin": "Scrutin n° 57, Sénat, session 2025-2026",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "L'amendement n° 715 rectifié gèle en 2026 les pensions de retraite de base, sauf pour les assurés dont le total des pensions ne dépasse pas 1 400 euros brut par mois, qui restent revalorisées. Le seuil diffère de celui de la proposition (2 200 euros).",
+              "source": {
+                "nom": "Sénat — Scrutin n° 57 (session 2025-2026)",
+                "url": "https://www.senat.fr/scrutin-public/2025/scr2025-57.html",
+                "date": "2025-11-25"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Nouvelle Énergie (élus à l'Assemblée nationale)",
+              "institution": "AN",
+              "date": "2025-11-12",
+              "texte": "Amendement de suppression n° 706 et amendements identiques à l'article 44 du projet de loi de financement de la sécurité sociale pour 2026, première lecture",
+              "scrutin": "Scrutin n° 3685, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "L'article 44 prévoyait de ne pas revaloriser en 2026 les pensions de retraite de base et la plupart des prestations sociales, sans seuil de revenu ; l'amendement de suppression a été adopté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3685 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3685",
+                "date": "2025-11-12"
+              }
+            }
+          ]
         }
       ]
     },
@@ -131,7 +229,40 @@
             "date": "2026-12-14"
           },
           "votes_verifies": true,
-          "votes_lies": []
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Nouvelle Énergie (élus au Sénat)",
+              "institution": "Senat",
+              "date": "2026-12-04",
+              "texte": "Crédits de la mission « Justice » figurant à l'état B du projet de loi de finances pour 2027",
+              "scrutin": "Scrutin n° 225, Sénat, session 2026-2027",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Vote sur les crédits annuels de la justice pour 2027, sans programmation pluriannuelle ni objectif de rattrapage de la moyenne européenne.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 225 (session 2026-2027)",
+                "url": "https://www.senat.fr/scrutin-public/2026/scr2026-225.html",
+                "date": "2026-12-04"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Nouvelle Énergie (élus au Sénat)",
+              "institution": "Senat",
+              "date": "2023-12-11",
+              "texte": "Crédits de la mission « Justice » figurant à l'état B du projet de loi de finances pour 2024",
+              "scrutin": "Scrutin n° 97, Sénat, session 2023-2024",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Vote sur les crédits annuels de la justice pour 2024, sans lien direct avec un plan de remise à niveau de la police.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 97 (session 2023-2024)",
+                "url": "https://www.senat.fr/scrutin-public/2023/scr2023-97.html",
+                "date": "2023-12-11"
+              }
+            }
+          ]
         }
       ]
     },
@@ -147,7 +278,40 @@
             "date": "2026-12-10"
           },
           "votes_verifies": true,
-          "votes_lies": []
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Nouvelle Énergie (élus au Sénat)",
+              "institution": "Senat",
+              "date": "2023-12-19",
+              "texte": "Ensemble du texte élaboré par la commission mixte paritaire sur le projet de loi pour contrôler l'immigration, améliorer l'intégration",
+              "scrutin": "Scrutin n° 109, Sénat, session 2023-2024",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Le texte prévoyait notamment un débat annuel au Parlement pour fixer des quotas migratoires pluriannuels (article 1er), disposition censurée en partie par le Conseil constitutionnel le 25 janvier 2024 ; il ne fixait pas de plafond chiffré.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 109 (session 2023-2024)",
+                "url": "https://www.senat.fr/scrutin-public/2023/scr2023-109.html",
+                "date": "2023-12-19"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Nouvelle Énergie (élus au Sénat)",
+              "institution": "Senat",
+              "date": "2023-11-14",
+              "texte": "Ensemble du projet de loi pour contrôler l'immigration, améliorer l'intégration (première lecture)",
+              "scrutin": "Scrutin n° 43, Sénat, session 2023-2024",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Le texte adopté par le Sénat introduisait la fixation par le Parlement de quotas d'admission au séjour, sans plafond chiffré, parmi de nombreuses autres mesures.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 43 (session 2023-2024)",
+                "url": "https://www.senat.fr/scrutin-public/2023/scr2023-43.html",
+                "date": "2023-11-14"
+              }
+            }
+          ]
         },
         {
           "titre": "Retrait de la nationalité en cas de délits graves",
@@ -174,7 +338,56 @@
             "date": "2026-12-08"
           },
           "votes_verifies": true,
-          "votes_lies": []
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Nouvelle Énergie (élus au Sénat)",
+              "institution": "Senat",
+              "date": "2025-07-08",
+              "texte": "Ensemble de la proposition de loi portant programmation nationale et simplification normative dans le secteur économique de l'énergie (deuxième lecture)",
+              "scrutin": "Scrutin n° 347, Sénat, session 2024-2025",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Proposition de loi sénatoriale de programmation de l'énergie qui fixe notamment des objectifs de relance de la production nucléaire.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 347 (session 2024-2025)",
+                "url": "https://www.senat.fr/scrutin-public/2024/scr2024-347.html",
+                "date": "2025-07-08"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Nouvelle Énergie (élus au Sénat)",
+              "institution": "Senat",
+              "date": "2024-10-16",
+              "texte": "Ensemble de la proposition de loi portant programmation nationale et simplification normative dans le secteur économique de l'énergie (première lecture)",
+              "scrutin": "Scrutin n° 10, Sénat, session 2024-2025",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Le texte visait plus de 60 % de nucléaire dans la production d'énergie en 2030 et 27 gigawatts de capacités nucléaires nouvelles d'ici 2050.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 10 (session 2024-2025)",
+                "url": "https://www.senat.fr/scrutin-public/2024/scr2024-10.html",
+                "date": "2024-10-16"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Nouvelle Énergie (élus à l'Assemblée nationale)",
+              "institution": "AN",
+              "date": "2025-06-24",
+              "texte": "Ensemble de la proposition de loi portant programmation nationale pour l'énergie et le climat pour les années 2025 à 2035, première lecture",
+              "scrutin": "Scrutin n° 2653, 17e législature",
+              "vote": "abstention",
+              "sens": "nuance",
+              "explication": "Même proposition de loi, modifiée en séance à l'Assemblée (notamment par un moratoire sur l'éolien et le solaire) ; elle a été rejetée par 377 voix contre 142.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2653 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2653",
+                "date": "2025-06-24"
+              }
+            }
+          ]
         }
       ]
     },
@@ -190,7 +403,40 @@
             "date": "2026-12-10"
           },
           "votes_verifies": true,
-          "votes_lies": []
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Nouvelle Énergie (élus au Sénat)",
+              "institution": "Senat",
+              "date": "2025-05-13",
+              "texte": "Ensemble de la proposition de loi visant à améliorer l'accès aux soins dans les territoires",
+              "scrutin": "Scrutin n° 277, Sénat, session 2024-2025",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Le texte conditionne l'installation de nouveaux médecins dans les zones les mieux dotées à un exercice à temps partiel dans des zones en déficit ; il ne prévoit pas un conventionnement modulé par zone.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 277 (session 2024-2025)",
+                "url": "https://www.senat.fr/scrutin-public/2024/scr2024-277.html",
+                "date": "2025-05-13"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Nouvelle Énergie (élus au Sénat)",
+              "institution": "Senat",
+              "date": "2023-10-24",
+              "texte": "Amendement n° 44 rectifié bis (M. Sautarel) portant article additionnel après l'article 2 bis de la proposition de loi visant à améliorer l'accès aux soins par l'engagement territorial des professionnels",
+              "scrutin": "Scrutin n° 12, Sénat, session 2023-2024",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "L'amendement, rejeté, prévoyait à titre expérimental que, dans les zones à fort excédent d'offre de soins, le conventionnement d'un médecin libéral ne puisse intervenir qu'en remplacement d'un médecin cessant son activité.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 12 (session 2023-2024)",
+                "url": "https://www.senat.fr/scrutin-public/2023/scr2023-12.html",
+                "date": "2023-10-24"
+              }
+            }
+          ]
         },
         {
           "titre": "Sécurité sociale : l'exemple néerlandais",
@@ -287,7 +533,56 @@
             "date": "2026-11-27"
           },
           "votes_verifies": true,
-          "votes_lies": []
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Nouvelle Énergie (élus à l'Assemblée nationale)",
+              "institution": "AN",
+              "date": "2026-07-01",
+              "texte": "Ensemble du projet de loi actualisant la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense (texte de la commission mixte paritaire)",
+              "scrutin": "Scrutin n° 7905, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Le texte actualise la loi de programmation militaire 2024-2030 en relevant les moyens prévus pour les armées ; adopté par 375 voix contre 113.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 7905 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7905",
+                "date": "2026-07-01"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Nouvelle Énergie (élus au Sénat)",
+              "institution": "Senat",
+              "date": "2026-06-30",
+              "texte": "Ensemble du texte élaboré par la commission mixte paritaire sur le projet de loi actualisant la programmation militaire pour les années 2024 à 2030",
+              "scrutin": "Scrutin n° 323, Sénat, session 2025-2026",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Vote final du Sénat sur l'actualisation de la programmation militaire 2024-2030, qui relève les moyens prévus pour les armées.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 323 (session 2025-2026)",
+                "url": "https://www.senat.fr/scrutin-public/2025/scr2025-323.html",
+                "date": "2026-06-30"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Nouvelle Énergie (élus à l'Assemblée nationale)",
+              "institution": "AN",
+              "date": "2026-05-19",
+              "texte": "Ensemble du projet de loi actualisant la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense, première lecture",
+              "scrutin": "Scrutin n° 6736, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Première lecture du même texte à l'Assemblée, adopté par 440 voix contre 122.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 6736 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/6736",
+                "date": "2026-05-19"
+              }
+            }
+          ]
         }
       ]
     }
@@ -503,14 +798,27 @@
     }
   ],
   "representation": {
-    "statut": "non_represente",
-    "detail": "N'a jamais siégé au Parlement. Nouvelle Énergie n'a pas de groupe à l'Assemblée nationale, au Sénat ni au Parlement européen.",
-    "groupes": [],
+    "statut": "groupe",
+    "detail": "N'a jamais siégé au Parlement ; Nouvelle Énergie n'a pas de groupe, on cite donc ses parlementaires dont l'appartenance au parti est attestée (la députée Alexandra Martin depuis mars 2024, des sénateurs depuis octobre 2023), chacun à partir de cette date.",
+    "groupes": [
+      {
+        "institution": "AN",
+        "nom": "Nouvelle Énergie (élus à l'Assemblée nationale)",
+        "depuis": "2024-03-23",
+        "jusqu_a": null
+      },
+      {
+        "institution": "Senat",
+        "nom": "Nouvelle Énergie (élus au Sénat)",
+        "depuis": "2023-10-03",
+        "jusqu_a": null
+      }
+    ],
     "source": {
-      "nom": "Assemblée nationale — Effectif des groupes politiques",
-      "url": "https://www2.assemblee-nationale.fr/instances/liste/groupes_politiques/effectif",
-      "date": "2026-12-14"
+      "nom": "Public Sénat — De 15 à 20 sénateurs derrière David Lisnard : qui sont les soutiens du candidat Nouvelle Énergie au Sénat ?",
+      "url": "https://www.publicsenat.fr/actualites/politique/de-15-a-20-senateurs-derriere-david-lisnard-qui-sont-les-soutiens-du-candidat-nouvelle-energie-au-senat",
+      "date": "2026-11-27"
     }
   },
-  "mis_a_jour": "2026-12-14T17:31:52+01:00"
+  "mis_a_jour": "2026-12-14T18:07:16+01:00"
 }
