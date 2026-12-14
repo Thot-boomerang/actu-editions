@@ -6,7 +6,7 @@
   "couleur": "#8E2936",
   "statut": "pressenti",
   "declare_le": null,
-  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Bernard_Cazeneuve%2C_%2842399145362%29_%28cropped%29.jpg",
+  "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/bernard-cazeneuve.jpg",
   "parrainages": null,
   "en_bref": "Ancien Premier ministre (2016-2017) et ancien ministre de l'Intérieur sous François Hollande, il a quitté le PS en 2022 et fondé La Convention. Le 16 juillet 2026, dans Le Parisien, il a dit « présenter sa candidature » et a publié une « Lettre aux Français » de 86 pages, tout en refusant la primaire socialiste. Son entourage a parlé d'une « étape supplémentaire », pas d'une déclaration formelle.",
   "sources": [
@@ -69,5 +69,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "photo_source": "Wikimedia Commons — fichier « Bernard_Cazeneuve,_(42399145362)_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:Bernard_Cazeneuve%2C_%2842399145362%29_%28cropped%29.jpg)"
 }

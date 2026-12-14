@@ -6,7 +6,7 @@
   "couleur": "#1E8449",
   "statut": "declare",
   "declare_le": "2025-11-25",
-  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Delphine_Batho_%28cropped-2%29.png",
+  "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/delphine-batho.jpg",
   "parrainages": null,
   "en_bref": "Députée des Deux-Sèvres, présidente de Génération écologie et ancienne ministre de l'Écologie (2012-2013). Elle a annoncé sa candidature le 25 novembre 2025 dans L'Obs, en refusant une primaire de la gauche, et a été investie par son parti le 6 juin 2026. Elle défend une « écologie de gouvernement ». Elle est à environ 1 % ou moins dans les sondages.",
   "sources": [
@@ -64,5 +64,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "photo_source": "Wikimedia Commons — fichier « Delphine_Batho_(cropped-2).png » (https://commons.wikimedia.org/wiki/File:Delphine_Batho_%28cropped-2%29.png)"
 }

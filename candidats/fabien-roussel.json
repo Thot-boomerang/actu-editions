@@ -6,7 +6,7 @@
   "couleur": "#8E1B1B",
   "statut": "declare",
   "declare_le": "2026-09-06",
-  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Roussel_Fabien_1.jpg",
+  "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/fabien-roussel.jpg",
   "parrainages": null,
   "en_bref": "Secrétaire national du PCF et maire de Saint-Amand-les-Eaux (Nord), déjà candidat en 2022 (2,28 %). Sa candidature a été approuvée par 72 % des militants communistes lors d'un vote du 3 au 6 septembre 2026, puis officialisée au 20 h de TF1 le 6 septembre. Il refuse toute primaire et se présente de façon autonome face à Mélenchon. Il est autour de 1 à 3 % dans les sondages.",
   "sources": [
@@ -39,5 +39,6 @@
       "date": "2026-12-13"
     }
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "photo_source": "Wikimedia Commons — fichier « Roussel_Fabien_1.jpg » (https://commons.wikimedia.org/wiki/File:Roussel_Fabien_1.jpg)"
 }

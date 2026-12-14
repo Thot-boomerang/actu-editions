@@ -6,7 +6,7 @@
   "couleur": "#008B8B",
   "statut": "declare",
   "declare_le": "2024-09-03",
-  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/%C3%89douard_Philippe_%C3%A0_Ch%C3%A2lons-en-Champagne_en_2023._%28cropped%29.jpg",
+  "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/edouard-philippe.jpg",
   "parrainages": null,
   "en_bref": "Maire du Havre, Premier ministre d'Emmanuel Macron de 2017 à 2020 et fondateur du parti Horizons (centre droit), Édouard Philippe est candidat déclaré depuis le 3 septembre 2024. Son programme « Croire en nous », mis en ligne le 30 novembre 2026, propose notamment la retraite à 65 ans avec 45 ans de cotisation, la division par deux de l'immigration légale et aucun nouvel impôt pendant cinq ans. Il refuse une primaire de la droite et du centre, réclamée par Gabriel Attal, Bruno Retailleau et David Lisnard, mais accepte un débat entre les quatre candidats. Distancé par David Lisnard dans plusieurs sondages, il a écarté tout retrait le 3 décembre 2026.",
   "bio": "Né le 28 novembre 1970 à Rouen, Édouard Philippe est avocat de formation, selon la fiche de l'Assemblée nationale. Haut fonctionnaire, il devient adjoint au maire du Havre en 2001, directeur général de l'UMP en 2002, puis maire du Havre en 2010.\n\nDéputé de la 7e circonscription de Seine-Maritime de mars 2012 à juin 2017, il siège au groupe UMP puis Les Républicains. Emmanuel Macron le nomme Premier ministre en mai 2017 : il le reste jusqu'en juillet 2020, période marquée notamment par la crise du Covid-19.\n\nRéélu maire du Havre en 2020, il fonde Horizons en 2021. Il prend ses distances avec Emmanuel Macron après la dissolution de 2024, puis annonce sa candidature à la présidentielle dans *Le Point* le 3 septembre 2024. Le 1er octobre 2026, il quitte la présidence exécutive d'Horizons pour, selon son équipe, rassembler au-delà de son parti.\n\nEn décembre 2026, il publie le livre *Le Pari de la vérité* (JC Lattès) et dit avoir contracté un prêt personnel de dix millions d'euros pour financer sa campagne, selon franceinfo. Son prochain grand meeting est annoncé le 24 janvier 2027 à Arras.",
@@ -1386,5 +1386,6 @@
       "date": "2026-11-27"
     }
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "photo_source": "Wikimedia Commons — fichier « Édouard_Philippe_à_Châlons-en-Champagne_en_2023._(cropped).jpg » (https://commons.wikimedia.org/wiki/File:%C3%89douard_Philippe_%C3%A0_Ch%C3%A2lons-en-Champagne_en_2023._%28cropped%29.jpg)"
 }

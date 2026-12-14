@@ -6,7 +6,7 @@
   "couleur": "#8E2957",
   "statut": "retire",
   "declare_le": null,
-  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/J%C3%A9r%C3%B4me_Guedj_2010.jpg",
+  "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/jerome-guedj.jpg",
   "parrainages": null,
   "en_bref": "Député PS de l'Essonne, candidat depuis février 2026. Il a été éliminé à la primaire de la gauche sociale-démocrate le 11 octobre 2026 (environ 5,8 %).",
   "sources": [
@@ -39,5 +39,6 @@
       "date": "2026-12-12"
     }
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "photo_source": "Wikimedia Commons — fichier « Jérôme_Guedj_2010.jpg » (https://commons.wikimedia.org/wiki/File:J%C3%A9r%C3%B4me_Guedj_2010.jpg)"
 }

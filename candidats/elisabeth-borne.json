@@ -6,7 +6,7 @@
   "couleur": "#718E29",
   "statut": "pressenti",
   "declare_le": null,
-  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/La_Premi%C3%A8re_ministre_fran%C3%A7aise_%C3%89lisabeth_Borne_%28cropped%29.jpg",
+  "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/elisabeth-borne.jpg",
   "parrainages": null,
   "en_bref": "Ancienne Première ministre (2022-2024), députée du Calvados. Interrogée sur une primaire du bloc central, elle a dit avoir « des idées à porter au débat », sans se déclarer. Le 13 novembre 2026, elle a appelé à un rassemblement « de Bernard Cazeneuve à Xavier Bertrand » et écarté une primaire allant jusqu'à David Lisnard.",
   "sources": [
@@ -39,5 +39,6 @@
       "date": "2026-12-11"
     }
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "photo_source": "Wikimedia Commons — fichier « La_Première_ministre_française_Élisabeth_Borne_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:La_Premi%C3%A8re_ministre_fran%C3%A7aise_%C3%89lisabeth_Borne_%28cropped%29.jpg)"
 }

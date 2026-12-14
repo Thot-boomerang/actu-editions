@@ -6,7 +6,7 @@
   "couleur": "#A0522D",
   "statut": "declare",
   "declare_le": "2026-11-10",
-  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Portrait_d%27%C3%89ric_Zemmour%2C_avril_2022.jpg",
+  "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/eric-zemmour.jpg",
   "parrainages": null,
   "en_bref": "Président de **Reconquête**, parti d'extrême droite qu'il a fondé en 2021, ancien journaliste politique et chroniqueur de télévision.\nCandidature officialisée le **10 novembre 2026** au journal de 20 heures de TF1 ; il avait fini 4e de la présidentielle de 2022 (7,07 %).\nPriorités affichées : « deux millions d'immigrés en moins » en un quinquennat et un plan de 280 milliards d'euros d'économies par an.\nCrédité d'environ 3 % des intentions de vote fin novembre 2026 ; il dit avoir 300 à 350 promesses de parrainage sur les 500 nécessaires.\nPlusieurs fois condamné définitivement, notamment pour complicité de provocation à la haine et pour contestation de crime contre l'humanité.",
   "bio": "Né le 31 août 1958 à Montreuil, diplômé de l'Institut d'études politiques de Paris en 1979, Éric Zemmour a fait carrière dans le journalisme politique : au *Quotidien de Paris* à partir de 1986, puis au *Figaro* à partir de 1996. Il devient un chroniqueur de télévision et de radio connu du grand public, notamment dans « On n'est pas couché » sur France 2 (2006-2011), sur RTL (2010-2019) et dans « Face à l'info » sur CNews (2019-2021). Il est aussi l'auteur d'essais, dont *Le Suicide français* (2014).\n\nEntré en politique en 2021, il fonde le parti **Reconquête** et se présente à la présidentielle de 2022, où il termine quatrième du premier tour avec 7,07 % des voix. Aux législatives de juin 2022, il est battu au premier tour dans le Var. Il n'a jamais exercé de mandat de parlementaire. Aux européennes de 2024, la liste Reconquête, conduite par Marion Maréchal (qui a quitté le parti ensuite), obtient 5,47 % et cinq élus, dont sa compagne Sarah Knafo, vice-présidente du parti.\n\nLe 17 septembre 2026, sur BFMTV, il annonce qu'il sera candidat en 2027, sans déclaration formelle. Il officialise sa candidature le 10 novembre 2026 sur TF1, avec pour objectif de « conserver une France française », et lance sa campagne à Toulon le 21 novembre. Il présente 2027 comme sa « dernière campagne » et décrit une « campagne d'un tandem » avec Sarah Knafo, qui la dirige. Il souhaite participer à une primaire de la droite, ce que refusent Gabriel Attal et Bruno Retailleau.\n\nIl a été condamné à plusieurs reprises, notamment pour provocation à la haine ou injure à caractère raciste. Il se dit « victime d'un harcèlement judiciaire » pour des « délits d'opinions ».",
@@ -951,5 +951,6 @@
       "date": "2026-11-23"
     }
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "photo_source": "Wikimedia Commons — fichier « Portrait_d'Éric_Zemmour,_avril_2022.jpg » (https://commons.wikimedia.org/wiki/File:Portrait_d%27%C3%89ric_Zemmour%2C_avril_2022.jpg)"
 }

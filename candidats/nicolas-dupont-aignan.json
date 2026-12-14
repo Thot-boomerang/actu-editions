@@ -6,7 +6,7 @@
   "couleur": "#34495E",
   "statut": "declare",
   "declare_le": "2025-03-08",
-  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Nicolas_Dupont-Aignan%2C_homme_politique_fran%C3%A7ais.jpg",
+  "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/nicolas-dupont-aignan.jpg",
   "parrainages": null,
   "en_bref": "Président de Debout la France et maire de Yerres (Essonne), candidat à chaque présidentielle depuis 2012 (2017 : 4,7 %). Il a annoncé en mars 2025 une quatrième candidature, centrée sur la sortie de l'Union européenne. Franceinfo le classe à droite (souverainiste). Il est autour de 1 à 3 % dans les sondages.",
   "sources": [
@@ -69,5 +69,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "photo_source": "Wikimedia Commons — fichier « Nicolas_Dupont-Aignan,_homme_politique_français.jpg » (https://commons.wikimedia.org/wiki/File:Nicolas_Dupont-Aignan%2C_homme_politique_fran%C3%A7ais.jpg)"
 }

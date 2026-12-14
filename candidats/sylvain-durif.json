@@ -6,7 +6,7 @@
   "couleur": "#298E5B",
   "statut": "declare",
   "declare_le": null,
-  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Sylvain_Durif%2C_sur_une_aire_d%27autoroute%2C_en_2013.png",
+  "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/sylvain-durif.jpg",
   "parrainages": null,
   "en_bref": "Personnalité médiatique sans parti (mouvement Elvita), il a annoncé sa candidature fin août 2026 dans une vidéo.",
   "sources": [
@@ -24,5 +24,6 @@
     "etiquette": "Non classé",
     "note": "Une seule source sur ses positions : pas d'estimation possible."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "photo_source": "Wikimedia Commons — fichier « Sylvain_Durif,_sur_une_aire_d'autoroute,_en_2013.png » (https://commons.wikimedia.org/wiki/File:Sylvain_Durif%2C_sur_une_aire_d%27autoroute%2C_en_2013.png)"
 }

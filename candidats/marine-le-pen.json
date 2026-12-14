@@ -6,7 +6,7 @@
   "couleur": "#1B2A6B",
   "statut": "declare",
   "declare_le": "2026-07-07",
-  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Marine_Le_Pen_2025_%28cropped%29.jpg",
+  "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/marine-le-pen.jpg",
   "parrainages": null,
   "en_bref": "Députée du Pas-de-Calais depuis 2017 et ancienne présidente du Front national, devenu Rassemblement national (RN, extrême droite), Marine Le Pen est la candidate du RN à la présidentielle de 2027. Elle a annoncé sa candidature le 7 juillet 2026 sur TF1, après sa condamnation en appel dans l'affaire des assistants parlementaires du FN. Son pourvoi en cassation suspend sa peine ; la Cour de cassation examine ses questions prioritaires de constitutionnalité le mercredi 16 décembre 2026. Elle a déjà atteint le second tour en 2017 et en 2022, et annonce qu'elle nommerait Jordan Bardella Premier ministre.",
   "bio": "Marine Le Pen est née le 5 août 1968 à Neuilly-sur-Seine (Hauts-de-Seine). Avocate de formation, elle est la fille de Jean-Marie Le Pen, fondateur du Front national (FN), avec qui elle a ensuite rompu.\n\nDéputée européenne de 2004 à 2017, elle prend la tête du FN en 2011 et le rebaptise Rassemblement national. Elle quitte la présidence du parti en 2021 ; Jordan Bardella lui succède en novembre 2022. Candidate à l'élection présidentielle, elle accède au second tour en 2017 puis en 2022, où elle obtient 41,45 % des suffrages exprimés face à Emmanuel Macron.\n\nÉlue députée de la 11e circonscription du Pas-de-Calais en 2017, réélue en 2022 et en 2024, elle préside le groupe RN à l'Assemblée nationale de juin 2022 à octobre 2026, date à laquelle Sébastien Chenu prend la présidence du groupe.\n\nLe 7 juillet 2026, la cour d'appel de Paris la condamne pour détournement de fonds publics européens à trois ans de prison dont un an ferme aménageable, 100 000 euros d'amende et 45 mois d'inéligibilité dont 15 ferme. Elle se pourvoit en cassation, annonce sa candidature le soir même sur TF1 et lance sa campagne au congrès du RN à Orléans, les 24 et 25 octobre 2026.",
@@ -1241,5 +1241,6 @@
       "date": "2026-12-11"
     }
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "photo_source": "Wikimedia Commons — fichier « Marine_Le_Pen_2025_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_2025_%28cropped%29.jpg)"
 }

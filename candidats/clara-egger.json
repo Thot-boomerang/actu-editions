@@ -6,7 +6,7 @@
   "couleur": "#8E294B",
   "statut": "declare",
   "declare_le": null,
-  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clara_Egger.jpg",
+  "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/clara-egger.jpg",
   "parrainages": null,
   "en_bref": "Politologue, elle porte la candidature de Solution démocratique, mouvement qui milite pour le référendum d'initiative citoyenne. Elle a déclaré une nouvelle candidature en 2026.",
   "sources": [
@@ -24,5 +24,6 @@
     "etiquette": "Non classé",
     "note": "Positions connues seulement sur les institutions (RIC, décentralisation) : pas assez d'éléments pour la placer sur l'axe gauche-droite."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "photo_source": "Wikimedia Commons — fichier « Clara_Egger.jpg » (https://commons.wikimedia.org/wiki/File:Clara_Egger.jpg)"
 }

@@ -6,7 +6,7 @@
   "couleur": "#5A6BD0",
   "statut": "pressenti",
   "declare_le": null,
-  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/MEP_Jordan_Bardella.jpg",
+  "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/jordan-bardella.jpg",
   "parrainages": null,
   "en_bref": "Président du Rassemblement national (RN, extrême droite) depuis novembre 2022 et député européen depuis 2019, Jordan Bardella n'est pas candidat à la présidentielle de 2027 : Marine Le Pen est la candidate du RN. Elle annonce qu'elle le nommerait Premier ministre si elle était élue. En avril 2025, il avait déclaré qu'il serait le candidat du RN si Marine Le Pen était empêchée ; la Cour de cassation doit encore statuer sur le pourvoi de celle-ci. Réélu à la tête du RN le 24 octobre 2026, il copréside le groupe Patriotes pour l'Europe au Parlement européen.",
   "bio": "Jordan Bardella est né le 13 septembre 1995 à Drancy (Seine-Saint-Denis). Il a grandi dans une cité HLM de la périphérie parisienne.\n\nTête de liste du Rassemblement national aux élections européennes de 2019, où le RN arrive en tête, il est élu député européen et siège dans le groupe Identité et démocratie. Président par intérim du RN pendant un an, il est élu président du parti le 5 novembre 2022, à 27 ans, avec environ 85 % des voix des adhérents face à Louis Aliot ; il succède à Marine Le Pen.\n\nRéélu au Parlement européen en 2024, il préside à partir du 16 juillet 2024 le groupe Patriotes pour l'Europe, qu'il copréside depuis le 20 octobre 2026. Le 24 octobre 2026, seul candidat, il est reconduit à la présidence du RN avec 98,98 % des voix lors du congrès d'Orléans.\n\nMarine Le Pen, candidate du RN pour 2027, a confirmé qu'elle le nommerait à Matignon en cas de victoire. Depuis fin septembre 2026, il conteste être l'auteur d'écrits antisémites que lui attribuent Mediapart et Le Monde.",
@@ -745,5 +745,6 @@
       "date": "2026-12-11"
     }
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "photo_source": "Wikimedia Commons — fichier « MEP_Jordan_Bardella.jpg » (https://commons.wikimedia.org/wiki/File:MEP_Jordan_Bardella.jpg)"
 }

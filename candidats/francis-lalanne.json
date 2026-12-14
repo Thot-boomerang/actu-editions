@@ -6,7 +6,7 @@
   "couleur": "#42298E",
   "statut": "declare",
   "declare_le": null,
-  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Lalanne_2021_%28cropped%29.jpg",
+  "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/francis-lalanne.jpg",
   "parrainages": null,
   "en_bref": "Chanteur, il a annoncé sa candidature en août 2026. Il fait campagne avec l'humoriste Dieudonné, plusieurs fois condamné pour provocation à la haine raciale, qu'il voudrait nommer Premier ministre. Plusieurs préfectures ont tenté d'interdire leurs réunions. Il a été condamné le 8 octobre 2026 pour abandon de famille et a fait appel.",
   "sources": [
@@ -54,5 +54,6 @@
     ],
     "note": "Candidat sans étiquette : pas de note d'experts ni de classement de parti."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "photo_source": "Wikimedia Commons — fichier « Lalanne_2021_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:Lalanne_2021_%28cropped%29.jpg)"
 }

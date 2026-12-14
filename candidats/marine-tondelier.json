@@ -6,7 +6,7 @@
   "couleur": "#2E7D32",
   "statut": "retire",
   "declare_le": null,
-  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Huma2023MarineTondelier_%28cropped%29.jpg",
+  "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/marine-tondelier.jpg",
   "parrainages": null,
   "en_bref": "Secrétaire nationale des Écologistes. Candidate déclarée depuis l'automne 2025, elle a retiré sa candidature après l'accord de coalition avec La France insoumise, approuvé le 13 décembre 2026 par 67 % des adhérents de son parti. Les Écologistes soutiennent donc Jean-Luc Mélenchon. Ce ralliement divise le parti (critiques de Yannick Jadot et Noël Mamère).",
   "sources": [
@@ -39,5 +39,6 @@
       "date": "2026-12-14"
     }
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "photo_source": "Wikimedia Commons — fichier « Huma2023MarineTondelier_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:Huma2023MarineTondelier_%28cropped%29.jpg)"
 }

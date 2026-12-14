@@ -6,7 +6,7 @@
   "couleur": "#298E70",
   "statut": "retire",
   "declare_le": null,
-  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Karim_Bouamrane_en_2026_%28cropped%29.jpg",
+  "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/karim-bouamrane.jpg",
   "parrainages": null,
   "en_bref": "Maire PS de Saint-Ouen-sur-Seine (Seine-Saint-Denis), candidat depuis juin 2026 en dehors de la primaire socialiste. Il a annoncé le 3 décembre 2026 sur BFMTV/RMC le retrait de sa candidature et son soutien à Raphaël Glucksmann.",
   "sources": [
@@ -39,5 +39,6 @@
       "date": "2026-12-12"
     }
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "photo_source": "Wikimedia Commons — fichier « Karim_Bouamrane_en_2026_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:Karim_Bouamrane_en_2026_%28cropped%29.jpg)"
 }

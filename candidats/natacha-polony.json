@@ -6,7 +6,7 @@
   "couleur": "#8E44AD",
   "statut": "declare",
   "declare_le": "2026-10-14",
-  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Natacha_Polony_Cannes_2015.jpg",
+  "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/natacha-polony.jpg",
   "parrainages": null,
   "en_bref": "Journaliste et essayiste, ancienne directrice de la rédaction de Marianne (2018-2024). Elle a annoncé sa candidature le 14 octobre 2026 sur France Inter, avec un projet centré sur la souveraineté et la production nationale. Elle est soutenue par Jean-Pierre Chevènement, le MRC et République souveraine. Elle est autour de 1 à 3 % dans les sondages.",
   "sources": [
@@ -59,5 +59,6 @@
     ],
     "note": "Candidat sans étiquette : pas de note d'experts ni de classement de parti."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "photo_source": "Wikimedia Commons — fichier « Natacha_Polony_Cannes_2015.jpg » (https://commons.wikimedia.org/wiki/File:Natacha_Polony_Cannes_2015.jpg)"
 }

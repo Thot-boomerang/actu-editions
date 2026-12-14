@@ -6,7 +6,7 @@
   "couleur": "#29468E",
   "statut": "declare",
   "declare_le": null,
-  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Fran%C3%A7ois_ASSELINEAU.jpg",
+  "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/francois-asselineau.jpg",
   "parrainages": null,
   "en_bref": "Fondateur et président de l'UPR, parti souverainiste qui prône la sortie de l'UE, de l'euro et de l'OTAN. Candidat en 2017 (0,92 %), il n'avait pas obtenu ses parrainages en 2012 ni en 2022. Il est de nouveau candidat pour 2027. Il a été renvoyé devant le tribunal correctionnel pour harcèlement et agressions sexuels sur deux collaborateurs, ce qu'il conteste.",
   "sources": [
@@ -54,5 +54,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "photo_source": "Wikimedia Commons — fichier « François_ASSELINEAU.jpg » (https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_ASSELINEAU.jpg)"
 }

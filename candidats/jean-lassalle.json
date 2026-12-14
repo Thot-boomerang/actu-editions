@@ -6,7 +6,7 @@
   "couleur": "#8E2929",
   "statut": "declare",
   "declare_le": null,
-  "photo_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Jean_Lassalle.jpg",
+  "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/jean-lassalle.jpg",
   "parrainages": null,
   "en_bref": "Ancien député des Pyrénées-Atlantiques (2002-2022) et ancien maire de Lourdios-Ichère, candidat en 2017 (1,21 %) et 2022 (3,13 %). Il veut se présenter de nouveau sous la bannière de son mouvement Résistons, avec le référendum d'initiative citoyenne et la défense de la ruralité. Il fait dépendre sa candidature du financement (cagnotte lancée en juillet 2026) et des 500 parrainages.",
   "sources": [
@@ -64,5 +64,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00"
+  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "photo_source": "Wikimedia Commons — fichier « Jean_Lassalle.jpg » (https://commons.wikimedia.org/wiki/File:Jean_Lassalle.jpg)"
 }
