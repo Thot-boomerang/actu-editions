@@ -43,7 +43,58 @@
             "nom": "Les Républicains — « Je serai le président qui baissera les impôts de succession »",
             "url": "https://republicains.fr/actualites/2026/08/26/je-serai-le-president-qui-baissera-les-impots-de-succession/",
             "date": "2026-08-26"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2026-11-23",
+              "texte": "PLF 2027 : amendement n° I-1705 (groupe Union nationale pour les territoires) portant de 100 000 à 150 000 euros l'abattement sur les donations et successions entre parents et enfants",
+              "scrutin": "Scrutin n° 155, session 2026-2027",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "L'amendement relevait l'abattement en ligne directe sur les donations et successions ; il a été rejeté (16 pour, 328 contre). Il émanait d'un autre groupe et a été examiné pendant le débat budgétaire.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 155 (amendement I-1705, PLF 2027)",
+                "url": "https://www.senat.fr/scrutin-public/2026/scr2026-155.html",
+                "date": "2026-11-23"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2023-11-25",
+              "texte": "PLF 2024 : amendement n° I-1641 rectifié bis présenté par Bruno Retailleau",
+              "scrutin": "Scrutin n° 67, session 2023-2024",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Son amendement exonérait temporairement de droits de mutation à titre gratuit la première transmission de logements neufs acquis en 2024 et 2025 ; adopté (188 pour, 120 contre).",
+              "source": {
+                "nom": "Sénat — Scrutin n° 67 (amendement I-1641, PLF 2024)",
+                "url": "https://www.senat.fr/scrutin-public/2023/scr2023-67.html",
+                "date": "2023-11-25"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2023-11-25",
+              "texte": "PLF 2024 : amendement n° I-168 de la commission des finances",
+              "scrutin": "Scrutin n° 68, session 2023-2024",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "L'amendement exonérait de droits de mutation à titre gratuit les dons familiaux de sommes d'argent affectés à l'achat de la résidence principale ou à des travaux de rénovation énergétique ; adopté (205 pour, 119 contre).",
+              "source": {
+                "nom": "Sénat — Scrutin n° 68 (amendement I-168, PLF 2024)",
+                "url": "https://www.senat.fr/scrutin-public/2023/scr2023-68.html",
+                "date": "2023-11-25"
+              }
+            }
+          ]
         },
         {
           "titre": "Non-remplacement de fonctionnaires",
@@ -52,7 +103,26 @@
             "nom": "Les Républicains — « Je serai la surprise de cette élection » (entretien)",
             "url": "https://republicains.fr/actualites/2026/07/01/je-serai-la-surprise-de-cette-election/",
             "date": "2026-07-01"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2025-01-22",
+              "texte": "PLF 2025 : amendement n° II-2220 du Gouvernement à l'article 48 (plafonds d'emplois)",
+              "scrutin": "Scrutin n° 173, session 2024-2025",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "L'amendement du Gouvernement réduisait les plafonds d'emplois des opérateurs de l'État (freinage des primo-recrutements, -402 ETP) ; il a été rejeté. Bruno Retailleau, alors ministre de l'Intérieur, ne siégeait pas.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 173 (amendement II-2220, PLF 2025)",
+                "url": "https://www.senat.fr/scrutin-public/2024/scr2024-173.html",
+                "date": "2025-01-22"
+              }
+            }
+          ]
         }
       ]
     },
@@ -66,7 +136,42 @@
             "nom": "Les Républicains — Nos propositions (consulté le 14 décembre 2026)",
             "url": "https://republicains.fr/nos-propositions/",
             "date": "2026-12-14"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2026-11-29",
+              "texte": "PLF 2027 : amendement n° A-5 du Gouvernement en seconde délibération à l'article 2 (heures supplémentaires)",
+              "scrutin": "Scrutin n° 205, session 2026-2027",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "L'amendement portait de 7 500 à 10 000 euros, pour 2026 et 2027, le plafond d'exonération d'impôt sur le revenu des heures supplémentaires ; rejeté (30 pour, 314 contre). La mesure porte sur l'impôt sur le revenu, pas sur les cotisations.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 205 (amendement A-5, PLF 2027)",
+                "url": "https://www.senat.fr/scrutin-public/2026/scr2026-205.html",
+                "date": "2026-11-29"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2022-08-03",
+              "texte": "Projet de loi portant mesures d'urgence pour la protection du pouvoir d'achat : texte de la commission mixte paritaire",
+              "scrutin": "Scrutin n° 152, session 2021-2022",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Cette loi a notamment porté à 7 500 euros le plafond d'exonération d'impôt sur le revenu des heures supplémentaires. Le texte est plus large que la mesure.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 152 (loi pouvoir d'achat 2022)",
+                "url": "https://www.senat.fr/scrutin-public/2021/scr2021-152.html",
+                "date": "2022-08-03"
+              }
+            }
+          ]
         },
         {
           "titre": "Revenu d'incitation à l'activité et compte social unique",
@@ -75,7 +180,42 @@
             "nom": "Les Républicains — Nos propositions (consulté le 14 décembre 2026)",
             "url": "https://republicains.fr/nos-propositions/",
             "date": "2026-12-14"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2023-11-09",
+              "texte": "Projet de loi pour le plein emploi : texte de la commission mixte paritaire",
+              "scrutin": "Scrutin n° 29, session 2023-2024",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "La loi inscrit automatiquement les bénéficiaires du RSA comme demandeurs d'emploi et prévoit dans leur contrat d'engagement au moins 15 heures d'activité hebdomadaire. Elle ne crée ni revenu d'incitation à l'activité ni compte social unique.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 29 (loi pour le plein emploi)",
+                "url": "https://www.senat.fr/scrutin-public/2023/scr2023-29.html",
+                "date": "2023-11-09"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2022-07-28",
+              "texte": "Projet de loi pouvoir d'achat : amendement n° 83 rectifié (Vincent Segouin) à l'article 5",
+              "scrutin": "Scrutin n° 129, session 2021-2022",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "L'amendement limitait à 3,5 %, au lieu de 4 %, la revalorisation anticipée du RSA et de l'ASS, pour ne pas les revaloriser davantage que les revenus d'activité ; rejeté (144 pour, 185 contre).",
+              "source": {
+                "nom": "Sénat — Scrutin n° 129 (amendement 83, loi pouvoir d'achat)",
+                "url": "https://www.senat.fr/scrutin-public/2021/scr2021-129.html",
+                "date": "2022-07-28"
+              }
+            }
+          ]
         },
         {
           "titre": "Travail des seniors",
@@ -84,7 +224,42 @@
             "nom": "Les Républicains — Nos propositions (consulté le 14 décembre 2026)",
             "url": "https://republicains.fr/nos-propositions/",
             "date": "2026-12-14"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2023-03-16",
+              "texte": "Projet de loi de financement rectificative de la sécurité sociale pour 2023 (réforme des retraites) : texte de la commission mixte paritaire",
+              "scrutin": "Scrutin n° 251, session 2022-2023",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "La réforme relève l'âge légal de 62 à 64 ans ; le texte de CMP reprend des mesures du Sénat destinées à favoriser l'emploi des seniors.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 251 (réforme des retraites)",
+                "url": "https://www.senat.fr/scrutin-public/2022/scr2022-251.html",
+                "date": "2023-03-16"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2025-07-10",
+              "texte": "Projet de loi transposant les accords nationaux interprofessionnels en faveur de l'emploi des salariés expérimentés : texte de la commission mixte paritaire",
+              "scrutin": "Scrutin n° 353, session 2024-2025",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "La loi crée un contrat de valorisation de l'expérience pour les demandeurs d'emploi d'au moins 60 ans et facilite la retraite progressive. Bruno Retailleau, alors ministre, ne siégeait pas.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 353 (emploi des salariés expérimentés)",
+                "url": "https://www.senat.fr/scrutin-public/2024/scr2024-353.html",
+                "date": "2025-07-10"
+              }
+            }
+          ]
         }
       ]
     },
@@ -98,7 +273,26 @@
             "nom": "Les Républicains — « En France, la seule cour suprême, c'est le peuple » (entretien au Figaro)",
             "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
             "date": "2026-09-02"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2026-12-10",
+              "texte": "Proposition de loi visant à instaurer des peines planchers pour les crimes et délits commis contre les membres de la force publique et les pompiers : amendements de suppression de l'article unique",
+              "scrutin": "Scrutin n° 260, session 2026-2027",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Il a voté la suppression de l'article unique de ce texte, qui a ensuite été rejeté. La commission des lois, se disant attachée aux peines planchers en vigueur de 2007 à 2014, avait jugé le dispositif proposé insuffisamment abouti.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 260 (peines planchers, forces de l'ordre)",
+                "url": "https://www.senat.fr/scrutin-public/2026/scr2026-260.html",
+                "date": "2026-12-10"
+              }
+            }
+          ]
         },
         {
           "titre": "Cour disciplinaire de la magistrature",
@@ -107,7 +301,42 @@
             "nom": "Les Républicains — « Il faut créer une cour disciplinaire de la magistrature » (entretien)",
             "url": "https://republicains.fr/actualites/2026/06/06/il-faut-creer-une-cour-disciplinaire-de-la-magistrature/",
             "date": "2026-06-06"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2023-06-13",
+              "texte": "Projet de loi organique relatif à l'ouverture, la modernisation et la responsabilité du corps judiciaire",
+              "scrutin": "Scrutin n° 301, session 2022-2023",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Loi organique qui modifie notamment le régime de responsabilité des magistrats judiciaires. Elle ne crée pas de cour disciplinaire ouverte à des citoyens tirés au sort.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 301 (responsabilité du corps judiciaire)",
+                "url": "https://www.senat.fr/scrutin-public/2022/scr2022-301.html",
+                "date": "2023-06-13"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2023-06-08",
+              "texte": "Projet de loi organique sur le corps judiciaire : amendement n° 58 rectifié bis présenté par Bruno Retailleau",
+              "scrutin": "Scrutin n° 298, session 2022-2023",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Son amendement, adopté, crée une charte de déontologie des magistrats judiciaires élaborée par le Conseil supérieur de la magistrature après consultation de plusieurs instances.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 298 (amendement 58, déontologie des magistrats)",
+                "url": "https://www.senat.fr/scrutin-public/2022/scr2022-298.html",
+                "date": "2023-06-08"
+              }
+            }
+          ]
         }
       ]
     },
@@ -121,7 +350,58 @@
             "nom": "Les Républicains — « En France, la seule cour suprême, c'est le peuple » (entretien au Figaro)",
             "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
             "date": "2026-09-02"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2023-11-14",
+              "texte": "Projet de loi pour contrôler l'immigration, améliorer l'intégration (première lecture au Sénat)",
+              "scrutin": "Scrutin n° 43, session 2023-2024",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Le texte voté par le Sénat conditionnait à une manifestation de volonté l'acquisition de la nationalité par les mineurs nés en France de parents étrangers.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 43 (loi immigration, première lecture)",
+                "url": "https://www.senat.fr/scrutin-public/2023/scr2023-43.html",
+                "date": "2023-11-14"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2023-11-08",
+              "texte": "Projet de loi immigration : amendement n° 344 rectifié (Valérie Boyer) à l'article 2 bis, cosigné par Bruno Retailleau",
+              "scrutin": "Scrutin n° 25, session 2023-2024",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "L'amendement réservait l'acquisition de la nationalité par le droit du sol à une manifestation de volonté entre 16 et 18 ans, avec dix ans de résidence ; rejeté (133 pour, 210 contre).",
+              "source": {
+                "nom": "Sénat — Scrutin n° 25 (amendement 344, droit du sol)",
+                "url": "https://www.senat.fr/scrutin-public/2023/scr2023-25.html",
+                "date": "2023-11-08"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2025-02-20",
+              "texte": "Proposition de loi visant à interdire un mariage en France lorsque l'un des futurs époux réside de façon irrégulière sur le territoire",
+              "scrutin": "Scrutin n° 209, session 2024-2025",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Le texte interdit le mariage lorsqu'un des futurs époux est en situation irrégulière. Bruno Retailleau, alors ministre, ne siégeait pas.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 209 (mariage et séjour irrégulier)",
+                "url": "https://www.senat.fr/scrutin-public/2024/scr2024-209.html",
+                "date": "2025-02-20"
+              }
+            }
+          ]
         },
         {
           "titre": "Schengen réservé aux Européens",
@@ -130,7 +410,9 @@
             "nom": "Les Républicains — « L'espace Schengen doit être réservé aux Européens » (entretien au JDD)",
             "url": "https://republicains.fr/actualites/2026/08/02/lespace-schengen-doit-etre-reserve-aux-europeens/",
             "date": "2026-08-02"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         }
       ]
     },
@@ -144,7 +426,58 @@
             "nom": "franceinfo — Que proposent les candidats à la présidentielle sur le nucléaire ?",
             "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/construire-de-nouveaux-reacteurs-prolonger-la-duree-de-vie-des-centrales-que-proposent-les-candidats-a-la-presidentielle-sur-le-nucleaire_8318088.html",
             "date": "2026-12-08"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2023-05-09",
+              "texte": "Projet de loi d'accélération des procédures liées à la construction de nouvelles installations nucléaires : texte de la commission mixte paritaire",
+              "scrutin": "Scrutin n° 281, session 2022-2023",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "La loi accélère la construction de nouveaux réacteurs ; le Sénat y a supprimé l'objectif de réduire à 50 % la part du nucléaire et le plafond de 63,2 GW. Elle ne fixe pas de durée de 80 ans.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 281 (accélération du nucléaire, CMP)",
+                "url": "https://www.senat.fr/scrutin-public/2022/scr2022-281.html",
+                "date": "2023-05-09"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2023-01-24",
+              "texte": "Projet de loi d'accélération du nucléaire (première lecture au Sénat)",
+              "scrutin": "Scrutin n° 110, session 2022-2023",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Vote du Sénat en première lecture sur le même texte de relance du nucléaire.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 110 (accélération du nucléaire, première lecture)",
+                "url": "https://www.senat.fr/scrutin-public/2022/scr2022-110.html",
+                "date": "2023-01-24"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2024-10-16",
+              "texte": "Proposition de loi portant programmation nationale et simplification normative dans le secteur économique de l'énergie (première lecture)",
+              "scrutin": "Scrutin n° 10, session 2024-2025",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Le texte voté par le Sénat prévoyait au moins 27 GW de nouvelles capacités nucléaires d'ici 2050, dont 14 EPR2. Bruno Retailleau, alors ministre, figure parmi les sénateurs n'ayant pas pris part au vote.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 10 (programmation énergétique)",
+                "url": "https://www.senat.fr/scrutin-public/2024/scr2024-10.html",
+                "date": "2024-10-16"
+              }
+            }
+          ]
         },
         {
           "titre": "Fin des subventions aux nouvelles capacités éoliennes et solaires",
@@ -153,7 +486,58 @@
             "nom": "Les Républicains — Nos propositions (consulté le 14 décembre 2026)",
             "url": "https://republicains.fr/nos-propositions/",
             "date": "2026-12-14"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2023-02-07",
+              "texte": "Projet de loi relatif à l'accélération de la production d'énergies renouvelables : texte de la commission mixte paritaire",
+              "scrutin": "Scrutin n° 125, session 2022-2023",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "La loi accélère les procédures d'implantation des installations d'énergies renouvelables ; elle porte sur les procédures et la planification, pas sur les subventions. Le Sénat l'a adoptée (300 pour, 13 contre).",
+              "source": {
+                "nom": "Sénat — Scrutin n° 125 (accélération des renouvelables, CMP)",
+                "url": "https://www.senat.fr/scrutin-public/2022/scr2022-125.html",
+                "date": "2023-02-07"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2022-11-04",
+              "texte": "Projet de loi relatif à l'accélération de la production d'énergies renouvelables (première lecture au Sénat)",
+              "scrutin": "Scrutin n° 29, session 2022-2023",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Vote du Sénat en première lecture sur le même texte.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 29 (accélération des renouvelables, première lecture)",
+                "url": "https://www.senat.fr/scrutin-public/2022/scr2022-29.html",
+                "date": "2022-11-04"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2026-12-06",
+              "texte": "PLF 2027 : amendements de suppression de l'article 82 (dispositifs de soutien aux énergies renouvelables)",
+              "scrutin": "Scrutin n° 238, session 2026-2027",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "L'article 82 prévoit notamment la résiliation anticipée de certains contrats d'achat d'électricité photovoltaïque conclus entre 2006 et 2010 et la baisse de tarifs garantis ; les amendements de suppression ont été rejetés. Il porte sur des installations existantes, pas sur de nouvelles capacités.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 238 (article 82, PLF 2027)",
+                "url": "https://www.senat.fr/scrutin-public/2026/scr2026-238.html",
+                "date": "2026-12-06"
+              }
+            }
+          ]
         }
       ]
     },
@@ -167,7 +551,9 @@
             "nom": "Les Républicains — Nos propositions (consulté le 14 décembre 2026)",
             "url": "https://republicains.fr/nos-propositions/",
             "date": "2026-12-14"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         },
         {
           "titre": "« Mille écoles libres dans l'école publique »",
@@ -176,7 +562,26 @@
             "nom": "Les Républicains — Nos propositions (consulté le 14 décembre 2026)",
             "url": "https://republicains.fr/nos-propositions/",
             "date": "2026-12-14"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2023-04-11",
+              "texte": "Proposition de loi pour une école de la liberté, de l'égalité des chances et de la laïcité (Max Brisson)",
+              "scrutin": "Scrutin n° 271, session 2022-2023",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Le texte donnait plus d'autonomie aux établissements par des contrats avec les recteurs (organisation pédagogique, affectation des personnels, moyens) et une autorité hiérarchique aux directeurs d'école. Le détail de la mesure des Républicains n'est pas publié.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 271 (école de la liberté)",
+                "url": "https://www.senat.fr/scrutin-public/2022/scr2022-271.html",
+                "date": "2023-04-11"
+              }
+            }
+          ]
         }
       ]
     },
@@ -190,7 +595,26 @@
             "nom": "Les Républicains — « En France, la seule cour suprême, c'est le peuple » (entretien au Figaro)",
             "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
             "date": "2026-09-02"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2023-03-03",
+              "texte": "Motion tendant à soumettre au référendum le projet de loi de financement rectificative de la sécurité sociale pour 2023 (retraites)",
+              "scrutin": "Scrutin n° 139, session 2022-2023",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "Motion de la gauche demandant un référendum sur la réforme des retraites ; rejetée (93 pour, 251 contre). Il s'agit de l'usage du référendum sur un texte précis, pas d'une révision de ses règles.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 139 (motion référendaire, retraites)",
+                "url": "https://www.senat.fr/scrutin-public/2022/scr2022-139.html",
+                "date": "2023-03-03"
+              }
+            }
+          ]
         },
         {
           "titre": "« Censurer la censure » du Conseil constitutionnel",
@@ -199,7 +623,9 @@
             "nom": "Les Républicains — « En France, la seule cour suprême, c'est le peuple » (entretien au Figaro)",
             "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
             "date": "2026-09-02"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         }
       ]
     },
@@ -213,7 +639,9 @@
             "nom": "Les Républicains — « En France, la seule cour suprême, c'est le peuple » (entretien au Figaro)",
             "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
             "date": "2026-09-02"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         }
       ]
     },
@@ -227,7 +655,42 @@
             "nom": "Les Républicains — « L'unité nationale, première de nos armes » (tribune de Bruno Retailleau)",
             "url": "https://republicains.fr/actualites/2026/07/14/lunite-nationale-premiere-de-nos-armes/",
             "date": "2026-07-14"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2026-06-30",
+              "texte": "Projet de loi actualisant la programmation militaire pour 2024-2030 : texte de la commission mixte paritaire",
+              "scrutin": "Scrutin n° 323, session 2025-2026",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "L'actualisation ajoute 36 milliards d'euros sur 2026-2030 (436 milliards au total sur 2024-2030) et vise un effort de défense d'au moins 2,5 % du PIB en 2030.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 323 (actualisation de la programmation militaire)",
+                "url": "https://www.senat.fr/scrutin-public/2025/scr2025-323.html",
+                "date": "2026-06-30"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2023-07-13",
+              "texte": "Projet de loi de programmation militaire 2024-2030 : texte de la commission mixte paritaire",
+              "scrutin": "Scrutin n° 331, session 2022-2023",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "La loi prévoit 413,3 milliards d'euros de besoins financés pour les armées sur 2024-2030.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 331 (programmation militaire 2024-2030)",
+                "url": "https://www.senat.fr/scrutin-public/2022/scr2022-331.html",
+                "date": "2023-07-13"
+              }
+            }
+          ]
         },
         {
           "titre": "Alliances bilatérales européennes",
@@ -236,7 +699,58 @@
             "nom": "Les Républicains — « L'unité nationale, première de nos armes » (tribune de Bruno Retailleau)",
             "url": "https://republicains.fr/actualites/2026/07/14/lunite-nationale-premiere-de-nos-armes/",
             "date": "2026-07-14"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2024-03-13",
+              "texte": "Déclaration du Gouvernement sur l'accord de sécurité franco-ukrainien et la situation en Ukraine (article 50-1)",
+              "scrutin": "Scrutin n° 155, session 2023-2024",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Vote sans portée législative sur un accord bilatéral de sécurité entre la France et l'Ukraine, qui n'est pas une alliance entre États de l'UE.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 155 (accord de sécurité avec l'Ukraine)",
+                "url": "https://www.senat.fr/scrutin-public/2023/scr2023-155.html",
+                "date": "2024-03-13"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2019-07-03",
+              "texte": "Projet de loi autorisant la ratification du traité d'Aix-la-Chapelle sur la coopération et l'intégration franco-allemandes",
+              "scrutin": "Scrutin n° 161, session 2018-2019",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Ratification d'un traité bilatéral franco-allemand dont l'un des volets porte sur la défense et la sécurité.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 161 (traité franco-allemand)",
+                "url": "https://www.senat.fr/scrutin-public/2018/scr2018-161.html",
+                "date": "2019-07-03"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Les Républicains",
+              "institution": "Senat",
+              "date": "2022-07-21",
+              "texte": "Projet de loi autorisant la ratification des protocoles d'adhésion de la Finlande et de la Suède à l'OTAN",
+              "scrutin": "Scrutin n° 124, session 2021-2022",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Ratification de l'élargissement de l'OTAN à la Finlande et à la Suède, en lien avec le maintien dans l'Alliance.",
+              "source": {
+                "nom": "Sénat — Scrutin n° 124 (adhésion de la Finlande et de la Suède à l'OTAN)",
+                "url": "https://www.senat.fr/scrutin-public/2021/scr2021-124.html",
+                "date": "2022-07-21"
+              }
+            }
+          ]
         }
       ]
     }
@@ -534,5 +1048,28 @@
       "date": "2026-04-19"
     }
   ],
-  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+  "representation": {
+    "statut": "elu",
+    "detail": "Sénateur de la Vendée, membre du groupe Les Républicains (qu'il a présidé), jusqu'au 21 octobre 2024 (entrée au Gouvernement), puis de nouveau depuis le 13 novembre 2025 ; ses votes au Sénat sont cités en priorité.",
+    "groupes": [
+      {
+        "institution": "Senat",
+        "nom": "Les Républicains",
+        "depuis": "2017-06-21",
+        "jusqu_a": "2024-10-21"
+      },
+      {
+        "institution": "Senat",
+        "nom": "Les Républicains",
+        "depuis": "2025-11-13",
+        "jusqu_a": null
+      }
+    ],
+    "source": {
+      "nom": "Sénat — fiche de Bruno Retailleau",
+      "url": "https://www.senat.fr/senateur/retailleau_bruno04033b.html",
+      "date": "2026-12-14"
+    }
+  },
+  "mis_a_jour": "2026-12-14T17:46:11+01:00"
 }

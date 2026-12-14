@@ -58,7 +58,42 @@
             "nom": "LCP — Raphaël Glucksmann dévoile les premières lignes de son possible programme",
             "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
             "date": "2026-05-26"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Alliance progressiste des socialistes et démocrates (S&D)",
+              "institution": "PE",
+              "date": "2022-05-19",
+              "texte": "Directive sur un niveau minimum mondial d'imposition des groupes multinationaux (avis du Parlement)",
+              "scrutin": "Vote par appel nominal, A9-0140/2022",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Le texte fixe un taux effectif minimal d'imposition de 15 % pour les groupes dont le chiffre d'affaires dépasse 750 millions d'euros. Il porte sur l'imposition des multinationales, pas sur le patrimoine ou l'héritage des particuliers.",
+              "source": {
+                "nom": "HowTheyVote.eu — Minimum level of taxation for multinational groups",
+                "url": "https://howtheyvote.eu/votes/143328",
+                "date": "2022-05-19"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Alliance progressiste des socialistes et démocrates (S&D)",
+              "institution": "PE",
+              "date": "2021-10-21",
+              "texte": "Résolution sur les Pandora Papers : lutte contre le blanchiment, l'évasion et l'évitement fiscaux",
+              "scrutin": "Vote par appel nominal, RC-B9-0530/2021",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Résolution adoptée après les révélations des Pandora Papers sur l'évasion fiscale. Elle ne porte pas sur la répartition de l'impôt entre travail, capital et héritage en France.",
+              "source": {
+                "nom": "HowTheyVote.eu — Pandora Papers: implications on the efforts to combat money laundering, tax evasion and avoidance",
+                "url": "https://howtheyvote.eu/votes/136783",
+                "date": "2021-10-21"
+              }
+            }
+          ]
         },
         {
           "titre": "État d'urgence industrielle",
@@ -67,7 +102,58 @@
             "nom": "Toute l'Europe — Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
             "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
             "date": "2026-12-08"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Alliance progressiste des socialistes et démocrates (S&D)",
+              "institution": "PE",
+              "date": "2026-05-19",
+              "texte": "Règlement sur les effets commerciaux négatifs des surcapacités mondiales sur le marché de l'acier de l'UE",
+              "scrutin": "Vote par appel nominal, A10-0012/2026",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Le texte instaure des contingents tarifaires sur les importations d'acier, avec un droit plus élevé au-delà des quotas, pour répondre aux surcapacités mondiales.",
+              "source": {
+                "nom": "HowTheyVote.eu — Negative trade-related effects of global overcapacity on the Union steel market",
+                "url": "https://howtheyvote.eu/votes/192430",
+                "date": "2026-05-19"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Alliance progressiste des socialistes et démocrates (S&D)",
+              "institution": "PE",
+              "date": "2023-10-03",
+              "texte": "Règlement sur l'instrument anti-coercition (protection contre la coercition économique de pays tiers)",
+              "scrutin": "Vote par appel nominal, A9-0246/2022",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "L'instrument permet à l'UE d'adopter des contre-mesures commerciales (droits, accès aux marchés publics, investissements) face à un pays tiers qui exerce une coercition économique. Il ne vise pas spécifiquement la Chine ni les importations massives.",
+              "source": {
+                "nom": "HowTheyVote.eu — Economic coercion by third countries",
+                "url": "https://howtheyvote.eu/votes/158479",
+                "date": "2023-10-03"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Alliance progressiste des socialistes et démocrates (S&D)",
+              "institution": "PE",
+              "date": "2022-11-10",
+              "texte": "Règlement sur les subventions étrangères faussant le marché intérieur",
+              "scrutin": "Vote par appel nominal, A9-0135/2022",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Le règlement permet à la Commission d'enquêter sur les subventions accordées par des pays tiers à des entreprises actives dans l'UE et d'imposer des mesures correctives.",
+              "source": {
+                "nom": "HowTheyVote.eu — Distortive foreign subsidies",
+                "url": "https://howtheyvote.eu/votes/149843",
+                "date": "2022-11-10"
+              }
+            }
+          ]
         }
       ]
     },
@@ -81,7 +167,9 @@
             "nom": "LCP — Raphaël Glucksmann dévoile les premières lignes de son possible programme",
             "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
             "date": "2026-05-26"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         }
       ]
     },
@@ -95,7 +183,9 @@
             "nom": "LCP — Raphaël Glucksmann dévoile les premières lignes de son possible programme",
             "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
             "date": "2026-05-26"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         }
       ]
     },
@@ -109,7 +199,58 @@
             "nom": "Toute l'Europe — Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
             "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
             "date": "2026-12-08"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Alliance progressiste des socialistes et démocrates (S&D)",
+              "institution": "PE",
+              "date": "2023-09-12",
+              "texte": "Révision de la directive sur les énergies renouvelables (accord avec le Conseil)",
+              "scrutin": "Vote par appel nominal, A9-0208/2022",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "La directive fixe un objectif contraignant de 42,5 % d'énergies renouvelables dans la consommation finale de l'UE en 2030. Elle ne traite pas du parc nucléaire.",
+              "source": {
+                "nom": "HowTheyVote.eu — Renewable Energy Directive",
+                "url": "https://howtheyvote.eu/votes/157788",
+                "date": "2023-09-12"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Alliance progressiste des socialistes et démocrates (S&D)",
+              "institution": "PE",
+              "date": "2024-04-25",
+              "texte": "Règlement pour une industrie « zéro net » (Net-Zero Industry Act)",
+              "scrutin": "Vote par appel nominal, A9-0343/2023",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Le règlement soutient la fabrication en Europe des technologies de décarbonation, dont les renouvelables et le nucléaire, avec un objectif de 40 % des besoins produits dans l'UE en 2030.",
+              "source": {
+                "nom": "HowTheyVote.eu — Net Zero Industry Act",
+                "url": "https://howtheyvote.eu/votes/168485",
+                "date": "2024-04-25"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Alliance progressiste des socialistes et démocrates (S&D)",
+              "institution": "PE",
+              "date": "2022-07-06",
+              "texte": "Objection à l'acte délégué ajoutant certaines activités nucléaires et gazières à la taxonomie européenne",
+              "scrutin": "Vote par appel nominal, B9-0338/2022",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Il a voté pour l'objection, qui visait à empêcher le classement du nucléaire et du gaz comme activités durables de transition dans la taxonomie ; l'objection a été rejetée. Le vote porte sur la finance durable, pas sur la durée de vie des centrales.",
+              "source": {
+                "nom": "HowTheyVote.eu — Objection: Taxonomy Climate Delegated Act (nuclear and gas)",
+                "url": "https://howtheyvote.eu/votes/146888",
+                "date": "2022-07-06"
+              }
+            }
+          ]
         },
         {
           "titre": "Taxer les activités les plus polluantes",
@@ -118,7 +259,58 @@
             "nom": "Toute l'Europe — Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
             "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
             "date": "2026-12-08"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Alliance progressiste des socialistes et démocrates (S&D)",
+              "institution": "PE",
+              "date": "2023-04-18",
+              "texte": "Révision du système d'échange de quotas d'émission pour l'aviation (accord avec le Conseil)",
+              "scrutin": "Vote par appel nominal, A9-0155/2022",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Le texte supprime progressivement les quotas gratuits du secteur aérien, mis intégralement aux enchères à partir de 2026.",
+              "source": {
+                "nom": "HowTheyVote.eu — Revision of the EU Emissions Trading System for aviation",
+                "url": "https://howtheyvote.eu/votes/154167",
+                "date": "2023-04-18"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Alliance progressiste des socialistes et démocrates (S&D)",
+              "institution": "PE",
+              "date": "2023-09-13",
+              "texte": "Règlement ReFuelEU Aviation sur les carburants d'aviation durables",
+              "scrutin": "Vote par appel nominal, A9-0199/2022",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Le règlement impose une part minimale de carburants durables dans l'aviation (2 % en 2025, 70 % en 2050). Il s'agit d'une obligation d'incorporation, pas d'une taxe.",
+              "source": {
+                "nom": "HowTheyVote.eu — Sustainable aviation fuels (ReFuelEU Aviation Initiative)",
+                "url": "https://howtheyvote.eu/votes/158050",
+                "date": "2023-09-13"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Alliance progressiste des socialistes et démocrates (S&D)",
+              "institution": "PE",
+              "date": "2023-04-18",
+              "texte": "Révision du système d'échange de quotas d'émission de l'UE (accord avec le Conseil)",
+              "scrutin": "Vote par appel nominal, A9-0162/2022",
+              "vote": "abstention",
+              "sens": "nuance",
+              "explication": "La réforme renforce l'objectif de réduction des émissions des secteurs couverts (-62 % en 2030 par rapport à 2005), supprime les quotas gratuits de 2026 à 2034 et crée un second marché pour le transport routier et les bâtiments.",
+              "source": {
+                "nom": "HowTheyVote.eu — Revision of the EU Emissions Trading System",
+                "url": "https://howtheyvote.eu/votes/154173",
+                "date": "2023-04-18"
+              }
+            }
+          ]
         }
       ]
     },
@@ -132,7 +324,9 @@
             "nom": "LCP — Raphaël Glucksmann dévoile les premières lignes de son possible programme",
             "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
             "date": "2026-05-26"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         },
         {
           "titre": "Service civique obligatoire de dix mois",
@@ -141,7 +335,9 @@
             "nom": "LCP — Raphaël Glucksmann dévoile les premières lignes de son possible programme",
             "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
             "date": "2026-05-26"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         }
       ]
     },
@@ -155,7 +351,58 @@
             "nom": "Toute l'Europe — Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
             "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
             "date": "2026-12-08"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Alliance progressiste des socialistes et démocrates (S&D)",
+              "institution": "PE",
+              "date": "2023-11-22",
+              "texte": "Résolution sur les propositions du Parlement européen pour la modification des traités",
+              "scrutin": "Vote par appel nominal, A9-0337/2023",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "La résolution demande d'augmenter fortement le nombre de domaines décidés à la majorité qualifiée, y compris les sanctions et d'autres décisions de politique étrangère.",
+              "source": {
+                "nom": "HowTheyVote.eu — Proposals of the European Parliament for the amendment of the Treaties",
+                "url": "https://howtheyvote.eu/votes/160487",
+                "date": "2023-11-22"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Alliance progressiste des socialistes et démocrates (S&D)",
+              "institution": "PE",
+              "date": "2023-11-09",
+              "texte": "Système des ressources propres de l'UE (avis du Parlement)",
+              "scrutin": "Vote par appel nominal, A9-0295/2023",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Le texte concerne trois nouvelles ressources propres : recettes du marché du carbone, mécanisme d'ajustement carbone aux frontières et ressource statistique temporaire fondée sur les bénéfices des entreprises.",
+              "source": {
+                "nom": "HowTheyVote.eu — System of own resources of the European Union",
+                "url": "https://howtheyvote.eu/votes/159781",
+                "date": "2023-11-09"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Alliance progressiste des socialistes et démocrates (S&D)",
+              "institution": "PE",
+              "date": "2023-05-10",
+              "texte": "Résolution « Ressources propres : un nouveau départ pour les finances de l'UE »",
+              "scrutin": "Vote par appel nominal, A9-0155/2023",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "La résolution demande de nouvelles ressources propres pour le budget de l'UE, dont une taxe sur les transactions financières et une taxe européenne sur les crypto-actifs.",
+              "source": {
+                "nom": "HowTheyVote.eu — Own Resources: A new start for EU finances",
+                "url": "https://howtheyvote.eu/votes/154622",
+                "date": "2023-05-10"
+              }
+            }
+          ]
         },
         {
           "titre": "Préférence européenne",
@@ -164,7 +411,58 @@
             "nom": "Toute l'Europe — Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
             "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
             "date": "2026-12-08"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Alliance progressiste des socialistes et démocrates (S&D)",
+              "institution": "PE",
+              "date": "2025-11-25",
+              "texte": "Programme européen pour l'industrie de la défense (EDIP) (accord avec le Conseil)",
+              "scrutin": "Vote par appel nominal, A10-0084/2025",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Pour être financés, les produits de défense ne peuvent pas comporter plus de 35 % de composants provenant de pays tiers non associés.",
+              "source": {
+                "nom": "HowTheyVote.eu — European Defence Industry Programme (EDIP)",
+                "url": "https://howtheyvote.eu/votes/181587",
+                "date": "2025-11-25"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Alliance progressiste des socialistes et démocrates (S&D)",
+              "institution": "PE",
+              "date": "2023-09-12",
+              "texte": "Instrument de renforcement de l'industrie européenne de la défense par des acquisitions conjointes (EDIRPA)",
+              "scrutin": "Vote par appel nominal, A9-0161/2023",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "L'instrument finance des achats conjoints de défense, à condition que les composants de l'UE ou de pays associés représentent au moins 65 % de la valeur du produit final.",
+              "source": {
+                "nom": "HowTheyVote.eu — European Defence Industry Reinforcement through common Procurement Act (EDIRPA)",
+                "url": "https://howtheyvote.eu/votes/157800",
+                "date": "2023-09-12"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Alliance progressiste des socialistes et démocrates (S&D)",
+              "institution": "PE",
+              "date": "2022-06-09",
+              "texte": "Instrument relatif aux marchés publics internationaux (accord avec le Conseil)",
+              "scrutin": "Vote par appel nominal, A9-0337/2021",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "L'instrument permet de limiter l'accès des entreprises de pays tiers aux marchés publics de l'UE lorsque ces pays n'ouvrent pas leurs propres marchés aux entreprises européennes. C'est une mesure de réciprocité, pas une préférence européenne générale.",
+              "source": {
+                "nom": "HowTheyVote.eu — International public procurement instrument",
+                "url": "https://howtheyvote.eu/votes/143725",
+                "date": "2022-06-09"
+              }
+            }
+          ]
         },
         {
           "titre": "Indépendance numérique",
@@ -173,7 +471,58 @@
             "nom": "Toute l'Europe — Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
             "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
             "date": "2026-12-08"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Alliance progressiste des socialistes et démocrates (S&D)",
+              "institution": "PE",
+              "date": "2025-12-17",
+              "texte": "Modification du règlement de l'entreprise commune EuroHPC (gigafactories d'IA)",
+              "scrutin": "Vote par appel nominal, A10-0241/2025",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Le texte encadre la création de « gigafactories » d'IA de plus de 100 000 processeurs, au nom de la compétitivité et de la souveraineté de l'UE dans l'IA.",
+              "source": {
+                "nom": "HowTheyVote.eu — European High Performance Computing Joint Undertaking (EuroHPC)",
+                "url": "https://howtheyvote.eu/votes/182462",
+                "date": "2025-12-17"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Alliance progressiste des socialistes et démocrates (S&D)",
+              "institution": "PE",
+              "date": "2023-07-11",
+              "texte": "Règlement européen sur les semi-conducteurs (Chips Act)",
+              "scrutin": "Vote par appel nominal, A9-0014/2023",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Le texte vise à porter à 20 % la part de l'Europe dans la production mondiale de semi-conducteurs.",
+              "source": {
+                "nom": "HowTheyVote.eu — Chips Act",
+                "url": "https://howtheyvote.eu/votes/156773",
+                "date": "2023-07-11"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Alliance progressiste des socialistes et démocrates (S&D)",
+              "institution": "PE",
+              "date": "2024-03-13",
+              "texte": "Règlement sur l'intelligence artificielle (AI Act)",
+              "scrutin": "Vote par appel nominal, A9-0188/2023",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Premier cadre juridique européen encadrant les usages de l'IA selon leur niveau de risque. C'est un texte de régulation, pas un plan d'investissement.",
+              "source": {
+                "nom": "HowTheyVote.eu — Artificial Intelligence Act",
+                "url": "https://howtheyvote.eu/votes/166051",
+                "date": "2024-03-13"
+              }
+            }
+          ]
         }
       ]
     },
@@ -187,7 +536,9 @@
             "nom": "Toute l'Europe — Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
             "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
             "date": "2026-12-08"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         },
         {
           "titre": "Saisir les avoirs russes gelés",
@@ -196,7 +547,58 @@
             "nom": "Toute l'Europe — Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
             "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
             "date": "2026-12-08"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Alliance progressiste des socialistes et démocrates (S&D)",
+              "institution": "PE",
+              "date": "2025-03-12",
+              "texte": "Résolution sur la poursuite du soutien indéfectible de l'UE à l'Ukraine après trois ans de guerre",
+              "scrutin": "Vote par appel nominal, RC-B10-0156/2025",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "La résolution demande que les avoirs souverains russes immobilisés par les sanctions de l'UE soient confisqués et utilisés pour la défense et la reconstruction de l'Ukraine.",
+              "source": {
+                "nom": "HowTheyVote.eu — Continuing the unwavering EU support for Ukraine, after three years of Russia's war of aggression",
+                "url": "https://howtheyvote.eu/votes/172663",
+                "date": "2025-03-12"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Alliance progressiste des socialistes et démocrates (S&D)",
+              "institution": "PE",
+              "date": "2024-10-22",
+              "texte": "Mécanisme de coopération pour les prêts à l'Ukraine et assistance macrofinancière exceptionnelle",
+              "scrutin": "Vote par appel nominal, A10-0006/2024",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Ce prêt, contribution de l'UE au soutien du G7, est remboursé par les bénéfices exceptionnels tirés des avoirs russes gelés, pas par les avoirs eux-mêmes.",
+              "source": {
+                "nom": "HowTheyVote.eu — Establishing the Ukraine Loan Cooperation Mechanism",
+                "url": "https://howtheyvote.eu/votes/169889",
+                "date": "2024-10-22"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Alliance progressiste des socialistes et démocrates (S&D)",
+              "institution": "PE",
+              "date": "2024-09-19",
+              "texte": "Résolution sur la poursuite du soutien financier et militaire des États membres à l'Ukraine",
+              "scrutin": "Vote par appel nominal, RC-B10-0028/2024",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "La résolution demande un cadre juridique pour confisquer les avoirs de l'État russe gelés par l'UE, afin d'indemniser l'Ukraine.",
+              "source": {
+                "nom": "HowTheyVote.eu — Continued financial and military support to Ukraine by EU Member States",
+                "url": "https://howtheyvote.eu/votes/169676",
+                "date": "2024-09-19"
+              }
+            }
+          ]
         }
       ]
     }
@@ -493,5 +895,22 @@
       "date": "2026-10-11"
     }
   ],
-  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+  "representation": {
+    "statut": "elu",
+    "detail": "Député européen depuis le 2 juillet 2019 (réélu en 2024), membre du groupe S&D ; son parti, Place publique, n'a pas de groupe propre au Parlement français.",
+    "groupes": [
+      {
+        "institution": "PE",
+        "nom": "Alliance progressiste des socialistes et démocrates (S&D)",
+        "depuis": "2019-07-02",
+        "jusqu_a": null
+      }
+    ],
+    "source": {
+      "nom": "Parlement européen — Raphaël Glucksmann, historique des mandats",
+      "url": "https://www.europarl.europa.eu/meps/fr/197694/RAPHAEL_GLUCKSMANN/history/10",
+      "date": "2026-12-14"
+    }
+  },
+  "mis_a_jour": "2026-12-14T17:46:11+01:00"
 }
