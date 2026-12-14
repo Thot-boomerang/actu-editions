@@ -58,7 +58,58 @@
             "nom": "franceinfo — Face à la nouvelle flambée des carburants, que proposent les candidats ?",
             "url": "https://www.franceinfo.fr/economie/automobile/essence/baisse-des-taxes-blocage-des-prix-hausse-des-aides-ciblees-face-a-la-nouvelle-flambee-des-carburants-que-proposent-les-candidats-a-la-presidentielle_8198603.html",
             "date": "2026-09-18"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2025-11-20",
+              "texte": "Amendement n° 792 de Mme Le Pen après l'article 25 du projet de loi de finances pour 2026 (première lecture)",
+              "scrutin": "Scrutin n° 4038, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "L'amendement proposait une TVA à 5,5 % sur le gaz, l'électricité, le fioul et les carburants ; il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 4038 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4038",
+                "date": "2025-11-20"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2022-07-23",
+              "texte": "Amendement n° 520 de Mme Le Pen après l'article 3 du projet de loi de finances rectificative pour 2022 (première lecture)",
+              "scrutin": "Scrutin n° 109, 16e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "L'amendement classait le gaz, l'électricité, le fioul et les carburants parmi les produits au taux réduit de TVA de 5,5 % ; il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 109 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/109",
+                "date": "2022-07-23"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2026-11-02",
+              "texte": "Amendement n° 635 de Mme Le Pen après l'article 16 du projet de loi de finances pour 2027 (première lecture)",
+              "scrutin": "Scrutin n° 9488, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "L'amendement appliquait le taux réduit de TVA de 5,5 % au gaz, à l'électricité, au fioul et aux carburants ; il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 9488 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/9488",
+                "date": "2026-11-02"
+              }
+            }
+          ]
         },
         {
           "titre": "Supprimer trois impôts de production",
@@ -67,7 +118,42 @@
             "nom": "Site de campagne de Marine Le Pen — Plan pour le logement (Grand Oral de la Construction)",
             "url": "https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
             "date": "2026-11-19"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2026-11-02",
+              "texte": "Amendement n° 672 de M. Jean-Philippe Tanguy et l'amendement identique suivant après l'article 15 du projet de loi de finances pour 2027 (première lecture)",
+              "scrutin": "Scrutin n° 9469, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "L'amendement supprimait la cotisation sur la valeur ajoutée des entreprises (CVAE) à compter du 1er janvier 2027 ; il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 9469 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/9469",
+                "date": "2026-11-02"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2024-10-26",
+              "texte": "Amendement de suppression n° 817 de M. Jean-Philippe Tanguy à l'article 15 (examen prioritaire) du projet de loi de finances pour 2025 (première lecture)",
+              "scrutin": "Scrutin n° 126, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "L'amendement supprimait le report de trois ans de la suppression de la CVAE prévu par le gouvernement ; il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 126 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/126",
+                "date": "2024-10-26"
+              }
+            }
+          ]
         },
         {
           "titre": "Abroger les lois SRU et ZAN",
@@ -76,7 +162,58 @@
             "nom": "Site de campagne de Marine Le Pen — Plan pour le logement (Grand Oral de la Construction)",
             "url": "https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
             "date": "2026-11-19"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2024-10-31",
+              "texte": "Amendement de suppression n° 1 de M. Coulomme et les amendements identiques suivants à l'article unique de la proposition de loi visant à réduire les contraintes énergétiques pesant sur l'offre locative et à juguler leurs effets sur la crise du logement (première lecture)",
+              "scrutin": "Scrutin n° 219, 17e législature",
+              "vote": "contre",
+              "sens": "meme_sens",
+              "explication": "La proposition de loi du RN portait sur les interdictions de location fondées sur le diagnostic de performance énergétique (DPE) ; l'amendement, adopté, supprimait son article unique.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 219 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/219",
+                "date": "2024-10-31"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2023-06-27",
+              "texte": "Ensemble de la proposition de loi visant à renforcer l'accompagnement des élus locaux dans la mise en œuvre de la lutte contre l'artificialisation des sols (première lecture)",
+              "scrutin": "Scrutin n° 2046, 16e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Le texte assouplissait la mise en œuvre de l'objectif « zéro artificialisation nette » sans l'abroger ; il a été adopté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2046 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/2046",
+                "date": "2023-06-27"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2026-11-17",
+              "texte": "Amendement n° 85 de M. Falcon à l'article 6 (examen prioritaire) du projet de loi visant la relance et la décentralisation du logement (première lecture)",
+              "scrutin": "Scrutin n° 9919, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Selon LCP, l'amendement remplaçait le délai supplémentaire prévu par le gouvernement par la suppression de l'interdiction de louer les logements les moins bien classés au DPE ; il a été adopté par 108 voix contre 102.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 9919 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/9919",
+                "date": "2026-11-17"
+              }
+            }
+          ]
         }
       ]
     },
@@ -90,7 +227,58 @@
             "nom": "France 24 — Réforme des retraites de Marine Le Pen : départ à 60 ou 62 ans, capitalisation",
             "url": "https://www.france24.com/fr/france/20261117-france-presidentielle-2027-reforme-des-retraites-marine-le-pen-depart-a-60-ou-62-ans-capitalisation-conditions-durcies",
             "date": "2026-11-17"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2024-10-31",
+              "texte": "Ensemble de la proposition de loi visant à restaurer un système de retraite plus juste en annulant les dernières réformes portant sur l'âge de départ et le nombre d'annuités (première lecture)",
+              "scrutin": "Scrutin n° 217, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Proposition de loi du RN qui annulait les dernières réformes sur l'âge de départ et le nombre d'annuités ; elle a été rejetée.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 217 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/217",
+                "date": "2024-10-31"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2025-06-05",
+              "texte": "La proposition de résolution visant à abroger la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023 dite réforme des retraites",
+              "scrutin": "Scrutin n° 2257, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Résolution, sans valeur législative, demandant l'abrogation de la réforme des retraites de 2023 ; elle a été adoptée.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2257 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2257",
+                "date": "2025-06-05"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2025-11-12",
+              "texte": "Article 45 bis (examen prioritaire) du projet de loi de financement de la sécurité sociale pour 2026 (première lecture)",
+              "scrutin": "Scrutin n° 3684, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "L'article suspendait la réforme des retraites de 2023 jusqu'au 1er janvier 2028, sans l'abroger ; il a été adopté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3684 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3684",
+                "date": "2025-11-12"
+              }
+            }
+          ]
         },
         {
           "titre": "Pilier de retraite par capitalisation obligatoire",
@@ -99,7 +287,9 @@
             "nom": "Public Sénat — Que contient la réforme des retraites présentée par Marine Le Pen ?",
             "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
             "date": "2026-11-17"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         }
       ]
     },
@@ -113,7 +303,58 @@
             "nom": "Site de campagne de Marine Le Pen — Discours de Marine Le Pen à Orléans",
             "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
             "date": "2026-10-25"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2024-10-31",
+              "texte": "Amendement de suppression n° 1 de Mme Élisa Martin et les amendements identiques suivants à l'article premier de la proposition de loi visant à assouplir les conditions d'expulsion des étrangers constituant une menace grave pour l'ordre public (première lecture)",
+              "scrutin": "Scrutin n° 218, 17e législature",
+              "vote": "contre",
+              "sens": "meme_sens",
+              "explication": "L'amendement, adopté, supprimait l'article premier d'une proposition de loi du RN qui assouplissait les conditions d'expulsion des étrangers constituant une menace grave pour l'ordre public.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 218 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/218",
+                "date": "2024-10-31"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2023-12-19",
+              "texte": "Ensemble du projet de loi pour contrôler l'immigration, améliorer l'intégration (texte de la commission mixte paritaire)",
+              "scrutin": "Scrutin n° 3213, 16e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Loi immigration de 2023, plus large que la proposition, qui comportait des mesures sur l'éloignement des étrangers ; elle a été adoptée.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3213 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/3213",
+                "date": "2023-12-19"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2022-12-01",
+              "texte": "Amendement de suppression n° 3 de M. Kerbrat et les amendements identiques suivants à l'article premier de la proposition de loi portant création d'une juridiction spécialisée dans l'expulsion des étrangers délinquants (première lecture)",
+              "scrutin": "Scrutin n° 657, 16e législature",
+              "vote": "contre",
+              "sens": "meme_sens",
+              "explication": "L'amendement, adopté, supprimait l'article premier d'une proposition de loi créant une juridiction spécialisée dans l'expulsion des étrangers délinquants.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 657 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/657",
+                "date": "2022-12-01"
+              }
+            }
+          ]
         },
         {
           "titre": "Cartels considérés comme organisations terroristes",
@@ -122,7 +363,42 @@
             "nom": "Site de campagne de Marine Le Pen — Discours de Marine Le Pen à Orléans",
             "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
             "date": "2026-10-25"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2025-04-29",
+              "texte": "Ensemble de la proposition de loi visant à sortir la France du piège du narcotrafic (texte de la commission mixte paritaire)",
+              "scrutin": "Scrutin n° 1473, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Loi de lutte contre le narcotrafic et la criminalité organisée ; elle ne qualifie pas les cartels d'organisations terroristes.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1473 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1473",
+                "date": "2025-04-29"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2025-12-17",
+              "texte": "La déclaration du Gouvernement portant sur la lutte contre le narcotrafic et la criminalité organisée (application de l'article 50-1 de la Constitution)",
+              "scrutin": "Scrutin n° 4802, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Vote sur une déclaration de politique du gouvernement en matière de narcotrafic, sans effet législatif.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 4802 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4802",
+                "date": "2025-12-17"
+              }
+            }
+          ]
         }
       ]
     },
@@ -136,7 +412,58 @@
             "nom": "France 24 (AFP) — Référendum : le président du Conseil constitutionnel s'oppose aux projets de Le Pen",
             "url": "https://www.france24.com/fr/info-en-continu/20261013-r%C3%A9f%C3%A9rendum-le-pr%C3%A9sident-du-conseil-constitutionnel-s-oppose-aux-projets-de-le-pen-col%C3%A8re-au-rn",
             "date": "2026-10-13"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2025-02-06",
+              "texte": "Amendement n° 7 de M. Gillet et l'amendement identique suivant de rédaction globale de l'article unique de la proposition de loi visant à renforcer les conditions d'accès à la nationalité française à Mayotte (première lecture)",
+              "scrutin": "Scrutin n° 697, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Selon Datan, l'amendement supprimait le droit du sol à Mayotte ; il a été rejeté. La mesure est législative et limitée à Mayotte, sans référendum.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 697 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/697",
+                "date": "2025-02-06"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2025-10-30",
+              "texte": "La proposition de résolution visant à dénoncer les accords franco-algériens du 27 décembre 1968 (article 34-1 de la Constitution)",
+              "scrutin": "Scrutin n° 3260, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Résolution invitant le gouvernement à dénoncer l'accord qui encadre l'immigration algérienne ; elle a été adoptée. Le lien avec la proposition est partiel.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3260 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3260",
+                "date": "2025-10-30"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2025-02-06",
+              "texte": "Ensemble de la proposition de loi visant à renforcer les conditions d'accès à la nationalité française à Mayotte (première lecture)",
+              "scrutin": "Scrutin n° 738, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Le texte restreignait l'accès à la nationalité par le droit du sol à Mayotte ; il a été adopté. Il ne porte que sur Mayotte.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 738 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/738",
+                "date": "2025-02-06"
+              }
+            }
+          ]
         },
         {
           "titre": "Suspendre l'aide au développement aux Comores",
@@ -145,7 +472,26 @@
             "nom": "Site de campagne de Marine Le Pen — La France au grand large : une vision pour l'Outre-mer",
             "url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
             "date": "2026-11-27"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Non inscrits",
+              "institution": "AN",
+              "date": "2021-03-02",
+              "texte": "Ensemble du projet de loi de programmation relatif au développement solidaire et à la lutte contre les inégalités mondiales (première lecture)",
+              "scrutin": "Scrutin n° 3454, 15e législature",
+              "vote": "abstention",
+              "sens": "nuance",
+              "explication": "Loi de programmation de l'aide publique au développement ; le texte porte sur l'aide au développement en général et non sur les Comores.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3454 (15e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/3454",
+                "date": "2021-03-02"
+              }
+            }
+          ]
         }
       ]
     },
@@ -159,7 +505,9 @@
             "nom": "France 24 (AFP) — Le Pen veut un référendum pour retirer le « principe de précaution » de la Constitution",
             "url": "https://www.france24.com/fr/info-en-continu/20261202-environnement-le-pen-veut-un-r%C3%A9f%C3%A9rendum-pour-retirer-le-principe-de-pr%C3%A9caution-de-la-constitution",
             "date": "2026-12-02"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         },
         {
           "titre": "Prix national de l'électricité",
@@ -168,7 +516,58 @@
             "nom": "Site de campagne de Marine Le Pen — Déplacement à Bruxelles, « Pour une Renaissance européenne »",
             "url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
             "date": "2026-10-14"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2025-06-16",
+              "texte": "Le sous-amendement n° 751 de M. Jean-Philippe Tanguy à l'amendement n° 279 de M. Alfandari et aux amendements identiques suivants à l'article 1er A de la proposition de loi portant programmation nationale énergie et climat pour les années 2025 à 2035 (première lecture)",
+              "scrutin": "Scrutin n° 2428, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Le sous-amendement fixait chaque année un objectif de prix final de l'électricité par catégorie de consommateurs, calculé en fonction du coût de production de l'électricité en France ; il a été adopté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2428 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2428",
+                "date": "2025-06-16"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2025-06-24",
+              "texte": "Ensemble de la proposition de loi portant programmation nationale pour l'énergie et le climat pour les années 2025 à 2035 (première lecture)",
+              "scrutin": "Scrutin n° 2653, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Vote sur l'ensemble d'un texte de programmation énergétique modifié en séance, plus large que la proposition ; il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2653 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2653",
+                "date": "2025-06-24"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2025-06-16",
+              "texte": "Le sous-amendement n° 762 de M. Jean-Philippe Tanguy à l'amendement n° 371 de M. Brugerolles à l'article premier de la proposition de loi portant programmation nationale énergie et climat pour les années 2025 à 2035 (première lecture)",
+              "scrutin": "Scrutin n° 2444, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Le sous-amendement précisait que l'objectif inscrit dans l'amendement visait la sortie « des règles de fixation du prix » du marché européen de l'énergie ; il a été adopté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2444 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2444",
+                "date": "2025-06-16"
+              }
+            }
+          ]
         }
       ]
     },
@@ -182,7 +581,26 @@
             "nom": "France 24 (AFP) — Hôpital pédiatrique, port de pêche : à Mayotte, Le Pen multiplie les promesses",
             "url": "https://www.france24.com/fr/info-en-continu/20261213-h%C3%B4pital-p%C3%A9diatrique-port-de-p%C3%AAche-%C3%A0-mayotte-le-pen-multiplie-les-promesses",
             "date": "2026-12-13"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2025-07-09",
+              "texte": "Ensemble du projet de loi de programmation pour la refondation de Mayotte (texte de la commission mixte paritaire)",
+              "scrutin": "Scrutin n° 2975, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Loi de programmation pour Mayotte, qui prévoit notamment des investissements de santé ; elle est plus large que la proposition et ne vise pas un hôpital pédiatrique en particulier.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2975 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2975",
+                "date": "2025-07-09"
+              }
+            }
+          ]
         }
       ]
     },
@@ -196,7 +614,9 @@
             "nom": "Site de campagne de Marine Le Pen — Discours de Marine Le Pen à Orléans",
             "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
             "date": "2026-10-25"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         },
         {
           "titre": "Gouvernement d'union nationale",
@@ -205,7 +625,9 @@
             "nom": "franceinfo — Dans une interview à Valeurs actuelles, Marine Le Pen assure qu'il n'y a « aucune chance » qu'elle ne soit pas candidate",
             "url": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html",
             "date": "2026-12-02"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         }
       ]
     },
@@ -219,7 +641,58 @@
             "nom": "Site de campagne de Marine Le Pen — Déplacement à Bruxelles, « Pour une Renaissance européenne »",
             "url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
             "date": "2026-10-14"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2024-10-25",
+              "texte": "Amendement n° 1012 de M. Jean-Philippe Tanguy à l'article 40 (examen prioritaire) du projet de loi de finances pour 2025 (première lecture)",
+              "scrutin": "Scrutin n° 101, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "L'amendement réduisait de 5 milliards d'euros le prélèvement sur recettes au profit du budget de l'Union européenne (de 23,3 à 18,3 milliards) ; il a été adopté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 101 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/101",
+                "date": "2024-10-25"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2025-11-13",
+              "texte": "Article 45 (examen prioritaire) du projet de loi de finances pour 2026 (première lecture)",
+              "scrutin": "Scrutin n° 3722, 17e législature",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "L'article fixait le prélèvement sur recettes au profit du budget de l'Union européenne pour 2026 ; il a été adopté. Le vote porte sur l'article entier et non sur un plafond.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3722 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3722",
+                "date": "2025-11-13"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2026-10-14",
+              "texte": "Amendement n° 746 de M. Jean-Philippe Tanguy à l'article 55 (examen prioritaire) du projet de loi de finances pour 2027 (première lecture)",
+              "scrutin": "Scrutin n° 8709, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "L'amendement ramenait le prélèvement sur recettes au profit de l'Union européenne de 30,9 à 19,8 milliards d'euros ; il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 8709 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8709",
+                "date": "2026-10-14"
+              }
+            }
+          ]
         },
         {
           "titre": "Refus de tout élargissement",
@@ -228,7 +701,42 @@
             "nom": "Site de campagne de Marine Le Pen — Déplacement à Bruxelles, « Pour une Renaissance européenne »",
             "url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
             "date": "2026-10-14"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2026-05-11",
+              "texte": "Amendement n° 3 de M. Chenu à l'article unique de la proposition de résolution européenne visant à condamner la dérive illibérale et autoritaire du gouvernement géorgien et à réaffirmer notre soutien au destin européen de la Géorgie",
+              "scrutin": "Scrutin n° 6523, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "L'amendement invitait le gouvernement à s'opposer à toute nouvelle adhésion à l'Union européenne ; il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 6523 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/6523",
+                "date": "2026-05-11"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2025-03-12",
+              "texte": "Amendement n° 33 de M. Ciotti et les amendements identiques suivants à l'article unique de la proposition de résolution européenne appelant au renforcement du soutien à l'Ukraine",
+              "scrutin": "Scrutin n° 973, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Amendement d'un autre groupe qui supprimait la mention de l'accélération de l'adhésion de l'Ukraine à l'Union européenne ; il a été rejeté. Il ne porte que sur l'Ukraine.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 973 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/973",
+                "date": "2025-03-12"
+              }
+            }
+          ]
         }
       ]
     },
@@ -242,7 +750,42 @@
             "nom": "Toute l'Europe — À Rome, Marine Le Pen et Giorgia Meloni plaident pour un rapprochement des droites européennes",
             "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/a-rome-marine-le-pen-et-giorgia-meloni-plaident-pour-un-rapprochement-des-droites-europeennes/",
             "date": "2026-12-06"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2025-03-12",
+              "texte": "Article unique de la proposition de résolution européenne appelant au renforcement du soutien à l'Ukraine",
+              "scrutin": "Scrutin n° 988, 17e législature",
+              "vote": "abstention",
+              "sens": "nuance",
+              "explication": "Résolution appelant à renforcer le soutien à l'Ukraine ; elle a été adoptée. Le texte est plus large que l'aide financière.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 988 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/988",
+                "date": "2025-03-12"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2024-03-12",
+              "texte": "La déclaration du Gouvernement relative au débat sur l'accord de sécurité franco-ukrainien et la situation en Ukraine (application de l'article 50-1 de la Constitution)",
+              "scrutin": "Scrutin n° 3461, 16e législature",
+              "vote": "abstention",
+              "sens": "nuance",
+              "explication": "Vote sur une déclaration du gouvernement consacrée à l'accord bilatéral de sécurité avec l'Ukraine, sans effet législatif.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 3461 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/3461",
+                "date": "2024-03-12"
+              }
+            }
+          ]
         },
         {
           "titre": "Dissuasion nucléaire exclusivement nationale",
@@ -251,7 +794,58 @@
             "nom": "Site de campagne de Marine Le Pen — Discours de Marine Le Pen à Orléans",
             "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
             "date": "2026-10-25"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2026-07-01",
+              "texte": "Ensemble du projet de loi actualisant la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense (texte de la commission mixte paritaire)",
+              "scrutin": "Scrutin n° 7905, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Loi de programmation militaire, plus large que la proposition, qui finance notamment la dissuasion nationale.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 7905 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7905",
+                "date": "2026-07-01"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2023-07-12",
+              "texte": "Ensemble du projet de loi relatif à la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense (texte de la commission mixte paritaire)",
+              "scrutin": "Scrutin n° 2256, 16e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Loi de programmation militaire 2024-2030, plus large que la proposition.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2256 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/2256",
+                "date": "2023-07-12"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2025-03-12",
+              "texte": "Amendement n° 4 de M. Sitzenstuhl à l'article unique de la proposition de résolution européenne appelant au renforcement du soutien à l'Ukraine",
+              "scrutin": "Scrutin n° 977, 17e législature",
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "Amendement d'un autre groupe invitant l'Union européenne à bâtir une défense européenne pouvant déboucher sur des forces armées européennes ; il a été adopté. Il ne porte pas sur la dissuasion nucléaire.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 977 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/977",
+                "date": "2025-03-12"
+              }
+            }
+          ]
         }
       ]
     }
@@ -571,5 +1165,28 @@
       "date": "2026-10-24"
     }
   ],
-  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+  "representation": {
+    "statut": "elu",
+    "detail": "Députée de la 11e circonscription du Pas-de-Calais depuis juin 2017 : non inscrite pendant la XVe législature (le RN n'avait pas de groupe), puis membre du groupe Rassemblement National depuis juin 2022 ; ses propres votes sont cités d'abord, puis ceux du groupe.",
+    "groupes": [
+      {
+        "institution": "AN",
+        "nom": "Rassemblement National",
+        "depuis": "2022-06-29",
+        "jusqu_a": "2024-06-09"
+      },
+      {
+        "institution": "AN",
+        "nom": "Rassemblement National",
+        "depuis": "2024-07-18",
+        "jusqu_a": null
+      }
+    ],
+    "source": {
+      "nom": "Datan — Marine Le Pen, députée du Pas-de-Calais (15e législature)",
+      "url": "https://datan.fr/deputes/pas-de-calais-62/depute_marine-lepen/legislature-15",
+      "date": "2026-12-14"
+    }
+  },
+  "mis_a_jour": "2026-12-14T17:54:12+01:00"
 }

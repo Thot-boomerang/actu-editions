@@ -58,7 +58,58 @@
             "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
             "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
             "date": "2026-10-25"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2026-11-02",
+              "texte": "Amendement n° 635 de Mme Le Pen après l'article 16 du projet de loi de finances pour 2027 (première lecture)",
+              "scrutin": "Scrutin n° 9488, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "L'amendement appliquait le taux réduit de TVA de 5,5 % au gaz, à l'électricité, au fioul et aux carburants ; il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 9488 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/9488",
+                "date": "2026-11-02"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2025-11-20",
+              "texte": "Amendement n° 792 de Mme Le Pen après l'article 25 du projet de loi de finances pour 2026 (première lecture)",
+              "scrutin": "Scrutin n° 4038, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "L'amendement proposait une TVA à 5,5 % sur le gaz, l'électricité, le fioul et les carburants ; il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 4038 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4038",
+                "date": "2025-11-20"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2022-07-23",
+              "texte": "Amendement n° 520 de Mme Le Pen après l'article 3 du projet de loi de finances rectificative pour 2022 (première lecture)",
+              "scrutin": "Scrutin n° 109, 16e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "L'amendement classait le gaz, l'électricité, le fioul et les carburants parmi les produits au taux réduit de TVA de 5,5 % ; il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 109 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/109",
+                "date": "2022-07-23"
+              }
+            }
+          ]
         },
         {
           "titre": "TVA supprimée sur cent produits de première nécessité",
@@ -67,7 +118,58 @@
             "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
             "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
             "date": "2026-10-25"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2026-11-02",
+              "texte": "Amendement n° 641 de M. Jean-Philippe Tanguy et l'amendement identique suivant après l'article 16 du projet de loi de finances pour 2027 (première lecture)",
+              "scrutin": "Scrutin n° 9498, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "L'amendement fixait un taux de TVA nul sur une liste de produits de première nécessité pour l'alimentation et l'hygiène, fixée par décret ; il a été adopté par 30 voix contre 28.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 9498 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/9498",
+                "date": "2026-11-02"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2024-10-26",
+              "texte": "Amendement n° 918 de M. Jean-Philippe Tanguy après l'article 10 du projet de loi de finances pour 2025 (première lecture)",
+              "scrutin": "Scrutin n° 153, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "L'amendement fixait un taux de TVA nul sur une liste de produits de première nécessité pour l'alimentation et l'hygiène ; il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 153 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/153",
+                "date": "2024-10-26"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2022-07-23",
+              "texte": "Amendement n° 522 de Mme Le Pen après l'article 3 du projet de loi de finances rectificative pour 2022 (première lecture)",
+              "scrutin": "Scrutin n° 113, 16e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "L'amendement fixait un taux de TVA de 0 % sur une liste de produits de première nécessité pour l'alimentation et l'hygiène ; il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 113 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/113",
+                "date": "2022-07-23"
+              }
+            }
+          ]
         }
       ]
     },
@@ -81,7 +183,9 @@
             "nom": "France 24 — Réforme des retraites de Marine Le Pen : départ à 60 ou 62 ans, capitalisation",
             "url": "https://www.france24.com/fr/france/20261117-france-presidentielle-2027-reforme-des-retraites-marine-le-pen-depart-a-60-ou-62-ans-capitalisation-conditions-durcies",
             "date": "2026-11-17"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": []
         }
       ]
     },
@@ -95,7 +199,42 @@
             "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
             "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
             "date": "2026-10-25"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2026-07-07",
+              "texte": "Ensemble de la proposition de loi visant à reconnaître une présomption de légitime défense pour les forces de l'ordre, dans l'exercice de leurs fonctions (première lecture)",
+              "scrutin": "Scrutin n° 7987, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Le texte reconnaissait une présomption de légitime défense pour les forces de l'ordre ; il a été adopté en première lecture.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 7987 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7987",
+                "date": "2026-07-07"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2026-01-22",
+              "texte": "Amendement n° 1 de M. Vicot et les amendements identiques suivants de suppression de l'article unique de la proposition de loi visant à reconnaître une présomption de légitime défense pour les forces de l'ordre, dans l'exercice de leurs fonctions (première lecture)",
+              "scrutin": "Scrutin n° 5127, 17e législature",
+              "vote": "contre",
+              "sens": "meme_sens",
+              "explication": "L'amendement supprimait l'article unique instaurant la présomption de légitime défense ; il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 5127 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5127",
+                "date": "2026-01-22"
+              }
+            }
+          ]
         },
         {
           "titre": "Majorité pénale à 16 ans et peines minimales",
@@ -104,7 +243,58 @@
             "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
             "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
             "date": "2026-10-25"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "groupe",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2025-05-13",
+              "texte": "Ensemble de la proposition de loi visant à renforcer l'autorité de la justice à l'égard des mineurs délinquants et de leurs parents (texte de la commission mixte paritaire)",
+              "scrutin": "Scrutin n° 1624, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Loi durcissant la réponse pénale envers les mineurs délinquants et leurs parents ; elle n'abaisse pas la majorité pénale à 16 ans.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1624 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1624",
+                "date": "2025-05-13"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2025-03-21",
+              "texte": "Amendement n° 77 de M. Gillet après l'article 24 (examen prioritaire) de la proposition de loi visant à sortir la France du piège du narcotrafic (première lecture)",
+              "scrutin": "Scrutin n° 1110, 17e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Selon Datan, l'amendement suspendait les allocations familiales des parents d'enfants coupables de trafic de stupéfiants ; il a été rejeté à égalité (40 voix contre 40).",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1110 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1110",
+                "date": "2025-03-21"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2023-03-02",
+              "texte": "Article premier de la proposition de loi visant à mieux lutter contre la récidive (première lecture)",
+              "scrutin": "Scrutin n° 1105, 16e législature",
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "L'article, issu d'une proposition de loi d'un autre groupe, instaurait une peine minimale pour certaines violences commises en récidive ; il a été rejeté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 1105 (16e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/1105",
+                "date": "2023-03-02"
+              }
+            }
+          ]
         }
       ]
     },
@@ -118,7 +308,58 @@
             "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
             "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
             "date": "2026-10-25"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Patriotes pour l'Europe",
+              "institution": "PE",
+              "date": "2026-03-10",
+              "texte": "Création d'une réserve européenne de talents (accord provisoire)",
+              "scrutin": null,
+              "vote": "contre",
+              "sens": "meme_sens",
+              "explication": "Le règlement crée une plateforme européenne de recrutement de travailleurs de pays tiers ; il a été adopté par 414 voix contre 182.",
+              "source": {
+                "nom": "HowTheyVote.eu — Vote n° 186921",
+                "url": "https://howtheyvote.eu/votes/186921",
+                "date": "2026-03-10"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Identité et démocratie",
+              "institution": "PE",
+              "date": "2024-03-13",
+              "texte": "Refonte de la directive « permis unique » de séjour et de travail pour les ressortissants de pays tiers (accord provisoire)",
+              "scrutin": null,
+              "vote": "contre",
+              "sens": "meme_sens",
+              "explication": "La directive simplifie la procédure unique de demande de permis de séjour et de travail des ressortissants de pays tiers ; elle a été adoptée par 465 voix contre 122.",
+              "source": {
+                "nom": "HowTheyVote.eu — Vote n° 166172",
+                "url": "https://howtheyvote.eu/votes/166172",
+                "date": "2024-03-13"
+              }
+            },
+            {
+              "qui": "candidat",
+              "groupe": "Patriotes pour l'Europe",
+              "institution": "PE",
+              "date": "2026-06-17",
+              "texte": "Règlement sur le retour des ressortissants de pays tiers en situation irrégulière (accord provisoire)",
+              "scrutin": null,
+              "vote": "pour",
+              "sens": "nuance",
+              "explication": "Le règlement encadre le retour des étrangers en situation irrégulière ; il touche l'éloignement, non l'immigration légale. Il a été adopté par 418 voix contre 218.",
+              "source": {
+                "nom": "HowTheyVote.eu — Vote n° 194134",
+                "url": "https://howtheyvote.eu/votes/194134",
+                "date": "2026-06-17"
+              }
+            }
+          ]
         }
       ]
     },
@@ -132,7 +373,58 @@
             "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
             "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
             "date": "2026-10-25"
-          }
+          },
+          "votes_verifies": true,
+          "votes_lies": [
+            {
+              "qui": "candidat",
+              "groupe": "Identité et démocratie",
+              "institution": "PE",
+              "date": "2024-04-11",
+              "texte": "Réforme de l'organisation du marché de l'électricité de l'Union : règlement (accord provisoire)",
+              "scrutin": null,
+              "vote": "contre",
+              "sens": "nuance",
+              "explication": "La réforme modifie les règles du marché européen de l'électricité sans en sortir ; elle a été adoptée par 433 voix contre 140.",
+              "source": {
+                "nom": "HowTheyVote.eu — Vote n° 167411",
+                "url": "https://howtheyvote.eu/votes/167411",
+                "date": "2024-04-11"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2025-06-16",
+              "texte": "Le sous-amendement n° 751 de M. Jean-Philippe Tanguy à l'amendement n° 279 de M. Alfandari et aux amendements identiques suivants à l'article 1er A de la proposition de loi portant programmation nationale énergie et climat pour les années 2025 à 2035 (première lecture)",
+              "scrutin": "Scrutin n° 2428, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Le sous-amendement fixait chaque année un objectif de prix final de l'électricité par catégorie de consommateurs, calculé en fonction du coût de production de l'électricité en France ; il a été adopté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2428 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2428",
+                "date": "2025-06-16"
+              }
+            },
+            {
+              "qui": "groupe",
+              "groupe": "Rassemblement National",
+              "institution": "AN",
+              "date": "2025-06-16",
+              "texte": "Le sous-amendement n° 762 de M. Jean-Philippe Tanguy à l'amendement n° 371 de M. Brugerolles à l'article premier de la proposition de loi portant programmation nationale énergie et climat pour les années 2025 à 2035 (première lecture)",
+              "scrutin": "Scrutin n° 2444, 17e législature",
+              "vote": "pour",
+              "sens": "meme_sens",
+              "explication": "Le sous-amendement précisait que l'objectif inscrit dans l'amendement visait la sortie « des règles de fixation du prix » du marché européen de l'énergie ; il a été adopté.",
+              "source": {
+                "nom": "Assemblée nationale — Scrutin n° 2444 (17e législature)",
+                "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2444",
+                "date": "2025-06-16"
+              }
+            }
+          ]
         }
       ]
     }
@@ -377,5 +669,40 @@
       "date": "2026-09-18"
     }
   ],
-  "mis_a_jour": "2026-12-14T13:13:10+01:00"
+  "representation": {
+    "statut": "elu",
+    "detail": "Député européen depuis le 2 juillet 2019 (Identité et démocratie, puis Patriotes pour l'Europe depuis le 16 juillet 2024) : ses propres votes au Parlement européen sont cités d'abord ; pour les sujets nationaux, on cite le groupe Rassemblement National de l'Assemblée nationale.",
+    "groupes": [
+      {
+        "institution": "PE",
+        "nom": "Identité et démocratie",
+        "depuis": "2019-07-02",
+        "jusqu_a": "2024-07-15"
+      },
+      {
+        "institution": "PE",
+        "nom": "Patriotes pour l'Europe",
+        "depuis": "2024-07-16",
+        "jusqu_a": null
+      },
+      {
+        "institution": "AN",
+        "nom": "Rassemblement National",
+        "depuis": "2022-06-29",
+        "jusqu_a": "2024-06-09"
+      },
+      {
+        "institution": "AN",
+        "nom": "Rassemblement National",
+        "depuis": "2024-07-18",
+        "jusqu_a": null
+      }
+    ],
+    "source": {
+      "nom": "Parlement européen — Jordan Bardella, historique des mandats",
+      "url": "https://www.europarl.europa.eu/meps/fr/131580/JORDAN_BARDELLA/history/9",
+      "date": "2026-12-14"
+    }
+  },
+  "mis_a_jour": "2026-12-14T17:54:12+01:00"
 }
