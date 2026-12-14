@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-14T13:13:10+01:00",
+  "mis_a_jour": "2026-12-14T23:13:17+01:00",
   "moyenne_premier_tour": {
-    "calculee_le": "2026-12-14T13:13:10+01:00",
-    "methode": "Moyenne simple du dernier sondage de chaque institut sur les 30 derniers jours (fin de terrain) ; une hypothèse par institut : celle qui teste le plus de candidats déclarés (à égalité, l'hypothèse principale) ; candidats testés dans au moins la moitié des sondages retenus, hors candidats retirés ; 8 institut(s) : Cluster17, Elabe, Ifop, Ipsos BVA, Odoxa, OpinionWay, Toluna Harris Interactive, YouGov.",
+    "calculee_le": "2026-12-14T23:13:17+01:00",
+    "methode": "Moyenne simple du dernier sondage de chaque institut sur les 30 derniers jours (fin de terrain) ; une hypothèse par institut : celle qui teste le plus de candidats déclarés (à égalité, l'hypothèse principale) ; candidats testés dans au moins la moitié des sondages retenus, hors candidats retirés ; 8 institut(s) : Cluster17, Elabe, Ifop, Ipsos BVA, Odoxa, OpinionWay, Toluna Harris Interactive, YouGov. Fourchette : plus bas et plus haut score parmi ces sondages.",
     "fenetre_jours": 30,
     "valeurs": {
       "marine-le-pen": 30.8,
@@ -20,6 +20,78 @@
       "fabien-roussel": 1.6,
       "natacha-polony": 1.4,
       "nathalie-arthaud": 0.8
+    },
+    "ecarts": {
+      "marine-le-pen": {
+        "min": 28.5,
+        "max": 34,
+        "nb": 8
+      },
+      "jean-luc-melenchon": {
+        "min": 17,
+        "max": 20,
+        "nb": 8
+      },
+      "david-lisnard": {
+        "min": 9,
+        "max": 17.5,
+        "nb": 8
+      },
+      "raphael-glucksmann": {
+        "min": 9,
+        "max": 12,
+        "nb": 8
+      },
+      "edouard-philippe": {
+        "min": 6,
+        "max": 9,
+        "nb": 8
+      },
+      "bruno-retailleau": {
+        "min": 2,
+        "max": 6,
+        "nb": 7
+      },
+      "gabriel-attal": {
+        "min": 2,
+        "max": 5,
+        "nb": 7
+      },
+      "eric-zemmour": {
+        "min": 2,
+        "max": 5,
+        "nb": 8
+      },
+      "dominique-de-villepin": {
+        "min": 1,
+        "max": 3,
+        "nb": 7
+      },
+      "teddy-riner": {
+        "min": 1,
+        "max": 3,
+        "nb": 7
+      },
+      "nicolas-dupont-aignan": {
+        "min": 1,
+        "max": 3,
+        "nb": 8
+      },
+      "fabien-roussel": {
+        "min": 1,
+        "max": 2,
+        "nb": 8
+      },
+      "natacha-polony": {
+        "min": 1,
+        "max": 2,
+        "nb": 4
+      },
+      "nathalie-arthaud": {
+        "min": 0.5,
+        "max": 1,
+        "nb": 7
+      }
     }
   },
   "sondages": [
@@ -54,7 +126,13 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
         "date": "2026-12-12"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.4,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "elabe-2026-12-11-h2",
@@ -81,7 +159,14 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
         "date": "2026-12-12"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.4,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "elabe-2026-12-11-h3",
@@ -108,7 +193,14 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
         "date": "2026-12-12"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.4,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "elabe-2026-12-11-h4",
@@ -134,7 +226,15 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
         "date": "2026-12-12"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.4,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+      "alertes": [
+        "candidat_unique",
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "elabe-2026-12-11-h5",
@@ -160,7 +260,15 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
         "date": "2026-12-12"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.4,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+      "alertes": [
+        "candidat_unique",
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "elabe-2026-12-11-h6",
@@ -180,7 +288,13 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
         "date": "2026-12-12"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.4,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "elabe-2026-12-11-h7",
@@ -200,7 +314,13 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
         "date": "2026-12-12"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.4,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "elabe-2026-12-11-h8",
@@ -220,7 +340,13 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
         "date": "2026-12-12"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.4,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "elabe-2026-12-11-h9",
@@ -240,7 +366,13 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
         "date": "2026-12-12"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.4,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-12-09-h1",
@@ -272,7 +404,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf",
         "date": "2026-12-10"
       },
-      "note": "Wikipédia indique 945 inscrits ; la notice indique 944. Teddy Riner : « <1 % » dans la source"
+      "note": "Wikipédia indique 945 inscrits ; la notice indique 944. Teddy Riner : « <1 % » dans la source",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-12-09-h2",
@@ -303,7 +442,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf",
         "date": "2026-12-10"
       },
-      "note": "Wikipédia indique 945 inscrits ; la notice indique 944. Teddy Riner : « <1 % » dans la source"
+      "note": "Wikipédia indique 945 inscrits ; la notice indique 944. Teddy Riner : « <1 % » dans la source",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-12-09-h3",
@@ -332,7 +478,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf",
         "date": "2026-12-10"
       },
-      "note": "Wikipédia indique 945 inscrits ; la notice indique 944. Teddy Riner : « <1 % » dans la source"
+      "note": "Wikipédia indique 945 inscrits ; la notice indique 944. Teddy Riner : « <1 % » dans la source",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-12-09-h1",
@@ -365,7 +518,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
         "date": "2026-12-10"
       },
-      "note": "Nathalie Arthaud : « - » dans la notice Ifop (score inférieur à 0,5 %) ; Wikipédia indique 0"
+      "note": "Nathalie Arthaud : « - » dans la notice Ifop (score inférieur à 0,5 %) ; Wikipédia indique 0",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.6,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-12-09-h2",
@@ -395,7 +554,14 @@
         "nom": "Commission des sondages — notice Ifop-Fiducial pour LCI et Sud Radio",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
         "date": "2026-12-10"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.6,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-12-09-h3",
@@ -423,7 +589,14 @@
         "nom": "Commission des sondages — notice Ifop-Fiducial pour LCI et Sud Radio",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
         "date": "2026-12-10"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.7,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-12-09-h4",
@@ -449,7 +622,15 @@
         "nom": "Commission des sondages — notice Ifop-Fiducial pour LCI et Sud Radio",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
         "date": "2026-12-10"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+      "alertes": [
+        "candidat_unique",
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-12-09-h5",
@@ -475,7 +656,15 @@
         "nom": "Commission des sondages — notice Ifop-Fiducial pour LCI et Sud Radio",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
         "date": "2026-12-10"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.7,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+      "alertes": [
+        "candidat_unique",
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-12-09-h6",
@@ -495,7 +684,13 @@
         "nom": "Commission des sondages — notice Ifop-Fiducial pour LCI et Sud Radio",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
         "date": "2026-12-10"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-12-09-h7",
@@ -515,7 +710,13 @@
         "nom": "Commission des sondages — notice Ifop-Fiducial pour LCI et Sud Radio",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
         "date": "2026-12-10"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-12-09-h8",
@@ -535,7 +736,13 @@
         "nom": "Commission des sondages — notice Ifop-Fiducial pour LCI et Sud Radio",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
         "date": "2026-12-10"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.0,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-12-09-h9",
@@ -555,7 +762,13 @@
         "nom": "Commission des sondages — notice Ifop-Fiducial pour LCI et Sud Radio",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
         "date": "2026-12-10"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.0,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "odoxa-2026-12-03-h1",
@@ -585,7 +798,14 @@
         "url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
         "date": "2026-12-08"
       },
-      "note": "Notice Commission n° 10419. Wikipédia indique 1 032 (premier tour) et 2 103 (Glucksmann–Le Pen) : erreurs, la notice et le rapport indiquent 1 302."
+      "note": "Notice Commission n° 10419. Wikipédia indique 1 032 (premier tour) et 2 103 (Glucksmann–Le Pen) : erreurs, la notice et le rapport indiquent 1 302.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "odoxa-2026-12-03-h2",
@@ -614,7 +834,15 @@
         "url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
         "date": "2026-12-08"
       },
-      "note": "Notice Commission n° 10419. Wikipédia indique 1 032 (premier tour) et 2 103 (Glucksmann–Le Pen) : erreurs, la notice et le rapport indiquent 1 302."
+      "note": "Notice Commission n° 10419. Wikipédia indique 1 032 (premier tour) et 2 103 (Glucksmann–Le Pen) : erreurs, la notice et le rapport indiquent 1 302.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+      "alertes": [
+        "candidat_unique",
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "odoxa-2026-12-03-h3",
@@ -643,7 +871,15 @@
         "url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
         "date": "2026-12-08"
       },
-      "note": "Notice Commission n° 10419. Wikipédia indique 1 032 (premier tour) et 2 103 (Glucksmann–Le Pen) : erreurs, la notice et le rapport indiquent 1 302."
+      "note": "Notice Commission n° 10419. Wikipédia indique 1 032 (premier tour) et 2 103 (Glucksmann–Le Pen) : erreurs, la notice et le rapport indiquent 1 302.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+      "alertes": [
+        "candidat_unique",
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "odoxa-2026-12-03-h4",
@@ -664,7 +900,13 @@
         "url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
         "date": "2026-12-08"
       },
-      "note": "Notice Commission n° 10419. Wikipédia indique 1 032 (premier tour) et 2 103 (Glucksmann–Le Pen) : erreurs, la notice et le rapport indiquent 1 302. Scores vérifiés dans le rapport / la synthèse Odoxa."
+      "note": "Notice Commission n° 10419. Wikipédia indique 1 032 (premier tour) et 2 103 (Glucksmann–Le Pen) : erreurs, la notice et le rapport indiquent 1 302. Scores vérifiés dans le rapport / la synthèse Odoxa.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "odoxa-2026-12-03-h5",
@@ -685,7 +927,13 @@
         "url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
         "date": "2026-12-08"
       },
-      "note": "Notice Commission n° 10419. Wikipédia indique 1 032 (premier tour) et 2 103 (Glucksmann–Le Pen) : erreurs, la notice et le rapport indiquent 1 302. Scores vérifiés dans le rapport / la synthèse Odoxa."
+      "note": "Notice Commission n° 10419. Wikipédia indique 1 032 (premier tour) et 2 103 (Glucksmann–Le Pen) : erreurs, la notice et le rapport indiquent 1 302. Scores vérifiés dans le rapport / la synthèse Odoxa.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "odoxa-2026-12-03-h6",
@@ -706,7 +954,13 @@
         "url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
         "date": "2026-12-08"
       },
-      "note": "Notice Commission n° 10419. Wikipédia indique 1 032 (premier tour) et 2 103 (Glucksmann–Le Pen) : erreurs, la notice et le rapport indiquent 1 302. Scores vérifiés dans le rapport / la synthèse Odoxa."
+      "note": "Notice Commission n° 10419. Wikipédia indique 1 032 (premier tour) et 2 103 (Glucksmann–Le Pen) : erreurs, la notice et le rapport indiquent 1 302. Scores vérifiés dans le rapport / la synthèse Odoxa.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "odoxa-2026-12-03-h7",
@@ -727,7 +981,13 @@
         "url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
         "date": "2026-12-08"
       },
-      "note": "Notice Commission n° 10419. Wikipédia indique 1 032 (premier tour) et 2 103 (Glucksmann–Le Pen) : erreurs, la notice et le rapport indiquent 1 302. Scores vérifiés dans le rapport / la synthèse Odoxa."
+      "note": "Notice Commission n° 10419. Wikipédia indique 1 032 (premier tour) et 2 103 (Glucksmann–Le Pen) : erreurs, la notice et le rapport indiquent 1 302. Scores vérifiés dans le rapport / la synthèse Odoxa.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-12-03-h1",
@@ -759,7 +1019,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6, RTL et L'Express",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
         "date": "2026-12-06"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-12-03-h2",
@@ -790,7 +1057,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6, RTL et L'Express",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
         "date": "2026-12-06"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-12-03-h3",
@@ -821,7 +1095,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6, RTL et L'Express",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
         "date": "2026-12-06"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-12-03-h4",
@@ -851,7 +1132,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6, RTL et L'Express",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
         "date": "2026-12-06"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-12-03-h5",
@@ -882,7 +1170,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6, RTL et L'Express",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
         "date": "2026-12-06"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-12-03-h6",
@@ -912,7 +1207,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6, RTL et L'Express",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
         "date": "2026-12-06"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-12-03-h7",
@@ -932,7 +1234,13 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6, RTL et L'Express",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
         "date": "2026-12-06"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-12-03-h8",
@@ -952,7 +1260,13 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6, RTL et L'Express",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
         "date": "2026-12-06"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ipsos-bva-2026-12-03-h1",
@@ -985,7 +1299,13 @@
         "nom": "Commission des sondages — notice Ipsos BVA, Enquête électorale 2026 vague 4",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf",
         "date": "2026-12-06"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 0.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ipsos-bva-2026-12-03-h2",
@@ -1015,7 +1335,14 @@
         "nom": "Commission des sondages — notice Ipsos BVA, Enquête électorale 2026 vague 4",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf",
         "date": "2026-12-06"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 0.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ipsos-bva-2026-12-03-h3",
@@ -1045,7 +1372,14 @@
         "nom": "Commission des sondages — notice Ipsos BVA, Enquête électorale 2026 vague 4",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf",
         "date": "2026-12-06"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 0.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ipsos-bva-2026-12-03-h4",
@@ -1075,7 +1409,14 @@
         "nom": "Commission des sondages — notice Ipsos BVA, Enquête électorale 2026 vague 4",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf",
         "date": "2026-12-06"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 1.0,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ipsos-bva-2026-12-03-h5",
@@ -1105,7 +1446,14 @@
         "nom": "Commission des sondages — notice Ipsos BVA, Enquête électorale 2026 vague 4",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf",
         "date": "2026-12-06"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 1.0,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-11-30-h1",
@@ -1139,7 +1487,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
         "date": "2026-12-01"
       },
-      "note": "Karim Bouamrane : « - » dans la notice Ifop (score inférieur à 0,5 %) ; Wikipédia indique 0"
+      "note": "Karim Bouamrane : « - » dans la notice Ifop (score inférieur à 0,5 %) ; Wikipédia indique 0",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.7,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-11-30-h2",
@@ -1170,7 +1524,14 @@
         "nom": "Commission des sondages — notice Ifop-Fiducial pour LCI, Le Figaro et Sud Radio",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
         "date": "2026-12-01"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.7,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-11-30-h3",
@@ -1199,7 +1560,14 @@
         "nom": "Commission des sondages — notice Ifop-Fiducial pour LCI, Le Figaro et Sud Radio",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
         "date": "2026-12-01"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-11-30-h4",
@@ -1225,7 +1593,15 @@
         "nom": "Commission des sondages — notice Ifop-Fiducial pour LCI, Le Figaro et Sud Radio",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
         "date": "2026-12-01"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.0,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "alertes": [
+        "candidat_unique",
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-11-30-h5",
@@ -1251,7 +1627,15 @@
         "nom": "Commission des sondages — notice Ifop-Fiducial pour LCI, Le Figaro et Sud Radio",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
         "date": "2026-12-01"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.0,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "alertes": [
+        "candidat_unique",
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-11-30-h6",
@@ -1277,7 +1661,15 @@
         "nom": "Commission des sondages — notice Ifop-Fiducial pour LCI, Le Figaro et Sud Radio",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
         "date": "2026-12-01"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.0,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "alertes": [
+        "candidat_unique",
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-11-30-h7",
@@ -1303,7 +1695,15 @@
         "nom": "Commission des sondages — notice Ifop-Fiducial pour LCI, Le Figaro et Sud Radio",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
         "date": "2026-12-01"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "alertes": [
+        "candidat_unique",
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-11-30-h8",
@@ -1323,7 +1723,13 @@
         "nom": "Commission des sondages — notice Ifop-Fiducial pour LCI, Le Figaro et Sud Radio",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
         "date": "2026-12-01"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.0,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-11-30-h9",
@@ -1343,7 +1749,13 @@
         "nom": "Commission des sondages — notice Ifop-Fiducial pour LCI, Le Figaro et Sud Radio",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
         "date": "2026-12-01"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.0,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-11-30-h10",
@@ -1363,7 +1775,13 @@
         "nom": "Commission des sondages — notice Ifop-Fiducial pour LCI, Le Figaro et Sud Radio",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
         "date": "2026-12-01"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.3,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-11-30-h11",
@@ -1383,7 +1801,13 @@
         "nom": "Commission des sondages — notice Ifop-Fiducial pour LCI, Le Figaro et Sud Radio",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
         "date": "2026-12-01"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.0,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-11-30-h12",
@@ -1403,7 +1827,13 @@
         "nom": "Commission des sondages — notice Ifop-Fiducial pour LCI, Le Figaro et Sud Radio",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
         "date": "2026-12-01"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.0,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-11-30-h13",
@@ -1423,7 +1853,13 @@
         "nom": "Commission des sondages — notice Ifop-Fiducial pour LCI, Le Figaro et Sud Radio",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
         "date": "2026-12-01"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.2,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-11-26-h1",
@@ -1456,7 +1892,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf",
         "date": "2026-12-02"
       },
-      "note": "Même terrain et même taille d'échantillon que le sondage OpinionWay pour CNews, mais liste de candidats et résultats légèrement différents (notices distinctes)."
+      "note": "Même terrain et même taille d'échantillon que le sondage OpinionWay pour CNews, mais liste de candidats et résultats légèrement différents (notices distinctes).",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-11-26-h2",
@@ -1489,7 +1932,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
         "date": "2026-11-26"
       },
-      "note": "Même terrain et même taille d'échantillon que le sondage OpinionWay pour RCF-La Vie (notices distinctes). Karim Bouamrane : « <1 % » dans la source"
+      "note": "Même terrain et même taille d'échantillon que le sondage OpinionWay pour RCF-La Vie (notices distinctes). Karim Bouamrane : « <1 % » dans la source",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-11-26-h3",
@@ -1510,7 +1960,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
         "date": "2026-11-26"
       },
-      "note": "Même terrain et même taille d'échantillon que le sondage OpinionWay pour RCF-La Vie (notices distinctes)."
+      "note": "Même terrain et même taille d'échantillon que le sondage OpinionWay pour RCF-La Vie (notices distinctes).",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-11-26-h4",
@@ -1531,7 +1987,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
         "date": "2026-11-26"
       },
-      "note": "Même terrain et même taille d'échantillon que le sondage OpinionWay pour RCF-La Vie (notices distinctes)."
+      "note": "Même terrain et même taille d'échantillon que le sondage OpinionWay pour RCF-La Vie (notices distinctes).",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-11-26-h5",
@@ -1552,7 +2014,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
         "date": "2026-11-26"
       },
-      "note": "Même terrain et même taille d'échantillon que le sondage OpinionWay pour RCF-La Vie (notices distinctes)."
+      "note": "Même terrain et même taille d'échantillon que le sondage OpinionWay pour RCF-La Vie (notices distinctes).",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-11-26-h6",
@@ -1573,7 +2041,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
         "date": "2026-11-26"
       },
-      "note": "Même terrain et même taille d'échantillon que le sondage OpinionWay pour RCF-La Vie (notices distinctes)."
+      "note": "Même terrain et même taille d'échantillon que le sondage OpinionWay pour RCF-La Vie (notices distinctes).",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "cluster17-2026-11-26-h1",
@@ -1600,7 +2074,15 @@
         "nom": "Commission des sondages — notice Cluster17 pour Politico",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
         "date": "2026-11-30"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
+      "alertes": [
+        "candidat_unique",
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "cluster17-2026-11-26-h2",
@@ -1627,7 +2109,15 @@
         "nom": "Commission des sondages — notice Cluster17 pour Politico",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
         "date": "2026-11-30"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
+      "alertes": [
+        "candidat_unique",
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "cluster17-2026-11-26-h3",
@@ -1655,7 +2145,14 @@
         "nom": "Commission des sondages — notice Cluster17 pour Politico",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
         "date": "2026-11-30"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "cluster17-2026-11-26-h4",
@@ -1686,7 +2183,14 @@
         "nom": "Commission des sondages — notice Cluster17 pour Politico",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
         "date": "2026-11-30"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.0,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "cluster17-2026-11-26-h5",
@@ -1720,7 +2224,13 @@
         "nom": "Commission des sondages — notice Cluster17 pour Politico",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
         "date": "2026-11-30"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.0,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-11-19-h1",
@@ -1752,7 +2262,13 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive vague 10 pour M6, RTL et L'Express",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf",
         "date": "2026-11-23"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-11-19-h2",
@@ -1783,7 +2299,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive vague 10 pour M6, RTL et L'Express",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf",
         "date": "2026-11-23"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-11-19-h3",
@@ -1814,7 +2337,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive vague 10 pour M6, RTL et L'Express",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf",
         "date": "2026-11-23"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-11-19-h4",
@@ -1834,7 +2364,13 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive vague 10 pour M6, RTL et L'Express",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf",
         "date": "2026-11-23"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.0,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-11-17-h1",
@@ -1864,7 +2400,14 @@
         "nom": "Commission des sondages — notice YouGov pour Le HuffPost",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
         "date": "2026-11-19"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-11-17-h2",
@@ -1894,7 +2437,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
         "date": "2026-11-19"
       },
-      "note": "Total des scores publiés : 101 % (arrondis à l'entier)."
+      "note": "Total des scores publiés : 101 % (arrondis à l'entier).",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-11-17-h3",
@@ -1924,7 +2474,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
         "date": "2026-11-19"
       },
-      "note": "Total des scores publiés : 101 % (arrondis à l'entier)."
+      "note": "Total des scores publiés : 101 % (arrondis à l'entier).",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-11-17-h4",
@@ -1950,7 +2507,15 @@
         "nom": "Commission des sondages — notice YouGov pour Le HuffPost",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
         "date": "2026-11-19"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
+      "alertes": [
+        "candidat_unique",
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-11-17-h5",
@@ -1983,7 +2548,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
         "date": "2026-11-19"
       },
-      "note": "Total des scores publiés : 102 % (arrondis à l'entier)."
+      "note": "Total des scores publiés : 102 % (arrondis à l'entier).",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-11-17-h6",
@@ -2003,7 +2574,13 @@
         "nom": "Commission des sondages — notice YouGov pour Le HuffPost",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
         "date": "2026-11-19"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-11-17-h7",
@@ -2023,7 +2600,13 @@
         "nom": "Commission des sondages — notice YouGov pour Le HuffPost",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
         "date": "2026-11-19"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-11-17-h8",
@@ -2043,7 +2626,13 @@
         "nom": "Commission des sondages — notice YouGov pour Le HuffPost",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
         "date": "2026-11-19"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-11-17-h9",
@@ -2063,7 +2652,13 @@
         "nom": "Commission des sondages — notice YouGov pour Le HuffPost",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
         "date": "2026-11-19"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-11-17-h10",
@@ -2083,7 +2678,13 @@
         "nom": "Commission des sondages — notice YouGov pour Le HuffPost",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
         "date": "2026-11-19"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-11-16-h1",
@@ -2117,7 +2718,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf",
         "date": "2026-11-18"
       },
-      "note": "Date de publication = date de la notice ; le rapport Ifop « petit-déjeuner électoral » n'a pas été daté ici. Nathalie Arthaud : « - » dans la notice Ifop (score inférieur à 0,5 %) ; Wikipédia indique 0"
+      "note": "Date de publication = date de la notice ; le rapport Ifop « petit-déjeuner électoral » n'a pas été daté ici. Nathalie Arthaud : « - » dans la notice Ifop (score inférieur à 0,5 %) ; Wikipédia indique 0",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-11-16-h2",
@@ -2148,7 +2755,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf",
         "date": "2026-11-18"
       },
-      "note": "Date de publication = date de la notice ; le rapport Ifop « petit-déjeuner électoral » n'a pas été daté ici."
+      "note": "Date de publication = date de la notice ; le rapport Ifop « petit-déjeuner électoral » n'a pas été daté ici.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-11-16-h3",
@@ -2177,7 +2791,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf",
         "date": "2026-11-18"
       },
-      "note": "Date de publication = date de la notice ; le rapport Ifop « petit-déjeuner électoral » n'a pas été daté ici. Nathalie Arthaud : « - » dans la notice Ifop (score inférieur à 0,5 %) ; Wikipédia indique 0"
+      "note": "Date de publication = date de la notice ; le rapport Ifop « petit-déjeuner électoral » n'a pas été daté ici. Nathalie Arthaud : « - » dans la notice Ifop (score inférieur à 0,5 %) ; Wikipédia indique 0",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-11-16-h4",
@@ -2207,7 +2828,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf",
         "date": "2026-11-18"
       },
-      "note": "Date de publication = date de la notice ; le rapport Ifop « petit-déjeuner électoral » n'a pas été daté ici."
+      "note": "Date de publication = date de la notice ; le rapport Ifop « petit-déjeuner électoral » n'a pas été daté ici.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-11-16-h5",
@@ -2236,7 +2864,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf",
         "date": "2026-11-18"
       },
-      "note": "Date de publication = date de la notice ; le rapport Ifop « petit-déjeuner électoral » n'a pas été daté ici."
+      "note": "Date de publication = date de la notice ; le rapport Ifop « petit-déjeuner électoral » n'a pas été daté ici.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-11-16-h6",
@@ -2265,7 +2900,14 @@
         "url": "https://www.ifopgroup.com/wp-content/uploads/2026/11/122919-petit-dejeuner-electoral-intentions-de-vote-et-determinants-du-vote.pdf",
         "date": "2026-11-18"
       },
-      "note": "Date de publication = date de la notice ; le rapport Ifop « petit-déjeuner électoral » n'a pas été daté ici. Hypothèse absente de la notice de la Commission ; chiffres tirés du rapport Ifop (PDF « petit-déjeuner électoral »). Dupont-Aignan à 2 % selon Ifop (Wikipédia indique 3 %, total alors à 101)."
+      "note": "Date de publication = date de la notice ; le rapport Ifop « petit-déjeuner électoral » n'a pas été daté ici. Hypothèse absente de la notice de la Commission ; chiffres tirés du rapport Ifop (PDF « petit-déjeuner électoral »). Dupont-Aignan à 2 % selon Ifop (Wikipédia indique 3 %, total alors à 101).",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "elabe-2026-11-13-h1",
@@ -2294,7 +2936,14 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
         "date": "2026-11-14"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.5,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "elabe-2026-11-13-h2",
@@ -2323,7 +2972,14 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
         "date": "2026-11-14"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.5,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "elabe-2026-11-13-h3",
@@ -2352,7 +3008,14 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
         "date": "2026-11-14"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.5,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "elabe-2026-11-13-h4",
@@ -2381,7 +3044,14 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
         "date": "2026-11-14"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.5,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "elabe-2026-11-13-h5",
@@ -2409,7 +3079,14 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
         "date": "2026-11-14"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.5,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "elabe-2026-11-13-h6",
@@ -2441,7 +3118,13 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
         "date": "2026-11-14"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.5,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "elabe-2026-11-13-h7",
@@ -2461,7 +3144,13 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
         "date": "2026-11-14"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.5,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "elabe-2026-11-13-h8",
@@ -2481,7 +3170,13 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
         "date": "2026-11-14"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.5,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "elabe-2026-11-13-h9",
@@ -2501,7 +3196,13 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
         "date": "2026-11-14"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.5,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-11-12-h1",
@@ -2533,7 +3234,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf",
         "date": "2026-11-12"
       },
-      "note": "Karim Bouamrane : « <1 % » dans la source"
+      "note": "Karim Bouamrane : « <1 % » dans la source",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-11-12-h2",
@@ -2564,7 +3271,13 @@
         "nom": "Commission des sondages — notice OpinionWay pour CNews",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf",
         "date": "2026-11-12"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-11-12-h3",
@@ -2584,7 +3297,13 @@
         "nom": "Commission des sondages — notice OpinionWay pour CNews",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf",
         "date": "2026-11-12"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-11-12-h4",
@@ -2604,7 +3323,13 @@
         "nom": "Commission des sondages — notice OpinionWay pour CNews",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf",
         "date": "2026-11-12"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-11-12-h5",
@@ -2624,7 +3349,13 @@
         "nom": "Commission des sondages — notice OpinionWay pour CNews",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf",
         "date": "2026-11-12"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-11-10-h1",
@@ -2654,7 +3385,13 @@
         "nom": "Commission des sondages — notice OpinionWay Présitrack pour Les Échos et Radio Classique",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf",
         "date": "2026-11-13"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.6,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-11-10-h2",
@@ -2683,7 +3420,14 @@
         "nom": "Commission des sondages — notice OpinionWay Présitrack pour Les Échos et Radio Classique",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf",
         "date": "2026-11-13"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.6,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-11-10-h3",
@@ -2712,7 +3456,14 @@
         "nom": "Commission des sondages — notice OpinionWay Présitrack pour Les Échos et Radio Classique",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf",
         "date": "2026-11-13"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.6,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "cluster17-2026-11-10-h1",
@@ -2741,7 +3492,14 @@
         "nom": "Commission des sondages — notice Cluster17 pour Politico",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf",
         "date": "2026-11-11"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.3,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "cluster17-2026-11-10-h2",
@@ -2770,7 +3528,14 @@
         "nom": "Commission des sondages — notice Cluster17 pour Politico",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf",
         "date": "2026-11-11"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.3,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "cluster17-2026-11-10-h3",
@@ -2799,7 +3564,14 @@
         "nom": "Commission des sondages — notice Cluster17 pour Politico",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf",
         "date": "2026-11-11"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.3,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "cluster17-2026-11-10-h4",
@@ -2835,7 +3607,13 @@
         "nom": "Commission des sondages — notice Cluster17 pour Politico",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf",
         "date": "2026-11-11"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.3,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-11-05-h1",
@@ -2865,7 +3643,13 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
         "date": "2026-11-09"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-11-05-h2",
@@ -2895,7 +3679,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
         "date": "2026-11-09"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-11-05-h3",
@@ -2924,7 +3715,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
         "date": "2026-11-09"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-11-05-h4",
@@ -2952,7 +3750,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
         "date": "2026-11-09"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-11-05-h5",
@@ -2980,7 +3785,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
         "date": "2026-11-09"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-11-05-h6",
@@ -3000,7 +3812,13 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
         "date": "2026-11-09"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.0,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-11-05-h7",
@@ -3020,7 +3838,13 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
         "date": "2026-11-09"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.0,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-11-05-h8",
@@ -3040,7 +3864,13 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
         "date": "2026-11-09"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-11-04-h1",
@@ -3068,7 +3898,15 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf",
         "date": "2026-11-20"
       },
-      "note": "Terrain « du 2 au 4 novembre 2026 » selon la notice (Wikipédia indique 4-5 novembre). Sur demande du commanditaire, pas d'item « ne se prononce pas »."
+      "note": "Terrain « du 2 au 4 novembre 2026 » selon la notice (Wikipédia indique 4-5 novembre). Sur demande du commanditaire, pas d'item « ne se prononce pas ».",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf",
+      "alertes": [
+        "candidat_unique",
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-11-04-h2",
@@ -3096,7 +3934,15 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf",
         "date": "2026-11-20"
       },
-      "note": "Terrain « du 2 au 4 novembre 2026 » selon la notice (Wikipédia indique 4-5 novembre). Sur demande du commanditaire, pas d'item « ne se prononce pas »."
+      "note": "Terrain « du 2 au 4 novembre 2026 » selon la notice (Wikipédia indique 4-5 novembre). Sur demande du commanditaire, pas d'item « ne se prononce pas ».",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf",
+      "alertes": [
+        "candidat_unique",
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-11-04-h3",
@@ -3124,7 +3970,15 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf",
         "date": "2026-11-20"
       },
-      "note": "Terrain « du 2 au 4 novembre 2026 » selon la notice (Wikipédia indique 4-5 novembre). Sur demande du commanditaire, pas d'item « ne se prononce pas »."
+      "note": "Terrain « du 2 au 4 novembre 2026 » selon la notice (Wikipédia indique 4-5 novembre). Sur demande du commanditaire, pas d'item « ne se prononce pas ».",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf",
+      "alertes": [
+        "candidat_unique",
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-11-04-h4",
@@ -3152,7 +4006,15 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf",
         "date": "2026-11-20"
       },
-      "note": "Terrain « du 2 au 4 novembre 2026 » selon la notice (Wikipédia indique 4-5 novembre). Sur demande du commanditaire, pas d'item « ne se prononce pas »."
+      "note": "Terrain « du 2 au 4 novembre 2026 » selon la notice (Wikipédia indique 4-5 novembre). Sur demande du commanditaire, pas d'item « ne se prononce pas ».",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf",
+      "alertes": [
+        "candidat_unique",
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-10-29-h1",
@@ -3182,7 +4044,13 @@
         "nom": "Commission des sondages — notice Ifop pour LCI",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf",
         "date": "2026-11-03"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-10-29-h2",
@@ -3211,7 +4079,14 @@
         "nom": "Commission des sondages — notice Ifop pour LCI",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf",
         "date": "2026-11-03"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-10-29-h3",
@@ -3239,7 +4114,14 @@
         "nom": "Commission des sondages — notice Ifop pour LCI",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf",
         "date": "2026-11-03"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-10-29-h4",
@@ -3267,7 +4149,14 @@
         "nom": "Commission des sondages — notice Ifop pour LCI",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf",
         "date": "2026-11-03"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ipsos-bva-2026-10-22-h1",
@@ -3296,7 +4185,14 @@
         "nom": "Commission des sondages — notice Ipsos BVA pour Le Parisien",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf",
         "date": "2026-10-24"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ipsos-bva-2026-10-22-h2",
@@ -3324,7 +4220,14 @@
         "nom": "Commission des sondages — notice Ipsos BVA pour Le Parisien",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf",
         "date": "2026-10-24"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ipsos-bva-2026-10-22-h3",
@@ -3352,7 +4255,14 @@
         "nom": "Commission des sondages — notice Ipsos BVA pour Le Parisien",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf",
         "date": "2026-10-24"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ipsos-bva-2026-10-22-h4",
@@ -3381,7 +4291,14 @@
         "nom": "Commission des sondages — notice Ipsos BVA pour Le Parisien",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf",
         "date": "2026-10-24"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-10-22-h1",
@@ -3411,7 +4328,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10333-pres-iv-opinionway-cnews-22-octobre.pdf",
         "date": "2026-10-22"
       },
-      "note": "Nathalie Arthaud : « <1 % » dans la source Karim Bouamrane : « <1 % » dans la source"
+      "note": "Nathalie Arthaud : « <1 % » dans la source Karim Bouamrane : « <1 % » dans la source",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.7,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10333-pres-iv-opinionway-cnews-22-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-10-22-h2",
@@ -3431,7 +4354,13 @@
         "nom": "Commission des sondages — notice OpinionWay pour CNews",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10333-pres-iv-opinionway-cnews-22-octobre.pdf",
         "date": "2026-10-22"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.7,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10333-pres-iv-opinionway-cnews-22-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-10-22-h3",
@@ -3451,7 +4380,13 @@
         "nom": "Commission des sondages — notice OpinionWay pour CNews",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10333-pres-iv-opinionway-cnews-22-octobre.pdf",
         "date": "2026-10-22"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.7,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10333-pres-iv-opinionway-cnews-22-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-10-22-h4",
@@ -3471,7 +4406,13 @@
         "nom": "Commission des sondages — notice OpinionWay pour CNews",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10333-pres-iv-opinionway-cnews-22-octobre.pdf",
         "date": "2026-10-22"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.7,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10333-pres-iv-opinionway-cnews-22-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "cluster17-2026-10-22-h1",
@@ -3499,7 +4440,14 @@
         "nom": "Commission des sondages — notice Cluster17 pour Politico",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10339-pres-iv-cluster17-politico-26-octobre.pdf",
         "date": "2026-10-26"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.2,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10339-pres-iv-cluster17-politico-26-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "cluster17-2026-10-22-h2",
@@ -3527,7 +4475,14 @@
         "nom": "Commission des sondages — notice Cluster17 pour Politico",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10339-pres-iv-cluster17-politico-26-octobre.pdf",
         "date": "2026-10-26"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.2,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10339-pres-iv-cluster17-politico-26-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "cluster17-2026-10-22-h3",
@@ -3556,7 +4511,14 @@
         "nom": "Commission des sondages — notice Cluster17 pour Politico",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10339-pres-iv-cluster17-politico-26-octobre.pdf",
         "date": "2026-10-26"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.2,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10339-pres-iv-cluster17-politico-26-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-10-21-h1",
@@ -3586,7 +4548,13 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
         "date": "2026-10-23"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-10-21-h2",
@@ -3616,7 +4584,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
         "date": "2026-10-23"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-10-21-h3",
@@ -3645,7 +4620,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
         "date": "2026-10-23"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-10-21-h4",
@@ -3673,7 +4655,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
         "date": "2026-10-23"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-10-21-h5",
@@ -3701,7 +4690,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
         "date": "2026-10-23"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-10-21-h6",
@@ -3721,7 +4717,13 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
         "date": "2026-10-23"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-10-21-h7",
@@ -3741,7 +4743,13 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
         "date": "2026-10-23"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-10-21-h8",
@@ -3761,7 +4769,13 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
         "date": "2026-10-23"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-10-19-h1",
@@ -3791,7 +4805,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
         "date": "2026-10-20"
       },
-      "note": "Terrain du 17 octobre (à partir de 20 h) au 19 octobre 2026."
+      "note": "Terrain du 17 octobre (à partir de 20 h) au 19 octobre 2026.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-10-19-h2",
@@ -3820,7 +4841,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
         "date": "2026-10-20"
       },
-      "note": "Terrain du 17 octobre (à partir de 20 h) au 19 octobre 2026."
+      "note": "Terrain du 17 octobre (à partir de 20 h) au 19 octobre 2026.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-10-19-h3",
@@ -3849,7 +4877,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
         "date": "2026-10-20"
       },
-      "note": "Terrain du 17 octobre (à partir de 20 h) au 19 octobre 2026."
+      "note": "Terrain du 17 octobre (à partir de 20 h) au 19 octobre 2026.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-10-19-h4",
@@ -3876,7 +4911,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
         "date": "2026-10-20"
       },
-      "note": "Terrain du 17 octobre (à partir de 20 h) au 19 octobre 2026."
+      "note": "Terrain du 17 octobre (à partir de 20 h) au 19 octobre 2026.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-10-19-h5",
@@ -3904,7 +4946,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
         "date": "2026-10-20"
       },
-      "note": "Terrain du 17 octobre (à partir de 20 h) au 19 octobre 2026."
+      "note": "Terrain du 17 octobre (à partir de 20 h) au 19 octobre 2026.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-10-19-h6",
@@ -3936,7 +4985,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
         "date": "2026-10-20"
       },
-      "note": "Terrain du 17 octobre (à partir de 20 h) au 19 octobre 2026. Nathalie Arthaud : « - » dans la notice Ifop (score inférieur à 0,5 %) ; Wikipédia indique 0"
+      "note": "Terrain du 17 octobre (à partir de 20 h) au 19 octobre 2026. Nathalie Arthaud : « - » dans la notice Ifop (score inférieur à 0,5 %) ; Wikipédia indique 0",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-10-19-h7",
@@ -3966,7 +5021,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
         "date": "2026-10-20"
       },
-      "note": "Terrain du 17 octobre (à partir de 20 h) au 19 octobre 2026."
+      "note": "Terrain du 17 octobre (à partir de 20 h) au 19 octobre 2026.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-10-19-h8",
@@ -3998,7 +5060,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
         "date": "2026-10-20"
       },
-      "note": "Terrain du 17 octobre (à partir de 20 h) au 19 octobre 2026."
+      "note": "Terrain du 17 octobre (à partir de 20 h) au 19 octobre 2026.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-10-19-h9",
@@ -4019,7 +5088,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
         "date": "2026-10-20"
       },
-      "note": "Terrain du 17 octobre (à partir de 20 h) au 19 octobre 2026."
+      "note": "Terrain du 17 octobre (à partir de 20 h) au 19 octobre 2026.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-10-19-h10",
@@ -4040,7 +5115,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
         "date": "2026-10-20"
       },
-      "note": "Terrain du 17 octobre (à partir de 20 h) au 19 octobre 2026."
+      "note": "Terrain du 17 octobre (à partir de 20 h) au 19 octobre 2026.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-10-19-h11",
@@ -4061,7 +5142,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
         "date": "2026-10-20"
       },
-      "note": "Terrain du 17 octobre (à partir de 20 h) au 19 octobre 2026."
+      "note": "Terrain du 17 octobre (à partir de 20 h) au 19 octobre 2026.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-10-19-h12",
@@ -4082,7 +5169,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
         "date": "2026-10-20"
       },
-      "note": "Terrain du 17 octobre (à partir de 20 h) au 19 octobre 2026."
+      "note": "Terrain du 17 octobre (à partir de 20 h) au 19 octobre 2026.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-10-19-h13",
@@ -4103,7 +5196,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
         "date": "2026-10-20"
       },
-      "note": "Terrain du 17 octobre (à partir de 20 h) au 19 octobre 2026."
+      "note": "Terrain du 17 octobre (à partir de 20 h) au 19 octobre 2026.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "elabe-2026-10-16-h1",
@@ -4132,7 +5231,14 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf",
         "date": "2026-10-17"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "elabe-2026-10-16-h2",
@@ -4161,7 +5267,14 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf",
         "date": "2026-10-17"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "elabe-2026-10-16-h3",
@@ -4190,7 +5303,14 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf",
         "date": "2026-10-17"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "elabe-2026-10-16-h4",
@@ -4219,7 +5339,14 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf",
         "date": "2026-10-17"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "elabe-2026-10-16-h5",
@@ -4248,7 +5375,14 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf",
         "date": "2026-10-17"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "elabe-2026-10-16-h6",
@@ -4277,7 +5411,14 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf",
         "date": "2026-10-17"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "elabe-2026-10-16-h7",
@@ -4297,7 +5438,13 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf",
         "date": "2026-10-17"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "elabe-2026-10-16-h8",
@@ -4317,7 +5464,13 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf",
         "date": "2026-10-17"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "elabe-2026-10-16-h9",
@@ -4337,7 +5490,13 @@
         "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf",
         "date": "2026-10-17"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "cluster17-2026-10-15-h1",
@@ -4366,7 +5525,14 @@
         "nom": "Commission des sondages — notice Cluster17 pour Le Point (focus droite et centre)",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf",
         "date": "2026-10-18"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.4,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "cluster17-2026-10-15-h2",
@@ -4393,7 +5559,15 @@
         "nom": "Commission des sondages — notice Cluster17 pour Le Point (focus droite et centre)",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf",
         "date": "2026-10-18"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.4,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf",
+      "alertes": [
+        "candidat_unique",
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "cluster17-2026-10-15-h3",
@@ -4420,7 +5594,15 @@
         "nom": "Commission des sondages — notice Cluster17 pour Le Point (focus droite et centre)",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf",
         "date": "2026-10-18"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.4,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf",
+      "alertes": [
+        "candidat_unique",
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "cluster17-2026-10-15-h4",
@@ -4447,7 +5629,15 @@
         "nom": "Commission des sondages — notice Cluster17 pour Le Point (focus droite et centre)",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf",
         "date": "2026-10-18"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.4,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf",
+      "alertes": [
+        "candidat_unique",
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "cluster17-2026-10-15-h5",
@@ -4474,7 +5664,15 @@
         "nom": "Commission des sondages — notice Cluster17 pour Le Point (focus droite et centre)",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf",
         "date": "2026-10-18"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.4,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf",
+      "alertes": [
+        "candidat_unique",
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-10-15-h1",
@@ -4503,7 +5701,14 @@
         "nom": "Commission des sondages — notice YouGov pour Le HuffPost",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
         "date": "2026-10-18"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-10-15-h2",
@@ -4532,7 +5737,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
         "date": "2026-10-18"
       },
-      "note": "Total des scores publiés : 101 % (arrondis à l'entier)."
+      "note": "Total des scores publiés : 101 % (arrondis à l'entier).",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-10-15-h3",
@@ -4561,7 +5773,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
         "date": "2026-10-18"
       },
-      "note": "Total des scores publiés : 99 % (arrondis à l'entier)."
+      "note": "Total des scores publiés : 99 % (arrondis à l'entier).",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-10-15-h4",
@@ -4590,7 +5809,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
         "date": "2026-10-18"
       },
-      "note": "Total des scores publiés : 101 % (arrondis à l'entier)."
+      "note": "Total des scores publiés : 101 % (arrondis à l'entier).",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-10-15-h5",
@@ -4623,7 +5849,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
         "date": "2026-10-18"
       },
-      "note": "Total des scores publiés : 99 % (arrondis à l'entier)."
+      "note": "Total des scores publiés : 99 % (arrondis à l'entier).",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-10-15-h6",
@@ -4643,7 +5875,13 @@
         "nom": "Commission des sondages — notice YouGov pour Le HuffPost",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
         "date": "2026-10-18"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-10-15-h7",
@@ -4663,7 +5901,13 @@
         "nom": "Commission des sondages — notice YouGov pour Le HuffPost",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
         "date": "2026-10-18"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-10-15-h8",
@@ -4683,7 +5927,13 @@
         "nom": "Commission des sondages — notice YouGov pour Le HuffPost",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
         "date": "2026-10-18"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-10-15-h9",
@@ -4703,7 +5953,13 @@
         "nom": "Commission des sondages — notice YouGov pour Le HuffPost",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
         "date": "2026-10-18"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-10-15-h10",
@@ -4723,7 +5979,13 @@
         "nom": "Commission des sondages — notice YouGov pour Le HuffPost",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
         "date": "2026-10-18"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-10-15-h11",
@@ -4743,7 +6005,13 @@
         "nom": "Commission des sondages — notice YouGov pour Le HuffPost",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
         "date": "2026-10-18"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-10-14-h1",
@@ -4774,7 +6042,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf",
         "date": "2026-10-15"
       },
-      "note": "Karim Bouamrane : « <1 % » dans la source"
+      "note": "Karim Bouamrane : « <1 % » dans la source",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.7,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-10-14-h2",
@@ -4794,7 +6068,13 @@
         "nom": "Commission des sondages — notice OpinionWay pour CNews",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf",
         "date": "2026-10-15"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.7,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-10-14-h3",
@@ -4814,7 +6094,13 @@
         "nom": "Commission des sondages — notice OpinionWay pour CNews",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf",
         "date": "2026-10-15"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.7,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-10-14-h4",
@@ -4834,7 +6120,13 @@
         "nom": "Commission des sondages — notice OpinionWay pour CNews",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf",
         "date": "2026-10-15"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.7,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-10-14-h5",
@@ -4863,7 +6155,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10318-pres-presitrack-v3-opinionway-15-octobre.pdf",
         "date": "2026-10-15"
       },
-      "note": "Nathalie Arthaud : « <1 % » dans la source"
+      "note": "Nathalie Arthaud : « <1 % » dans la source",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.6,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10318-pres-presitrack-v3-opinionway-15-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-10-14-h6",
@@ -4891,7 +6190,14 @@
         "nom": "Commission des sondages — notice OpinionWay Présitrack vague 3 pour Les Échos et Radio Classique",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10318-pres-presitrack-v3-opinionway-15-octobre.pdf",
         "date": "2026-10-15"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.6,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10318-pres-presitrack-v3-opinionway-15-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-10-14-h7",
@@ -4919,7 +6225,14 @@
         "nom": "Commission des sondages — notice OpinionWay Présitrack vague 3 pour Les Échos et Radio Classique",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10318-pres-presitrack-v3-opinionway-15-octobre.pdf",
         "date": "2026-10-15"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.6,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10318-pres-presitrack-v3-opinionway-15-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-10-14-h1",
@@ -4951,7 +6264,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10314-pres-climat-politique-post-primaire-ps-pp-ifop-lci-14-octobre.pdf",
         "date": "2026-10-14"
       },
-      "note": "Nathalie Arthaud : « - » dans la notice Ifop (score inférieur à 0,5 %) ; Wikipédia indique 0"
+      "note": "Nathalie Arthaud : « - » dans la notice Ifop (score inférieur à 0,5 %) ; Wikipédia indique 0",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10314-pres-climat-politique-post-primaire-ps-pp-ifop-lci-14-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-10-14-h2",
@@ -4979,7 +6298,14 @@
         "nom": "Commission des sondages — notice Ifop-Fiducial pour LCI et Sud Radio (climat politique après la primaire PS-PP)",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10314-pres-climat-politique-post-primaire-ps-pp-ifop-lci-14-octobre.pdf",
         "date": "2026-10-14"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10314-pres-climat-politique-post-primaire-ps-pp-ifop-lci-14-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-10-14-h3",
@@ -5007,7 +6333,14 @@
         "nom": "Commission des sondages — notice Ifop-Fiducial pour LCI et Sud Radio (climat politique après la primaire PS-PP)",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10314-pres-climat-politique-post-primaire-ps-pp-ifop-lci-14-octobre.pdf",
         "date": "2026-10-14"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10314-pres-climat-politique-post-primaire-ps-pp-ifop-lci-14-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-10-14-h4",
@@ -5036,7 +6369,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10314-pres-climat-politique-post-primaire-ps-pp-ifop-lci-14-octobre.pdf",
         "date": "2026-10-14"
       },
-      "note": "Nathalie Arthaud : « - » dans la notice Ifop (score inférieur à 0,5 %) ; Wikipédia indique 0"
+      "note": "Nathalie Arthaud : « - » dans la notice Ifop (score inférieur à 0,5 %) ; Wikipédia indique 0",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10314-pres-climat-politique-post-primaire-ps-pp-ifop-lci-14-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-10-08-h1",
@@ -5064,7 +6404,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf",
         "date": "2026-10-12"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-10-08-h2",
@@ -5092,7 +6439,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf",
         "date": "2026-10-12"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-10-08-h3",
@@ -5120,7 +6474,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf",
         "date": "2026-10-12"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-10-08-h4",
@@ -5148,7 +6509,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf",
         "date": "2026-10-12"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-10-08-h5",
@@ -5177,7 +6545,13 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf",
         "date": "2026-10-12"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-10-08-h6",
@@ -5197,7 +6571,13 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf",
         "date": "2026-10-12"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-10-08-h7",
@@ -5217,7 +6597,13 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf",
         "date": "2026-10-12"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "odoxa-2026-10-07-h1",
@@ -5246,7 +6632,14 @@
         "url": "https://www.odoxa.fr/wp-content/uploads/2026/10/Syntheses-IV-14-octobre-2026.pdf",
         "date": "2026-10-14"
       },
-      "note": "Notice Commission n° 10310. La synthèse Odoxa donne les principaux scores ; les autres scores viennent de Wikipédia et sont cohérents avec les totaux par bloc donnés par Odoxa (gauche / droite). Le Pen 37, Mélenchon 18, Philippe 17, Glucksmann 9,5, Retailleau 6,5 et totaux par bloc (gauche 33 %, droite 50 %) confirmés par la synthèse Odoxa ; autres scores tirés de Wikipédia."
+      "note": "Notice Commission n° 10310. La synthèse Odoxa donne les principaux scores ; les autres scores viennent de Wikipédia et sont cohérents avec les totaux par bloc donnés par Odoxa (gauche / droite). Le Pen 37, Mélenchon 18, Philippe 17, Glucksmann 9,5, Retailleau 6,5 et totaux par bloc (gauche 33 %, droite 50 %) confirmés par la synthèse Odoxa ; autres scores tirés de Wikipédia.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 1.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10310-pres-iv-odoxa-14-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "odoxa-2026-10-07-h2",
@@ -5275,7 +6668,14 @@
         "url": "https://www.odoxa.fr/wp-content/uploads/2026/10/Syntheses-IV-14-octobre-2026.pdf",
         "date": "2026-10-14"
       },
-      "note": "Notice Commission n° 10310. La synthèse Odoxa donne les principaux scores ; les autres scores viennent de Wikipédia et sont cohérents avec les totaux par bloc donnés par Odoxa (gauche / droite). Scores d'Arthaud, Roussel, Tondelier, Dupont-Aignan et Zemmour tirés de Wikipédia ; Attal 11, Mélenchon 18,5, Glucksmann 10,5, Retailleau 9 et les totaux par bloc (gauche 35,5 %, droite 53,5 %) confirmés par la synthèse Odoxa."
+      "note": "Notice Commission n° 10310. La synthèse Odoxa donne les principaux scores ; les autres scores viennent de Wikipédia et sont cohérents avec les totaux par bloc donnés par Odoxa (gauche / droite). Scores d'Arthaud, Roussel, Tondelier, Dupont-Aignan et Zemmour tirés de Wikipédia ; Attal 11, Mélenchon 18,5, Glucksmann 10,5, Retailleau 9 et les totaux par bloc (gauche 35,5 %, droite 53,5 %) confirmés par la synthèse Odoxa.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 1.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10310-pres-iv-odoxa-14-octobre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "odoxa-2026-10-07-h3",
@@ -5296,7 +6696,13 @@
         "url": "https://www.odoxa.fr/wp-content/uploads/2026/10/Syntheses-IV-14-octobre-2026.pdf",
         "date": "2026-10-14"
       },
-      "note": "Notice Commission n° 10310. La synthèse Odoxa donne les principaux scores ; les autres scores viennent de Wikipédia et sont cohérents avec les totaux par bloc donnés par Odoxa (gauche / droite). Scores vérifiés dans le rapport / la synthèse Odoxa."
+      "note": "Notice Commission n° 10310. La synthèse Odoxa donne les principaux scores ; les autres scores viennent de Wikipédia et sont cohérents avec les totaux par bloc donnés par Odoxa (gauche / droite). Scores vérifiés dans le rapport / la synthèse Odoxa.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 1.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10310-pres-iv-odoxa-14-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "odoxa-2026-10-07-h4",
@@ -5317,7 +6723,13 @@
         "url": "https://www.odoxa.fr/wp-content/uploads/2026/10/Syntheses-IV-14-octobre-2026.pdf",
         "date": "2026-10-14"
       },
-      "note": "Notice Commission n° 10310. La synthèse Odoxa donne les principaux scores ; les autres scores viennent de Wikipédia et sont cohérents avec les totaux par bloc donnés par Odoxa (gauche / droite). Scores vérifiés dans le rapport / la synthèse Odoxa."
+      "note": "Notice Commission n° 10310. La synthèse Odoxa donne les principaux scores ; les autres scores viennent de Wikipédia et sont cohérents avec les totaux par bloc donnés par Odoxa (gauche / droite). Scores vérifiés dans le rapport / la synthèse Odoxa.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 1.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10310-pres-iv-odoxa-14-octobre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-09-29-h1",
@@ -5347,7 +6759,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf",
         "date": "2026-09-30"
       },
-      "note": "Sondage réalisé avant la primaire PS-PP du 11 octobre : plusieurs hypothèses testent d'autres candidats socialistes."
+      "note": "Sondage réalisé avant la primaire PS-PP du 11 octobre : plusieurs hypothèses testent d'autres candidats socialistes.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-09-29-h2",
@@ -5376,7 +6795,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf",
         "date": "2026-09-30"
       },
-      "note": "Sondage réalisé avant la primaire PS-PP du 11 octobre : plusieurs hypothèses testent d'autres candidats socialistes."
+      "note": "Sondage réalisé avant la primaire PS-PP du 11 octobre : plusieurs hypothèses testent d'autres candidats socialistes.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-09-29-h3",
@@ -5405,7 +6831,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf",
         "date": "2026-09-30"
       },
-      "note": "Sondage réalisé avant la primaire PS-PP du 11 octobre : plusieurs hypothèses testent d'autres candidats socialistes."
+      "note": "Sondage réalisé avant la primaire PS-PP du 11 octobre : plusieurs hypothèses testent d'autres candidats socialistes.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-09-29-h4",
@@ -5434,7 +6867,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf",
         "date": "2026-09-30"
       },
-      "note": "Sondage réalisé avant la primaire PS-PP du 11 octobre : plusieurs hypothèses testent d'autres candidats socialistes."
+      "note": "Sondage réalisé avant la primaire PS-PP du 11 octobre : plusieurs hypothèses testent d'autres candidats socialistes.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-09-29-h5",
@@ -5463,7 +6903,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf",
         "date": "2026-09-30"
       },
-      "note": "Sondage réalisé avant la primaire PS-PP du 11 octobre : plusieurs hypothèses testent d'autres candidats socialistes."
+      "note": "Sondage réalisé avant la primaire PS-PP du 11 octobre : plusieurs hypothèses testent d'autres candidats socialistes.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-09-29-h6",
@@ -5492,7 +6939,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf",
         "date": "2026-09-30"
       },
-      "note": "Sondage réalisé avant la primaire PS-PP du 11 octobre : plusieurs hypothèses testent d'autres candidats socialistes."
+      "note": "Sondage réalisé avant la primaire PS-PP du 11 octobre : plusieurs hypothèses testent d'autres candidats socialistes.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-09-29-h7",
@@ -5521,7 +6975,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf",
         "date": "2026-09-30"
       },
-      "note": "Sondage réalisé avant la primaire PS-PP du 11 octobre : plusieurs hypothèses testent d'autres candidats socialistes."
+      "note": "Sondage réalisé avant la primaire PS-PP du 11 octobre : plusieurs hypothèses testent d'autres candidats socialistes.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-09-29-h8",
@@ -5550,7 +7011,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf",
         "date": "2026-09-30"
       },
-      "note": "Sondage réalisé avant la primaire PS-PP du 11 octobre : plusieurs hypothèses testent d'autres candidats socialistes."
+      "note": "Sondage réalisé avant la primaire PS-PP du 11 octobre : plusieurs hypothèses testent d'autres candidats socialistes.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-09-29-h9",
@@ -5579,7 +7047,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf",
         "date": "2026-09-30"
       },
-      "note": "Sondage réalisé avant la primaire PS-PP du 11 octobre : plusieurs hypothèses testent d'autres candidats socialistes."
+      "note": "Sondage réalisé avant la primaire PS-PP du 11 octobre : plusieurs hypothèses testent d'autres candidats socialistes.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-09-29-h10",
@@ -5612,7 +7087,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf",
         "date": "2026-09-30"
       },
-      "note": "Sondage réalisé avant la primaire PS-PP du 11 octobre : plusieurs hypothèses testent d'autres candidats socialistes."
+      "note": "Sondage réalisé avant la primaire PS-PP du 11 octobre : plusieurs hypothèses testent d'autres candidats socialistes.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-09-24-h1",
@@ -5640,7 +7121,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10277-pres-toluna-harris-interactive-rtl-28-septembre.pdf",
         "date": "2026-09-28"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10277-pres-toluna-harris-interactive-rtl-28-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-09-24-h2",
@@ -5668,7 +7156,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10277-pres-toluna-harris-interactive-rtl-28-septembre.pdf",
         "date": "2026-09-28"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10277-pres-toluna-harris-interactive-rtl-28-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-09-24-h3",
@@ -5696,7 +7191,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10277-pres-toluna-harris-interactive-rtl-28-septembre.pdf",
         "date": "2026-09-28"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10277-pres-toluna-harris-interactive-rtl-28-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-09-24-h4",
@@ -5724,7 +7226,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10277-pres-toluna-harris-interactive-rtl-28-septembre.pdf",
         "date": "2026-09-28"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10277-pres-toluna-harris-interactive-rtl-28-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-09-24-h5",
@@ -5753,7 +7262,13 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10277-pres-toluna-harris-interactive-rtl-28-septembre.pdf",
         "date": "2026-09-28"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10277-pres-toluna-harris-interactive-rtl-28-septembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-09-24-h6",
@@ -5773,7 +7288,13 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10277-pres-toluna-harris-interactive-rtl-28-septembre.pdf",
         "date": "2026-09-28"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10277-pres-toluna-harris-interactive-rtl-28-septembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-09-24-h7",
@@ -5793,7 +7314,13 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10277-pres-toluna-harris-interactive-rtl-28-septembre.pdf",
         "date": "2026-09-28"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10277-pres-toluna-harris-interactive-rtl-28-septembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-09-21-h1",
@@ -5823,7 +7350,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
         "date": "2026-09-23"
       },
-      "note": "Total des scores publiés : 102 % (arrondis à l'entier)."
+      "note": "Total des scores publiés : 102 % (arrondis à l'entier).",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-09-21-h2",
@@ -5853,7 +7386,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
         "date": "2026-09-23"
       },
-      "note": "Total des scores publiés : 99 % (arrondis à l'entier)."
+      "note": "Total des scores publiés : 99 % (arrondis à l'entier).",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-09-21-h3",
@@ -5882,7 +7422,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
         "date": "2026-09-23"
       },
-      "note": "Total des scores publiés : 99 % (arrondis à l'entier)."
+      "note": "Total des scores publiés : 99 % (arrondis à l'entier).",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-09-21-h4",
@@ -5910,7 +7457,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
         "date": "2026-09-23"
       },
-      "note": "Total des scores publiés : 98 % (arrondis à l'entier)."
+      "note": "Total des scores publiés : 98 % (arrondis à l'entier).",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-09-21-h5",
@@ -5939,7 +7493,14 @@
         "nom": "Commission des sondages — notice YouGov pour Le HuffPost",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
         "date": "2026-09-23"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-09-21-h6",
@@ -5973,7 +7534,13 @@
         "nom": "Commission des sondages — notice YouGov pour Le HuffPost",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
         "date": "2026-09-23"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-09-21-h7",
@@ -5993,7 +7560,13 @@
         "nom": "Commission des sondages — notice YouGov pour Le HuffPost",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
         "date": "2026-09-23"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-09-21-h8",
@@ -6013,7 +7586,13 @@
         "nom": "Commission des sondages — notice YouGov pour Le HuffPost",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
         "date": "2026-09-23"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-09-21-h9",
@@ -6033,7 +7612,13 @@
         "nom": "Commission des sondages — notice YouGov pour Le HuffPost",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
         "date": "2026-09-23"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-09-21-h10",
@@ -6053,7 +7638,13 @@
         "nom": "Commission des sondages — notice YouGov pour Le HuffPost",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
         "date": "2026-09-23"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-09-21-h11",
@@ -6073,7 +7664,13 @@
         "nom": "Commission des sondages — notice YouGov pour Le HuffPost",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
         "date": "2026-09-23"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "yougov-2026-09-21-h12",
@@ -6093,7 +7690,13 @@
         "nom": "Commission des sondages — notice YouGov pour Le HuffPost",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
         "date": "2026-09-23"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "cluster17-2026-09-16-h1",
@@ -6122,7 +7725,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10273-pres-iv-cluster17-politico-24-septembre.pdf",
         "date": "2026-09-24"
       },
-      "note": "La notice ne donne que les valeurs redressées à une décimale ; les valeurs publiées (arrondies au demi-point) viennent de Wikipédia et concordent avec cet arrondi."
+      "note": "La notice ne donne que les valeurs redressées à une décimale ; les valeurs publiées (arrondies au demi-point) viennent de Wikipédia et concordent avec cet arrondi.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.7,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10273-pres-iv-cluster17-politico-24-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "cluster17-2026-09-16-h2",
@@ -6151,7 +7761,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10273-pres-iv-cluster17-politico-24-septembre.pdf",
         "date": "2026-09-24"
       },
-      "note": "La notice ne donne que les valeurs redressées à une décimale ; les valeurs publiées (arrondies au demi-point) viennent de Wikipédia et concordent avec cet arrondi."
+      "note": "La notice ne donne que les valeurs redressées à une décimale ; les valeurs publiées (arrondies au demi-point) viennent de Wikipédia et concordent avec cet arrondi.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.7,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10273-pres-iv-cluster17-politico-24-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "cluster17-2026-09-16-h3",
@@ -6180,7 +7797,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10273-pres-iv-cluster17-politico-24-septembre.pdf",
         "date": "2026-09-24"
       },
-      "note": "La notice ne donne que les valeurs redressées à une décimale ; les valeurs publiées (arrondies au demi-point) viennent de Wikipédia et concordent avec cet arrondi."
+      "note": "La notice ne donne que les valeurs redressées à une décimale ; les valeurs publiées (arrondies au demi-point) viennent de Wikipédia et concordent avec cet arrondi.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.7,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10273-pres-iv-cluster17-politico-24-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ifop-2026-09-11-h1",
@@ -6210,7 +7834,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10292-pres-vote-blanc-ifop-6-octobre.pdf",
         "date": "2026-10-06"
       },
-      "note": "Publié le 6 octobre, soit près d'un mois après le terrain."
+      "note": "Publié le 6 octobre, soit près d'un mois après le terrain.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": null,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10292-pres-vote-blanc-ifop-6-octobre.pdf",
+      "alertes": [
+        "commanditaire_partisan",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-09-10-h1",
@@ -6241,7 +7872,14 @@
         "nom": "Commission des sondages — notice OpinionWay pour CNews",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf",
         "date": "2026-09-11"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.7,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-09-10-h2",
@@ -6272,7 +7910,14 @@
         "nom": "Commission des sondages — notice OpinionWay pour CNews",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf",
         "date": "2026-09-11"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.7,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-09-10-h3",
@@ -6302,7 +7947,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf",
         "date": "2026-09-11"
       },
-      "note": "Nathalie Arthaud : « <1 % » dans la source Karim Bouamrane : « <1 % » dans la source"
+      "note": "Nathalie Arthaud : « <1 % » dans la source Karim Bouamrane : « <1 % » dans la source",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.7,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-09-10-h4",
@@ -6322,7 +7973,13 @@
         "nom": "Commission des sondages — notice OpinionWay pour CNews",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf",
         "date": "2026-09-11"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.7,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-09-10-h5",
@@ -6342,7 +7999,13 @@
         "nom": "Commission des sondages — notice OpinionWay pour CNews",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf",
         "date": "2026-09-11"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.7,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-09-10-h1",
@@ -6370,7 +8033,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf",
         "date": "2026-09-14"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-09-10-h2",
@@ -6398,7 +8068,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf",
         "date": "2026-09-14"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-09-10-h3",
@@ -6426,7 +8103,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf",
         "date": "2026-09-14"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-09-10-h4",
@@ -6454,7 +8138,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf",
         "date": "2026-09-14"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-09-10-h5",
@@ -6483,7 +8174,14 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf",
         "date": "2026-09-14"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-09-10-h6",
@@ -6503,7 +8201,13 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf",
         "date": "2026-09-14"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-09-10-h7",
@@ -6523,7 +8227,13 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf",
         "date": "2026-09-14"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "harris-interactive-2026-09-10-h8",
@@ -6543,7 +8253,13 @@
         "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6 et RTL",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf",
         "date": "2026-09-14"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.1,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-09-09-h1",
@@ -6572,7 +8288,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10259-pres-presitrack-v2-opinionway-les-echos-10-septembre.pdf",
         "date": "2026-09-10"
       },
-      "note": "Nathalie Arthaud : « <1 % » dans la source Dans la notice, les libellés Le Pen et Zemmour sont inversés sur cette hypothèse (Le Pen 4 %, Zemmour 34 %) ; valeurs retenues : Le Pen 34, Zemmour 4, comme dans les autres hypothèses et dans la publication."
+      "note": "Nathalie Arthaud : « <1 % » dans la source Dans la notice, les libellés Le Pen et Zemmour sont inversés sur cette hypothèse (Le Pen 4 %, Zemmour 34 %) ; valeurs retenues : Le Pen 34, Zemmour 4, comme dans les autres hypothèses et dans la publication.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.7,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10259-pres-presitrack-v2-opinionway-les-echos-10-septembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-09-09-h2",
@@ -6600,7 +8322,14 @@
         "nom": "Commission des sondages — notice OpinionWay Présitrack vague 2 pour Les Échos",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10259-pres-presitrack-v2-opinionway-les-echos-10-septembre.pdf",
         "date": "2026-09-10"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.7,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10259-pres-presitrack-v2-opinionway-les-echos-10-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-09-09-h3",
@@ -6628,7 +8357,14 @@
         "nom": "Commission des sondages — notice OpinionWay Présitrack vague 2 pour Les Échos",
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10259-pres-presitrack-v2-opinionway-les-echos-10-septembre.pdf",
         "date": "2026-09-10"
-      }
+      },
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.7,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10259-pres-presitrack-v2-opinionway-les-echos-10-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ipsos-bva-2026-09-09-h1",
@@ -6658,7 +8394,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf",
         "date": "2026-09-13"
       },
-      "note": "Sondage réalisé avant la primaire PS-PP : hypothèses avec Glucksmann ou Olivier Faure."
+      "note": "Sondage réalisé avant la primaire PS-PP : hypothèses avec Glucksmann ou Olivier Faure.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 0.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ipsos-bva-2026-09-09-h2",
@@ -6687,7 +8429,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf",
         "date": "2026-09-13"
       },
-      "note": "Sondage réalisé avant la primaire PS-PP : hypothèses avec Glucksmann ou Olivier Faure."
+      "note": "Sondage réalisé avant la primaire PS-PP : hypothèses avec Glucksmann ou Olivier Faure.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 1.0,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ipsos-bva-2026-09-09-h3",
@@ -6716,7 +8465,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf",
         "date": "2026-09-13"
       },
-      "note": "Sondage réalisé avant la primaire PS-PP : hypothèses avec Glucksmann ou Olivier Faure."
+      "note": "Sondage réalisé avant la primaire PS-PP : hypothèses avec Glucksmann ou Olivier Faure.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 1.0,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ipsos-bva-2026-09-09-h4",
@@ -6746,7 +8502,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf",
         "date": "2026-09-13"
       },
-      "note": "Sondage réalisé avant la primaire PS-PP : hypothèses avec Glucksmann ou Olivier Faure."
+      "note": "Sondage réalisé avant la primaire PS-PP : hypothèses avec Glucksmann ou Olivier Faure.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 1.0,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ipsos-bva-2026-09-09-h5",
@@ -6775,7 +8538,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf",
         "date": "2026-09-13"
       },
-      "note": "Sondage réalisé avant la primaire PS-PP : hypothèses avec Glucksmann ou Olivier Faure."
+      "note": "Sondage réalisé avant la primaire PS-PP : hypothèses avec Glucksmann ou Olivier Faure.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 1.0,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ipsos-bva-2026-09-09-h6",
@@ -6804,7 +8574,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf",
         "date": "2026-09-13"
       },
-      "note": "Sondage réalisé avant la primaire PS-PP : hypothèses avec Glucksmann ou Olivier Faure."
+      "note": "Sondage réalisé avant la primaire PS-PP : hypothèses avec Glucksmann ou Olivier Faure.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 1.0,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-09-04-h1",
@@ -6833,7 +8610,15 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10264-pres-opinionway-facebook-15-septembre.pdf",
         "date": "2026-09-15"
       },
-      "note": "Sondage commandé et acheté par Sébastien Bonnal, lui-même testé comme candidat (score « <1 % »). Sébastien Bonnal : « <1 % » dans la source"
+      "note": "Sondage commandé et acheté par Sébastien Bonnal, lui-même testé comme candidat (score « <1 % »). Sébastien Bonnal : « <1 % » dans la source",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10264-pres-opinionway-facebook-15-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "commanditaire_partisan",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-09-03-h1",
@@ -6861,7 +8646,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf",
         "date": "2026-09-07"
       },
-      "note": "Nicolas Dupont-Aignan n'était pas testé dans ce sondage."
+      "note": "Nicolas Dupont-Aignan n'était pas testé dans ce sondage.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-09-03-h2",
@@ -6889,7 +8681,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf",
         "date": "2026-09-07"
       },
-      "note": "Nicolas Dupont-Aignan n'était pas testé dans ce sondage."
+      "note": "Nicolas Dupont-Aignan n'était pas testé dans ce sondage.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-09-03-h3",
@@ -6918,7 +8717,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf",
         "date": "2026-09-07"
       },
-      "note": "Nicolas Dupont-Aignan n'était pas testé dans ce sondage."
+      "note": "Nicolas Dupont-Aignan n'était pas testé dans ce sondage.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-09-03-h4",
@@ -6939,7 +8744,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf",
         "date": "2026-09-07"
       },
-      "note": "Nicolas Dupont-Aignan n'était pas testé dans ce sondage."
+      "note": "Nicolas Dupont-Aignan n'était pas testé dans ce sondage.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-09-03-h5",
@@ -6960,7 +8771,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf",
         "date": "2026-09-07"
       },
-      "note": "Nicolas Dupont-Aignan n'était pas testé dans ce sondage."
+      "note": "Nicolas Dupont-Aignan n'était pas testé dans ce sondage.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "opinionway-2026-09-03-h6",
@@ -6981,7 +8798,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf",
         "date": "2026-09-07"
       },
-      "note": "Nicolas Dupont-Aignan n'était pas testé dans ce sondage."
+      "note": "Nicolas Dupont-Aignan n'était pas testé dans ce sondage.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ipsos-bva-2026-09-02-h1",
@@ -7011,7 +8834,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf",
         "date": "2026-09-05"
       },
-      "note": "Sondage réalisé avant la primaire PS-PP : hypothèses avec Glucksmann ou Olivier Faure."
+      "note": "Sondage réalisé avant la primaire PS-PP : hypothèses avec Glucksmann ou Olivier Faure.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ipsos-bva-2026-09-02-h2",
@@ -7040,7 +8870,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf",
         "date": "2026-09-05"
       },
-      "note": "Sondage réalisé avant la primaire PS-PP : hypothèses avec Glucksmann ou Olivier Faure."
+      "note": "Sondage réalisé avant la primaire PS-PP : hypothèses avec Glucksmann ou Olivier Faure.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ipsos-bva-2026-09-02-h3",
@@ -7069,7 +8906,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf",
         "date": "2026-09-05"
       },
-      "note": "Sondage réalisé avant la primaire PS-PP : hypothèses avec Glucksmann ou Olivier Faure."
+      "note": "Sondage réalisé avant la primaire PS-PP : hypothèses avec Glucksmann ou Olivier Faure.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.0,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ipsos-bva-2026-09-02-h4",
@@ -7099,7 +8943,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf",
         "date": "2026-09-05"
       },
-      "note": "Sondage réalisé avant la primaire PS-PP : hypothèses avec Glucksmann ou Olivier Faure."
+      "note": "Sondage réalisé avant la primaire PS-PP : hypothèses avec Glucksmann ou Olivier Faure.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ipsos-bva-2026-09-02-h5",
@@ -7128,7 +8979,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf",
         "date": "2026-09-05"
       },
-      "note": "Sondage réalisé avant la primaire PS-PP : hypothèses avec Glucksmann ou Olivier Faure."
+      "note": "Sondage réalisé avant la primaire PS-PP : hypothèses avec Glucksmann ou Olivier Faure.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.0,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "ipsos-bva-2026-09-02-h6",
@@ -7157,7 +9015,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf",
         "date": "2026-09-05"
       },
-      "note": "Sondage réalisé avant la primaire PS-PP : hypothèses avec Glucksmann ou Olivier Faure."
+      "note": "Sondage réalisé avant la primaire PS-PP : hypothèses avec Glucksmann ou Olivier Faure.",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.0,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "cluster17-2026-09-01-h1",
@@ -7187,7 +9052,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10251-pres-iv-cluster-17-le-point-5-septembre.pdf",
         "date": "2026-09-05"
       },
-      "note": "La notice ne donne que les valeurs redressées à une décimale ; les valeurs publiées (arrondies au demi-point) viennent de Wikipédia. H1 : Villepin publié 3,5 alors que le redressé est 3,2 (arrondi de compensation probable pour un total à 100)."
+      "note": "La notice ne donne que les valeurs redressées à une décimale ; les valeurs publiées (arrondies au demi-point) viennent de Wikipédia. H1 : Villepin publié 3,5 alors que le redressé est 3,2 (arrondi de compensation probable pour un total à 100).",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.9,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10251-pres-iv-cluster-17-le-point-5-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "cluster17-2026-09-01-h2",
@@ -7217,7 +9089,14 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10251-pres-iv-cluster-17-le-point-5-septembre.pdf",
         "date": "2026-09-05"
       },
-      "note": "La notice ne donne que les valeurs redressées à une décimale ; les valeurs publiées (arrondies au demi-point) viennent de Wikipédia. H1 : Villepin publié 3,5 alors que le redressé est 3,2 (arrondi de compensation probable pour un total à 100)."
+      "note": "La notice ne donne que les valeurs redressées à une décimale ; les valeurs publiées (arrondies au demi-point) viennent de Wikipédia. H1 : Villepin publié 3,5 alors que le redressé est 3,2 (arrondi de compensation probable pour un total à 100).",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 3.0,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10251-pres-iv-cluster-17-le-point-5-septembre.pdf",
+      "alertes": [
+        "hypothese_partielle",
+        "loin_du_scrutin"
+      ]
     },
     {
       "id": "cluster17-2026-09-01-h3",
@@ -7248,7 +9127,13 @@
         "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10251-pres-iv-cluster-17-le-point-5-septembre.pdf",
         "date": "2026-09-05"
       },
-      "note": "La notice ne donne que les valeurs redressées à une décimale ; les valeurs publiées (arrondies au demi-point) viennent de Wikipédia. H1 : Villepin publié 3,5 alors que le redressé est 3,2 (arrondi de compensation probable pour un total à 100)."
+      "note": "La notice ne donne que les valeurs redressées à une décimale ; les valeurs publiées (arrondies au demi-point) viennent de Wikipédia. H1 : Villepin publié 3,5 alors que le redressé est 3,2 (arrondi de compensation probable pour un total à 100).",
+      "mesure": "intentions_de_vote",
+      "marge_erreur": 2.8,
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10251-pres-iv-cluster-17-le-point-5-septembre.pdf",
+      "alertes": [
+        "loin_du_scrutin"
+      ]
     }
   ]
 }

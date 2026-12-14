@@ -1,0 +1,464 @@
+{
+  "schema_version": 1,
+  "mis_a_jour": "2026-12-14T23:13:10+01:00",
+  "titre": "Comment lire les sondages",
+  "intro": "Un sondage est une **photographie** de l'opinion à un instant donné, prise sur un échantillon de quelques milliers de personnes : ce n'est **pas une prévision** du résultat. Cette page explique comment il est fabriqué, ce qu'il mesure vraiment et comment repérer les pièges.",
+  "sections": [
+    {
+      "id": "fabrication",
+      "titre": "Comment est fait un sondage",
+      "texte": "On n'interroge pas toute la France : on interroge un **échantillon**, en général 1 000 à 2 500 personnes, parfois plus de 10 000 (enquête électorale Ipsos BVA, par exemple).\n\n**1. Les quotas.** Presque tous les instituts français utilisent la **méthode des quotas** : l'échantillon doit ressembler à la population sur quelques critères connus grâce à l'Insee (sexe, âge, profession, région, taille de la commune). Si 52 % des adultes sont des femmes, on s'arrange pour qu'il y ait environ 52 % de femmes parmi les répondants.\n\n**2. L'enquête en ligne.** Aujourd'hui, la plupart des sondages se font **sur Internet**, auprès de **panels** : des personnes inscrites à l'avance chez l'institut et qui répondent régulièrement. Elles sont **récompensées** : la notice Odoxa du 8 décembre 2026 indique une gratification en « points cumulables » d'une valeur de 0,675 € par questionnaire ; chez Toluna Harris Interactive, des points d'une valeur « inférieure à 1 euro ». Ce n'est pas un scandale, c'est la règle du métier, mais cela veut dire que les répondants sont des volontaires habitués aux questionnaires, pas des gens tirés au hasard.\n\n**3. Le redressement.** Les réponses brutes ne sont jamais publiées telles quelles. On les **redresse** (on les « pondère ») : chaque répondant compte un peu plus ou un peu moins pour que l'échantillon colle aux quotas. Pour les intentions de vote, on ajoute un **redressement politique** : on demande aux gens pour qui ils ont voté en 2022 et on corrige si l'échantillon compte, par exemple, trop d'anciens électeurs d'un candidat. Odoxa écrit ainsi avoir redressé « sur le vote aux premier et second tours de l'élection présidentielle 2022 ».\n\n**4. Ce que ça change.** Cluster17 publie dans ses notices les chiffres bruts et redressés. Dans son sondage pour Politico (24-26 novembre 2026), Marine Le Pen passe de 24,7 % (brut) à 28,5 % (publié), Raphaël Glucksmann de 12,9 % à 9 %, David Lisnard de 12,6 % à 10 %, Bruno Retailleau de 2,6 % à 5 %. Le redressement est indispensable, mais c'est aussi là que se logent les choix propres à chaque institut.\n\n**5. Qui compte dans le résultat.** Les intentions de vote ne portent pas sur tout l'échantillon : seulement sur les **inscrits**, souvent seulement sur ceux qui se disent **certains d'aller voter**, et qui ont donné un nom. Sur 1 820 personnes interrogées par l'Ifop fin novembre, environ 1 000 à 1 100 seulement comptent dans chaque hypothèse.",
+      "sources": [
+        {
+          "nom": "Commission des sondages — notice Odoxa pour Public Sénat, la presse régionale et Le Nouvel Obs (8 décembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+          "date": "2026-12-08"
+        },
+        {
+          "nom": "Commission des sondages — notice Toluna Harris Interactive pour CommStrat et L'Opinion, potentiel électoral, vague 11 (10 décembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10420-pres-potentiel-electoral-toluna-harris-interactive-10-decembre.pdf",
+          "date": "2026-12-10"
+        },
+        {
+          "nom": "Commission des sondages — notice Cluster17 pour Politico (30 novembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
+          "date": "2026-11-30"
+        },
+        {
+          "nom": "Commission des sondages — notice Ifop pour LCI, Le Figaro et Sud Radio (1er décembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "marge-erreur",
+      "titre": "La marge d'erreur",
+      "texte": "Interroger 1 000 personnes au lieu de 49 millions d'électeurs crée forcément une incertitude : c'est la **marge d'erreur**. Elle se lit ainsi : « il y a 95 chances sur 100 que la vraie valeur soit à plus ou moins tant de points du chiffre publié ».\n\n**Elle dépend de deux choses** : la taille de l'échantillon (plus il est grand, plus elle est petite) et le score lui-même (elle est la plus large autour de 50 %).\n\n**Exemple réel.** La notice Elabe du 12 décembre 2026 publie ce tableau : pour 1 000 répondants, la marge est de 2,8 points pour un score de 30 % ; pour 1 500 répondants, de 2,3 points. Elabe donne cet exemple : un résultat de 30 % sur 1 000 répondants veut dire qu'il y a 95 % de chances que la vraie valeur soit entre 27,2 % et 32,8 %.\n\n**Ce que ça veut dire en pratique** :\n- Deux candidats à 17 % et 15 % sont **à égalité statistique** : l'écart est plus petit que la marge.\n- Une « hausse de 2 points » d'un sondage à l'autre est souvent **dans la marge** : ce n'est pas forcément un mouvement réel.\n- La marge porte sur l'échantillon **utile** : dans le sondage Ifop du 1er décembre 2026, l'hypothèse « Lisnard candidat unique » repose sur 1 030 inscrits certains d'aller voter, et la notice donne une marge « entre ± 1,4 et 2,8 points ». Pour le duel Lisnard-Le Pen du même sondage (911 personnes), elle est de ± 3,3 points : un 47-53 n'est donc pas une victoire nette.\n\n**Une précaution de plus** : ce calcul vient de la théorie des échantillons tirés au hasard. Pour les quotas, les instituts admettent qu'il s'applique « par approximation » (Toluna Harris Interactive : « il est communément admis qu'il est proche »). La vraie incertitude est donc plutôt un peu plus grande.\n\nDans l'app, la marge affichée sous chaque sondage est celle que publie la notice (la plus haute qu'elle donne pour les intentions de vote) ; elle n'est jamais calculée par nous.",
+      "sources": [
+        {
+          "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche (12 décembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+          "date": "2026-12-12"
+        },
+        {
+          "nom": "Commission des sondages — notice Ifop pour LCI, Le Figaro et Sud Radio (1er décembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6, RTL et L'Express (6 décembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "question-hypotheses",
+      "titre": "Ce que changent la question et la liste des candidats",
+      "texte": "Un sondage d'intention de vote pose une question du type : « Si dimanche prochain se déroulait le premier tour de l'élection présidentielle, pour lequel des candidats suivants y aurait-il le plus de chances que vous votiez ? ». La réponse dépend énormément de **la liste de noms proposée** : c'est l'**hypothèse**.\n\nComme on ne sait pas encore qui sera vraiment candidat, chaque institut teste plusieurs hypothèses : avec ou sans tel candidat, un seul candidat pour un camp, deux candidats pour un autre… Le même jour, auprès des mêmes personnes, les scores changent beaucoup :\n- dans le sondage Ifop du 1er décembre 2026, David Lisnard obtient **15 %** quand il est face à quatre autres candidats de la droite et du centre, et **22 %** quand il est leur **seul** représentant ;\n- dans la même enquête, Édouard Philippe passe de 8 % à 19 %, Gabriel Attal de 3 % à 13 %, Bruno Retailleau de 3 % à 13 %.\n\n**Les voix ne s'additionnent pas.** Quand on retire des candidats, leurs électeurs ne se reportent pas tous sur le survivant : certains vont ailleurs ou ne choisissent plus personne. Dans le baromètre Ifop d'octobre 2026, à gauche, Raphaël Glucksmann (13,5 %), Fabien Roussel (3 %) et Marine Tondelier (3 %) totalisent 19,5 % ; quand Glucksmann reste seul face à Jean-Luc Mélenchon, il obtient 16 %.\n\n**Ce qu'il faut regarder** : l'hypothèse est-elle réaliste aujourd'hui ? Teste-t-elle tous les candidats déclarés ? Retire-t-elle les concurrents d'un seul camp ? Un titre de presse qui cite le score d'un candidat dans **son** hypothèse la plus favorable ne raconte qu'une partie de l'histoire. Dans l'app, le badge « Candidat unique » ou « Hypothèse partielle » le signale.\n\nLa **formulation** et l'**ordre des questions** comptent aussi : en juillet 2026, la Commission des sondages a estimé qu'un ordre de questions placé avant les intentions de vote était « susceptible de produire des biais » (voir les cas concrets). Les notices donnent le texte exact des questions et leur ordre : c'est la première chose à vérifier.",
+      "sources": [
+        {
+          "nom": "Commission des sondages — notice Ifop pour LCI, Le Figaro et Sud Radio (1er décembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "Commission des sondages — notice Ifop-Fiducial pour LCI, Le Figaro et Sud Radio, vague 7 (20 octobre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
+          "date": "2026-10-20"
+        },
+        {
+          "nom": "Commission des sondages — mise au point du 10 juillet 2026 concernant une enquête publiée par Francesoir.fr",
+          "url": "https://www.commission-des-sondages.fr/communique/mise-au-point-de-la-commission-des-sondages-du-10-juillet-2026-concernant-une-enquete-publiee-par-le-site-francesoir-fr",
+          "date": "2026-07-10"
+        }
+      ]
+    },
+    {
+      "id": "intention-potentiel-popularite",
+      "titre": "Intention de vote, potentiel, popularité : trois choses différentes",
+      "texte": "**L'intention de vote** répond à la question « pour qui voteriez-vous ? » : **un seul nom** par personne, comme dans l'isoloir. Les scores totalisent 100 %. C'est la seule mesure qui entre dans la moyenne et les courbes de l'app.\n\n**Le potentiel électoral** répond à « **pourriez-vous** voter pour… ? », posé pour chaque personnalité, une par une. On peut répondre oui pour plusieurs noms : les pourcentages ne s'additionnent pas et sont toujours bien plus hauts que les intentions de vote. En décembre 2026, Toluna Harris Interactive mesure par exemple un potentiel de 40 % pour Marine Le Pen, 29 % pour David Lisnard, 25 % pour Raphaël Glucksmann et Édouard Philippe, 19 % pour Jean-Luc Mélenchon, alors que leurs intentions de vote du moment sont bien plus basses. L'institut le dit lui-même : « Le potentiel électoral ne constitue nullement une intention de vote. »\n\n**La popularité ou la cote de confiance** mesure l'image d'une personnalité (« avez-vous une bonne opinion de… ? », « faites-vous confiance à… ? »). On peut être populaire et peu choisi, ou l'inverse.\n\n**Le réflexe à avoir** : quand un chiffre semble très haut, chercher la question exacte. Un « 24 % » de potentiel et un « 24 % » d'intentions de vote n'ont rien à voir. Dans l'app, tout ce qui n'est pas une intention de vote porte la mention « Pas une intention de vote ».",
+      "sources": [
+        {
+          "nom": "Commission des sondages — notice Toluna Harris Interactive pour CommStrat et L'Opinion, potentiel électoral, vague 11 (10 décembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10420-pres-potentiel-electoral-toluna-harris-interactive-10-decembre.pdf",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "commanditaire",
+      "titre": "Qui paie le sondage, et pourquoi ça compte",
+      "texte": "Un sondage coûte cher. Il est payé par un **commanditaire** : le plus souvent un média (télévision, radio, journal), parfois un centre de recherche (le CEVIPOF de Sciences Po avec Ipsos BVA), une entreprise, une association… ou **un parti, un candidat ou ses soutiens**.\n\n**Pourquoi c'est important** :\n- le commanditaire choisit **les questions et les hypothèses** testées avec l'institut ;\n- il décide **quand** et **quoi** publier : un sondage n'est pas obligé d'être rendu public, et quand il l'est, c'est souvent une partie des résultats qui fait le titre ;\n- un camp politique a intérêt à publier les chiffres qui l'arrangent.\n\n**Exemples réels en 2026** :\n- un sondage OpinionWay (2-4 septembre) a été commandé et acheté par Sébastien Bonnal, lui-même testé comme candidat (moins de 1 %) ;\n- un sondage Ifop (9-11 septembre) a été réalisé pour le Parti du vote blanc et publié le 6 octobre, près d'un mois après le terrain ;\n- une enquête Toluna Harris Interactive (16-19 octobre) a été réalisée pour La France insoumise, sur des mesures de sa niche parlementaire (sans intention de vote).\n\nUn sondage payé par un parti n'est pas faux pour autant : l'institut applique ses méthodes et la notice est publique. Mais il faut le lire en sachant **qui avait intérêt à le publier**. La loi oblige à indiquer le commanditaire à chaque publication ; dans l'app, le badge « Commanditaire partisan » le signale.",
+      "sources": [
+        {
+          "nom": "Commission des sondages — notice OpinionWay pour Sébastien Bonnal (15 septembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10264-pres-opinionway-facebook-15-septembre.pdf",
+          "date": "2026-09-15"
+        },
+        {
+          "nom": "Commission des sondages — notice Ifop pour le Parti du vote blanc (6 octobre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10292-pres-vote-blanc-ifop-6-octobre.pdf",
+          "date": "2026-10-06"
+        },
+        {
+          "nom": "Commission des sondages — notice Toluna Harris Interactive pour La France insoumise (28 octobre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10341-pres-niche-parlementaire-lfi-thi-28-octobre.pdf",
+          "date": "2026-10-28"
+        }
+      ]
+    },
+    {
+      "id": "loi-commission",
+      "titre": "Ce que dit la loi et ce que contrôle la Commission des sondages",
+      "texte": "En France, les sondages électoraux sont encadrés par la **loi n° 77-808 du 19 juillet 1977**, modifiée notamment en 2002 et par la **loi n° 2016-508 du 25 avril 2016**.\n\n**Ce qui est un sondage pour la loi** (article 1er) : une enquête statistique sur un **échantillon** représentatif, qui donne une indication quantitative des opinions à une date déterminée. La loi vise les sondages publiés en France sur des sujets liés, « de manière directe ou indirecte », au débat électoral. Les **simulations de vote** faites à partir de sondages y sont assimilées. Utiliser le mot « sondage » pour une enquête électorale qui ne répond pas à cette définition est puni de 75 000 € d'amende (article 12).\n\n**Ce qui doit accompagner chaque publication** (article 2) : le nom de l'institut, le nom et la qualité du **commanditaire** (et de l'acheteur s'il est différent), le nombre de personnes interrogées, les dates d'interrogation, le texte intégral des questions, la mention que tout sondage est affecté de **marges d'erreur** et ces marges elles-mêmes, et le droit de chacun à consulter la notice.\n\n**La notice** (article 3) : avant toute publication, l'institut dépose à la **Commission des sondages** une notice qui précise en plus la méthode de choix de l'échantillon, la proportion de personnes qui n'ont pas répondu, la **gratification** versée aux répondants et les **critères de redressement**. La Commission la publie sur son site : c'est le document à consulter en cas de doute (lien « Notice » sous chaque sondage dans l'app).\n\n**La Commission des sondages** (articles 5 et 9) vérifie que les sondages publiés respectent la loi. Si un sondage a été réalisé ou publié en violation de la loi, ou « en altérant la portée des résultats obtenus », elle peut ordonner la publication d'une **mise au point**, avec la même visibilité que le sondage. En 2026, elle a aussi précisé son champ : depuis le 15 septembre 2026, les enquêtes sur les thèmes de la campagne présidentielle sont contrôlées, « quel qu'en soit le commanditaire ». Le 5 novembre 2026, elle a demandé aux instituts plus de transparence, après avoir constaté que, « dans les derniers sondages d'intentions de vote », les obligations sur les non-réponses, les effectifs utiles et les marges d'erreur « ne sont pas toujours correctement respectées ».\n\n**Le silence avant le vote** (article 11) : la veille et le jour de chaque tour, aucun sondage électoral ne peut être publié, diffusé **ni commenté**. Pour la présidentielle, l'interdiction court du samedi à zéro heure jusqu'à la fermeture du dernier bureau de vote en métropole. Les sondages publiés avant restent consultables, à condition d'indiquer leur date et leur origine.\n\n**Ce que la loi ne fait pas** : elle n'oblige personne à publier un sondage, ni à publier toutes les hypothèses testées. Elle ne garantit pas qu'un sondage est juste : elle garantit qu'on peut **vérifier** comment il a été fait.",
+      "sources": [
+        {
+          "nom": "Commission des sondages — loi n° 77-808 du 19 juillet 1977, version consolidée",
+          "url": "https://www.commission-des-sondages.fr/files/pdf/Loi77.pdf",
+          "date": "2017-01-30"
+        },
+        {
+          "nom": "Commission des sondages — communiqué du 14 septembre 2026 sur les enquêtes liées à la présidentielle 2027",
+          "url": "https://www.commission-des-sondages.fr/communique/communique-de-la-commission-des-sondages-du-14-septembre-2026-sur-les-enquetes-d-opinion-ayant-un-lien-indirect-mais-certain-avec-l-election-presidentielle-2027",
+          "date": "2026-09-14"
+        },
+        {
+          "nom": "Commission des sondages — communiqué du 5 novembre 2026 sur les non-réponses, les effectifs utiles et les marges d'erreur",
+          "url": "https://www.commission-des-sondages.fr/communique/la-commission-des-sondages-demande-plus-de-transparence-aux-instituts-sur-les-non-reponses-les-effectifs-utiles-et-les-marges-d-erreur",
+          "date": "2026-11-05"
+        }
+      ]
+    },
+    {
+      "id": "divergences",
+      "titre": "Pourquoi les instituts ne disent pas la même chose",
+      "texte": "À la même période, deux instituts peuvent donner plusieurs points d'écart au même candidat. Ce n'est pas forcément le signe d'une erreur ou d'un trucage : chacun fait des **choix de méthode** différents, tous déclarés dans les notices.\n\n**1. Le redressement sur les votes passés.** Chaque institut corrige son échantillon en fonction de ce que les personnes disent avoir voté aux élections précédentes, mais pas sur les mêmes élections. D'après leurs notices de l'automne 2026 : Ipsos BVA utilise les européennes de 2024 et le premier tour de la présidentielle de 2022 ; l'Ifop, la présidentielle de 2022, les européennes de 2024 et les législatives de 2024 ; OpinionWay, la présidentielle de 2022 et les législatives de 2024 ; Cluster17, la présidentielle de 2022 et les européennes de 2024. Les européennes de 2024 et la présidentielle de 2022 n'ont pas du tout donné le même rapport de force : le choix de l'élection de référence pèse sur le résultat.\n\n**2. Qui compte dans le résultat.** Les intentions de vote ne portent que sur les personnes qui disent qu'elles iront voter, mais le seuil change : OpinionWay retient par exemple les « certains d'aller voter (note 9+10) » sur une échelle de 0 à 10. Ipsos rappelle dans sa notice que l'intention de participation, plusieurs mois avant le scrutin, « n'est pas prédictive du niveau réel de participation ». Or l'électorat de chaque candidat ne se mobilise pas de la même façon.\n\n**3. La façon d'interroger.** En 2012, selon la Commission des sondages, trois instituts travaillaient par internet et trois par téléphone : Mélenchon et Hollande ont obtenu ensemble 39,7 % des voix, contre 40,2 % en moyenne chez les instituts internet et 42,5 % chez les instituts téléphone. La Commission écrit que « le téléphone s'en trouva condamné ». Aujourd'hui, les sondages électoraux se font en ligne, mais chaque institut a son propre panel.\n\n**4. Les dates et les hypothèses.** Deux sondages publiés le même jour n'ont pas toujours été réalisés aux mêmes dates, et ne testent pas toujours la même liste de candidats. Comparer deux chiffres n'a de sens qu'à hypothèse égale.\n\n**Les « effets maison ».** À cause de ces choix, un institut peut donner de façon assez régulière un peu plus, ou un peu moins, à tel candidat que ses concurrents : c'est ce qu'on appelle un effet maison. Aucune mesure officielle de ces écarts n'est publiée. Fin 2026, avec les principaux candidats testés, Marine Le Pen va par exemple de 28,5 % (Cluster17) à 34 % (OpinionWay) selon l'institut (voir les cas concrets).\n\n**Le bon réflexe** : ne pas s'arrêter à un seul sondage. Regarder la **fourchette** entre instituts (affichée dans l'app sous la moyenne) et, surtout, la **tendance** d'un même institut d'une vague à l'autre, puisque sa méthode reste la même.",
+      "sources": [
+        {
+          "nom": "Commission des sondages — notice Ipsos BVA, enquête électorale vague 3 (13 septembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf",
+          "date": "2026-09-13"
+        },
+        {
+          "nom": "Commission des sondages — notice Ifop pour Le Figaro, baromètre vague 6 (30 septembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf",
+          "date": "2026-09-30"
+        },
+        {
+          "nom": "Commission des sondages — notice OpinionWay pour Les Échos, Presitrack vague 2 (10 septembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10259-pres-presitrack-v2-opinionway-les-echos-10-septembre.pdf",
+          "date": "2026-09-10"
+        },
+        {
+          "nom": "Commission des sondages — notice Cluster17 pour Politico (26 octobre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10339-pres-iv-cluster17-politico-26-octobre.pdf",
+          "date": "2026-10-26"
+        },
+        {
+          "nom": "Commission des sondages — rapport d'activité 2022 (présidentielle et législatives)",
+          "url": "https://www.commission-des-sondages.fr/files/pdf/rapport-annuel-2022.pdf",
+          "date": "2022-12-31"
+        },
+        {
+          "nom": "Commission des sondages — notice Cluster17 pour Politico (30 novembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
+          "date": "2026-11-30"
+        },
+        {
+          "nom": "Commission des sondages — notice OpinionWay, Presitrack vague 5 (10 décembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "derives",
+      "titre": "Les dérives possibles et comment les repérer",
+      "texte": "La grande majorité des sondages publiés respectent la loi. Les pièges viennent surtout de la façon dont ils sont **commandés, choisis et repris**. Voici les signaux à repérer.\n\n**1. Le commanditaire est un parti, un candidat ou un soutien.** Le sondage peut être correct, mais le choix des questions et de ce qui est publié sert d'abord celui qui paie. Badge « Commanditaire partisan » dans l'app.\n\n**2. La question oriente la réponse.** Une question qui contient déjà un argument ou une conséquence présentée comme certaine, ou des questions sur un thème posées juste avant l'intention de vote, peuvent déplacer les réponses. C'est un des reproches faits par la Commission à l'enquête publiée par Francesoir.fr en juin 2026 : un ordre des questions « susceptible de produire des biais ». Lire le questionnaire dans la notice.\n\n**3. La publication sélective.** Un institut teste souvent cinq à dix hypothèses ; un titre n'en retient qu'une, en général la plus spectaculaire. Le score d'un candidat « s'il était seul dans son camp » n'est pas son score. Badges « Candidat unique » et « Hypothèse partielle ».\n\n**4. Le potentiel présenté comme un score.** « 24 % pourraient voter pour… » n'est pas une intention de vote. Mention « Pas une intention de vote » dans l'app.\n\n**5. Les projections, moyennes et « simulations » de militants.** Des sites ou des comptes de soutiens, de tous bords, publient leurs propres moyennes ou projections. Elles ne sont ni déposées à la Commission ni accompagnées d'une notice, et prolongent souvent une tendance favorable. Elles n'entrent jamais dans l'app comme des sondages.\n\n**6. Les faux sondages.** Des visuels qui imitent un sondage, attribué à un institut qui ne l'a jamais réalisé, ou des « consultations » en ligne ouvertes à tous, circulent sur les réseaux sociaux. Lors des municipales de 2026, la Commission des sondages a écrit que certaines de ces publications « relèvent de la manipulation lorsqu'elles prétendent reprendre les résultats d'une enquête réalisée par un institut de sondage et qu'une telle enquête n'existe pas », et elle a saisi le procureur de la République pour un faux sondage diffusé sur Facebook et X à Montpellier. **Le réflexe** : un vrai sondage électoral a une notice sur le site de la Commission des sondages. Pas de notice, pas de sondage.\n\n**7. Le sondage ancien ressorti.** Toujours regarder les **dates de terrain**, pas la date de l'article : l'opinion bouge vite en campagne.\n\n**À l'inverse**, un écart entre deux instituts, une hypothèse favorable à un candidat ou un chiffre surprenant ne prouvent pas une manipulation. Seule une décision de la Commission des sondages ou une enquête de presse sérieuse permet de l'affirmer : on vérifie avant d'accuser.",
+      "sources": [
+        {
+          "nom": "Commission des sondages — mise au point du 10 juillet 2026 concernant une enquête publiée par Francesoir.fr",
+          "url": "https://www.commission-des-sondages.fr/communique/mise-au-point-de-la-commission-des-sondages-du-10-juillet-2026-concernant-une-enquete-publiee-par-le-site-francesoir-fr",
+          "date": "2026-07-10"
+        },
+        {
+          "nom": "Commission des sondages — communiqué du 10 mars 2026 sur la multiplication de faux sondages",
+          "url": "https://www.commission-des-sondages.fr/communique/communique-de-la-commission-des-sondages-du-10-mars-2026-sur-la-multiplication-de-faux-sondages-a-l-approche-des-elections-municipales",
+          "date": "2026-03-10"
+        },
+        {
+          "nom": "Commission des sondages — communiqué du 12 mars 2026 sur un faux sondage diffusé sur Facebook et X (Montpellier)",
+          "url": "https://www.commission-des-sondages.fr/communique/communique-de-la-commission-des-sondages-du-12-mars-2026-relatif-a-la-publication-d-un-faux-sondage-sur-facebook-et-x-sur-les-elections-municipales-a-montpellier-herault",
+          "date": "2026-03-12"
+        }
+      ]
+    },
+    {
+      "id": "erreurs-passees",
+      "titre": "Les erreurs passées des sondages en France",
+      "texte": "Comparer le dernier sondage au résultat est le seul vrai test, mais il faut le faire honnêtement : un sondage fait quelques jours avant le vote n'est **pas une prévision**, et une partie des électeurs se décide au dernier moment. Voici quatre élections, avec les résultats officiels du Conseil constitutionnel (en % des suffrages exprimés).\n\n**2002 : l'erreur qui a marqué les esprits.** Résultat du premier tour : Jacques Chirac 19,88 %, Jean-Marie Le Pen **16,86 %**, Lionel Jospin 16,18 %. Le Pen est au second tour. Le sondage Ipsos réalisé les 15 et 16 avril 2002 (1 005 inscrits, par téléphone) donnait Chirac 22 %, Jospin 18 %, Le Pen **13 %**. La chercheuse Claire Durand (Université de Montréal) a relevé que les sondeurs avaient sous-estimé Le Pen « par un écart de trois à six points, nettement à l'extérieur de la marge d'erreur classique », et que cinq des six instituts donnaient le même 18 % à Jospin dans leur dernier sondage, « une unité de vue qui ne peut être le fruit du hasard ».\n\n**2012 : le mode d'interrogation.** Les instituts qui interrogeaient par téléphone ont nettement surestimé le total Mélenchon + Hollande, ceux qui travaillaient en ligne beaucoup moins (voir la section précédente). Les sondages électoraux de 2026 se font tous en ligne.\n\n**2017 : des sondages proches du résultat.** Résultat : Emmanuel Macron 24,01 %, Marine Le Pen 21,30 %, François Fillon 20,01 %, Jean-Luc Mélenchon 19,58 %. Le sondage Ipsos Sopra Steria des 19 et 20 avril 2017 (2 048 inscrits, en ligne, marge de 0,8 à 2,8 points) donnait Macron 24 %, Le Pen 22 %, Fillon et Mélenchon 19 % chacun : aucun écart ne dépasse un point, et l'ordre des quatre premiers était le bon.\n\n**2022 : la bonne tendance, mais des écarts nets pour certains candidats.** Résultat : Emmanuel Macron 27,85 %, Marine Le Pen 23,15 %, Jean-Luc Mélenchon **21,95 %**, Éric Zemmour 7,07 %, Valérie Pécresse **4,78 %**. Le dernier sondage d'Ipsos & Sopra Steria pour Le Monde avant le premier tour (10 425 inscrits, publié le 8 avril 2022) donnait Macron 26,5 %, Le Pen 22,5 %, Mélenchon **17,5 %**, Zemmour 9 %, Pécresse **8,5 %**. Mélenchon a donc fait environ 4,5 points de plus, Pécresse environ 3,7 points de moins. La hausse de Mélenchon apparaissait déjà dans ce sondage (+1,5 point en une semaine, avec un « vote utile » à gauche selon Ipsos), mais pas son ampleur. La part du vote de dernière minute et celle des choix de méthode dans cet écart restent débattues.\n\n**Ce qu'il faut en retenir** : les sondages se trompent rarement sur la tendance, plus souvent sur l'ampleur, surtout pour les candidats qui bougent fort en fin de campagne. Un écart de 2 ou 3 points entre deux candidats proches, quelques jours avant le vote, ne permet pas de savoir lequel arrivera devant. Et un sondage fait **plusieurs mois** avant le scrutin, comme tous ceux de 2026, mesure un état de l'opinion, pas le résultat d'avril 2027.",
+      "sources": [
+        {
+          "nom": "Conseil constitutionnel — résultats du premier tour de l'élection présidentielle de 2002",
+          "url": "https://www.conseil-constitutionnel.fr/election-presidentielle-2002/resultats-du-1er-tour",
+          "date": "2002-04-24"
+        },
+        {
+          "nom": "Ipsos — « L'état de l'opinion à cinq jours de l'élection présidentielle » (terrain 15-16 avril 2002)",
+          "url": "https://www.ipsos.com/fr-fr/letat-de-lopinion-cinq-jours-de-lelection-presidentielle",
+          "date": "2002-04-17"
+        },
+        {
+          "nom": "Université Laval, Nouvelles — analyse de Claire Durand sur les sondages de 2002",
+          "url": "https://nouvelles.ulaval.ca/pages/archives/2003/02.13/sondage.html",
+          "date": "2003-02-13"
+        },
+        {
+          "nom": "Commission des sondages — rapport d'activité 2022 (présidentielle et législatives)",
+          "url": "https://www.commission-des-sondages.fr/files/pdf/rapport-annuel-2022.pdf",
+          "date": "2022-12-31"
+        },
+        {
+          "nom": "Conseil constitutionnel — décision n° 2017-169 PDR, résultats du premier tour de 2017",
+          "url": "https://www.conseil-constitutionnel.fr/decision/2017/2017169PDR.htm",
+          "date": "2017-04-26"
+        },
+        {
+          "nom": "Public Sénat — « Macron creuse son avance sur Le Pen » (sondage Ipsos Sopra Steria, 19-20 avril 2017)",
+          "url": "https://www.publicsenat.fr/actualites/politique/macron-creuse-son-avance-sur-le-pen-59112",
+          "date": "2017-04-21"
+        },
+        {
+          "nom": "Conseil constitutionnel — décision n° 2022-195 PDR, résultats du premier tour de 2022",
+          "url": "https://www.conseil-constitutionnel.fr/decision/2022/2022195PDR.htm",
+          "date": "2022-04-13"
+        },
+        {
+          "nom": "Ipsos — dernier sondage d'intentions de vote Ipsos & Sopra Steria pour Le Monde avant le premier tour de 2022",
+          "url": "https://www.ipsos.com/fr-fr/presidentielle-2022/node/885761",
+          "date": "2022-04-08"
+        }
+      ]
+    }
+  ],
+  "cas_concrets": [
+    {
+      "titre": "Quatre candidats « uniques » de la droite et du centre dans le même sondage",
+      "date": "2026-12-01",
+      "texte": "**Ifop pour LCI, Le Figaro et Sud Radio**, terrain du 27 au 30 novembre 2026, 1 820 personnes interrogées en ligne.\n\nL'institut teste d'abord une hypothèse avec cinq candidats de la droite et du centre : David Lisnard 15 %, Édouard Philippe 8 %, Gabriel Attal 3 %, Bruno Retailleau 3 %, Dominique de Villepin 2 %. Puis il teste chacun des quatre premiers comme **« candidat unique de la droite et du centre »** : Lisnard obtient alors **22 %**, Philippe **19 %**, Attal **13 %**, Retailleau **13 %**.\n\n**Ce que ça montre** : un score obtenu en candidat unique mesure un scénario (le retrait de tous les autres), pas le poids actuel du candidat. Le traitement est le même pour les quatre : chacun gagne entre 10 et 11 points dans « son » hypothèse. Attention aussi : dans ces quatre hypothèses, Marine Tondelier n'est plus testée à gauche, donc plusieurs choses changent à la fois. Citer seulement le 22 % de David Lisnard, ou seulement le 19 % d'Édouard Philippe, sans dire qu'il s'agit d'une hypothèse de candidature unique, déforme le sondage. L'institut ne cache rien : la notice publie toutes les hypothèses, et c'est leur reprise partielle qui trompe.",
+      "candidats": [
+        "david-lisnard",
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau"
+      ],
+      "sources": [
+        {
+          "nom": "Commission des sondages — notice Ifop pour LCI, Le Figaro et Sud Radio (1er décembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "titre": "À gauche aussi : le « candidat unique de la gauche non LFI »",
+      "date": "2026-08-26",
+      "texte": "**Ifop-Fiducial pour LCI, Le Figaro et Sud Radio**, baromètre vague 5, terrain des 24 et 25 août 2026 (1 598 inscrits).\n\nAvec une gauche non insoumise divisée, Raphaël Glucksmann obtient 11 %, Fabien Roussel 3 %, Marine Tondelier 3 % (Jean-Luc Mélenchon 16 %). L'Ifop teste ensuite des hypothèses titrées « **candidat unique de la gauche non LFI** » : Raphaël Glucksmann y obtient **15 %** (avec Édouard Philippe pour le bloc central) ou **17 %** (avec Gabriel Attal) ; François Hollande, dans le même rôle, **12 %**.\n\nLe baromètre d'octobre (terrain du 17 au 19 octobre) refait l'exercice : Glucksmann passe de 13,5 % à 16 % quand Mélenchon et lui sont présentés comme « seuls candidats de gauche » (Nathalie Arthaud restant présente), et Hollande obtient 10 %.\n\n**Ce que ça montre** : le mécanisme est exactement celui des candidats uniques de la droite et du centre. Les scores cumulés de Glucksmann, Roussel et Tondelier ne se reportent pas entièrement sur un candidat unique, et le nom testé compte autant que le nombre de candidats. Ces hypothèses changent souvent aussi l'offre de l'autre bloc : on ne peut pas tout attribuer à un seul retrait.",
+      "candidats": [
+        "raphael-glucksmann",
+        "francois-hollande",
+        "jean-luc-melenchon",
+        "fabien-roussel",
+        "marine-tondelier"
+      ],
+      "sources": [
+        {
+          "nom": "Commission des sondages — notice Ifop-Fiducial pour LCI, Le Figaro et Sud Radio, vague 5 (26 août 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf",
+          "date": "2026-08-26"
+        },
+        {
+          "nom": "Commission des sondages — notice Ifop-Fiducial pour LCI, Le Figaro et Sud Radio, vague 7 (20 octobre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
+          "date": "2026-10-20"
+        }
+      ]
+    },
+    {
+      "titre": "« 24 % » pour David Lisnard : un potentiel, pas une intention de vote",
+      "date": "2026-11-10",
+      "texte": "**Toluna Harris Interactive pour CommStrat et L'Opinion**, suivi du potentiel électoral, vague 10 (terrain du 27 au 29 octobre 2026, 1 041 personnes). Question : « pourriez-vous voter pour chacune des personnalités suivantes ? », nom par nom.\n\nRésultat : « Pourraient voter pour David Lisnard : 24 » %. Dans la même vague, 46 % des personnes interrogées disent qu'elles pourraient voter pour Marine Le Pen. À la vague suivante (terrain des 25 et 26 novembre), le potentiel est de 40 % pour Marine Le Pen, 29 % pour David Lisnard, 25 % pour Raphaël Glucksmann et Édouard Philippe, 23 % pour Bruno Retailleau, 22 % pour Gabriel Attal et 19 % pour Jean-Luc Mélenchon.\n\n**Ce que ça montre** : ces chiffres ne sont pas comparables aux intentions de vote. Dans les sondages d'intentions de vote réalisés fin novembre avec tous les candidats de la droite et du centre (Toluna Harris Interactive, OpinionWay, Cluster17, Ifop), David Lisnard obtient entre 10 % et 15 %, Marine Le Pen entre 28,5 % et 35 %, Jean-Luc Mélenchon entre 16 % et 21 %. Chacun peut répondre « oui » pour plusieurs noms. L'institut l'écrit lui-même : « Le potentiel électoral ne constitue nullement une intention de vote. » Le piège vaut pour tous les candidats : un potentiel présenté comme un score est toujours flatteur.",
+      "candidats": [
+        "david-lisnard",
+        "marine-le-pen",
+        "raphael-glucksmann",
+        "edouard-philippe",
+        "bruno-retailleau",
+        "gabriel-attal",
+        "jean-luc-melenchon"
+      ],
+      "sources": [
+        {
+          "nom": "Toluna Harris Interactive — Suivi du potentiel de vote à la présidentielle, vague 10, pour CommStrat et L'Opinion",
+          "url": "https://tolunacorporate.com/wp-content/uploads/2026/11/Rapport-Toluna-Suivi-du-potentiel-de-vote-a-la-presidentielle-Commstrat-V10-Novembre-2026.pdf",
+          "date": "2026-11-09"
+        },
+        {
+          "nom": "Commission des sondages — notice Toluna Harris Interactive, potentiel électoral (10 novembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10363-pres-potentiel-electoral-toluna-harris-interactive-10-novembre.pdf",
+          "date": "2026-11-10"
+        },
+        {
+          "nom": "Commission des sondages — notice Toluna Harris Interactive pour CommStrat et L'Opinion, potentiel électoral, vague 11 (10 décembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10420-pres-potentiel-electoral-toluna-harris-interactive-10-decembre.pdf",
+          "date": "2026-12-10"
+        },
+        {
+          "nom": "Commission des sondages — notice Ifop pour LCI, Le Figaro et Sud Radio (1er décembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "Commission des sondages — notice Cluster17 pour Politico (30 novembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "titre": "« ≈ 27 % projeté » : une projection de soutiens n'est pas un sondage",
+      "date": "2026-12-14",
+      "texte": "Le site **sondage.projetlisnard.fr**, qui se présente comme une « initiative indépendante de soutiens » de David Lisnard, recense les sondages publiés et en tire une **projection** : au 14 décembre 2026, il affiche une moyenne de 14,2 % puis une projection au premier tour d'« environ 27 % (fourchette 17 – 31 %) ».\n\nLe site est honnête sur un point : il écrit lui-même « C'est une projection mathématique, ni un sondage ni une prévision », et renvoie chaque chiffre à sa source. Mais la projection prolonge une tendance récente jusqu'en avril 2027 : elle ne mesure rien, elle suppose que la hausse continue.\n\n**Ce que ça montre** : un chiffre qui circule sur les réseaux avec le mot « sondage » dans l'adresse n'est pas forcément un sondage. Une projection ou une moyenne faite par des soutiens (de n'importe quel candidat) n'est pas déposée à la Commission des sondages et n'a pas de notice. Dans l'app, ces projections n'entrent jamais dans la liste des sondages ni dans la moyenne.",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "sources": [
+        {
+          "nom": "sondage.projetlisnard.fr — page d'accueil (site de soutiens, consulté le 14 décembre 2026)",
+          "url": "https://sondage.projetlisnard.fr/",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "titre": "Une enquête en ligne épinglée par la Commission des sondages",
+      "date": "2026-07-10",
+      "texte": "Le 4 juin 2026, le site Francesoir.fr publie une enquête comportant des questions d'intentions de vote pour la présidentielle. Le 10 juillet, la **Commission des sondages** publie une **mise au point** : l'enquête a été réalisée « à partir d'un échantillon qui ne paraît pas représentatif de la population française », et l'ordre des questions « est susceptible de produire des biais » dans les intentions de vote.\n\n**Ce que ça montre** : c'est exactement le rôle de la Commission. Quand une enquête publiée ne respecte pas la loi ou en altère les résultats, elle peut imposer la publication d'une mise au point. C'est ce genre de décision, et non une impression, qui permet de dire qu'une enquête n'est pas fiable.",
+      "candidats": [],
+      "sources": [
+        {
+          "nom": "Commission des sondages — mise au point du 10 juillet 2026 concernant une enquête publiée par Francesoir.fr",
+          "url": "https://www.commission-des-sondages.fr/communique/mise-au-point-de-la-commission-des-sondages-du-10-juillet-2026-concernant-une-enquete-publiee-par-le-site-francesoir-fr",
+          "date": "2026-07-10"
+        }
+      ]
+    },
+    {
+      "titre": "« Lisnard battrait Le Pen » : un second tour dans la marge d'erreur",
+      "date": "2026-12-08",
+      "texte": "Début décembre 2026, plusieurs instituts testent le même duel de second tour, David Lisnard contre Marine Le Pen :\n- Ifop (27-30 novembre) : Lisnard 47 %, Le Pen 53 % ;\n- Odoxa (2-3 décembre) : Lisnard **53 %**, Le Pen 47 % ; la synthèse de l'institut titre « Aujourd'hui, David Lisnard battrait Marine Le Pen au second tour » ;\n- Toluna Harris Interactive (2-3 décembre) : 50 % - 50 % ;\n- Ifop (7-9 décembre) : 50 % - 50 % ;\n- Elabe (10-11 décembre) : Lisnard 50,5 %, Le Pen 49,5 %.\n\n**Ce que ça montre** : les notices donnent pour ces duels des marges d'erreur d'environ 3 points (chez Odoxa, le duel repose sur 774 personnes et la notice annonce une marge pouvant atteindre ± 3,1 points). Tous ces résultats sont compatibles avec une **égalité**. Dire que l'un « bat » l'autre, dans un sens ou dans l'autre, c'est lire dans le bruit statistique. Les autres duels testés les mêmes semaines (Le Pen contre Mélenchon, Philippe ou Glucksmann) donnent en revanche des écarts nettement plus larges que la marge.",
+      "candidats": [
+        "david-lisnard",
+        "marine-le-pen"
+      ],
+      "sources": [
+        {
+          "nom": "Commission des sondages — notice Ifop pour LCI, Le Figaro et Sud Radio (1er décembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "Commission des sondages — notice Odoxa pour Public Sénat, la presse régionale et Le Nouvel Obs (8 décembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+          "date": "2026-12-08"
+        },
+        {
+          "nom": "Commission des sondages — notice Toluna Harris Interactive pour M6, RTL et L'Express (6 décembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
+          "date": "2026-12-06"
+        },
+        {
+          "nom": "Commission des sondages — notice Ifop pour LCI (10 décembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+          "date": "2026-12-10"
+        },
+        {
+          "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche (12 décembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "titre": "Huit instituts, huit chiffres : la fourchette compte autant que la moyenne",
+      "date": "2026-12-14",
+      "texte": "La moyenne de l'app retient le dernier sondage de chacun des huit instituts, dont les terrains s'achèvent entre le 17 novembre et le 11 décembre 2026. D'un institut à l'autre, pour l'hypothèse la plus complète :\n- Marine Le Pen va de **28,5 %** (Cluster17) à **34 %** (OpinionWay) ;\n- David Lisnard de **9 %** (YouGov, terrain mi-novembre) à **17,5 %** (Odoxa) ;\n- Jean-Luc Mélenchon de **17 %** à **20 %** ;\n- Raphaël Glucksmann de **9 %** à **12 %**.\n\n**Pourquoi ces écarts** : les dates de terrain ne sont pas les mêmes (le sondage YouGov est le plus ancien : il précède la hausse de David Lisnard mesurée ensuite par plusieurs instituts, par exemple de 8 % à 17 % à l'Ifop entre mi-novembre et début décembre), les listes de candidats diffèrent, et chaque institut a sa façon de redresser et de choisir qui « compte » (inscrits, certains d'aller voter…). Aucun de ces chiffres n'est « le bon » : c'est la **fourchette** et la **tendance commune** qui sont informatives. L'app affiche donc la fourchette (plus bas et plus haut score) à côté de chaque moyenne.",
+      "candidats": [
+        "marine-le-pen",
+        "david-lisnard",
+        "jean-luc-melenchon",
+        "raphael-glucksmann"
+      ],
+      "sources": [
+        {
+          "nom": "Commission des sondages — notice Cluster17 pour Politico (30 novembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
+          "date": "2026-11-30"
+        },
+        {
+          "nom": "Commission des sondages — notice OpinionWay, Presitrack vague 5 (10 décembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf",
+          "date": "2026-12-10"
+        },
+        {
+          "nom": "Commission des sondages — notice YouGov pour Le HuffPost (19 novembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
+          "date": "2026-11-19"
+        },
+        {
+          "nom": "Commission des sondages — notice Odoxa pour Public Sénat, la presse régionale et Le Nouvel Obs (8 décembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+          "date": "2026-12-08"
+        },
+        {
+          "nom": "Commission des sondages — notice Ifop (18 novembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf",
+          "date": "2026-11-18"
+        },
+        {
+          "nom": "Commission des sondages — notice Ifop pour LCI (10 décembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "titre": "Un sondage commandé par le candidat lui-même",
+      "date": "2026-09-15",
+      "texte": "**OpinionWay**, terrain du 2 au 4 septembre 2026, 1 034 personnes. La notice déposée à la Commission des sondages indique que le commanditaire et l'acheteur sont **Sébastien Bonnal**, qui y est lui-même testé comme candidat à l'élection présidentielle (moins de 1 %).\n\n**Ce que ça montre** : n'importe qui peut payer un sondage à un institut et le publier, y compris un candidat. Le sondage reste soumis à la loi (notice publique, méthode contrôlable), mais son existence même sert d'abord la communication de celui qui l'a payé. Premier réflexe : lire la ligne « commanditaire » de la notice.",
+      "candidats": [],
+      "sources": [
+        {
+          "nom": "Commission des sondages — notice OpinionWay pour Sébastien Bonnal (15 septembre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10264-pres-opinionway-facebook-15-septembre.pdf",
+          "date": "2026-09-15"
+        }
+      ]
+    },
+    {
+      "titre": "Un sondage pour un parti, publié un mois après",
+      "date": "2026-10-06",
+      "texte": "**Ifop pour le Parti du vote blanc**, terrain du 9 au 11 septembre 2026, 1 548 personnes, sur le regard des Français sur le vote blanc ; il contient aussi des intentions de vote pour 2027. Il a été publié le **6 octobre**, près d'un mois après le terrain.\n\n**Ce que ça montre** : deux signaux d'alerte à la fois. Le commanditaire est un parti, qui choisit ce qu'il met en avant ; et un sondage publié tard décrit une opinion déjà ancienne. Ce n'est pas illégal, mais il faut toujours regarder les **dates de terrain**, pas seulement la date de publication.",
+      "candidats": [],
+      "sources": [
+        {
+          "nom": "Commission des sondages — notice Ifop pour le Parti du vote blanc (6 octobre 2026)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10292-pres-vote-blanc-ifop-6-octobre.pdf",
+          "date": "2026-10-06"
+        }
+      ]
+    }
+  ]
+}
