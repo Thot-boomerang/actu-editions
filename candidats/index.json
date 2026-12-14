@@ -155,7 +155,7 @@
       "statut": "declare",
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Natacha_Polony_Cannes_2015.jpg",
       "echelle": 5.0,
-      "famille": "centre",
+      "famille": "inclassable",
       "methode_echelle": "estimation"
     },
     {
@@ -353,7 +353,7 @@
       "couleur": "#283747",
       "statut": "declare",
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/2022-04-16_16-49-26_MAM-Paris_02.jpg",
-      "echelle": 9.0,
+      "echelle": 8.8,
       "famille": "droite",
       "methode_echelle": "estimation"
     },
@@ -366,7 +366,7 @@
       "statut": "declare",
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Lalanne_2021_%28cropped%29.jpg",
       "echelle": 5.0,
-      "famille": "centre",
+      "famille": "inclassable",
       "methode_echelle": "estimation"
     },
     {
@@ -378,7 +378,7 @@
       "statut": "declare",
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Fran%C3%A7ois_ASSELINEAU.jpg",
       "echelle": 5.0,
-      "famille": "centre",
+      "famille": "inclassable",
       "methode_echelle": "estimation"
     },
     {
@@ -484,7 +484,7 @@
       "couleur": "#2D8E29",
       "statut": "declare",
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/2019_-_Centre_Stage_-_Day_2_VJR21625_%2849024215596%29.jpg",
-      "echelle": 1.5,
+      "echelle": 1.7,
       "famille": "gauche_radicale",
       "methode_echelle": "estimation"
     },

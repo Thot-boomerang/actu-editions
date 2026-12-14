@@ -17,7 +17,7 @@
     }
   ],
   "positionnement": {
-    "echelle": 1.5,
+    "echelle": 1.7,
     "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
