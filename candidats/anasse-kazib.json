@@ -8,7 +8,120 @@
   "declare_le": "2026-06-01",
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/anasse-kazib.jpg",
   "parrainages": null,
-  "en_bref": "Cheminot et syndicaliste, porte-parole de Révolution permanente, parti trotskiste issu d'une scission du NPA en 2022. Il a annoncé le 1er juin 2026 une « candidature ouvrière, communiste et révolutionnaire ». En 2022, il n'avait réuni que 160 parrainages. Il est poursuivi pour « apologie du terrorisme » pour des propos sur le 7 octobre 2023 ; le procès a été renvoyé.",
+  "en_bref": "Anasse Kazib est cheminot et syndicaliste à SUD Rail. Il est le candidat de Révolution permanente, un parti communiste révolutionnaire classé à l'extrême gauche, créé en 2022. Il veut un SMIC à 2 000 euros net, la semaine de 28 heures sans baisse de salaire et la retraite à 60 ans. Il a annoncé sa candidature le 1er juin 2026. Il doit encore réunir 500 signatures d'élus.",
+  "bio": "Anasse Kazib est né en 1987 à Sarcelles (Val-d'Oise). Il est cheminot, c'est-à-dire qu'il travaille pour le chemin de fer : il est devenu aiguilleur en 2012 à la gare de triage du Bourget. Il est syndicaliste à SUD Rail, dont il est devenu délégué syndical en 2015. Il a aussi été chroniqueur dans l'émission « Les Grandes Gueules » sur RMC.\n\nIl milite d'abord dans un courant du NPA (Nouveau Parti anticapitaliste). En 2022, ce courant quitte le NPA et devient Révolution permanente, un parti trotskiste, c'est-à-dire communiste et révolutionnaire. Il reproche à La France insoumise de ne pas assez défendre les ouvriers. Anasse Kazib a déjà voulu se présenter à la présidentielle de 2022, mais il n'avait réuni que 160 parrainages d'élus sur les 500 nécessaires.\n\nLe 1er juin 2026, il annonce dans un clip « une candidature ouvrière, communiste et révolutionnaire ». Il dit vouloir défendre les travailleurs « face aux grandes fortunes capitalistes » et porter « un programme anticapitaliste ». Son parti présente sa campagne le 11 octobre 2026 à Saint-Denis, puis tient un premier grand meeting à Paris le 21 novembre 2026.\n\nSa candidature dépend des 500 parrainages d'élus. En juin 2026, son parti disait avoir déjà obtenu le soutien de dizaines de maires.",
+  "parcours": [
+    {
+      "debut": "2012",
+      "fin": null,
+      "fonction": "Cheminot (aiguilleur à la gare de triage du Bourget à ses débuts)"
+    },
+    {
+      "debut": "2017",
+      "fin": "2021",
+      "fonction": "Militant du Courant communiste révolutionnaire, au sein du NPA (Nouveau Parti anticapitaliste)"
+    },
+    {
+      "debut": "2022",
+      "fin": "2022",
+      "fonction": "Tentative de candidature à l'élection présidentielle (160 parrainages, insuffisant)"
+    },
+    {
+      "debut": "2022",
+      "fin": null,
+      "fonction": "Militant de Révolution permanente, candidat du parti pour 2027"
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Salaires et retraites",
+      "position": "Il veut porter le SMIC à 2 000 euros net, augmenter tous les salaires de 500 euros et les indexer sur les prix. Il propose la « retraite à 60 ans et 55 ans pour les métiers pénibles ».",
+      "evolution": null,
+      "source": {
+        "nom": "Anasse 2027 (site de campagne) — Programme, premières mesures",
+        "url": "https://anasse2027.fr/programme",
+        "date": "2026-12-15"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Temps de travail et emploi",
+      "position": "Il propose de partager le travail « pour une semaine de 28 h sans baisse de salaire » et d'interdire les licenciements. Il veut aussi que l'État reprenne les grandes entreprises de l'énergie, des transports, des banques et de la santé, gérées par leurs salariés.",
+      "evolution": null,
+      "source": {
+        "nom": "Anasse 2027 (site de campagne) — Programme, premières mesures",
+        "url": "https://anasse2027.fr/programme",
+        "date": "2026-12-15"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Logement",
+      "position": "Il veut réquisitionner les logements vides et geler les loyers.",
+      "evolution": null,
+      "source": {
+        "nom": "Anasse 2027 (site de campagne) — Programme, premières mesures",
+        "url": "https://anasse2027.fr/programme",
+        "date": "2026-12-15"
+      },
+      "axe": "services_publics"
+    },
+    {
+      "sujet": "École",
+      "position": "Sa campagne demande 15 élèves par classe et la fin de Parcoursup, la plateforme qui répartit les lycéens dans l'enseignement supérieur.",
+      "evolution": null,
+      "source": {
+        "nom": "Révolution permanente — Anasse Kazib 2027 : à Saint-Denis, un lancement de campagne sous le signe de la révolte lycéenne",
+        "url": "https://www.revolutionpermanente.fr/Anasse-Kazib-2027-a-Saint-Denis-un-lancement-de-campagne-sous-le-signe-de-la-revolte-lyceenne",
+        "date": "2026-10-14"
+      },
+      "axe": "services_publics"
+    },
+    {
+      "sujet": "Police",
+      "position": "Il veut supprimer les unités spéciales de police et abroger les lois sur la sécurité qu'il juge racistes. Il demande l'amnistie des manifestants, des jeunes des quartiers populaires et des syndicalistes poursuivis.",
+      "evolution": null,
+      "source": {
+        "nom": "Anasse 2027 (site de campagne) — Programme, premières mesures",
+        "url": "https://anasse2027.fr/programme",
+        "date": "2026-12-15"
+      },
+      "axe": "securite"
+    },
+    {
+      "sujet": "Armée et guerres",
+      "position": "Il refuse la hausse des budgets militaires : « Pas un euro pour la guerre ». Il veut retirer les troupes françaises stationnées à l'étranger et soutient la lutte pour la libération de la Palestine.",
+      "evolution": null,
+      "source": {
+        "nom": "Anasse 2027 (site de campagne) — Programme, premières mesures",
+        "url": "https://anasse2027.fr/programme",
+        "date": "2026-12-15"
+      },
+      "axe": "international"
+    },
+    {
+      "sujet": "Immigration",
+      "position": "Il demande la « régularisation de tous les sans-papiers », c'est-à-dire des papiers pour tous les étrangers en situation irrégulière, et la liberté de circuler et de s'installer en France.",
+      "evolution": null,
+      "source": {
+        "nom": "Anasse 2027 (site de campagne) — Programme, premières mesures",
+        "url": "https://anasse2027.fr/programme",
+        "date": "2026-12-15"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "Institutions",
+      "position": "Il veut la « fin de la Ve République, du Sénat et de la figure présidentielle ». Il défend une société organisée « par en bas », par les travailleurs eux-mêmes.",
+      "evolution": null,
+      "source": {
+        "nom": "Anasse 2027 (site de campagne) — Programme, premières mesures",
+        "url": "https://anasse2027.fr/programme",
+        "date": "2026-12-15"
+      },
+      "axe": "autres"
+    }
+  ],
   "controverses": [
     {
       "titre": "Poursuites pour « apologie du terrorisme » après des messages publiés le 7 octobre 2023",
@@ -53,6 +166,21 @@
       "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
       "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
       "date": "2026-12-03"
+    },
+    {
+      "nom": "Révolution permanente — Anasse Kazib 2027 : une candidature ouvrière, communiste et révolutionnaire à la présidentielle",
+      "url": "https://www.revolutionpermanente.fr/Anasse-Kazib-2027-une-candidature-ouvriere-communiste-et-revolutionnaire-a-la-presidentielle",
+      "date": "2026-06-01"
+    },
+    {
+      "nom": "Révolution permanente — Ce samedi, rendez-vous au meeting d'Anasse Kazib : 4 raisons d'y participer !",
+      "url": "https://www.revolutionpermanente.fr/Ce-samedi-rendez-vous-au-meeting-d-Anasse-Kazib-4-raisons-d-y-participer",
+      "date": "2026-11-20"
+    },
+    {
+      "nom": "Wikipédia (en) — Anasse Kazib (naissance, métier, parcours syndical)",
+      "url": "https://en.wikipedia.org/wiki/Anasse_Kazib",
+      "date": "2026-12-15"
     }
   ],
   "positionnement": {
@@ -93,6 +221,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-15T07:49:00+01:00",
+  "mis_a_jour": "2026-12-15T08:42:38+01:00",
   "photo_source": "Wikimedia Commons — fichier « Anasse_Kazib,_décembre_2021.jpg » (https://commons.wikimedia.org/wiki/File:Anasse_Kazib%2C_d%C3%A9cembre_2021.jpg)"
 }
