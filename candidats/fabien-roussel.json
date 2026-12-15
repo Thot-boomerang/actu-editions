@@ -9,6 +9,30 @@
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/fabien-roussel.jpg",
   "parrainages": null,
   "en_bref": "Secrétaire national du PCF et maire de Saint-Amand-les-Eaux (Nord), déjà candidat en 2022 (2,28 %). Sa candidature a été approuvée par 72 % des militants communistes lors d'un vote du 3 au 6 septembre 2026, puis officialisée au 20 h de TF1 le 6 septembre. Il refuse toute primaire et se présente de façon autonome face à Mélenchon. Il est autour de 1 à 3 % dans les sondages.",
+  "controverses": [
+    {
+      "titre": "Soupçons d'emploi fictif d'assistant parlementaire (2009-2014)",
+      "resume": "Fin février 2022, en pleine campagne présidentielle, Mediapart affirme que Fabien Roussel a été payé de 2009 à 2014 comme assistant parlementaire à temps plein du député communiste du Nord Jean-Jacques Candelier, sans avoir réellement travaillé pour lui. Le site évoque un salaire d'environ 3 000 euros net par mois.\n\nLe 11 mars 2022, selon l'AFP, le parquet national financier (PNF, le parquet spécialisé dans les affaires de corruption et d'argent public) a confié une enquête à l'Office central de lutte contre la corruption et les infractions financières et fiscales (OCLCIFF). Une enquête préliminaire n'est pas une mise en examen : Fabien Roussel n'est ni poursuivi ni condamné.\n\nIl conteste les accusations. Il dit avoir été « un assistant parlementaire de terrain » qui suivait les dossiers dans la circonscription, affirme avoir « les documents du travail » réalisé et conteste le montant avancé : « J'ai commencé à 2.460 nets, j'ai fini à 2.700 ». Aucune issue de l'enquête (classement, poursuites) n'a été trouvée au 15 décembre 2026.",
+      "sources": [
+        {
+          "nom": "La Libre Belgique (AFP) — Le candidat à la présidentielle Fabien Roussel visé par une enquête sur des soupçons d'emploi fictif",
+          "url": "https://www.lalibre.be/international/europe/elections-france/2022/03/11/le-candidat-a-la-presidentielle-fabien-roussel-vise-par-une-enquete-sur-des-soupcons-demploi-fictif-SCMUPWG3O5FDXIIA5WOGIU7NW4/",
+          "date": "2022-03-11"
+        },
+        {
+          "nom": "Politis — Parti communiste : la défense caoutchouteuse de Roussel",
+          "url": "https://www.politis.fr/articles/2022/02/parti-communiste-la-defense-caoutchouteuse-de-roussel/",
+          "date": "2022-02-23"
+        }
+      ],
+      "categorie": "justice",
+      "statut": "enquete",
+      "date": "2022-03-11",
+      "en_clair": "On le soupçonne d'avoir été payé avec de l'argent public comme assistant d'un député sans vraiment faire ce travail ; la justice enquête, mais il n'est pas accusé devant un tribunal.",
+      "reponse": "Il conteste, affirme avoir réellement travaillé sur le terrain pour le député et dit avoir des documents pour le prouver."
+    }
+  ],
+  "controverses_verifiees": true,
   "sources": [
     {
       "nom": "France 24 — Fabien Roussel officialise sa candidature avec le PCF",
@@ -39,6 +63,6 @@
       "date": "2026-12-13"
     }
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "mis_a_jour": "2026-12-15T07:48:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « Roussel_Fabien_1.jpg » (https://commons.wikimedia.org/wiki/File:Roussel_Fabien_1.jpg)"
 }
