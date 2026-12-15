@@ -9,6 +9,30 @@
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/nicolas-dupont-aignan.jpg",
   "parrainages": null,
   "en_bref": "Président de Debout la France et maire de Yerres (Essonne), candidat à chaque présidentielle depuis 2012 (2017 : 4,7 %). Il a annoncé en mars 2025 une quatrième candidature, centrée sur la sortie de l'Union européenne. Franceinfo le classe à droite (souverainiste). Il est autour de 1 à 3 % dans les sondages.",
+  "controverses": [
+    {
+      "titre": "Relaxé pour un tweet sur l'« invasion migratoire » (2017)",
+      "resume": "Le 17 janvier 2017, pendant sa campagne présidentielle, Nicolas Dupont-Aignan publie sur Twitter un message parlant d'« invasion migratoire ». Après un signalement de la Licra (Ligue internationale contre le racisme et l'antisémitisme), partie civile, le parquet de Paris le poursuit pour provocation à la haine ou à la discrimination. Le 4 avril 2018, le parquet requiert 5 000 euros d'amende avec sursis.\n\nLe 6 juin 2018, la 17e chambre du tribunal correctionnel de Paris le **relaxe** sur le fond, après avoir écarté l'immunité parlementaire invoquée par ses avocats. Il a jugé la décision « raisonnable » tout en dénonçant un parquet « politisé ».",
+      "sources": [
+        {
+          "nom": "Public Sénat (AFP) — Dupont-Aignan relaxé pour ses propos sur l'« invasion migratoire » en France",
+          "url": "https://www.publicsenat.fr/actualites/politique/dupont-aignan-relaxe-pour-ses-propos-sur-l-invasion-migratoire-en-france-86680",
+          "date": "2018-06-06"
+        },
+        {
+          "nom": "Public Sénat (AFP) — « Invasion migratoire » : amende avec sursis requise contre Dupont-Aignan",
+          "url": "https://www.publicsenat.fr/actualites/politique/invasion-migratoire-amende-avec-sursis-requise-contre-dupont-aignan-84375",
+          "date": "2018-04-04"
+        }
+      ],
+      "categorie": "justice",
+      "statut": "relaxe",
+      "date": "2017-01-17",
+      "en_clair": "On lui reprochait d'avoir poussé à la haine contre les étrangers en parlant d'« invasion migratoire » sur internet ; le tribunal l'a déclaré non coupable.",
+      "reponse": "Il a jugé la relaxe « raisonnable » et dénoncé des poursuites « politisées »."
+    }
+  ],
+  "controverses_verifiees": true,
   "sources": [
     {
       "nom": "franceinfo — Le souverainiste Nicolas Dupont-Aignan se lance pour la 4e fois dans la course à l'Élysée",
@@ -69,6 +93,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "mis_a_jour": "2026-12-15T07:48:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « Nicolas_Dupont-Aignan,_homme_politique_français.jpg » (https://commons.wikimedia.org/wiki/File:Nicolas_Dupont-Aignan%2C_homme_politique_fran%C3%A7ais.jpg)"
 }
