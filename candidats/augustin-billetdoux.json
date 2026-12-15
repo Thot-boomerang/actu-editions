@@ -8,7 +8,32 @@
   "declare_le": null,
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/augustin-billetdoux.jpg",
   "parrainages": null,
-  "en_bref": "Romancier, il s'est déclaré en septembre 2025 dans une vidéo publiée sur les réseaux sociaux.",
+  "en_bref": "Augustin Billetdoux est écrivain : il a écrit des romans et des pièces de théâtre. Il a été conseiller d'un député écologiste et cadre dans une ONG, une association. Il n'appartient à aucun parti et se dit « résolument à gauche ». Il défend « un capitalisme de service public », où les entreprises s'attaqueraient aux urgences sociales et environnementales. Il s'est déclaré candidat en septembre 2025, dans une vidéo.",
+  "bio": "Augustin Billetdoux est né en 1986. Il est auteur de romans et de pièces de théâtre. Peu d'informations publiques existent sur son parcours : on sait seulement qu'il a été conseiller d'un député écologiste et cadre dans une ONG (organisation non gouvernementale, c'est-à-dire une association).\n\nIl s'est déclaré candidat à la présidentielle en septembre 2025, dans une vidéo publiée sur les réseaux sociaux. Il n'est soutenu par aucun parti et se dit « résolument à gauche ». Il défend « un capitalisme de service public » : les entreprises s'attaqueraient, à leur échelle, aux urgences sociales et environnementales. Pour pouvoir se présenter, il doit réunir les signatures de 500 élus.",
+  "positions": [
+    {
+      "sujet": "Entreprises et économie",
+      "position": "Il défend « un capitalisme de service public » : les entreprises s'attaqueraient, chacune à son échelle, aux urgences sociales et environnementales.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Place à gauche",
+      "position": "Il présente sa candidature comme « résolument à gauche », mais sans lien avec un parti.",
+      "evolution": null,
+      "source": {
+        "nom": "ICI — Présidentielle 2027 : qui sont les candidats déclarés ?",
+        "url": "https://www.ici.fr/infos/politique/presidentielle-2027-qui-sont-les-candidats-declares-1598133",
+        "date": "2026-12-14"
+      },
+      "axe": "autres"
+    }
+  ],
   "controverses": [],
   "controverses_verifiees": true,
   "sources": [
@@ -16,6 +41,16 @@
       "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
       "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
       "date": "2026-12-03"
+    },
+    {
+      "nom": "ICI — Présidentielle 2027 : qui sont les candidats déclarés ?",
+      "url": "https://www.ici.fr/infos/politique/presidentielle-2027-qui-sont-les-candidats-declares-1598133",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Livres Hebdo — fiche auteur Augustin Billetdoux",
+      "url": "https://www.livreshebdo.fr/auteur/augustin-billetdoux-1986?page=1",
+      "date": "2026-12-15"
     }
   ],
   "positionnement": {
@@ -26,6 +61,6 @@
     "etiquette": "Non classé",
     "note": "Une seule source sur ses positions : pas d'estimation possible."
   },
-  "mis_a_jour": "2026-12-15T08:23:00+01:00",
+  "mis_a_jour": "2026-12-15T08:54:08+01:00",
   "photo_source": "Photo fournie à la rédaction (source d'origine non précisée)"
 }
