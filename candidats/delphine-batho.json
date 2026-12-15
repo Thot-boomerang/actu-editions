@@ -8,7 +8,114 @@
   "declare_le": "2025-11-25",
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/delphine-batho.jpg",
   "parrainages": null,
-  "en_bref": "Députée des Deux-Sèvres, présidente de Génération écologie et ancienne ministre de l'Écologie (2012-2013). Elle a annoncé sa candidature le 25 novembre 2025 dans L'Obs, en refusant une primaire de la gauche, et a été investie par son parti le 6 juin 2026. Elle défend une « écologie de gouvernement ». Elle est à environ 1 % ou moins dans les sondages.",
+  "en_bref": "Delphine Batho est députée des Deux-Sèvres et présidente de Génération écologie, un parti écologiste. Ancienne socialiste, elle a été ministre de l'Écologie en 2012 et 2013. Elle veut interdire les pesticides les plus dangereux, sortir du pétrole et du gaz, et mieux répartir les médecins dans le pays. Elle a annoncé sa candidature le 25 novembre 2025, en refusant de passer par une primaire de la gauche.",
+  "bio": "Delphine Batho est née le 23 mars 1973 à Paris. Lycéenne, elle préside en 1990 la FIDL, un syndicat de lycéens, puis devient en 1992 vice-présidente de SOS Racisme, une association qui lutte contre le racisme. L'Assemblée nationale indique comme profession « cadre territorial ».\n\nMembre du PS (Parti socialiste), elle est élue députée des Deux-Sèvres en 2007, puis réélue à chaque élection. En 2012, le président François Hollande la nomme ministre de l'Écologie ; elle quitte le gouvernement en 2013. En mai 2018, elle quitte le PS et prend en septembre 2018 la tête de Génération écologie. Elle s'est présentée à la primaire des écologistes en 2021, remportée par Yannick Jadot. À l'Assemblée, elle siège dans le groupe Écologiste et social et à la commission de la Défense.\n\nLe 25 novembre 2025, dans un entretien à L'Obs, elle annonce qu'elle sera candidate en 2027. Elle refuse de participer à une primaire de toute la gauche et dit vouloir reconstruire une « écologie de gouvernement ». Elle craint que l'écologie devienne un simple appendice de l'extrême gauche. Son parti l'a officiellement investie le 6 juin 2026.\n\nSon programme s'appelle « Faire de la France une République terrestre ». Il est construit autour de quatre priorités : la santé, la sécurité face au climat et la paix, la beauté des paysages et du cadre de vie, et une réforme des institutions.",
+  "parcours": [
+    {
+      "debut": "2007",
+      "fin": null,
+      "fonction": "Députée de la 2e circonscription des Deux-Sèvres, réélue depuis"
+    },
+    {
+      "debut": "2012",
+      "fin": "2013",
+      "fonction": "Ministre de l'Écologie, du Développement durable et de l'Énergie"
+    },
+    {
+      "debut": "2018-09",
+      "fin": null,
+      "fonction": "Présidente de Génération écologie"
+    },
+    {
+      "debut": "2021",
+      "fin": "2021",
+      "fonction": "Candidate à la primaire des écologistes pour la présidentielle 2022"
+    },
+    {
+      "debut": "2026-06",
+      "fin": null,
+      "fonction": "Candidate de Génération écologie à l'élection présidentielle de 2027"
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Pesticides et agriculture",
+      "position": "Elle veut retirer immédiatement les autorisations des pesticides qui peuvent causer des cancers ou abîmer les hormones. À la fin de son mandat, les aides publiques aux agriculteurs seraient réservées à l'agriculture biologique et à l'agroécologie.",
+      "evolution": null,
+      "source": {
+        "nom": "Delphine Batho 2027 (site de campagne) — La pleine santé",
+        "url": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
+        "date": "2026-12-15"
+      },
+      "axe": "ecologie"
+    },
+    {
+      "sujet": "Énergie et climat",
+      "position": "Elle veut investir pour sortir des énergies fossiles (pétrole, gaz, charbon) : rénovation des logements, moins de dépendance à la voiture, et développement « massivement » de la géothermie. Elle propose aussi une « sécurité sociale climatique » pour aider les victimes des catastrophes.",
+      "evolution": null,
+      "source": {
+        "nom": "Delphine Batho 2027 (site de campagne) — La sécurité climatique et la paix",
+        "url": "https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/",
+        "date": "2026-12-15"
+      },
+      "axe": "ecologie"
+    },
+    {
+      "sujet": "Médecins et santé",
+      "position": "Elle veut réguler l'installation des médecins, pour qu'ils ne s'installent plus seulement là où ils le souhaitent, et créer des centres de santé. Elle veut aussi rendre le Nutri-Score obligatoire et interdire la publicité pour les produits jugés mauvais pour la santé.",
+      "evolution": null,
+      "source": {
+        "nom": "Delphine Batho 2027 (site de campagne) — La pleine santé",
+        "url": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
+        "date": "2026-12-15"
+      },
+      "axe": "services_publics"
+    },
+    {
+      "sujet": "Économie",
+      "position": "Elle propose de ne plus juger la réussite du pays seulement à sa croissance (le PIB), mais aussi à son empreinte écologique et à un indice de santé sociale. Elle veut créer « 1 million d'emplois durables et non délocalisables » grâce au recyclage, à la réparation et au réemploi.",
+      "evolution": null,
+      "source": {
+        "nom": "Delphine Batho 2027 (site de campagne) — La sécurité climatique et la paix",
+        "url": "https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/",
+        "date": "2026-12-15"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Pompiers et sécurité civile",
+      "position": "Elle veut créer « un ministère régalien dédié à la sécurité civile », c'est-à-dire aux secours face aux catastrophes, et donner aux pompiers la loi de financement sur plusieurs années qu'ils réclament.",
+      "evolution": null,
+      "source": {
+        "nom": "Delphine Batho 2027 (site de campagne) — La sécurité climatique et la paix",
+        "url": "https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/",
+        "date": "2026-12-15"
+      },
+      "axe": "securite"
+    },
+    {
+      "sujet": "Défense et Russie",
+      "position": "Face à ce qu'elle décrit comme une guerre de l'ombre menée par la Russie, elle veut « une stratégie de défense en profondeur ». Elle estime qu'agir pour le climat, c'est aussi protéger la souveraineté de la France et la paix.",
+      "evolution": null,
+      "source": {
+        "nom": "Delphine Batho 2027 (site de campagne) — La sécurité climatique et la paix",
+        "url": "https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/",
+        "date": "2026-12-15"
+      },
+      "axe": "international"
+    },
+    {
+      "sujet": "Institutions",
+      "position": "Elle dit : « Je veux abolir la concentration des pouvoirs par le présidentialisme », pour donner plus de place au Parlement. Elle propose une loi qui sépare strictement les lobbies (groupes de pression) et l'État.",
+      "evolution": null,
+      "source": {
+        "nom": "Delphine Batho 2027 (site de campagne) — La République terrestre",
+        "url": "https://www.delphinebatho.fr/priorites/la-republique-terrestre/",
+        "date": "2026-12-15"
+      },
+      "axe": "autres"
+    }
+  ],
   "controverses": [
     {
       "titre": "Logement à loyer modéré à Paris (2012)",
@@ -48,6 +155,26 @@
       "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
       "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
       "date": "2026-12-03"
+    },
+    {
+      "nom": "L'info durable (AFP) — L'ex-ministre Delphine Batho candidate à la présidentielle pour conjurer la « rikikisation » de l'écologie",
+      "url": "https://www.linfodurable.fr/lex-ministre-delphine-batho-candidate-la-presidentielle-pour-conjurer-la-rikikisation-de-lecologie",
+      "date": "2025-11-25"
+    },
+    {
+      "nom": "Assemblée nationale — Fiche de Delphine Batho, députée des Deux-Sèvres",
+      "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA335999",
+      "date": "2026-12-15"
+    },
+    {
+      "nom": "Public Sénat — Delphine Batho quitte le PS pour prendre la tête de Génération écologie",
+      "url": "https://www.publicsenat.fr/actualites/politique/delphine-batho-quitte-le-ps-pour-prendre-la-tete-de-generation-ecologie-85531",
+      "date": "2018-05-02"
+    },
+    {
+      "nom": "Delphine Batho 2027 (site de campagne) — Mon parcours",
+      "url": "https://www.delphinebatho.fr/mon-parcours/",
+      "date": "2026-12-15"
     }
   ],
   "positionnement": {
@@ -88,6 +215,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-15T08:24:00+01:00",
+  "mis_a_jour": "2026-12-15T08:50:35+01:00",
   "photo_source": "Wikimedia Commons — fichier « Delphine_Batho_(cropped-2).png » (https://commons.wikimedia.org/wiki/File:Delphine_Batho_%28cropped-2%29.png)"
 }
