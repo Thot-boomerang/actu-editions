@@ -1035,27 +1035,58 @@
   ],
   "controverses": [
     {
-      "titre": "Propos sur une « régression vers les origines ethniques » (2023)",
-      "resume": "Le 5 juillet 2023 sur franceinfo, après les violences urbaines consécutives à la mort de Nahel, alors président du groupe LR au Sénat, il évoque pour les jeunes de « deuxième » et « troisième génération » « une sorte de régression vers les origines ethniques ». Plusieurs élus de gauche dénoncent des propos « racistes ». Il répond le jour même : « Je ne regrette rien du tout », expliquant viser des adolescents issus de l'immigration qui, selon lui, ne s'intègrent pas au modèle républicain.",
+      "titre": "« L'État de droit, ça n'est pas intangible ni sacré » (2024)",
+      "resume": "Dans un entretien au Journal du dimanche publié le 29 septembre 2024, une semaine après sa nomination comme ministre de l'Intérieur, Bruno Retailleau déclare : « L'Etat de droit, ça n'est pas intangible ni sacré », ajoutant que « la source de l'Etat de droit, c'est la démocratie, c'est le peuple souverain ». La gauche et une partie du camp présidentiel critiquent ces propos ; la présidente de l'Assemblée nationale, Yaël Braun-Pivet, rappelle que l'État de droit « protège notre démocratie », et le procureur général près la Cour de cassation, Rémy Heitz, répond que si quelque chose doit être intangible et sacré, « c'est justement l'Etat de droit ». La porte-parole du gouvernement indique que le Premier ministre Michel Barnier a rappelé son « attachement intangible à l'Etat de droit ».\n\nLe 1er octobre 2024, dans un communiqué, Bruno Retailleau regrette de « faux débats » et affirme qu'il ne peut y avoir de démocratie sans État de droit, « le fondement de notre République », tout en estimant que le droit ne protège pas suffisamment les Français. Aucune procédure judiciaire n'est liée à ces propos.",
       "sources": [
         {
-          "nom": "Public Sénat — Violences urbaines : Bruno Retailleau « ne regrette rien du tout »",
+          "nom": "franceinfo (avec AFP) — Bruno Retailleau regrette de « faux débats » au sujet de ses propos sur l'État de droit, « fondement de notre République »",
+          "url": "https://www.franceinfo.fr/politique/bruno-retailleau-regrette-de-faux-debats-au-sujet-de-ses-propos-sur-l-etat-de-droit-fondement-de-notre-republique_6811960.html",
+          "date": "2024-10-01"
+        },
+        {
+          "nom": "Public Sénat — État de droit : les propos polémiques de Bruno Retailleau inquiètent mais ne surprennent pas au Sénat",
+          "url": "https://www.publicsenat.fr/actualites/politique/etat-de-droit-les-propos-polemiques-de-bruno-retailleau-inquietent-mais-ne-surprennent-pas-au-senat",
+          "date": "2024-09-30"
+        },
+        {
+          "nom": "Public Sénat — « Qui peut penser que Bruno Retailleau est contre l'État de droit ? », défendent les sénateurs LR",
+          "url": "https://www.publicsenat.fr/actualites/politique/qui-peut-penser-que-bruno-retailleau-est-contre-letat-de-droit-defendent-les-senateurs-lr",
+          "date": "2024-10-01"
+        }
+      ],
+      "categorie": "propos",
+      "statut": "sans_suite_judiciaire",
+      "date": "2024-09-29",
+      "en_clair": "Tout juste nommé ministre de l'Intérieur, il a dit que l'État de droit (les règles qui obligent aussi l'État et le gouvernement à respecter la loi et les juges) n'était « pas intangible ni sacré », ce que beaucoup ont compris comme une remise en cause de ces protections.",
+      "reponse": "Il dénonce de « faux débats » et assure qu'il ne peut y avoir de démocratie sans État de droit."
+    },
+    {
+      "titre": "Propos sur une « régression vers les origines ethniques » (2023)",
+      "resume": "Le 5 juillet 2023 sur franceinfo, après les violences urbaines consécutives à la mort de Nahel, Bruno Retailleau, alors président du groupe LR au Sénat, évoque pour des jeunes de « deuxième » et « troisième génération » issus de l'immigration « une sorte de régression vers les origines ethniques ». Plusieurs élus de gauche dénoncent sur les réseaux sociaux des propos « racistes ». Le jour même, il maintient « chacun de [ses] termes » : « Je ne regrette rien du tout, je n'enlève rien du tout », expliquant que ces jeunes vont selon lui dans le sens inverse d'une intégration au modèle républicain. Aucune procédure judiciaire n'est liée à ces propos.",
+      "sources": [
+        {
+          "nom": "Public Sénat — Violences urbaines : Bruno Retailleau « ne regrette rien du tout » et maintient ses mots",
           "url": "https://www.publicsenat.fr/actualites/societe/violences-urbaines-bruno-retailleau-ne-regrette-rien-du-tout-et-maintient-ses-mots",
           "date": "2023-07-05"
         },
         {
-          "nom": "HuffPost — La semaine où Les Républicains ont parlé comme l'extrême droite identitaire",
+          "nom": "HuffPost — Avec les émeutes, Les Républicains parlent comme l'extrême droite identitaire",
           "url": "https://www.huffingtonpost.fr/politique/article/avec-les-emeutes-les-republicains-parlent-comme-l-extreme-droite-identitaire_220376.html",
           "date": "2023-07-08"
         }
-      ]
+      ],
+      "categorie": "propos",
+      "statut": "sans_suite_judiciaire",
+      "date": "2023-07-05",
+      "en_clair": "Après les émeutes de l'été 2023, il a dit que certains jeunes dont les parents ou grands-parents étaient immigrés « régressaient » vers leurs « origines ethniques », des mots jugés racistes par ses adversaires.",
+      "reponse": "Il dit ne « rien regretter du tout » et maintient ses mots."
     },
     {
       "titre": "Consigne de vote dans le Tarn-et-Garonne (2025)",
-      "resume": "Le 7 octobre 2025, avant le second tour d'une législative partielle opposant un candidat de l'UDR (parti d'Éric Ciotti) soutenu par le RN à une candidate socialiste, il demande qu'il n'y ait « pas une voix pour la gauche », ajoutant que « les électeurs se détermineront ». Le Parti socialiste dénonce « l'union de la droite et de l'extrême-droite ». Le candidat UDR l'emporte le 12 octobre avec 52,06 % des voix.",
+      "resume": "Le 7 octobre 2025, invité d'Europe 1 et CNews, Bruno Retailleau, président des Républicains et ministre de l'Intérieur démissionnaire, s'exprime sur le second tour d'une législative partielle dans la 1re circonscription du Tarn-et-Garonne, qui oppose Pierre-Henri Carbonnel (UDR, parti d'Éric Ciotti, soutenu par le RN) à la socialiste Cathie Bourdoncle. Il demande « pas une voix pour la gauche », ajoutant : « Les électeurs se détermineront ». Il n'appelle donc pas à faire barrage au candidat soutenu par l'extrême droite.\n\nLe président du groupe socialiste au Sénat, Patrick Kanner, juge la position « indigne » et dénonce « l'union de la droite et de l'extrême-droite » ; le premier secrétaire du PS, Olivier Faure, estime que « la fusion entre la droite et l'extrême droite est entamée ». Le candidat UDR remporte l'élection le 12 octobre 2025. Aucune procédure judiciaire n'est liée à cette prise de position.",
       "sources": [
         {
-          "nom": "Public Sénat — Législative partielle : les socialistes dénoncent l'appel de Bruno Retailleau",
+          "nom": "Public Sénat — Législative partielle : « C'est l'union des droites », les socialistes dénoncent l'appel de Bruno Retailleau à ne pas voter pour la gauche dans le Tarn-et-Garonne",
           "url": "https://www.publicsenat.fr/actualites/politique/legislative-partielle-cest-lunion-des-droites-les-socialistes-denoncent-lappel-de-bruno-retailleau-a-ne-pas-voter-pour-la-gauche-dans-le-tarn-et-garonne",
           "date": "2025-10-07"
         },
@@ -1064,9 +1095,15 @@
           "url": "https://www.la-croix.com/dans-le-tarn-et-garonne-une-election-partielle-au-chevet-du-front-republicain-20251012",
           "date": "2025-10-12"
         }
-      ]
+      ],
+      "categorie": "polemique",
+      "statut": "sans_suite_judiciaire",
+      "date": "2025-10-07",
+      "en_clair": "Lors d'une élection où un candidat soutenu par l'extrême droite affrontait une candidate de gauche, il a demandé de ne pas voter pour la gauche sans appeler à faire barrage à l'extrême droite, ce que la gauche a vu comme un rapprochement avec elle.",
+      "reponse": null
     }
   ],
+  "controverses_verifiees": true,
   "soutiens": [
     {
       "nom": "Max Brisson",
@@ -1243,6 +1280,6 @@
       "date": "2026-11-22"
     }
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "mis_a_jour": "2026-12-15T07:48:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « Bruno_Retailleau_-_Ministre_de_l'Intérieur_français_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:Bruno_Retailleau_-_Ministre_de_l%27Int%C3%A9rieur_fran%C3%A7ais_%28cropped%29.jpg)"
 }
