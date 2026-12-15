@@ -1338,21 +1338,100 @@
   "controverses": [
     {
       "titre": "Enquête sur la Cité numérique du Havre : témoin assisté",
-      "resume": "Une ancienne directrice générale adjointe de la communauté urbaine Le Havre Seine Métropole, reconnue lanceuse d'alerte, a dénoncé une convention de 2020 confiant l'animation de la Cité numérique du Havre à l'association LH French Tech, présidée par une adjointe au maire. Le Parquet national financier a ouvert une enquête et mené des perquisitions en avril 2024 ; des juges d'instruction ont été saisis en mai 2026 pour des faits présumés de détournement de fonds publics, favoritisme, prise illégale d'intérêts et concussion. Le 29 octobre 2026, Édouard Philippe a été placé sous le statut de témoin assisté, moins incriminant qu'une mise en examen ; il n'est pas mis en examen et reste présumé innocent. Il conteste les faits ; son avocat, Emmanuel Marsigny, a déclaré que cette décision « confirme qu'il n'y a rien à lui reprocher dans cette affaire ».",
+      "resume": "En juillet 2020, Édouard Philippe, alors président de la communauté urbaine Le Havre Seine Métropole, a signé une convention confiant l'animation de la Cité numérique du Havre à l'association LH French Tech, seule candidate, présidée bénévolement par Stéphanie de Bazelaire, adjointe au maire chargée du numérique. L'association devait recevoir 2,154 millions d'euros de compensation de service public.\n\nUne ancienne directrice générale adjointe de la communauté urbaine, Cornelia Findeisen, reconnue lanceuse d'alerte en janvier 2025, a porté plainte en 2023 ; le Parquet national financier a ouvert une enquête préliminaire et mené des perquisitions en avril 2024. Après une seconde plainte avec constitution de partie civile (juin 2025), une information judiciaire a été ouverte le 19 mai 2026 pour des soupçons de détournement de fonds publics, favoritisme, prise illégale d'intérêts et concussion ; la plaignante dénonce aussi un harcèlement moral.\n\nLe 29 octobre 2026, entendu par deux juges d'instruction financiers parisiens, Édouard Philippe a été placé sous le statut de **témoin assisté**, moins incriminant qu'une mise en examen : il n'est pas poursuivi, ce statut peut évoluer si de nouveaux éléments apparaissent, et il reste présumé innocent. Son avocat, Emmanuel Marsigny, a déclaré que cela « confirme qu'il n'y a rien à lui reprocher dans cette affaire ».",
       "sources": [
         {
-          "nom": "RTL (AFP) — Philippe placé sous le statut de témoin assisté",
-          "url": "https://www.rtl.fr/actu/justice-faits-divers/edouard-philippe-place-sous-le-statut-de-temoin-assiste-dans-l-enquete-sur-des-soupcons-de-detournement-de-fonds-publics-au-havre-7900690622",
-          "date": "2026-10-29"
+          "nom": "LCP — Soupçons de détournement de fonds publics : Édouard Philippe placé sous le statut de témoin assisté",
+          "url": "https://lcp.fr/actualites/soupcons-de-detournement-de-fonds-publics-edouard-philippe-place-sous-le-statut-de",
+          "date": "2026-10-30"
         },
         {
-          "nom": "BFMTV — Un juge d'instruction va enquêter sur le maire du Havre",
-          "url": "https://www.bfmtv.com/police-justice/edouard-philippe-soupconne-de-detournement-de-fonds-publics-un-juge-d-instruction-va-enqueter-sur-le-maire-du-havre_AD-202605190739.html",
-          "date": "2026-05-19"
+          "nom": "Euronews (AFP) — Le candidat à la présidentielle Édouard Philippe placé sous le statut de témoin assisté",
+          "url": "https://fr.euronews.com/2026/10/30/le-candidat-a-la-presidentielle-edouard-philippe-place-sous-le-statut-de-temoin-assiste",
+          "date": "2026-10-30"
+        },
+        {
+          "nom": "LCP — Édouard Philippe visé par une enquête pour des soupçons de détournement de fonds publics",
+          "url": "https://lcp.fr/actualites/edouard-philippe-vise-par-une-enquete-pour-des-soupcons-de-detournement-de-fonds-publics",
+          "date": "2026-05-20"
         }
-      ]
+      ],
+      "categorie": "justice",
+      "statut": "enquete",
+      "date": "2020-07",
+      "en_clair": "La justice cherche à savoir si de l'argent public du Havre a été mal utilisé dans un contrat de 2,154 millions d'euros confié à une association dirigée par une de ses adjointes ; il est entendu comme « témoin assisté », c'est-à-dire sans être poursuivi.",
+      "reponse": "Il conteste toute infraction ; son avocat estime qu'il n'y a « rien à lui reprocher »."
+    },
+    {
+      "titre": "Frais d'avocats payés par la communauté urbaine du Havre : enquête du parquet du Havre",
+      "resume": "Le 24 novembre 2026, le parquet du Havre a indiqué à l'AFP qu'une enquête préliminaire pour détournement de fonds publics avait été confiée au commissariat du Havre, après un signalement de Cornelia Findeisen, la même plaignante que dans l'affaire de la Cité numérique. La plainte, d'abord adressée au Parquet national financier, lui avait été transmise.\n\nSelon les articles, la communauté urbaine du Havre, présidée par Édouard Philippe, aurait pris en charge plus de 28 000 euros d'honoraires d'avocats dans plusieurs procédures le concernant, ainsi que des frais de déplacement d'agents entendus à Paris dans l'enquête du Parquet national financier. La procureure Soizic Guillaume a dit vouloir obtenir des précisions sur les éléments fournis. Il s'agit d'une enquête préliminaire : aucune poursuite n'est engagée et il est présumé innocent.\n\nÉdouard Philippe s'est dit « pas du tout » inquiet, a parlé de « toujours la même affaire, toujours la même plaignante » et dénoncé une « vendetta judiciaire », tout en assurant qu'il répondra aux questions de la justice.",
+      "sources": [
+        {
+          "nom": "Euronews (AFP) — France : Édouard Philippe visé par de nouveaux soupçons de détournement de fonds publics",
+          "url": "https://fr.euronews.com/2026/11/24/france-edouard-philippe-vise-par-de-nouveaux-soupcons-de-detournement-de-fonds-de-publics",
+          "date": "2026-11-24"
+        },
+        {
+          "nom": "La DH (Belga/AFP) — France : l'ex Premier ministre Édouard Philippe visé par une enquête",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/24/france-lex-premier-ministre-edouard-philippe-vise-par-une-enquete-TX4SJDTXZFD65BQWDBO55OO4BA/",
+          "date": "2026-11-24"
+        }
+      ],
+      "categorie": "justice",
+      "statut": "enquete",
+      "date": "2026-11-24",
+      "en_clair": "Une nouvelle enquête vérifie si la communauté urbaine du Havre (le regroupement de communes qu'il préside) a eu le droit de payer avec de l'argent public des frais d'avocats liés aux procédures qui le concernent.",
+      "reponse": "Il se dit « pas du tout » inquiet et dénonce une « vendetta judiciaire »."
+    },
+    {
+      "titre": "Propos sur la « surreprésentation » de jeunes issus de l'immigration dans les pillages d'octobre 2026",
+      "resume": "Dans un entretien au *Point* publié fin octobre 2026, Édouard Philippe a jugé « patente » la « surreprésentation » de jeunes issus de l'immigration lors des pillages de magasins du week-end du 17 octobre 2026, et estimé « incontestable » l'« échec de l'intégration ». Il a confirmé ces propos « en substance » sur TF1 le 1er novembre 2026.\n\nÀ gauche, Olivier Faure (PS) a dénoncé une « dérive dans les eaux noires des préjugés racistes » et Jean-Luc Mélenchon (LFI) l'a accusé de parler « par clientélisme racialiste ». Dominique de Villepin, également candidat, l'a aussi critiqué. La porte-parole du gouvernement, Maud Bregeon, l'a défendu. Ces propos n'ont fait l'objet d'aucune procédure judiciaire.\n\nLe 4 novembre 2026, Édouard Philippe a dénoncé « une espèce de police de la pensée » de l'extrême gauche, défendu le droit de parler d'un « problème d'intégration » et proposé un débat à Jean-Luc Mélenchon.",
+      "sources": [
+        {
+          "nom": "Journal du Net — Édouard Philippe veut diviser l'immigration légale par deux et provoque la colère de la gauche",
+          "url": "https://journaldunet.com/business/action-publique/1557487-edouard-philippe-veut-diviser-l-immigration-legale-par-deux/",
+          "date": "2026-11-03"
+        },
+        {
+          "nom": "The Times of Israel en français (AFP) — Édouard Philippe invite Mélenchon à débattre de racisme et antisémitisme",
+          "url": "https://fr.timesofisrael.com/edouard-philippe-invite-melenchon-a-debattre-de-racisme-et-antisemitisme/",
+          "date": "2026-11-04"
+        }
+      ],
+      "categorie": "propos",
+      "statut": "sans_suite_judiciaire",
+      "date": "2026-10",
+      "en_clair": "Il a affirmé que beaucoup de jeunes d'origine immigrée avaient participé aux pillages de magasins d'octobre 2026, ce que la gauche a jugé raciste.",
+      "reponse": "Il maintient ses propos, dénonce une « police de la pensée » et propose un débat à Jean-Luc Mélenchon."
+    },
+    {
+      "titre": "Gestion du Covid-19 : enquête de la Cour de justice de la République (non-lieu)",
+      "resume": "Après des plaintes de médecins, de patients et d'autres plaignants, la Cour de justice de la République (CJR), seul tribunal compétent pour juger des ministres pour des faits commis dans leurs fonctions, a enquêté à partir de juillet 2020 sur la gestion de l'épidémie de Covid-19 (manque de masques, maintien des élections municipales du 15 mars 2020…). Édouard Philippe, Premier ministre de 2017 à 2020, était visé pour mise en danger de la vie d'autrui et abstention volontaire de combattre un sinistre.\n\nEn octobre 2022, il a été placé sous le statut de témoin assisté, sans être mis en examen ; il avait déclaré au *Parisien* : « Je conteste vigoureusement les incriminations qui me sont reprochées ». Le 7 juillet 2025, la CJR a prononcé un **non-lieu** en sa faveur, ainsi que pour les anciens ministres de la Santé Agnès Buzyn et Olivier Véran, conformément aux réquisitions du procureur général du 21 mai 2025.",
+      "sources": [
+        {
+          "nom": "Euronews — Three former officials in France cleared of allegations they mishandled COVID-19 pandemic",
+          "url": "https://www.euronews.com/health/2025/07/07/three-former-officials-in-france-cleared-of-allegations-they-mishandled-covid-19-pandemic",
+          "date": "2025-07-07"
+        },
+        {
+          "nom": "Le Club des juristes — Gestion du Covid-19 : la CJR prononce un non-lieu à l'encontre d'Édouard Philippe, Agnès Buzyn et Olivier Véran",
+          "url": "https://www.leclubdesjuristes.com/en-bref/gestion-du-covid-19-la-cjr-prononce-un-non-lieu-a-lencontre-de-edouard-philippe-agnes-buzyn-et-olivier-veran-11443/",
+          "date": "2025-07-07"
+        },
+        {
+          "nom": "La Libre Belgique (Belga) — France : Édouard Philippe sous statut de témoin assisté pour sa gestion de la crise Covid",
+          "url": "https://www.lalibre.be/international/europe/2022/10/22/france-edouard-philippe-sous-statut-de-temoin-assiste-pour-sa-gestion-de-la-crise-covid-XODNMFIN7VCMNAX5ETZR3A4TBY/",
+          "date": "2022-10-22"
+        }
+      ],
+      "categorie": "justice",
+      "statut": "non_lieu",
+      "date": "2020-07",
+      "en_clair": "Des plaignants reprochaient au gouvernement d'avoir mal protégé les Français au début du Covid (manque de masques notamment) ; la justice a conclu en 2025 qu'il n'y avait pas lieu de le poursuivre.",
+      "reponse": "Il contestait « vigoureusement » les accusations ; la justice a prononcé un non-lieu."
     }
   ],
+  "controverses_verifiees": true,
   "soutiens": [
     {
       "nom": "Mathieu Lefèvre",
@@ -1554,6 +1633,6 @@
       "date": "2026-11-27"
     }
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "mis_a_jour": "2026-12-15T07:47:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « Édouard_Philippe_à_Châlons-en-Champagne_en_2023._(cropped).jpg » (https://commons.wikimedia.org/wiki/File:%C3%89douard_Philippe_%C3%A0_Ch%C3%A2lons-en-Champagne_en_2023._%28cropped%29.jpg)"
 }
