@@ -8,7 +8,93 @@
   "declare_le": null,
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/antoine-mikolajczak.jpg",
   "parrainages": null,
-  "en_bref": "Ingénieur de 28 ans, candidat d'Équinoxe, parti écologiste et pro-nucléaire né en 2021 qui prône un renouveau démocratique et la sobriété. Il fait campagne avec deux « suppléants ».",
+  "en_bref": "Antoine Mikolajczak est ingénieur. Il travaille sur des projets d'énergies renouvelables. Il est le candidat d'Équinoxe, un parti créé en 2021 qui défend une « écologie pragmatique ». Il veut élire les députés à la proportionnelle, faire compter le vote blanc et créer une taxe carbone dont l'argent serait surtout rendu aux ménages. Les adhérents de son parti l'ont choisi en 2026. Il doit encore réunir 500 signatures d'élus.",
+  "bio": "Antoine Mikolajczak a 28 ans. Il a grandi dans une famille ouvrière en Picardie et il est diplômé de l'ICAM de Lille, une école d'ingénieurs. Pendant cinq ans, il a monté des projets locaux d'énergies renouvelables avec des élus, des agriculteurs et des habitants. Il n'a jamais été élu.\n\nIl milite à Équinoxe depuis les élections européennes de 2024. Ce parti, créé en 2021 par des jeunes étudiants et salariés, dit compter environ 6 500 adhérents. Antoine Mikolajczak y a d'abord organisé des actions de terrain, puis dirigé le groupe local du 5e arrondissement de Paris. Aux élections municipales de mars 2026, il a mené la liste Équinoxe dans cet arrondissement et a obtenu 3,01 % des voix.\n\nEn 2026, les adhérents d'Équinoxe l'ont désigné candidat à la présidentielle par un vote au « jugement majoritaire » : chaque votant donne une note à chaque candidat. Son programme tient en trois axes : « décider collectivement, produire en France, vivre en bonne santé ». Le programme complet et son chiffrage étaient annoncés comme encore en préparation mi-décembre 2026.\n\nComme tous les candidats, il doit réunir 500 parrainages d'élus pour pouvoir se présenter.",
+  "parcours": [
+    {
+      "debut": "2024",
+      "fin": null,
+      "fonction": "Militant du parti Équinoxe"
+    },
+    {
+      "debut": "2026-03",
+      "fin": "2026-03",
+      "fonction": "Tête de liste Équinoxe aux élections municipales dans le 5e arrondissement de Paris (3,01 %)"
+    },
+    {
+      "debut": "2026",
+      "fin": null,
+      "fonction": "Candidat d'Équinoxe à l'élection présidentielle de 2027"
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Institutions",
+      "position": "Son programme prévoit des « députés élus à la proportionnelle, un Sénat tiré au sort parmi les élus locaux, un vote blanc qui compte ». Il veut aussi limiter à deux le nombre de mandats pour une même fonction, sauf pour les maires des petites communes.",
+      "evolution": null,
+      "source": {
+        "nom": "Équinoxe (site du parti) — Programme 2027",
+        "url": "https://parti-equinoxe.fr/programme-2027/",
+        "date": "2026-12-15"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "Climat et taxe carbone",
+      "position": "Il propose « une taxe carbone dont 80 % reviennent chaque mois aux ménages et 20 % financent la transition ». Il veut aussi une « Chambre citoyenne » de 150 personnes tirées au sort, qui pourrait bloquer les lois contraires à l'écologie.",
+      "evolution": null,
+      "source": {
+        "nom": "Équinoxe (site du parti) — Programme 2027",
+        "url": "https://parti-equinoxe.fr/programme-2027/",
+        "date": "2026-12-15"
+      },
+      "axe": "ecologie"
+    },
+    {
+      "sujet": "Alimentation et agriculture",
+      "position": "Il veut inscrire dans la Constitution le droit à une alimentation durable et relocaliser les productions agricoles en France. Son programme demande aussi de respecter les recommandations de l'Anses (l'agence de sécurité sanitaire) et les interdictions européennes sur les pesticides.",
+      "evolution": null,
+      "source": {
+        "nom": "Équinoxe (site du parti) — Programme 2027",
+        "url": "https://parti-equinoxe.fr/programme-2027/",
+        "date": "2026-12-15"
+      },
+      "axe": "ecologie"
+    },
+    {
+      "sujet": "Santé",
+      "position": "Il propose un bilan de prévention entièrement remboursé et de lier l'installation des médecins aux besoins des territoires. Il veut aussi une taxe « santé » sur les produits trop gras, salés, sucrés, alcoolisés ou ultra-transformés, et rendre le Nutri-Score obligatoire.",
+      "evolution": null,
+      "source": {
+        "nom": "Équinoxe (site du parti) — Programme 2027",
+        "url": "https://parti-equinoxe.fr/programme-2027/",
+        "date": "2026-12-15"
+      },
+      "axe": "services_publics"
+    },
+    {
+      "sujet": "Justice et probité",
+      "position": "Il veut rendre inéligibles à vie les élus coupables d'atteintes graves à la probité (corruption, détournement d'argent public…) et rendre le parquet, qui mène les poursuites, indépendant du ministère de la Justice.",
+      "evolution": null,
+      "source": {
+        "nom": "Équinoxe (site du parti) — Programme 2027",
+        "url": "https://parti-equinoxe.fr/programme-2027/",
+        "date": "2026-12-15"
+      },
+      "axe": "securite"
+    },
+    {
+      "sujet": "Produire en France",
+      "position": "Il veut que les achats de l'État et des collectivités privilégient les entreprises françaises et européennes, « en particulier pour la défense, l'énergie et le numérique ».",
+      "evolution": null,
+      "source": {
+        "nom": "Équinoxe (site du parti) — Programme 2027",
+        "url": "https://parti-equinoxe.fr/programme-2027/",
+        "date": "2026-12-15"
+      },
+      "axe": "economie_emploi"
+    }
+  ],
   "controverses": [],
   "controverses_verifiees": true,
   "sources": [
@@ -21,6 +107,16 @@
       "nom": "LCP — Présidentielle 2027 : la liste des candidats déclarés et potentiels",
       "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
       "date": "2026-12-03"
+    },
+    {
+      "nom": "Équinoxe (site du parti) — Qui est Antoine Mikolajczak ?",
+      "url": "https://parti-equinoxe.fr/qui-est-antoine-mikolajczak/",
+      "date": "2026-12-15"
+    },
+    {
+      "nom": "Équinoxe (site du parti) — Notre histoire",
+      "url": "https://parti-equinoxe.fr/notre-histoire/",
+      "date": "2026-12-15"
     }
   ],
   "positionnement": {
@@ -66,6 +162,6 @@
     ],
     "note": "Équinoxe : parti non noté par la Chapel Hill Expert Survey 2024 et sans classement publié (pas de page Wikipédia)."
   },
-  "mis_a_jour": "2026-12-15T08:24:00+01:00",
+  "mis_a_jour": "2026-12-15T08:51:44+01:00",
   "photo_source": "Photo fournie à la rédaction (source d'origine non précisée)"
 }
