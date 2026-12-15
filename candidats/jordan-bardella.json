@@ -565,21 +565,74 @@
   "controverses": [
     {
       "titre": "Écrits antisémites attribués à Jordan Bardella",
-      "resume": "Fin septembre 2026, Mediapart publie une enquête attribuant à Jordan Bardella des messages antisémites échangés dans des conversations privées sur Facebook entre 2013 et 2015. Le site affirme les avoir authentifiés par une extraction fournie par Meta et certifiée par un huissier. Le Monde publie ensuite de nouveaux messages issus des mêmes conversations.\n\nJordan Bardella conteste en être l'auteur, dénonce des « faux grossiers » et une « barbouzerie ». Il a porté plainte en diffamation contre Mediapart fin septembre, puis, le 10 novembre, pour faux et usage de faux. Le parquet de Paris a ouvert le 2 décembre 2026 une enquête pour faux et usage de faux. Aucune poursuite ne vise Jordan Bardella dans ce dossier.",
+      "resume": "Le 28 septembre 2026, Mediapart publie une enquête qui attribue à Jordan Bardella des messages antisémites et complotistes écrits dans des conversations privées sur Facebook entre 2013 et 2015, quand il militait au Front national. Le site affirme les avoir authentifiés grâce à une extraction des conversations fournie par Meta et certifiée par un huissier. Le 26 novembre 2026, Mediapart et Le Monde publient ensemble de nouveaux extraits des mêmes conversations ; Le Monde dit avoir fait certifier la conversation complète par un huissier.\n\nJordan Bardella conteste en être l'auteur, parle de « faux grossiers » et d'une « barbouzerie ». Le 30 septembre 2026, il dépose une plainte en diffamation contre Mediapart (plainte avec constitution de partie civile). Le 10 novembre 2026, il dépose une plainte contre X pour faux et usage de faux. Le parquet de Paris annonce le 2 décembre 2026 l'ouverture d'une enquête pour faux et usage de faux à la suite de cette plainte. Aucune poursuite ne vise Jordan Bardella dans ce dossier : c'est lui qui a porté plainte.",
       "sources": [
         {
-          "nom": "franceinfo (AFP) — Écrits antisémites attribués à Jordan Bardella : le parquet de Paris ouvre une enquête pour faux et usage de faux",
+          "nom": "franceinfo (AFP) — Écrits antisémites attribués à Jordan Bardella : le parquet de Paris ouvre une enquête pour faux et usage de faux après une plainte du président du RN",
           "url": "https://www.franceinfo.fr/politique/jordan-bardella/ecrits-antisemites-attribues-a-jordan-bardella-le-parquet-de-paris-ouvre-une-enquete-pour-faux-et-usage-de-faux-apres-une-plainte-du-president-du-rn_8310981.html",
           "date": "2026-12-02"
         },
         {
-          "nom": "Le Club des juristes — Écrits antisémites : ouverture d'une enquête après la plainte de Jordan Bardella",
-          "url": "https://www.leclubdesjuristes.com/en-bref/ecrits-antisemites-ouverture-dune-enquete-suite-la-plainte-pour-faux-et-usage-de-faux-contre-mediapart-par-jordan-bardella-18800/",
-          "date": "2026-12-02"
+          "nom": "France 24 (AFP) — Accusations d'antisémitisme : Bardella a porté plainte pour faux et usage de faux",
+          "url": "https://www.france24.com/fr/info-en-continu/20261112-accusations-d-antis%C3%A9mitisme-bardella-a-port%C3%A9-plainte-pour-faux-et-usage-de-faux",
+          "date": "2026-11-12"
+        },
+        {
+          "nom": "Euronews — Écrits antisémites : nouvelles révélations visant Jordan Bardella",
+          "url": "https://fr.euronews.com/2026/11/26/ecrits-antisemites-nouvelles-revelations-visant-jordan-bardella",
+          "date": "2026-11-26"
         }
-      ]
+      ],
+      "categorie": "propos",
+      "statut": "sans_suite_judiciaire",
+      "date": "2026-09-28",
+      "en_clair": "Deux journaux disent qu'il a écrit, vers 18 ans, des messages privés hostiles aux juifs ; il affirme que ce sont des faux et a porté plainte.",
+      "reponse": "Il conteste être l'auteur des messages, parle de « faux grossiers » et a déposé une plainte en diffamation contre Mediapart puis une plainte pour faux et usage de faux."
+    },
+    {
+      "titre": "Emploi d'assistant parlementaire européen en 2015 : plainte d'Anticor",
+      "resume": "En 2015, Jordan Bardella a été pendant environ quatre mois et demi assistant parlementaire de l'eurodéputé Front national Jean-François Jalkh. En septembre 2023, Libération le qualifie d'« assistant parlementaire fantôme » ; Jordan Bardella attaque le journal en diffamation et perd : le 21 mars 2025, le tribunal correctionnel de Paris juge que ce titre n'est pas diffamatoire.\n\nEn janvier 2026, l'association anticorruption Anticor dépose une plainte simple au parquet de Paris visant sept personnes, dont Jordan Bardella, pour détournement de fonds publics, faux et usage de faux et escroquerie au jugement. Elle lui reproche un emploi fictif et la production de faux documents (un agenda et une revue de presse) pour prouver ce travail. Le 30 juin 2026, Anticor annonce une plainte avec constitution de partie civile, qui doit conduire à la désignation d'un juge d'instruction. Le parquet de Paris indiquait alors ne pas pouvoir avancer tant que le dossier principal des assistants du FN restait devant la cour d'appel. Jordan Bardella n'a pas été poursuivi dans le procès des assistants parlementaires du FN.",
+      "sources": [
+        {
+          "nom": "France 24 (AFP) — Anticor va demander qu'un juge d'instruction enquête pour détournement de fonds publics contre Bardella",
+          "url": "https://www.france24.com/fr/info-en-continu/20260630-anticor-va-demander-qu-un-juge-d-instruction-enqu%C3%AAte-pour-d%C3%A9tournement-de-fonds-publics-contre-bardella",
+          "date": "2026-06-30"
+        },
+        {
+          "nom": "franceinfo — Assistants parlementaires européens du RN : Jordan Bardella perd un procès en diffamation contre le quotidien « Libération »",
+          "url": "https://www.franceinfo.fr/politique/jordan-bardella/assistants-parlementaires-europeens-du-rn-jordan-bardella-perd-un-proces-en-diffamation-contre-le-quotidien-liberation_7143501.html",
+          "date": "2025-03-21"
+        }
+      ],
+      "categorie": "justice",
+      "statut": "plainte",
+      "date": "2015",
+      "en_clair": "Une association l'accuse d'avoir été payé en 2015 par le Parlement européen comme assistant d'un député sans vraiment faire ce travail, et d'avoir fourni de faux documents pour le prouver.",
+      "reponse": "Le RN parle de « manipulation » et affirme qu'il s'agit d'une affaire dans laquelle Jordan Bardella « n'a rien à se reprocher »."
+    },
+    {
+      "titre": "Formations aux médias payées avec des fonds européens : enquête du Parquet européen",
+      "resume": "Le 7 mai 2026, l'AFP révèle que le Parquet européen a ouvert une enquête pour suspicion de fraude. Elle fait suite à une plainte contre X de l'association AC!! Anti-Corruption, déposée au Parquet national financier puis transmise au Parquet européen parce que des fonds européens sont en jeu. La plainte s'appuie sur un article du Canard enchaîné : un formateur en communication (« media training ») aurait été payé sur l'enveloppe des eurodéputés RN destinée à leurs assistants, alors qu'il aurait préparé notamment Jordan Bardella à partir de septembre 2021 en vue de la présidentielle de 2022.\n\nLes articles citent Jordan Bardella parmi les bénéficiaires de ces formations, sans indiquer qu'il soit personnellement mis en cause par la justice. Le RN affirme que ces prestations respectaient les règles du Parlement européen. Jordan Bardella a annoncé une plainte pour dénonciation calomnieuse contre l'association.",
+      "sources": [
+        {
+          "nom": "franceinfo — Le Parquet européen enquête sur des soupçons de fraude autour de formations aux médias dont aurait notamment bénéficié Jordan Bardella",
+          "url": "https://www.franceinfo.fr/politique/front-national/le-parquet-europeen-enquete-sur-des-soupcons-de-fraude-autour-de-formations-aux-medias-dont-auraient-notamment-beneficie-jordan-bardella-le-rn-denonce-une-instrumentalisation-politique_7989767.html",
+          "date": "2026-05-07"
+        },
+        {
+          "nom": "Euronews (AFP) — Enquête européenne sur le media training au RN : une « dénonciation calomnieuse » selon Bardella",
+          "url": "https://fr.euronews.com/2026/05/07/enquete-europeenne-sur-le-media-training-au-rn-une-denonciation-calomnieuse-selon-bardella",
+          "date": "2026-05-07"
+        }
+      ],
+      "categorie": "justice",
+      "statut": "enquete",
+      "date": "2026-05-07",
+      "en_clair": "La justice européenne cherche à savoir si de l'argent du Parlement européen a servi à payer des cours pour apprendre à Jordan Bardella et à d'autres membres du RN (Rassemblement national) à parler aux médias pendant la campagne présidentielle.",
+      "reponse": "Il affirme « Nous n'avons strictement rien à nous reprocher » et a porté plainte pour dénonciation calomnieuse contre l'association."
     }
   ],
+  "controverses_verifiees": true,
   "soutiens": [
     {
       "nom": "Marine Le Pen",
@@ -745,6 +798,6 @@
       "date": "2026-12-11"
     }
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "mis_a_jour": "2026-12-15T01:01:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « MEP_Jordan_Bardella.jpg » (https://commons.wikimedia.org/wiki/File:MEP_Jordan_Bardella.jpg)"
 }
