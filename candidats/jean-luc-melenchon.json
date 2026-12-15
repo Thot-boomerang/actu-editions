@@ -55,10 +55,15 @@
         {
           "titre": "SMIC à 1 700 euros net",
           "detail": "Porter immédiatement le SMIC mensuel à 1 700 euros net et indexer les salaires sur l'inflation, dans le privé comme dans la fonction publique.",
+          "en_clair": "Le SMIC est le salaire minimum fixé par la loi. Il passerait tout de suite à 1 700 euros net par mois. Les salaires suivraient la hausse des prix, dans le privé comme dans le public.",
           "source": {
             "nom": "Mélenchon 2027 — L'Avenir en commun, « Partager les richesses »",
             "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
             "date": "2026-11-06"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Les députés de son parti ont voté pour un SMIC à 1 500 euros et pour indexer les salaires sur les prix. Les deux fois, c'était rejeté."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -68,6 +73,7 @@
               "institution": "AN",
               "date": "2022-07-20",
               "texte": "Amendement n° 844 de Mme Guetté après l'article 4 du projet de loi portant mesures d'urgence pour la protection du pouvoir d'achat (première lecture)",
+              "en_clair": "Les députés de son parti ont voté pour porter le SMIC à 1 500 euros net, moins que les 1 700 promis. Rejeté.",
               "scrutin": "Scrutin n° 43, 16e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -84,6 +90,7 @@
               "institution": "AN",
               "date": "2022-07-20",
               "texte": "Amendement n° 756 de M. Ruffin après l'article 4 du projet de loi portant mesures d'urgence pour la protection du pouvoir d'achat (première lecture)",
+              "en_clair": "Les députés de son parti ont voté pour que les salaires du privé suivent la hausse des prix, sans montant de SMIC. Rejeté.",
               "scrutin": "Scrutin n° 41, 16e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -99,10 +106,15 @@
         {
           "titre": "ISF climatique et héritage maximal",
           "detail": "Rétablir un impôt sur la fortune avec un volet climatique, créer un impôt sur le revenu à 14 tranches, supprimer la flat tax et instaurer un héritage maximal de 12 millions d'euros.",
+          "en_clair": "L'ISF, un impôt sur les grandes fortunes, a été supprimé. Il reviendrait, avec une part liée au climat. L'impôt sur le revenu aurait 14 tranches et personne ne pourrait hériter de plus de 12 millions d'euros.",
           "source": {
             "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
             "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
             "date": "2026-11-06"
+          },
+          "bilan_votes": {
+            "reponse": "oui",
+            "phrase": "Il a voté contre la suppression de l'ISF, puis pour son retour. Ces votes portent sur l'ISF, pas sur l'héritage maximal."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -112,6 +124,7 @@
               "institution": "AN",
               "date": "2017-10-20",
               "texte": "Article 12 du projet de loi de finances pour 2018 (première lecture)",
+              "en_clair": "Il a voté contre la suppression de l'ISF, remplacé par un impôt sur la seule fortune immobilière. La suppression a été adoptée.",
               "scrutin": "Scrutin n° 169, 15e législature",
               "vote": "contre",
               "sens": "meme_sens",
@@ -128,6 +141,7 @@
               "institution": "AN",
               "date": "2020-10-16",
               "texte": "Amendement n° 1909 de M. Roussel après l'article 8 du projet de loi de finances pour 2021 (première lecture)",
+              "en_clair": "Un amendement communiste pour recréer un impôt sur l'ensemble du patrimoine. Rejeté.",
               "scrutin": "Scrutin n° 2975, 15e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -144,6 +158,7 @@
               "institution": "AN",
               "date": "2022-10-17",
               "texte": "Amendement n° 2657 de M. Philippe Brun après l'article 3 du projet de loi de finances pour 2023 (première lecture)",
+              "en_clair": "Les députés de son parti ont voté pour un amendement socialiste qui rétablissait l'ISF. Rejeté.",
               "scrutin": "Scrutin n° 325, 16e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -159,10 +174,15 @@
         {
           "titre": "Encadrer les prix de première nécessité",
           "detail": "Encadrer le prix des produits alimentaires de première nécessité, interdire la « réduflation » et créer une garantie d'autonomie au niveau du seuil de pauvreté (1 337 euros pour une personne seule).",
+          "en_clair": "Le prix des produits de base, comme la nourriture, serait limité. La « réduflation », qui réduit la quantité d'un produit sans baisser son prix, serait interdite. Une garantie assurerait un revenu de 1 337 euros à une personne seule.",
           "source": {
             "nom": "Mélenchon 2027 — L'Avenir en commun, « À chacun selon ses besoins »",
             "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
             "date": "2026-11-06"
+          },
+          "bilan_votes": {
+            "reponse": "oui",
+            "phrase": "En 2022, il a voté pour bloquer les prix des produits de base. Son parti a aussi voté pour limiter les marges des supermarchés."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -172,6 +192,7 @@
               "institution": "AN",
               "date": "2022-01-13",
               "texte": "Article premier de la proposition de loi visant au blocage des prix (première lecture)",
+              "en_clair": "Il a voté pour bloquer les prix de certains produits de première nécessité. Rejeté.",
               "scrutin": "Scrutin n° 4289, 15e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -188,6 +209,7 @@
               "institution": "AN",
               "date": "2025-03-17",
               "texte": "Amendement n° 20 de Mme Manon Meunier à l'article premier de la proposition de loi visant à renforcer la stabilité économique et la compétitivité du secteur agroalimentaire (première lecture)",
+              "en_clair": "Les députés de son parti ont voté pour limiter à 40 % les marges des supermarchés sur la nourriture. Cela touche les marges, pas les prix. Rejeté.",
               "scrutin": "Scrutin n° 1020, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -209,10 +231,15 @@
         {
           "titre": "Abroger la retraite à 64 ans, puis revenir à 60 ans",
           "detail": "Abroger la réforme portant l'âge de départ à 64 ans, puis abaisser l'âge jusqu'à restaurer la retraite à 60 ans à taux plein pour 40 annuités de cotisation.",
+          "en_clair": "La réforme de 2023 a reculé l'âge de départ à la retraite à 64 ans. Elle serait annulée. Puis l'âge baisserait jusqu'à 60 ans, avec une retraite complète après 40 années de cotisation.",
           "source": {
             "nom": "Mélenchon 2027 — L'Avenir en commun, « À chacun selon ses besoins »",
             "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
             "date": "2026-11-06"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Les députés de son parti ont voté pour demander l'abrogation de la réforme, par un texte sans valeur de loi. Ils ont voté contre une simple suspension."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -222,6 +249,7 @@
               "institution": "AN",
               "date": "2020-03-03",
               "texte": "Motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. André Chassaigne, M. Jean-Luc Mélenchon, Mme Valérie Rabault et 60 membres de l'Assemblée",
+              "en_clair": "Une motion de censure, pour renverser le gouvernement qui imposait sans vote une autre réforme : la retraite par points. Rejetée.",
               "scrutin": "Scrutin n° 2707, 15e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -238,6 +266,7 @@
               "institution": "AN",
               "date": "2025-06-05",
               "texte": "Proposition de résolution visant à abroger la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023, dite réforme des retraites",
+              "en_clair": "Les députés de son parti ont voté une résolution demandant d'abroger la retraite à 64 ans. Sans valeur de loi. Adoptée.",
               "scrutin": "Scrutin n° 2257, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -254,6 +283,7 @@
               "institution": "AN",
               "date": "2025-11-12",
               "texte": "Article 45 bis (examen prioritaire) du projet de loi de financement de la sécurité sociale pour 2026 (première lecture)",
+              "en_clair": "Les députés de son parti ont voté contre ce texte, qui suspendait le passage à 64 ans jusqu'en 2028 sans l'annuler. Adopté.",
               "scrutin": "Scrutin n° 3684, 17e législature",
               "vote": "contre",
               "sens": "nuance",
@@ -275,10 +305,15 @@
         {
           "titre": "Police de proximité, fin des BAC et de la BRAV-M",
           "detail": "Rétablir la police de proximité et démanteler les brigades anticriminalité (BAC) et les brigades de répression des actions violentes motorisées (BRAV-M).",
+          "en_clair": "La police de proximité, des policiers présents au quotidien dans les quartiers, reviendrait. Les BAC, brigades anticriminalité, et les BRAV-M, des brigades de policiers à moto, seraient supprimées.",
           "source": {
             "nom": "Mélenchon 2027 — L'Avenir en commun, « Libertés publiques et sûreté »",
             "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
             "date": "2026-11-06"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Aucun vote sur ce sujet précis. Lui et son parti ont voté contre deux textes plus larges sur la police."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -288,6 +323,7 @@
               "institution": "AN",
               "date": "2020-11-24",
               "texte": "Ensemble de la proposition de loi relative à la sécurité globale (première lecture)",
+              "en_clair": "Il a voté contre la loi « sécurité globale », sur les images de policiers et les drones. Elle ne parlait pas des BAC.",
               "scrutin": "Scrutin n° 3254, 15e législature",
               "vote": "contre",
               "sens": "nuance",
@@ -304,6 +340,7 @@
               "institution": "AN",
               "date": "2022-11-22",
               "texte": "Ensemble du projet de loi d'orientation et de programmation du ministère de l'intérieur (première lecture)",
+              "en_clair": "Les députés de son parti ont voté contre les moyens prévus pour la police et la gendarmerie jusqu'en 2027, un texte plus large.",
               "scrutin": "Scrutin n° 623, 16e législature",
               "vote": "contre",
               "sens": "nuance",
@@ -319,10 +356,15 @@
         {
           "titre": "Remplacer l'IGPN par une autorité indépendante",
           "detail": "Supprimer les inspections générales de la police et de la gendarmerie (IGPN, IGGN) au profit d'une autorité indépendante rattachée au Défenseur des droits, dotée d'un pouvoir de sanction disciplinaire.",
+          "en_clair": "L'IGPN et l'IGGN contrôlent les policiers et les gendarmes. Elles seraient remplacées par une autorité indépendante, liée au Défenseur des droits, une institution qui protège les droits des citoyens. Cette autorité pourrait sanctionner les agents.",
           "source": {
             "nom": "Mélenchon 2027 — L'Avenir en commun, « Libertés publiques et sûreté »",
             "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
             "date": "2026-11-06"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -336,10 +378,15 @@
         {
           "titre": "Régularisations ciblées",
           "detail": "Régulariser les travailleurs, les étudiants et les parents d'enfants scolarisés sans papiers ; faire de la carte de séjour de dix ans le titre de référence.",
+          "en_clair": "Les sans-papiers sont des étrangers sans droit de séjour en règle. Ceux qui travaillent, qui étudient ou dont les enfants vont à l'école recevraient des papiers. La carte de séjour de dix ans deviendrait le titre habituel.",
           "source": {
             "nom": "Mélenchon 2027 — L'Avenir en commun, « Les nouvelles coopérations de la diplomatie altermondialiste »",
             "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
             "date": "2026-11-06"
+          },
+          "bilan_votes": {
+            "reponse": "oui",
+            "phrase": "En 2018, il a voté pour régulariser les travailleurs sans papiers et pour la carte de séjour de dix ans. Les deux fois, c'était rejeté."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -349,6 +396,7 @@
               "institution": "AN",
               "date": "2018-04-22",
               "texte": "Amendement n° 999 de Mme Obono après l'article 33 bis du projet de loi pour une immigration maîtrisée, un droit d'asile effectif et une intégration réussie (première lecture)",
+              "en_clair": "Un amendement de son parti pour faciliter la régularisation des travailleurs sans papiers. Rejeté.",
               "scrutin": "Scrutin n° 574, 15e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -365,6 +413,7 @@
               "institution": "AN",
               "date": "2018-04-22",
               "texte": "Amendement n° 1000 de Mme Obono après l'article 33 bis du projet de loi pour une immigration maîtrisée, un droit d'asile effectif et une intégration réussie (première lecture)",
+              "en_clair": "Un amendement de son parti pour refaire de la carte de séjour de dix ans le titre habituel. Rejeté.",
               "scrutin": "Scrutin n° 575, 15e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -381,6 +430,7 @@
               "institution": "AN",
               "date": "2025-12-11",
               "texte": "Ensemble de la proposition de loi visant à garantir un renouvellement automatique des titres de séjour de longue durée (première lecture)",
+              "en_clair": "Les députés de son parti ont voté pour renouveler automatiquement les titres de séjour longs. Cela ne concerne pas les régularisations. Adopté.",
               "scrutin": "Scrutin n° 4754, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -396,10 +446,15 @@
         {
           "titre": "Refus du pacte européen sur la migration et l'asile",
           "detail": "Refuser l'application du pacte européen sur la migration et l'asile et abroger les dernières lois sur l'asile et l'immigration ainsi que la circulaire dite « Retailleau ».",
+          "en_clair": "Le pacte européen fixe des règles communes à l'Union européenne sur l'accueil des migrants et l'asile. La France ne l'appliquerait pas. Les dernières lois sur l'immigration et la circulaire Retailleau, une consigne écrite du gouvernement, seraient annulées.",
           "source": {
             "nom": "Mélenchon 2027 — L'Avenir en commun, « Les nouvelles coopérations de la diplomatie altermondialiste »",
             "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
             "date": "2026-11-06"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Son parti a voté contre la dernière loi sur l'immigration, qu'il veut abroger. On n'a trouvé aucun vote sur le pacte européen."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -409,6 +464,7 @@
               "institution": "AN",
               "date": "2018-04-22",
               "texte": "Ensemble du projet de loi pour une immigration maîtrisée, un droit d'asile effectif et une intégration réussie (première lecture)",
+              "en_clair": "Il a voté contre la loi asile et immigration de 2018, qui raccourcissait les délais pour demander l'asile. C'était avant le pacte européen.",
               "scrutin": "Scrutin n° 578, 15e législature",
               "vote": "contre",
               "sens": "nuance",
@@ -425,6 +481,7 @@
               "institution": "AN",
               "date": "2023-12-19",
               "texte": "Ensemble du projet de loi pour contrôler l'immigration, améliorer l'intégration (texte de la commission mixte paritaire)",
+              "en_clair": "Les députés de son parti ont voté contre la loi immigration de 2023, que la proposition veut abroger. Adoptée.",
               "scrutin": "Scrutin n° 3213, 16e législature",
               "vote": "contre",
               "sens": "meme_sens",
@@ -446,10 +503,15 @@
         {
           "titre": "Sortie progressive du nucléaire",
           "detail": "Sortir progressivement du nucléaire et atteindre 100 % d'énergies renouvelables « au plus tard en 2060 » ; réduire de 65 % les émissions de gaz à effet de serre d'ici 2033.",
+          "en_clair": "Les centrales nucléaires fermeraient peu à peu. Toute l'énergie viendrait de sources renouvelables, comme le soleil ou le vent, « au plus tard en 2060 ». Les gaz qui réchauffent le climat baisseraient de 65 % d'ici 2033.",
           "source": {
             "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
             "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
             "date": "2026-11-06"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Les députés de son parti ont voté pour réduire la part du nucléaire et contre la construction facilitée de réacteurs. On n'a pas trouvé de vote sur une sortie complète."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -459,6 +521,7 @@
               "institution": "AN",
               "date": "2023-05-16",
               "texte": "Ensemble du projet de loi relatif à l'accélération des procédures liées à la construction de nouvelles installations nucléaires à proximité de sites nucléaires existants et au fonctionnement des installations existantes (texte de la commission mixte paritaire)",
+              "en_clair": "Les députés de son parti ont voté contre la loi qui accélère la construction de nouveaux réacteurs nucléaires. Adoptée.",
               "scrutin": "Scrutin n° 1533, 16e législature",
               "vote": "contre",
               "sens": "meme_sens",
@@ -475,6 +538,7 @@
               "institution": "AN",
               "date": "2023-03-13",
               "texte": "Amendement n° 327 de M. Bex et amendement identique à l'article 1er A du projet de loi relatif à l'accélération des procédures liées à la construction de nouvelles installations nucléaires (première lecture)",
+              "en_clair": "Les députés de son parti ont voté pour garder dans la loi l'objectif de réduire la part du nucléaire, retiré par le Sénat. Rejeté.",
               "scrutin": "Scrutin n° 1158, 16e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -491,6 +555,7 @@
               "institution": "AN",
               "date": "2025-06-24",
               "texte": "Ensemble de la proposition de loi portant programmation nationale pour l'énergie et le climat pour les années 2025 à 2035 (première lecture)",
+              "en_clair": "Les députés de son parti ont voté contre le plan énergie et climat 2025-2035, un texte plus large que le nucléaire. Rejeté.",
               "scrutin": "Scrutin n° 2653, 17e législature",
               "vote": "contre",
               "sens": "nuance",
@@ -506,10 +571,15 @@
         {
           "titre": "Interdire les vols de nuit",
           "detail": "Interdire les vols de nuit dans tous les aéroports français entre 23 heures et 6 heures (mesure nouvelle du programme 2027).",
+          "en_clair": "Aucun avion ne pourrait décoller ou atterrir entre 23 heures et 6 heures, dans tous les aéroports français. C'est une mesure nouvelle de son programme pour 2027.",
           "source": {
             "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
             "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
             "date": "2026-11-06"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -523,10 +593,15 @@
         {
           "titre": "« 100 % Sécu »",
           "detail": "Rembourser à 100 % les soins de santé prescrits en intégrant les assurances maladie complémentaires dans la Sécurité sociale.",
+          "en_clair": "Aujourd'hui, la Sécurité sociale rembourse une partie des soins, et une mutuelle paie souvent le reste. Les mutuelles seraient intégrées à la Sécurité sociale, qui rembourserait à 100 % les soins prescrits.",
           "source": {
             "nom": "Mélenchon 2027 — L'Avenir en commun, « À chacun selon ses besoins »",
             "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
             "date": "2026-11-06"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -534,10 +609,15 @@
         {
           "titre": "Psychothérapie remboursée pour les moins de 26 ans",
           "detail": "Rembourser les séances de psychothérapie pour les moins de 26 ans (mesure nouvelle du programme 2027).",
+          "en_clair": "La psychothérapie soigne les difficultés psychologiques par des séances avec un professionnel. Ces séances seraient remboursées pour les moins de 26 ans. C'est une mesure nouvelle de son programme pour 2027.",
           "source": {
             "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
             "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
             "date": "2026-11-06"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -551,10 +631,15 @@
         {
           "titre": "Gratuité réelle de l'école publique",
           "detail": "Rendre gratuits la cantine, le transport, les activités périscolaires, les manuels et les fournitures ; étendre la scolarité obligatoire à 18 ans.",
+          "en_clair": "La cantine, le transport scolaire, les activités après la classe, les manuels et les fournitures deviendraient gratuits. L'école serait obligatoire jusqu'à 18 ans.",
           "source": {
             "nom": "Mélenchon 2027 — L'Avenir en commun, « Élever le niveau d'éducation et de savoirs »",
             "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
             "date": "2026-11-06"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Il a voté contre une loi sur l'école plus large, en 2019. Elle ne parlait pas de gratuité."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -564,6 +649,7 @@
               "institution": "AN",
               "date": "2019-02-19",
               "texte": "Ensemble du projet de loi pour une école de la confiance (première lecture)",
+              "en_clair": "Il a voté contre la loi « école de la confiance », qui rendait l'instruction obligatoire dès 3 ans et la formation jusqu'à 18 ans. Rien sur la gratuité.",
               "scrutin": "Scrutin n° 1709, 15e législature",
               "vote": "contre",
               "sens": "nuance",
@@ -579,10 +665,15 @@
         {
           "titre": "Fin de Parcoursup",
           "detail": "Garantir à tous les bacheliers l'accès sans sélection à la formation de leur choix en démantelant Parcoursup.",
+          "en_clair": "Parcoursup est le site où les lycéens demandent une place après le bac, et où les formations choisissent leurs élèves. Il serait supprimé. Chaque bachelier pourrait entrer, sans sélection, dans la formation de son choix.",
           "source": {
             "nom": "Mélenchon 2027 — L'Avenir en commun, « Élever le niveau d'éducation et de savoirs »",
             "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
             "date": "2026-11-06"
+          },
+          "bilan_votes": {
+            "reponse": "oui",
+            "phrase": "Il a voté contre la loi de 2017 qui a créé Parcoursup. Elle a été adoptée."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -592,6 +683,7 @@
               "institution": "AN",
               "date": "2017-12-19",
               "texte": "Ensemble du projet de loi relatif à l'orientation et à la réussite des étudiants (première lecture)",
+              "en_clair": "Il a voté contre la loi qui a créé Parcoursup. Adoptée.",
               "scrutin": "Scrutin n° 351, 15e législature",
               "vote": "contre",
               "sens": "meme_sens",
@@ -608,6 +700,7 @@
               "institution": "AN",
               "date": "2021-12-02",
               "texte": "Article premier de la proposition de loi visant à atténuer les inégalités d'accès à l'enseignement supérieur générées par Parcoursup (première lecture)",
+              "en_clair": "Un texte communiste pour réduire les inégalités créées par Parcoursup, sans le supprimer. Rejeté.",
               "scrutin": "Scrutin n° 4222, 15e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -629,10 +722,15 @@
         {
           "titre": "Constituante pour une 6e République",
           "detail": "Convoquer une Assemblée constituante, par référendum, pour rédiger une nouvelle Constitution elle-même soumise à référendum.",
+          "en_clair": "La Constitution fixe les règles de fonctionnement du pays. Un référendum réunirait une Assemblée constituante, chargée d'en écrire une nouvelle. Cette nouvelle Constitution serait ensuite soumise à un autre référendum.",
           "source": {
             "nom": "Mélenchon 2027 — L'Avenir en commun, « Le pouvoir au peuple »",
             "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
             "date": "2026-11-06"
+          },
+          "bilan_votes": {
+            "reponse": "oui",
+            "phrase": "En 2018, il a lui-même proposé deux fois une Assemblée constituante. Les deux fois, c'était rejeté."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -642,6 +740,7 @@
               "institution": "AN",
               "date": "2018-07-11",
               "texte": "Amendement n° 1246 de M. Mélenchon avant l'article premier du projet de loi constitutionnelle pour une démocratie plus représentative, responsable et efficace (première lecture)",
+              "en_clair": "Son amendement pour qu'un cinquième des électeurs puisse demander un référendum sur une Assemblée constituante. Rejeté.",
               "scrutin": "Scrutin n° 1010, 15e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -658,6 +757,7 @@
               "institution": "AN",
               "date": "2018-07-11",
               "texte": "Amendement n° 1248 de M. Mélenchon avant l'article premier du projet de loi constitutionnelle pour une démocratie plus représentative, responsable et efficace (première lecture)",
+              "en_clair": "Son amendement pour que les députés puissent réunir une Assemblée constituante, avec un référendum sur la nouvelle Constitution. Rejeté.",
               "scrutin": "Scrutin n° 1011, 15e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -673,10 +773,15 @@
         {
           "titre": "Proportionnelle et fin du 49.3",
           "detail": "Élire l'Assemblée nationale à la proportionnelle et abolir les procédures de « votes forcés » comme l'article 49.3.",
+          "en_clair": "Avec la proportionnelle, chaque parti aurait un nombre de députés selon sa part des voix. Le 49.3, qui permet au gouvernement de faire adopter une loi sans vote des députés, serait supprimé.",
           "source": {
             "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
             "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
             "date": "2026-11-06"
+          },
+          "bilan_votes": {
+            "reponse": "oui",
+            "phrase": "En 2021, il a voté pour élire les députés à la proportionnelle, mais le texte a été rejeté. On n'a pas trouvé de vote sur le 49.3."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -686,6 +791,7 @@
               "institution": "AN",
               "date": "2021-05-06",
               "texte": "Article unique de la proposition de loi visant à instaurer la proportionnelle intégrale au scrutin législatif (première lecture)",
+              "en_clair": "Un texte pour élire tous les députés à la proportionnelle. Rejeté.",
               "scrutin": "Scrutin n° 3749, 15e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -707,10 +813,15 @@
         {
           "titre": "Désobéir aux règles européennes jugées bloquantes",
           "detail": "Faire voter par le Parlement français un moratoire sur certaines règles de l'UE (libre circulation sans limite des capitaux, règles de concurrence appliquées aux services publics, accords de libre-échange), sans sortir de l'UE ni de la zone euro.",
+          "en_clair": "Le Parlement français voterait une pause sur certaines règles de l'Union européenne : la circulation libre de l'argent, la concurrence dans les services publics, les accords de libre-échange. La France resterait dans l'Union et dans l'euro.",
           "source": {
             "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
             "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
             "date": "2026-11-06"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Aucun vote sur une pause des règles européennes. Lui et son parti ont voté contre deux accords de libre-échange précis, avec le Canada et le Mercosur."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -720,6 +831,7 @@
               "institution": "AN",
               "date": "2019-07-23",
               "texte": "Ensemble du projet de loi autorisant la ratification de l'accord économique et commercial global entre l'Union européenne et le Canada (CETA) et de l'accord de partenariat stratégique UE-Canada (première lecture)",
+              "en_clair": "Il a voté contre le CETA, l'accord de libre-échange entre l'Union européenne et le Canada. C'est un accord précis, pas une pause des règles.",
               "scrutin": "Scrutin n° 2059, 15e législature",
               "vote": "contre",
               "sens": "nuance",
@@ -736,6 +848,7 @@
               "institution": "AN",
               "date": "2025-11-27",
               "texte": "Proposition de résolution invitant le Gouvernement à s'opposer à l'adoption de l'accord commercial entre l'Union européenne et le Mercosur",
+              "en_clair": "Les députés de son parti ont voté une résolution, sans valeur de loi, demandant de s'opposer à l'accord de libre-échange avec le Mercosur. Adoptée.",
               "scrutin": "Scrutin n° 4244, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -752,6 +865,7 @@
               "institution": "AN",
               "date": "2025-01-30",
               "texte": "Article unique de la proposition de résolution européenne invitant le Gouvernement à refuser la ratification de l'accord commercial entre l'Union européenne et le Mercosur",
+              "en_clair": "Les députés de son parti ont voté une résolution d'un insoumis, sans valeur de loi, demandant de refuser l'accord avec le Mercosur. Adoptée.",
               "scrutin": "Scrutin n° 691, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -767,10 +881,15 @@
         {
           "titre": "Réformer le rôle de la BCE",
           "detail": "Proposer de modifier les traités et le statut de la Banque centrale européenne pour lui permettre d'acheter directement de la dette publique, et « geler » la part de dette française qu'elle détient.",
+          "en_clair": "La BCE, la Banque centrale européenne, gère l'euro. La France demanderait de changer les traités pour qu'elle puisse acheter directement la dette des États. La dette française qu'elle détient serait « gelée ».",
           "source": {
             "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
             "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
             "date": "2026-11-06"
+          },
+          "bilan_votes": {
+            "reponse": "oui",
+            "phrase": "En 2020, il a voté pour que la BCE rachète de la dette publique. Le texte a été rejeté."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -780,6 +899,7 @@
               "institution": "AN",
               "date": "2020-06-04",
               "texte": "Proposition de résolution déclarant la nécessité du rachat de la dette publique par la Banque centrale européenne et de sa transformation en dette perpétuelle (article 34-1 de la Constitution)",
+              "en_clair": "Une résolution de son parti, sans valeur de loi, demandant à la BCE de racheter de la dette publique et de ne jamais en exiger le remboursement. Rejetée.",
               "scrutin": "Scrutin n° 2752, 15e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -801,10 +921,15 @@
         {
           "titre": "Sortie de l'OTAN",
           "detail": "Se retirer immédiatement du commandement intégré de l'OTAN puis, par étapes, de l'organisation elle-même.",
+          "en_clair": "L'OTAN est une alliance militaire entre les États-Unis, le Canada et des pays d'Europe. La France quitterait tout de suite son commandement militaire commun, puis l'alliance elle-même, par étapes.",
           "source": {
             "nom": "Mélenchon 2027 — L'Avenir en commun, « Une France indépendante au service de la paix »",
             "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
             "date": "2026-11-06"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Aucun vote sur une sortie de l'OTAN. Son parti a voté contre l'entrée de la Finlande et de la Suède dans l'alliance."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -814,6 +939,7 @@
               "institution": "AN",
               "date": "2022-08-02",
               "texte": "Ensemble du projet de loi autorisant la ratification des protocoles au Traité de l'Atlantique Nord sur l'accession de la Finlande et de la Suède (première lecture)",
+              "en_clair": "Les députés de son parti ont voté contre l'entrée de la Finlande et de la Suède dans l'OTAN. Ce n'est pas une sortie de la France. Adopté.",
               "scrutin": "Scrutin n° 184, 16e législature",
               "vote": "contre",
               "sens": "nuance",
@@ -829,10 +955,15 @@
         {
           "titre": "Refus des 5 % du PIB pour la défense",
           "detail": "Rejeter l'objectif de 5 % du PIB consacré aux dépenses de défense, présenté comme exigé par les États-Unis.",
+          "en_clair": "Le PIB mesure la richesse produite par un pays en un an. Il refuse de consacrer 5 % de cette richesse à l'armée, un objectif qu'il présente comme exigé par les États-Unis.",
           "source": {
             "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
             "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
             "date": "2026-11-06"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Aucun vote sur les 5 %. Lui et son parti ont voté contre les lois qui fixaient le budget des armées."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -842,6 +973,7 @@
               "institution": "AN",
               "date": "2018-03-27",
               "texte": "Ensemble du projet de loi relatif à la programmation militaire pour les années 2019 à 2025 (première lecture)",
+              "en_clair": "Il a voté contre la loi qui augmentait le budget des armées de 2019 à 2025. Elle ne parlait pas des 5 %.",
               "scrutin": "Scrutin n° 433, 15e législature",
               "vote": "contre",
               "sens": "nuance",
@@ -858,6 +990,7 @@
               "institution": "AN",
               "date": "2026-07-01",
               "texte": "Ensemble du projet de loi actualisant la programmation militaire pour les années 2024 à 2030 (texte de la commission mixte paritaire)",
+              "en_clair": "Les députés de son parti ont voté contre la mise à jour du budget des armées 2024-2030, en hausse. Rien sur les 5 %. Adoptée.",
               "scrutin": "Scrutin n° 7905, 17e législature",
               "vote": "contre",
               "sens": "nuance",
@@ -874,6 +1007,7 @@
               "institution": "AN",
               "date": "2023-06-07",
               "texte": "Ensemble du projet de loi relatif à la programmation militaire pour les années 2024 à 2030 (première lecture)",
+              "en_clair": "Les députés de son parti ont voté contre le budget des armées 2024-2030. Il ne fixait pas les 5 %. Adopté.",
               "scrutin": "Scrutin n° 1778, 16e législature",
               "vote": "contre",
               "sens": "nuance",
