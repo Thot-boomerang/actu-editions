@@ -1,0 +1,327 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-15-1155",
+  "creneau": "1155",
+  "publie_le": "2026-12-15T11:40:00+01:00",
+  "titre_edition": "Le point de midi",
+  "notification": {
+    "titre": "Le RN à l'hommage à Ginette Kolinka, malgré la famille",
+    "texte": "Le RN sera à l'hommage à Ginette Kolinka. Au G20, les Européens demandent à Poutine de mettre fin à la guerre.",
+    "presidentielle": "Le RN sera présent à l'hommage à Ginette Kolinka malgré l'opposition de la famille ; Odoxa : Lisnard à 29 % d'adhésion.",
+    "monde": "G20 : Ursula von der Leyen demande à Poutine de mettre fin à la guerre ; Eisenkot veut détruire le Hamas."
+  },
+  "essentiel": [
+    {
+      "titre": "Kolinka : le RN sera présent à l'hommage",
+      "texte": "Malgré l'opposition de la famille de la rescapée de la Shoah, Marine Le Pen juge que l'hommage de jeudi aux Invalides ne peut se faire en excluant une partie de la nation.",
+      "article_id": "2026-12-14-kolinka-hommage-rn",
+      "date": "2026-12-15T10:27:09+01:00"
+    },
+    {
+      "titre": "Sondage Odoxa : Lisnard à 29 % d'adhésion",
+      "texte": "Pas une intention de vote : Le Pen 35 %, Bardella 32 %, Lisnard 29 %, Retailleau 25 %, Philippe 22 % de cote d'adhésion (9-10 décembre, 1 005 personnes).",
+      "article_id": "2026-12-15-odoxa-barometre-popularite",
+      "date": "2026-12-15T05:00:00+01:00"
+    },
+    {
+      "titre": "Dates du scrutin : les partis reçus par Nuñez",
+      "texte": "Le gouvernement consulte mardi sur le 18 avril (premier tour) ; avancer d'une semaine, au 11 avril, est la seule autre option.",
+      "article_id": "2026-12-13-dates-scrutin-consultation-nunez",
+      "date": "2026-12-15T06:02:06+01:00"
+    },
+    {
+      "titre": "G20 : les Européens font front face à Poutine",
+      "texte": "Intervenu à distance, Vladimir Poutine s'est vu demander par Ursula von der Leyen de mettre fin à la guerre. Pas de conclusions communes lundi soir.",
+      "article_id": "2026-12-14-g20-miami",
+      "date": "2026-12-15T07:19:00+01:00"
+    },
+    {
+      "titre": "Israël : Eisenkot veut détruire le Hamas en 18 mois",
+      "texte": "Le nouveau Premier ministre fixe l'objectif à son premier Conseil des ministres ; Kaja Kallas est attendue en Israël mardi.",
+      "article_id": "2026-12-15-israel-eisenkot-gaza",
+      "date": "2026-12-15T06:03:00+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-14-kolinka-hommage-rn",
+      "rubrique": "campagne",
+      "importance": 1,
+      "titre": "Hommage national à Ginette Kolinka : le RN sera présent malgré l'opposition de la famille",
+      "chapo": "Marine Le Pen estime, mardi 15 décembre, que l'hommage ne peut pas se faire en « excluant une partie de la nation ». La famille de la rescapée de la Shoah s'oppose à la présence de représentants du RN.",
+      "resume": "Ginette Kolinka, rescapée d'Auschwitz-Birkenau, est morte la semaine dernière à 101 ans. Un hommage national doit lui être rendu **jeudi 17 décembre au matin aux Invalides**, sous la présidence d'Emmanuel Macron. Sa famille s'oppose à la présence de représentants du Rassemblement national (RN).\n\nMardi 15 décembre, en marge d'un déplacement à La Réunion, Marine Le Pen, candidate du RN, a jugé « normal » que des représentants de son parti y assistent : « les représentants de la nation, ce sont les députés, et l'ensemble des députés doit être représenté ». Elle a ajouté : « Si la famille y voit un inconvénient, ils peuvent refuser l'hommage national. »\n\nSébastien Chenu, président du groupe RN à l'Assemblée nationale, avait indiqué plus tôt sur franceinfo : « Nous serons présents parce que nous sommes invités ». Ginette Kolinka avait dit en novembre, dans une interview à RTL, qu'elle ne voterait jamais pour Marine Le Pen, en raison de ses idées et de sa condamnation pour détournement de fonds publics ; après sa mort, Marine Le Pen lui avait rendu hommage sur X.",
+      "pour_comprendre": "Un **hommage national** est une cérémonie officielle organisée par l'État, ici aux Invalides à Paris. Ginette Kolinka était une rescapée de la Shoah, déportée au camp d'Auschwitz-Birkenau.\n\nLe **Rassemblement national** (RN, classé à l'extrême droite) a des députés à l'Assemblée nationale ; Sébastien Chenu préside son groupe. Les députés sont invités aux cérémonies officielles, ce qui explique la polémique.",
+      "citations": [
+        {
+          "texte": "Nous serons présents parce que nous sommes invités",
+          "auteur": "Sébastien Chenu, président du groupe RN à l'Assemblée nationale",
+          "source": {
+            "nom": "LCP — Hommage national à Ginette Kolinka : malgré l'opposition de la famille, le RN annonce qu'il sera présent",
+            "url": "https://lcp.fr/actualites/hommage-national-a-ginette-kolinka-malgre-l-opposition-de-la-famille-le-rn-annonce-qu-il",
+            "date": "2026-12-15"
+          }
+        }
+      ],
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "LCP — Hommage national à Ginette Kolinka : malgré l'opposition de la famille, le RN annonce qu'il sera présent",
+          "url": "https://lcp.fr/actualites/hommage-national-a-ginette-kolinka-malgre-l-opposition-de-la-famille-le-rn-annonce-qu-il",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-15T10:27:09+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-13-dates-scrutin-consultation-nunez",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Dates de la présidentielle : les partis reçus mardi par Laurent Nuñez, divisés sur le calendrier",
+      "chapo": "Le ministre de l'Intérieur consulte les formations politiques mardi 15 décembre sur les dates du scrutin, aujourd'hui fixées au 18 avril et au 2 mai 2027. Avancer l'élection d'une semaine est la seule autre option permise par la Constitution.",
+      "resume": "À la demande d'Emmanuel Macron, Laurent Nuñez, ministre de l'Intérieur, reçoit mardi 15 décembre les partis pour une « nouvelle consultation » visant à « dégager un consensus ». Le premier tour est pour l'instant fixé au **18 avril 2027** et le second au **2 mai**, au lendemain des défilés du 1er-Mai. Le gouvernement a annoncé une décision « fin janvier ou tout début février ».\n\nPlusieurs candidats, dont Édouard Philippe et Raphaël Glucksmann, ainsi que Marine Le Pen, critiquent ce calendrier, tout comme le président du Sénat, Gérard Larcher. Ils craignent des débordements en marge du 1er-Mai et une atteinte au silence électoral. Ils demandent d'avancer le scrutin d'une semaine, soit les **11 et 25 avril**.\n\nTous ne sont pas d'accord. Le député RN Jean-Philippe Tanguy préfère maintenir les dates initiales : son parti a déjà réservé des salles de meeting et engagé des frais. La France insoumise n'est pas favorable à une modification : son coordinateur Manuel Bompard dit ne pas être « très à l'aise » avec l'idée de « changer les règles du jeu alors que la partie a commencé ». Le résultat de la réunion de mardi n'était pas connu dans les sources consultées.",
+      "pour_comprendre": "La Constitution impose que le scrutin ait lieu de vingt à trente-cinq jours avant la fin du mandat du président en place, qui a commencé le 14 mai 2022. Il n'existe donc qu'une seule alternative aux dates actuelles : avancer d'une semaine. Le **silence électoral** interdit toute propagande, réunion électorale ou publication de sondage à partir de la veille du vote. Le décret qui convoque les électeurs doit être publié dix semaines au plus tard avant le scrutin.",
+      "citations": [],
+      "candidats": [
+        "edouard-philippe",
+        "raphael-glucksmann",
+        "marine-le-pen",
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Vers de nouvelles dates pour la présidentielle ? Pourquoi les partis, reçus par Laurent Nuñez, sont divisés",
+          "url": "https://www.franceinfo.fr/elections/vers-de-nouvelles-dates-pour-la-presidentielle-on-vous-explique-pourquoi-les-partis-recus-ce-mardi-par-laurent-nunez-sont-divises-sur-le-calendrier_8328471.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-15T06:02:06+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-15-odoxa-barometre-popularite",
+      "rubrique": "sondage",
+      "importance": 2,
+      "titre": "Baromètre Odoxa : Lisnard à 29 % de cote d'adhésion, Philippe recule, Riner chute",
+      "chapo": "Ce n'est pas un sondage d'intentions de vote : le baromètre Odoxa mesure la cote d'adhésion des personnalités. Marine Le Pen est première avec 35 %, David Lisnard troisième avec 29 %.",
+      "resume": "Le baromètre Odoxa-Mascaret, réalisé pour Public Sénat, la presse régionale et Le Nouvel Obs, a été mené par internet les **9 et 10 décembre 2026** auprès de **1 005 personnes** de 18 ans et plus (méthode des quotas). Il mesure la **cote d'adhésion** de chaque personnalité, et non les intentions de vote.\n\nMarine Le Pen est première avec 35 % (stable), Jordan Bardella deuxième avec 32 % (− 2 points), David Lisnard troisième avec 29 %. Bruno Retailleau est quatrième avec 25 % (+ 3 points), à égalité avec Marion Maréchal. François Hollande obtient 24 %, Édouard Philippe 22 % (− 1 point), Raphaël Glucksmann 22 %, Teddy Riner 20 % et Jean-Luc Mélenchon 18 % (− 1 point).\n\nSelon Odoxa, la cote de Lisnard est passée de 14 % en septembre à 29 %, tandis que celle d'Édouard Philippe a perdu cinq points sur la même période. Teddy Riner, à 27 % en novembre, perd 7 points ; 42 % des personnes interrogées expriment à son sujet un rejet. Côté exécutif, 20 % jugent qu'Emmanuel Macron est un bon président (+ 4 points) et 31 % que Sébastien Lecornu est un bon Premier ministre (+ 4 points). L'enquête a été réalisée avant l'émission de David Lisnard sur France 2 et son meeting à Lyon.",
+      "pour_comprendre": "Une **cote d'adhésion** indique la part des personnes interrogées qui ont une bonne opinion d'une personnalité. Ce n'est ni une intention de vote, ni une prévision de résultat : une personnalité peut être appréciée sans que l'on vote pour elle. Cette mesure n'entre donc pas dans la moyenne des sondages d'intentions de vote de l'app. Un sondage est une photographie à un instant donné, avec une marge d'erreur ; la notice est consultable auprès de la Commission des sondages.",
+      "citations": [],
+      "candidats": [
+        "marine-le-pen",
+        "david-lisnard",
+        "edouard-philippe",
+        "bruno-retailleau",
+        "raphael-glucksmann",
+        "jean-luc-melenchon",
+        "teddy-riner",
+        "jordan-bardella",
+        "francois-hollande"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Public Sénat — Sondage : la cote de popularité de David Lisnard continue de progresser, Édouard Philippe fait le chemin inverse",
+          "url": "https://www.publicsenat.fr/actualites/politique/sondage-la-cote-de-popularite-de-david-lisnard-continue-de-progresser-edouard-philippe-fait-le-chemin-inverse",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-15T05:00:00+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-14-le-pen-cassation-qpc",
+      "rubrique": "coulisses",
+      "importance": 2,
+      "titre": "Affaire des assistants du FN : la Cour de cassation examine mercredi les QPC de Marine Le Pen",
+      "chapo": "La chambre criminelle de la Cour de cassation dit mercredi 16 décembre si elle transmet au Conseil constitutionnel les questions prioritaires de constitutionnalité de Marine Le Pen. La réponse conditionne la date d'examen de son pourvoi, envisagée le 4 mars 2027.",
+      "resume": "Condamnée en appel en juillet pour détournement de fonds publics européens, avec son parti et dix autres cadres, Marine Le Pen a écopé de trois ans de prison dont un an ferme aménageable sous bracelet électronique, de 100 000 euros d'amende et de **45 mois d'inéligibilité** (dont 15 ferme). Son **pourvoi en cassation suspend la peine**, ce qui lui permet de faire campagne.\n\nL'audience sur les **questions prioritaires de constitutionnalité (QPC)** déposées par la défense est fixée au **mercredi 16 décembre à 10 h** ; la décision est attendue le jour même. Le parquet général préconise de ne pas les transmettre au Conseil constitutionnel.\n\nSi aucune QPC n'est transmise, la Cour de cassation examinerait les pourvois le **4 mars 2027**, avec une décision attendue environ quatre semaines plus tard, vers le début avril. Si une QPC est transmise, le Conseil constitutionnel dispose de trois mois pour statuer et l'examen des pourvois pourrait glisser au début juin 2027, après le second tour. La Cour s'est engagée à rendre sa décision avant la présidentielle.\n\nLes juristes divergent sur la situation actuelle : l'ancien président de chambre Didier Guérin estime que l'inéligibilité de première instance s'applique toujours, tandis que le procureur général Rémy Heitz avait estimé en juillet que le pourvoi ne fait pas « revivre » le jugement de première instance. Marine Le Pen a répété début décembre qu'elle serait candidate.\n\nMardi 15 décembre, le député Sébastien Chenu, président du groupe du Rassemblement national à l'Assemblée nationale, a affirmé sur franceinfo qu'il n'y avait « ni espoir, ni stratégie » dans ces questions et que « rien n'arrêtera Marine Le Pen dans cette course à l'élection présidentielle ».",
+      "pour_comprendre": "La **Cour de cassation** ne rejuge pas les faits : elle vérifie que le droit a été correctement appliqué. Si elle rejette le pourvoi, la condamnation devient définitive.\n\nUne **QPC** permet à un justiciable de contester la conformité à la Constitution d'une loi qui lui est appliquée. Le juge décide d'abord si la question est « nouvelle ou sérieuse » avant de la transmettre au Conseil constitutionnel.\n\nL'**inéligibilité** interdit de se présenter à une élection. C'est le **Conseil constitutionnel** qui publie la liste officielle des candidats à la présidentielle, après vérification des parrainages.",
+      "citations": [
+        {
+          "texte": "rien n'arrêtera Marine Le Pen dans cette course à l'élection présidentielle",
+          "auteur": "Sébastien Chenu, député RN",
+          "source": {
+            "nom": "franceinfo — Sébastien Chenu avant l'examen des QPC dans le pourvoi de Marine Le Pen",
+            "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/il-n-y-a-ni-espoir-ni-strategie-affirme-sebastien-chenu-avant-l-examen-des-questions-prioritaires-de-constitutionnalite-dans-le-pourvoi-marine-le-pen_8329968.html",
+            "date": "2026-12-15"
+          }
+        }
+      ],
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Sébastien Chenu avant l'examen des QPC dans le pourvoi de Marine Le Pen",
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/il-n-y-a-ni-espoir-ni-strategie-affirme-sebastien-chenu-avant-l-examen-des-questions-prioritaires-de-constitutionnalite-dans-le-pourvoi-marine-le-pen_8329968.html",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "franceinfo — Si l'examen du pourvoi de Marine Le Pen se tient le 4 mars 2027, que peut-il se passer ?",
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/si-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-se-tient-le-4-mars-2027-que-peut-il-se-passer-pour-la-candidate-du-rn-a-la-presidentielle_8325306.html",
+          "date": "2026-12-11"
+        },
+        {
+          "nom": "franceinfo (AFP) — Le parquet général préconise de ne pas transmettre les QPC de Marine Le Pen",
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/proces-du-rn-en-cassation-le-parquet-general-preconise-de-ne-pas-transmettre-les-questions-prioritaires-de-constitutionnalite-de-marine-le-pen-au-conseil-constitutionnel_8323371.html",
+          "date": "2026-12-10"
+        }
+      ],
+      "publie_le": "2026-12-15T10:07:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-15-philippe-ehpad-primaire",
+      "rubrique": "discours",
+      "importance": 3,
+      "titre": "Édouard Philippe explique son refus de la primaire et ses désaccords avec David Lisnard",
+      "chapo": "Dans l'émission « À l'EHPAD ! » de Public Sénat, l'ancien Premier ministre dit qu'il n'a « pas changé d'avis » sur la primaire et distingue ses positions de celles de David Lisnard.",
+      "resume": "Interrogé par des résidents de maisons de retraite dans l'émission « À l'EHPAD ! » (Public Sénat, Ouest-France), Édouard Philippe, candidat Horizons et maire du Havre, explique qu'il juge la primaire de la droite et du centre « une mauvaise idée ». Selon lui, ceux qui la réclament disent qu'en cas de victoire ils veulent éliminer les autres, et qu'en cas de défaite ils ne veulent pas travailler avec eux.\n\nSur David Lisnard, maire de Cannes, qu'il connaît depuis environ 25 ans, il dit : « Il y a beaucoup de points sur lesquels on est d'accord. » Il cite un désaccord : il n'est pas d'accord pour « casser la Sécurité sociale », c'est-à-dire la mettre en concurrence ou la privatiser, et se dit « assez contre l'ambiguïté vis-à-vis de l'extrême droite ». Il estime qu'on pourrait travailler ensemble, ce que, selon lui, David Lisnard ne pense pas.",
+      "pour_comprendre": "Une **primaire** est un vote interne à un camp pour désigner un candidat commun. Gabriel Attal a déclaré lundi 14 décembre que celle de la droite et du centre « n'aura pas lieu ». David Lisnard est le candidat de Nouvelle Énergie.",
+      "citations": [
+        {
+          "texte": "Il y a beaucoup de points sur lesquels on est d’accord.",
+          "auteur": "Édouard Philippe",
+          "source": {
+            "nom": "Public Sénat — « À l'EHPAD ! » : Édouard Philippe face aux questions des résidents",
+            "url": "https://www.publicsenat.fr/actualites/politique/a-lehpad-pourquoi-refusez-vous-de-participer-a-une-primaire-edouard-philippe-face-aux-questions-des-residents",
+            "date": "2026-12-15"
+          }
+        }
+      ],
+      "candidats": [
+        "edouard-philippe",
+        "david-lisnard",
+        "gabriel-attal"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Public Sénat — « À l'EHPAD ! » : Édouard Philippe face aux questions des résidents",
+          "url": "https://www.publicsenat.fr/actualites/politique/a-lehpad-pourquoi-refusez-vous-de-participer-a-une-primaire-edouard-philippe-face-aux-questions-des-residents",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-15T07:00:00+01:00",
+      "nouveau": true
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-14-g20-miami",
+      "rubrique": "monde",
+      "region": "Monde",
+      "importance": 1,
+      "titre": "G20 de Miami : face à Poutine, intervenu en visioconférence, les Européens font front",
+      "chapo": "Invité par Donald Trump, Vladimir Poutine a pris la parole à distance lundi 14 décembre. Ursula von der Leyen, Giorgia Meloni et d'autres dirigeants européens lui ont demandé d'accepter un cessez-le-feu.",
+      "resume": "Le sommet du **G20**, organisé par Donald Trump à Doral puis à Mar-a-Lago (Floride), a été marqué lundi 14 décembre par les divisions. La participation à distance de Vladimir Poutine, invité par Donald Trump, a crispé les dirigeants européens. Le président russe a justifié sa guerre en Ukraine ; les Européens ont répondu.\n\nUrsula von der Leyen, présidente de la Commission européenne, lui a lancé : « Président Poutine, vous avez choisi de lancer cette guerre. » Giorgia Meloni, présidente du Conseil italien, a appelé à accepter « un cessez-le-feu durable » et à venir à la table des négociations. Donald Trump a justifié son invitation : « Il y a différents points de vue ». Il se refuse, selon franceinfo, à rejeter le récit russe et estime que Volodymyr Zelensky est en grande partie responsable de l'impasse. Le président ukrainien n'est pas invité.\n\nD'autres sujets divisent : les guerres commerciales, la régulation de l'intelligence artificielle et la guerre en Iran. Lundi soir, les représentants n'étaient pas parvenus à s'accorder sur des conclusions ; selon un diplomate cité par franceinfo, les États-Unis pourraient signer seuls un texte en clôture.",
+      "pour_comprendre": "Le **G20** réunit les 19 plus grandes économies du monde et l'Union européenne. Cette année, les États-Unis en assurent la présidence et en fixent les invités. La Russie est visée par des sanctions européennes depuis son invasion de l'Ukraine en 2022 ; ses relations avec les Européens sont donc très tendues.",
+      "citations": [
+        {
+          "texte": "Président Poutine, vous avez choisi de lancer cette guerre.",
+          "auteur": "Ursula von der Leyen, présidente de la Commission européenne",
+          "source": {
+            "nom": "franceinfo — « Il y a différents points de vue » : au sommet du G20, l'invitation de Vladimir Poutine cristallise les tensions avec les Européens",
+            "url": "https://www.franceinfo.fr/monde/g20/il-y-a-differents-points-de-vue-au-sommet-du-g20-l-invitation-de-vladimir-poutine-par-donald-trump-cristallise-les-tensions-avec-les-europeens_8329773.html",
+            "date": "2026-12-15"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine",
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — « Il y a différents points de vue » : au sommet du G20, l'invitation de Vladimir Poutine cristallise les tensions avec les Européens",
+          "url": "https://www.franceinfo.fr/monde/g20/il-y-a-differents-points-de-vue-au-sommet-du-g20-l-invitation-de-vladimir-poutine-par-donald-trump-cristallise-les-tensions-avec-les-europeens_8329773.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-15T07:19:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-15-israel-eisenkot-gaza",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Israël : le nouveau Premier ministre Eisenkot promet de détruire le Hamas en dix-huit mois, Kaja Kallas attendue mardi",
+      "chapo": "Gadi Eisenkot a fixé cet objectif lundi 14 décembre à l'ouverture de son premier Conseil des ministres. Son gouvernement reconnaît toutefois la « souffrance » des habitants de Gaza.",
+      "resume": "Le nouveau Premier ministre israélien, **Gadi Eisenkot**, a promis lundi 14 décembre de détruire le Hamas « d'ici un an et demi ». Le politiste Denis Charbit, cité par franceinfo, note qu'il a ajouté « ou son désarmement » et adopte une approche plus pragmatique que son prédécesseur, Benyamin Nétanyahou.\n\nLe ministre des Affaires étrangères, Yaïr Lapid, a jugé que la souffrance des Gazaouis est « une tragédie humaine » qui « ne contribue en rien à la sécurité d'Israël », tout en excluant la création d'un État palestinien « dans les prochaines années ». Le ministre de la Défense, Avigdor Liberman, a annoncé le rétablissement des détentions administratives pour les colons violents en Cisjordanie. Le gouvernement dit aussi vouloir consolider la colonisation. La cheffe de la diplomatie de l'Union européenne, Kaja Kallas, est attendue mardi 15 décembre en Israël.\n\nLundi 14 décembre, l'armée israélienne a par ailleurs annoncé avoir frappé des sites souterrains du Hezbollah au Liban, dont un site de production de missiles dans la Bekaa. Selon franceinfo, la campagne israélienne a fait plus de 4 300 morts au Liban depuis mars ; un accord-cadre signé en juin prévoit le désarmement du Hezbollah et le retrait israélien, mais le mouvement refuse de rendre les armes.",
+      "pour_comprendre": "Le gouvernement Eisenkot, le 38e d'Israël, repose sur une coalition encore minoritaire, selon franceinfo. Un déploiement pilote d'une force internationale à Gaza, autorisé fin novembre sous pression américaine, pourrait être effectif en janvier. Selon l'ONU, plus de 1,4 million de personnes sont déplacées dans l'enclave.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — « Destruction du Hamas » et recherche de « rationalité » : la stratégie pour Gaza du nouveau Premier ministre d'Israël",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/destruction-du-hamas-et-recherche-de-rationalite-la-strategie-pour-gaza-du-nouveau-premier-ministre-d-israel-gadi-eisenkot_8328558.html",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "franceinfo — Israël mène des frappes au Liban, et dit avoir visé des infrastructures du Hezbollah",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/israel-dit-avoir-vise-des-infrastructures-du-hezbollah-au-liban_8329701.html",
+          "date": "2026-12-14"
+        }
+      ],
+      "publie_le": "2026-12-15T06:03:00+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-15-venezuela-grace",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 2,
+      "titre": "Venezuela : la présidente par intérim gracie 1 200 personnes, en majorité poursuivies pour motifs politiques",
+      "chapo": "Delcy Rodriguez a annoncé lundi 14 décembre un décret de grâce. Des militaires en font partie selon un responsable du gouvernement ; la liste n'est pas publique.",
+      "resume": "Delcy Rodriguez, présidente par intérim du Venezuela, a annoncé lundi 14 décembre la grâce de **1 200 personnes** poursuivies ou condamnées pour des actes de « violence et de déstabilisation politique ». Environ 300 sont privées de liberté ; les autres sont en liberté surveillée ou purgent leur peine sous une autre forme que la prison.\n\nElle a qualifié cette mesure de « plus grande grâce de l'histoire ». La liste des personnes graciées n'a pas été publiée, mais un haut responsable du gouvernement a indiqué que des militaires en font partie. Le secrétaire d'État américain Marco Rubio, qui demandait la libération de prisonniers politiques, a salué sur X une « étape importante vers une paix durable et la réconciliation ».",
+      "pour_comprendre": "Delcy Rodriguez gouverne le Venezuela sous la pression des États-Unis depuis leur opération de capture de Nicolás Maduro, le 3 janvier 2026. Une grâce est une décision de l'exécutif qui efface ou réduit une peine, sans passer par un nouveau jugement.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — La présidente par intérim du Venezuela gracie 1 200 personnes, en majorité poursuivies pour motifs politiques",
+          "url": "https://www.franceinfo.fr/monde/venezuela/la-presidente-par-interim-du-venezuela-gracie-1-200-personnes-en-majorite-poursuivies-pour-motifs-politiques_8329695.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-15T11:01:59+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-15-coree-nord-nucleaire",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 3,
+      "titre": "La Corée du Nord annonce vouloir « accélérer » son programme nucléaire",
+      "chapo": "Pyongyang dit réviser sa posture de défense nucléaire face à ce qu'elle présente comme des menaces des États-Unis, de la Corée du Sud et du Japon.",
+      "resume": "Mardi 15 décembre, un haut responsable du Parti des travailleurs, Kim Jong-sik, a annoncé une révision de la stratégie de défense nucléaire du pays, selon l'agence officielle KCNA citée par franceinfo. Cette annonce suit la visite de Kim Jong-un, lundi, sur une base d'armes nucléaires, où il a fixé des « objectifs ambitieux » pour les années à venir.\n\nPyongyang affirme que les pressions de Washington et de Séoul en faveur de sa dénucléarisation ont donné « une impulsion supplémentaire » à ces activités. La semaine précédente, la Corée du Nord avait déclaré son programme « irréversible ». Donald Trump estimait en août qu'elle possédait 57 armes nucléaires ; Séoul l'évalue entre 80 et 120.",
+      "pour_comprendre": null,
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — La Corée du Nord veut « accélérer » son programme d'armement nucléaire",
+          "url": "https://www.franceinfo.fr/monde/coree-du-nord/la-coree-du-nord-veut-accelerer-son-programme-d-armement-nucleaire_8329725.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-15T08:12:47+01:00",
+      "nouveau": true
+    }
+  ]
+}
