@@ -9,6 +9,82 @@
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/florian-philippot.jpg",
   "parrainages": null,
   "en_bref": "Président des Patriotes, ancien vice-président du Front national et ancien député européen. Il a annoncé sa candidature le 9 mai 2026 sur France 2, avec le « Frexit » (sortie de l'UE et de l'euro) comme mesure phare. Il se dit prêt à se retirer au profit d'un candidat souverainiste plus rassembleur, comme Philippe de Villiers. En 2022, il n'avait obtenu qu'un seul parrainage.",
+  "controverses": [
+    {
+      "titre": "Plainte en diffamation du Qatar",
+      "resume": "Le 9 janvier 2015 sur Radio Classique, puis le 19 janvier 2015 sur BFMTV, peu après l'attentat contre Charlie Hebdo, Florian Philippot, alors vice-président du Front national et député européen, a laissé entendre que le Qatar finançait le terrorisme ; il évoquait sur BFMTV « pléthore » de « preuves de l'implication du Qatar dans le financement du terrorisme ».\n\nL'État du Qatar a porté plainte contre lui pour diffamation. La justice française a demandé au Parlement européen de lever son immunité de député. Le 2 février 2016, le Parlement européen a refusé, estimant que ces opinions avaient un lien avec ses fonctions de député, notamment sur la politique extérieure, et que l'immunité protège aussi contre une ingérence venue d'un État tiers. Nous n'avons pas trouvé de suite judiciaire après cette décision.\n\nFlorian Philippot avait répondu sur Twitter : « Le Qatar ne me fera pas taire. »",
+      "sources": [
+        {
+          "nom": "Parlement européen, Observatoire législatif — Demande de levée de l'immunité de Florian Philippot, procédure 2015/2267(IMM)",
+          "url": "https://oeil.europarl.europa.eu/oeil/fr/document-summary?id=1422134",
+          "date": "2016-02-02"
+        },
+        {
+          "nom": "Le Courrier de l'Atlas (d'après Le Figaro) — Le Qatar porte plainte contre le numéro 2 du FN",
+          "url": "https://www.lecourrierdelatlas.com/?p=147058",
+          "date": "2015-06-01"
+        },
+        {
+          "nom": "Le Figaro — Le parlement européen refuse de lever l'immunité de Florian Philippot",
+          "url": "https://www.lefigaro.fr/flash-actu/2016/02/02/97001-20160202FILWWW00181-le-parlement-europeen-refuse-de-lever-l-immunite-de-florian-philippot.php",
+          "date": "2016-02-02"
+        }
+      ],
+      "categorie": "justice",
+      "statut": "plainte",
+      "date": "2015-01-19",
+      "en_clair": "Il a dit à la radio et à la télévision que le Qatar finançait le terrorisme ; ce pays a porté plainte pour diffamation (accuser quelqu'un sans preuve d'un fait qui nuit à sa réputation), mais le Parlement européen a refusé de lever la protection dont il bénéficiait comme député.",
+      "reponse": "Il a répondu que « le Qatar ne (le) fera pas taire »."
+    },
+    {
+      "titre": "Plainte du ministre de l'Intérieur après ses propos sur une « police politique »",
+      "resume": "Le 30 mars 2017 sur BFMTV, en pleine campagne présidentielle, Florian Philippot, alors vice-président du Front national, a qualifié de « police politique » les enquêteurs de l'Office central de lutte contre la corruption (OCLCIFF), qui avaient perquisitionné le siège du FN le 17 février 2017 dans l'affaire des assistants au Parlement européen. Il a aussi évoqué « peut-être un système de corruption » derrière des fuites vers la presse.\n\nLe 4 avril 2017, le ministre de l'Intérieur Matthias Fekl a déposé plainte pour diffamation auprès du parquet de Paris ; des syndicats de policiers ont jugé ces propos « inadmissibles ». Nous n'avons pas trouvé l'issue de cette plainte.\n\nFlorian Philippot a répondu sur Twitter que le ministre ferait mieux de s'occuper de la sécurité des Français.",
+      "sources": [
+        {
+          "nom": "Public Sénat — Fekl dépose plainte pour diffamation après des propos de Philippot (FN) visant la police",
+          "url": "https://www.publicsenat.fr/actualites/politique/fekl-depose-plainte-pour-diffamation-apres-des-propos-de-philippot-fn-visant-la",
+          "date": "2017-04-04"
+        },
+        {
+          "nom": "Sud Radio (avec AFP) — Matthias Fekl porte plainte après des propos de Philippot contre des policiers",
+          "url": "https://www.sudradio.fr/faits-divers/matthias-fekl-porte-plainte-apres-des-propos-de-philippot-contre-des-policiers",
+          "date": "2017-04-04"
+        }
+      ],
+      "categorie": "justice",
+      "statut": "plainte",
+      "date": "2017-03-30",
+      "en_clair": "Il a accusé à la télévision des policiers anticorruption qui enquêtaient sur son parti d'être une « police politique » et peut-être corrompus, et le ministre de l'Intérieur a porté plainte pour diffamation.",
+      "reponse": "Il a répondu que le ministre ferait mieux de s'occuper de la sécurité des Français."
+    },
+    {
+      "titre": "Propos jugés trompeurs sur le Covid-19 et rôle dans les manifestations anti-pass",
+      "resume": "À partir de l'été 2021, Florian Philippot et son parti Les Patriotes ont organisé chaque samedi des manifestations contre le pass sanitaire, puis contre le pass vaccinal.\n\nLe 16 juillet 2021, il a affirmé sur Twitter que les personnes vaccinées représentaient 4 % des cas positifs en France, un chiffre jugé trompeur par le service de vérification de Voice of America, qui rappelait que le vaccin protège fortement contre les formes graves. Le 2 septembre 2021, la cellule « Vrai ou fake » de franceinfo a relevé ses changements de position : en 2020, il jugeait le masque « indispensable » et réclamait un confinement général ; en 2021, il appelait à brûler les masques et déclarait : « Le confinement est un crime, reconfiner aujourd'hui, c'est avoir du sang sur les mains ». Il soutenait aussi l'hydroxychloroquine malgré les études montrant son inefficacité.\n\nEn janvier 2022, Public Sénat le présentait comme l'un des principaux visages politiques du mouvement anti-pass et antivax.",
+      "sources": [
+        {
+          "nom": "franceinfo — Vrai ou fake : Covid-19, Florian Philippot a-t-il toujours eu les mêmes positions ?",
+          "url": "https://www.franceinfo.fr/sante/maladie/coronavirus/chloroquine/vrai-ou-fake-covid-19-florian-philippot-a-t-il-toujours-eu-les-memes-positions_4757567.html",
+          "date": "2021-09-02"
+        },
+        {
+          "nom": "Voice of America (Polygraph) — Dangerous Vaccine Disinfo Drives Protests in France",
+          "url": "https://voanews.com/a/fact-check-france-coronavirus-protests/6743058.html",
+          "date": "2021-07-21"
+        },
+        {
+          "nom": "Public Sénat — Violences lors de la manifestation des antivax : « Une radicalité politique typique de la droite extrême », pointe Pascal Perrineau",
+          "url": "https://www.publicsenat.fr/actualites/politique/violences-lors-de-la-manifestation-des-anti-passe-et-antivax-une-radicalite",
+          "date": "2022-01-17"
+        }
+      ],
+      "categorie": "propos",
+      "statut": "sans_suite_judiciaire",
+      "date": "2021-07",
+      "en_clair": "Pendant l'épidémie de Covid, il a mené les manifestations contre le pass sanitaire et diffusé des chiffres et des affirmations que des journalistes spécialisés dans la vérification des faits ont jugés trompeurs.",
+      "reponse": null
+    }
+  ],
+  "controverses_verifiees": true,
   "sources": [
     {
       "nom": "franceinfo — Le souverainiste Florian Philippot annonce sa candidature à l'élection présidentielle de 2027",
@@ -59,6 +135,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "mis_a_jour": "2026-12-15T07:52:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « 2022-04-16_16-49-26_MAM-Paris_02.jpg » (https://commons.wikimedia.org/wiki/File:2022-04-16_16-49-26_MAM-Paris_02.jpg)"
 }
