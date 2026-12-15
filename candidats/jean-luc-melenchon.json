@@ -181,7 +181,7 @@
             "date": "2026-11-06"
           },
           "bilan_votes": {
-            "reponse": "oui",
+            "reponse": "en_partie",
             "phrase": "En 2022, il a voté pour bloquer les prix des produits de base. Son parti a aussi voté pour limiter les marges des supermarchés."
           },
           "votes_verifies": true,
@@ -385,7 +385,7 @@
             "date": "2026-11-06"
           },
           "bilan_votes": {
-            "reponse": "oui",
+            "reponse": "en_partie",
             "phrase": "En 2018, il a voté pour régulariser les travailleurs sans papiers et pour la carte de séjour de dix ans. Les deux fois, c'était rejeté."
           },
           "votes_verifies": true,
@@ -672,8 +672,8 @@
             "date": "2026-11-06"
           },
           "bilan_votes": {
-            "reponse": "oui",
-            "phrase": "Il a voté contre la loi de 2017 qui a créé Parcoursup. Elle a été adoptée."
+            "reponse": "en_partie",
+            "phrase": "Il a voté contre la loi de 2017 qui a créé Parcoursup. En 2021, il a voté pour corriger Parcoursup, sans le supprimer."
           },
           "votes_verifies": true,
           "votes_lies": [

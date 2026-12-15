@@ -130,8 +130,8 @@
             "date": "2026-11-19"
           },
           "bilan_votes": {
-            "reponse": "en_partie",
-            "phrase": "Les députés de son parti ont voté deux fois pour supprimer la CVAE, sans succès. Aucun vote ne portait sur les deux autres impôts."
+            "reponse": "oui_parti",
+            "phrase": "Les députés de son parti ont voté deux fois pour supprimer la CVAE, l'un de ces trois impôts. Sans succès."
           },
           "votes_verifies": true,
           "votes_lies": [

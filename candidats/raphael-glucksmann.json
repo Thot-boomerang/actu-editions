@@ -479,8 +479,8 @@
             "date": "2026-12-08"
           },
           "bilan_votes": {
-            "reponse": "oui",
-            "phrase": "Au Parlement européen, il a voté deux fois pour réserver l'argent européen de la défense surtout à du matériel fabriqué en Europe."
+            "reponse": "en_partie",
+            "phrase": "Au Parlement européen, il a voté deux fois pour réserver l'argent européen de la défense surtout à du matériel fabriqué en Europe. Rien sur les autres achats publics."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -637,8 +637,8 @@
             "date": "2026-12-08"
           },
           "bilan_votes": {
-            "reponse": "oui",
-            "phrase": "Au Parlement européen, il a voté deux fois pour demander la saisie des avoirs russes gelés au profit de l'Ukraine."
+            "reponse": "en_partie",
+            "phrase": "Au Parlement européen, il a voté deux fois pour demander la saisie des avoirs russes gelés. Une autre fois, pour n'utiliser que ce qu'ils rapportent."
           },
           "votes_verifies": true,
           "votes_lies": [
