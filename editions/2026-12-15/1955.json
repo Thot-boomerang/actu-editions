@@ -1,0 +1,657 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-15-1955",
+  "creneau": "1955",
+  "publie_le": "2026-12-15T19:35:00+01:00",
+  "titre_edition": "Le point du soir",
+  "notification": {
+    "titre": "Ukraine : 500 prisonniers échangés de chaque camp",
+    "texte": "Plus grand échange de prisonniers depuis le début de la guerre en Ukraine. Lisnard se met en réserve de l'AMF.",
+    "presidentielle": "Lisnard se met en réserve de l'AMF dès le 15 janvier ; Arnault porte plainte contre Bardella et Maréchal.",
+    "monde": "Ukraine : le plus grand échange de prisonniers depuis le début de la guerre a commencé ; Kallas reçue en Israël."
+  },
+  "essentiel": [
+    {
+      "titre": "Ukraine : le plus grand échange de prisonniers",
+      "texte": "Kiev et Moscou ont échangé 500 prisonniers de guerre chacun mardi. Au total, 1 700 hommes de chaque camp doivent rentrer, selon la Maison-Blanche. Un nouvel échange est annoncé mercredi.",
+      "article_id": "2026-12-15-ukraine-echange-prisonniers",
+      "date": "2026-12-15T16:51:34+01:00"
+    },
+    {
+      "titre": "Kolinka : la famille refuse la présence du RN",
+      "texte": "La famille de la rescapée d'Auschwitz envisage de boycotter l'hommage de jeudi aux Invalides si le RN y vient. Marine Le Pen maintient sa venue ; la polémique gagne l'Assemblée.",
+      "article_id": "2026-12-14-kolinka-hommage-rn",
+      "date": "2026-12-15T18:00:02+01:00"
+    },
+    {
+      "titre": "Lisnard se met « en réserve » de l'AMF",
+      "texte": "Le candidat cesse de représenter l'Association des maires de France à partir du 15 janvier et jusqu'à la présidentielle. Quatre élus assureront l'intérim, selon Le Figaro.",
+      "article_id": "2026-12-15-lisnard-reserve-amf",
+      "date": "2026-12-15T16:19:27+01:00"
+    },
+    {
+      "titre": "G20 : Trump refuse toute régulation mondiale de l'IA",
+      "texte": "Au dernier jour du sommet de Miami, le président américain a rejeté toute régulation mondiale de l'intelligence artificielle. Les Européens et la Russie se sont affrontés sur l'Ukraine.",
+      "article_id": "2026-12-14-g20-miami",
+      "date": "2026-12-15T17:34:06+01:00"
+    },
+    {
+      "titre": "Israël : Kallas évoque un « reset » avec l'UE",
+      "texte": "En visite, la cheffe de la diplomatie européenne dit que le gouvernement Eisenkot « veut du changement ». Le ministre Lapid reconnaît que les violences de colons en Cisjordanie doivent cesser.",
+      "article_id": "2026-12-15-kallas-israel-reset",
+      "date": "2026-12-15T17:12:40+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-14-kolinka-hommage-rn",
+      "rubrique": "campagne",
+      "importance": 1,
+      "titre": "Hommage à Ginette Kolinka : la famille refuse la présence du RN, qui maintient sa venue",
+      "chapo": "La famille de la rescapée de la Shoah demande au RN de ne pas venir et envisage de boycotter la cérémonie de jeudi 17 décembre aux Invalides. Marine Le Pen maintient la présence de son parti ; la polémique gagne l'Assemblée nationale.",
+      "resume": "Ginette Kolinka, rescapée d'Auschwitz-Birkenau, est morte la semaine dernière à 101 ans. Un hommage national doit lui être rendu **jeudi 17 décembre au matin aux Invalides**, sous la présidence d'Emmanuel Macron. Sa famille s'oppose à la présence de représentants du Rassemblement national (RN).\n\nMardi 15 décembre, en marge d'un déplacement à La Réunion, Marine Le Pen, candidate du RN, a jugé « normal » que des représentants de son parti y assistent : « les représentants de la nation, ce sont les députés, et l'ensemble des députés doit être représenté ». Elle a ajouté : « Si la famille y voit un inconvénient, ils peuvent refuser l'hommage national. »\n\nSébastien Chenu, président du groupe RN à l'Assemblée nationale, avait indiqué plus tôt sur franceinfo : « Nous serons présents parce que nous sommes invités ». Ginette Kolinka avait dit en novembre, dans une interview à RTL, qu'elle ne voterait jamais pour Marine Le Pen, en raison de ses idées et de sa condamnation pour détournement de fonds publics ; après sa mort, Marine Le Pen lui avait rendu hommage sur X.\n\n**Mise à jour du mardi 15 décembre au soir.** Selon franceinfo, la famille envisage de ne pas assister à l'hommage si le RN y est présent. À l'Assemblée nationale, où une minute de silence a été observée dans l'après-midi, des élus de gauche critiquent la position du parti : Stéphane Peu, président du groupe communiste, parle d'une « question de dignité » ; Boris Vallaud, président du groupe socialiste, dénonce « pas de limites dans l'indignité » ; l'écologiste Benjamin Lucas demande à Emmanuel Macron de prendre position. Les macronistes rappellent que la coutume veut que le président invite à un hommage national tous les présidents de groupe parlementaire, quelle que soit leur couleur politique.\n\nÀ droite, le député Philippe Juvin, député de la droite, regrette que tous les députés ne puissent pas « communier dans la même mémoire », mais suggère à ses collègues de ne pas venir si la famille met une « exigence aussi claire ». Selon 20 Minutes, Marine Le Pen a répondu qu'« aucune famille n'est obligée d'accepter un hommage national » et a suggéré à la famille d'organiser un hommage privé. Selon franceinfo, elle laisse aussi entendre qu'elle regrette d'avoir respecté la volonté de la famille de Robert Badinter en février 2024, où le RN n'avait pas fait le déplacement. Libération titre, dans son direct, que La France insoumise n'ira pas à la cérémonie si la famille la boycotte.",
+      "pour_comprendre": "Un **hommage national** est une cérémonie officielle organisée par l'État, ici aux Invalides à Paris. Ginette Kolinka était une rescapée de la Shoah, déportée au camp d'Auschwitz-Birkenau.\n\nLe **Rassemblement national** (RN, classé à l'extrême droite) a des députés à l'Assemblée nationale ; Sébastien Chenu préside son groupe. Les députés sont invités aux cérémonies officielles, ce qui explique la polémique.",
+      "citations": [
+        {
+          "texte": "Nous serons présents parce que nous sommes invités",
+          "auteur": "Sébastien Chenu, président du groupe RN à l'Assemblée nationale",
+          "source": {
+            "nom": "LCP — Hommage national à Ginette Kolinka : malgré l'opposition de la famille, le RN annonce qu'il sera présent",
+            "url": "https://lcp.fr/actualites/hommage-national-a-ginette-kolinka-malgre-l-opposition-de-la-famille-le-rn-annonce-qu-il",
+            "date": "2026-12-15"
+          }
+        },
+        {
+          "texte": "Un hommage national ne peut se faire en excluant une partie de la nation",
+          "auteur": "Marine Le Pen, candidate du RN",
+          "source": {
+            "nom": "franceinfo — « Question de dignité », « exigence claire », « indécence crasse »… : à l'Assemblée nationale, la volonté du RN de se rendre à l'hommage ne passe pas",
+            "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/une-question-de-dignite-le-rn-maintient-sa-venue-a-l-hommage-a-ginette-kolinka-malgre-la-demande-de-sa-famille_8330322.html",
+            "date": "2026-12-15"
+          }
+        },
+        {
+          "texte": "C'est une question de dignité, c'est une question de respect.",
+          "auteur": "Stéphane Peu, président du groupe communiste à l'Assemblée nationale",
+          "source": {
+            "nom": "franceinfo — « Question de dignité », « exigence claire », « indécence crasse »… : à l'Assemblée nationale, la volonté du RN de se rendre à l'hommage ne passe pas",
+            "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/une-question-de-dignite-le-rn-maintient-sa-venue-a-l-hommage-a-ginette-kolinka-malgre-la-demande-de-sa-famille_8330322.html",
+            "date": "2026-12-15"
+          }
+        },
+        {
+          "texte": "à partir du moment où la famille met une exigence aussi claire, je suggère à mes collègues de ne pas venir, même si je comprends leur déception.",
+          "auteur": "Philippe Juvin, député de la droite",
+          "source": {
+            "nom": "franceinfo — « Question de dignité », « exigence claire », « indécence crasse »… : à l'Assemblée nationale, la volonté du RN de se rendre à l'hommage ne passe pas",
+            "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/une-question-de-dignite-le-rn-maintient-sa-venue-a-l-hommage-a-ginette-kolinka-malgre-la-demande-de-sa-famille_8330322.html",
+            "date": "2026-12-15"
+          }
+        }
+      ],
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "LCP — Hommage national à Ginette Kolinka : malgré l'opposition de la famille, le RN annonce qu'il sera présent",
+          "url": "https://lcp.fr/actualites/hommage-national-a-ginette-kolinka-malgre-l-opposition-de-la-famille-le-rn-annonce-qu-il",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "franceinfo — Hommage à Ginette Kolinka : sa famille refuse la présence du RN",
+          "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-sa-famille-refuse-la-presence-du-rn_8330475.html",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "franceinfo — « Question de dignité », « exigence claire », « indécence crasse »… : à l'Assemblée nationale, la volonté du RN de se rendre à l'hommage ne passe pas",
+          "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/une-question-de-dignite-le-rn-maintient-sa-venue-a-l-hommage-a-ginette-kolinka-malgre-la-demande-de-sa-famille_8330322.html",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "20 Minutes — Hommage national à Ginette Kolinka : le RN justifie sa présence et répond à la famille",
+          "url": "https://www.20minutes.fr/politique/4270246-20261215-hommage-national-ginette-kolinka-rn-justifie-presence-repond-famille-veut-voir",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "Libération — EN DIRECT, présence du RN à l'hommage national rendu à Ginette Kolinka : LFI n'ira pas si la famille boycotte la cérémonie",
+          "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-les-dates-discutees-ce-mardi-au-ministere-de-linterieur-20261215_QKSPA7DMPREIVKPG2MLWCSWY6M/",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-15T18:00:02+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-15-lisnard-pays-reel",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Lisnard : l'expression « pays réel » de son meeting de Lyon relance la polémique sur sa proximité avec l'extrême droite",
+      "chapo": "Dimanche 13 décembre à Lyon, le candidat a opposé le « pays réel » au « pays légal ». Des historiens rappellent l'usage qu'en faisait Charles Maurras ; l'intéressé revendique la référence à Victor Hugo.",
+      "resume": "Lors de son meeting de Lyon, dimanche 13 décembre, David Lisnard a déclaré vouloir « faire gagner la belle France du pays réel, autre expression que nous devons à Victor Hugo qui l'opposait au pays légal ». Selon 20 Minutes, Victor Hugo employait ces mots pour critiquer le vote réservé aux plus riches sous la monarchie de Juillet. Charles Maurras, penseur nationaliste et antisémite de l'Action française, les a ensuite repris pour attaquer la République, ce qui en a fait une formule prisée de l'extrême droite.\n\nL'historien Gilles Richard (université Rennes-2), cité par 20 Minutes, estime que rien ne dit que David Lisnard ait voulu « faire du Maurras » : l'expression est aujourd'hui, selon lui, une formule populiste courante, déjà employée par des responsables de différents bords. Selon 20 Minutes, le candidat avait défendu la formule dans le sens de Victor Hugo dans un message du 3 mai ; ses détracteurs y voient un « dog whistle », un message codé destiné à un public précis.\n\nLe même article relève, dans ce meeting, un hommage appuyé à Quentin Deranque, militant d'extrême droite radicale tué lors d'une rixe en février, et un clin d'œil au Canon français, organisateur de banquets financés par Pierre-Édouard Stérin. Il rappelle aussi que David Lisnard a nommé cette semaine porte-parole de campagne Étienne Blanc, ancien sénateur LR du Rhône ; 20 Minutes lui prête la défense de la thèse du « grand remplacement » et un refus, en 2021, de condamner des propos d'Éric Zemmour sur le maréchal Pétain. Selon le titre d'un article de Libération, le candidat défend son porte-parole.",
+      "pour_comprendre": "David Lisnard, maire de Cannes, est candidat à la présidentielle sous l'étiquette « Nouvelle Énergie » et il est issu de la droite. Les chiffres de sondage le placent parmi les premiers, mais il est régulièrement interrogé sur ses frontières avec l'extrême droite, qu'il récuse. **Le « pays réel »** s'opposait chez Hugo au « pays légal » des seuls électeurs autorisés ; chez Maurras, c'est le peuple « authentique » opposé à la République. Un **« dog whistle »** (sifflet à chien) est un message dont le sens n'est perçu que par un public averti.",
+      "citations": [
+        {
+          "texte": "Nous sommes là pour faire gagner la belle France du pays réel, autre expression que nous devons à Victor Hugo qui l'opposait au pays légal.",
+          "auteur": "David Lisnard, meeting de Lyon du 13 décembre",
+          "source": {
+            "nom": "20 Minutes — « Pays réel » contre « pays légal », quand Lisnard reprend l'image favorite de l'extrême droite",
+            "url": "https://www.20minutes.fr/politique/4270027-20261215-presidentielle-2027-pays-reel-contre-pays-legal-quand-lisnard-reprend-image-favorite-extreme-droite",
+            "date": "2026-12-15"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — « Pays réel » contre « pays légal », quand Lisnard reprend l'image favorite de l'extrême droite",
+          "url": "https://www.20minutes.fr/politique/4270027-20261215-presidentielle-2027-pays-reel-contre-pays-legal-quand-lisnard-reprend-image-favorite-extreme-droite",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "Libération — David Lisnard défend son porte-parole, qui avait relativisé la responsabilité de Vichy dans la déportation des Juifs",
+          "url": "https://www.liberation.fr/politique/david-lisnard-defend-son-porte-parole-qui-avait-relativise-la-responsabilite-de-vichy-dans-la-deportation-des-juifs-20261215_EW63RECMONGERJUA5Q2CBGBIG4/",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-15T14:23:33+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-15-arnault-plaintes-diffamation",
+      "rubrique": "coulisses",
+      "importance": 2,
+      "titre": "Mort de Quentin Deranque : le député LFI Raphaël Arnault porte plainte en diffamation contre Jordan Bardella et Marion Maréchal",
+      "chapo": "Le député insoumis, qui n'est à ce jour poursuivi dans aucune procédure sur la mort du militant identitaire, reproche aux deux responsables d'extrême droite des accusations qu'il juge calomnieuses.",
+      "resume": "Selon l'AFP, reprise par Le Figaro, Raphaël Arnault, député La France insoumise du Vaucluse et cofondateur de la Jeune Garde, a déposé vendredi 11 décembre deux plaintes avec constitution de partie civile pour diffamation contre Jordan Bardella, président du RN, et Marion Maréchal. Elles ont été remises au doyen des juges d'instruction du tribunal judiciaire de Paris, précise son avocate, Me Chirinne Ardakani.\n\nElle reproche à Jordan Bardella d'avoir désigné, le 7 décembre au journal de 20 heures de France 2, le député comme « le chef d'une milice qui organise des assassinats politiques ». Marion Maréchal aurait affirmé le lendemain sur LCI qu'il « savait » et « s'est félicité de cette agression », et appelé à ce qu'il soit « harcelé médiatiquement ». Les réponses des deux responsables ne figurent pas dans les articles consultés.\n\nQuentin Deranque, militant identitaire, a été lynché le 12 février près de Sciences Po Lyon et est mort le 14 février. Selon Le Figaro, Raphaël Arnault n'était pas présent mais avait été informé par des messages dans des boucles Signal de collaborateurs impliqués ; il a déclaré le 8 décembre n'être « responsable de rien ». Entendu librement le 29 octobre par la sous-direction antiterroriste, il ne fait à ce jour l'objet d'aucune poursuite. Deux de ses anciens collaborateurs, anciens cadres de la Jeune Garde (dissoute le 12 juin 2025), ont été mis en examen pour meurtre ou complicité et écroués.",
+      "pour_comprendre": "Une plainte **avec constitution de partie civile** permet à une personne qui s'estime victime de saisir directement un juge d'instruction pour qu'il enquête. Elle ne prouve pas que les faits sont établis : c'est au juge de décider de la suite. Les personnes visées sont présumées innocentes. La **diffamation** est une accusation qui porte atteinte à l'honneur d'une personne.",
+      "citations": [
+        {
+          "texte": "Ces accusations sont d'une extrême gravité et relèvent de la pure calomnie.",
+          "auteur": "Me Chirinne Ardakani, avocate de Raphaël Arnault",
+          "source": {
+            "nom": "Le Figaro (AFP) — Mort de Quentin Deranque : le député LFI Raphaël Arnault dépose plainte en diffamation contre Jordan Bardella et Marion Maréchal",
+            "url": "https://www.lefigaro.fr/faits-divers/mort-de-quentin-deranque-le-depute-lfi-raphael-arnault-depose-plainte-en-diffamation-contre-jordan-bardella-et-marion-marechal-20261215",
+            "date": "2026-12-15"
+          }
+        }
+      ],
+      "candidats": [
+        "jordan-bardella"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (AFP) — Mort de Quentin Deranque : le député LFI Raphaël Arnault dépose plainte en diffamation contre Jordan Bardella et Marion Maréchal",
+          "url": "https://www.lefigaro.fr/faits-divers/mort-de-quentin-deranque-le-depute-lfi-raphael-arnault-depose-plainte-en-diffamation-contre-jordan-bardella-et-marion-marechal-20261215",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "Le Monde — Raphaël Arnault dépose deux plaintes en diffamation contre Jordan Bardella et Marion Maréchal",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/15/raphael-arnault-depose-deux-plaintes-en-diffamation-contre-jordan-bardella-et-marion-marechal-apres-leurs-accusations-autour-de-la-mort-de-quentin-deranque_6821867_823448.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-15T16:50:22+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-13-ecologistes-ralliement-melenchon",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Écologistes : après le ralliement à Mélenchon, Tondelier lui demande des mots « forts, justes et sincères » sur l'antisémitisme",
+      "chapo": "Marine Tondelier demande des « mots forts, justes et sincères » sur l'antisémitisme à Jean-Luc Mélenchon. Mardi 15 décembre, La France insoumise rejette toute « injonction » ; Mélenchon répond : « L'erreur est humaine ».",
+      "resume": "Les adhérents des Écologistes ont approuvé à **67 % des suffrages exprimés** l'accord de coalition avec La France insoumise (LFI), contre 33 % d'opposés, avec une **participation de 75 %**. Le vote électronique était ouvert du jeudi 10 décembre à 9 h au dimanche 13 décembre à 9 h. La secrétaire nationale Marine Tondelier a annoncé le résultat en conférence de presse à Paris ; elle renonce à se présenter et le parti soutiendra Jean-Luc Mélenchon.\n\nL'accord prévoit que les Écologistes entrent au gouvernement en cas de victoire de Jean-Luc Mélenchon, avec un Premier ministre issu de LFI, et leur attribue **95 circonscriptions** pour les législatives suivantes. Marine Tondelier a évoqué 60 à 70 départs dans le parti, compensés selon elle par 700 nouvelles adhésions depuis le 18 novembre. L'annonce a été retardée par une trentaine de manifestants du collectif « Nous vivrons », qui accusent Jean-Luc Mélenchon d'antisémitisme.\n\nLe vote intervient quatre jours après une enquête de Mediapart (9 décembre) recensant au moins six publications antisémites ou complotistes relayées entre juin et septembre sur les deux comptes Facebook de Jean-Luc Mélenchon. L'enquête n'établit pas qu'il en est l'auteur. LFI parle d'« erreurs » de ses modérateurs et Jean-Luc Mélenchon a dénoncé sur X une « campagne d'accusation d'antisémitisme ».\n\n**Réactions.** LFI salue un « choix historique ». L'eurodéputée LFI Manon Aubry y voit une « dynamique de rassemblement ». Le sénateur Yannick Jadot, ancien candidat écologiste qui soutient Raphaël Glucksmann, parle d'un « naufrage total ». Prisca Thevenot, porte-parole de Gabriel Attal, évoque une « capitulation ».\n\n**Mise à jour du lundi 14 décembre.** L'ancien maire de Bordeaux Pierre Hurmic, adhérent depuis 1998, a annoncé dimanche son départ du parti, selon 20 Minutes, qui cite Sud Ouest et actu Bordeaux. Il estime que « l'écologie n'est pas soluble dans le caporalisme ». Marine Tondelier assure que le parti a enregistré 68 départs depuis le 18 novembre, contre 700 adhésions, et répète qu'« une coalition, ce n'est pas une fusion ». Yannick Jadot et le député Jérémie Iordanoff avaient quitté le parti dès le 19 novembre pour fonder Écologistes et Démocrates, qui soutient Raphaël Glucksmann.\n\n**Position de Marine Tondelier.** Dans un entretien à l'AFP, la secrétaire nationale des Écologistes, qui vient de retirer sa propre candidature, appelle Jean-Luc Mélenchon à avoir des « mots forts, justes et sincères » sur l'antisémitisme : « C'est obligatoire », mais « il faut que ça vienne du cœur, des tripes ». Elle dit ne pas croire que Jean-Luc Mélenchon et La France insoumise soient « foncièrement antisémites » et précise : « Je n'agis pas par ultimatum avec un candidat que je viens de rejoindre. » Elle ajoute que c'est « une ligne rouge personnelle et politique ». Elle appuie ces propos sur l'enquête de Mediapart, publiée avant le vote, sur des messages à connotation antisémite ou conspirationniste partagés sur les comptes Facebook de Jean-Luc Mélenchon.\n\n**Pierre Hurmic.** Selon Le Figaro, l'ancien maire de Bordeaux justifie son départ par des divergences idéologiques avec La France insoumise et par une stratégie électorale qu'il juge vouée à l'échec : « Il incarne le bruit et la fureur, ce n'est pas mon solfège. »\n\n**Mise à jour du lundi soir : 70 élus rejoignent le parti de Yannick Jadot.** Selon Public Sénat, une tribune publiée par Libération annonce le départ de près de 70 élus, dont aucun parlementaire et au moins une vingtaine d'élus locaux, vers Écologistes et Démocrates, le parti créé par Yannick Jadot. Ils écrivent ne pas se reconnaître « dans cette candidature de gauche qui a choisi la voie du populisme et de la défaite ». Le sénateur écologiste Thomas Dossus, qui est resté au parti et avait participé aux négociations, dénonce « une mise en scène politique du micro parti satellite de Raphaël Glucksmann » ; Yannick Jadot, désormais soutien de Raphaël Glucksmann, parle d'un accord « pour garder des circonscriptions ». Marine Tondelier répond : « On s'engueulera plus tard », car « c'est lui ou Marine Le Pen ».\n\n**Mise à jour du mardi 15 décembre.** Selon 20 Minutes, la demande de Marine Tondelier passe mal chez les Insoumis. Interrogé lundi en Martinique, Jean-Luc Mélenchon s'est contenté de répondre : « L'erreur est humaine. » Mardi, la députée insoumise Clémence Guetté a déclaré : « Nous n'avons à recevoir d'injonction de personne sur la question de l'antisémitisme », jugeant LFI « extrêmement claire » sur le sujet. Elle a néanmoins salué l'arrivée de la cheffe des Écologistes dans la campagne, qui va selon elle « mettre de la force » dans le mouvement. LFI et Les Écologistes devaient tenir mardi soir à Lille leur premier meeting commun, en présence de Clémence Guetté ; Jean-Luc Mélenchon, toujours aux Antilles, n'y participait pas. LFI assure que la lutte contre l'antisémitisme figure dans son programme : Clémence Guetté défend un organe de lutte contre les complotismes et l'antisémitisme en ligne, Manon Aubry un plan antiraciste doté d'un milliard d'euros.",
+      "pour_comprendre": "**Les Écologistes** (ex-EELV) présentaient jusqu'ici leur propre candidat à la présidentielle. C'est la première fois qu'ils soutiennent un candidat de La France insoumise.\n\nLa gauche part divisée en 2027 : d'un côté **Jean-Luc Mélenchon** (LFI), désormais soutenu par les Écologistes ; de l'autre **Raphaël Glucksmann**, soutenu par le Parti socialiste et Place publique. Les deux camps s'opposent notamment sur l'Europe et sur la ligne vis-à-vis de LFI.\n\nUn accord sur les **circonscriptions** fixe à l'avance où chaque parti présentera un candidat commun aux législatives qui suivent la présidentielle. C'est souvent la contrepartie d'un ralliement.",
+      "citations": [
+        {
+          "texte": "La politique, ça n'est pas seulement une affaire de savoir avec qui on se bat, mais pour qui on se bat",
+          "auteur": "Marine Tondelier, secrétaire nationale des Écologistes",
+          "source": {
+            "nom": "Public Sénat — 67 % des adhérents écologistes approuvent la coalition avec LFI",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "texte": "Un naufrage total !",
+          "auteur": "Yannick Jadot, sénateur écologiste, soutien de Raphaël Glucksmann",
+          "source": {
+            "nom": "Public Sénat — 67 % des adhérents écologistes approuvent la coalition avec LFI",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "texte": "Ça accentue la dynamique de rassemblement, puisque ce n'est pas la première formation politique à nous soutenir",
+          "auteur": "Manon Aubry, eurodéputée LFI, sur RMC",
+          "source": {
+            "nom": "franceinfo — Direct présidentielle 2027 du 14 décembre",
+            "url": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "texte": "Hier encore, les écologistes dénonçaient les dérives de LFI. Aujourd'hui, ils s'y rallient.",
+          "auteur": "Prisca Thevenot, porte-parole de Gabriel Attal, sur X",
+          "source": {
+            "nom": "franceinfo — Direct présidentielle 2027 du 14 décembre",
+            "url": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "texte": "Il n'y a plus le droit à l'erreur",
+          "auteur": "Marine Tondelier, secrétaire nationale des Écologistes",
+          "source": {
+            "nom": "LCP — Antisémitisme : Marine Tondelier appelle Jean-Luc Mélenchon à avoir « des mots forts, justes et sincères »",
+            "url": "https://lcp.fr/actualites/antisemitisme-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-justes",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "texte": "Il incarne le bruit et la fureur, ce n'est pas mon solfège",
+          "auteur": "Pierre Hurmic, ancien maire de Bordeaux",
+          "source": {
+            "nom": "Le Figaro — « Mélenchon incarne le bruit et la fureur » : Pierre Hurmic quitte son parti",
+            "url": "https://www.lefigaro.fr/bordeaux/melenchon-incarne-le-bruit-et-la-fureur-l-ex-maire-ecologiste-de-bordeaux-pierre-hurmic-quitte-son-parti-rallie-a-lfi-20261214",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "texte": "Nous ne nous reconnaissons pas dans cette candidature de gauche qui a choisi la voie du populisme et de la défaite",
+          "auteur": "Tribune de 70 élus quittant Les Écologistes, publiée par Libération",
+          "source": {
+            "nom": "Public Sénat — 70 élus quittent EELV pour rejoindre Yannick Jadot",
+            "url": "https://www.publicsenat.fr/actualites/politique/70-elus-quittent-eelv-pour-rejoindre-yannick-jadot-une-mise-en-scene-politique-du-micro-parti-satellite-de-glucksmann-selon-le-senateur-thomas-dossus",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "texte": "Nous n'avons à recevoir d'injonction de personne sur la question de l'antisémitisme",
+          "auteur": "Clémence Guetté, députée La France insoumise",
+          "source": {
+            "nom": "20 Minutes — Présidentielle 2027 : LFI prend plutôt mal le rappel de Marine Tondelier sur l'antisémitisme",
+            "url": "https://www.20minutes.fr/politique/4270217-20261215-presidentielle-2027-lfi-prend-plutot-mal-rappel-tondelier-antisemitisme",
+            "date": "2026-12-15"
+          }
+        },
+        {
+          "texte": "L'erreur est humaine.",
+          "auteur": "Jean-Luc Mélenchon, candidat de La France insoumise",
+          "source": {
+            "nom": "20 Minutes — Présidentielle 2027 : LFI prend plutôt mal le rappel de Marine Tondelier sur l'antisémitisme",
+            "url": "https://www.20minutes.fr/politique/4270217-20261215-presidentielle-2027-lfi-prend-plutot-mal-rappel-tondelier-antisemitisme",
+            "date": "2026-12-15"
+          }
+        }
+      ],
+      "candidats": [
+        "jean-luc-melenchon",
+        "marine-tondelier",
+        "raphael-glucksmann",
+        "gabriel-attal"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo (AFP) — Les militants des Écologistes approuvent à 67 % le ralliement à Mélenchon",
+          "url": "https://www.franceinfo.fr/elections/les-militants-des-ecologistes-approuvent-a-67-le-ralliement-a-jean-luc-melenchon-pour-la-presidentielle_8327481.html",
+          "date": "2026-12-13"
+        },
+        {
+          "nom": "Public Sénat — 67 % des adhérents écologistes approuvent la coalition avec LFI",
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+          "date": "2026-12-13"
+        },
+        {
+          "nom": "franceinfo — Ce que l'on sait des messages antisémites relayés sur les comptes Facebook de Mélenchon",
+          "url": "https://www.franceinfo.fr/politique/melenchon/ce-que-l-on-sait-des-messages-antisemites-relayes-sur-les-comptes-facebook-de-jean-luc-melenchon_8323215.html",
+          "date": "2026-12-10"
+        },
+        {
+          "nom": "franceinfo — Direct présidentielle 2027 du 14 décembre",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "20 Minutes — L'ex-maire de Bordeaux Pierre Hurmic claque la porte des Écologistes",
+          "url": "https://www.20minutes.fr/politique/4269957-20261214-presidentielle-2027-ex-maire-bordeaux-pierre-hurmic-claque-porte-ecologistes",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "LCP — Antisémitisme : Marine Tondelier appelle Jean-Luc Mélenchon à avoir « des mots forts, justes et sincères »",
+          "url": "https://lcp.fr/actualites/antisemitisme-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-justes",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "Le Figaro — « Mélenchon incarne le bruit et la fureur » : Pierre Hurmic quitte son parti",
+          "url": "https://www.lefigaro.fr/bordeaux/melenchon-incarne-le-bruit-et-la-fureur-l-ex-maire-ecologiste-de-bordeaux-pierre-hurmic-quitte-son-parti-rallie-a-lfi-20261214",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "Public Sénat — 70 élus quittent EELV pour rejoindre Yannick Jadot",
+          "url": "https://www.publicsenat.fr/actualites/politique/70-elus-quittent-eelv-pour-rejoindre-yannick-jadot-une-mise-en-scene-politique-du-micro-parti-satellite-de-glucksmann-selon-le-senateur-thomas-dossus",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "20 Minutes — Présidentielle 2027 : LFI prend plutôt mal le rappel de Marine Tondelier sur l'antisémitisme",
+          "url": "https://www.20minutes.fr/politique/4270217-20261215-presidentielle-2027-lfi-prend-plutot-mal-rappel-tondelier-antisemitisme",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-15T14:26:30+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-13-dates-scrutin-consultation-nunez",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Dates de la présidentielle : Laurent Nuñez reçoit les partis mardi",
+      "chapo": "Le ministre de l'Intérieur a reçu les partis mardi 15 décembre en fin d'après-midi sur le calendrier du scrutin, fixé pour l'instant aux 18 avril et 2 mai 2027.",
+      "resume": "Laurent Nuñez présidera, à la demande du chef de l'État, une réunion avec les partis politiques **mardi 15 décembre en fin d'après-midi** au ministère de l'Intérieur, place Beauvau. Objet : une « nouvelle consultation » sur le calendrier de la présidentielle.\n\nLes dates retenues en juillet placent le **premier tour le 18 avril 2027** et le **second tour le 2 mai**, au lendemain des défilés du 1er mai. Ce choix est critiqué par plusieurs responsables politiques et par des organisations syndicales, qui invoquent un risque de débordements lors des manifestations du 1er mai et une incompatibilité avec la période de réserve électorale, qui commence le vendredi précédant le vote.\n\nLe président du Sénat, Gérard Larcher, et le candidat LR Bruno Retailleau demandent d'avancer le scrutin d'une semaine, aux **11 et 25 avril 2027**. Le gouvernement avait jusqu'ici défendu le calendrier actuel, qui selon lui limite l'effet des vacances scolaires sur la participation.\n\n**Mise à jour du mardi 15 décembre.** Franceinfo indique que l'hypothèse d'avancer l'élection d'une semaine « fait débat » au sein de l'échiquier politique. À la clôture de cette édition, aucune décision n'avait été annoncée dans les sources consultées.",
+      "pour_comprendre": "Les dates de la présidentielle sont fixées par **décret** du gouvernement, dans une fenêtre prévue par la Constitution avant la fin du mandat du président sortant (Emmanuel Macron ne peut pas se représenter après deux mandats).\n\nLa **réserve électorale** commence la veille du scrutin à zéro heure (donc le vendredi soir à minuit) : plus de propagande, de meetings ni de publication de sondages jusqu'à la fermeture des bureaux de vote.",
+      "citations": [],
+      "candidats": [
+        "bruno-retailleau"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Laurent Nuñez réunira mardi les partis pour une « nouvelle consultation » sur les dates du scrutin",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-2027-laurent-nunez-reunira-mardi-les-partis-politiques-pour-une-nouvelle-consultation-sur-les-dates-du-scrutin_8328072.html",
+          "date": "2026-12-13"
+        },
+        {
+          "nom": "franceinfo — Présidentielle 2027 : les dates de l'élection font encore débat au sein de l'échiquier politique",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-2027-les-dates-de-l-election-font-encore-debat-au-sein-de-l-echiquier-politique_8330094.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-15T11:27:39+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-14-le-pen-cassation-qpc",
+      "rubrique": "coulisses",
+      "importance": 2,
+      "titre": "Affaire des assistants du FN : la Cour de cassation examine mercredi les QPC de Marine Le Pen",
+      "chapo": "La chambre criminelle de la Cour de cassation doit dire mercredi 16 décembre si elle transmet au Conseil constitutionnel les questions prioritaires de constitutionnalité de Marine Le Pen. La réponse conditionne la date d'examen de son pourvoi, envisagée le 4 mars 2027.",
+      "resume": "Condamnée en appel en juillet pour détournement de fonds publics européens, avec son parti et dix autres cadres, Marine Le Pen a écopé de trois ans de prison dont un an ferme aménageable sous bracelet électronique, de 100 000 euros d'amende et de **45 mois d'inéligibilité** (dont 15 ferme). Son **pourvoi en cassation suspend la peine**, ce qui lui permet de faire campagne.\n\nL'audience sur les **questions prioritaires de constitutionnalité (QPC)** déposées par la défense est fixée au **mercredi 16 décembre à 10 h** ; la décision est attendue le jour même. Le parquet général préconise de ne pas les transmettre au Conseil constitutionnel.\n\nSi aucune QPC n'est transmise, la Cour de cassation examinerait les pourvois le **4 mars 2027**, avec une décision attendue environ quatre semaines plus tard, vers le début avril. Si une QPC est transmise, le Conseil constitutionnel dispose de trois mois pour statuer et l'examen des pourvois pourrait glisser au début juin 2027, après le second tour. La Cour s'est engagée à rendre sa décision avant la présidentielle.\n\nLes juristes divergent sur la situation actuelle : l'ancien président de chambre Didier Guérin estime que l'inéligibilité de première instance s'applique toujours, tandis que le procureur général Rémy Heitz avait estimé en juillet que le pourvoi ne fait pas « revivre » le jugement de première instance. Marine Le Pen a répété début décembre qu'elle serait candidate.",
+      "pour_comprendre": "La **Cour de cassation** ne rejuge pas les faits : elle vérifie que le droit a été correctement appliqué. Si elle rejette le pourvoi, la condamnation devient définitive.\n\nUne **QPC** permet à un justiciable de contester la conformité à la Constitution d'une loi qui lui est appliquée. Le juge décide d'abord si la question est « nouvelle ou sérieuse » avant de la transmettre au Conseil constitutionnel.\n\nL'**inéligibilité** interdit de se présenter à une élection. C'est le **Conseil constitutionnel** qui publie la liste officielle des candidats à la présidentielle, après vérification des parrainages.",
+      "citations": [],
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Si l'examen du pourvoi de Marine Le Pen se tient le 4 mars 2027, que peut-il se passer ?",
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/si-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-se-tient-le-4-mars-2027-que-peut-il-se-passer-pour-la-candidate-du-rn-a-la-presidentielle_8325306.html",
+          "date": "2026-12-11"
+        },
+        {
+          "nom": "franceinfo (AFP) — Le parquet général préconise de ne pas transmettre les QPC de Marine Le Pen",
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/proces-du-rn-en-cassation-le-parquet-general-preconise-de-ne-pas-transmettre-les-questions-prioritaires-de-constitutionnalite-de-marine-le-pen-au-conseil-constitutionnel_8323371.html",
+          "date": "2026-12-10"
+        }
+      ],
+      "publie_le": "2026-12-11T17:23:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-15-lisnard-reserve-amf",
+      "rubrique": "campagne",
+      "importance": 3,
+      "titre": "David Lisnard se met « en réserve » de l'Association des maires de France à partir du 15 janvier",
+      "chapo": "Candidat à la présidentielle, le maire de Cannes cesse de s'exprimer au nom de l'association des maires jusqu'à l'élection. Quatre élus assureront l'intérim, selon Le Figaro.",
+      "resume": "David Lisnard, maire de Cannes et candidat « Nouvelle Énergie » à la présidentielle, a acté mardi 15 décembre en bureau politique sa mise en réserve de l'Association des maires de France (AMF), qu'il préside. Elle débutera le **15 janvier 2027** et durera jusqu'à l'élection présidentielle. Il avait été réélu à la tête de l'association le 25 novembre.\n\nSelon Le Figaro, une collégialité paritaire de quatre élus a été désignée pour assurer l'intérim. David Lisnard a déclaré vouloir « préserver la neutralité de l'AMF » ; il compare sa situation à celle de son prédécesseur François Baroin en 2016. L'expression et la représentation publiques de l'association seront assurées par le premier vice-président, Jean-François Débat.",
+      "pour_comprendre": "L'**Association des maires de France** (AMF) représente les maires auprès de l'État et du Parlement. Son président s'exprime souvent au nom de tous les maires, de toutes tendances. Se mettre « en réserve » signifie rester président mais ne plus parler ni représenter l'association en public, pour qu'elle ne soit pas mêlée à sa campagne.",
+      "citations": [
+        {
+          "texte": "Soucieux de préserver la neutralité de l'AMF, et comme je l'avais annoncé avant ma réélection à la présidence de l'association, j'ai décidé d'observer une stricte réserve dans l'expression et la représentation publiques de l'association, à compter du 15 janvier et jusqu'à l'élection présidentielle.",
+          "auteur": "David Lisnard, président de l'AMF et candidat à la présidentielle",
+          "source": {
+            "nom": "Le Figaro — David Lisnard officialise sa mise en réserve de l'AMF à compter du 15 janvier",
+            "url": "https://www.lefigaro.fr/politique/david-lisnard-officialise-sa-mise-en-reserve-de-l-amf-a-compter-du-15-janvier-20261215",
+            "date": "2026-12-15"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro — David Lisnard officialise sa mise en réserve de l'AMF à compter du 15 janvier",
+          "url": "https://www.lefigaro.fr/politique/david-lisnard-officialise-sa-mise-en-reserve-de-l-amf-a-compter-du-15-janvier-20261215",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "Le Monde — Présidentielle 2027 : David Lisnard se met « en réserve » de l'Association des maires de France",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/15/presidentielle-2027-david-lisnard-se-met-en-reserve-de-l-association-des-maires-de-france_6821880_823448.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-15T16:19:27+01:00",
+      "nouveau": true
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-15-ukraine-echange-prisonniers",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "positif": true,
+      "titre": "Ukraine : début du plus grand échange de prisonniers depuis le début de la guerre, 500 militaires de chaque camp rentrent chez eux",
+      "chapo": "Kiev et Moscou ont échangé mardi 15 décembre 500 prisonniers de guerre chacun. Au total, 1 700 hommes de chaque côté doivent rentrer, selon la Maison-Blanche, qui a facilité les négociations.",
+      "resume": "Selon franceinfo, l'Ukraine et la Russie ont procédé mardi 15 décembre, à la frontière biélorusse, à la première journée du plus important échange de prisonniers depuis le début du conflit. Les 500 prisonniers de guerre de chaque camp ont été échangés ; au total, 1 700 hommes de part et d'autre doivent rentrer chez eux, selon la Maison-Blanche. Un nouvel échange doit avoir lieu mercredi 16 décembre, a annoncé la médiatrice russe pour les droits humains, Iana Lantratova.\n\nDes journalistes de l'AFP ont vu des familles attendre sous des tentes chauffées dans le nord de l'Ukraine, près de l'hôpital de Tchernihiv où les soldats les plus affaiblis doivent être pris en charge. Le précédent échange d'ampleur remontait à mai 2025 : 1 000 personnes de chaque camp, après des pourparlers à Istanbul.\n\nEnviron 10 000 Ukrainiens étaient déjà rentrés avant cet échange, selon franceinfo. Il resterait, selon certaines estimations, des milliers de prisonniers ukrainiens, dont des civils arrêtés dans les territoires occupés, difficiles à localiser. L'échange avait été annoncé vendredi 11 décembre avec les trêves de fin d'année.",
+      "pour_comprendre": "Les échanges de prisonniers sont l'un des rares sujets sur lesquels Russes et Ukrainiens continuent de se parler pendant la guerre, par l'intermédiaire de services de renseignement et de médiateurs. Ils n'annoncent pas à eux seuls un cessez-le-feu ni un accord de paix : les combats et les frappes se poursuivent.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Le plus grand échange de prisonniers depuis le début de la guerre en Ukraine a commencé mardi, avec 500 militaires de chaque camp",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-plus-grand-echange-de-prisonnier-depuis-le-debut-de-la-guerre-en-ukraine-commence-a-partir-de-mardi_8330403.html",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "Le Monde — En direct, guerre en Ukraine : le plus important échange de prisonniers entre Moscou et Kiev depuis le début de la guerre en 2022 a débuté",
+          "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-le-plus-important-echange-de-prisonniers-entre-moscou-et-kiev-depuis-le-debut-de-la-guerre-en-2022-a-debute_6821338_3210.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-15T16:51:34+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-14-g20-miami",
+      "rubrique": "monde",
+      "region": "Monde",
+      "importance": 2,
+      "titre": "G20 de Miami : deuxième jour sous le signe des tensions avec la Russie et du refus américain de réguler l'IA",
+      "chapo": "Mardi 15 décembre, dernier jour du sommet, Donald Trump a rejeté toute régulation mondiale de l'intelligence artificielle. La veille, les Européens avaient répondu à Vladimir Poutine, qui s'exprimait en visioconférence.",
+      "resume": "Le sommet du **G20**, organisé par Donald Trump à Doral puis à Mar-a-Lago (Floride), a été marqué lundi 14 décembre par les divisions. La participation à distance de Vladimir Poutine, invité par Donald Trump, a crispé les dirigeants européens. Le président russe a justifié sa guerre en Ukraine ; les Européens ont répondu.\n\nUrsula von der Leyen, présidente de la Commission européenne, lui a lancé : « Président Poutine, vous avez choisi de lancer cette guerre. » Giorgia Meloni, présidente du Conseil italien, a appelé à accepter « un cessez-le-feu durable » et à venir à la table des négociations. Donald Trump a justifié son invitation : « Il y a différents points de vue ». Il se refuse, selon franceinfo, à rejeter le récit russe et estime que Volodymyr Zelensky est en grande partie responsable de l'impasse. Le président ukrainien n'est pas invité.\n\nD'autres sujets divisent : les guerres commerciales, la régulation de l'intelligence artificielle et la guerre en Iran. Lundi soir, les représentants n'étaient pas parvenus à s'accorder sur des conclusions ; selon un diplomate cité par franceinfo, les États-Unis pourraient signer seuls un texte en clôture.\n\n**Mise à jour du mardi 15 décembre.** Selon franceinfo, Donald Trump a dit « rejeter catégoriquement » toute forme de régulation « mondialiste » de l'intelligence artificielle (IA), jugeant que les États-Unis et la Chine, qu'il considère comme les pays leaders, peuvent avancer seuls. Le sommet est apparu divisé entre partisans d'une régulation rapide et commune et opposants. Le Brésilien Lula avait averti lundi que « miser sur la déréglementation est une recette pour la catastrophe » ; Emmanuel Macron a plaidé pour davantage de garde-fous. Le Premier ministre britannique Andy Burnham, dont le pays prendra la présidence du G20 l'an prochain, veut médier pour un « pacte de Manchester » en novembre 2027.\n\nSur l'Ukraine, la tension reste vive. Lundi, Vladimir Poutine a nié toute « invasion de l'Ukraine par les troupes russes » et critiqué les sanctions, selon LCP. Emmanuel Macron a répondu qu'il existe « une façon très simple de les lever, c'est de mettre fin à la guerre qu'il a déclarée ». Le chancelier allemand Friedrich Merz a interpellé le ministre russe des Affaires étrangères, Sergueï Lavrov : « Combien de soldats russes êtes-vous encore prêt à sacrifier pour cette guerre ? Pour cette guerre insensée ? » La porte-parole de la diplomatie russe, Maria Zakharova, a qualifié Friedrich Merz de « cas clinique », et Dmitri Medvedev, vice-président du Conseil de sécurité russe, a tenu des propos injurieux visant les dirigeants européens, selon franceinfo.",
+      "pour_comprendre": "Le **G20** réunit les 19 plus grandes économies du monde et l'Union européenne. Cette année, les États-Unis en assurent la présidence et en fixent les invités. La Russie est visée par des sanctions européennes depuis son invasion de l'Ukraine en 2022 ; ses relations avec les Européens sont donc très tendues.",
+      "citations": [
+        {
+          "texte": "Président Poutine, vous avez choisi de lancer cette guerre.",
+          "auteur": "Ursula von der Leyen, présidente de la Commission européenne",
+          "source": {
+            "nom": "franceinfo — « Il y a différents points de vue » : au sommet du G20, l'invitation de Vladimir Poutine cristallise les tensions avec les Européens",
+            "url": "https://www.franceinfo.fr/monde/g20/il-y-a-differents-points-de-vue-au-sommet-du-g20-l-invitation-de-vladimir-poutine-par-donald-trump-cristallise-les-tensions-avec-les-europeens_8329773.html",
+            "date": "2026-12-15"
+          }
+        },
+        {
+          "texte": "Il y a une façon très simple de les lever, c'est de mettre fin à la guerre qu'il a déclarée",
+          "auteur": "Emmanuel Macron, président de la République",
+          "source": {
+            "nom": "LCP — « Vous devez arrêter la guerre » : au sommet du G20, les Européens font bloc face à Poutine",
+            "url": "https://lcp.fr/actualites/vous-devez-arreter-la-guerre-au-sommet-du-g20-les-europeens-font-bloc-face-a-poutine",
+            "date": "2026-12-15"
+          }
+        },
+        {
+          "texte": "Combien de soldats russes êtes-vous encore prêt à sacrifier pour cette guerre ? Pour cette guerre insensée ?",
+          "auteur": "Friedrich Merz, chancelier allemand, s'adressant à Sergueï Lavrov",
+          "source": {
+            "nom": "LCP — « Vous devez arrêter la guerre » : au sommet du G20, les Européens font bloc face à Poutine",
+            "url": "https://lcp.fr/actualites/vous-devez-arreter-la-guerre-au-sommet-du-g20-les-europeens-font-bloc-face-a-poutine",
+            "date": "2026-12-15"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine",
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — « Il y a différents points de vue » : au sommet du G20, l'invitation de Vladimir Poutine cristallise les tensions avec les Européens",
+          "url": "https://www.franceinfo.fr/monde/g20/il-y-a-differents-points-de-vue-au-sommet-du-g20-l-invitation-de-vladimir-poutine-par-donald-trump-cristallise-les-tensions-avec-les-europeens_8329773.html",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "franceinfo — Entre appels à la régulation et concurrence internationale, l'intelligence artificielle est au centre des discussions lors du sommet du G20",
+          "url": "https://www.franceinfo.fr/monde/g20/entre-appels-a-la-regulation-et-concurrence-internationale-l-intelligence-artificielle-est-au-centre-des-discussions-lors-du-sommet-du-g20_8330256.html",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "franceinfo — Au G20, les dirigeants européens et russes s'affrontent verbalement autour de la guerre en Ukraine",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-g20-les-dirigeants-europeens-et-russes-s-affrontent-verbalement-autour-de-la-guerre-en-ukraine_8330481.html",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "LCP — « Vous devez arrêter la guerre » : au sommet du G20, les Européens font bloc face à Poutine",
+          "url": "https://lcp.fr/actualites/vous-devez-arreter-la-guerre-au-sommet-du-g20-les-europeens-font-bloc-face-a-poutine",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-15T17:34:06+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-15-kallas-israel-reset",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Israël : Kaja Kallas, en visite, parle d'une occasion de « repartir sur de nouvelles bases » entre l'UE et le gouvernement Eisenkot",
+      "chapo": "La cheffe de la diplomatie européenne est le premier dignitaire étranger reçu depuis le changement de gouvernement. Le ministre israélien des Affaires étrangères reconnaît des critiques légitimes sur les violences de colons en Cisjordanie.",
+      "resume": "Mardi 15 décembre, Kaja Kallas, haute représentante de l'Union européenne pour les affaires étrangères, a déclaré à Jérusalem que le gouvernement israélien formé la semaine dernière « veut du changement » par rapport à la politique du précédent, et que c'était l'occasion de placer les relations entre l'UE et Israël sur de nouvelles bases, selon Al Jazeera. Elle se félicite des priorités annoncées par le nouveau Premier ministre, Gadi Eisenkot : mise en œuvre du plan de paix pour Gaza, lutte contre les violences de colons et rétablissement de liens diplomatiques avec certains États membres.\n\nLe ministre des Affaires étrangères, Yaïr Lapid, a répondu que l'UE « partage nos valeurs fondamentales ». Sur les violences de colons en Cisjordanie, il a dit : « Vous avez raison », reconnaissant que le gouvernement sortant n'en avait pas fait assez. Il a en revanche contesté l'accusation de génocide à Gaza et celle d'apartheid. Il n'a pas répondu, selon Al Jazeera, à d'autres demandes de Kaja Kallas : restitution des recettes fiscales palestiniennes, stabilité du Liban et de la Syrie. L'Union européenne veut aussi travailler à faire entrer plus d'aide à Gaza. Kaja Kallas a rencontré ensuite à Ramallah le Premier ministre palestinien Mohammad Mustafa et le vice-président Hussein al-Sheikh.",
+      "pour_comprendre": "Gadi Eisenkot a remplacé Benjamin Netanyahou à la tête du gouvernement israélien jeudi 10 décembre. Le précédent gouvernement avait suspendu en juin ses contacts avec Kaja Kallas, après des propos qu'on lui attribuait comparant le traitement des Palestiniens à l'apartheid sud-africain. L'**Union européenne** est le premier partenaire commercial d'Israël et lie les deux parties par un accord de coopération. Plusieurs pays occidentaux avaient pris des sanctions après les violences de colons en Cisjordanie.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "Al Jazeera — EU and Israel to reset ties as Kallas says new government 'wants change'",
+          "url": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "Le Monde — Kaja Kallas, en visite en Israël, demande que les Palestiniens « voient la différence sur le terrain »",
+          "url": "https://www.lemonde.fr/international/article/2026/12/15/le-nouveau-gouvernement-d-israel-promet-d-agir-contre-les-violences-des-colons-en-cisjordanie-occupee-un-phenomene-qui-nous-fait-honte-kaja-kallas-attend-des-actes_6821834_3211.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-15T17:12:40+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-15-saxe-anhalt-remigration",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Allemagne : en Saxe-Anhalt, le nouveau dirigeant d'extrême droite Ulrich Siegmund annonce un service chargé de la « remigration »",
+      "chapo": "Une semaine après son élection à la tête du land, le chef de file de l'AfD a présenté son programme des cent premiers jours : politique migratoire durcie, gel de subventions à certaines ONG, enquête sur la gestion du Covid-19.",
+      "resume": "Ulrich Siegmund, 36 ans, ministre-président de la Saxe-Anhalt (Allemagne) et dirigeant du parti d'extrême droite Alternative pour l'Allemagne (AfD), a annoncé mardi 15 décembre, lors de son premier discours de politique générale, la création immédiate d'un service chargé de la « remigration ». Selon franceinfo, cette cellule doit « identifier les facteurs qui incitent à une migration illégale et incontrôlée » et « inciter » des personnes qui commettent des infractions ou veulent profiter du système social à quitter volontairement le pays.\n\nSon programme prévoit aussi une obligation de travail pour les demandeurs d'asile, des mesures pour accélérer le départ des personnes sous obligation de quitter le territoire, un gel des subventions aux « ONG d'extrême gauche » et aux fondations liées aux partis, et une commission d'enquête sur l'action de l'État pendant la pandémie. Jeudi, il avait annoncé la résiliation des contrats passés avec l'audiovisuel public.\n\nSon discours a été interrompu, notamment par une députée écologiste qui a lancé « 1933 ». Il a répondu : « Vous n'avez rien compris. » Il s'était d'abord montré conciliant en invitant les chefs de groupe à « un café et une tranche de gâteau ».",
+      "pour_comprendre": "La **Saxe-Anhalt** est un des seize États régionaux (« länder ») de l'Allemagne, situé dans l'ex-RDA. L'AfD y gouverne désormais ; selon franceinfo, le parti domine les sondages nationaux et voit la région comme un laboratoire. La **« remigration »** désigne, dans les milieux identitaires, une politique d'expulsion massive de personnes étrangères ou d'origine étrangère. Une région n'a pas la compétence de modifier seule le droit national d'asile.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — À peine arrivé au pouvoir en Saxe-Anhalt, le nouveau dirigeant d'extrême droite Ulrich Siegmund annonce la création d'un service chargé de la « remigration »",
+          "url": "https://www.franceinfo.fr/monde/europe/allemagne/a-peine-arrive-au-pouvoir-le-nouveau-dirigeant-d-extreme-droite-en-saxe-anhalt-annonce-la-creation-d-un-service-charge-de-la-remigration_8330295.html",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "Le Monde — « 1933 ! » : le discours d'Ulrich Siegmund interrompu en Allemagne",
+          "url": "https://www.lemonde.fr/international/video/2026/12/15/1933-le-discours-d-ulrich-siegmund-interrompu-en-allemagne_6821893_3210.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-15T14:23:47+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-15-zelensky-paris-defense-antiaerienne",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 3,
+      "titre": "Volodymyr Zelensky attendu à Paris mercredi pour une réunion sur la défense antiaérienne",
+      "chapo": "Emmanuel Macron et le président ukrainien clôtureront une réunion de haut niveau sur la coopération industrielle de défense antiaérienne entre l'Ukraine et les Européens.",
+      "resume": "L'Élysée a annoncé mardi 15 décembre que Volodymyr Zelensky assistera mercredi 16 décembre à Paris à une réunion sur la coopération industrielle en matière de défense antiaérienne entre les Européens et l'Ukraine. Objectif, selon l'Élysée : faire face aux frappes de missiles et de drones russes, qui se sont intensifiées ces dernières semaines.\n\nLa réunion de haut niveau sera pilotée côté français par la ministre déléguée aux Armées, Alice Rufo, et côté ukrainien par Roustem Oumerov. Des entreprises y seront associées. Emmanuel Macron et Volodymyr Zelensky retrouveront ensuite, en visioconférence, des chefs d'État et de gouvernement des pays associés au projet.",
+      "pour_comprendre": "La défense antiaérienne regroupe les systèmes qui interceptent missiles et drones. L'Ukraine demande depuis des mois davantage d'intercepteurs, notamment contre les missiles balistiques ; la France a parlé d'une « coalition antibalistique ».",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Le président ukrainien, Volodymyr Zelensky, reçu à Paris mercredi pour une réunion sur la défense antiaérienne",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-president-ukrainien-volodymyr-zelensky-sera-a-paris-mercredi-pour-une-reunion-sur-la-defense-antiaerienne_8330286.html",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "Ouest-France — Ukraine : Volodymyr Zelensky assistera mercredi à Paris à une réunion sur un projet d'intercepteur de missiles",
+          "url": "https://www.ouest-france.fr/europe/ukraine/volodymyr-zelensky/ukraine-zelensky-assistera-mercredi-a-paris-a-une-reunion-sur-un-projet-dintercepteur-de-missiles-60eccb8c-f882-11f1-bc35-f5b0b2963f67",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-15T14:03:38+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-15-ue-ia-licenciements",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 3,
+      "titre": "Union européenne : Bruxelles veut interdire de licencier ou de sanctionner un salarié sur décision d'une IA",
+      "chapo": "Un projet présenté mardi 15 décembre par la Commission européenne encadre le « management algorithmique » et consacre le droit à la déconnexion.",
+      "resume": "La Commission européenne a présenté mardi 15 décembre un texte qui interdirait expressément aux employeurs de laisser des algorithmes décider de licencier ou de sanctionner un salarié : ces décisions devraient rester humaines. Les salariés pourraient aussi exiger que toute décision majeure prise avec l'aide d'algorithmes soit justifiée « sans délai ». Le texte veut bannir l'usage d'outils d'IA pour surveiller les « données cérébrales » des employés, avec des exceptions pour la sécurité (vérifier qu'un pilote ou un opérateur d'équipement dangereux ne s'endort pas), et consacrer le droit à la déconnexion.\n\nLe projet doit encore être adopté par les États membres et le Parlement européen. Certains élus le jugent insuffisant : l'eurodéputée socialiste belge Estelle Ceulemans y voit une « gifle aux travailleurs et à leurs représentants », en raison du nombre d'exceptions.",
+      "pour_comprendre": "Le **management algorithmique** désigne l'usage de logiciels et d'IA pour répartir le travail, évaluer ou surveiller des salariés. Pour devenir loi, un texte proposé par la **Commission européenne** doit être adopté à la fois par les États membres et par le Parlement européen.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — L'Union européenne veut interdire aux employeurs de se reposer sur l'IA pour licencier ou sanctionner des salariés",
+          "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-union-europeenne-veut-interdire-aux-employeurs-de-se-reposer-sur-l-ia-pour-licencier-ou-sanctionner-des-salaries_8330487.html",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "Le Monde — L'UE veut interdire les licenciements par l'IA et consacrer le droit à la déconnexion, des élus de gauche restent sur leur faim",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/15/l-ue-veut-interdire-les-licenciements-par-l-ia-et-consacrer-le-droit-a-la-deconnexion-des-elus-de-gauche-restent-sur-leur-faim_6821886_3234.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-15T17:27:46+01:00",
+      "nouveau": true
+    }
+  ]
+}
