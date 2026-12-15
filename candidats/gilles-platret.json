@@ -8,7 +8,113 @@
   "declare_le": "2026-10-08",
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/gilles-platret.jpg",
   "parrainages": null,
-  "en_bref": "Maire de Chalon-sur-Saône et ancien vice-président des Républicains, qu'il a quittés. Il a lancé sa démarche le 8 octobre 2026 lors d'une réunion publique à Chalon (« je m'engage résolument vers 2027 »). Il défend notamment l'interdiction du voile dans l'espace public et le rétablissement des frontières.",
+  "en_bref": "Gilles Platret est maire de Chalon-sur-Saône, en Saône-et-Loire, depuis 2014. Il a été vice-président des Républicains (LR), le grand parti de la droite, puis il l'a quitté. Il veut revenir aux 39 heures de travail par semaine, « rétablir les frontières » et interdire le voile dans l'espace public. Il s'est lancé le 8 octobre 2026 à Chalon, sans parti. Il doit encore réunir 500 signatures d'élus.",
+  "bio": "Gilles Platret est né le 19 avril 1973 à Saint-Rémy, en Saône-et-Loire. Il a étudié à Sciences Po Paris et a fait des études d'histoire.\n\nIl est élu municipal depuis 1995. Il est maire de Chalon-sur-Saône depuis 2014 : il a été réélu en 2020, puis dès le premier tour en mars 2026. Il est aussi conseiller régional de Bourgogne-Franche-Comté depuis 2016. Aux Républicains (LR), il a été porte-parole en 2017, puis vice-président de 2019 à janvier 2023. Il a ensuite quitté le parti. Il s'est présenté plusieurs fois aux élections législatives, sans être élu.\n\nIl a lancé sa campagne le 8 octobre 2026, lors d'une réunion publique intitulée « Parlons de la France », au Colisée de Chalon. Il y a déclaré : « je m'engage résolument vers 2027 ». Il dénonce « la montée de l'islamisme » et « l'effondrement de l'école et de l'hôpital de la République ». Il se présente sans parti, en estimant que « les partis politiques ont failli ».\n\nPour être candidat, il doit réunir 500 parrainages d'élus avant le 12 mars 2027. Il a annoncé un tour de France pour présenter ses idées, et un livre. Il dit qu'il restera maire pendant la campagne.",
+  "parcours": [
+    {
+      "debut": "1995",
+      "fin": "2006",
+      "fonction": "Conseiller municipal de Saint-Désert (Saône-et-Loire)"
+    },
+    {
+      "debut": "2008",
+      "fin": "2014",
+      "fonction": "Conseiller municipal de Chalon-sur-Saône"
+    },
+    {
+      "debut": "2014",
+      "fin": null,
+      "fonction": "Maire de Chalon-sur-Saône (réélu en 2020 et en 2026)"
+    },
+    {
+      "debut": "2014",
+      "fin": null,
+      "fonction": "Vice-président du Grand Chalon (communauté d'agglomération)"
+    },
+    {
+      "debut": "2016",
+      "fin": null,
+      "fonction": "Conseiller régional de Bourgogne-Franche-Comté"
+    },
+    {
+      "debut": "2019",
+      "fin": "2023-01",
+      "fonction": "Vice-président des Républicains (LR)"
+    },
+    {
+      "debut": "2026-10-08",
+      "fin": null,
+      "fonction": "Candidat à l'élection présidentielle de 2027, sans étiquette"
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Temps de travail",
+      "position": "Il veut abolir la loi des 35 heures et proposer « le retour aux 39 heures par semaine ».",
+      "evolution": null,
+      "source": {
+        "nom": "ICI Bourgogne — « Libre » et « déterminé » : le maire de Chalon-sur-Saône, Gilles Platret se déclare candidat à la Présidentielle",
+        "url": "https://www.ici.fr/emissions/l-invite-d-ici-matin-ici-bourgogne/libre-et-determine-le-maire-de-chalon-sur-saone-gilles-platret-se-declare-candidat-a-la-presidentielle-6724488",
+        "date": "2026-10-09"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Dette publique",
+      "position": "Il veut « réduire la dette en dessous de 100 % du PIB », c'est-à-dire la ramener sous la valeur de tout ce que le pays produit en un an. Il veut aussi soutenir davantage l'agriculture française.",
+      "evolution": null,
+      "source": {
+        "nom": "BFMTV (repris par Yahoo Actualités) — Présidentielle 2027 : le maire divers droite de Chalon-sur-Saône Gilles Platret annonce sa candidature",
+        "url": "https://fr.news.yahoo.com/pr%C3%A9sidentielle-2027-maire-divers-droite-143342334.html",
+        "date": "2026-10-09"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Prisons",
+      "position": "Il veut créer davantage de places de prison.",
+      "evolution": null,
+      "source": {
+        "nom": "France 3 Bourgogne-Franche-Comté — Gilles Platret, le maire de Chalon-sur-Saône, se déclare candidat à l'élection présidentielle : « je m'engage résolument vers 2027 »",
+        "url": "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/saone-et-loire/chalon-sur-saone/gilles-platret-le-maire-de-chalon-sur-saone-se-declare-candidat-a-l-election-presidentielle-je-m-engage-resolument-vers-2027-3430416.html",
+        "date": "2026-10-09"
+      },
+      "axe": "securite"
+    },
+    {
+      "sujet": "Immigration et islamisme",
+      "position": "Il veut le « rétablissement des frontières ». Il propose « l'interdiction en France des Frères musulmans », un mouvement islamiste, et « l'interdiction du voile dans l'espace public ».",
+      "evolution": null,
+      "source": {
+        "nom": "BFMTV (repris par Yahoo Actualités) — Présidentielle 2027 : le maire divers droite de Chalon-sur-Saône Gilles Platret annonce sa candidature",
+        "url": "https://fr.news.yahoo.com/pr%C3%A9sidentielle-2027-maire-divers-droite-143342334.html",
+        "date": "2026-10-09"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "École et université",
+      "position": "Il veut « le retour de la discipline en classe ». Il propose la « fin de l'autonomie des universités pour éradiquer le wokisme ».",
+      "evolution": null,
+      "source": {
+        "nom": "BFMTV (repris par Yahoo Actualités) — Présidentielle 2027 : le maire divers droite de Chalon-sur-Saône Gilles Platret annonce sa candidature",
+        "url": "https://fr.news.yahoo.com/pr%C3%A9sidentielle-2027-maire-divers-droite-143342334.html",
+        "date": "2026-10-09"
+      },
+      "axe": "services_publics"
+    },
+    {
+      "sujet": "Diplomatie",
+      "position": "Il défend une « nouvelle diplomatie », avec un soutien affirmé à Israël.",
+      "evolution": null,
+      "source": {
+        "nom": "BFMTV (repris par Yahoo Actualités) — Présidentielle 2027 : le maire divers droite de Chalon-sur-Saône Gilles Platret annonce sa candidature",
+        "url": "https://fr.news.yahoo.com/pr%C3%A9sidentielle-2027-maire-divers-droite-143342334.html",
+        "date": "2026-10-09"
+      },
+      "axe": "international"
+    }
+  ],
   "controverses": [],
   "controverses_verifiees": true,
   "sources": [
@@ -21,6 +127,16 @@
       "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
       "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
       "date": "2026-12-03"
+    },
+    {
+      "nom": "ICI Bourgogne — « Libre » et « déterminé » : le maire de Chalon-sur-Saône, Gilles Platret se déclare candidat à la Présidentielle",
+      "url": "https://www.ici.fr/emissions/l-invite-d-ici-matin-ici-bourgogne/libre-et-determine-le-maire-de-chalon-sur-saone-gilles-platret-se-declare-candidat-a-la-presidentielle-6724488",
+      "date": "2026-10-09"
+    },
+    {
+      "nom": "BFMTV (repris par Yahoo Actualités) — Présidentielle 2027 : le maire divers droite de Chalon-sur-Saône Gilles Platret annonce sa candidature",
+      "url": "https://fr.news.yahoo.com/pr%C3%A9sidentielle-2027-maire-divers-droite-143342334.html",
+      "date": "2026-10-09"
     }
   ],
   "positionnement": {
@@ -61,6 +177,6 @@
     ],
     "note": "Candidat sans étiquette : pas de note d'experts ni de classement de parti."
   },
-  "mis_a_jour": "2026-12-15T07:38:00+01:00",
+  "mis_a_jour": "2026-12-15T08:49:31+01:00",
   "photo_source": "Wikimedia Commons — fichier « GPlatret.jpg » (https://commons.wikimedia.org/wiki/File:GPlatret.jpg)"
 }
