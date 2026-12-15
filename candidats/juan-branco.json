@@ -8,7 +8,103 @@
   "declare_le": null,
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/juan-branco.jpg",
   "parrainages": null,
-  "en_bref": "Avocat et essayiste, il est candidat depuis décembre 2025 avec son mouvement Les Ruches. Le parquet a requis son renvoi devant la justice dans une affaire de viol, ce qu'il conteste.",
+  "en_bref": "Juan Branco est écrivain et docteur en droit. Avocat de formation, il a conseillé WikiLeaks, un site qui publie des documents secrets, et a écrit « Crépuscule », un livre très critique sur Emmanuel Macron. Il veut nationaliser l'électricité, l'eau et les autoroutes. Il veut aussi le RIC (référendum d'initiative citoyenne), un vote que les citoyens lancent eux-mêmes. Il est candidat depuis le 19 décembre 2025, porté par son mouvement, Les Ruches.",
+  "bio": "Juan Branco est né le 26 août 1989 à Estepona, en Espagne, et il est devenu français en 2010. Il est le fils du producteur de cinéma Paulo Branco. Il a étudié à Sciences Po puis à l'École normale supérieure, où il a obtenu un doctorat en droit en 2014. Il a travaillé au ministère des Affaires étrangères et à la Cour pénale internationale, puis a conseillé WikiLeaks et son fondateur Julian Assange. Il a prêté serment comme avocat en 2017. Il a écrit plusieurs livres, dont « Crépuscule » (2019), sur l'arrivée au pouvoir d'Emmanuel Macron.\n\nIl a été membre des Verts de 2008 à 2011. En 2017, il a été candidat de La France insoumise (LFI) aux élections législatives en Seine-Saint-Denis : il a fini quatrième au premier tour, avec 13,9 % des voix. Il a ensuite soutenu le mouvement des gilets jaunes et défendu certains de ses membres comme avocat.\n\nIl a annoncé sa candidature le 19 décembre 2025 sur Sud Radio. Il dit vouloir « changer de régime politique » et donner plus de pouvoir au peuple. Son programme s'appelle « La Voie ». Sa campagne est portée par Les Ruches, qui se présentent comme « un mouvement citoyen organisé en cellules locales », « sans parti, sans chef ».\n\nComme tous les candidats, il doit réunir 500 parrainages d'élus pour pouvoir se présenter.",
+  "parcours": [
+    {
+      "debut": "2008",
+      "fin": "2011",
+      "fonction": "Membre des Verts"
+    },
+    {
+      "debut": "2010",
+      "fin": "2011",
+      "fonction": "Stagiaire puis chargé de liaison au bureau du procureur de la Cour pénale internationale"
+    },
+    {
+      "debut": "2012-06",
+      "fin": "2013-08",
+      "fonction": "Collaborateur au ministère des Affaires étrangères"
+    },
+    {
+      "debut": "2017-06",
+      "fin": "2017-06",
+      "fonction": "Candidat de La France insoumise aux législatives (12e circonscription de Seine-Saint-Denis), éliminé au premier tour"
+    },
+    {
+      "debut": "2025-12-19",
+      "fin": null,
+      "fonction": "Candidat à l'élection présidentielle de 2027, avec le mouvement Les Ruches"
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Nationalisations",
+      "position": "Il veut nationaliser l'électricité, l'eau, la santé, les télécoms et les autoroutes, c'est-à-dire les faire passer sous le contrôle de l'État.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — PORTRAITS. Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Démocratie directe",
+      "position": "Il veut des référendums d'initiative citoyenne, « à la manière de la Suisse », et des élus que les citoyens peuvent révoquer en cours de mandat. Son programme prévoit aussi une assemblée chargée d'écrire une nouvelle Constitution.",
+      "evolution": null,
+      "source": {
+        "nom": "Sud Radio — L'avocat Juan Branco, candidat à la présidentielle",
+        "url": "https://www.sudradio.fr/sud-radio/lavocat-juan-branco-candidat-a-la-presidentielle",
+        "date": "2025-12-19"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "Union européenne",
+      "position": "Il estime qu'il faut « se préparer à la sortie de l'Union européenne », tout en se disant « un enfant de l'Europe ». Son programme prévoit des référendums sur l'appartenance à l'Union européenne et à l'euro.",
+      "evolution": null,
+      "source": {
+        "nom": "Sud Radio — L'avocat Juan Branco, candidat à la présidentielle",
+        "url": "https://www.sudradio.fr/sud-radio/lavocat-juan-branco-candidat-a-la-presidentielle",
+        "date": "2025-12-19"
+      },
+      "axe": "international"
+    },
+    {
+      "sujet": "OTAN et guerre en Ukraine",
+      "position": "Son programme prévoit un « référendum sur la sortie de l'OTAN », l'alliance militaire de l'Atlantique Nord, et l'« arrêt des livraisons d'armes à l'Ukraine ». Il veut une politique de neutralité à l'égard des grandes puissances.",
+      "evolution": null,
+      "source": {
+        "nom": "Les Ruches (mouvement de Juan Branco) — La Voie, programme pour 2027",
+        "url": "https://ruches.org/le-projet",
+        "date": "2026-12-15"
+      },
+      "axe": "international"
+    },
+    {
+      "sujet": "Police",
+      "position": "Son programme prévoit de confier la police nationale aux communes, sauf la police judiciaire et le maintien de l'ordre. Il veut supprimer les brigades anticriminalité (BAC) au profit d'une police de proximité.",
+      "evolution": null,
+      "source": {
+        "nom": "Les Ruches (mouvement de Juan Branco) — La Voie, programme pour 2027",
+        "url": "https://ruches.org/le-projet",
+        "date": "2026-12-15"
+      },
+      "axe": "securite"
+    },
+    {
+      "sujet": "Énergie et nucléaire",
+      "position": "Son programme prévoit la construction de « 14 EPR 2 », de nouveaux réacteurs nucléaires, et la sortie du marché européen de l'électricité.",
+      "evolution": null,
+      "source": {
+        "nom": "Les Ruches (mouvement de Juan Branco) — La Voie, programme pour 2027",
+        "url": "https://ruches.org/le-projet",
+        "date": "2026-12-15"
+      },
+      "axe": "ecologie"
+    }
+  ],
   "controverses": [
     {
       "titre": "Accusations de viols et d'agression sexuelle : non-lieu le 11 décembre 2026, les plaignantes ont fait appel",
@@ -120,6 +216,21 @@
       "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
       "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
       "date": "2026-12-03"
+    },
+    {
+      "nom": "Sud Radio — L'avocat Juan Branco, candidat à la présidentielle",
+      "url": "https://www.sudradio.fr/sud-radio/lavocat-juan-branco-candidat-a-la-presidentielle",
+      "date": "2025-12-19"
+    },
+    {
+      "nom": "Les Ruches — Juan Branco, avocat, écrivain et docteur en droit (biographie)",
+      "url": "https://ruches.org/juan-branco",
+      "date": "2026-12-15"
+    },
+    {
+      "nom": "Les Ruches — Mouvement citoyen pour Juan Branco en 2027 (accueil)",
+      "url": "https://ruches.org/",
+      "date": "2026-12-15"
     }
   ],
   "positionnement": {
@@ -155,6 +266,6 @@
     ],
     "note": "Les Ruches : parti non noté par la Chapel Hill Expert Survey 2024 et sans classement publié (pas de page Wikipédia)."
   },
-  "mis_a_jour": "2026-12-15T07:49:00+01:00",
+  "mis_a_jour": "2026-12-15T08:49:34+01:00",
   "photo_source": "Wikimedia Commons — fichier « 2019_-_Centre_Stage_-_Day_2_VJR21625_(49024215596).jpg » (https://commons.wikimedia.org/wiki/File:2019_-_Centre_Stage_-_Day_2_VJR21625_%2849024215596%29.jpg)"
 }
