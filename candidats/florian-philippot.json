@@ -8,7 +8,103 @@
   "declare_le": "2026-05-09",
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/florian-philippot.jpg",
   "parrainages": null,
-  "en_bref": "Président des Patriotes, ancien vice-président du Front national et ancien député européen. Il a annoncé sa candidature le 9 mai 2026 sur France 2, avec le « Frexit » (sortie de l'UE et de l'euro) comme mesure phare. Il se dit prêt à se retirer au profit d'un candidat souverainiste plus rassembleur, comme Philippe de Villiers. En 2022, il n'avait obtenu qu'un seul parrainage.",
+  "en_bref": "Florian Philippot préside Les Patriotes, un parti souverainiste (qui veut que la France décide seule) fondé en 2017. Il a été vice-président du Front national, l'ancien nom du RN, et député européen. Il veut faire sortir la France de l'Union européenne, de l'euro et de l'OTAN, l'alliance militaire occidentale. Il a annoncé sa candidature le 9 mai 2026 sur France 2. Il se dit prêt à soutenir Philippe de Villiers s'il rassemble mieux.",
+  "bio": "Florian Philippot est né le 24 octobre 1981 à Croix, dans le Nord. Il a fait l'école de commerce HEC puis l'ENA (École nationale d'administration), qui formait les hauts fonctionnaires. Il est devenu inspecteur à l'Inspection générale de l'administration, un service de contrôle de l'État.\n\nIl rejoint le Front national (FN, devenu Rassemblement national) en 2011 et devient un proche conseiller de Marine Le Pen. Il est vice-président du parti de 2012 à 2017. Il est élu député européen en 2014 et conseiller régional du Grand Est en 2016. Il quitte le FN en septembre 2017 et fonde Les Patriotes. Il perd ensuite ses mandats : au Parlement européen en 2019, à la région en 2021. Il a aussi été candidat plusieurs fois à Forbach (Moselle), sans succès. En 2022, il avait voulu se présenter à la présidentielle, mais n'avait obtenu qu'un seul parrainage d'élu sur les 500 nécessaires.\n\nIl a annoncé sa candidature le 9 mai 2026 sur France 2 : « Je suis candidat à la présidentielle ». Il dit présider « le plus grand mouvement souverainiste de France pour sortir le pays de l'UE et de l'Otan ». Il refuse un second tour entre Jordan Bardella et Jean-Luc Mélenchon ou Édouard Philippe.\n\nIl affirme s'organiser « de manière très professionnelle pour ces 500 parrainages ». Il se dit prêt à se ranger derrière Philippe de Villiers si celui-ci apparaît comme le candidat qui rassemble les souverainistes. En juin 2026, il a dit espérer « une primaire souverainiste ».",
+  "parcours": [
+    {
+      "debut": "2012-07",
+      "fin": "2017-09",
+      "fonction": "Vice-président du Front national, chargé de la stratégie et de la communication"
+    },
+    {
+      "debut": "2014-03",
+      "fin": "2016-01",
+      "fonction": "Conseiller municipal de Forbach (Moselle)"
+    },
+    {
+      "debut": "2014-07",
+      "fin": "2019-07",
+      "fonction": "Député européen (circonscription Est)"
+    },
+    {
+      "debut": "2016-01",
+      "fin": "2021-07",
+      "fonction": "Conseiller régional du Grand Est"
+    },
+    {
+      "debut": "2017-09",
+      "fin": null,
+      "fonction": "Président des Patriotes, parti qu'il a fondé"
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Union européenne",
+      "position": "Il veut faire sortir la France de l'Union européenne, ce qu'on appelle le « Frexit ». Il reproche à « une commission non élue à Bruxelles » de décider du budget des Français à leur place.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — « Il vaut mieux être Patrick Bruel qu'un gilet jaune », déplore Florian Philippot, président des Patriotes (L'invité politique)",
+        "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/il-vaut-mieux-etre-patrick-bruel-qu-un-gilet-jaune-deplore-florian-philippot-president-des-patriotes_8020166.html",
+        "date": "2026-06-11"
+      },
+      "axe": "international"
+    },
+    {
+      "sujet": "OTAN et Russie",
+      "position": "Il estime que « nous sommes entraînés vers une guerre contre la Russie ». Pour l'éviter, il veut faire sortir la France de l'OTAN, l'alliance militaire qui réunit les États-Unis et beaucoup de pays européens.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — « Il vaut mieux être Patrick Bruel qu'un gilet jaune », déplore Florian Philippot, président des Patriotes (L'invité politique)",
+        "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/il-vaut-mieux-etre-patrick-bruel-qu-un-gilet-jaune-deplore-florian-philippot-president-des-patriotes_8020166.html",
+        "date": "2026-06-11"
+      },
+      "axe": "international"
+    },
+    {
+      "sujet": "Guerre en Ukraine",
+      "position": "Son parti demande l'arrêt des livraisons d'armes et d'argent à l'Ukraine, et un dialogue avec la Russie.",
+      "evolution": null,
+      "source": {
+        "nom": "Les Patriotes — tract « La nouvelle Révolution française »",
+        "url": "https://les-patriotes.fr/wp-content/uploads/2026/03/TRACT-La-nouvelle-Revolution-francaise.pdf",
+        "date": "2026-12-15"
+      },
+      "axe": "international"
+    },
+    {
+      "sujet": "Économie",
+      "position": "Il défend un protectionnisme économique, c'est-à-dire des mesures pour protéger les entreprises françaises de la concurrence étrangère.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Florian Philippot (LP), candidat à l'élection présidentielle 2027 (page de présentation)",
+        "url": "https://www.franceinfo.fr/politique/florian-philippot/",
+        "date": "2026-12-15"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Immigration",
+      "position": "Il veut arrêter l'immigration et contrôler strictement les frontières. Il veut aussi que la France quitte la Cour européenne des droits de l'homme.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Florian Philippot (LP), candidat à l'élection présidentielle 2027 (page de présentation)",
+        "url": "https://www.franceinfo.fr/politique/florian-philippot/",
+        "date": "2026-12-15"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "Numérique",
+      "position": "Il rejette le projet européen de portefeuille numérique (une application pour ranger ses papiers d'identité et documents officiels), qu'il qualifie d'« outil totalitaire ».",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      },
+      "axe": "autres"
+    }
+  ],
   "controverses": [
     {
       "titre": "Plainte en diffamation du Qatar",
@@ -95,6 +191,21 @@
       "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
       "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
       "date": "2026-12-03"
+    },
+    {
+      "nom": "ICI Lorraine — Présidentielle 2027 : Florian Philippot, président du parti Les Patriotes, se déclare candidat",
+      "url": "https://www.ici.fr/grand-est/moselle-57/forbach/presidentielle-2027-florian-philippot-president-du-parti-les-patriotes-se-declare-candidat-8886754",
+      "date": "2026-05-09"
+    },
+    {
+      "nom": "franceinfo — Florian Philippot (LP), candidat à l'élection présidentielle 2027 (page de présentation)",
+      "url": "https://www.franceinfo.fr/politique/florian-philippot/",
+      "date": "2026-12-15"
+    },
+    {
+      "nom": "Wikipédia — Florian Philippot (dates de naissance, d'études et de mandats)",
+      "url": "https://fr.wikipedia.org/wiki/Florian_Philippot",
+      "date": "2026-12-15"
     }
   ],
   "positionnement": {
@@ -135,6 +246,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-15T07:52:00+01:00",
+  "mis_a_jour": "2026-12-15T08:54:02+01:00",
   "photo_source": "Wikimedia Commons — fichier « 2022-04-16_16-49-26_MAM-Paris_02.jpg » (https://commons.wikimedia.org/wiki/File:2022-04-16_16-49-26_MAM-Paris_02.jpg)"
 }
