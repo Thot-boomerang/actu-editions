@@ -8,7 +8,129 @@
   "declare_le": "2025-03-08",
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/nicolas-dupont-aignan.jpg",
   "parrainages": null,
-  "en_bref": "Président de Debout la France et maire de Yerres (Essonne), candidat à chaque présidentielle depuis 2012 (2017 : 4,7 %). Il a annoncé en mars 2025 une quatrième candidature, centrée sur la sortie de l'Union européenne. Franceinfo le classe à droite (souverainiste). Il est autour de 1 à 3 % dans les sondages.",
+  "en_bref": "Nicolas Dupont-Aignan est maire de Yerres, une ville de l'Essonne. Il a fondé Debout la France (DLF), un parti souverainiste : il veut que la France décide seule de ses lois. Il veut sortir de l'Union européenne, protéger les entreprises françaises et faire baisser le prix de l'électricité et de l'essence. Le 8 mars 2025, il a annoncé qu'il serait candidat pour la quatrième fois.",
+  "bio": "Nicolas Dupont-Aignan est né le 7 mars 1961 à Paris. Il a étudié à Sciences Po puis à l'ENA (École nationale d'administration), l'école qui forme les hauts fonctionnaires. Au début des années 1990, il travaille dans des préfectures, puis dans les cabinets des ministres François Bayrou et Michel Barnier.\n\nIl devient maire de Yerres (Essonne) en 1995 et député de l'Essonne en 1997. Il crée son propre parti, Debout la République, en 2008, rebaptisé Debout la France en 2014. Il a été candidat à la présidentielle en 2012 (1,79 % des voix), en 2017 (4,70 %) et en 2022 (2,06 %). Il perd son siège de député en 2024, puis redevient maire de Yerres en mars 2026, élu dès le premier tour.\n\nLe 8 mars 2025, devant ses soutiens réunis à Yerres, il annonce sa quatrième candidature. Il se présente comme le candidat de la « souveraineté », de la « liberté » et de la « paix ». Il promet de rendre « son indépendance à la France » face à l'Union européenne. Il se décrit comme gaulliste et dit se présenter devant les Français, pas comme candidat d'un parti.\n\nEn 2026, il fait de la sortie de l'Union européenne le cœur de sa campagne et prévoit un meeting de campagne le 6 février 2027. Comme tous les candidats, il doit réunir 500 signatures d'élus pour pouvoir se présenter.",
+  "parcours": [
+    {
+      "debut": "1988",
+      "fin": "1995",
+      "fonction": "Haut fonctionnaire (ministère de l'Intérieur, préfecture d'Île-de-France), puis conseiller des ministres François Bayrou et Michel Barnier"
+    },
+    {
+      "debut": "1995",
+      "fin": "2017",
+      "fonction": "Maire de Yerres (Essonne)"
+    },
+    {
+      "debut": "1997",
+      "fin": "2024",
+      "fonction": "Député de la 8e circonscription de l'Essonne"
+    },
+    {
+      "debut": "2008",
+      "fin": null,
+      "fonction": "Fondateur et président de Debout la République, devenu Debout la France en 2014"
+    },
+    {
+      "debut": "2012",
+      "fin": "2012",
+      "fonction": "Candidat à l'élection présidentielle (1,79 %)"
+    },
+    {
+      "debut": "2017",
+      "fin": "2017",
+      "fonction": "Candidat à l'élection présidentielle (4,70 %)"
+    },
+    {
+      "debut": "2022",
+      "fin": "2022",
+      "fonction": "Candidat à l'élection présidentielle (2,06 %)"
+    },
+    {
+      "debut": "2026-03",
+      "fin": null,
+      "fonction": "Maire de Yerres (Essonne), élu au premier tour des municipales"
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Union européenne",
+      "position": "Il veut que la France sorte de l'Union européenne telle qu'elle existe, puis reconstruire avec d'autres pays une « Europe légère ». Il affirme : « Je serai candidat pour défendre la sortie de l'Union européenne. »",
+      "evolution": "En mars 2025, à l'annonce de sa candidature, il présentait le Frexit (la sortie de l'UE) comme un dernier recours, selon franceinfo ; en 2026, il en fait le cœur de sa campagne.",
+      "source": {
+        "nom": "Sud Radio — Nicolas Dupont-Aignan : « Les règles de l'UE sont devenues une prison pour la France »",
+        "url": "https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-les-regles-de-lue-sont-devenues-une-prison-pour-la-france",
+        "date": "2026-05-18"
+      },
+      "axe": "international"
+    },
+    {
+      "sujet": "Guerre en Ukraine",
+      "position": "Il veut un accord de paix, la fin des sanctions contre la Russie, et une Ukraine neutre, hors de l'OTAN et de l'Union européenne. Il dit ne pas être pro-russe et accuse Emmanuel Macron et Ursula von der Leyen de saboter la paix.",
+      "evolution": null,
+      "source": {
+        "nom": "Sud Radio — Nicolas Dupont-Aignan : « La position du RN est incompréhensible »",
+        "url": "https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible",
+        "date": "2026-09-20"
+      },
+      "axe": "international"
+    },
+    {
+      "sujet": "Salaires et retraites",
+      "position": "Son parti propose de porter le SMIC à 1 600 euros net, compensé par une baisse des cotisations des salariés. L'âge de départ à la retraite « restera au niveau actuel de 62 ans et 9 mois », et les pensions seraient de nouveau indexées sur l'inflation.",
+      "evolution": null,
+      "source": {
+        "nom": "Debout la France — Projet : économie et travail",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "date": "2026-12-15"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Industrie et commerce",
+      "position": "Son parti veut protéger les entreprises françaises par des contrôles aux frontières et des droits de douane. Il propose aussi que l'État et les collectivités achètent en priorité aux entreprises françaises.",
+      "evolution": null,
+      "source": {
+        "nom": "Debout la France — Projet : économie et travail",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "date": "2026-12-15"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Prix de l'énergie",
+      "position": "Son parti promet de « diviser par 2 le prix de l'électricité dès la première année », en sortant du marché européen qui fixe les prix et en revenant à un tarif national. Il veut aussi baisser le prix des carburants en supprimant certaines taxes.",
+      "evolution": null,
+      "source": {
+        "nom": "Debout la France — Projet : économie et travail",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "date": "2026-12-15"
+      },
+      "axe": "ecologie"
+    },
+    {
+      "sujet": "Trafic de drogue",
+      "position": "Contre le trafic de drogue, il propose un état d'urgence, la saisie des armes, la fermeture des frontières, 40 000 places de prison en plus et l'expulsion des délinquants étrangers.",
+      "evolution": null,
+      "source": {
+        "nom": "Sud Radio — Nicolas Dupont-Aignan : « Les règles de l'UE sont devenues une prison pour la France »",
+        "url": "https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-les-regles-de-lue-sont-devenues-une-prison-pour-la-france",
+        "date": "2026-05-18"
+      },
+      "axe": "securite"
+    },
+    {
+      "sujet": "Immigration",
+      "position": "Il estime qu'il y a trop d'immigrés en France et demande un référendum sur l'immigration.",
+      "evolution": null,
+      "source": {
+        "nom": "Sud Radio — Nicolas Dupont-Aignan : « Les règles de l'UE sont devenues une prison pour la France »",
+        "url": "https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-les-regles-de-lue-sont-devenues-une-prison-pour-la-france",
+        "date": "2026-05-18"
+      },
+      "axe": "autres"
+    }
+  ],
   "controverses": [
     {
       "titre": "Relaxé pour un tweet sur l'« invasion migratoire » (2017)",
@@ -48,6 +170,21 @@
       "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
       "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
       "date": "2026-12-03"
+    },
+    {
+      "nom": "Ministère de l'Intérieur — Résultats des municipales 2026 à Yerres",
+      "url": "https://www.resultats-elections.interieur.gouv.fr/municipales2026/ensemble_geographique/11/91/91691/",
+      "date": "2026-12-15"
+    },
+    {
+      "nom": "Sud Radio — La biographie et le CV de Nicolas Dupont-Aignan",
+      "url": "https://www.sudradio.fr/la-biographie-et-le-cv-de-nicolas-dupont-aignan",
+      "date": "2026-12-15"
+    },
+    {
+      "nom": "Debout la France — page d'accueil (meeting de campagne du 6 février 2027)",
+      "url": "https://www.debout-la-france.fr/",
+      "date": "2026-12-15"
     }
   ],
   "positionnement": {
@@ -93,6 +230,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-15T07:48:00+01:00",
+  "mis_a_jour": "2026-12-15T08:41:22+01:00",
   "photo_source": "Wikimedia Commons — fichier « Nicolas_Dupont-Aignan,_homme_politique_français.jpg » (https://commons.wikimedia.org/wiki/File:Nicolas_Dupont-Aignan%2C_homme_politique_fran%C3%A7ais.jpg)"
 }
