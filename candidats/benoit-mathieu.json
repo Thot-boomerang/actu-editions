@@ -8,7 +8,43 @@
   "declare_le": null,
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/benoit-mathieu.jpg",
   "parrainages": null,
-  "en_bref": "Ingénieur, sans parti, il parcourt la France à vélo depuis mars 2026 pour recueillir les 500 parrainages.",
+  "en_bref": "Benoît Mathieu est ingénieur de formation et ancien professeur de mathématiques en Saône-et-Loire. Il n'appartient à aucun parti. Il veut faire écrire une nouvelle Constitution par 500 citoyens tirés au sort, puis la soumettre à un référendum. Depuis le 30 mars 2026, il fait le tour de la France à vélo pour rencontrer les maires. Fin novembre 2026, il disait avoir la promesse de 230 maires, sur les 500 signatures nécessaires.",
+  "bio": "Benoît Mathieu a 28 ans selon son site de campagne. Il a grandi à Villeurbanne, près de Lyon, et vivait ces dernières années à Chauffailles, en Saône-et-Loire. Diplômé ingénieur, il a passé un an dans l'humanitaire au Sénégal, puis a été professeur de mathématiques. Il a longtemps été chef scout. Peu d'informations publiques existent sur son parcours.\n\nIl n'a jamais eu de mandat ni appartenu à un parti. Il dit avoir décidé d'agir après la réélection d'Emmanuel Macron en 2022 : « Soit je reste là, je ne bouge pas et je deviens aigri. » Il estime que les électeurs votent souvent « par dépit » et que, pour les institutions, « le moteur est cassé ».\n\nLe 30 mars 2026, il part à vélo pour un tour de France des mairies, afin de demander à chaque maire, en personne, sa signature de parrainage. Fin novembre 2026, il avait parcouru environ 8 000 km et disait avoir la promesse de 230 maires. Il propose une « présidence de transition » : pendant 18 mois, il ferait écrire une nouvelle Constitution par des citoyens, puis il démissionnerait. Il envisage une liste commune avec d'autres candidats citoyens.",
+  "positions": [
+    {
+      "sujet": "Présidence de transition",
+      "position": "Il propose une présidence de transition de 18 mois, consacrée à réformer en profondeur les institutions et l'organisation de l'État, avant de démissionner. Pendant ce temps, le gouvernement continuerait d'assurer les services publics, la sécurité et la défense.",
+      "evolution": null,
+      "source": {
+        "nom": "ICI (France Bleu) — Présidentielle : candidat sans étiquette, Benoît Mathieu sillonne la France à vélo pour décrocher les 500 parrainages",
+        "url": "https://www.ici.fr/pays-de-la-loire/mayenne-53/mayenne/candidat-sans-etiquette-benoit-mathieu-sillonne-la-france-pour-decrocher-ses-500-parrainages-et-reformer-la-democratie-3270479",
+        "date": "2026-11-29"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "Nouvelle Constitution",
+      "position": "Il veut « confier à 500 citoyens tirés au sort la rédaction de la nouvelle Constitution ». Ils travailleraient pendant neuf mois, après une consultation des Français avec des boîtes à idées dans les mairies.",
+      "evolution": null,
+      "source": {
+        "nom": "Benoît Mathieu 2027 (site de campagne) — Programme",
+        "url": "https://benoitmathieu2027.fr/programme",
+        "date": "2026-12-15"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "Référendums",
+      "position": "Il prévoit deux référendums : un premier pour approuver la démarche, puis un second pour accepter ou rejeter la nouvelle Constitution. « Les Français auront le dernier mot », écrit-il.",
+      "evolution": null,
+      "source": {
+        "nom": "Benoît Mathieu 2027 (site de campagne) — Programme",
+        "url": "https://benoitmathieu2027.fr/programme",
+        "date": "2026-12-15"
+      },
+      "axe": "autres"
+    }
+  ],
   "controverses": [],
   "controverses_verifiees": true,
   "sources": [
@@ -16,6 +52,21 @@
       "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
       "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
       "date": "2026-12-03"
+    },
+    {
+      "nom": "France 3 Bourgogne-Franche-Comté — « Soit je deviens aigri, soit je fais quelque chose » : à vélo, il veut convaincre 500 maires de le parrainer",
+      "url": "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/saone-et-loire/je-vais-continuer-jusqu-au-bout-candidat-a-la-presidentielle-2027-il-parcourt-10-000-kilometres-a-velo-pour-recolter-les-parrainages-3338204.html",
+      "date": "2026-04-23"
+    },
+    {
+      "nom": "ICI (France Bleu) — Présidentielle : candidat sans étiquette, Benoît Mathieu sillonne la France à vélo pour décrocher les 500 parrainages",
+      "url": "https://www.ici.fr/pays-de-la-loire/mayenne-53/mayenne/candidat-sans-etiquette-benoit-mathieu-sillonne-la-france-pour-decrocher-ses-500-parrainages-et-reformer-la-democratie-3270479",
+      "date": "2026-11-29"
+    },
+    {
+      "nom": "Benoît Mathieu 2027 (site de campagne) — Le candidat",
+      "url": "https://benoitmathieu2027.fr/le-candidat",
+      "date": "2026-12-15"
     }
   ],
   "positionnement": {
@@ -26,6 +77,6 @@
     "etiquette": "Non classé",
     "note": "Seule position connue : une démocratie plus directe. Pas assez d'éléments pour le placer."
   },
-  "mis_a_jour": "2026-12-15T08:23:00+01:00",
+  "mis_a_jour": "2026-12-15T08:50:38+01:00",
   "photo_source": "Photo fournie à la rédaction (source d'origine non précisée)"
 }
