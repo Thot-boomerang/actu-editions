@@ -9,6 +9,35 @@
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/thierry-breton.jpg",
   "parrainages": null,
   "en_bref": "Ancien commissaire européen (2019-2024), ancien ministre de l'Économie et ancien patron d'entreprises (France Télécom, Atos). Le 9 novembre 2026 sur France Inter, il a dit attendre de « voir ce qui émerge dans le bloc central » : « On verra, je ne ferme pas la porte ». Il n'est pas déclaré.",
+  "controverses": [
+    {
+      "titre": "Soupçons de conflit d'intérêts lors de sa nomination à la Commission européenne (2019)",
+      "resume": "Le 24 octobre 2019, Emmanuel Macron propose Thierry Breton, alors PDG du groupe informatique Atos, comme commissaire européen chargé notamment du marché intérieur et du numérique, après le rejet de Sylvie Goulard par le Parlement européen.\n\nDes élus de plusieurs bords, dont Yannick Jadot (EELV), Manon Aubry (LFI) et Julien Aubert (LR), pointent un risque de conflit d'intérêts : Atos fournit des services informatiques à l'Union européenne et reçoit des subventions européennes. L'Élysée écarte ce risque ; Emmanuel Macron indique que la question sera de savoir s'il a coupé tous ses liens personnels avec l'entreprise et sur quels dossiers il devra se déporter (ne pas participer aux décisions).\n\nDevant les eurodéputés, Thierry Breton déclare se présenter « sans plus aucun intérêt patrimonial dans aucune entreprise », et sa candidature est validée par le Parlement européen à la mi-novembre 2019. Aucune procédure judiciaire n'existe sur ce point.",
+      "sources": [
+        {
+          "nom": "La Libre Belgique (AFP) — Des responsables politiques pointent le risque de conflits d'intérêts pour Thierry Breton, le nouveau candidat français à la Commission européenne",
+          "url": "https://www.lalibre.be/international/europe/des-responsables-politiques-pointent-le-risque-de-conflits-d-interets-pour-thierry-breton-le-nouveau-candidat-francais-a-la-commission-europeenne-5db161b0f20d5a264d15b051",
+          "date": "2019-10-24"
+        },
+        {
+          "nom": "Public Sénat — Macron propose Thierry Breton à Bruxelles sans craindre le « conflit d'intérêts »",
+          "url": "https://www.publicsenat.fr/actualites/politique/macron-propose-thierry-breton-a-bruxelles-sans-craindre-le-conflit-d-interets",
+          "date": "2019-10-24"
+        },
+        {
+          "nom": "Next INpact — La candidature de Thierry Breton validée par les eurodéputés",
+          "url": "https://next.ink/brief-article/la-candidature-de-thierry-breton-validee-par-les-eurodeputes/",
+          "date": "2019-11-15"
+        }
+      ],
+      "categorie": "argent",
+      "statut": "sans_suite_judiciaire",
+      "date": "2019-10-24",
+      "en_clair": "On s'est inquiété qu'il devienne responsable du numérique à Bruxelles alors qu'il dirigeait une grande entreprise d'informatique qui travaillait pour l'Union européenne.",
+      "reponse": "Il a assuré devant les eurodéputés ne plus avoir aucun intérêt financier dans aucune entreprise."
+    }
+  ],
+  "controverses_verifiees": true,
   "sources": [
     {
       "nom": "franceinfo — Thierry Breton « ne ferme pas la porte » à une candidature",
@@ -59,6 +88,6 @@
     ],
     "note": "Candidat sans étiquette : pas de note d'experts ni de classement de parti."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "mis_a_jour": "2026-12-15T07:38:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « Hearing_of_Commissioner-designate_Thierry_Breton_(49068069128)_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:Hearing_of_Commissioner-designate_Thierry_Breton_%2849068069128%29_%28cropped%29.jpg)"
 }
