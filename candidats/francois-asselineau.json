@@ -8,7 +8,103 @@
   "declare_le": null,
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/francois-asselineau.jpg",
   "parrainages": null,
-  "en_bref": "Fondateur et président de l'UPR, parti souverainiste qui prône la sortie de l'UE, de l'euro et de l'OTAN. Candidat en 2017 (0,92 %), il n'avait pas obtenu ses parrainages en 2012 ni en 2022. Il est de nouveau candidat pour 2027. Il a été renvoyé devant le tribunal correctionnel pour harcèlement et agressions sexuels sur deux collaborateurs, ce qu'il conteste.",
+  "en_bref": "François Asselineau est un ancien haut fonctionnaire du ministère des Finances. En 2007, il a fondé l'UPR (Union populaire républicaine), un parti qui veut faire sortir la France de l'Union européenne. Il veut aussi quitter l'euro pour revenir au franc et quitter l'OTAN, l'alliance militaire occidentale. Il a lancé sa campagne fin mars 2026. Il cherche encore les 500 signatures d'élus nécessaires pour se présenter.",
+  "bio": "François Asselineau a fait ses études à HEC, une école de commerce, puis à l'ENA (École nationale d'administration), l'école qui forme les hauts fonctionnaires. Il est devenu inspecteur général des finances, un poste de contrôle au ministère des Finances. Dans les années 1990 et 2000, il a travaillé dans les cabinets de plusieurs responsables de droite, dont Charles Pasqua dans les Hauts-de-Seine.\n\nIl a été porte-parole du RPF (Rassemblement pour la France) à partir de 1999. Il a ensuite été membre de l'UMP (la droite de l'époque) et a siégé au Conseil de Paris, puis il a quitté ce parti. Le 25 mars 2007, il a fondé l'UPR, dont il est toujours le président. Candidat à la présidentielle de 2017, il a obtenu 0,92 % des voix. En 2012 et en 2022, il n'a pas pu se présenter, faute d'avoir réuni assez de signatures d'élus.\n\nFin mars 2026, il a lancé sa campagne pour la présidentielle de 2027. Son projet tient en trois mots : sortir de l'Union européenne (le « Frexit »), de l'euro et de l'OTAN. Son parti veut aussi protéger les services publics et organiser plus de référendums. Le programme détaillé pour 2027 n'était pas encore publié mi-décembre 2026.\n\nEn décembre 2026, l'UPR appelle les maires et les autres élus à lui donner leur parrainage. Il en faut 500 pour être candidat.",
+  "parcours": [
+    {
+      "debut": "1993",
+      "fin": "1994",
+      "fonction": "Conseiller pour les affaires internationales de Gérard Longuet, ministre de l'Industrie"
+    },
+    {
+      "debut": "1995",
+      "fin": "1995",
+      "fonction": "Directeur de cabinet de Françoise de Panafieu, ministre du Tourisme"
+    },
+    {
+      "debut": "1996",
+      "fin": "1997",
+      "fonction": "Directeur de cabinet d'Hervé de Charette au ministère des Affaires étrangères"
+    },
+    {
+      "debut": "2001",
+      "fin": "2004",
+      "fonction": "Directeur de cabinet de Charles Pasqua au conseil général des Hauts-de-Seine"
+    },
+    {
+      "debut": "2007-03-25",
+      "fin": null,
+      "fonction": "Fondateur et président de l'Union populaire républicaine (UPR)"
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Union européenne",
+      "position": "Il veut que la France sorte de l'Union européenne, ce qu'il appelle le « Frexit ». Son parti écrit que « Le Frexit permettra de rétablir la démocratie en mettant fin aux injonctions de la Commission européenne ».",
+      "evolution": null,
+      "source": {
+        "nom": "UPR (site du parti) — Le Frexit",
+        "url": "https://www.upr.fr/le-frexit",
+        "date": "2026-12-15"
+      },
+      "axe": "international"
+    },
+    {
+      "sujet": "Guerre en Ukraine et OTAN",
+      "position": "Il veut que la France quitte l'OTAN. Il critique le coût de l'aide à l'Ukraine, qui risque selon lui d'entraîner l'Europe dans un conflit direct avec la Russie, et juge que les sanctions contre la Russie ont un « effet boomerang » sur l'économie européenne.",
+      "evolution": null,
+      "source": {
+        "nom": "UPR (site du parti) — François Asselineau invité de Nicolas Stoquer sur GP-TV",
+        "url": "https://upr.fr/medias/francois-asselineau-invite-de-nicolas-stoquer-sur-gp-tv-13-07-2026",
+        "date": "2026-07-13"
+      },
+      "axe": "international"
+    },
+    {
+      "sujet": "Euro",
+      "position": "Il veut quitter l'euro et revenir au franc. Son parti estime que « L'euro est voué à exploser comme toutes les monnaies plurinationales du monde dans l'histoire ».",
+      "evolution": null,
+      "source": {
+        "nom": "UPR (site du parti) — Le retour au franc",
+        "url": "https://www.upr.fr/le-retour-au-franc",
+        "date": "2026-12-15"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Services publics",
+      "position": "Il veut arrêter les privatisations et renationaliser de grandes entreprises comme EDF, la SNCF, La Poste, les autoroutes ou la distribution de l'eau. Son parti propose de protéger les services publics dans la Constitution.",
+      "evolution": null,
+      "source": {
+        "nom": "UPR (site du parti) — Le Frexit",
+        "url": "https://www.upr.fr/le-frexit",
+        "date": "2026-12-15"
+      },
+      "axe": "services_publics"
+    },
+    {
+      "sujet": "Agriculture",
+      "position": "Son parti défend une agriculture familiale, biologique ou raisonnée, et les circuits courts entre producteurs et consommateurs. Il propose d'interdire les OGM (plantes génétiquement modifiées), y compris dans la nourriture des animaux.",
+      "evolution": null,
+      "source": {
+        "nom": "UPR (site du parti) — Le Frexit",
+        "url": "https://www.upr.fr/le-frexit",
+        "date": "2026-12-15"
+      },
+      "axe": "ecologie"
+    },
+    {
+      "sujet": "Référendums et vote blanc",
+      "position": "Il veut créer le RIC (référendum d'initiative citoyenne), qui permettrait aux citoyens de demander eux-mêmes un vote. Son parti veut aussi reconnaître le vote blanc et organiser de grands référendums, notamment sur l'immigration, la dette et le nucléaire.",
+      "evolution": null,
+      "source": {
+        "nom": "UPR (site du parti) — page d'accueil",
+        "url": "https://www.upr.fr/",
+        "date": "2026-12-15"
+      },
+      "axe": "autres"
+    }
+  ],
   "controverses": [
     {
       "titre": "Renvoi en procès pour harcèlement sexuel et agressions sexuelles sur deux anciens collaborateurs",
@@ -53,6 +149,21 @@
       "nom": "franceinfo — François Asselineau renvoyé devant le tribunal correctionnel",
       "url": "https://www.franceinfo.fr/politique/francois-asselineau/info-franceinfo-francois-asselineau-finalement-renvoye-devant-le-tribunal-correctionnel-notamment-pour-harcelement-sexuel-et-agressions-sexuelles-sur-deux-collaborateurs_8002061.html",
       "date": "2026-05-20"
+    },
+    {
+      "nom": "ICI — Présidentielle 2027 : qui sont les candidats déclarés ? (mis à jour le 14/12/2026)",
+      "url": "https://www.ici.fr/infos/politique/presidentielle-2027-qui-sont-les-candidats-declares-1598133",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Public Sénat — Asselineau, partisan du « Frexit » et candidat inattendu à l'élection",
+      "url": "https://www.publicsenat.fr/article/politique/asselineau-partisan-du-frexit-et-candidat-inattendu-a-l-election-56898",
+      "date": "2017-03-10"
+    },
+    {
+      "nom": "UPR — Présidentielle 2027 : parrainez François Asselineau en ligne directe !",
+      "url": "https://www.upr.fr/actualites/presidentielle-2027-parrainez-francois-asselineau-en-ligne-directe",
+      "date": "2026-12-13"
     }
   ],
   "positionnement": {
@@ -88,6 +199,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-15T01:01:00+01:00",
+  "mis_a_jour": "2026-12-15T08:51:38+01:00",
   "photo_source": "Wikimedia Commons — fichier « François_ASSELINEAU.jpg » (https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_ASSELINEAU.jpg)"
 }
