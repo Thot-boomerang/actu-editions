@@ -8,7 +8,7 @@
   "declare_le": "2026-07-07",
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/marine-le-pen.jpg",
   "parrainages": null,
-  "en_bref": "Députée du Pas-de-Calais depuis 2017 et ancienne présidente du Front national, devenu Rassemblement national (RN, extrême droite), Marine Le Pen est la candidate du RN à la présidentielle de 2027. Elle a annoncé sa candidature le 7 juillet 2026 sur TF1, après sa condamnation en appel dans l'affaire des assistants parlementaires du FN. Son pourvoi en cassation suspend sa peine ; la Cour de cassation examine ses questions prioritaires de constitutionnalité le mercredi 16 décembre 2026. Elle a déjà atteint le second tour en 2017 et en 2022, et annonce qu'elle nommerait Jordan Bardella Premier ministre.",
+  "en_bref": "Marine Le Pen est députée du Pas-de-Calais. Elle a dirigé de 2011 à 2021 le Front national, devenu le RN (Rassemblement national, extrême droite). Elle veut un référendum sur l'immigration et baisser la TVA sur l'énergie. Déjà au second tour en 2017 et 2022, elle est candidate depuis le 7 juillet 2026, jour de sa condamnation en appel : son recours devant la Cour de cassation suspend sa peine. Elle nommerait Jordan Bardella Premier ministre.",
   "bio": "Marine Le Pen est née le 5 août 1968 à Neuilly-sur-Seine (Hauts-de-Seine). Avocate de formation, elle est la fille de Jean-Marie Le Pen, fondateur du Front national (FN), avec qui elle a ensuite rompu.\n\nDéputée européenne de 2004 à 2017, elle prend la tête du FN en 2011 et le rebaptise Rassemblement national. Elle quitte la présidence du parti en 2021 ; Jordan Bardella lui succède en novembre 2022. Candidate à l'élection présidentielle, elle accède au second tour en 2017 puis en 2022, où elle obtient 41,45 % des suffrages exprimés face à Emmanuel Macron.\n\nÉlue députée de la 11e circonscription du Pas-de-Calais en 2017, réélue en 2022 et en 2024, elle préside le groupe RN à l'Assemblée nationale de juin 2022 à octobre 2026, date à laquelle Sébastien Chenu prend la présidence du groupe.\n\nLe 7 juillet 2026, la cour d'appel de Paris la condamne pour détournement de fonds publics européens à trois ans de prison dont un an ferme aménageable, 100 000 euros d'amende et 45 mois d'inéligibilité dont 15 ferme. Elle se pourvoit en cassation, annonce sa candidature le soir même sur TF1 et lance sa campagne au congrès du RN à Orléans, les 24 et 25 octobre 2026.",
   "parcours": [
     {
@@ -45,6 +45,58 @@
       "debut": "2026-07-07",
       "fin": null,
       "fonction": "Candidate du Rassemblement national à l'élection présidentielle de 2027"
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Révision de la Constitution par référendum",
+      "position": "Elle estime que « si les Français décident de modifier leur Constitution, personne ne peut les empêcher » et que « le Conseil constitutionnel n'est pas un contre-pouvoir au peuple ». Elle veut réviser la Constitution par référendum au titre de l'article 11, voie que Richard Ferrand, président du Conseil constitutionnel, juge inexistante.",
+      "evolution": null,
+      "source": {
+        "nom": "France 24 (AFP) — Référendum : le président du Conseil constitutionnel s'oppose aux projets de Le Pen",
+        "url": "https://www.france24.com/fr/info-en-continu/20261013-r%C3%A9f%C3%A9rendum-le-pr%C3%A9sident-du-conseil-constitutionnel-s-oppose-aux-projets-de-le-pen-col%C3%A8re-au-rn",
+        "date": "2026-10-13"
+      }
+    },
+    {
+      "sujet": "Son éligibilité",
+      "position": "Elle affirme : « Une cassation reconnaîtrait que le droit a été mal appliqué », et juge que sa peine serait « purgée » si l'arrêt d'appel est confirmé.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Dans une interview à Valeurs actuelles, Marine Le Pen assure qu'il n'y a « aucune chance » qu'elle ne soit pas candidate",
+        "url": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "sujet": "Union européenne",
+      "position": "Elle veut transformer l'UE en « Europe des nations » et propose une alliance de la France, de l'Italie et de l'Espagne pour peser au Conseil, avec la perspective d'une minorité de blocage.",
+      "evolution": null,
+      "source": {
+        "nom": "Toute l'Europe — À Rome, Marine Le Pen et Giorgia Meloni plaident pour un rapprochement des droites européennes",
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/a-rome-marine-le-pen-et-giorgia-meloni-plaident-pour-un-rapprochement-des-droites-europeennes/",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "sujet": "Normes environnementales",
+      "position": "Elle dénonce une « idéologie de l'écologie punitive » et juge que de nombreux problèmes environnementaux seront réglés par le progrès technologique.",
+      "evolution": null,
+      "source": {
+        "nom": "France 24 (AFP) — Le Pen veut un référendum pour retirer le « principe de précaution » de la Constitution",
+        "url": "https://www.france24.com/fr/info-en-continu/20261202-environnement-le-pen-veut-un-r%C3%A9f%C3%A9rendum-pour-retirer-le-principe-de-pr%C3%A9caution-de-la-constitution",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "sujet": "Immigration en outre-mer",
+      "position": "À Mayotte, elle défend la fin du droit du sol, « zéro régularisation » et menace de couper l'aide au développement aux Comores.",
+      "evolution": null,
+      "source": {
+        "nom": "France 24 (AFP) — Marine Le Pen en déplacement à Mayotte pour relancer le thème de l'immigration",
+        "url": "https://www.france24.com/fr/france/20261212-marine-le-pen-en-d%C3%A9placement-%C3%A0-mayotte-pour-relancer-le-th%C3%A8me-de-l-immigration",
+        "date": "2026-12-12"
+      }
     }
   ],
   "programme": [
@@ -1069,58 +1121,6 @@
       }
     }
   ],
-  "positions": [
-    {
-      "sujet": "Révision de la Constitution par référendum",
-      "position": "Elle estime que « si les Français décident de modifier leur Constitution, personne ne peut les empêcher » et que « le Conseil constitutionnel n'est pas un contre-pouvoir au peuple ». Elle veut réviser la Constitution par référendum au titre de l'article 11, voie que Richard Ferrand, président du Conseil constitutionnel, juge inexistante.",
-      "evolution": null,
-      "source": {
-        "nom": "France 24 (AFP) — Référendum : le président du Conseil constitutionnel s'oppose aux projets de Le Pen",
-        "url": "https://www.france24.com/fr/info-en-continu/20261013-r%C3%A9f%C3%A9rendum-le-pr%C3%A9sident-du-conseil-constitutionnel-s-oppose-aux-projets-de-le-pen-col%C3%A8re-au-rn",
-        "date": "2026-10-13"
-      }
-    },
-    {
-      "sujet": "Son éligibilité",
-      "position": "Elle affirme : « Une cassation reconnaîtrait que le droit a été mal appliqué », et juge que sa peine serait « purgée » si l'arrêt d'appel est confirmé.",
-      "evolution": null,
-      "source": {
-        "nom": "franceinfo — Dans une interview à Valeurs actuelles, Marine Le Pen assure qu'il n'y a « aucune chance » qu'elle ne soit pas candidate",
-        "url": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html",
-        "date": "2026-12-02"
-      }
-    },
-    {
-      "sujet": "Union européenne",
-      "position": "Elle veut transformer l'UE en « Europe des nations » et propose une alliance de la France, de l'Italie et de l'Espagne pour peser au Conseil, avec la perspective d'une minorité de blocage.",
-      "evolution": null,
-      "source": {
-        "nom": "Toute l'Europe — À Rome, Marine Le Pen et Giorgia Meloni plaident pour un rapprochement des droites européennes",
-        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/a-rome-marine-le-pen-et-giorgia-meloni-plaident-pour-un-rapprochement-des-droites-europeennes/",
-        "date": "2026-12-06"
-      }
-    },
-    {
-      "sujet": "Normes environnementales",
-      "position": "Elle dénonce une « idéologie de l'écologie punitive » et juge que de nombreux problèmes environnementaux seront réglés par le progrès technologique.",
-      "evolution": null,
-      "source": {
-        "nom": "France 24 (AFP) — Le Pen veut un référendum pour retirer le « principe de précaution » de la Constitution",
-        "url": "https://www.france24.com/fr/info-en-continu/20261202-environnement-le-pen-veut-un-r%C3%A9f%C3%A9rendum-pour-retirer-le-principe-de-pr%C3%A9caution-de-la-constitution",
-        "date": "2026-12-02"
-      }
-    },
-    {
-      "sujet": "Immigration en outre-mer",
-      "position": "À Mayotte, elle défend la fin du droit du sol, « zéro régularisation » et menace de couper l'aide au développement aux Comores.",
-      "evolution": null,
-      "source": {
-        "nom": "France 24 (AFP) — Marine Le Pen en déplacement à Mayotte pour relancer le thème de l'immigration",
-        "url": "https://www.france24.com/fr/france/20261212-marine-le-pen-en-d%C3%A9placement-%C3%A0-mayotte-pour-relancer-le-th%C3%A8me-de-l-immigration",
-        "date": "2026-12-12"
-      }
-    }
-  ],
   "controverses": [
     {
       "titre": "Affaire des assistants parlementaires du FN au Parlement européen",
@@ -1460,6 +1460,6 @@
       "date": "2026-12-11"
     }
   },
-  "mis_a_jour": "2026-12-15T01:00:00+01:00",
+  "mis_a_jour": "2026-12-15T08:39:13+01:00",
   "photo_source": "Wikimedia Commons — fichier « Marine_Le_Pen_2025_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_2025_%28cropped%29.jpg)"
 }
