@@ -8,7 +8,103 @@
   "declare_le": null,
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/thierry-breton.jpg",
   "parrainages": null,
-  "en_bref": "Ancien commissaire européen (2019-2024), ancien ministre de l'Économie et ancien patron d'entreprises (France Télécom, Atos). Le 9 novembre 2026 sur France Inter, il a dit attendre de « voir ce qui émerge dans le bloc central » : « On verra, je ne ferme pas la porte ». Il n'est pas déclaré.",
+  "en_bref": "Thierry Breton a dirigé de grandes entreprises, comme France Télécom et Atos. Il a été ministre de l'Économie de 2005 à 2007, puis commissaire européen, un poste dans l'équipe qui dirige l'Union européenne, de 2019 à 2024. Il défend une Europe forte, une règle qui limite le déficit de l'État et une baisse du prix de l'énergie. Il n'est pas candidat, mais le 9 novembre 2026 il a dit : « je ne ferme pas la porte ».",
+  "bio": "Thierry Breton est né le 15 janvier 1955 à Paris. Il est ingénieur, diplômé de l'école Supélec. Il a fait l'essentiel de sa carrière à la tête de grandes entreprises : il a dirigé Thomson (électronique) de 1997 à 2002, France Télécom (devenue Orange) de 2002 à 2005, puis le groupe informatique Atos de 2009 à 2019.\n\nIl a été ministre de l'Économie, des Finances et de l'Industrie de 2005 à 2007, sous la présidence de Jacques Chirac. En 2019, Emmanuel Macron le propose comme commissaire européen. Il est chargé du Marché intérieur, qui couvre notamment le numérique et l'industrie. Il démissionne le 16 septembre 2024, en désaccord avec la présidente de la Commission européenne, Ursula von der Leyen.\n\nEn février 2026, sur France 2, il répond « Certainement pas » quand on lui demande s'il sera candidat, et dit préférer travailler à « un programme providentiel ». En mars 2026, il propose dans une tribune du journal Le Monde d'inscrire dans la Constitution une limite au déficit public. En août 2026, François Bayrou, président du MoDem (Mouvement démocrate), le cite comme un profil qui aurait sa place dans une primaire du centre.\n\nLe 9 novembre 2026, sur France Inter, il dit ne pas être candidat pour l'instant. Il attend de voir qui émerge parmi les candidats de la droite et du centre, et se dit favorable à une primaire. Il ajoute : « On verra, je ne ferme pas la porte. »",
+  "parcours": [
+    {
+      "debut": "1997",
+      "fin": "2002",
+      "fonction": "PDG de Thomson"
+    },
+    {
+      "debut": "2002",
+      "fin": "2005",
+      "fonction": "PDG de France Télécom"
+    },
+    {
+      "debut": "2005-02",
+      "fin": "2007-05",
+      "fonction": "Ministre de l'Économie, des Finances et de l'Industrie"
+    },
+    {
+      "debut": "2009",
+      "fin": "2019",
+      "fonction": "PDG d'Atos"
+    },
+    {
+      "debut": "2019-12-01",
+      "fin": "2024-09-16",
+      "fonction": "Commissaire européen chargé du Marché intérieur"
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Déficit public",
+      "position": "Il veut inscrire dans la Constitution une « règle d'or » qui ramènerait le déficit public à 1 % du PIB (la richesse produite par le pays) d'ici 2032. Selon lui, cette règle doit être « opposable à tous les gouvernements ».",
+      "evolution": null,
+      "source": {
+        "nom": "Public Sénat — Écartée par Sébastien Lecornu, la règle d'or budgétaire est-elle une solution réaliste pour limiter le déficit public ?",
+        "url": "https://www.publicsenat.fr/actualites/economie/ecartee-par-sebastien-lecornu-la-regle-dor-budgetaire-est-elle-une-solution-realiste-pour-limiter-le-deficit-public",
+        "date": "2026-05-07"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Retraites",
+      "position": "Il juge que freiner la hausse des pensions des retraités est une « très mauvaise idée ». Il préfère baisser les dépenses publiques de 30 à 40 milliards d'euros par an, notamment sur les retraites, la fonction publique territoriale et l'organisation administrative locale.",
+      "evolution": null,
+      "source": {
+        "nom": "Économie Matin — Retraites : Thierry Breton vent debout contre une plus grande contribution des retraités",
+        "url": "https://www.economiematin.fr/retraites-thierry-breton-vent-debout-contre-grande-contribution-retraites",
+        "date": "2026-08-17"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Pouvoir d'achat",
+      "position": "Il estime qu'il y a « un problème absolument majeur en France de pouvoir d'achat ». Il demande au gouvernement de « faire un geste », notamment sur le smic (le salaire minimum).",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Présidentielle 2027 : Thierry Breton « ne ferme pas la porte » à une candidature",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/thierry-breton-ne-ferme-pas-la-porte-a-une-candidature-pour-l-election-presidentielle-en-2027_8274176.html",
+        "date": "2026-11-09"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Énergie",
+      "position": "Il appelle la France et les autres pays européens à agir pour « faire baisser le coût de l'énergie en Europe ».",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Présidentielle 2027 : Thierry Breton « ne ferme pas la porte » à une candidature",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/thierry-breton-ne-ferme-pas-la-porte-a-une-candidature-pour-l-election-presidentielle-en-2027_8274176.html",
+        "date": "2026-11-09"
+      },
+      "axe": "ecologie"
+    },
+    {
+      "sujet": "Europe",
+      "position": "Il affirme : « Nous avons besoin d'une Europe forte ». Il reproche au RN (Rassemblement national) et à LFI (La France insoumise) de vouloir, selon lui, affaiblir la place de la France dans les institutions européennes.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Présidentielle 2027 : Thierry Breton « ne ferme pas la porte » à une candidature",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/thierry-breton-ne-ferme-pas-la-porte-a-une-candidature-pour-l-election-presidentielle-en-2027_8274176.html",
+        "date": "2026-11-09"
+      },
+      "axe": "international"
+    },
+    {
+      "sujet": "Défense européenne",
+      "position": "Il veut que les pays européens construisent ensemble des équipements communs, notamment dans l'espace, comme des satellites. Il ne croit pas à une armée européenne unique : « Je ne dis surtout pas qu'on va vers une armée européenne commune. »",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — « Un programme providentiel et non pas un homme providentiel », explique Thierry Breton",
+        "url": "https://www.franceinfo.fr/politique/presidentielle-2027-un-programme-providentiel-et-non-pas-un-homme-providentiel-c-est-sur-quoi-j-essaye-de-travailler-modestement-a-mon-niveau-explique-thierry-breton-ex-commissaire-europeen-au-marche-interieur_7808978.html",
+        "date": "2026-02-16"
+      },
+      "axe": "international"
+    }
+  ],
   "controverses": [
     {
       "titre": "Soupçons de conflit d'intérêts lors de sa nomination à la Commission européenne (2019)",
@@ -48,6 +144,26 @@
       "nom": "LCP — Présidentielle 2027 : la liste des candidats déclarés et potentiels",
       "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
       "date": "2026-12-03"
+    },
+    {
+      "nom": "Le JDD — « On va voir ce qui émerge » : Thierry Breton n'exclut pas une candidature à la présidentielle",
+      "url": "https://www.lejdd.fr/politique/on-va-voir-ce-qui-emerge-thierry-breton-nexclut-pas-une-candidature-a-la-presidentielle-188253",
+      "date": "2026-11-10"
+    },
+    {
+      "nom": "franceinfo — François Bayrou souhaite une grande primaire entre « tous ceux qui rejettent les extrêmes »",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/pour-la-presidentielle-de-2027-francois-bayrou-souhaite-une-grande-primaire-entre-tous-ceux-qui-rejettent-les-extremes-pour-designer-un-candidat-unique_8141312.html",
+      "date": "2026-08-10"
+    },
+    {
+      "nom": "franceinfo — « Un programme providentiel et non pas un homme providentiel », explique Thierry Breton",
+      "url": "https://www.franceinfo.fr/politique/presidentielle-2027-un-programme-providentiel-et-non-pas-un-homme-providentiel-c-est-sur-quoi-j-essaye-de-travailler-modestement-a-mon-niveau-explique-thierry-breton-ex-commissaire-europeen-au-marche-interieur_7808978.html",
+      "date": "2026-02-16"
+    },
+    {
+      "nom": "Wikipédia — Thierry Breton (naissance, études, dates des fonctions)",
+      "url": "https://fr.wikipedia.org/wiki/Thierry_Breton",
+      "date": "2026-12-15"
     }
   ],
   "positionnement": {
@@ -88,6 +204,6 @@
     ],
     "note": "Candidat sans étiquette : pas de note d'experts ni de classement de parti."
   },
-  "mis_a_jour": "2026-12-15T07:38:00+01:00",
+  "mis_a_jour": "2026-12-15T08:54:56+01:00",
   "photo_source": "Wikimedia Commons — fichier « Hearing_of_Commissioner-designate_Thierry_Breton_(49068069128)_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:Hearing_of_Commissioner-designate_Thierry_Breton_%2849068069128%29_%28cropped%29.jpg)"
 }
