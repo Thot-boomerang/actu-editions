@@ -30,6 +30,7 @@
         {
           "candidat": "marine-le-pen",
           "option": "maintenir",
+          "formulation": "Garder armes défensives et formation, arrêter l'aide financière en six mois",
           "precision": "Elle maintiendrait la formation, les armes défensives et l'aide humanitaire, mais arrêterait l'aide financière bilatérale dans les six mois.",
           "statut": "position",
           "source": {
@@ -41,6 +42,7 @@
         {
           "candidat": "jean-luc-melenchon",
           "option": "maintenir",
+          "formulation": "Poursuivre l'aide financière et les livraisons d'armes tant que dure la guerre",
           "precision": "Selon l'accord LFI-Écologistes conclu pour soutenir sa candidature : aide financière et livraison d'armes tant que dure la guerre.",
           "statut": "position",
           "source": {
@@ -52,6 +54,7 @@
         {
           "candidat": "raphael-glucksmann",
           "option": "augmenter",
+          "formulation": "Augmenter l'aide : bouclier antiaérien et usage des avoirs russes gelés",
           "precision": "Avec un bouclier antiaérien et l'usage des avoirs russes gelés.",
           "statut": "position",
           "source": {
@@ -76,6 +79,7 @@
         {
           "candidat": "edouard-philippe",
           "option": "maintenir",
+          "formulation": "Maintenir le soutien à l'Ukraine, sans hausse chiffrée de l'aide",
           "precision": "Le programme promet un « soutien inébranlable » à l'Ukraine, sans chiffrer de hausse de l'aide.",
           "statut": "position",
           "source": {
@@ -87,6 +91,7 @@
         {
           "candidat": "gabriel-attal",
           "option": "maintenir",
+          "formulation": "Maintenir l'aide en la finançant par les avoirs russes gelés",
           "precision": "Le soutien serait financé par les avoirs russes gelés ; pas de hausse chiffrée de l'aide militaire.",
           "statut": "position",
           "source": {
@@ -98,6 +103,7 @@
         {
           "candidat": "dominique-de-villepin",
           "option": "maintenir",
+          "formulation": "Pérenniser l'aide financière et militaire via un conseil de sécurité européen",
           "precision": "Pérenniser le soutien financier et de défense, dans le cadre d'un conseil de sécurité européen (proposition 98).",
           "statut": "position",
           "source": {
@@ -119,6 +125,7 @@
         {
           "candidat": "nicolas-dupont-aignan",
           "option": "arreter",
+          "formulation": "Mettre fin aux aides à l'Ukraine, estimées à 7 milliards d'euros par an",
           "precision": "Mettre fin aux aides à l'Ukraine, chiffrées à 7 milliards d'euros par an.",
           "statut": "position",
           "source": {
@@ -130,6 +137,7 @@
         {
           "candidat": "florian-philippot",
           "option": "arreter",
+          "formulation": "Arrêter l'aide et couper les financements versés à l'Ukraine",
           "precision": "Cesser d'« entretenir la guerre » et couper les financements à l'Ukraine.",
           "statut": "position",
           "source": {
@@ -141,6 +149,7 @@
         {
           "candidat": "francois-asselineau",
           "option": "arreter",
+          "formulation": "Arrêter tout versement et toute livraison d'armes dès son élection",
           "precision": "Arrêt de tout versement financier et de toute livraison d'armes dès son élection.",
           "statut": "position",
           "source": {
@@ -189,6 +198,7 @@
         {
           "candidat": "marine-le-pen",
           "option": "sortir-commandement",
+          "formulation": "Quitter le commandement militaire intégré, mais rester dans l'OTAN",
           "statut": "position",
           "source": {
             "nom": "franceinfo — Jean-Noël Barrot dénonce la volonté de Jean-Luc Mélenchon et de Marine Le Pen de « faire sortir » la France de l'Otan",
@@ -199,6 +209,7 @@
         {
           "candidat": "jean-luc-melenchon",
           "option": "sortir-organisation",
+          "formulation": "Quitter le commandement intégré tout de suite, puis l'OTAN par étapes",
           "precision": "D'abord le commandement intégré, immédiatement, puis l'organisation par étapes.",
           "statut": "position",
           "source": {
@@ -210,6 +221,7 @@
         {
           "candidat": "edouard-philippe",
           "option": "rester-pilier-europeen",
+          "formulation": "Faire dépenser aux Européens de l'OTAN 1 % de leur richesse en armes européennes",
           "precision": "Il propose que les membres européens de l'OTAN consacrent au moins 1 % de leur PIB à des équipements produits en Europe.",
           "statut": "position",
           "source": {
@@ -221,6 +233,7 @@
         {
           "candidat": "bruno-retailleau",
           "option": "rester-pilier-europeen",
+          "formulation": "Rester et européaniser l'OTAN, avec des alliances de défense entre Européens",
           "precision": "Rester dans l'OTAN en l'européanisant, avec des alliances bilatérales de défense entre Européens.",
           "statut": "position",
           "source": {
@@ -232,6 +245,7 @@
         {
           "candidat": "eric-zemmour",
           "option": "sortir-commandement",
+          "formulation": "Quitter le commandement intégré, en restant dans l'OTAN",
           "precision": "Position de sa campagne de 2022, sans déclaration plus récente trouvée.",
           "statut": "position",
           "source": {
@@ -243,6 +257,7 @@
         {
           "candidat": "dominique-de-villepin",
           "option": "rester-pilier-europeen",
+          "formulation": "Rester et doter l'Europe d'un état-major militaire commun",
           "precision": "Avec un état-major européen (proposition 88).",
           "statut": "position",
           "source": {
@@ -254,6 +269,7 @@
         {
           "candidat": "nicolas-dupont-aignan",
           "option": "sortir-commandement",
+          "formulation": "Quitter le commandement intégré pour retrouver une indépendance militaire",
           "statut": "position",
           "source": {
             "nom": "Debout la France — Projet : Défense nationale (livret du 15/04/2025)",
@@ -274,6 +290,7 @@
         {
           "candidat": "florian-philippot",
           "option": "sortir-organisation",
+          "formulation": "Sortir complètement de l'OTAN, comme de l'Union européenne",
           "statut": "position",
           "source": {
             "nom": "Les Patriotes — Projet pour la France, édition 2026-2027 (PDF)",
@@ -284,6 +301,7 @@
         {
           "candidat": "francois-asselineau",
           "option": "sortir-organisation",
+          "formulation": "Sortir de l'OTAN, comme de l'Union européenne et de l'euro",
           "statut": "position",
           "source": {
             "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déclarés ?",
@@ -294,6 +312,7 @@
         {
           "candidat": "jordan-bardella",
           "option": "rester",
+          "formulation": "Rester dans le commandement intégré tant que dure la guerre en Ukraine",
           "precision": "Déclaration de mars 2024 : il refuse une sortie du commandement intégré tant que la guerre en Ukraine dure.",
           "statut": "position",
           "source": {
@@ -332,6 +351,7 @@
         {
           "candidat": "marine-le-pen",
           "option": "moins-integration",
+          "formulation": "Rester dans l'UE, plafonner la contribution française, refuser tout élargissement",
           "precision": "Elle ne propose pas de quitter l'UE.",
           "statut": "position",
           "source": {
@@ -343,6 +363,7 @@
         {
           "candidat": "jean-luc-melenchon",
           "option": "moins-integration",
+          "formulation": "Faire voter par le Parlement la suspension de certaines règles européennes",
           "precision": "Sans sortir de l'UE ni de l'euro : le Parlement votera la suspension de certaines règles européennes.",
           "statut": "position",
           "source": {
@@ -354,6 +375,7 @@
         {
           "candidat": "david-lisnard",
           "option": "moins-integration",
+          "formulation": "Négocier un nouveau traité qui redéfinit les compétences de l'UE",
           "precision": "Négocier un traité redéfinissant les compétences de l'UE, sans fédéralisme ni repli national ; il exclut de sortir de l'UE.",
           "statut": "position",
           "source": {
@@ -365,6 +387,7 @@
         {
           "candidat": "raphael-glucksmann",
           "option": "plus-integration",
+          "formulation": "Étendre le vote à la majorité dans l'UE à la politique étrangère et aux impôts",
           "precision": "Majorité qualifiée étendue au Conseil de l'UE, dont la politique étrangère et la fiscalité.",
           "statut": "position",
           "source": {
@@ -400,6 +423,7 @@
         {
           "candidat": "bruno-retailleau",
           "option": "moins-integration",
+          "formulation": "Ne faire primer le droit européen que s'il respecte la Constitution",
           "precision": "Il veut que le droit européen ne prime sur la loi que s'il respecte la Constitution et la répartition des compétences ; il écarte un « Frexit juridique ».",
           "statut": "position",
           "source": {
@@ -411,6 +435,7 @@
         {
           "candidat": "eric-zemmour",
           "option": "moins-integration",
+          "formulation": "Faire primer la loi française et soumettre les traités européens à référendum",
           "precision": "Programme de 2022 : faire primer les lois nationales sur le droit européen et soumettre à référendum les traités européens et l'élargissement.",
           "statut": "position",
           "source": {
@@ -422,6 +447,7 @@
         {
           "candidat": "gabriel-attal",
           "option": "plus-integration",
+          "formulation": "Bâtir une fédération européenne autour de huit à dix pays volontaires",
           "precision": "Des « États-Unis d'Europe » avec un fédéralisme assumé sur l'économie, autour de huit à dix pays volontaires.",
           "statut": "position",
           "source": {
@@ -433,6 +459,7 @@
         {
           "candidat": "dominique-de-villepin",
           "option": "plus-integration",
+          "formulation": "Créer avec des pays volontaires un conseil de sécurité européen",
           "precision": "Par un pacte entre États volontaires : un « conseil de sécurité européen » votant en commun sur la souveraineté (proposition 87).",
           "statut": "position",
           "source": {
@@ -444,6 +471,7 @@
         {
           "candidat": "nicolas-dupont-aignan",
           "option": "quitter",
+          "formulation": "Dissoudre l'UE avec d'autres États plutôt que la quitter seul",
           "precision": "Propose une dissolution de l'UE avec d'autres États plutôt qu'une sortie isolée.",
           "statut": "position",
           "source": {
@@ -455,6 +483,7 @@
         {
           "candidat": "florian-philippot",
           "option": "quitter",
+          "formulation": "Sortir de l'Union européenne et abandonner l'euro",
           "precision": "Sortie de l'UE et de l'euro (Frexit).",
           "statut": "position",
           "source": {
@@ -466,6 +495,7 @@
         {
           "candidat": "francois-asselineau",
           "option": "quitter",
+          "formulation": "Sortir de l'Union européenne, de l'euro et de l'OTAN",
           "statut": "position",
           "source": {
             "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déclarés ?",
@@ -476,6 +506,7 @@
         {
           "candidat": "jordan-bardella",
           "option": "moins-integration",
+          "formulation": "Réduire de moitié ce que la France verse net au budget de l'UE",
           "precision": "Il propose de réduire de moitié la contribution nette de la France au budget de l'UE.",
           "statut": "position",
           "source": {
@@ -510,6 +541,7 @@
         {
           "candidat": "marine-le-pen",
           "option": "non",
+          "formulation": "Garder l'usage exclusif de l'arme nucléaire, sans aucune mutualisation",
           "statut": "position",
           "source": {
             "nom": "Site de campagne de Marine Le Pen — Discours de Marine Le Pen à Orléans",
@@ -520,6 +552,7 @@
         {
           "candidat": "raphael-glucksmann",
           "option": "oui",
+          "formulation": "Étendre la protection nucléaire française aux partenaires européens",
           "precision": "L'article ne dit pas s'il partagerait la décision.",
           "statut": "position",
           "source": {
@@ -531,6 +564,7 @@
         {
           "candidat": "gabriel-attal",
           "option": "oui",
+          "formulation": "Étendre la dissuasion à l'Europe, la décision restant à la France",
           "precision": "La décision resterait française : selon la fiche de la mesure, la France reste « seule maîtresse de sa dissuasion ».",
           "statut": "position",
           "source": {
@@ -542,6 +576,7 @@
         {
           "candidat": "florian-philippot",
           "option": "non",
+          "formulation": "Refuser tout partage de la dissuasion nucléaire avec l'Europe",
           "statut": "position",
           "source": {
             "nom": "Les Patriotes — Projet pour la France, édition 2026-2027 (PDF)",
@@ -552,6 +587,7 @@
         {
           "candidat": "jordan-bardella",
           "option": "non",
+          "formulation": "Garder une dissuasion nationale, sans l'étendre aux partenaires européens",
           "precision": "Communiqué commun avec Marine Le Pen, réservé sur la « dissuasion avancée » annoncée par Emmanuel Macron.",
           "statut": "position",
           "source": {
@@ -594,6 +630,7 @@
         {
           "candidat": "marine-le-pen",
           "option": "62",
+          "formulation": "Partir entre 60 et 62 ans selon l'âge du premier emploi stable",
           "precision": "60 ans et 40 annuités pour un premier emploi stable avant 20 ans ; 62 ans et 42 annuités à partir de 23 ans.",
           "statut": "position",
           "source": {
@@ -619,6 +656,7 @@
         {
           "candidat": "jean-luc-melenchon",
           "option": "60",
+          "formulation": "Partir à 60 ans à taux plein avec 40 années de cotisation",
           "precision": "À taux plein pour 40 annuités de cotisation, après abrogation de la réforme portant l'âge à 64 ans.",
           "statut": "position",
           "source": {
@@ -644,6 +682,7 @@
         {
           "candidat": "david-lisnard",
           "option": "65-plus",
+          "formulation": "Fixer l'âge légal à 65 ans, puis mêler répartition et capitalisation",
           "precision": "Âge légal à 65 ans, avant une réforme combinant répartition et capitalisation.",
           "statut": "position",
           "source": {
@@ -669,6 +708,7 @@
         {
           "candidat": "raphael-glucksmann",
           "option": "autre",
+          "formulation": "Moduler l'âge de départ selon l'espérance de vie en bonne santé",
           "precision": "Abroger la réforme de 2023 et ne plus se focaliser sur l'âge légal ; départ modulé selon l'espérance de vie en bonne santé.",
           "statut": "position",
           "source": {
@@ -680,6 +720,7 @@
         {
           "candidat": "edouard-philippe",
           "option": "65-plus",
+          "formulation": "Passer à 65 ans et 45 ans de cotisation en moins de dix ans",
           "precision": "65 ans et 45 ans de cotisation, relèvement progressif en moins de dix ans.",
           "statut": "position",
           "source": {
@@ -705,6 +746,7 @@
         {
           "candidat": "bruno-retailleau",
           "option": "autre",
+          "formulation": "Partir dès 63 ans avec une décote, taux plein à 65 ans selon l'espérance de vie",
           "precision": "Âge minimal de départ à 63 ans avec une décote de 7 % par an, taux plein à 65 ans lié à l'espérance de vie, part de capitalisation pour les jeunes.",
           "statut": "position",
           "source": {
@@ -730,6 +772,7 @@
         {
           "candidat": "eric-zemmour",
           "option": "65-plus",
+          "formulation": "Repousser l'âge à 64 voire 65 ans et passer peu à peu à la capitalisation",
           "precision": "« 64 voire 65 ans », avec un passage progressif à la retraite par capitalisation.",
           "statut": "position",
           "source": {
@@ -755,6 +798,7 @@
         {
           "candidat": "gabriel-attal",
           "option": "autre",
+          "formulation": "Supprimer l'âge légal : seule compterait la durée de cotisation",
           "precision": "Suppression de l'âge légal au profit de la seule durée de cotisation, dans un système universel.",
           "statut": "position",
           "source": {
@@ -780,6 +824,7 @@
         {
           "candidat": "dominique-de-villepin",
           "option": "autre",
+          "formulation": "Créer une retraite par points, soumise à référendum en 2028",
           "precision": "Régime par points où « chacun part à l'âge qu'il souhaite » ; réforme soumise à référendum en 2028 (propositions 161 et 162).",
           "statut": "position",
           "source": {
@@ -791,6 +836,7 @@
         {
           "candidat": "nicolas-dupont-aignan",
           "option": "62",
+          "formulation": "Garder l'âge légal au niveau actuel, 62 ans et 9 mois",
           "precision": "L'âge resterait au niveau actuel de 62 ans et 9 mois.",
           "statut": "position",
           "source": {
@@ -802,6 +848,7 @@
         {
           "candidat": "fabien-roussel",
           "option": "60",
+          "formulation": "Abroger la réforme des 64 ans, avec l'objectif d'un retour à 60 ans",
           "precision": "Abroger la réforme des 64 ans, avec un « horizon » de 60 ans.",
           "statut": "position",
           "source": {
@@ -813,6 +860,7 @@
         {
           "candidat": "anasse-kazib",
           "option": "60",
+          "formulation": "Partir à 60 ans, et à 55 ans dans les métiers pénibles",
           "precision": "55 ans pour les métiers pénibles, sans condition d'annuités.",
           "statut": "position",
           "source": {
@@ -834,6 +882,7 @@
         {
           "candidat": "jordan-bardella",
           "option": "62",
+          "formulation": "Partir entre 60 et 62 ans selon l'âge du premier emploi stable",
           "precision": "Il a coprésenté la réforme de Marine Le Pen : 60 ans pour un premier emploi stable avant 20 ans, 62 ans à partir de 23 ans.",
           "statut": "position",
           "source": {
@@ -868,6 +917,7 @@
         {
           "candidat": "marine-le-pen",
           "option": "non",
+          "formulation": "Exonérer cinq ans de cotisations patronales les hausses de salaire de 10 %",
           "precision": "Elle propose d'exonérer de cotisations patronales pendant cinq ans les hausses de salaire de 10 % jusqu'à trois Smic.",
           "statut": "position",
           "source": {
@@ -879,6 +929,7 @@
         {
           "candidat": "jean-luc-melenchon",
           "option": "forte-hausse",
+          "formulation": "Porter le SMIC à 1 700 euros net par mois",
           "precision": "SMIC à 1 700 euros net par mois.",
           "statut": "position",
           "source": {
@@ -904,6 +955,7 @@
         {
           "candidat": "david-lisnard",
           "option": "non",
+          "formulation": "Augmenter le net en baissant les cotisations, financé par des économies",
           "precision": "Augmenter le salaire net par une baisse des cotisations patronales et salariales financée par des économies ; la page ne mentionne pas le Smic.",
           "statut": "position",
           "source": {
@@ -915,6 +967,7 @@
         {
           "candidat": "raphael-glucksmann",
           "option": "forte-hausse",
+          "formulation": "Porter le SMIC à 1 700 euros net par mois",
           "precision": "SMIC à 1 700 euros net.",
           "statut": "position",
           "source": {
@@ -926,6 +979,7 @@
         {
           "candidat": "bruno-retailleau",
           "option": "non",
+          "formulation": "Baisser fortement les cotisations plutôt qu'augmenter le SMIC",
           "precision": "Il propose de « massivement baisser les charges » plutôt que d'augmenter le Smic.",
           "statut": "position",
           "source": {
@@ -937,6 +991,7 @@
         {
           "candidat": "eric-zemmour",
           "option": "non",
+          "formulation": "Supprimer la contribution sociale généralisée sur les revenus du travail",
           "precision": "Il propose de supprimer la CSG sur les revenus d'activité, sans se prononcer sur le SMIC lui-même.",
           "statut": "position",
           "source": {
@@ -948,6 +1003,7 @@
         {
           "candidat": "dominique-de-villepin",
           "option": "non",
+          "formulation": "Basculer des cotisations sur la CSG : plus de 100 euros net par mois au SMIC",
           "precision": "Basculer plus de 200 milliards de cotisations vers la CSG : plus de 100 euros nets par mois au salaire minimum ; revalorisation du SMIC confiée aux partenaires sociaux.",
           "statut": "position",
           "source": {
@@ -959,6 +1015,7 @@
         {
           "candidat": "nicolas-dupont-aignan",
           "option": "non",
+          "formulation": "Porter le SMIC à 1 600 euros net en baissant les cotisations salariales",
           "precision": "Porter le SMIC à 1 600 € net par une baisse des cotisations salariales, « pour ne pas pénaliser les entreprises ».",
           "statut": "position",
           "source": {
@@ -970,6 +1027,7 @@
         {
           "candidat": "fabien-roussel",
           "option": "forte-hausse",
+          "formulation": "Porter le SMIC à 2 200 euros brut, indexé sur l'inflation",
           "precision": "SMIC à 2 200 euros brut, indexé sur l'inflation.",
           "statut": "position",
           "source": {
@@ -981,6 +1039,7 @@
         {
           "candidat": "nathalie-arthaud",
           "option": "forte-hausse",
+          "formulation": "Porter le SMIC à 2 200 euros net, indexé sur l'inflation",
           "precision": "SMIC à 2 200 € net, indexé sur l'inflation.",
           "statut": "position",
           "source": {
@@ -992,6 +1051,7 @@
         {
           "candidat": "anasse-kazib",
           "option": "forte-hausse",
+          "formulation": "Porter le SMIC à 2 000 euros net, indexé sur l'inflation",
           "precision": "SMIC à 2 000 € net, indexé sur l'inflation.",
           "statut": "position",
           "source": {
@@ -1003,6 +1063,7 @@
         {
           "candidat": "jordan-bardella",
           "option": "non",
+          "formulation": "Exonérer de cotisations patronales les hausses de salaire de 10 %",
           "precision": "Il propose des hausses de salaire de 10 % exonérées de cotisations patronales.",
           "statut": "position",
           "source": {
@@ -1064,6 +1125,7 @@
         {
           "candidat": "jean-luc-melenchon",
           "option": "renforcer",
+          "formulation": "Rétablir et renforcer l'impôt sur la fortune, avec un volet climatique",
           "precision": "Rétablir et renforcer l'ISF avec un volet climatique.",
           "statut": "position",
           "source": {
@@ -1089,6 +1151,7 @@
         {
           "candidat": "david-lisnard",
           "option": "supprimer",
+          "formulation": "Supprimer l'impôt sur la fortune immobilière et les droits sur l'héritage direct",
           "precision": "Il propose aussi de supprimer les droits de mutation et les droits de succession en ligne directe.",
           "statut": "position",
           "source": {
@@ -1100,6 +1163,7 @@
         {
           "candidat": "raphael-glucksmann",
           "option": "renforcer",
+          "formulation": "Taxer une seule fois les plus hauts patrimoines pour 50 milliards d'euros",
           "precision": "Contribution exceptionnelle, une seule année, sur les plus hauts patrimoines (50 milliards d'euros attendus).",
           "statut": "position",
           "source": {
@@ -1111,6 +1175,7 @@
         {
           "candidat": "dominique-de-villepin",
           "option": "retablir-isf",
+          "formulation": "Rétablir un impôt sur le patrimoine proche de 2016, hors biens professionnels",
           "precision": "Barème « proche de celui de 2016 », dans un impôt unique sur le patrimoine, biens professionnels exonérés (proposition 10).",
           "statut": "position",
           "source": {
@@ -1122,6 +1187,7 @@
         {
           "candidat": "fabien-roussel",
           "option": "retablir-isf",
+          "formulation": "Rétablir l'impôt sur la fortune, sans en faire la seule ressource",
           "precision": "Il ajoute qu'un ISF seul ne suffira pas à financer ses investissements.",
           "statut": "position",
           "source": {
@@ -1156,6 +1222,7 @@
         {
           "candidat": "marine-le-pen",
           "option": "depenses",
+          "formulation": "Économiser 140 milliards nets d'ici 2032 et baisser les impôts de 30 milliards",
           "precision": "Elle vise 140 milliards d'euros d'économies nettes d'ici 2032 et 30 milliards de baisses d'impôts.",
           "statut": "position",
           "source": {
@@ -1167,6 +1234,7 @@
         {
           "candidat": "jean-luc-melenchon",
           "option": "recettes",
+          "formulation": "Lever 106,4 milliards de recettes nouvelles, dont 25 pour réduire la dette",
           "precision": "Contre-budget 2027 : 106,4 milliards d'euros de recettes nouvelles, 81,7 milliards de dépenses nouvelles, 25 milliards affectés à la dette.",
           "statut": "position",
           "source": {
@@ -1178,6 +1246,7 @@
         {
           "candidat": "david-lisnard",
           "option": "depenses",
+          "formulation": "Baisser d'abord les dépenses et affecter 40 milliards d'économies à la dette",
           "precision": "Baisse des dépenses d'abord, avec baisse des cotisations et des impôts de production ; 40 milliards d'euros d'économies affectés à la dette.",
           "statut": "position",
           "source": {
@@ -1199,6 +1268,7 @@
         {
           "candidat": "edouard-philippe",
           "option": "depenses",
+          "formulation": "Économiser près de 150 milliards, sans aucun nouvel impôt sur cinq ans",
           "precision": "Près de 150 milliards d'euros d'économies et aucun nouvel impôt pendant le quinquennat.",
           "statut": "position",
           "source": {
@@ -1210,6 +1280,7 @@
         {
           "candidat": "bruno-retailleau",
           "option": "depenses",
+          "formulation": "Économiser 197 milliards en cinq ans, dont 56 rendus en baisses d'impôts",
           "precision": "Plan de 197 milliards d'euros d'économies sur cinq ans, dont 56 milliards rendus en baisses d'impôts et de cotisations.",
           "statut": "position",
           "source": {
@@ -1221,6 +1292,7 @@
         {
           "candidat": "gabriel-attal",
           "option": "depenses",
+          "formulation": "Économiser 150 milliards d'euros, sans hausse d'impôts pendant le mandat",
           "precision": "150 milliards d'euros d'économies, aucune hausse d'impôts pendant le mandat.",
           "statut": "position",
           "source": {
@@ -1242,6 +1314,7 @@
         {
           "candidat": "teddy-riner",
           "option": "depenses",
+          "formulation": "Réduire les dépenses et alléger les charges des entreprises",
           "precision": "Veut « dépenser moins et réinjecter mieux » et alléger les charges des entreprises.",
           "statut": "position",
           "source": {
@@ -1253,6 +1326,7 @@
         {
           "candidat": "nicolas-dupont-aignan",
           "option": "mixte",
+          "formulation": "Faire 100 milliards d'économies et 40 milliards de recettes nouvelles",
           "precision": "100 milliards d'économies et 40 milliards de recettes nouvelles (fraude, multinationales, taxes), avec des baisses d'impôts.",
           "statut": "position",
           "source": {
@@ -1264,6 +1338,7 @@
         {
           "candidat": "florian-philippot",
           "option": "depenses",
+          "formulation": "Faire des économies, dont la sortie de l'UE, sans hausse d'impôts",
           "precision": "Économies (dont la sortie de l'UE), sans hausse du niveau d'imposition.",
           "statut": "position",
           "source": {
@@ -1275,6 +1350,7 @@
         {
           "candidat": "jordan-bardella",
           "option": "depenses",
+          "formulation": "Baisser les dépenses sans hausse d'impôts et supprimer des impôts de production",
           "precision": "Il promet aussi de supprimer des impôts de production.",
           "statut": "position",
           "source": {
@@ -1309,6 +1385,7 @@
         {
           "candidat": "jean-luc-melenchon",
           "option": "garder",
+          "formulation": "Garder les 35 heures et passer à 32 heures dans les métiers pénibles ou de nuit",
           "precision": "Rétablir les 35 heures effectives (heures supplémentaires majorées) et passer aux 32 heures dans les métiers pénibles ou de nuit.",
           "statut": "position",
           "source": {
@@ -1320,6 +1397,7 @@
         {
           "candidat": "david-lisnard",
           "option": "assouplir",
+          "formulation": "Permettre à chaque entreprise de s'écarter des 35 heures par accord",
           "precision": "Chaque entreprise pourrait s'écarter de la durée légale par accord, avec un repos minimum de onze heures ; il ne propose pas de supprimer les 35 heures.",
           "statut": "position",
           "source": {
@@ -1331,6 +1409,7 @@
         {
           "candidat": "edouard-philippe",
           "option": "assouplir",
+          "formulation": "Fixer le temps de travail par accord d'entreprise, sans 35 heures obligatoires",
           "precision": "Les 35 heures ne seraient plus obligatoires ; le temps de travail serait fixé par accord d'entreprise.",
           "statut": "position",
           "source": {
@@ -1342,6 +1421,7 @@
         {
           "candidat": "bruno-retailleau",
           "option": "assouplir",
+          "formulation": "Passer de 1 607 à 1 623 heures par an et exonérer les heures au-delà",
           "precision": "Annualiser le temps de travail en passant de 1 607 à 1 623 heures par an, avec « zéro cotisation et zéro impôt » au-delà (hors CSG et CRDS).",
           "statut": "position",
           "source": {
@@ -1363,6 +1443,7 @@
         {
           "candidat": "teddy-riner",
           "option": "assouplir",
+          "formulation": "Assouplir les 35 heures sans les remettre en cause",
           "precision": "« Sortir du carcan figé des 35 heures, mais sans le remettre en question ».",
           "statut": "position",
           "source": {
@@ -1374,6 +1455,7 @@
         {
           "candidat": "nathalie-arthaud",
           "option": "baisser",
+          "formulation": "Répartir le travail entre tous, sans perte de salaire",
           "precision": "Répartition du travail entre tous sans perte de salaire, sans durée chiffrée.",
           "statut": "position",
           "source": {
@@ -1385,6 +1467,7 @@
         {
           "candidat": "anasse-kazib",
           "option": "baisser",
+          "formulation": "Passer à 28 heures par semaine sans baisse de salaire",
           "precision": "Semaine de 28 heures sans baisse de salaire.",
           "statut": "position",
           "source": {
@@ -1419,6 +1502,7 @@
         {
           "candidat": "jean-luc-melenchon",
           "option": "reguler",
+          "formulation": "Réguler l'installation des médecins et recruter des médecins salariés publics",
           "statut": "position",
           "source": {
             "nom": "Mélenchon 2027 — L'Avenir en commun, « Faire de la santé un enjeu global »",
@@ -1429,6 +1513,7 @@
         {
           "candidat": "david-lisnard",
           "option": "incitations",
+          "formulation": "Garder la liberté d'installation, avec des exonérations en zone sous-dotée",
           "precision": "Liberté d'installation, exonérations fiscales et sociales en zone sous-dense et conventionnement différencié.",
           "statut": "position",
           "source": {
@@ -1454,6 +1539,7 @@
         {
           "candidat": "edouard-philippe",
           "option": "obligation-partielle",
+          "formulation": "Faire exercer chaque médecin une semaine par an en zone sous-dotée",
           "precision": "Une semaine par an pour chaque médecin ; si la négociation échoue en un an, nouvelle installation en zone dense conditionnée au départ d'un confrère.",
           "statut": "position",
           "source": {
@@ -1502,6 +1588,7 @@
         {
           "candidat": "jean-luc-melenchon",
           "option": "non",
+          "formulation": "Mettre fin à l'expérimentation de l'uniforme à l'école",
           "precision": "Mettre fin à l'expérimentation de l'uniforme.",
           "statut": "position",
           "source": {
@@ -1513,6 +1600,7 @@
         {
           "candidat": "edouard-philippe",
           "option": "experimenter",
+          "formulation": "Laisser chaque établissement décider d'imposer ou non l'uniforme",
           "precision": "Chaque établissement choisirait d'imposer ou non l'uniforme.",
           "statut": "position",
           "source": {
@@ -1524,6 +1612,7 @@
         {
           "candidat": "bruno-retailleau",
           "option": "generaliser",
+          "formulation": "Rendre la tenue scolaire obligatoire, comme dans sa proposition de loi de 2022",
           "precision": "Cosignataire en 2022 d'une proposition de loi rendant obligatoire une tenue scolaire ; aucune déclaration plus récente trouvée.",
           "statut": "position",
           "source": {
@@ -1535,6 +1624,7 @@
         {
           "candidat": "jordan-bardella",
           "option": "generaliser",
+          "formulation": "Instaurer une tenue unique pour tous les élèves",
           "statut": "position",
           "source": {
             "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
@@ -1568,6 +1658,7 @@
         {
           "candidat": "jean-luc-melenchon",
           "option": "supprimer",
+          "formulation": "Supprimer Parcoursup et ouvrir à tous les bacheliers la formation choisie",
           "precision": "Accès sans sélection de tous les bacheliers à la formation de leur choix.",
           "statut": "position",
           "source": {
@@ -1593,6 +1684,7 @@
         {
           "candidat": "raphael-glucksmann",
           "option": "supprimer",
+          "formulation": "Abroger Parcoursup, sans préciser ce qui le remplacerait",
           "statut": "position",
           "source": {
             "nom": "franceinfo — Raphaël Glucksmann va diffuser un tract présentant dix propositions",
@@ -1603,6 +1695,7 @@
         {
           "candidat": "bruno-retailleau",
           "option": "supprimer",
+          "formulation": "Remplacer Parcoursup par une plateforme qui sélectionne au mérite",
           "precision": "Il veut le remplacer par une nouvelle plateforme assumant une sélection à l'université fondée sur le mérite.",
           "statut": "position",
           "source": {
@@ -1614,6 +1707,7 @@
         {
           "candidat": "gabriel-attal",
           "option": "reformer",
+          "formulation": "En faire un outil d'accompagnement plus précoce, sans le supprimer",
           "precision": "En faire un outil d'accompagnement plus précoce ; la mesure écarte sa suppression.",
           "statut": "position",
           "source": {
@@ -1625,6 +1719,7 @@
         {
           "candidat": "dominique-de-villepin",
           "option": "reformer",
+          "formulation": "En faire un outil d'aide à la décision pour les conseillers d'orientation",
           "precision": "Parcoursup « recalibré en instrument d'aide à la décision » des conseillers d'orientation (proposition 196).",
           "statut": "position",
           "source": {
@@ -1636,6 +1731,7 @@
         {
           "candidat": "anasse-kazib",
           "option": "supprimer",
+          "formulation": "Abroger Parcoursup, sans préciser ce qui le remplacerait",
           "statut": "position",
           "source": {
             "nom": "Anasse Kazib 2027 — Notre programme (site de campagne)",
@@ -1646,6 +1742,7 @@
         {
           "candidat": "jordan-bardella",
           "option": "reformer",
+          "formulation": "Réformer Parcoursup pour qu'il donne ses réponses plus vite",
           "statut": "position",
           "source": {
             "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
@@ -1675,6 +1772,7 @@
         {
           "candidat": "david-lisnard",
           "option": "oui",
+          "formulation": "Rétablir les peines planchers pour les récidivistes",
           "precision": "Rétablir les peines planchers pour les récidivistes.",
           "statut": "position",
           "source": {
@@ -1686,6 +1784,7 @@
         {
           "candidat": "edouard-philippe",
           "option": "oui",
+          "formulation": "Prévoir des peines minimales et de la prison courte dès la première infraction",
           "precision": "Le programme prévoit aussi des peines de prison courtes dès la première infraction.",
           "statut": "position",
           "source": {
@@ -1711,6 +1810,7 @@
         {
           "candidat": "bruno-retailleau",
           "option": "oui",
+          "formulation": "Rendre les peines minimales obligatoires par un texte de valeur constitutionnelle",
           "precision": "Peines minimales rendues obligatoires par une « charte de l'ordre républicain » de valeur constitutionnelle.",
           "statut": "position",
           "source": {
@@ -1736,6 +1836,7 @@
         {
           "candidat": "eric-zemmour",
           "option": "oui",
+          "formulation": "Rétablir les peines planchers et additionner les peines au lieu de les confondre",
           "statut": "position",
           "source": {
             "nom": "franceinfo — Éric Zemmour veut supprimer 800 000 postes",
@@ -1746,6 +1847,7 @@
         {
           "candidat": "nicolas-dupont-aignan",
           "option": "oui",
+          "formulation": "Punir d'une peine minimale les agressions de policiers, enseignants, soignants…",
           "precision": "Pour les agressions contre policiers, gendarmes, pompiers, enseignants et soignants.",
           "statut": "position",
           "source": {
@@ -1757,6 +1859,7 @@
         {
           "candidat": "florian-philippot",
           "option": "oui",
+          "formulation": "Rétablir les peines planchers et sanctionner dès la première infraction",
           "statut": "position",
           "source": {
             "nom": "Les Patriotes — Projet pour la France, édition 2026-2027 (PDF)",
@@ -1767,6 +1870,7 @@
         {
           "candidat": "jordan-bardella",
           "option": "oui",
+          "formulation": "Instaurer des peines minimales et une sanction certaine dès le premier délit",
           "statut": "position",
           "source": {
             "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
@@ -1814,6 +1918,7 @@
         {
           "candidat": "jean-luc-melenchon",
           "option": "alternatives",
+          "formulation": "Moins recourir à la prison et ne plus y mettre plus de détenus que de places",
           "precision": "Sortir du « tout carcéral » et mettre fin à la surpopulation par une régulation carcérale contraignante.",
           "statut": "position",
           "source": {
@@ -1825,6 +1930,7 @@
         {
           "candidat": "david-lisnard",
           "option": "forte-hausse",
+          "formulation": "Construire 20 000 places de prison, contre 15 000 prévues par l'État",
           "precision": "Il promet 20 000 places de prison ; le plan de l'État en prévoit 15 000.",
           "statut": "position",
           "source": {
@@ -1836,6 +1942,7 @@
         {
           "candidat": "edouard-philippe",
           "option": "forte-hausse",
+          "formulation": "Construire 30 000 places de prison pour les peines courtes",
           "precision": "30 000 places de prison pour les peines courtes, avec une loi d'accélération ; le programme ne les compare pas au plan en cours.",
           "statut": "position",
           "source": {
@@ -1847,6 +1954,7 @@
         {
           "candidat": "eric-zemmour",
           "option": "forte-hausse",
+          "formulation": "Construire 100 000 places en préfabriqué et recruter 40 000 surveillants",
           "precision": "100 000 places construites en préfabriqué et 40 000 surveillants recrutés.",
           "statut": "position",
           "source": {
@@ -1868,6 +1976,7 @@
         {
           "candidat": "nicolas-dupont-aignan",
           "option": "forte-hausse",
+          "formulation": "Construire 40 000 nouvelles places de prison",
           "precision": "40 000 places de prison.",
           "statut": "position",
           "source": {
@@ -1879,6 +1988,7 @@
         {
           "candidat": "florian-philippot",
           "option": "forte-hausse",
+          "formulation": "Construire les dizaines de milliers de places de prison manquantes",
           "precision": "Construire « les dizaines de milliers de places de prison qui manquent ».",
           "statut": "position",
           "source": {
@@ -1919,6 +2029,7 @@
         {
           "candidat": "marine-le-pen",
           "option": "oui",
+          "formulation": "Présumer la légitime défense des forces de l'ordre, comme elle l'a voté en 2026",
           "statut": "position",
           "source": {
             "nom": "Datan — Scrutin n° 7987 (17e législature)",
@@ -1942,6 +2053,7 @@
         {
           "candidat": "jean-luc-melenchon",
           "option": "non",
+          "formulation": "Abroger la loi instaurant la présomption de légitime défense des policiers",
           "precision": "Abroger la loi qui instaure cette présomption.",
           "statut": "position",
           "source": {
@@ -1953,6 +2065,7 @@
         {
           "candidat": "eric-zemmour",
           "option": "oui",
+          "formulation": "Présumer la légitime défense des policiers et gendarmes",
           "precision": "Programme de 2022, sans déclaration plus récente trouvée.",
           "statut": "position",
           "source": {
@@ -1964,6 +2077,7 @@
         {
           "candidat": "nicolas-dupont-aignan",
           "option": "oui",
+          "formulation": "Présumer qu'un policier qui tire agit en légitime défense, sauf preuve contraire",
           "statut": "position",
           "source": {
             "nom": "Debout la France — Projet : Sécurité (livret du 31/10/2025)",
@@ -1974,6 +2088,7 @@
         {
           "candidat": "jordan-bardella",
           "option": "oui",
+          "formulation": "Instaurer une présomption de légitime défense pour les forces de l'ordre",
           "statut": "position",
           "source": {
             "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
@@ -2021,6 +2136,7 @@
         {
           "candidat": "jean-luc-melenchon",
           "option": "sortir",
+          "formulation": "Fermer les centrales peu à peu, au plus tard à 60 ans, sans nouveaux réacteurs",
           "precision": "Fermeture progressive, pas de prolongation au-delà de 60 ans, arrêt du programme EPR2 ; 100 % renouvelables au plus tard en 2060.",
           "statut": "position",
           "source": {
@@ -2046,6 +2162,7 @@
         {
           "candidat": "david-lisnard",
           "option": "relancer",
+          "formulation": "Construire grands et mini-réacteurs, financés par des économies sur le renouvelable",
           "precision": "Construction d'EPR de nouvelle génération et de mini-réacteurs, financés par les sommes économisées sur les renouvelables.",
           "statut": "position",
           "source": {
@@ -2081,6 +2198,7 @@
         {
           "candidat": "edouard-philippe",
           "option": "relancer",
+          "formulation": "Construire 8 nouveaux réacteurs en plus des 6 déjà prévus",
           "precision": "Le programme détaillé prévoit 8 réacteurs EPR en plus des 6 déjà prévus.",
           "statut": "position",
           "source": {
@@ -2106,6 +2224,7 @@
         {
           "candidat": "bruno-retailleau",
           "option": "relancer",
+          "formulation": "Prolonger les centrales à 80 ans, 8 réacteurs de plus si les 6 premiers avancent",
           "precision": "Centrales prolongées à 80 ans et commande de huit EPR2 supplémentaires si l'avancement des six premiers est satisfaisant.",
           "statut": "position",
           "source": {
@@ -2131,6 +2250,7 @@
         {
           "candidat": "eric-zemmour",
           "option": "relancer",
+          "formulation": "Construire 14 nouveaux réacteurs et annuler la fermeture de 12 autres",
           "precision": "Programme de 2022 : 14 nouveaux EPR et annulation de la fermeture de douze réacteurs.",
           "statut": "position",
           "source": {
@@ -2142,6 +2262,7 @@
         {
           "candidat": "gabriel-attal",
           "option": "relancer",
+          "formulation": "Construire 6 réacteurs de plus que le programme déjà lancé",
           "precision": "Plan « Messmer II » avec six EPR2 de plus que le programme déjà lancé.",
           "statut": "position",
           "source": {
@@ -2153,6 +2274,7 @@
         {
           "candidat": "dominique-de-villepin",
           "option": "relancer",
+          "formulation": "Poursuivre les 6 réacteurs prévus, puis évaluer coûts et options avant la suite",
           "precision": "Poursuivre les six EPR2, en évaluant coûts et options avant les tranches suivantes (proposition 6).",
           "statut": "position",
           "source": {
@@ -2164,6 +2286,7 @@
         {
           "candidat": "nicolas-dupont-aignan",
           "option": "relancer",
+          "formulation": "Accélérer les nouveaux grands réacteurs et les petits réacteurs modulaires",
           "precision": "Accélérer les EPR2 et les petits réacteurs modulaires.",
           "statut": "position",
           "source": {
@@ -2175,6 +2298,7 @@
         {
           "candidat": "fabien-roussel",
           "option": "relancer",
+          "formulation": "Construire 20 nouvelles centrales nucléaires",
           "precision": "Production de 20 nouvelles centrales nucléaires.",
           "statut": "position",
           "source": {
@@ -2196,6 +2320,7 @@
         {
           "candidat": "florian-philippot",
           "option": "relancer",
+          "formulation": "Investir dans le nucléaire de nouvelle génération et l'hydroélectricité",
           "statut": "position",
           "source": {
             "nom": "Les Patriotes — Projet pour la France, édition 2026-2027 (PDF)",
@@ -2229,6 +2354,7 @@
         {
           "candidat": "marine-le-pen",
           "option": "arreter",
+          "formulation": "Cesser les subventions aux énergies intermittentes comme l'éolien",
           "precision": "Elle veut cesser les subventions aux énergies intermittentes.",
           "statut": "position",
           "source": {
@@ -2240,6 +2366,7 @@
         {
           "candidat": "jean-luc-melenchon",
           "option": "accelerer",
+          "formulation": "Développer l'éolien terrestre et en mer pour 100 % de renouvelables en 2060",
           "precision": "Vise 100 % d'énergies renouvelables en 2060, avec l'éolien terrestre et en mer.",
           "statut": "position",
           "source": {
@@ -2261,6 +2388,7 @@
         {
           "candidat": "raphael-glucksmann",
           "option": "accelerer",
+          "formulation": "Au moins doubler les capacités renouvelables d'ici 2035",
           "precision": "Au moins doubler d'ici 2035 les capacités renouvelables installées, sans objectif propre à l'éolien.",
           "statut": "position",
           "source": {
@@ -2272,6 +2400,7 @@
         {
           "candidat": "bruno-retailleau",
           "option": "arreter",
+          "formulation": "Arrêter les subventions publiques à l'éolien et au solaire",
           "precision": "Il demande d'arrêter les subventions publiques à l'éolien et au photovoltaïque.",
           "statut": "position",
           "source": {
@@ -2283,6 +2412,7 @@
         {
           "candidat": "gabriel-attal",
           "option": "accelerer",
+          "formulation": "Accélérer l'éolien, l'hydraulique, le solaire et la géoénergie",
           "precision": "L'éolien figure parmi les renouvelables qui doivent accélérer, avec l'hydraulique, le solaire et la géoénergie.",
           "statut": "position",
           "source": {
@@ -2304,6 +2434,7 @@
         {
           "candidat": "nicolas-dupont-aignan",
           "option": "arreter",
+          "formulation": "Supprimer les aides de l'État aux éoliennes et aux panneaux solaires",
           "precision": "Supprimer les aides de l'État aux éoliennes et panneaux solaires.",
           "statut": "position",
           "source": {
@@ -2315,6 +2446,7 @@
         {
           "candidat": "florian-philippot",
           "option": "arreter",
+          "formulation": "Arrêter tout nouveau projet éolien et planifier le démantèlement des éoliennes",
           "precision": "Moratoire total sur les éoliennes et plan de démantèlement.",
           "statut": "position",
           "source": {
@@ -2326,6 +2458,7 @@
         {
           "candidat": "jordan-bardella",
           "option": "arreter",
+          "formulation": "Suspendre tous les chantiers d'éoliennes par un moratoire",
           "precision": "Programme des législatives de 2024 : moratoire sur les chantiers éoliens.",
           "statut": "position",
           "source": {
@@ -2360,6 +2493,7 @@
         {
           "candidat": "raphael-glucksmann",
           "option": "maintenir",
+          "formulation": "Maintenir la fin des ventes de thermiques neuves, qu'il a votée en 2023",
           "precision": "Vote de 2023 au Parlement européen ; pas de déclaration plus récente trouvée.",
           "statut": "position",
           "source": {
@@ -2384,6 +2518,7 @@
         {
           "candidat": "nicolas-dupont-aignan",
           "option": "abandonner",
+          "formulation": "Supprimer l'interdiction européenne des voitures thermiques en 2035",
           "statut": "position",
           "source": {
             "nom": "Debout la France — Projet : Automobilistes et motards (livret du 02/01/2026)",
@@ -2394,6 +2529,7 @@
         {
           "candidat": "florian-philippot",
           "option": "abandonner",
+          "formulation": "Abandonner l'interdiction de vendre des voitures thermiques neuves en 2035",
           "statut": "position",
           "source": {
             "nom": "Les Patriotes — Projet pour la France, édition 2026-2027 (PDF)",
@@ -2431,6 +2567,7 @@
         {
           "candidat": "jean-luc-melenchon",
           "option": "plus-ouverte",
+          "formulation": "Régulariser travailleurs, étudiants et parents d'élèves sans papiers",
           "precision": "Régulariser travailleurs, étudiants et parents d'enfants scolarisés sans papiers ; faciliter l'accès aux visas.",
           "statut": "position",
           "source": {
@@ -2456,6 +2593,7 @@
         {
           "candidat": "david-lisnard",
           "option": "forte-baisse",
+          "formulation": "Limiter les titres de séjour à 100 000 par an",
           "precision": "Limiter les titres de séjour à 100 000 par an.",
           "statut": "position",
           "source": {
@@ -2477,6 +2615,7 @@
         {
           "candidat": "edouard-philippe",
           "option": "forte-baisse",
+          "formulation": "Diviser par deux l'immigration légale, au niveau d'il y a 15 ans",
           "precision": "Diviser par deux l'immigration légale, pour revenir au niveau d'il y a 15 ans.",
           "statut": "position",
           "source": {
@@ -2488,6 +2627,7 @@
         {
           "candidat": "bruno-retailleau",
           "option": "forte-baisse",
+          "formulation": "Réduire fortement l'immigration par une loi soumise à référendum",
           "precision": "Il veut « réduire drastiquement l'immigration », sans objectif chiffré, par une loi soumise à référendum.",
           "statut": "position",
           "source": {
@@ -2499,6 +2639,7 @@
         {
           "candidat": "eric-zemmour",
           "option": "forte-baisse",
+          "formulation": "Viser deux millions d'immigrés en moins à la fin du quinquennat",
           "precision": "Objectif de « deux millions d'immigrés en moins » à la fin du quinquennat (« immigration négative »).",
           "statut": "position",
           "source": {
@@ -2510,6 +2651,7 @@
         {
           "candidat": "gabriel-attal",
           "option": "baisse",
+          "formulation": "Fixer des quotas limités, votés par le Parlement tous les deux ans",
           "precision": "Quotas limitatifs votés par le Parlement tous les deux ans, sans chiffre de baisse.",
           "statut": "position",
           "source": {
@@ -2531,6 +2673,7 @@
         {
           "candidat": "anasse-kazib",
           "option": "plus-ouverte",
+          "formulation": "Régulariser tous les étrangers sans papiers",
           "precision": "Régularisation de tous les sans-papiers.",
           "statut": "position",
           "source": {
@@ -2542,6 +2685,7 @@
         {
           "candidat": "florian-philippot",
           "option": "forte-baisse",
+          "formulation": "Limiter fortement les entrées et arrêter l'immigration de travail",
           "precision": "Flux « extrêmement limités » et fin de l'immigration de travail.",
           "statut": "position",
           "source": {
@@ -2553,6 +2697,7 @@
         {
           "candidat": "jordan-bardella",
           "option": "baisse",
+          "formulation": "Réduire l'immigration légale, sans objectif chiffré",
           "precision": "Sans objectif chiffré.",
           "statut": "position",
           "source": {
@@ -2601,6 +2746,7 @@
         {
           "candidat": "marine-le-pen",
           "option": "supprimer",
+          "formulation": "Supprimer le droit du sol par un référendum révisant la Constitution",
           "precision": "Par une révision de la Constitution par référendum (article 11).",
           "statut": "position",
           "source": {
@@ -2612,6 +2758,7 @@
         {
           "candidat": "jean-luc-melenchon",
           "option": "garder",
+          "formulation": "Garder le droit du sol et s'opposer à sa suppression",
           "statut": "position",
           "source": {
             "nom": "Le Petit Journal (AFP) — « En France, le suprémacisme est porté par le RN », accuse Mélenchon",
@@ -2622,6 +2769,7 @@
         {
           "candidat": "david-lisnard",
           "option": "restreindre",
+          "formulation": "Mettre fin à l'acquisition automatique de la nationalité par le sol",
           "precision": "Mettre fin à l'automaticité du droit du sol.",
           "statut": "position",
           "source": {
@@ -2633,6 +2781,7 @@
         {
           "candidat": "edouard-philippe",
           "option": "restreindre",
+          "formulation": "Ne plus rendre la nationalité automatique et suspendre le droit du sol à Mayotte",
           "precision": "Sans supprimer le droit du sol, il veut que l'acquisition de la nationalité ne soit plus jamais automatique, et le suspendre à Mayotte.",
           "statut": "position",
           "source": {
@@ -2644,6 +2793,7 @@
         {
           "candidat": "bruno-retailleau",
           "option": "supprimer",
+          "formulation": "Abolir le droit du sol par un texte de valeur constitutionnelle",
           "precision": "Abolir le droit du sol via la charte de l'ordre républicain.",
           "statut": "position",
           "source": {
@@ -2669,6 +2819,7 @@
         {
           "candidat": "eric-zemmour",
           "option": "supprimer",
+          "formulation": "Supprimer le droit du sol dans toute la France, pas seulement à Mayotte",
           "statut": "position",
           "source": {
             "nom": "franceinfo — Droit du sol : « Il faut le supprimer dans toute la France »",
@@ -2679,6 +2830,7 @@
         {
           "candidat": "dominique-de-villepin",
           "option": "garder",
+          "formulation": "Garder le droit du sol, sur lequel repose l'hospitalité française",
           "statut": "position",
           "source": {
             "nom": "La France humaniste — Programme, chapitre 6",
@@ -2689,6 +2841,7 @@
         {
           "candidat": "nicolas-dupont-aignan",
           "option": "supprimer",
+          "formulation": "Supprimer le droit du sol par référendum",
           "precision": "Par référendum.",
           "statut": "position",
           "source": {
@@ -2700,6 +2853,7 @@
         {
           "candidat": "jordan-bardella",
           "option": "supprimer",
+          "formulation": "Supprimer le droit du sol, comme le prévoyait son programme de 2024",
           "precision": "Programme des législatives de 2024.",
           "statut": "position",
           "source": {
@@ -2734,6 +2888,7 @@
         {
           "candidat": "jean-luc-melenchon",
           "option": "garder",
+          "formulation": "Garder l'aide et l'intégrer au régime général de la Sécurité sociale",
           "precision": "Propose de l'intégrer au régime général de la Sécurité sociale.",
           "statut": "position",
           "source": {
@@ -2745,6 +2900,7 @@
         {
           "candidat": "david-lisnard",
           "option": "restreindre",
+          "formulation": "Remplacer l'aide par une aide d'urgence limitée aux soins vitaux",
           "precision": "Il dit supprimer l'AME et la remplacer par une aide d'urgence ciblée sur les soins vitaux.",
           "statut": "position",
           "source": {
@@ -2756,6 +2912,7 @@
         {
           "candidat": "bruno-retailleau",
           "option": "restreindre",
+          "formulation": "Réduire les soins couverts par l'aide médicale d'État",
           "precision": "Il recommande de réduire le panier de soins de l'AME, selon le rapport Evin-Stefanini (déclaration de janvier 2025, alors ministre).",
           "statut": "position",
           "source": {
@@ -2767,6 +2924,7 @@
         {
           "candidat": "eric-zemmour",
           "option": "supprimer",
+          "formulation": "Supprimer l'aide médicale d'État pour les sans-papiers",
           "precision": "Programme de 2022, sans déclaration plus récente trouvée.",
           "statut": "position",
           "source": {
@@ -2778,6 +2936,7 @@
         {
           "candidat": "nicolas-dupont-aignan",
           "option": "supprimer",
+          "formulation": "Remplacer l'aide par des dispensaires d'urgence dans chaque département",
           "precision": "Remplacée par des dispensaires d'urgence dans chaque département.",
           "statut": "position",
           "source": {
@@ -2812,6 +2971,7 @@
         {
           "candidat": "jean-luc-melenchon",
           "option": "oui",
+          "formulation": "Permettre aux citoyens de proposer ou d'abroger une loi et de révoquer des élus",
           "precision": "RIC pour proposer ou abroger une loi, modifier la Constitution et révoquer des élus.",
           "statut": "position",
           "source": {
@@ -2823,6 +2983,7 @@
         {
           "candidat": "david-lisnard",
           "option": "oui",
+          "formulation": "Créer un référendum d'initiative populaire sur le modèle suisse",
           "precision": "Il propose « un véritable référendum d'initiative populaire » sur le modèle suisse et un référendum élargi.",
           "statut": "position",
           "source": {
@@ -2834,6 +2995,7 @@
         {
           "candidat": "edouard-philippe",
           "option": "referendum-elargi",
+          "formulation": "Organiser chaque année des votations sur de grandes orientations",
           "precision": "Des « votations annuelles » sur de grandes orientations, par un nouvel article 11 bis de la Constitution ; le RIC n'est pas évoqué.",
           "statut": "position",
           "source": {
@@ -2845,6 +3007,7 @@
         {
           "candidat": "bruno-retailleau",
           "option": "referendum-elargi",
+          "formulation": "Ouvrir le référendum à toute loi, avec deux fois moins de signatures requises",
           "precision": "Référendum ouvert à toute question législative (article 11) et référendum d'initiative partagée avec moitié moins que les 5 millions de signatures.",
           "statut": "position",
           "source": {
@@ -2856,6 +3019,7 @@
         {
           "candidat": "gabriel-attal",
           "option": "referendum-elargi",
+          "formulation": "Organiser une journée référendaire par an sur les grandes orientations",
           "precision": "Une journée référendaire par an sur les grandes orientations ; le RIC n'est pas évoqué.",
           "statut": "position",
           "source": {
@@ -2867,6 +3031,7 @@
         {
           "candidat": "dominique-de-villepin",
           "option": "oui",
+          "formulation": "Permettre un référendum sur pétition, après validation et un an de débat",
           "precision": "Sur pétition validée par le Conseil constitutionnel, dans le champ de l'article 11, après un an de débat (proposition 74).",
           "statut": "position",
           "source": {
@@ -2878,6 +3043,7 @@
         {
           "candidat": "nicolas-dupont-aignan",
           "option": "oui",
+          "formulation": "Réviser la Constitution par référendum citoyen dès un million de soutiens",
           "precision": "RIC constituant, dès un million de soutiens d'inscrits.",
           "statut": "position",
           "source": {
@@ -2889,6 +3055,7 @@
         {
           "candidat": "florian-philippot",
           "option": "oui",
+          "formulation": "Inscrire dans la Constitution un référendum citoyen sur tout sujet",
           "precision": "RIC sur tout sujet, inscrit dans la Constitution.",
           "statut": "position",
           "source": {
@@ -2900,6 +3067,7 @@
         {
           "candidat": "francois-asselineau",
           "option": "oui",
+          "formulation": "Instaurer le référendum d'initiative citoyenne",
           "statut": "position",
           "source": {
             "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déclarés ?",
@@ -2910,6 +3078,7 @@
         {
           "candidat": "jean-lassalle",
           "option": "oui",
+          "formulation": "Instaurer le référendum d'initiative citoyenne",
           "statut": "position",
           "source": {
             "nom": "franceinfo — Jean Lassalle, candidat à l'élection présidentielle 2027 (page candidat)",
@@ -2943,6 +3112,7 @@
         {
           "candidat": "marine-le-pen",
           "option": "partielle",
+          "formulation": "Élire les députés à la proportionnelle avec une prime au parti arrivé en tête",
           "precision": "Proportionnelle avec prime majoritaire.",
           "statut": "position",
           "source": {
@@ -2954,6 +3124,7 @@
         {
           "candidat": "jean-luc-melenchon",
           "option": "integrale",
+          "formulation": "Élire tous les députés à la proportionnelle, comme il l'a voté en 2021",
           "precision": "Le programme 2027 dit « scrutin proportionnel » sans préciser ; il a voté en 2021 pour la proportionnelle intégrale.",
           "statut": "position",
           "source": {
@@ -2989,6 +3160,7 @@
         {
           "candidat": "edouard-philippe",
           "option": "non",
+          "formulation": "Garder le scrutin majoritaire, sauf retour du cumul des mandats locaux",
           "precision": "Il défend le scrutin majoritaire et ne soutiendrait la proportionnelle que si le cumul avec un mandat exécutif local était rétabli.",
           "statut": "position",
           "source": {
@@ -3000,6 +3172,7 @@
         {
           "candidat": "bruno-retailleau",
           "option": "non",
+          "formulation": "Garder le scrutin majoritaire pour élire les députés",
           "precision": "Position exprimée en juin 2025, alors ministre de l'Intérieur, face au projet de François Bayrou.",
           "statut": "position",
           "source": {
@@ -3034,6 +3207,7 @@
         {
           "candidat": "marine-le-pen",
           "option": "contre",
+          "formulation": "Refuser l'aide à mourir, contre laquelle elle a voté en 2026",
           "statut": "position",
           "source": {
             "nom": "Datan — Scrutin n° 8280 (17e législature)",
@@ -3057,6 +3231,7 @@
         {
           "candidat": "jean-luc-melenchon",
           "option": "pour",
+          "formulation": "Inscrire dans la Constitution le droit de mourir dans la dignité",
           "precision": "Inscrire dans la Constitution le droit de mourir dans la dignité, y compris avec assistance.",
           "statut": "position",
           "source": {
@@ -3078,6 +3253,7 @@
         {
           "candidat": "bruno-retailleau",
           "option": "contre",
+          "formulation": "Refuser l'aide à mourir et demander un référendum sur la fin de vie",
           "precision": "Il a aussi appelé à un référendum sur la fin de vie après le rejet du texte par le Sénat le 12 mai 2026.",
           "statut": "position",
           "source": {
@@ -3089,6 +3265,7 @@
         {
           "candidat": "gabriel-attal",
           "option": "pour",
+          "formulation": "Autoriser l'aide à mourir, qu'il a votée comme député en 2025",
           "precision": "Position tirée de son vote de député du 27 mai 2025.",
           "statut": "position",
           "source": {
@@ -3113,6 +3290,7 @@
         {
           "candidat": "nicolas-dupont-aignan",
           "option": "contre",
+          "formulation": "Refuser l'aide à mourir, jugée contraire au rôle de la médecine",
           "statut": "position",
           "source": {
             "nom": "Sud Radio — « Aide à mourir : c'est de l'eugénisme », dénonce Nicolas Dupont-Aignan",
@@ -3123,6 +3301,7 @@
         {
           "candidat": "delphine-batho",
           "option": "pour",
+          "formulation": "Autoriser l'aide à mourir, qu'elle a votée en juillet 2026",
           "precision": "Vote pour lors de la lecture définitive du 15 juillet 2026.",
           "statut": "position",
           "source": {
