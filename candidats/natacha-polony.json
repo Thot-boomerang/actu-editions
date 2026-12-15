@@ -9,6 +9,40 @@
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/natacha-polony.jpg",
   "parrainages": null,
   "en_bref": "Journaliste et essayiste, ancienne directrice de la rédaction de Marianne (2018-2024). Elle a annoncé sa candidature le 14 octobre 2026 sur France Inter, avec un projet centré sur la souveraineté et la production nationale. Elle est soutenue par Jean-Pierre Chevènement, le MRC et République souveraine. Elle est autour de 1 à 3 % dans les sondages.",
+  "controverses": [
+    {
+      "titre": "Propos sur le génocide des Tutsi au Rwanda : relaxée en 2022",
+      "resume": "Le 18 mars 2018 sur France Inter, Natacha Polony, alors directrice de la rédaction de *Marianne*, a déclaré à propos du génocide des Tutsi au Rwanda (1994) : « Malheureusement, on est typiquement dans le genre de cas où on avait des salauds face à d'autres salauds », ajoutant qu'il n'y avait « pas d'un côté les gentils et de l'autre les méchants dans cette histoire ».\n\nL'association Ibuka France, qui soutient les victimes du génocide, a porté plainte avec constitution de partie civile, rejointe par le Mrap et la Communauté rwandaise de France. Fin 2020, un juge d'instruction l'a renvoyée devant le tribunal correctionnel de Paris pour « contestation de l'existence de crime contre l'humanité », contre l'avis du parquet ; c'était une première en France pour le génocide des Tutsi. À l'audience des 1er et 2 mars 2022, elle a expliqué que le mot « salauds » visait les dirigeants et non la population, et déclaré : « A aucun moment je n'ai minimisé ce qui m'apparaît comme une horreur absolue ». Le parquet a parlé de « mots maladroits » mais n'y a vu « aucun négationnisme ».\n\nLe 20 mai 2022, le tribunal judiciaire de Paris l'a **relaxée**, estimant que voir dans ses paroles une contestation du génocide résultait « d'une extrapolation des propos en cause ». Elle s'est dite soulagée d'avoir été « blanchie » d'une accusation « grave et stigmatisante ».",
+      "sources": [
+        {
+          "nom": "AFP — La journaliste Natacha Polony relaxée d'une accusation de contestation du génocide au Rwanda (dépêche archivée sur francegenocidetutsi.org)",
+          "url": "https://francegenocidetutsi.org/LaJournalisteNatachaPolonyRelaxeeAFP20052022.pdf",
+          "date": "2022-05-20"
+        },
+        {
+          "nom": "Le Figaro (AFP) — La journaliste Natacha Polony relaxée d'une accusation de contestation du génocide au Rwanda",
+          "url": "https://www.lefigaro.fr/flash-actu/la-journaliste-natacha-polony-relaxee-d-une-accusation-de-contestation-du-genocide-au-rwanda-20220520",
+          "date": "2022-05-20"
+        },
+        {
+          "nom": "France 24 (AFP) — À la barre, Natacha Polony se défend d'avoir nié le génocide au Rwanda",
+          "url": "https://www.france24.com/fr/info-en-continu/20220301-a-la-barre-natacha-polony-se-d%C3%A9fend-d-avoir-ni%C3%A9-le-g%C3%A9nocide-au-rwanda",
+          "date": "2022-03-02"
+        },
+        {
+          "nom": "La DH (AFP) — La journaliste Natacha Polony jugée mardi pour contestation du génocide au Rwanda",
+          "url": "https://www.dhnet.be/medias/television/2022/02/28/la-journaliste-natacha-polony-jugee-mardi-pour-contestation-du-genocide-au-rwanda-6ZSNXHIEIVAZRHUVSK26ID3BEY/",
+          "date": "2022-02-28"
+        }
+      ],
+      "categorie": "justice",
+      "statut": "relaxe",
+      "date": "2018-03-18",
+      "en_clair": "Des associations l'accusaient d'avoir minimisé le génocide des Tutsi au Rwanda en parlant à la radio de « salauds face à d'autres salauds » ; le tribunal a jugé qu'elle n'avait pas nié le génocide et l'a déclarée non coupable.",
+      "reponse": "Elle a toujours dit qu'elle visait les dirigeants, pas les victimes, et s'est dite soulagée d'avoir été « blanchie »."
+    }
+  ],
+  "controverses_verifiees": true,
   "sources": [
     {
       "nom": "franceinfo — L'essayiste Natacha Polony annonce sa candidature à l'élection présidentielle",
@@ -59,6 +93,6 @@
     ],
     "note": "Candidat sans étiquette : pas de note d'experts ni de classement de parti."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "mis_a_jour": "2026-12-15T07:47:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « Natacha_Polony_Cannes_2015.jpg » (https://commons.wikimedia.org/wiki/File:Natacha_Polony_Cannes_2015.jpg)"
 }
