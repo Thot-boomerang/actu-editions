@@ -8,7 +8,93 @@
   "declare_le": "2025-12-08",
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/nathalie-arthaud.jpg",
   "parrainages": null,
-  "en_bref": "Porte-parole de Lutte ouvrière, candidate pour la quatrième fois (2012, 2017, 2022 : 0,56 %). Elle a annoncé sa candidature le 8 décembre 2025, après le congrès de son parti. Elle défend un programme communiste révolutionnaire (SMIC net à 2 000 euros, interdiction des licenciements). Elle est autour de 0 à 1 % dans les sondages.",
+  "en_bref": "Nathalie Arthaud est professeure d'économie dans un lycée d'Aubervilliers, près de Paris. Elle est la porte-parole de Lutte ouvrière, un parti communiste révolutionnaire classé à l'extrême gauche. Elle veut un salaire minimum de 2 200 euros net par mois, l'interdiction des licenciements et la retraite à 60 ans. Elle a annoncé le 8 décembre 2025 sa quatrième candidature à la présidentielle.",
+  "bio": "Nathalie Arthaud est née le 23 février 1970 à Peyrins, dans la Drôme. Elle est professeure d'économie et gestion dans un lycée d'Aubervilliers (Seine-Saint-Denis). Elle se présente comme « pas une politicienne professionnelle ».\n\nElle milite à Lutte ouvrière (LO) depuis ses 18 ans. C'est un parti trotskiste, c'est-à-dire communiste et révolutionnaire. Elle a été conseillère municipale de Vaulx-en-Velin, près de Lyon, de 2008 à 2014. En décembre 2008, elle a remplacé Arlette Laguiller comme porte-parole du parti. Elle a déjà été candidate à la présidentielle en 2012 (0,56 % des voix), en 2017 (0,64 %) et en 2022 (0,56 %).\n\nElle a annoncé sa candidature pour 2027 le 8 décembre 2025, lors d'une conférence de presse à Paris, après un vote du congrès de son parti. « Nous sommes les seuls à porter la voix du monde du travail », a-t-elle déclaré. Son parti veut interdire les licenciements, augmenter les salaires et exproprier les banques. Pendant sa campagne, elle répète que les travailleurs doivent se battre ensemble, car selon elle « rien ne viendra d'en haut ».\n\nComme tous les candidats, elle doit réunir 500 parrainages d'élus pour pouvoir se présenter. Chez Lutte ouvrière, ce sont les militants qui vont traditionnellement les chercher.",
+  "parcours": [
+    {
+      "debut": "2008-03",
+      "fin": "2014-04",
+      "fonction": "Conseillère municipale de Vaulx-en-Velin (Rhône)"
+    },
+    {
+      "debut": "2008-12",
+      "fin": null,
+      "fonction": "Porte-parole de Lutte ouvrière (LO), après Arlette Laguiller"
+    },
+    {
+      "debut": "2011",
+      "fin": null,
+      "fonction": "Professeure d'économie et gestion dans un lycée d'Aubervilliers (Seine-Saint-Denis)"
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Salaires",
+      "position": "Elle estime qu'avec moins de 2 200 euros net par mois, on ne peut pas vivre dignement. Elle veut obliger les grandes entreprises à augmenter les salaires et à embaucher, en prenant sur leurs profits.",
+      "evolution": null,
+      "source": {
+        "nom": "ICI Gard Lozère — « Le travail coûte pour ceux qui le font » : Nathalie Arthaud, candidate à la présidentielle, en campagne à Nîmes et Alès",
+        "url": "https://www.ici.fr/occitanie/gard-30/nathalie-arthaud-candidate-a-la-presidentielle-2027-en-campagne-a-nimes-et-ales-8508545",
+        "date": "2026-11-18"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Emploi et banques",
+      "position": "Elle défend, avec son parti, « l'interdiction des licenciements », « l'augmentation des salaires » et « l'expropriation des banques », c'est-à-dire leur prise par la collectivité.",
+      "evolution": null,
+      "source": {
+        "nom": "ICI (avec AFP) — Présidentielle 2027 : Nathalie Arthaud annonce sa candidature pour Lutte ouvrière",
+        "url": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/presidentielle-2027-nathalie-arthaud-annonce-sa-candidature-pour-lutte-ouvriere-8888318",
+        "date": "2025-12-08"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Retraites",
+      "position": "Elle veut revenir à la retraite à 60 ans. Elle demande aussi que les salaires et les pensions suivent la hausse des prix.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Nathalie Arthaud (LO), candidate à l'élection présidentielle 2027 (page de présentation)",
+        "url": "https://www.franceinfo.fr/politique/nathalie-arthaud/",
+        "date": "2026-12-15"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Armée et défense",
+      "position": "Elle dénonce « le retour du service militaire, tout comme l'augmentation du budget de l'armée ».",
+      "evolution": null,
+      "source": {
+        "nom": "ICI (avec AFP) — Présidentielle 2027 : Nathalie Arthaud annonce sa candidature pour Lutte ouvrière",
+        "url": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/presidentielle-2027-nathalie-arthaud-annonce-sa-candidature-pour-lutte-ouvriere-8888318",
+        "date": "2025-12-08"
+      },
+      "axe": "international"
+    },
+    {
+      "sujet": "Immigration",
+      "position": "Elle défend la liberté de circuler et se dit solidaire des migrants : « moi je suis à leurs côtés, car eux, c'est aussi nous ! »",
+      "evolution": null,
+      "source": {
+        "nom": "Lutte ouvrière (journal du parti) — « Un système insoutenable ! » (compte rendu d'une rencontre à Sciences Po Bordeaux)",
+        "url": "https://lutte-ouvriere.org/portail/journal/systeme-insoutenable-210551.html",
+        "date": "2026-12-09"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "Changer la société",
+      "position": "Elle veut que les travailleurs exproprient les capitalistes, c'est-à-dire leur retirent la propriété des entreprises, puis que l'économie soit planifiée pour répondre aux besoins du plus grand nombre. Son site de campagne affirme que « la seule solution pour changer la société reste la révolution ! »",
+      "evolution": null,
+      "source": {
+        "nom": "Site de campagne de Nathalie Arthaud — page d'accueil",
+        "url": "https://www.nathalie-arthaud.info/",
+        "date": "2026-12-15"
+      },
+      "axe": "autres"
+    }
+  ],
   "controverses": [],
   "controverses_verifiees": true,
   "sources": [
@@ -21,6 +107,26 @@
       "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
       "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
       "date": "2026-12-03"
+    },
+    {
+      "nom": "franceinfo — Présidentielle 2027 : Nathalie Arthaud, porte-parole de Lutte ouvrière, annonce sa candidature",
+      "url": "https://www.franceinfo.fr/politique/nathalie-arthaud/presidentielle-2027-nathalie-arthaud-porte-parole-de-lutte-ouvriere-annonce-sa-candidature_7665874.html",
+      "date": "2025-12-08"
+    },
+    {
+      "nom": "ICI (avec AFP) — Présidentielle 2027 : Nathalie Arthaud annonce sa candidature pour Lutte ouvrière",
+      "url": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/presidentielle-2027-nathalie-arthaud-annonce-sa-candidature-pour-lutte-ouvriere-8888318",
+      "date": "2025-12-08"
+    },
+    {
+      "nom": "franceinfo — Nathalie Arthaud (LO), candidate à l'élection présidentielle 2027 (page de présentation)",
+      "url": "https://www.franceinfo.fr/politique/nathalie-arthaud/",
+      "date": "2026-12-15"
+    },
+    {
+      "nom": "Site de campagne de Nathalie Arthaud",
+      "url": "https://www.nathalie-arthaud.info/",
+      "date": "2026-12-15"
     }
   ],
   "positionnement": {
@@ -66,6 +172,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-15T07:49:00+01:00",
+  "mis_a_jour": "2026-12-15T08:53:59+01:00",
   "photo_source": "Wikimedia Commons — fichier « Nathalie_Arthaud_(LO)_19-05-2024.jpg » (https://commons.wikimedia.org/wiki/File:Nathalie_Arthaud_%28LO%29_19-05-2024.jpg)"
 }
