@@ -860,9 +860,14 @@
   ],
   "controverses": [
     {
-      "titre": "Propos privés diffusés pendant la primaire (octobre 2026)",
-      "resume": "Début octobre 2026, en pleine primaire, des propos tenus par Raphaël Glucksmann et filmés à son insu ont été diffusés. Il y emploie notamment les expressions « on leur pisse dessus » et « danse du ventre », cette dernière visant Ségolène Royal, candidate à la même primaire. Jean-Luc Mélenchon et Ségolène Royal ont protesté. Raphaël Glucksmann s'est dit désolé de ses propos envers Ségolène Royal, selon Le Monde.",
+      "titre": "Propos privés diffusés pendant la primaire de la gauche (octobre 2026)",
+      "resume": "Le samedi 3 octobre 2026, à la veille du dernier débat de la primaire de la gauche sociale-démocrate, des extraits vidéo de propos tenus par Raphaël Glucksmann lors d'une réunion militante dans un café ont été diffusés sur les réseaux sociaux. Il y reproche à Ségolène Royal, candidate à la même primaire, d'avoir fait « la danse du ventre à Macron » ces dernières années ; dans une autre vidéo, il dit « pisser » sur Jean-Luc Mélenchon et Marine Le Pen. Ségolène Royal a dénoncé sur X un « sexisme consternant » et Jean-Luc Mélenchon a protesté.\n\nLe 4 octobre 2026, lors du débat diffusé sur BFMTV, Raphaël Glucksmann a d'abord contesté toute « connotation sexiste », puis s'est dit « désolé » auprès de Ségolène Royal en reconnaissant des propos « inélégants », qui selon lui « n'avaient pas vocation » à être publics. Il a en revanche assumé ses mots sur Jean-Luc Mélenchon et Marine Le Pen, en les justifiant par sa critique de la « fièvre identitaire ». Aucune procédure judiciaire n'est liée à ces propos.",
       "sources": [
+        {
+          "nom": "LCP — « Danse du ventre à Macron » : Glucksmann se dit « désolé » face à Royal, mais conteste tout sexisme",
+          "url": "https://lcp.fr/actualites/danse-du-ventre-a-macron-glucksmann-se-dit-desole-face-a-royal-mais-conteste-tout",
+          "date": "2026-10-04"
+        },
         {
           "nom": "Libération — « On leur pisse dessus », « danse du ventre » : des propos de Glucksmann révélés à son insu font bondir Mélenchon et Royal",
           "url": "https://www.liberation.fr/politique/elections/on-leur-pisse-dessus-danse-du-ventre-des-propos-de-glucksmann-reveles-a-son-insu-font-bondir-melenchon-et-royal-20261004_247T5GIURFBOVFGZFSBYYCGHFU/",
@@ -872,10 +877,21 @@
           "nom": "Le Monde — Primaire de la gauche : Raphaël Glucksmann se dit désolé après ses propos inélégants sur Ségolène Royal",
           "url": "https://www.lemonde.fr/politique/article/2026/10/04/primaire-de-la-gauche-raphael-glucksmann-se-dit-desole-apres-ses-propos-inelegants-sur-segolene-royal_6788333_823448.html",
           "date": "2026-10-04"
+        },
+        {
+          "nom": "RFI (repris par Dakaractu) — Vidéo de Raphaël Glucksmann, lycées et LFI : le dernier débat avant la primaire de la gauche sous tension",
+          "url": "https://www.dakaractu.com/Video-de-Raphael-Glucksmann-lycees-et-LFI-le-dernier-debat-avant-la-primaire-de-la-gauche-sous-tension_a276712.html",
+          "date": "2026-10-05"
         }
-      ]
+      ],
+      "categorie": "propos",
+      "statut": "sans_suite_judiciaire",
+      "date": "2026-10-03",
+      "en_clair": "Dans une vidéo filmée sans qu'il le sache, il a dit qu'une autre candidate de gauche avait fait « la danse du ventre » au président Macron, une expression jugée sexiste, et a parlé grossièrement de Mélenchon et Le Pen.",
+      "reponse": "Il s'est excusé auprès de Ségolène Royal en parlant de propos « inélégants » mais nie tout sexisme, et assume ses mots sur Mélenchon et Le Pen."
     }
   ],
+  "controverses_verifiees": true,
   "soutiens": [
     {
       "nom": "Parti socialiste (Olivier Faure)",
@@ -1077,6 +1093,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "mis_a_jour": "2026-12-15T07:48:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « 1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg » (https://commons.wikimedia.org/wiki/File:1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg)"
 }
