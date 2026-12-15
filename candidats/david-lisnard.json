@@ -652,7 +652,7 @@
   "controverses": [
     {
       "titre": "Propos sur le 17 octobre 1961",
-      "resume": "Le lundi 19 octobre 2026 sur LCI, interrogé par une étudiante proche de La France insoumise sur la répression des manifestants algériens du 17 octobre 1961, il répond notamment « je m'en fous », avant d'ajouter « C'est très grave, c'est dramatique, mais c'était en 61 ». Des maires de gauche, dont André Laignel, premier vice-président de l'AMF, ont critiqué ces propos. Auprès de l'AFP, il a dit avoir voulu refuser « l'utilisation mémorielle d'un drame pour justifier des actes de criminalité contemporains », l'échange portant sur les violences survenues en France depuis le 17 octobre 2026.",
+      "resume": "Le lundi 19 octobre 2026 sur LCI, lors d'une émission consacrée aux violences et pillages survenus pendant une mobilisation contre la vie chère (dont l'incendie de la mairie de Limoges), une étudiante proche de La France insoumise l'interroge sur la répression des manifestants algériens du 17 octobre 1961 à Paris. Il répond « Je m'en fous », puis ajoute : « C'est très grave, c'est dramatique, mais c'était en 61 ».\n\nDes maires de gauche jugent ces propos « inacceptables ». André Laignel, vice-président socialiste de l'Association des maires de France (AMF), que David Lisnard présidait alors, et Jean-François Debat, maire socialiste de Bourg-en-Bresse, lui écrivent pour lui demander de « faire preuve de retenue » et dénoncent un « mélange des genres » entre la présidence de l'AMF et sa campagne.\n\nLe mercredi 21 octobre 2026, auprès de l'AFP, il explique avoir refusé que ce drame soit utilisé pour justifier les violences actuelles et accuse la militante d'insulter la mémoire des morts. Aucune procédure judiciaire n'a été engagée.",
       "sources": [
         {
           "nom": "Le Parisien — « Je m'en fous » : David Lisnard s'agace après avoir été interrogé sur le 17 octobre 1961",
@@ -660,34 +660,24 @@
           "date": "2026-10-20"
         },
         {
-          "nom": "Public Sénat — Avec David Lisnard contesté, il se passe quelque chose… à l'AMF",
+          "nom": "L'Info durable (dépêche AFP) — Propos polémiques sur le 17 octobre 1961 : Lisnard assure avoir seulement refusé toute instrumentalisation",
+          "url": "https://www.linfodurable.fr/propos-polemiques-sur-le-17-octobre-1961-lisnard-assure-avoir-seulement-refuse-toute-59511",
+          "date": "2026-10-22"
+        },
+        {
+          "nom": "Public Sénat — « Le congrès des maires de France ne peut pas devenir un temps de la présidentielle » : avec David Lisnard contesté, il se passe quelque chose… à l'AMF",
           "url": "https://www.publicsenat.fr/actualites/politique/le-congres-des-maires-de-france-ne-peut-pas-devenir-un-temps-de-la-presidentielle-avec-david-lisnard-conteste-il-se-passe-quelque-chose-a-lamf",
           "date": "2026-11-02"
-        },
-        {
-          "nom": "L'Info durable (dépêche AFP) — Lisnard assure avoir seulement refusé toute instrumentalisation",
-          "url": "https://www.linfodurable.fr/propos-polemiques-sur-le-17-octobre-1961-lisnard-assure-avoir-seulement-refuse-toute-59511",
-          "date": "2026-10-21"
         }
-      ]
-    },
-    {
-      "titre": "Visibilité sur les réseaux sociaux",
-      "resume": "Plusieurs médias s'interrogent depuis octobre 2026 sur l'origine de sa forte progression sur les réseaux sociaux. Une étude de l'agence Agoratlas, révélée par Le Canard enchaîné et analysée par franceinfo le 9 décembre 2026, recense 1 524 comptes de soutien déclarés et relève, selon l'agence, des indices d'une forte automatisation de certaines publications, sans usage massif de robots ni trace d'ingérence étrangère ; elle ne permet pas de savoir qui est derrière ces comptes. Sollicitée par franceinfo, son équipe n'avait pas répondu à la publication. Une de ses collaboratrices avait déclaré à Radio France en octobre que cette vague n'était « pas là par hasard », le candidat publiant plusieurs fois par jour.",
-      "sources": [
-        {
-          "nom": "RTL — Existe-t-il vraiment une dynamique David Lisnard ?",
-          "url": "https://www.rtl.fr/actu/politique/il-se-passe-quelque-chose-je-le-sens-je-le-vis-existe-t-il-vraiment-une-dynamique-david-lisnard-pour-la-presidentielle-7900685446",
-          "date": "2026-10-15"
-        },
-        {
-          "nom": "franceinfo — La candidature de David Lisnard n'est pas particulièrement poussée par de faux comptes, selon une étude",
-          "url": "https://www.franceinfo.fr/elections/presidentielle/la-candidature-de-david-lisnard-n-est-pas-particulierement-poussee-par-de-faux-comptes-sur-les-reseaux-sociaux-selon-une-etude_8322144.html",
-          "date": "2026-12-09"
-        }
-      ]
+      ],
+      "categorie": "propos",
+      "statut": "sans_suite_judiciaire",
+      "date": "2026-10-19",
+      "en_clair": "On lui reproche d'avoir répondu « je m'en fous » à la télévision quand on l'a interrogé sur le 17 octobre 1961, jour où la police a tué des dizaines d'Algériens qui manifestaient à Paris.",
+      "reponse": "Il dit avoir seulement refusé qu'on se serve de ce drame pour justifier les violences d'aujourd'hui."
     }
   ],
+  "controverses_verifiees": true,
   "soutiens": [
     {
       "nom": "Thierry Liger, Alexandra Martin, Ian Boucard, Josiane Corneloup, Jean-Yves Bony, Jérôme End, Justine Gruet, Éric Pauget",
@@ -904,6 +894,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "mis_a_jour": "2026-12-15T01:00:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « David_Lisnard_en_2026.jpg » (https://commons.wikimedia.org/wiki/File:David_Lisnard_en_2026.jpg)"
 }
