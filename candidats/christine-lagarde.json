@@ -8,7 +8,97 @@
   "declare_le": null,
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/christine-lagarde.jpg",
   "parrainages": null,
-  "en_bref": "Présidente de la Banque centrale européenne depuis 2019, ancienne directrice du FMI et ancienne ministre de l'Économie. Le 29 octobre 2026, elle a annoncé qu'elle quitterait la BCE le 7 février 2027, soit avant la fin de son mandat, pour retrouver « la liberté de [s']engager ». Elle n'a pas annoncé de candidature et avait jugé l'idée « pas du tout une bonne idée » fin septembre. Un sondage Cluster 17 la créditait de 14 % si elle était candidate.",
+  "en_bref": "Christine Lagarde préside depuis 2019 la BCE (Banque centrale européenne), qui gère l'euro. Avant, elle a été ministre de l'Économie puis directrice du FMI (Fonds monétaire international). Elle défend une Europe unie face aux grandes puissances. En septembre 2026, elle jugeait une candidature « pas du tout une bonne idée ». Elle quitte la BCE le 7 février 2027 pour présider ensuite le Forum économique mondial de Davos.",
+  "bio": "Christine Lagarde est née le 1er janvier 1956 à Paris. Elle a étudié le droit et Sciences Po à Aix-en-Provence. Avocate d'affaires, elle fait carrière au cabinet américain Baker McKenzie à partir de 1981, et en devient la dirigeante mondiale, à Chicago, de 1999 à 2005.\n\nEn 2005, elle entre au gouvernement comme ministre déléguée au Commerce extérieur. En 2007, elle est brièvement ministre de l'Agriculture, puis ministre de l'Économie et des Finances jusqu'en 2011, pendant la crise financière. De 2011 à 2019, elle dirige le FMI (Fonds monétaire international), à Washington. Depuis novembre 2019, elle préside la BCE (Banque centrale européenne), à Francfort.\n\nElle n'a pas annoncé de candidature à la présidentielle. En juillet 2026, elle déclarait : « Je ne suis candidate à rien ». Fin septembre 2026, elle estimait qu'une candidature ne serait « pas du tout une bonne idée », car c'est « un autre métier ». Le 29 octobre 2026, elle a pourtant annoncé qu'elle quitterait la BCE le 7 février 2027, avant la fin de son mandat, pour avoir « la liberté de [s']engager » sur des sujets autres que la monnaie. L'ancien ministre Bruno Le Maire l'a citée parmi les « rares personnalités » ayant les qualités pour être présidente.\n\nLe 4 décembre 2026, le Forum économique mondial, qui organise chaque année la réunion de Davos, l'a choisie à l'unanimité comme présidente. Elle doit prendre ce poste dans la seconde moitié de mars 2027, quelques semaines avant le premier tour de la présidentielle.",
+  "parcours": [
+    {
+      "debut": "1981",
+      "fin": "2005",
+      "fonction": "Avocate au cabinet Baker McKenzie, présidente de son comité exécutif mondial de 1999 à 2005"
+    },
+    {
+      "debut": "2005",
+      "fin": "2007",
+      "fonction": "Ministre déléguée au Commerce extérieur"
+    },
+    {
+      "debut": "2007",
+      "fin": "2007",
+      "fonction": "Ministre de l'Agriculture et de la Pêche"
+    },
+    {
+      "debut": "2007",
+      "fin": "2011",
+      "fonction": "Ministre de l'Économie et des Finances"
+    },
+    {
+      "debut": "2011",
+      "fin": "2019",
+      "fonction": "Directrice générale du FMI (Fonds monétaire international)"
+    },
+    {
+      "debut": "2019-11",
+      "fin": null,
+      "fonction": "Présidente de la BCE (Banque centrale européenne), départ annoncé pour le 7 février 2027"
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Candidature",
+      "position": "Elle dit ne pas vouloir se présenter. Interrogée par La Croix, elle a répondu : « Ce ne serait pas du tout une bonne idée », car être présidente est un autre métier qui demande de grands sacrifices.",
+      "evolution": null,
+      "source": {
+        "nom": "BCE (entretien à La Croix) — Entretien avec Christine Lagarde",
+        "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in260930~10084a5f3d.fr.html",
+        "date": "2026-09-30"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "Europe",
+      "position": "Elle estime que, seul, chaque pays européen est « trop petit face aux États-Unis, à la Chine ou à l'Inde ». Elle se dit favorable à l'entrée dans l'Union européenne de la Moldavie, de l'Ukraine et de certains pays des Balkans.",
+      "evolution": null,
+      "source": {
+        "nom": "BCE (entretien à La Croix) — Entretien avec Christine Lagarde",
+        "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in260930~10084a5f3d.fr.html",
+        "date": "2026-09-30"
+      },
+      "axe": "international"
+    },
+    {
+      "sujet": "Dette publique",
+      "position": "Elle juge sérieuse une dette proche de 120 % de la richesse produite chaque année par le pays (le PIB) quand il n'y a pas de plan pour la maîtriser. Elle refuse l'idée d'annuler une partie de la dette française, qu'elle juge risquée et contraire aux traités européens.",
+      "evolution": null,
+      "source": {
+        "nom": "BCE (entretien à La Croix) — Entretien avec Christine Lagarde",
+        "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in260930~10084a5f3d.fr.html",
+        "date": "2026-09-30"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Inflation",
+      "position": "Comme présidente de la BCE, elle dit que « la priorité reste la stabilité des prix ». Elle explique que la hausse des taux d'intérêt sert à éviter que la hausse des prix de l'énergie s'installe durablement.",
+      "evolution": null,
+      "source": {
+        "nom": "BCE (entretien à La Croix) — Entretien avec Christine Lagarde",
+        "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in260930~10084a5f3d.fr.html",
+        "date": "2026-09-30"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Climat",
+      "position": "Elle affirme que « le changement climatique affecte directement l'économie ». Elle estime cependant que les politiques pour le climat doivent être décidées par les gouvernements et les parlements, pas par la banque centrale.",
+      "evolution": null,
+      "source": {
+        "nom": "BCE (entretien à La Croix) — Entretien avec Christine Lagarde",
+        "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in260930~10084a5f3d.fr.html",
+        "date": "2026-09-30"
+      },
+      "axe": "ecologie"
+    }
+  ],
   "controverses": [
     {
       "titre": "Arbitrage Tapie : reconnue coupable de négligence par la Cour de justice de la République, sans peine",
@@ -116,6 +206,21 @@
       "nom": "France 24 — Christine Lagarde va quitter la présidence de la BCE en février 2027",
       "url": "https://www.france24.com/fr/europe/20261029-christine-lagarde-va-quitter-la-pr%C3%A9sidence-de-la-bce-en-f%C3%A9vrier-2027",
       "date": "2026-10-29"
+    },
+    {
+      "nom": "franceinfo — Christine Lagarde élue présidente du Forum économique mondial",
+      "url": "https://www.franceinfo.fr/economie/davos/christine-lagarde-elue-presidente-du-forum-economique-mondial_8315262.html",
+      "date": "2026-12-04"
+    },
+    {
+      "nom": "Euronews — « Je ne suis pas candidate » : Lagarde à Euronews dans le contexte de la présidentielle",
+      "url": "https://fr.euronews.com/my-europe/2026/07/09/je-ne-suis-pas-candidate-lagarde-a-euronews-dans-le-contexte-de-la-presidentielle",
+      "date": "2026-07-09"
+    },
+    {
+      "nom": "BCE — Curriculum vitae de Christine Lagarde",
+      "url": "https://www.ecb.europa.eu/ecb/orga/decisions/html/cvlagarde.fr.html",
+      "date": "2026-12-15"
     }
   ],
   "positionnement": {
@@ -126,6 +231,6 @@
     "etiquette": "Non classé",
     "note": "Pas de proposition ni de position de campagne publiée : pas d'estimation possible."
   },
-  "mis_a_jour": "2026-12-15T07:38:00+01:00",
+  "mis_a_jour": "2026-12-15T08:54:45+01:00",
   "photo_source": "Wikimedia Commons — fichier « Lagarde_ECB_Portrait_2019.jpg » (https://commons.wikimedia.org/wiki/File:Lagarde_ECB_Portrait_2019.jpg)"
 }
