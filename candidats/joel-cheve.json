@@ -8,7 +8,54 @@
   "declare_le": null,
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/joel-cheve.jpg",
   "parrainages": null,
-  "en_bref": "Masseur-kinésithérapeute, il porte la candidature de l'association La France adulte, créée en 2023.",
+  "en_bref": "Joël Chevé est masseur-kinésithérapeute dans la Manche. En 2023, il a créé l'association La France adulte, présentée comme un « laboratoire politique ». Il veut créer la « Remontée citoyenne », un moyen pour chacun d'écrire aux décideurs et d'obtenir une réponse. Il veut aussi séparer en deux le pouvoir de gouverner. Il se dit apolitique et doit réunir 500 signatures d'élus pour être candidat.",
+  "bio": "Joël Chevé a 35 ans. Il est masseur-kinésithérapeute dans le sud de la Manche, en Normandie. Peu d'informations publiques existent sur son parcours : on ne lui connaît ni mandat d'élu ni engagement dans un parti.\n\nEn 2023, il a créé l'association La France adulte, présentée comme un « laboratoire politique ». Elle veut inventer une nouvelle façon de gouverner, fondée sur les « remontées citoyennes » : un droit permanent, pour chaque citoyen, de donner son avis ou de poser une question aux responsables publics, avec un suivi et une réponse motivée. Il présente sa candidature à la présidentielle de 2027 comme apolitique. Comme tous les candidats, il doit réunir 500 parrainages d'élus pour pouvoir se présenter.",
+  "positions": [
+    {
+      "sujet": "Remontée citoyenne",
+      "position": "Il veut créer un droit permanent pour chaque citoyen de saisir les responsables publics (avis, questions, propositions, demandes), avec un suivi daté et une réponse motivée. Il la décrit ainsi : « C'est un canal direct entre vous et les décideurs, avec un suivi et des réponses. » Il prévoit de la tester en 2028 sur environ 10 % de la population avant de l'inscrire dans la Constitution.",
+      "evolution": null,
+      "source": {
+        "nom": "Joël Chevé (site de campagne) — Programme",
+        "url": "https://joelcheve.fr/programme/",
+        "date": "2026-12-15"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "Séparation des pouvoirs",
+      "position": "Il propose de « scinder le pouvoir Exécutif en deux pouvoirs indépendants ». Il explique que « dialoguer ne sert à rien si celui qui écoute est aussi celui qui décide et qui contrôle tout ».",
+      "evolution": null,
+      "source": {
+        "nom": "Joël Chevé (site de campagne) — page d'accueil",
+        "url": "https://joelcheve.fr/",
+        "date": "2026-12-15"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "Rôle du président",
+      "position": "Il estime que « le président est l'arbitre du fonctionnement des institutions, et non le souverain des choix politiques ». Il dit qu'il n'utiliserait les pleins pouvoirs qu'en cas de menace grave et immédiate, et ne dissoudrait l'Assemblée qu'en cas de crise majeure.",
+      "evolution": null,
+      "source": {
+        "nom": "Joël Chevé (site de campagne) — Programme",
+        "url": "https://joelcheve.fr/programme/",
+        "date": "2026-12-15"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "Union européenne",
+      "position": "Il veut que toute entrée d'un nouveau pays dans l'Union européenne soit soumise à un référendum en France, et que les traités les plus importants ne soient ratifiés qu'après un vote du Parlement.",
+      "evolution": null,
+      "source": {
+        "nom": "Joël Chevé (site de campagne) — Programme",
+        "url": "https://joelcheve.fr/programme/",
+        "date": "2026-12-15"
+      },
+      "axe": "international"
+    }
+  ],
   "controverses": [],
   "controverses_verifiees": true,
   "sources": [
@@ -16,6 +63,16 @@
       "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
       "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
       "date": "2026-12-03"
+    },
+    {
+      "nom": "ICI — Présidentielle 2027 : qui sont les candidats déclarés ? (mis à jour le 14/12/2026)",
+      "url": "https://www.ici.fr/infos/politique/presidentielle-2027-qui-sont-les-candidats-declares-1598133",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Joël Chevé (site de campagne) — page d'accueil",
+      "url": "https://joelcheve.fr/",
+      "date": "2026-12-15"
     }
   ],
   "positionnement": {
@@ -26,6 +83,6 @@
     "etiquette": "Non classé",
     "note": "Seules positions connues : sur les institutions. Pas assez d'éléments pour le placer."
   },
-  "mis_a_jour": "2026-12-15T08:23:00+01:00",
+  "mis_a_jour": "2026-12-15T08:51:50+01:00",
   "photo_source": "Photo fournie à la rédaction (source d'origine non précisée)"
 }
