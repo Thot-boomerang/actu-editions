@@ -8,7 +8,118 @@
   "declare_le": null,
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/francois-hollande.jpg",
   "parrainages": null,
-  "en_bref": "Ancien président de la République (2012-2017), aujourd'hui député de Corrèze. Il n'a pas déclaré de candidature mais ne l'exclut pas : il juge 2027 « l'élection la plus importante de [sa] vie » et laisse à Raphaël Glucksmann le temps de s'affirmer. Il a repoussé plusieurs fois sa décision, désormais annoncée pour fin janvier ou février 2027. Une tribune d'une trentaine de soutiens l'a appelé à se présenter fin novembre 2026.",
+  "en_bref": "François Hollande a été président de la République de 2012 à 2017. Il est aujourd'hui député de la Corrèze pour le PS (Parti socialiste). Dans un livre paru en septembre 2026, il propose la retraite vers 63 ans, une hausse de la TVA pour augmenter les salaires nets et des règles plus strictes pour le regroupement familial des immigrés. Il n'est pas candidat pour l'instant : il a dit qu'il déciderait fin janvier ou début février 2027.",
+  "bio": "François Hollande est né le 12 août 1954 à Rouen. Il a étudié à HEC, une école de commerce, à Sciences Po, puis à l'ENA (École nationale d'administration), l'école qui forme les hauts fonctionnaires. En 1980, il est entré à la Cour des comptes, l'institution qui contrôle l'usage de l'argent public.\n\nIl a été député socialiste de la Corrèze de 1988 à 1993, puis de 1997 à 2012. Il a dirigé le PS (Parti socialiste) comme premier secrétaire de 1997 à 2008. Il a aussi été maire de Tulle de 2001 à 2008, puis président du conseil général de la Corrèze de 2008 à 2012. Élu président de la République en mai 2012, il a annoncé le 1er décembre 2016 qu'il ne se représenterait pas. En juillet 2024, il est redevenu député de la Corrèze.\n\nLe 3 septembre 2026, il a publié un livre, « Unir. Nouveau monde, nouvelle gauche », qui contient plus de 80 propositions. Il n'a pas participé à la primaire de la gauche sociale-démocrate, remportée le 11 octobre 2026 par Raphaël Glucksmann. Il a d'abord dit qu'il déciderait en décembre, puis a repoussé sa décision à fin janvier ou début février 2027. Il attend de voir comment évolue la campagne de Raphaël Glucksmann et n'est pas allé à son meeting du 6 décembre 2026. Il juge qu'« Il n'y a pas eu une élection plus décisive, plus importante, plus lourde de conséquences depuis cinquante ans ».\n\nLe 1er décembre 2026, une trentaine de ses soutiens (universitaires, élus locaux, chefs d'entreprise) ont publié une tribune intitulée « François, reviens ! La France a besoin de toi ! » pour l'appeler à se présenter.",
+  "parcours": [
+    {
+      "debut": "1980",
+      "fin": "1984",
+      "fonction": "Auditeur à la Cour des comptes"
+    },
+    {
+      "debut": "1988",
+      "fin": "1993",
+      "fonction": "Député de la Corrèze"
+    },
+    {
+      "debut": "1997",
+      "fin": "2012",
+      "fonction": "Député de la Corrèze"
+    },
+    {
+      "debut": "1997-11",
+      "fin": "2008",
+      "fonction": "Premier secrétaire du Parti socialiste"
+    },
+    {
+      "debut": "2001",
+      "fin": "2008",
+      "fonction": "Maire de Tulle"
+    },
+    {
+      "debut": "2008",
+      "fin": "2012",
+      "fonction": "Président du conseil général de la Corrèze"
+    },
+    {
+      "debut": "2012-05",
+      "fin": "2017-05",
+      "fonction": "Président de la République"
+    },
+    {
+      "debut": "2024-07",
+      "fin": null,
+      "fonction": "Député de la 1re circonscription de la Corrèze (groupe Socialistes et apparentés)"
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Retraites",
+      "position": "Il propose de fixer l'âge légal de départ autour de 63 ans, puis d'allonger peu à peu la durée de cotisation. Il écrit : « Au 1er janvier 2028, l'âge légal sera aux alentours de 63 ans. » Il veut aussi limiter la hausse des pensions à 1 % par an pendant cinq ans.",
+      "evolution": null,
+      "source": {
+        "nom": "LCP — Présidentielle : François Hollande propose la retraite à 63 ans et dira « en décembre » s'il est candidat",
+        "url": "https://lcp.fr/actualites/presidentielle-francois-hollande-propose-la-retraite-a-63-ans-et-dira-en-decembre-s-il",
+        "date": "2026-08-27"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Salaires et TVA",
+      "position": "Il veut baisser les cotisations payées par les salariés pour « rapprocher le salaire net du brut ». Pour le financer, il propose de faire passer peu à peu la TVA (la taxe sur ce qu'on achète) de 20 % à 24 % et de taxer une partie des grosses successions. En échange, il veut supprimer la TVA sur l'énergie, les carburants et les produits de première nécessité.",
+      "evolution": null,
+      "source": {
+        "nom": "LCP — Présidentielle : François Hollande propose la retraite à 63 ans et dira « en décembre » s'il est candidat",
+        "url": "https://lcp.fr/actualites/presidentielle-francois-hollande-propose-la-retraite-a-63-ans-et-dira-en-decembre-s-il",
+        "date": "2026-08-27"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Impôt sur les grandes fortunes",
+      "position": "Il est contre la « taxe Zucman » (un impôt minimum sur les très grandes fortunes défendu par une partie de la gauche), mais propose de nouvelles taxes sur les patrimoines de plus de 10 millions d'euros.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — « Notre devoir, c'est d'être prêt » : pas officiellement candidat à la présidentielle, François Hollande publie un livre avec plus de 80 propositions",
+        "url": "https://www.franceinfo.fr/politique/francois-hollande/notre-devoir-c-est-d-etre-pret-pas-officiellement-candidat-a-la-presidentielle-francois-hollande-publie-un-livre-avec-plus-de-80-propositions_8164793.html",
+        "date": "2026-08-27"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Immigration",
+      "position": "Il propose de resserrer les règles du regroupement familial, qui permet à un étranger installé en France de faire venir sa famille.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — « Notre devoir, c'est d'être prêt » : pas officiellement candidat à la présidentielle, François Hollande publie un livre avec plus de 80 propositions",
+        "url": "https://www.franceinfo.fr/politique/francois-hollande/notre-devoir-c-est-d-etre-pret-pas-officiellement-candidat-a-la-presidentielle-francois-hollande-publie-un-livre-avec-plus-de-80-propositions_8164793.html",
+        "date": "2026-08-27"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "École",
+      "position": "Il propose des « quotas sociaux » dans les écoles privées, pour qu'elles accueillent plus d'élèves de milieux modestes.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — « Notre devoir, c'est d'être prêt » : pas officiellement candidat à la présidentielle, François Hollande publie un livre avec plus de 80 propositions",
+        "url": "https://www.franceinfo.fr/politique/francois-hollande/notre-devoir-c-est-d-etre-pret-pas-officiellement-candidat-a-la-presidentielle-francois-hollande-publie-un-livre-avec-plus-de-80-propositions_8164793.html",
+        "date": "2026-08-27"
+      },
+      "axe": "services_publics"
+    },
+    {
+      "sujet": "Guerre en Ukraine",
+      "position": "Il estime que les biens russes gelés en Europe devraient être confisqués au nom des réparations dues à l'Ukraine, et que leurs revenus devraient servir à l'effort de guerre ukrainien. Il juge que « Le fait nouveau, c'est Donald Trump, le fait nouveau, c'est que les États-Unis sont avec Vladimir Poutine ».",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Défense européenne, réarmement, candidature de Boris Vallaud... le « 8h30 franceinfo » de François Hollande",
+        "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/defense-europeenne-rearmement-candidature-de-boris-vallaud-le-8h30-franceinfo-de-francois-hollande_7098318.html",
+        "date": "2025-03-13"
+      },
+      "axe": "international"
+    }
+  ],
   "controverses": [
     {
       "titre": "Propos sur la justice dans le livre « Un président ne devrait pas dire ça… » (2016)",
@@ -43,6 +154,31 @@
       "nom": "LCP — Présidentielle 2027 : la liste des candidats déclarés et potentiels",
       "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
       "date": "2026-12-03"
+    },
+    {
+      "nom": "Élysée — Portrait officiel : François Hollande",
+      "url": "https://www.elysee.fr/francois-hollande",
+      "date": "2026-12-15"
+    },
+    {
+      "nom": "Assemblée nationale — Fiche de député : François Hollande",
+      "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA1654",
+      "date": "2026-12-15"
+    },
+    {
+      "nom": "Le JDD — Présidentielle 2027 : Hollande n'ira pas au meeting de Glucksmann... et entretient le doute sur sa candidature",
+      "url": "https://www.lejdd.fr/politique/presidentielle-2027-hollande-nira-pas-au-meeting-de-glucksmann-et-entretient-le-doute-sur-sa-candidature-189213",
+      "date": "2026-11-20"
+    },
+    {
+      "nom": "Sud Radio — « François Hollande est l'homme de la situation » (tribune de soutiens)",
+      "url": "https://www.sudradio.fr/politique/francois-hollande-tribune-appel-candidature-election-presidentielle-2027",
+      "date": "2026-12-01"
+    },
+    {
+      "nom": "Le JDD — Victoire de Glucksmann à la primaire de la gauche : Hollande salue la « clarification d'une ligne »",
+      "url": "https://www.lejdd.fr/politique/victoire-de-glucksmann-a-la-primaire-de-la-gauche-hollande-salue-la-clarification-dune-ligne-185817",
+      "date": "2026-10-12"
     }
   ],
   "positionnement": {
@@ -63,6 +199,6 @@
       "date": "2026-12-12"
     }
   },
-  "mis_a_jour": "2026-12-15T08:24:00+01:00",
+  "mis_a_jour": "2026-12-15T08:54:50+01:00",
   "photo_source": "Wikimedia Commons — fichier « François_Hollande_-_Ceremony_of_Honour_for_Jacques_Delors_-_2024.jpg » (https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Hollande_-_Ceremony_of_Honour_for_Jacques_Delors_-_2024.jpg)"
 }
