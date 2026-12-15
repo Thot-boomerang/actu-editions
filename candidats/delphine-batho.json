@@ -9,6 +9,30 @@
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/delphine-batho.jpg",
   "parrainages": null,
   "en_bref": "Députée des Deux-Sèvres, présidente de Génération écologie et ancienne ministre de l'Écologie (2012-2013). Elle a annoncé sa candidature le 25 novembre 2025 dans L'Obs, en refusant une primaire de la gauche, et a été investie par son parti le 6 juin 2026. Elle défend une « écologie de gouvernement ». Elle est à environ 1 % ou moins dans les sondages.",
+  "controverses": [
+    {
+      "titre": "Logement à loyer modéré à Paris (2012)",
+      "resume": "Le 21 mars 2012, en pleine campagne présidentielle où elle est porte-parole de François Hollande, lemonde.fr puis l'AFP révèlent que Delphine Batho, alors députée PS des Deux-Sèvres, loue depuis 2001 un appartement de 108 m² dans le 19e arrondissement de Paris à la RIVP (un bailleur social lié à la Ville de Paris), pour 1 524 euros par mois, soit environ 30 % de moins que le prix du marché selon ces articles. Elle y était entrée en 2001, quand elle travaillait pour la Région, grâce au « 1 % patronal ». En 2009, la RIVP lui avait demandé, comme à Jean-Pierre Chevènement et à Fadela Amara, de quitter le logement ; tous trois avaient refusé.\n\nDelphine Batho a répondu qu'il ne s'agissait pas d'un logement social mais d'un logement intermédiaire, hors loi SRU, et qu'elle payait volontairement un surloyer. En mai 2012, au moment de son entrée au gouvernement comme ministre déléguée à la Justice, elle a annoncé quitter ce logement. Aucune procédure judiciaire n'a visé cette situation.",
+      "sources": [
+        {
+          "nom": "Macommune.info (dépêche AFP) — Logement social : Chevènement fait des émules au PS…",
+          "url": "https://www.macommune.info/logement-social-chevenement-fait-des-emules-au-ps-67731",
+          "date": "2012-03-21"
+        },
+        {
+          "nom": "Le Monde — Delphine Batho (PS) refuse de quitter son logement du parc social parisien",
+          "url": "https://www.lemonde.fr/election-presidentielle-2012/article/2012/03/21/delphine-batho-ps-refuse-de-quitter-son-logement-du-parc-social-parisien_1672924_1471069.html",
+          "date": "2012-03-21"
+        }
+      ],
+      "categorie": "argent",
+      "statut": "sans_suite_judiciaire",
+      "date": "2012-03-21",
+      "en_clair": "On lui a reproché, alors qu'elle était députée bien payée, de louer à Paris un grand appartement d'un organisme de logement public à un loyer plus bas que le prix normal.",
+      "reponse": "Elle a répondu que c'était un logement « intermédiaire » et non social, qu'elle payait un supplément de loyer, puis a annoncé en mai 2012 qu'elle le quittait."
+    }
+  ],
+  "controverses_verifiees": true,
   "sources": [
     {
       "nom": "France 24 (AFP) — L'ex-ministre Delphine Batho candidate à la présidentielle",
@@ -64,6 +88,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "mis_a_jour": "2026-12-15T08:24:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « Delphine_Batho_(cropped-2).png » (https://commons.wikimedia.org/wiki/File:Delphine_Batho_%28cropped-2%29.png)"
 }
