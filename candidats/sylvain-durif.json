@@ -8,7 +8,32 @@
   "declare_le": null,
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/sylvain-durif.jpg",
   "parrainages": null,
-  "en_bref": "Personnalité médiatique sans parti (mouvement Elvita), il a annoncé sa candidature fin août 2026 dans une vidéo.",
+  "en_bref": "Sylvain Durif se fait connaître par des vidéos sur les réseaux sociaux, où il se présente comme le « Christ cosmique » ou le « Grand Monarque ». Il se présente sans parti. Il dit vouloir remplacer la République par « une monarchie absolue de droit divin », c'est-à-dire un roi qui tiendrait son pouvoir de Dieu. Il a annoncé sa candidature fin août 2026 dans une vidéo. Il doit encore réunir 500 signatures d'élus.",
+  "bio": "Sylvain Durif est né en 1969. Avant de se lancer en politique, il se présentait comme médium et guérisseur, selon Sud Radio. Il s'est fait connaître en 2012 à Bugarach, un village de l'Aude, au moment de la rumeur sur la « fin du monde ». Il s'y présentait déjà comme le « Christ cosmique ». Peu d'informations publiques et vérifiées existent sur son parcours professionnel.\n\nEn 2014, il s'est présenté aux élections municipales à Arques, un village de l'Aude, où il a obtenu sept voix. Il avait ensuite annoncé sa candidature à la présidentielle de 2017, mais il n'avait pas obtenu les 500 signatures d'élus nécessaires pour se présenter.\n\nFin août 2026, il annonce dans une vidéo qu'il est candidat à la présidentielle de 2027. Il s'y présente comme « le Grand monarque, le Christ cosmique, le roi et le pape Pierre ». Il dit vouloir instaurer « une monarchie absolue de droit divin ». Aucun média de référence ne décrit à ce jour un programme détaillé.\n\nLe 18 novembre 2026, à Montauban (Tarn-et-Garonne), il a participé à une réunion publique avec le chanteur Francis Lalanne, lui aussi candidat, et l'humoriste Dieudonné. Il y a parlé d'une alliance entre eux trois en vue de la présidentielle. Comme tous les candidats, il doit réunir 500 signatures d'élus (les parrainages) pour pouvoir se présenter.",
+  "positions": [
+    {
+      "sujet": "Institutions",
+      "position": "Il veut remplacer la République par « une monarchie absolue de droit divin », c'est-à-dire un régime dirigé par un roi qui tiendrait son pouvoir de Dieu.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ?",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "Paix",
+      "position": "Lors de la réunion publique de Montauban, le 18 novembre 2026, il a appelé à « la paix, la paix, la paix ». Il n'a pas détaillé de mesure précise.",
+      "evolution": null,
+      "source": {
+        "nom": "Radio Totem — « Du jamais vu même du temps des Romains » : Francis Lalanne tient un meeting sous surveillance policière à Montauban",
+        "url": "https://www.radiototem.net/du-jamais-vu-meme-du-temps-des-romains-francis-lalanne-tient-un-meeting-sous-surveillance-policiere-a-montauban",
+        "date": "2026-11-19"
+      },
+      "axe": "international"
+    }
+  ],
   "controverses": [],
   "controverses_verifiees": true,
   "sources": [
@@ -16,6 +41,21 @@
       "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
       "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
       "date": "2026-12-03"
+    },
+    {
+      "nom": "Sud Radio — Qui est ce Sylvain Durif, le « Christ cosmique » candidat à la présidentielle 2027 ?",
+      "url": "https://www.sudradio.fr/politique/qui-est-ce-sylvain-durif-le-christ-cosmique-candidat-a-la-presidentielle-2027",
+      "date": "2026-10-21"
+    },
+    {
+      "nom": "France 3 Occitanie — Présidentielle 2027 : Francis Lalanne invite Dieudonné, la ville de Montauban lui retire la salle pour sa réunion publique",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/tarn-et-garonne/montauban/presidentielle-2027-francis-lalanne-invite-dieudonne-la-ville-de-montauban-lui-retire-la-salle-pour-sa-reunion-publique-3450747.html",
+      "date": "2026-11-16"
+    },
+    {
+      "nom": "Radio Totem — Francis Lalanne tient un meeting sous surveillance policière à Montauban",
+      "url": "https://www.radiototem.net/du-jamais-vu-meme-du-temps-des-romains-francis-lalanne-tient-un-meeting-sous-surveillance-policiere-a-montauban",
+      "date": "2026-11-19"
     }
   ],
   "positionnement": {
@@ -26,6 +66,6 @@
     "etiquette": "Non classé",
     "note": "Une seule source sur ses positions : pas d'estimation possible."
   },
-  "mis_a_jour": "2026-12-15T01:01:00+01:00",
+  "mis_a_jour": "2026-12-15T08:50:23+01:00",
   "photo_source": "Wikimedia Commons — fichier « Sylvain_Durif,_sur_une_aire_d'autoroute,_en_2013.png » (https://commons.wikimedia.org/wiki/File:Sylvain_Durif%2C_sur_une_aire_d%27autoroute%2C_en_2013.png)"
 }
