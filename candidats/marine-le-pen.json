@@ -1000,7 +1000,7 @@
   "controverses": [
     {
       "titre": "Affaire des assistants parlementaires du FN au Parlement européen",
-      "resume": "Le 31 mars 2025, le tribunal correctionnel de Paris condamne Marine Le Pen à quatre ans de prison dont deux ferme, 100 000 euros d'amende et cinq ans d'inéligibilité avec exécution provisoire. Le 7 juillet 2026, la cour d'appel de Paris la déclare coupable de détournement de fonds publics européens, avec dix autres cadres et le RN, et réduit sa peine : trois ans de prison dont un an ferme aménageable sous bracelet électronique, 100 000 euros d'amende et 45 mois d'inéligibilité dont 15 ferme. Selon LCP, ces 15 mois ont déjà été purgés au titre de l'exécution provisoire.\n\nElle s'est pourvue en cassation, ce qui suspend la peine : la condamnation n'est pas définitive et elle reste présumée innocente. Les juristes divergent : le procureur général Rémy Heitz estime que le pourvoi ne fait pas « revivre » le jugement de première instance, le magistrat honoraire Didier Guérin soutient qu'elle reste inéligible jusqu'à la décision de la Cour de cassation.\n\nLa Cour de cassation examine ses questions prioritaires de constitutionnalité (QPC) le mercredi 16 décembre 2026 ; le parquet général préconise de ne pas les transmettre. Sans transmission, les pourvois seraient examinés le 4 mars 2027, avec une décision attendue environ quatre semaines plus tard ; la liste officielle des candidats doit être publiée au plus tard le 26 mars 2027.\n\nMarine Le Pen a toujours contesté les accusations et dénonce une décision politique ; elle soutient que les assistants travaillaient dans le cadre de l'activité politique des eurodéputés et dit utiliser les voies de recours pour défendre son innocence.",
+      "resume": "Le 31 mars 2025, le tribunal correctionnel de Paris condamne Marine Le Pen à quatre ans de prison dont deux ferme, 100 000 euros d'amende et cinq ans d'inéligibilité avec exécution provisoire, pour détournement de fonds publics européens. Le 7 juillet 2026, la cour d'appel de Paris la déclare de nouveau coupable, avec dix autres cadres et le RN, et réduit sa peine : trois ans de prison dont un an ferme aménageable sous bracelet électronique, 100 000 euros d'amende et 45 mois d'inéligibilité dont 15 ferme. Selon LCP, ces 15 mois ont déjà été purgés au titre de l'exécution provisoire.\n\nElle s'est pourvue en cassation, ce qui suspend la peine : la condamnation n'est pas définitive et elle reste présumée innocente. Les juristes divergent : le procureur général Rémy Heitz estime que le pourvoi ne fait pas « revivre » le jugement de première instance, le magistrat honoraire Didier Guérin soutient qu'elle reste inéligible jusqu'à la décision de la Cour de cassation.\n\nLa Cour de cassation doit examiner ses questions prioritaires de constitutionnalité (QPC) le mercredi 16 décembre 2026, avec une décision attendue en principe le jour même ; le parquet général préconise de ne pas les transmettre au Conseil constitutionnel. Au 15 décembre 2026, cette décision n'est donc pas encore rendue. Sans transmission, les pourvois seraient examinés le 4 mars 2027, avec une décision attendue environ quatre semaines plus tard ; en cas de transmission, l'examen pourrait être repoussé à début juin 2027, après la présidentielle.\n\nMarine Le Pen a toujours contesté les accusations et dénonce une décision politique ; elle soutient que les assistants travaillaient dans le cadre de l'activité politique des eurodéputés.",
       "sources": [
         {
           "nom": "LCP — Marine Le Pen condamnée en appel, reste éligible pour 2027",
@@ -1021,10 +1021,105 @@
           "nom": "franceinfo (AFP) — Le parquet général préconise de ne pas transmettre les QPC de Marine Le Pen",
           "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/proces-du-rn-en-cassation-le-parquet-general-preconise-de-ne-pas-transmettre-les-questions-prioritaires-de-constitutionnalite-de-marine-le-pen-au-conseil-constitutionnel_8323371.html",
           "date": "2026-12-10"
+        },
+        {
+          "nom": "L'Express (via 6Médias, Orange Actu) — Affaire des assistants parlementaires du RN : la Cour de cassation fixera le sort de Marine Le Pen le 16 décembre",
+          "url": "https://actu.orange.fr/politique/affaire-des-assistants-parlementaires-du-rn-la-cour-de-cassation-fixera-le-sort-de-marine-le-pen-le-16-decembre-l-express-via-6medias-CNT000002t1bDR.html",
+          "date": "2026-10-17"
         }
-      ]
+      ],
+      "categorie": "justice",
+      "statut": "condamnation_non_definitive",
+      "date": "2015",
+      "en_clair": "On lui reproche d'avoir payé avec l'argent du Parlement européen des assistants qui travaillaient en fait pour son parti, le Front national (aujourd'hui Rassemblement national, RN).",
+      "reponse": "Elle conteste, dénonce une décision politique et s'est pourvue en cassation."
+    },
+    {
+      "titre": "Enquête sur le financement des campagnes du RN, dont sa présidentielle de 2022",
+      "resume": "Après un signalement de la Commission nationale des comptes de campagne (CNCCFP) en 2023, le parquet de Paris a ouvert en juillet 2024 une information judiciaire, confiée à des juges d'instruction, sur un possible financement illégal de plusieurs campagnes du RN : la présidentielle et les législatives de 2022, les européennes de 2024, entre autres. Le parquet cite notamment les infractions de « prêt d'une personne morale à un candidat en campagne électorale », de « détournement de biens par des personnes exerçant une fonction publique » et de « faux et usage de faux ». Les enquêteurs examinent des prêts de particuliers et des prestations qui auraient été surfacturées ou fictives, puis intégrées aux demandes de remboursement des dépenses de campagne par l'État.\n\nLe 4 décembre 2026, deux anciens proches de Marine Le Pen, Frédéric Chatillon et Axel Loustau, ont été mis en examen dans ce dossier, notamment pour « détournement de fonds publics en bande organisée » ; l'avocat d'Axel Loustau indique que son client conteste. Les articles consultés n'indiquent pas que Marine Le Pen soit elle-même mise en examen ou témoin assistée : elle reste présumée innocente et l'enquête est en cours.",
+      "sources": [
+        {
+          "nom": "Public Sénat — Soupçons de financement illégal : la campagne présidentielle de Marine Le Pen en 2022 visée par une enquête sur ses comptes",
+          "url": "https://www.publicsenat.fr/actualites/politique/soupcons-de-financement-illegal-la-campagne-presidentielle-de-marine-le-pen-en-2022-visee-par-une-enquete-sur-ses-comptes",
+          "date": "2024-07-09"
+        },
+        {
+          "nom": "DH (Belga) — Enquête sur les campagnes du RN : deux anciens proches de Marine Le Pen mis en examen",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/04/enquete-sur-les-campagnes-du-rn-deux-anciens-proches-de-marine-le-pen-mis-en-examen-F2HPOZXGQ5FFTAVDV5FK2TZUVY/",
+          "date": "2026-12-04"
+        }
+      ],
+      "categorie": "justice",
+      "statut": "enquete",
+      "date": "2024-07",
+      "en_clair": "Des juges cherchent à savoir si les campagnes électorales du RN, dont sa campagne présidentielle de 2022, ont été payées de façon illégale, par exemple avec des factures gonflées remboursées par l'État.",
+      "reponse": "Son avocat a déclaré en 2024 qu'elle « n'a jamais été entendue à quelque titre que ce soit » dans ce dossier."
+    },
+    {
+      "titre": "Relaxée pour un message visant une ancienne étudiante voilée (2019)",
+      "resume": "En mars 2019, avant les élections européennes, Marine Le Pen a commenté sur le réseau X la photo de Yasmine Ouirhane, ancienne étudiante de Sciences Po Bordeaux désignée « jeune européenne de l'année 2019 » par une fondation allemande, en écrivant : « Pour nous, la promotion de l'islam radical c'est NON!! ». La jeune femme, qui portait un voile, a porté plainte pour injure publique en raison de la religion.\n\nEn janvier 2026, la 17e chambre du tribunal correctionnel de Paris l'a relaxée : selon le tribunal, associer une personne à une pratique rigoriste d'une religion n'a pas de caractère injurieux. Le procureur avait estimé à l'audience que ces propos s'inscrivaient « dans un débat d'idées ». La plaignante pouvait faire appel ; aucun appel n'a été trouvé dans les sources consultées.",
+      "sources": [
+        {
+          "nom": "Blick (AFP) — Marine Le Pen relaxée pour diffamation contre une musulmane",
+          "url": "https://www.blick.ch/fr/monde/france/marine-le-pen-relaxee-pour-diffamation-contre-une-musulmane-id21615457.html",
+          "date": "2026-01-20"
+        },
+        {
+          "nom": "Brut (avec AFP) — Marine Le Pen relaxée dans une affaire d'injure publique envers une femme voilée associée à l'« islam radical »",
+          "url": "https://www.brut.media/fr/articles/marine-le-pen-relaxee-dans-une-affaire-dinjure-publique-envers-une-femme-voilee-associee-a-l-islam-radical",
+          "date": "2026-09-14"
+        }
+      ],
+      "categorie": "justice",
+      "statut": "relaxe",
+      "date": "2019-03",
+      "en_clair": "Une jeune femme voilée l'accusait de l'avoir insultée sur internet en la liant à « l'islam radical » (une pratique très dure de l'islam) ; le tribunal a jugé que ce n'était pas une injure.",
+      "reponse": "Son avocat, Me Benjamin Gruau, s'est félicité de la relaxe."
+    },
+    {
+      "titre": "Relaxée pour avoir diffusé des photos d'exactions de Daech (2015)",
+      "resume": "En décembre 2015, Marine Le Pen a publié sur Twitter trois photos d'exactions du groupe État islamique (Daech), pour répondre à un parallèle fait sur RMC entre ce groupe et le Front national. Après la levée de son immunité parlementaire, elle a été mise en examen le 1er mars 2018 pour diffusion de messages violents susceptibles d'être vus par un mineur, puis renvoyée devant le tribunal avec Gilbert Collard, poursuivi pour des faits similaires.\n\nLe parquet avait requis 5 000 euros d'amende. Le 4 mai 2021, le tribunal correctionnel de Nanterre les a relaxés tous les deux, au nom de la liberté d'expression, en reconnaissant à ces publications une vocation informative. Les sources consultées ne mentionnent pas d'appel.",
+      "sources": [
+        {
+          "nom": "franceinfo — Jugés pour avoir diffusé des photos d'exactions du groupe Etat islamique, Marine Le Pen et Gilbert Collard ont été relaxés",
+          "url": "https://www.franceinfo.fr/societe/justice/photos-d-exactions-de-daech-marine-le-pen-la-presidente-du-rn-a-ete-relaxee-parquet_4610709.html",
+          "date": "2021-05-04"
+        },
+        {
+          "nom": "The Times of Israel (AFP) — French far-right leader Le Pen acquitted after sharing IS execution images",
+          "url": "https://www.timesofisrael.com/french-far-right-leader-le-pen-acquitted-after-sharing-is-execution-images/",
+          "date": "2021-05-04"
+        }
+      ],
+      "categorie": "justice",
+      "statut": "relaxe",
+      "date": "2015-12",
+      "en_clair": "On lui reprochait d'avoir publié sur internet des photos très violentes de crimes du groupe terroriste État islamique ; le tribunal a jugé qu'elle avait le droit de le faire pour informer.",
+      "reponse": "Son avocat, Me Rodolphe Bosselut, a salué une victoire pour la liberté d'expression."
+    },
+    {
+      "titre": "Relaxée pour avoir comparé les prières de rue à une « occupation » (2010)",
+      "resume": "Fin 2010, lors d'une réunion publique, Marine Le Pen avait évoqué les prières de rue de musulmans en déclarant : « C'est une occupation de pans du territoire, des quartiers, dans lesquels la loi religieuse s'applique ». Elle a été poursuivie pour provocation à la discrimination, à la violence ou à la haine envers un groupe de personnes en raison de leur religion.\n\nLe procureur avait requis la relaxe, estimant qu'elle avait exercé sa liberté d'expression en visant une minorité et non l'ensemble des musulmans. Le 15 décembre 2015, le tribunal correctionnel de Lyon l'a relaxée. Les sources consultées ne mentionnent pas d'appel.",
+      "sources": [
+        {
+          "nom": "La Libre Belgique (AFP) — Prières de rue comparées à l'Occupation : Marine Le Pen est relaxée par la justice française",
+          "url": "https://www.lalibre.be/international/2015/12/15/prieres-de-rue-comparees-a-loccupation-marine-le-pen-est-relaxee-par-la-justice-francaise-VIFYASRH7JBONN2NRHIZFP5LWE/",
+          "date": "2015-12-15"
+        },
+        {
+          "nom": "The Times of Israel (AFP) — Prières de rue comparées à l'Occupation : Marine Le Pen relaxée",
+          "url": "https://fr.timesofisrael.com/prieres-de-rue-comparees-a-loccupation-marine-le-pen-relaxee/",
+          "date": "2015-12-15"
+        }
+      ],
+      "categorie": "justice",
+      "statut": "relaxe",
+      "date": "2010-12",
+      "en_clair": "On lui reprochait d'avoir poussé à la haine contre les musulmans en comparant les prières dans la rue à l'occupation de la France par l'Allemagne nazie ; le tribunal l'a relaxée.",
+      "reponse": "Pendant le procès, elle accusait le gouvernement d'être à l'origine des poursuites."
     }
   ],
+  "controverses_verifiees": true,
   "soutiens": [
     {
       "nom": "Jordan Bardella",
@@ -1241,6 +1336,6 @@
       "date": "2026-12-11"
     }
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "mis_a_jour": "2026-12-15T01:00:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « Marine_Le_Pen_2025_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_2025_%28cropped%29.jpg)"
 }
