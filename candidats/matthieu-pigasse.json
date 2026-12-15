@@ -8,7 +8,103 @@
   "declare_le": null,
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/matthieu-pigasse.jpg",
   "parrainages": null,
-  "en_bref": "Banquier d'affaires et patron de presse (Combat, Les Inrockuptibles, Radio Nova). Il se dit « disponible pour la gauche » et « ne ferme aucune porte », mais n'a pas participé à la primaire sociale-démocrate. Ses ambitions semblent en retrait depuis l'automne 2026.",
+  "en_bref": "Matthieu Pigasse est banquier d'affaires et patron de médias : il possède notamment Radio Nova et Les Inrockuptibles. Ancien haut fonctionnaire, il a travaillé pour des ministres socialistes à la fin des années 1990. Il défend « une gauche radicale de gouvernement », une hausse du Smic de 20 % et le retour de la police de proximité. Il n'est pas candidat déclaré : il dit ne fermer « aucune porte » et vouloir unir la gauche.",
+  "bio": "Matthieu Pigasse est né le 25 mai 1968 à Clichy. Il est diplômé de Sciences Po et de l'ENA (École nationale d'administration), l'école qui formait les hauts fonctionnaires. Il commence sa carrière au ministère de l'Économie, à la direction du Trésor. Fin des années 1990, il conseille les ministres socialistes Dominique Strauss-Kahn puis Laurent Fabius. De 2002 à 2019, il travaille à la banque d'affaires Lazard, qu'il dirige en France à partir de 2010. En 2020, il rejoint la banque Centerview Partners à Paris. Il a notamment conseillé l'Argentine, la Grèce et l'Ukraine sur leurs dettes.\n\nIl est aussi patron de médias et de festivals. Il a été l'un des actionnaires principaux du journal Le Monde à partir de 2010. Son groupe, Combat, possède Radio Nova et Les Inrockuptibles, et organise des festivals comme Rock en Seine. Proche du Parti socialiste, il a appelé à voter pour le Nouveau Front populaire, l'alliance de gauche, aux législatives de 2024.\n\nEn janvier 2026, sur France Inter, il dit vouloir « peser le plus possible » sur la présidentielle et ajoute : « Par principe, je n'exclus jamais rien ». En juin 2026, il se dit « prêt » si la gauche a besoin de lui, tout en voulant éviter d'être « un candidat de plus ». Il n'a pas participé à la primaire organisée par une partie de la gauche à l'automne 2026 : il aurait voulu une « primaire large » et critique un processus « où les candidats choisissent les candidats ».\n\nEn septembre 2026, il déclare : « Je ne ferme aucune porte, je veux être utile ». Il dit vouloir faire barrage à l'extrême droite, travailler à l'union de la gauche et montrer que des politiques de rupture sont possibles. À la mi-décembre 2026, il n'a pas annoncé de candidature.",
+  "parcours": [
+    {
+      "debut": "1998",
+      "fin": "1999",
+      "fonction": "Conseiller technique de Dominique Strauss-Kahn, ministre de l'Économie et des Finances"
+    },
+    {
+      "debut": "2002",
+      "fin": "2019-12",
+      "fonction": "Banquier chez Lazard (dirigeant de Lazard France à partir de 2010)"
+    },
+    {
+      "debut": "2009",
+      "fin": null,
+      "fonction": "Propriétaire du magazine Les Inrockuptibles (groupe Combat)"
+    },
+    {
+      "debut": "2015",
+      "fin": null,
+      "fonction": "Président des Eurockéennes de Belfort"
+    },
+    {
+      "debut": "2015-09",
+      "fin": null,
+      "fonction": "Propriétaire de Radio Nova (groupe Combat)"
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Salaires",
+      "position": "Il propose d'augmenter le Smic de 20 %, à 1 773 euros net par mois. Il veut « en finir avec la politique de l'offre » menée par Emmanuel Macron.",
+      "evolution": null,
+      "source": {
+        "nom": "France 24 (AFP) — Présidentielle : Matthieu Pigasse se dit « prêt » si la gauche a besoin de lui",
+        "url": "https://www.france24.com/fr/info-en-continu/20260611-pr%C3%A9sidentielle-matthieu-pigasse-se-dit-pr%C3%AAt-si-la-gauche-a-besoin-de-lui",
+        "date": "2026-06-11"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Dette et impôts",
+      "position": "Il se dit proche de La France insoumise sur l'annulation d'une partie de la dette publique. Il estime que les plus riches devraient payer la taxe Zucman, un impôt minimum sur les très grandes fortunes.",
+      "evolution": null,
+      "source": {
+        "nom": "France 24 (AFP) — Vacances luxueuses, primaire : les ambitions présidentielles de Pigasse contrariées",
+        "url": "https://www.france24.com/fr/info-en-continu/20260924-vacances-luxueuses-primaire-les-ambitions-pr%C3%A9sidentielles-de-pigasse-contrari%C3%A9es",
+        "date": "2026-09-24"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Sécurité",
+      "position": "Il fait de la sécurité « une valeur de gauche ». Il propose de rétablir la police de proximité.",
+      "evolution": null,
+      "source": {
+        "nom": "France 24 (AFP) — Présidentielle : Matthieu Pigasse se dit « prêt » si la gauche a besoin de lui",
+        "url": "https://www.france24.com/fr/info-en-continu/20260611-pr%C3%A9sidentielle-matthieu-pigasse-se-dit-pr%C3%AAt-si-la-gauche-a-besoin-de-lui",
+        "date": "2026-06-11"
+      },
+      "axe": "securite"
+    },
+    {
+      "sujet": "Europe",
+      "position": "Il se présente comme « un Européen convaincu ».",
+      "evolution": null,
+      "source": {
+        "nom": "France 24 (AFP) — Présidentielle : Matthieu Pigasse se dit « prêt » si la gauche a besoin de lui",
+        "url": "https://www.france24.com/fr/info-en-continu/20260611-pr%C3%A9sidentielle-matthieu-pigasse-se-dit-pr%C3%AAt-si-la-gauche-a-besoin-de-lui",
+        "date": "2026-06-11"
+      },
+      "axe": "international"
+    },
+    {
+      "sujet": "Nucléaire",
+      "position": "Il ne veut pas que la France sorte du nucléaire.",
+      "evolution": null,
+      "source": {
+        "nom": "France 24 (AFP) — Présidentielle : Matthieu Pigasse se dit « prêt » si la gauche a besoin de lui",
+        "url": "https://www.france24.com/fr/info-en-continu/20260611-pr%C3%A9sidentielle-matthieu-pigasse-se-dit-pr%C3%AAt-si-la-gauche-a-besoin-de-lui",
+        "date": "2026-06-11"
+      },
+      "axe": "ecologie"
+    },
+    {
+      "sujet": "Union de la gauche",
+      "position": "Il estime que la gauche est « la seule alternative possible au Rassemblement national » et qu'elle doit être unie pour gagner en 2027.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Présidentielle 2027 : Matthieu Pigasse veut « peser le plus possible » sur l'élection et n'exclut pas de se présenter",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-matthieu-pigasse-veut-peser-le-plus-possible-sur-l-election-et-n-exclut-pas-de-se-presenter_7740571.html",
+        "date": "2026-01-14"
+      },
+      "axe": "autres"
+    }
+  ],
   "controverses": [
     {
       "titre": "Contrat de la dette du Venezuela obtenu sans mise en concurrence",
@@ -48,6 +144,16 @@
       "nom": "LCP — Présidentielle 2027 : la liste des candidats déclarés et potentiels",
       "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
       "date": "2026-12-03"
+    },
+    {
+      "nom": "franceinfo — Présidentielle 2027 : Matthieu Pigasse veut « peser le plus possible » sur l'élection et n'exclut pas de se présenter",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-matthieu-pigasse-veut-peser-le-plus-possible-sur-l-election-et-n-exclut-pas-de-se-presenter_7740571.html",
+      "date": "2026-01-14"
+    },
+    {
+      "nom": "France 24 (AFP) — Présidentielle : Matthieu Pigasse se dit « prêt » si la gauche a besoin de lui",
+      "url": "https://www.france24.com/fr/info-en-continu/20260611-pr%C3%A9sidentielle-matthieu-pigasse-se-dit-pr%C3%AAt-si-la-gauche-a-besoin-de-lui",
+      "date": "2026-06-11"
     }
   ],
   "positionnement": {
@@ -88,6 +194,6 @@
     ],
     "note": "Candidat sans étiquette : pas de note d'experts ni de classement de parti."
   },
-  "mis_a_jour": "2026-12-15T08:27:00+01:00",
+  "mis_a_jour": "2026-12-15T08:54:53+01:00",
   "photo_source": "Wikimedia Commons — fichier « Eurocks2026_TDM_MP_NathanFabry.jpg » (https://commons.wikimedia.org/wiki/File:Eurocks2026_TDM_MP_NathanFabry.jpg)"
 }
