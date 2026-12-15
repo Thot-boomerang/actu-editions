@@ -9,6 +9,149 @@
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/francis-lalanne.jpg",
   "parrainages": null,
   "en_bref": "Chanteur, il a annoncé sa candidature en août 2026. Il fait campagne avec l'humoriste Dieudonné, plusieurs fois condamné pour provocation à la haine raciale, qu'il voudrait nommer Premier ministre. Plusieurs préfectures ont tenté d'interdire leurs réunions. Il a été condamné le 8 octobre 2026 pour abandon de famille et a fait appel.",
+  "controverses": [
+    {
+      "titre": "Condamné pour abandon de famille (pension alimentaire non payée)",
+      "resume": "Le 8 octobre 2026, le tribunal d'Aix-en-Provence a condamné Francis Lalanne à six mois de prison avec sursis pour abandon de famille et non-paiement d'une pension alimentaire due à son ancienne compagne. Il doit aussi lui verser 6 500 euros de dommages-intérêts, avec exécution provisoire (à payer même en cas d'appel).\n\nIl a fait appel : la condamnation n'est donc pas définitive. Son avocat, Me Emmanuel Ludot, parle d'« un contexte de plaintes réciproques » et affirme que son client avait laissé une somme d'argent au moment de la séparation, ajoutant qu'« on ne peut payer une pension alimentaire d'avance ».\n\nCe jugement s'ajoute à une précédente condamnation pour vol et dégradation, prononcée en mars 2025 par le tribunal correctionnel d'Aix-en-Provence dans le conflit qui l'oppose à la même ancienne compagne.",
+      "sources": [
+        {
+          "nom": "Paris Match Belgique — Francis Lalanne, candidat à l'élection présidentielle, condamné à six mois de prison avec sursis pour abandon de famille : le chanteur fait appel",
+          "url": "https://www.parismatch.be/actualites/people/2026/10/12/francis-lalanne-candidat-a-lelection-presidentielle-condamne-a-six-mois-de-prison-avec-sursis-pour-abandon-de-famille-le-chanteur-fait-appel-LAMK53HQ4NBHLLONYDKOUF5E3Y/",
+          "date": "2026-10-12"
+        },
+        {
+          "nom": "La Dépêche — Francis Lalanne, candidat à l'élection présidentielle de 2027, condamné par la justice pour abandon de famille et non-paiement d'une pension alimentaire",
+          "url": "https://www.ladepeche.fr/2026/10/10/francis-lalanne-candidat-a-lelection-presidentielle-de-2027-condamne-par-la-justice-pour-abandon-de-famille-et-non-paiement-dune-pension-alimentaire-13594480.php",
+          "date": "2026-10-10"
+        },
+        {
+          "nom": "Midi Libre — Francis Lalanne de nouveau face à la justice : le chanteur condamné à de la prison avec sursis pour abandon de famille et pension non payée",
+          "url": "https://www.midilibre.fr/2026/10/10/francis-lalanne-de-nouveau-face-a-la-justice-le-chanteur-condamne-a-de-la-prison-avec-sursis-pour-abandon-de-famille-et-pension-non-payee-13594576.php",
+          "date": "2026-10-10"
+        },
+        {
+          "nom": "La Provence — Le chanteur Francis Lalanne condamné pour vol et dégradation par le tribunal correctionnel d'Aix",
+          "url": "https://www.laprovence.com/article/faits-divers-justice/41223274105986/a-aix-le-chanteur-francis-lalanne-condamne-pour-vol-et-degradation-a-aix-en-provence",
+          "date": "2025-03-07"
+        }
+      ],
+      "categorie": "justice",
+      "statut": "condamnation_non_definitive",
+      "date": "2026-10-08",
+      "en_clair": "La justice lui reproche de ne pas avoir payé la pension (l'argent qu'un parent séparé doit verser pour son enfant) à son ancienne compagne ; il a été condamné à six mois de prison avec sursis (il n'ira en prison que s'il est de nouveau condamné dans les années qui viennent) et a fait appel.",
+      "reponse": "Il a fait appel ; son avocat dit qu'il avait déjà versé une somme d'argent au moment de la séparation."
+    },
+    {
+      "titre": "Inéligible 18 mois pour ne pas avoir déposé ses comptes de campagne",
+      "resume": "Francis Lalanne a mené la liste « France libre » aux élections européennes de 2024. Le 17 avril 2025, le Conseil d'État l'a déclaré inéligible pour dix-huit mois, car il n'avait pas déposé de compte de campagne : les pièces envoyées par courriel à la Commission nationale des comptes de campagne ne constituaient pas le compte qu'il était « tenu d'établir ».\n\nEn février 2026, la préfète du Rhône a refusé d'enregistrer la liste qu'il présentait aux élections municipales à Lyon en raison de cette inéligibilité. Le 26 février 2026, le tribunal administratif de Lyon a rejeté son recours. L'inéligibilité, qui courait à partir du 17 avril 2025, a pris fin en octobre 2026, avant la présidentielle.",
+      "sources": [
+        {
+          "nom": "franceinfo — Francis Lalanne, chanteur et ex-candidat aux européennes, déclaré inéligible pendant dix-huit mois",
+          "url": "https://www.franceinfo.fr/politique/francis-lalanne-chanteur-et-ex-candidat-aux-europeennes-declare-ineligible-pendant-18-mois_7196604.html",
+          "date": "2025-04-18"
+        },
+        {
+          "nom": "Tribunal administratif de Lyon — Élections municipales à Lyon : le tribunal rejette le recours contre le refus de la préfète d'enregistrer la liste de Francis Lalanne",
+          "url": "https://lyon.tribunal-administratif.fr/decisions-de-justice/dernieres-decisions/elections-municipales-a-lyon-le-tribunal-rejette-le-recours-contre-le-refus-de-la-prefete-d-enregistrer-la-liste-de-francis-lalanne",
+          "date": "2026-02-27"
+        }
+      ],
+      "categorie": "justice",
+      "statut": "condamnation_definitive",
+      "date": "2025-04-17",
+      "en_clair": "Après les élections européennes de 2024, il n'a pas rendu les comptes de sa campagne (le détail de l'argent reçu et dépensé), ce que la loi impose ; la justice lui a interdit de se présenter à une élection pendant un an et demi.",
+      "reponse": null
+    },
+    {
+      "titre": "Plainte de journalistes de « Quotidien » pour des coups",
+      "resume": "Le 5 juin 2021, à Avignon, lors d'une « université citoyenne », deux journalistes de l'émission « Quotidien » (TMC), Paul Larrouturou et le caméraman Paul Bouffard, ont interrogé Francis Lalanne sur des propos de Jean-Marie Bigard. L'échange s'est envenimé : les journalistes affirment avoir été frappés. Le caméraman a porté plainte pour « violence avec menace » et « usage d'une arme » (un casque), et l'émission a annoncé une plainte pour agression.\n\nFrancis Lalanne a déclaré au Parisien : « Je conteste formellement avoir frappé ce caméraman », parlant d'une « mise en scène ». En février 2024, il a lui-même attaqué la société de production pour « dénigrement » ; le 22 janvier 2025, le tribunal de commerce de Nanterre s'est déclaré incompétent et l'a condamné à verser 2 000 euros de frais à la production ; il a fait appel. Selon le site Ozap (janvier 2025), la plainte du caméraman a été classée sans suite, information que nous n'avons pas pu recouper.",
+      "sources": [
+        {
+          "nom": "Le Monde — Francis Lalanne visé par une plainte d'un journaliste de « Quotidien » pour des coups",
+          "url": "https://www.lemonde.fr/actualite-medias/article/2021/06/08/francis-lalanne-vise-par-une-plainte-d-un-journaliste-de-quotidien-pour-des-coups_6083307_3236.html",
+          "date": "2021-06-08"
+        },
+        {
+          "nom": "Le Point — « Quotidien » porte plainte après une altercation avec Francis Lalanne",
+          "url": "https://www.lepoint.fr/faits-divers/accuse-de-violences-sur-un-cameraman-de-quotidien-francis-lalanne-se-defend-07-06-2021-2429938_2627.php",
+          "date": "2021-06-07"
+        },
+        {
+          "nom": "Ozap — « Quotidien » : Francis Lalanne accusé d'avoir frappé deux journalistes, l'émission porte plainte pour agression",
+          "url": "https://www.ozap.com/actu/-quotidien-francis-lalanne-accuse-d-avoir-frappe-deux-journalistes-l-emission-porte-plainte-pour-agression/605334",
+          "date": "2021-06-08"
+        },
+        {
+          "nom": "Ozap — Plus de 3 ans après son altercation avec une équipe de « Quotidien », Francis Lalanne poursuit son bras de fer judiciaire contre la production",
+          "url": "https://www.ozap.com/actu/plus-de-3-ans-apres-son-altercation-avec-une-equipe-de-quotidien-francis-lalanne-poursuit-son-bras-de-fer-judiciaire-contre-la-production-de-lemission-de-yann-barthes/648430",
+          "date": "2025-01-23"
+        }
+      ],
+      "categorie": "justice",
+      "statut": "plainte",
+      "date": "2021-06-05",
+      "en_clair": "Deux journalistes de télévision disent qu'il les a frappés pendant une interview et ont porté plainte ; il dément et parle d'une mise en scène.",
+      "reponse": "Il conteste formellement avoir frappé le caméraman et parle d'une « mise en scène »."
+    },
+    {
+      "titre": "Tribune appelant l'armée à « mettre l'État hors d'état de nuire » : enquête classée",
+      "resume": "Le 22 janvier 2021, en pleine épidémie de Covid-19, Francis Lalanne a publié sur le site FranceSoir une tribune intitulée « J'appelle », dans laquelle il écrivait qu'« il faut à présent mettre l'État hors d'état de nuire au peuple français », demandait la « destitution » d'Emmanuel Macron et appelait les plus hauts gradés de l'armée à venir au secours du peuple. Il accusait le gouvernement de mener un « coup d'État au nom de la Covid ».\n\nLe parquet de Paris a ouvert une enquête pour « provocation à la commission d'atteintes aux intérêts fondamentaux de la Nation ». Francis Lalanne a été entendu en audition libre le 5 février 2021. L'enquête a été classée sans suite au début du mois d'avril 2021.",
+      "sources": [
+        {
+          "nom": "L'Avenir — Une enquête contre Francis Lalanne qui a appelé à « mettre l'État hors d'état de nuire »",
+          "url": "https://www.lavenir.net/cnt/dmf20210224_01557798/une-enquete-contre-francis-lalanne-qui-a-appele-a-mettre-l-etat-hors-d-etat-de-nuire",
+          "date": "2021-02-24"
+        },
+        {
+          "nom": "Le Point — Francis Lalanne visé par une enquête pour atteinte aux intérêts fondamentaux de la nation",
+          "url": "https://www.lepoint.fr/societe/francis-lalanne-vise-par-une-enquete-pour-atteinte-aux-interets-fondamentaux-de-la-nation-22-02-2021-2415022_23.php",
+          "date": "2021-02-22"
+        },
+        {
+          "nom": "L'Express — Classement de l'enquête contre Francis Lalanne qui avait appelé à « mettre l'État hors d'état de nuire »",
+          "url": "https://www.lexpress.fr/actualites/1/societe/classement-de-l-enquete-contre-francis-lalanne-qui-avait-appele-a-mettre-l-etat-hors-d-etat-de-nuire_2148016.html",
+          "date": "2021-04-01"
+        },
+        {
+          "nom": "HuffPost — L'enquête contre Francis Lalanne pour avoir appelé à « mettre l'État hors d'état de nuire » classée sans suite",
+          "url": "https://www.huffingtonpost.fr/entry/lenquete-contre-francis-lalanne-pour-avoir-appele-a-mettre-letat-hors-detat-de-nuire-classee-sans-suite_fr_6065eca7c5b696686f6f369f",
+          "date": "2021-04-01"
+        }
+      ],
+      "categorie": "justice",
+      "statut": "classement",
+      "date": "2021-01-22",
+      "en_clair": "Pendant le Covid, il a publié un texte demandant que l'armée aide à chasser le président de la République ; la justice a enquêté, puis a abandonné les poursuites.",
+      "reponse": null
+    },
+    {
+      "titre": "Alliance politique avec Dieudonné",
+      "resume": "Aux élections européennes de 2024, Francis Lalanne a présenté une liste commune, « France libre », avec l'humoriste Dieudonné, condamné à plusieurs reprises par la justice, notamment pour incitation à la haine raciale. La liste prônait une sortie de l'Union européenne.\n\nPour la présidentielle de 2027, Francis Lalanne a annoncé sa candidature le 19 août 2026, soutenue par le mouvement « France libre », et Dieudonné soutient cette candidature. Lors de son premier meeting, le 21 août 2026 à Paris, Le Point rapporte qu'il a présenté Dieudonné comme son futur Premier ministre.",
+      "sources": [
+        {
+          "nom": "franceinfo — Présidentielle 2027 : le chanteur Francis Lalanne annonce être candidat, premier meeting vendredi à Paris",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-le-chanteur-francis-lalanne-officiellement-candidat-premier-meeting-vendredi-a-paris_8153588.html",
+          "date": "2026-08-19"
+        },
+        {
+          "nom": "Le Point — « Dieudonné n'est pas éligible, mais c'est l'élu » : le sidérant meeting présidentiel de Francis Lalanne",
+          "url": "https://www.lepoint.fr/politique/presidentielle-2027-francis-lalanne-veut-nommer-dieudonne-premier-ministre-S22UKX7EWNCT7FPCKCDIRIDEAM/",
+          "date": "2026-08-23"
+        },
+        {
+          "nom": "Paris Match Belgique — Nouvelle carrière pour Francis Lalanne qui décide d'être candidat aux élections européennes",
+          "url": "https://www.parismatch.be/actualites/people/2024/06/03/nouvelle-carriere-pour-francis-lalanne-qui-decide-detre-candidat-aux-elections-europeennes-2EE2NLEKQRAQXEZ6UQAI4N7HUM/",
+          "date": "2024-06-03"
+        }
+      ],
+      "categorie": "polemique",
+      "statut": "sans_suite_judiciaire",
+      "date": "2024-06",
+      "en_clair": "Il fait campagne aux côtés de l'humoriste Dieudonné, condamné plusieurs fois par la justice pour incitation à la haine raciale, et voudrait, selon Le Point, en faire son Premier ministre.",
+      "reponse": null
+    }
+  ],
+  "controverses_verifiees": true,
   "sources": [
     {
       "nom": "franceinfo — Le chanteur Francis Lalanne annonce être candidat, premier meeting vendredi à Paris",
@@ -54,6 +197,6 @@
     ],
     "note": "Candidat sans étiquette : pas de note d'experts ni de classement de parti."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "mis_a_jour": "2026-12-15T07:52:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « Lalanne_2021_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:Lalanne_2021_%28cropped%29.jpg)"
 }
