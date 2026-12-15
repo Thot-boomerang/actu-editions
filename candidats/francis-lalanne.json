@@ -8,7 +8,113 @@
   "declare_le": null,
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/francis-lalanne.jpg",
   "parrainages": null,
-  "en_bref": "Chanteur, il a annoncé sa candidature en août 2026. Il fait campagne avec l'humoriste Dieudonné, plusieurs fois condamné pour provocation à la haine raciale, qu'il voudrait nommer Premier ministre. Plusieurs préfectures ont tenté d'interdire leurs réunions. Il a été condamné le 8 octobre 2026 pour abandon de famille et a fait appel.",
+  "en_bref": "Francis Lalanne est chanteur, connu pour « On se retrouvera » (1987). Il fait de la politique depuis 2007, d'abord avec des écologistes, puis auprès des gilets jaunes. Il veut faire sortir la France de l'Union européenne et de l'OTAN (une alliance militaire), revenir au franc et rendre les transports publics gratuits. Il est candidat depuis août 2026. L'humoriste Dieudonné le soutient et serait son Premier ministre, selon franceinfo.",
+  "bio": "Francis Lalanne est né le 8 août 1958 à Bayonne. Il est auteur, compositeur et chanteur. Son premier album, « Rentre chez toi », sort en 1979. Sa chanson « On se retrouvera » est numéro un des ventes en 1987.\n\nIl s'engage en politique en 2007, comme candidat d'un parti écologiste aux législatives dans le Bas-Rhin (3,5 % des voix). En 2009, il mène une liste écologiste aux élections européennes dans le Sud-Est (3,7 %). Il rejoint les gilets jaunes fin 2018 et mène la liste « Alliance jaune » aux européennes de 2019 (0,53 %). Il se présente ensuite aux législatives de 2022 en Charente (2,12 %), puis mène la liste « France libre » aux européennes de 2024 (0,02 %).\n\nIl a annoncé sa candidature dans un communiqué publié le 18 août 2026, avec le soutien du mouvement citoyen France libre. Son premier grand meeting était annoncé pour le 21 août 2026 au théâtre Galabru, à Paris. Il dit vouloir la « reprise en main de la souveraineté nationale », une « réforme profonde de la justice » et plus de démocratie directe. L'humoriste Dieudonné le soutient : son site le présente comme « soutien officiel », qui « ne sera pas candidat », et franceinfo indique que Dieudonné serait son Premier ministre en cas de victoire.\n\nSon slogan est « Pour une France libre, souveraine, juste et solaire ». Il cherche les 500 parrainages de maires nécessaires et prévoit une tournée en France en décembre 2026 et en janvier 2027.",
+  "parcours": [
+    {
+      "debut": "1979",
+      "fin": null,
+      "fonction": "Auteur, compositeur et chanteur (premier album en 1979)"
+    },
+    {
+      "debut": "2007-06",
+      "fin": "2007-06",
+      "fonction": "Candidat aux législatives dans le Bas-Rhin pour le Mouvement écologiste indépendant (3,5 %)"
+    },
+    {
+      "debut": "2009-06",
+      "fin": "2009-06",
+      "fonction": "Tête de liste de l'Alliance écologiste indépendante aux européennes, circonscription Sud-Est (3,7 %)"
+    },
+    {
+      "debut": "2019-05",
+      "fin": "2019-05",
+      "fonction": "Tête de liste « Alliance jaune » aux élections européennes (0,53 %)"
+    },
+    {
+      "debut": "2022-06",
+      "fin": "2022-06",
+      "fonction": "Candidat aux législatives en Charente (2,12 %)"
+    },
+    {
+      "debut": "2024-06",
+      "fin": "2024-06",
+      "fonction": "Tête de liste « France libre » aux élections européennes (0,02 %)"
+    },
+    {
+      "debut": "2026-08-18",
+      "fin": null,
+      "fonction": "Candidat à l'élection présidentielle de 2027, soutenu par le mouvement France libre"
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Union européenne et euro",
+      "position": "Il veut faire sortir la France de l'Union européenne, ce que son programme appelle un « Frexit organisé », et revenir au franc à la place de l'euro.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — PORTRAITS. Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      },
+      "axe": "international"
+    },
+    {
+      "sujet": "OTAN et guerres",
+      "position": "Il veut la « sortie de l'OTAN ». Il propose aussi de retirer les troupes françaises engagées sur des territoires en guerre et d'arrêter les aides aux pays en guerre.",
+      "evolution": null,
+      "source": {
+        "nom": "Site de campagne de Francis Lalanne — Le Projet",
+        "url": "https://dieudolalanne2027.com/programme",
+        "date": "2026-12-15"
+      },
+      "axe": "international"
+    },
+    {
+      "sujet": "Impôts",
+      "position": "Il propose une « baisse radicale des impôts et surtout des taxes sur les carburants », et une baisse des charges pour les petites et moyennes entreprises.",
+      "evolution": null,
+      "source": {
+        "nom": "Site de campagne de Francis Lalanne — Le Projet",
+        "url": "https://dieudolalanne2027.com/programme",
+        "date": "2026-12-15"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Transports",
+      "position": "Il veut rendre les transports publics gratuits.",
+      "evolution": null,
+      "source": {
+        "nom": "Site de campagne de Francis Lalanne — Le Projet",
+        "url": "https://dieudolalanne2027.com/programme",
+        "date": "2026-12-15"
+      },
+      "axe": "services_publics"
+    },
+    {
+      "sujet": "Police",
+      "position": "Il veut plus de policiers pour lutter contre la pédocriminalité et les trafics, et des caméras sur les policiers en intervention.",
+      "evolution": null,
+      "source": {
+        "nom": "Site de campagne de Francis Lalanne — Le Projet",
+        "url": "https://dieudolalanne2027.com/programme",
+        "date": "2026-12-15"
+      },
+      "axe": "securite"
+    },
+    {
+      "sujet": "Institutions",
+      "position": "Il veut l'« inscription du RIC en toutes matières dans la Constitution » (référendum que les citoyens peuvent lancer eux-mêmes) et la création d'une assemblée chargée d'écrire une nouvelle Constitution.",
+      "evolution": null,
+      "source": {
+        "nom": "Site de campagne de Francis Lalanne — Le Projet",
+        "url": "https://dieudolalanne2027.com/programme",
+        "date": "2026-12-15"
+      },
+      "axe": "autres"
+    }
+  ],
   "controverses": [
     {
       "titre": "Condamné pour abandon de famille (pension alimentaire non payée)",
@@ -162,6 +268,16 @@
       "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
       "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
       "date": "2026-12-03"
+    },
+    {
+      "nom": "Site de campagne de Francis Lalanne — accueil",
+      "url": "https://dieudolalanne2027.com/",
+      "date": "2026-12-15"
+    },
+    {
+      "nom": "Wikipédia — Francis Lalanne (biographie et candidatures passées)",
+      "url": "https://fr.wikipedia.org/wiki/Francis_Lalanne",
+      "date": "2026-12-15"
     }
   ],
   "positionnement": {
@@ -197,6 +313,6 @@
     ],
     "note": "Candidat sans étiquette : pas de note d'experts ni de classement de parti."
   },
-  "mis_a_jour": "2026-12-15T07:52:00+01:00",
+  "mis_a_jour": "2026-12-15T08:49:37+01:00",
   "photo_source": "Wikimedia Commons — fichier « Lalanne_2021_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:Lalanne_2021_%28cropped%29.jpg)"
 }
