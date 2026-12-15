@@ -9,6 +9,103 @@
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/christine-lagarde.jpg",
   "parrainages": null,
   "en_bref": "Présidente de la Banque centrale européenne depuis 2019, ancienne directrice du FMI et ancienne ministre de l'Économie. Le 29 octobre 2026, elle a annoncé qu'elle quitterait la BCE le 7 février 2027, soit avant la fin de son mandat, pour retrouver « la liberté de [s']engager ». Elle n'a pas annoncé de candidature et avait jugé l'idée « pas du tout une bonne idée » fin septembre. Un sondage Cluster 17 la créditait de 14 % si elle était candidate.",
+  "controverses": [
+    {
+      "titre": "Arbitrage Tapie : reconnue coupable de négligence par la Cour de justice de la République, sans peine",
+      "resume": "En 2008, alors ministre de l'Économie, Christine Lagarde laisse s'appliquer un arbitrage privé qui accorde à Bernard Tapie plus de 400 millions d'euros dans son litige avec l'État sur la vente d'Adidas ; cet arbitrage a depuis été annulé pour fraude.\n\nLa Cour de justice de la République (CJR), le tribunal qui juge les ministres pour les actes faits dans leurs fonctions, ouvre une enquête le 4 août 2011 ; elle est mise en examen pour « négligence » en août 2014, puis renvoyée en procès le 17 décembre 2015, alors que le parquet général avait demandé un non-lieu.\n\nLe 19 décembre 2016, la CJR la déclare coupable de négligence pour ne pas avoir contesté la sentence arbitrale, mais la dispense de peine, et la décision n'est pas inscrite à son casier judiciaire. Elle risquait un an de prison et 15 000 euros d'amende. Elle a toujours contesté toute négligence et a annoncé le jour même qu'elle ne ferait pas appel.",
+      "sources": [
+        {
+          "nom": "Public Sénat — Procès Lagarde : les grandes dates de l'arbitrage Tapie",
+          "url": "https://www.publicsenat.fr/actualites/politique/proces-lagarde-les-grandes-dates-de-l-arbitrage-tapie-51216",
+          "date": "2016-12-11"
+        },
+        {
+          "nom": "Euronews — IMF chief Christine Lagarde found guilty of negligence as French finance minister in tycoon payout trial but court gives no sentence",
+          "url": "https://www.euronews.com/2016/12/19/imf-chief-christine-lagarde-found-guilty-of-negligence-as-french-finance-minister-in-tycoon-payout-trial-but-court-gives-no-sentence",
+          "date": "2016-12-19"
+        },
+        {
+          "nom": "MoneyVox avec AFP — Affaire Tapie : Christine Lagarde coupable mais dispensée de peine",
+          "url": "https://www.moneyvox.fr/actu/61164/affaire-tapie-christine-lagarde-coupable-mais-dispensee-de-peine",
+          "date": "2016-12-19"
+        },
+        {
+          "nom": "FMI — Transcript of a statement by IMF Christine Lagarde on the French legal case",
+          "url": "https://www.imf.org/en/news/articles/2016/12/20/tr121916-transcript-of-a-statement-by-imf-christine-lagarde-on-the-french-legal-case",
+          "date": "2016-12-19"
+        }
+      ],
+      "categorie": "justice",
+      "statut": "condamnation_definitive",
+      "date": "2016-12-19",
+      "en_clair": "Quand elle était ministre de l'Économie, on lui reproche de ne pas avoir contesté une décision qui a fait verser plus de 400 millions d'euros d'argent public à l'homme d'affaires Bernard Tapie ; la justice l'a reconnue coupable mais ne l'a pas punie.",
+      "reponse": "Elle a toujours dit avoir agi de bonne foi, conteste toute négligence, et a renoncé à faire appel pour tourner la page."
+    },
+    {
+      "titre": "Rémunération de présidente de la BCE et indemnité de la Banque des règlements internationaux",
+      "resume": "Le 2 janvier 2026, le Financial Times (repris par The Irish Times) estime que Christine Lagarde a touché environ 726 000 euros en 2024 comme présidente de la Banque centrale européenne (BCE), soit environ 56 % de plus que le salaire de base de 466 000 euros publié par la BCE. L'écart viendrait d'avantages en nature, dont le logement (environ 135 000 euros), et d'environ 125 000 euros versés pour son siège au conseil de la Banque des règlements internationaux (BRI), la banque des banques centrales.\n\nLe 23 février 2026, selon le Financial Times cité par Euronews, elle indique dans une lettre à deux eurodéputés avoir reçu 130 457 francs suisses (environ 142 700 euros) de la BRI en 2025, alors que les salariés ordinaires de la BCE doivent reverser ce type d'indemnité. Des eurodéputés, dont Fabio De Masi, et des salariés de la BCE critiquent le manque de transparence.\n\nLa BCE répond que sa présidente relève d'un code de conduite distinct, que ses prédécesseurs Mario Draghi et Jean-Claude Trichet touchaient aussi cette indemnité et que le salaire de la présidence a été fixé en 1998. Aucune procédure judiciaire n'existe.",
+      "sources": [
+        {
+          "nom": "The Irish Times (Financial Times) — Christine Lagarde's pay is 50% higher than disclosed by ECB",
+          "url": "https://www.irishtimes.com/business/2026/01/02/christine-lagardes-pay-is-50-higher-than-disclosed-by-ecb",
+          "date": "2026-01-02"
+        },
+        {
+          "nom": "Euronews — Lagarde in hot water over additional BIS salary despite ECB limits on extra pay",
+          "url": "https://www.euronews.com/2026/02/23/lagarde-in-hot-water-over-additional-bis-salary-despite-ecb-limits-on-extra-pay",
+          "date": "2026-02-23"
+        }
+      ],
+      "categorie": "argent",
+      "statut": "sans_suite_judiciaire",
+      "date": "2026-01-02",
+      "en_clair": "On lui reproche de gagner bien plus que le salaire officiel annoncé par la Banque centrale européenne, notamment grâce à une indemnité que les autres salariés de la banque n'ont pas le droit de garder.",
+      "reponse": "La BCE répond que cette rémunération respecte les règles propres à sa présidente ; nous n'avons pas trouvé de réponse publique personnelle de Christine Lagarde."
+    },
+    {
+      "titre": "Phrase sur les écarts de taux italiens au début de la crise du Covid (mars 2020)",
+      "resume": "Le 12 mars 2020, au début de la pandémie de Covid-19, Christine Lagarde, présidente de la BCE, déclare en conférence de presse que la BCE n'est « not here to close spreads » (citation rapportée par l'AFP, reprise par le quotidien Dawn), c'est-à-dire qu'elle n'a pas pour mission de réduire l'écart entre les taux d'intérêt payés par l'Italie et par l'Allemagne.\n\nSelon l'AFP (reprise par La Libre Belgique), la Bourse de Milan chute de 16,92 %. Le ministre italien du Développement économique Stefano Patuanelli qualifie ses propos d'« accidents », et l'ancien président du Conseil italien Matteo Renzi déclare : « Mme Lagarde sait très bien qu'elle s'est trompée dans sa réponse. »\n\nElle rectifie ensuite sur la chaîne américaine CNBC en promettant d'utiliser « toute la flexibilité » du programme d'achat de dettes de la BCE. Aucune procédure judiciaire n'existe.",
+      "sources": [
+        {
+          "nom": "La Libre Belgique (avec AFP) — Coronavirus : la BCE et Lagarde sous le feu des critiques",
+          "url": "https://www.lalibre.be/economie/conjoncture/coronavirus-la-bce-et-lagarde-sous-le-feu-des-critiques-5e6ba3a8f20d5a29c65f5566",
+          "date": "2020-03-13"
+        },
+        {
+          "nom": "Dawn (AFP) — European Central Bank rushes to clear up Lagarde stumble on virus response",
+          "url": "https://www.dawn.com/news/1540822",
+          "date": "2020-03-14"
+        }
+      ],
+      "categorie": "propos",
+      "statut": "sans_suite_judiciaire",
+      "date": "2020-03-12",
+      "en_clair": "On lui reproche une phrase maladroite qui a laissé croire que la Banque centrale européenne n'aiderait pas l'Italie en pleine crise du Covid, ce qui a fait chuter la Bourse italienne.",
+      "reponse": "Elle a rectifié peu après sur la chaîne CNBC en promettant d'utiliser toute la flexibilité des outils de la BCE."
+    },
+    {
+      "titre": "Propos sur les Grecs et les impôts (2012)",
+      "resume": "Dans un entretien au quotidien britannique The Guardian, fin mai 2012, Christine Lagarde, alors directrice générale du Fonds monétaire international (FMI), estime selon la traduction de l'AFP que les Grecs devraient « commencer par s'entraider collectivement » en « payant tous leurs impôts », et dit penser davantage aux enfants du Niger qu'aux habitants d'Athènes.\n\nCes propos provoquent la colère en Grèce, en pleine crise de la dette : Evangelos Venizelos, chef du Pasok (socialistes grecs), estime qu'elle a « humilié » et « insulté » les Grecs, et sa page Facebook reçoit plus de 10 000 messages, souvent hostiles. En France, la porte-parole du gouvernement Najat Vallaud-Belkacem juge son point de vue « un peu caricatural et schématique ».\n\nLe samedi 26 mai 2012, elle se dit sur Facebook « très compatissante avec les Grecs et les défis qu'ils relèvent ». Aucune procédure judiciaire n'existe.",
+      "sources": [
+        {
+          "nom": "La Libre Belgique (AFP) — Christine Lagarde prise d'assaut sur Facebook",
+          "url": "https://www.lalibre.be/international/2012/05/27/christine-lagarde-prise-dassaut-sur-facebook-YRBIV7HTWZDS3FL3KVO2H45UAA/",
+          "date": "2012-05-27"
+        },
+        {
+          "nom": "Al Jazeera — IMF chief comes under fire in Greece",
+          "url": "https://www.aljazeera.com/amp/economy/2012/5/28/imf-chief-comes-under-fire-in-greece",
+          "date": "2012-05-28"
+        }
+      ],
+      "categorie": "propos",
+      "statut": "sans_suite_judiciaire",
+      "date": "2012-05",
+      "en_clair": "On lui reproche d'avoir laissé entendre que les Grecs, alors frappés par une très grave crise, ne payaient pas leurs impôts.",
+      "reponse": "Elle a nuancé sur Facebook en se disant très compatissante envers les Grecs."
+    }
+  ],
+  "controverses_verifiees": true,
   "sources": [
     {
       "nom": "franceinfo — « Je souhaite avoir la liberté de m'engager » : pourquoi Christine Lagarde quitte la BCE",
@@ -29,6 +126,6 @@
     "etiquette": "Non classé",
     "note": "Pas de proposition ni de position de campagne publiée : pas d'estimation possible."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "mis_a_jour": "2026-12-15T07:38:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « Lagarde_ECB_Portrait_2019.jpg » (https://commons.wikimedia.org/wiki/File:Lagarde_ECB_Portrait_2019.jpg)"
 }
