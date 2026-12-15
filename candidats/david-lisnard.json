@@ -50,10 +50,15 @@
         {
           "titre": "200 milliards d'euros de dépenses publiques en moins",
           "detail": "Réduire la dépense publique de 200 milliards d'euros sur le quinquennat ; il justifie cet effort en affirmant que, sinon, « on ne versera plus les retraites ».",
+          "en_clair": "La dépense publique, c'est ce que dépensent l'État, la Sécurité sociale et les collectivités locales. Il la réduirait de 200 milliards d'euros pendant les cinq ans du mandat. Selon lui, sinon, « on ne versera plus les retraites ».",
           "source": {
             "nom": "France 24 — David Lisnard se pose en « meilleur antidote aux extrêmes »",
             "url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
             "date": "2026-12-10"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "Il n'a jamais siégé au Parlement, et on n'a trouvé aucun vote des élus de son parti sur ce sujet."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -61,10 +66,15 @@
         {
           "titre": "Suppression de 400 000 postes de fonctionnaires",
           "detail": "Proposition tirée du programme du parti Nouvelle Énergie, citée par franceinfo, pour réduire la dette.",
+          "en_clair": "Les fonctionnaires travaillent pour l'État, les collectivités locales ou les hôpitaux publics. Le programme de son parti, Nouvelle Énergie, prévoit de supprimer 400 000 de ces postes pour réduire la dette, l'argent emprunté par l'État.",
           "source": {
             "nom": "franceinfo — Invité de « L'Heure de vérité », David Lisnard va défendre son projet libéral",
             "url": "https://www.franceinfo.fr/elections/ca-sera-un-bon-juge-de-paix-invite-de-l-heure-de-verite-david-lisnard-va-defendre-son-projet-liberal-face-aux-critiques-de-ses-adversaires_8318157.html",
             "date": "2026-12-10"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "Il n'a jamais siégé au Parlement, et on n'a trouvé aucun vote des élus de son parti sur ce sujet."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -72,10 +82,15 @@
         {
           "titre": "Baisse de la CSG sur les salaires",
           "detail": "Un proche du candidat cite une baisse « d'un peu moins de 3 % » de la contribution sociale généralisée (CSG) sur les salaires, résumée par la formule « cotiser moins pour gagner plus ».",
+          "en_clair": "La CSG est un prélèvement sur les salaires et d'autres revenus, qui sert surtout à financer la Sécurité sociale. Un proche du candidat parle d'une baisse « d'un peu moins de 3 % » sur les salaires, pour « cotiser moins pour gagner plus ».",
           "source": {
             "nom": "franceinfo — Invité de « L'Heure de vérité », David Lisnard va défendre son projet libéral",
             "url": "https://www.franceinfo.fr/elections/ca-sera-un-bon-juge-de-paix-invite-de-l-heure-de-verite-david-lisnard-va-defendre-son-projet-liberal-face-aux-critiques-de-ses-adversaires_8318157.html",
             "date": "2026-12-10"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "Il n'a jamais siégé au Parlement, et on n'a trouvé aucun vote des élus de son parti sur ce sujet."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -89,10 +104,15 @@
         {
           "titre": "Contrat de travail unique",
           "detail": "Pour les nouveaux emplois, un contrat unique fusionnant CDI et CDD, avec des indemnités de licenciement progressives (programme de Nouvelle Énergie, sans chiffrage).",
+          "en_clair": "Aujourd'hui, on est surtout embauché en CDI (contrat sans date de fin) ou en CDD (contrat à durée limitée). Pour les nouveaux emplois, un contrat unique remplacerait les deux. L'argent versé en cas de licenciement serait progressif.",
           "source": {
             "nom": "Nouvelle Énergie — Programme : Réussir une nouvelle ambition française (consulté le 14 décembre 2026)",
             "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
             "date": "2026-12-14"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "Il n'a jamais siégé au Parlement, et on n'a trouvé aucun vote des élus de son parti sur ce sujet."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -100,10 +120,15 @@
         {
           "titre": "Recul de l'âge de départ, puis système mixte",
           "detail": "Augmenter l'âge de départ à la retraite avant une réforme plus globale combinant répartition et capitalisation.",
+          "en_clair": "Il relèverait l'âge de départ à la retraite. Ensuite, il changerait le système pour mêler répartition (les actifs paient les pensions) et capitalisation (chacun épargne pour sa propre retraite).",
           "source": {
             "nom": "franceinfo — Invité de « L'Heure de vérité », David Lisnard va défendre son projet libéral",
             "url": "https://www.franceinfo.fr/elections/ca-sera-un-bon-juge-de-paix-invite-de-l-heure-de-verite-david-lisnard-va-defendre-son-projet-liberal-face-aux-critiques-de-ses-adversaires_8318157.html",
             "date": "2026-12-10"
+          },
+          "bilan_votes": {
+            "reponse": "oui_parti",
+            "phrase": "Les élus de son parti ont voté trois fois pour garder le recul de l'âge prévu par la réforme de 2023. Aucun vote sur le système mixte."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -113,6 +138,7 @@
               "institution": "Senat",
               "date": "2026-11-16",
               "texte": "Amendements identiques n° 323 (commission des affaires sociales), 694 et 1358 rectifié bis portant article additionnel après l'article 35 du projet de loi de financement de la sécurité sociale pour 2027",
+              "en_clair": "Les sénateurs de son parti ont voté pour relancer la hausse de l'âge de départ et de la durée de cotisation prévue en 2023, alors suspendue jusqu'en 2028.",
               "scrutin": "Scrutin n° 112, Sénat, session 2026-2027",
               "vote": "pour",
               "sens": "meme_sens",
@@ -129,6 +155,7 @@
               "institution": "Senat",
               "date": "2025-11-25",
               "texte": "Amendements identiques n° 128 rectifié nonies, 155 rectifié ter, 716 (commission des affaires sociales) et 1512 rectifié ter supprimant l'article 45 bis du projet de loi de financement de la sécurité sociale pour 2026",
+              "en_clair": "Les sénateurs de son parti ont voté pour supprimer l'article qui suspendait la réforme de 2023. Le but : garder le passage progressif à 64 ans.",
               "scrutin": "Scrutin n° 59, Sénat, session 2025-2026",
               "vote": "pour",
               "sens": "meme_sens",
@@ -145,6 +172,7 @@
               "institution": "AN",
               "date": "2025-11-12",
               "texte": "Article 45 bis (suspension de la réforme des retraites de 2023) du projet de loi de financement de la sécurité sociale pour 2026, première lecture",
+              "en_clair": "La députée de son parti a voté « contre » la suspension de la réforme de 2023, pour garder la hausse de l'âge. Suspension adoptée par 255 voix contre 146.",
               "scrutin": "Scrutin n° 3684, 17e législature",
               "vote": "contre",
               "sens": "meme_sens",
@@ -160,10 +188,15 @@
         {
           "titre": "Désindexation partielle des pensions au-dessus de 2 200 euros",
           "detail": "Désindexation « partielle et provisoire » des retraites supérieures à 2 200 euros, qu'il juge « la mesure la moins douloureuse » ; il refuse en revanche la baisse du plafond de l'abattement fiscal de 10 % des retraités.",
+          "en_clair": "Aujourd'hui, les retraites augmentent en principe chaque année avec les prix. Pour celles de plus de 2 200 euros, il ne le ferait qu'en partie, pour un temps. Il refuse en revanche de réduire un avantage fiscal des retraités, l'abattement de 10 %.",
           "source": {
             "nom": "France 24 — David Lisnard se pose en « meilleur antidote aux extrêmes »",
             "url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
             "date": "2026-12-10"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Les élus de son parti ont voté une fois pour un gel des retraites, deux fois contre. Aucun vote ne portait sur le seuil de 2 200 euros."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -173,6 +206,7 @@
               "institution": "Senat",
               "date": "2026-11-16",
               "texte": "Amendements identiques n° 444 rectifié, 794, 960, 1248, 1617 et 1761 (commission des affaires sociales) supprimant l'article 35 du projet de loi de financement de la sécurité sociale pour 2027",
+              "en_clair": "Les sénateurs de son parti ont voté pour supprimer le gel prévu en 2027 des retraites au-dessus de 1 260 euros. Son seuil à lui est 2 200 euros.",
               "scrutin": "Scrutin n° 111, Sénat, session 2026-2027",
               "vote": "pour",
               "sens": "nuance",
@@ -189,6 +223,7 @@
               "institution": "Senat",
               "date": "2025-11-25",
               "texte": "Amendements identiques n° 126 rectifié septies, 715 rectifié (commission des affaires sociales) et 1258 rectifié ter rétablissant l'article 44 du projet de loi de financement de la sécurité sociale pour 2026",
+              "en_clair": "Les sénateurs de son parti ont voté pour geler en 2026 les retraites de base, sauf celles qui ne dépassent pas 1 400 euros brut par mois.",
               "scrutin": "Scrutin n° 57, Sénat, session 2025-2026",
               "vote": "pour",
               "sens": "nuance",
@@ -205,6 +240,7 @@
               "institution": "AN",
               "date": "2025-11-12",
               "texte": "Amendement de suppression n° 706 et amendements identiques à l'article 44 du projet de loi de financement de la sécurité sociale pour 2026, première lecture",
+              "en_clair": "La députée de son parti a voté pour supprimer le gel en 2026 de toutes les retraites de base et de la plupart des aides sociales. Adopté.",
               "scrutin": "Scrutin n° 3685, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -226,10 +262,15 @@
         {
           "titre": "Plan de remise à niveau de la police et de la justice",
           "detail": "Programme de Nouvelle Énergie : plan de remise à niveau de la police nationale sur 10 ans, budget de la justice porté à la moyenne européenne et doublement du nombre de procureurs (sans montant).",
+          "en_clair": "Il prévoit un plan sur dix ans pour remettre à niveau la police nationale. Le budget de la justice monterait à la moyenne européenne. Les procureurs, magistrats qui poursuivent les délits, seraient deux fois plus nombreux. Aucun montant n'est donné.",
           "source": {
             "nom": "Nouvelle Énergie — Programme : Réussir une nouvelle ambition française (consulté le 14 décembre 2026)",
             "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
             "date": "2026-12-14"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Les sénateurs de son parti ont voté deux fois le budget annuel de la justice. Aucun vote ne portait sur son plan."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -239,6 +280,7 @@
               "institution": "Senat",
               "date": "2026-12-04",
               "texte": "Crédits de la mission « Justice » figurant à l'état B du projet de loi de finances pour 2027",
+              "en_clair": "Les sénateurs de son parti ont voté le budget de la justice pour 2027, pour une seule année et sans objectif de moyenne européenne.",
               "scrutin": "Scrutin n° 225, Sénat, session 2026-2027",
               "vote": "pour",
               "sens": "nuance",
@@ -255,6 +297,7 @@
               "institution": "Senat",
               "date": "2023-12-11",
               "texte": "Crédits de la mission « Justice » figurant à l'état B du projet de loi de finances pour 2024",
+              "en_clair": "Les sénateurs de son parti ont voté le budget de la justice pour 2024, pour une seule année. Rien sur la police.",
               "scrutin": "Scrutin n° 97, Sénat, session 2023-2024",
               "vote": "pour",
               "sens": "nuance",
@@ -276,10 +319,15 @@
         {
           "titre": "100 000 titres de séjour par an au maximum",
           "detail": "Limiter les titres de séjour à 100 000 par an ; il rejette la « remigration » défendue par Éric Zemmour.",
+          "en_clair": "Un titre de séjour est le document qui permet à un étranger de vivre en France. Il en limiterait le nombre à 100 000 par an. Il rejette la « remigration » (faire repartir des immigrés), défendue par Éric Zemmour.",
           "source": {
             "nom": "France 24 — David Lisnard se pose en « meilleur antidote aux extrêmes »",
             "url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
             "date": "2026-12-10"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Les sénateurs de son parti ont voté deux fois la loi immigration de 2023, qui prévoyait des quotas d'étrangers, mais sans chiffre."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -289,6 +337,7 @@
               "institution": "Senat",
               "date": "2023-12-19",
               "texte": "Ensemble du texte élaboré par la commission mixte paritaire sur le projet de loi pour contrôler l'immigration, améliorer l'intégration",
+              "en_clair": "Les sénateurs de son parti ont voté la loi immigration de 2023. Elle prévoyait des quotas d'étrangers, sans chiffre, en partie annulés ensuite par le Conseil constitutionnel.",
               "scrutin": "Scrutin n° 109, Sénat, session 2023-2024",
               "vote": "pour",
               "sens": "nuance",
@@ -305,6 +354,7 @@
               "institution": "Senat",
               "date": "2023-11-14",
               "texte": "Ensemble du projet de loi pour contrôler l'immigration, améliorer l'intégration (première lecture)",
+              "en_clair": "Les sénateurs de son parti ont voté la première version de la loi immigration au Sénat, avec des quotas d'étrangers fixés par le Parlement, sans chiffre.",
               "scrutin": "Scrutin n° 43, Sénat, session 2023-2024",
               "vote": "pour",
               "sens": "nuance",
@@ -320,10 +370,15 @@
         {
           "titre": "Retrait de la nationalité en cas de délits graves",
           "detail": "Retirer la nationalité aux binationaux récemment naturalisés auteurs de délits « graves et répétés » ; il n'exclut pas une « période d'essai » pour les naturalisés.",
+          "en_clair": "Les binationaux ont deux nationalités. Ceux devenus français récemment perdraient la nationalité française s'ils commettent des délits « graves et répétés ». Il n'exclut pas une « période d'essai » pour les nouveaux Français.",
           "source": {
             "nom": "France 24 — David Lisnard se pose en « meilleur antidote aux extrêmes »",
             "url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
             "date": "2026-12-10"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "Il n'a jamais siégé au Parlement, et on n'a trouvé aucun vote des élus de son parti sur ce sujet."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -337,10 +392,15 @@
         {
           "titre": "Priorité au nucléaire",
           "detail": "Selon le site de son parti, « favoriser la production d'énergie décarbonée en s'appuyant sur le nucléaire » et y réinvestir « les sommes économisées sur les énergies renouvelables ». Dans une tribune de 2021, il proposait de prolonger les réacteurs jusqu'à 60 ans et une première série de six EPR.",
+          "en_clair": "Son parti veut une énergie qui rejette peu de CO2, surtout grâce au nucléaire, et y mettre l'argent économisé sur les énergies renouvelables. En 2021, il proposait de faire durer les réacteurs jusqu'à 60 ans et six nouveaux réacteurs EPR.",
           "source": {
             "nom": "franceinfo — Que proposent les candidats à la présidentielle sur le nucléaire ?",
             "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/construire-de-nouveaux-reacteurs-prolonger-la-duree-de-vie-des-centrales-que-proposent-les-candidats-a-la-presidentielle-sur-le-nucleaire_8318088.html",
             "date": "2026-12-08"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Les sénateurs de son parti ont voté deux fois pour relancer le nucléaire. Sa députée s'est abstenue sur une autre version du texte."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -350,6 +410,7 @@
               "institution": "Senat",
               "date": "2025-07-08",
               "texte": "Ensemble de la proposition de loi portant programmation nationale et simplification normative dans le secteur économique de l'énergie (deuxième lecture)",
+              "en_clair": "Les sénateurs de son parti ont voté une loi sur l'énergie qui prévoit notamment de relancer la production nucléaire.",
               "scrutin": "Scrutin n° 347, Sénat, session 2024-2025",
               "vote": "pour",
               "sens": "meme_sens",
@@ -366,6 +427,7 @@
               "institution": "Senat",
               "date": "2024-10-16",
               "texte": "Ensemble de la proposition de loi portant programmation nationale et simplification normative dans le secteur économique de l'énergie (première lecture)",
+              "en_clair": "Les sénateurs de son parti ont voté une loi visant plus de 60 % de nucléaire dans la production d'énergie en 2030.",
               "scrutin": "Scrutin n° 10, Sénat, session 2024-2025",
               "vote": "pour",
               "sens": "meme_sens",
@@ -382,6 +444,7 @@
               "institution": "AN",
               "date": "2025-06-24",
               "texte": "Ensemble de la proposition de loi portant programmation nationale pour l'énergie et le climat pour les années 2025 à 2035, première lecture",
+              "en_clair": "La députée de son parti s'est abstenue sur la version de l'Assemblée, qui ajoutait une pause sur l'éolien et le solaire. Rejeté par 377 voix contre 142.",
               "scrutin": "Scrutin n° 2653, 17e législature",
               "vote": "abstention",
               "sens": "nuance",
@@ -403,10 +466,15 @@
         {
           "titre": "Conventionnement différencié selon les territoires",
           "detail": "Proposition du programme de Nouvelle Énergie pour l'Assurance maladie : un conventionnement différencié selon les zones géographiques.",
+          "en_clair": "L'Assurance maladie rembourse les soins. Un médecin « conventionné » a signé un accord avec elle, et ses patients sont remboursés. Les règles de cet accord varieraient selon les zones du pays.",
           "source": {
             "nom": "franceinfo — Invité de « L'Heure de vérité », David Lisnard va défendre son projet libéral",
             "url": "https://www.franceinfo.fr/elections/ca-sera-un-bon-juge-de-paix-invite-de-l-heure-de-verite-david-lisnard-va-defendre-son-projet-liberal-face-aux-critiques-de-ses-adversaires_8318157.html",
             "date": "2026-12-10"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Les sénateurs de son parti ont voté une fois pour, une fois contre, des règles voisines sur l'installation des médecins."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -416,6 +484,7 @@
               "institution": "Senat",
               "date": "2025-05-13",
               "texte": "Ensemble de la proposition de loi visant à améliorer l'accès aux soins dans les territoires",
+              "en_clair": "Les sénateurs de son parti ont voté une loi : un nouveau médecin installé là où ils sont nombreux doit aussi exercer à temps partiel là où on en manque.",
               "scrutin": "Scrutin n° 277, Sénat, session 2024-2025",
               "vote": "pour",
               "sens": "nuance",
@@ -432,6 +501,7 @@
               "institution": "Senat",
               "date": "2023-10-24",
               "texte": "Amendement n° 44 rectifié bis (M. Sautarel) portant article additionnel après l'article 2 bis de la proposition de loi visant à améliorer l'accès aux soins par l'engagement territorial des professionnels",
+              "en_clair": "Les sénateurs de son parti ont voté contre un essai : là où les médecins sont très nombreux, un nouveau n'aurait été conventionné qu'en remplaçant un partant. Rejeté.",
               "scrutin": "Scrutin n° 12, Sénat, session 2023-2024",
               "vote": "contre",
               "sens": "nuance",
@@ -447,10 +517,15 @@
         {
           "titre": "Sécurité sociale : l'exemple néerlandais",
           "detail": "Il cite en exemple les Pays-Bas, où l'assurance santé est gérée par des assureurs privés, et dit vouloir « veiller à ce qu'on la sauve » ; ses adversaires l'accusent de vouloir la privatiser.",
+          "en_clair": "En France, l'assurance santé de base est gérée par la Sécurité sociale. Il cite en exemple les Pays-Bas, où des assureurs privés la gèrent, et dit vouloir « veiller à ce qu'on la sauve ». Ses adversaires l'accusent de vouloir la privatiser.",
           "source": {
             "nom": "France 24 — David Lisnard se pose en « meilleur antidote aux extrêmes »",
             "url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
             "date": "2026-12-10"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "Il n'a jamais siégé au Parlement, et on n'a trouvé aucun vote des élus de son parti sur ce sujet."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -464,10 +539,15 @@
         {
           "titre": "Fin de la carte scolaire",
           "detail": "Abroger la carte scolaire et donner de l'autonomie aux chefs d'établissement.",
+          "en_clair": "Aujourd'hui, la carte scolaire fixe dans quel établissement public va un élève, selon son adresse. Il la supprimerait et donnerait plus de liberté aux chefs d'établissement, comme les principaux de collège et les proviseurs de lycée.",
           "source": {
             "nom": "franceinfo — Invité de « L'Heure de vérité », David Lisnard va défendre son projet libéral",
             "url": "https://www.franceinfo.fr/elections/ca-sera-un-bon-juge-de-paix-invite-de-l-heure-de-verite-david-lisnard-va-defendre-son-projet-liberal-face-aux-critiques-de-ses-adversaires_8318157.html",
             "date": "2026-12-10"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "Il n'a jamais siégé au Parlement, et on n'a trouvé aucun vote des élus de son parti sur ce sujet."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -475,10 +555,15 @@
         {
           "titre": "Internats et externats d'excellence",
           "detail": "Programme de Nouvelle Énergie : intensifier les internats d'excellence, créer des externats d'excellence, examens nationaux en français, mathématiques et langue étrangère.",
+          "en_clair": "Un internat est un établissement où les élèves dorment pendant la semaine. Il développerait les internats d'excellence et créerait des externats d'excellence, sans hébergement. Il ajouterait des examens nationaux en français, en mathématiques et en langue étrangère.",
           "source": {
             "nom": "Nouvelle Énergie — Programme : Générer un renouveau civique (consulté le 14 décembre 2026)",
             "url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
             "date": "2026-12-14"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "Il n'a jamais siégé au Parlement, et on n'a trouvé aucun vote des élus de son parti sur ce sujet."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -492,10 +577,15 @@
         {
           "titre": "Des « Provinces » à la place des départements et des régions",
           "detail": "Programme de Nouvelle Énergie : un schéma à trois niveaux (État, Provinces, bloc communal), avec « une quarantaine ou cinquantaine » de Provinces, soumis à un référendum constitutionnel.",
+          "en_clair": "Aujourd'hui, la France est découpée en communes, départements et régions. Départements et régions seraient remplacés par « une quarantaine ou cinquantaine » de Provinces, entre l'État et les communes. Ce changement de la Constitution serait soumis à référendum.",
           "source": {
             "nom": "Nouvelle Énergie — Programme : Générer un renouveau civique (consulté le 14 décembre 2026)",
             "url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
             "date": "2026-12-14"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "Il n'a jamais siégé au Parlement, et on n'a trouvé aucun vote des élus de son parti sur ce sujet."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -503,10 +593,15 @@
         {
           "titre": "Transfert de compétences aux collectivités",
           "detail": "Transférer aux collectivités l'essentiel des compétences de l'État hors domaine régalien, avec un pouvoir normatif local.",
+          "en_clair": "L'État confierait aux collectivités locales l'essentiel de ce qu'il fait, sauf ses missions de base comme l'armée, la police ou la justice. Ces collectivités pourraient aussi fixer leurs propres règles.",
           "source": {
             "nom": "Nouvelle Énergie — Programme : Générer un renouveau civique (consulté le 14 décembre 2026)",
             "url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
             "date": "2026-12-14"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "Il n'a jamais siégé au Parlement, et on n'a trouvé aucun vote des élus de son parti sur ce sujet."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -520,10 +615,15 @@
         {
           "titre": "Traité de démocratisation de l'Europe",
           "detail": "Programme de Nouvelle Énergie : négocier un traité redistribuant les compétences et renforçant le Conseil européen et le Parlement européen ; permettre un référendum en cas de blocage lié à des règles supranationales.",
+          "en_clair": "Il veut un nouveau traité pour revoir qui décide de quoi, entre l'Union européenne et les pays. Il renforcerait le Conseil européen (les chefs d'État et de gouvernement) et le Parlement européen. Un référendum serait possible en cas de blocage par des règles européennes.",
           "source": {
             "nom": "Nouvelle Énergie — Programme : Être maître de notre destin (consulté le 14 décembre 2026)",
             "url": "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/",
             "date": "2026-12-14"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "Il n'a jamais siégé au Parlement, et on n'a trouvé aucun vote des élus de son parti sur ce sujet."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -537,10 +637,15 @@
         {
           "titre": "Hausse du budget de la défense",
           "detail": "Il juge « incontournable » une hausse du budget de la défense et veut que la France puisse soutenir un conflit de haute intensité au-delà d'environ trois semaines, durée qu'il estime actuelle (site de Nouvelle Énergie, sans objectif chiffré).",
+          "en_clair": "Il juge « incontournable » d'augmenter le budget de l'armée. Selon lui, la France ne peut tenir aujourd'hui qu'environ trois semaines dans une guerre de forte intensité. Il veut qu'elle tienne plus longtemps, sans objectif chiffré.",
           "source": {
             "nom": "Nouvelle Énergie — Quel candidat à la présidentielle 2027 veut renforcer l'armée ?",
             "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-renforcer-l-armee/",
             "date": "2026-11-27"
+          },
+          "bilan_votes": {
+            "reponse": "oui_parti",
+            "phrase": "Les élus de son parti ont voté trois fois pour la loi qui augmente les moyens de l'armée jusqu'en 2030."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -550,6 +655,7 @@
               "institution": "AN",
               "date": "2026-07-01",
               "texte": "Ensemble du projet de loi actualisant la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense (texte de la commission mixte paritaire)",
+              "en_clair": "La députée de son parti a voté la mise à jour de la loi qui fixe les moyens de l'armée jusqu'en 2030, en hausse. Adoptée par 375 voix contre 113.",
               "scrutin": "Scrutin n° 7905, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -566,6 +672,7 @@
               "institution": "Senat",
               "date": "2026-06-30",
               "texte": "Ensemble du texte élaboré par la commission mixte paritaire sur le projet de loi actualisant la programmation militaire pour les années 2024 à 2030",
+              "en_clair": "Les sénateurs de son parti ont voté la version finale de cette loi, qui augmente les moyens de l'armée jusqu'en 2030.",
               "scrutin": "Scrutin n° 323, Sénat, session 2025-2026",
               "vote": "pour",
               "sens": "meme_sens",
@@ -582,6 +689,7 @@
               "institution": "AN",
               "date": "2026-05-19",
               "texte": "Ensemble du projet de loi actualisant la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense, première lecture",
+              "en_clair": "La députée de son parti a voté la première version de cette loi à l'Assemblée. Adoptée par 440 voix contre 122.",
               "scrutin": "Scrutin n° 6736, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
