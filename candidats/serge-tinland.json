@@ -8,7 +8,93 @@
   "declare_le": null,
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/serge-tinland.jpg",
   "parrainages": null,
-  "en_bref": "Ancien cadre de l'aéronautique, sans parti, il porte un projet présidentiel depuis 2020.",
+  "en_bref": "Serge Tinland a été plongeur professionnel, puis responsable de formations dans l'aéronautique près de Nice. Il vit dans le Var et n'appartient à aucun parti. Il veut un revenu universel versé à tous, la fermeture progressive des centrales nucléaires et la suppression du 49.3, qui permet de faire passer une loi sans vote des députés. C'est sa troisième tentative : en 2017 et 2022, il n'avait pas eu les 500 signatures d'élus.",
+  "bio": "Serge Tinland est né le 10 août 1962 à Fontaine-le-Comte, dans la Vienne, et vit à Seillans, dans le Var. Selon sa biographie de campagne, il a été contrôleur des Postes et Télécommunications, puis plongeur et moniteur de plongée professionnel. Il a ensuite été enseignant et coordinateur de projets éducatifs dans l'académie de Nice, puis responsable du développement des formations aéronautiques à la CCI Nice Côte d'Azur, de 2002 à 2020.\n\nPeu d'informations publiques existent sur son parcours politique. Il n'a pas de mandat électif connu et se dit « apartisan », c'est-à-dire sans parti. Depuis 2020, il se consacre à son projet de « République citoyenne ». Il avait déjà voulu se présenter à la présidentielle en 2017 et en 2022, sans obtenir les 500 parrainages d'élus nécessaires.\n\nIl figure parmi les candidats déclarés pour 2027 recensés par franceinfo. Son site de campagne propose notamment un revenu de base pour tous, la fermeture programmée des centrales nucléaires, la suppression du Sénat et de l'article 49.3, et un référendum sur la sortie de l'Union européenne.",
+  "parcours": [
+    {
+      "debut": "1983",
+      "fin": "1986",
+      "fonction": "Contrôleur des Postes et Télécommunications"
+    },
+    {
+      "debut": "1994",
+      "fin": "2002",
+      "fonction": "Enseignant et coordinateur de projets éducatifs dans l'académie de Nice"
+    },
+    {
+      "debut": "2002-11",
+      "fin": "2020-02",
+      "fonction": "Responsable du développement des formations aéronautiques à l'IFAERO (CCI Nice Côte d'Azur)"
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Revenu universel",
+      "position": "Il propose un revenu de base versé sans condition, d'environ 1 800 € par mois pour un adulte et 900 € pour un mineur. Il remplacerait les aides existantes et serait financé par la TVA.",
+      "evolution": null,
+      "source": {
+        "nom": "Site de campagne de Serge Tinland — Présidentielle 2027 (programme)",
+        "url": "https://www.sergetinland2027.fr/",
+        "date": "2026-12-15"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Nucléaire et énergie",
+      "position": "Il veut la « fermeture programmée de toutes les centrales nucléaires » et vise l'autonomie énergétique de la France en 2035. Il propose aussi la fin des parcs éoliens.",
+      "evolution": null,
+      "source": {
+        "nom": "Site de campagne de Serge Tinland — Présidentielle 2027 (programme)",
+        "url": "https://www.sergetinland2027.fr/",
+        "date": "2026-12-15"
+      },
+      "axe": "ecologie"
+    },
+    {
+      "sujet": "Institutions",
+      "position": "Il veut l'abrogation de l'article 49.3 de la Constitution, qui permet au gouvernement de faire adopter une loi sans vote, et la « fin du sénat et des sénateurs ».",
+      "evolution": null,
+      "source": {
+        "nom": "Site de campagne de Serge Tinland — Présidentielle 2027 (programme)",
+        "url": "https://www.sergetinland2027.fr/",
+        "date": "2026-12-15"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "Union européenne",
+      "position": "Il propose un référendum sur une sortie immédiate ou non de l'Union européenne. Si le « oui » l'emporte, la France quitterait l'Union et l'euro.",
+      "evolution": null,
+      "source": {
+        "nom": "Site de campagne de Serge Tinland — Présidentielle 2027 (programme)",
+        "url": "https://www.sergetinland2027.fr/",
+        "date": "2026-12-15"
+      },
+      "axe": "international"
+    },
+    {
+      "sujet": "OTAN",
+      "position": "Il veut la « sortie immédiate de l'OTAN », l'alliance militaire de l'Atlantique Nord.",
+      "evolution": null,
+      "source": {
+        "nom": "Site de campagne de Serge Tinland — Présidentielle 2027 (programme)",
+        "url": "https://www.sergetinland2027.fr/",
+        "date": "2026-12-15"
+      },
+      "axe": "international"
+    },
+    {
+      "sujet": "Justice",
+      "position": "Il demande une « indépendance totale et réelle de la justice » vis-à-vis du gouvernement, et beaucoup plus de personnel dans les tribunaux.",
+      "evolution": null,
+      "source": {
+        "nom": "Site de campagne de Serge Tinland — Présidentielle 2027 (programme)",
+        "url": "https://www.sergetinland2027.fr/",
+        "date": "2026-12-15"
+      },
+      "axe": "securite"
+    }
+  ],
   "controverses": [],
   "controverses_verifiees": true,
   "sources": [
@@ -16,6 +102,16 @@
       "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
       "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
       "date": "2026-12-03"
+    },
+    {
+      "nom": "Site de campagne de Serge Tinland — Biographie",
+      "url": "https://www.sergetinland2027.fr/biographie/",
+      "date": "2026-12-15"
+    },
+    {
+      "nom": "Site de campagne de Serge Tinland — Présidentielle 2027 (programme)",
+      "url": "https://www.sergetinland2027.fr/",
+      "date": "2026-12-15"
     }
   ],
   "positionnement": {
@@ -26,6 +122,6 @@
     "etiquette": "Non classé",
     "note": "Une seule source sur ses positions : pas d'estimation possible."
   },
-  "mis_a_jour": "2026-12-15T08:27:00+01:00",
+  "mis_a_jour": "2026-12-15T08:49:42+01:00",
   "photo_source": "Photo fournie à la rédaction (source d'origine non précisée)"
 }
