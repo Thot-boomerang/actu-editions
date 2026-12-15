@@ -8,7 +8,88 @@
   "declare_le": "2026-11-09",
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/teddy-riner.jpg",
   "parrainages": null,
-  "en_bref": "Judoka, triple champion olympique en individuel, sans parcours politique. Il a annoncé sa candidature le 9 novembre 2026 dans Le Parisien et sur ses réseaux sociaux, en se disant « ni à droite, ni à gauche ». L'Unicef France a suspendu son rôle d'ambassadeur après cette annonce. Il est autour de 1,5 à 4 % dans les sondages et doit encore réunir ses 500 parrainages.",
+  "en_bref": "Teddy Riner est judoka. Il a gagné cinq médailles d'or aux Jeux olympiques et onze titres de champion du monde. Il n'a jamais fait de politique et ne fait partie d'aucun parti. Il veut réformer les retraites, augmenter le salaire net en baissant les charges et rendre plus d'autorité à l'État. Il a annoncé sa candidature le 9 novembre 2026. Il doit encore réunir 500 signatures d'élus.",
+  "bio": "Teddy Riner est un judoka français d'origine guadeloupéenne, né en 1989. C'est le judoka le plus titré de l'histoire de son sport : cinq médailles d'or olympiques et onze titres de champion du monde. Aux Jeux de Paris 2024, il a gagné l'or en individuel (plus de 100 kg) et l'or par équipe mixte. Il veut continuer le judo jusqu'aux Jeux de Los Angeles en 2028, « si la fonction me le permet ».\n\nIl n'a jamais eu de mandat d'élu ni de carte de parti. Il dit avoir eu envie de s'engager après les Jeux de 2024, quand il a vu « tout un pays se rassembler » puis « se diviser » quelques semaines plus tard.\n\nIl a annoncé sa candidature le 9 novembre 2026, dans une vidéo sur ses réseaux sociaux et un entretien au Parisien. Son slogan est « La France qu'on veut ». Il se dit « ni de droite ni de gauche » et refuse de choisir entre « deux possibilités, celles des extrêmes ». Il affirme aussi : « Je ne suis pas macroniste. » Il dit que son programme compte environ 600 mesures, qu'il n'a pas encore toutes publiées, et que sa campagne sera financée par des dons et ses propres fonds.\n\nComme tous les candidats, il doit réunir 500 signatures d'élus (les « parrainages ») pour pouvoir se présenter.",
+  "parcours": [
+    {
+      "debut": "2024-08",
+      "fin": "2024-08",
+      "fonction": "Double champion olympique aux Jeux de Paris 2024 (plus de 100 kg et équipe mixte)"
+    },
+    {
+      "debut": "2026-11-09",
+      "fin": null,
+      "fonction": "Candidat déclaré à l'élection présidentielle de 2027, sans parti (« La France qu'on veut »)"
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Retraites",
+      "position": "Il juge une réforme des retraites nécessaire, car « le système actuel ne tient pas ». Il veut garder un système par répartition, sans exclure « une part de capitalisation ».",
+      "evolution": null,
+      "source": {
+        "nom": "LCP — Retraites, salaires, sécurité : que propose Teddy Riner pour la présidentielle ?",
+        "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+        "date": "2026-11-10"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Salaires et temps de travail",
+      "position": "Il veut réduire l'écart entre le salaire brut et le salaire net en allégeant les charges. Il veut « sortir du carcan figé des 35 heures » et permettre à ceux qui le veulent de gagner plus en travaillant plus.",
+      "evolution": null,
+      "source": {
+        "nom": "LCP — Retraites, salaires, sécurité : que propose Teddy Riner pour la présidentielle ?",
+        "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+        "date": "2026-11-10"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Dette publique",
+      "position": "Il estime que « nous ne sommes pas condamnés à subir la dette ». Il veut « savoir dépenser moins et réinjecter mieux ».",
+      "evolution": null,
+      "source": {
+        "nom": "LCP — Retraites, salaires, sécurité : que propose Teddy Riner pour la présidentielle ?",
+        "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+        "date": "2026-11-10"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Sécurité",
+      "position": "Il estime qu'on a « laissé la rue aux voyous » et dit regretter la perte d'autorité de l'État. Il appelle à plus de « fermeté » et de « justice ».",
+      "evolution": null,
+      "source": {
+        "nom": "LCP — Retraites, salaires, sécurité : que propose Teddy Riner pour la présidentielle ?",
+        "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+        "date": "2026-11-10"
+      },
+      "axe": "securite"
+    },
+    {
+      "sujet": "Santé et hôpital",
+      "position": "Après une visite à l'hôpital de Saint-Denis, il a parlé de l'accès aux soins, de l'attente et des hôpitaux sous tension. Il a écrit : « Il est urgent de replacer la santé au cœur de nos priorités. »",
+      "evolution": null,
+      "source": {
+        "nom": "LCP — Présidentielle 2027 : Teddy Riner dévoile ses premiers déplacements de campagne",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-teddy-riner-devoile-ses-premiers-deplacements-de-campagne-445061",
+        "date": "2026-11-13"
+      },
+      "axe": "services_publics"
+    },
+    {
+      "sujet": "Égalité des chances et racisme",
+      "position": "Il dénonce le fait qu'il soit difficile de réussir sans « le bon réseau, le bon nom ou la bonne couleur ». Il estime que « l'antiracisme doit être la lutte de tous, pas l'affaire d'un seul parti ».",
+      "evolution": null,
+      "source": {
+        "nom": "LCP — Retraites, salaires, sécurité : que propose Teddy Riner pour la présidentielle ?",
+        "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+        "date": "2026-11-10"
+      },
+      "axe": "autres"
+    }
+  ],
   "controverses": [
     {
       "titre": "Redressement fiscal sur deux voitures de luxe de sa société",
@@ -90,6 +171,21 @@
       "nom": "LCP — Le judoka Teddy Riner annonce sa candidature",
       "url": "https://lcp.fr/actualites/le-judoka-teddy-riner-annonce-sa-candidature-a-l-election-presidentielle-de-2027-444920",
       "date": "2026-11-09"
+    },
+    {
+      "nom": "La Libre (dépêche AFP) — Des tatamis à l'Élysée ? Teddy Riner candidat surprise à la présidentielle",
+      "url": "https://www.lalibre.be/dernieres-depeches/2026/11/09/des-tatamis-a-lelysee-teddy-riner-annonce-sa-candidature-a-la-presidentielle-TN24TXUYZBDHLNYIUW4YHZJEI4/",
+      "date": "2026-11-09"
+    },
+    {
+      "nom": "DH (dépêche AFP) — « Un baiser mortel » : Riner réfute l'étiquette macroniste",
+      "url": "https://www.dhnet.be/dernieres-depeches/2026/11/14/un-baiser-mortel-riner-refute-letiquette-macroniste-RHOFWSTBWJC3JFMQNDS4OOPLSY/",
+      "date": "2026-11-14"
+    },
+    {
+      "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ?",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+      "date": "2026-12-03"
     }
   ],
   "positionnement": {
@@ -130,6 +226,6 @@
     ],
     "note": "Candidat sans étiquette : pas de note d'experts ni de classement de parti."
   },
-  "mis_a_jour": "2026-12-15T07:48:00+01:00",
+  "mis_a_jour": "2026-12-15T08:41:19+01:00",
   "photo_source": "Wikimedia Commons — fichier « Teddy_Riner_Cannes_2016.jpg » (https://commons.wikimedia.org/wiki/File:Teddy_Riner_Cannes_2016.jpg)"
 }
