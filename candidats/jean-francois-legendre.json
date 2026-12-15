@@ -8,7 +8,54 @@
   "declare_le": null,
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/jean-francois-legendre.jpg",
   "parrainages": null,
-  "en_bref": "Ancien chef d'entreprise, candidat du mouvement À nous maintenant.",
+  "en_bref": "Jean-François Legendre est un ancien chef d'entreprise qui vit dans les Alpes-de-Haute-Provence. Il n'appartient à aucun parti et porte un mouvement citoyen créé en 2026, À nous maintenant. Il veut faire participer davantage les citoyens grâce aux référendums, donner plus de pouvoir aux maires et voter des budgets sans déficit pour réduire la dette. Il est candidat et doit encore réunir 500 signatures d'élus.",
+  "bio": "Jean-François Legendre a 70 ans. C'est un ancien chef d'entreprise, qui habite dans les Alpes-de-Haute-Provence. Il se présente comme un « citoyen engagé et observateur des fractures de notre société ». Peu d'informations publiques existent sur son parcours : on ne lui connaît pas de mandat d'élu ni d'engagement dans un parti.\n\nIl porte le mouvement À nous maintenant, un « site et un mouvement citoyen indépendant » fondé en 2026 et basé en Provence-Alpes-Côte d'Azur. En mai 2026, le mouvement le présentait déjà comme son candidat à la présidentielle de 2027. Il dit vouloir porter « une alternative citoyenne » : plus de démocratie participative, plus de pouvoir pour les maires, et l'objectif de « briser la dette ». Comme tous les candidats, il doit réunir 500 parrainages d'élus pour pouvoir se présenter.",
+  "positions": [
+    {
+      "sujet": "Démocratie et référendums",
+      "position": "Il veut un « dialogue structuré entre le gouvernement et les citoyens », avec des référendums d'initiative citoyenne (RIC, lancés par les citoyens) et d'initiative gouvernementale (RIG, lancés par le gouvernement).",
+      "evolution": null,
+      "source": {
+        "nom": "À nous maintenant (site du mouvement) — page d'accueil",
+        "url": "https://www.anousmaintenant.fr",
+        "date": "2026-12-15"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "Maires et territoires",
+      "position": "Il veut que les maires redeviennent « la colonne vertébrale de notre société » et propose un ministère qui travaillerait directement avec eux. Il souhaite aider les habitants à s'installer à la campagne et dans les villes moyennes, et sauver les fermes et les commerces de proximité.",
+      "evolution": null,
+      "source": {
+        "nom": "À nous maintenant (site du mouvement) — page d'accueil",
+        "url": "https://www.anousmaintenant.fr",
+        "date": "2026-12-15"
+      },
+      "axe": "services_publics"
+    },
+    {
+      "sujet": "Dette et budget",
+      "position": "Il veut « briser la dette » en votant des budgets à l'équilibre (sans dépenser plus que les recettes), en maîtrisant les dépenses et en revoyant les subventions. Il veut aussi lutter contre la spéculation et l'optimisation fiscale, c'est-à-dire les montages pour payer moins d'impôts.",
+      "evolution": null,
+      "source": {
+        "nom": "À nous maintenant (site du mouvement) — page d'accueil",
+        "url": "https://www.anousmaintenant.fr",
+        "date": "2026-12-15"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Écologie et agriculture",
+      "position": "Il présente la protection de l'environnement comme « un projet de bon sens fondé sur la préservation des ressources ». Il veut une transition écologique ancrée dans le terrain, surtout dans l'agriculture, avec des productions relocalisées en France.",
+      "evolution": null,
+      "source": {
+        "nom": "À nous maintenant (site du mouvement) — page d'accueil",
+        "url": "https://www.anousmaintenant.fr",
+        "date": "2026-12-15"
+      },
+      "axe": "ecologie"
+    }
+  ],
   "controverses": [],
   "controverses_verifiees": true,
   "sources": [
@@ -16,6 +63,21 @@
       "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
       "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
       "date": "2026-12-03"
+    },
+    {
+      "nom": "ICI — Présidentielle 2027 : qui sont les candidats déclarés ? (mis à jour le 14/12/2026)",
+      "url": "https://www.ici.fr/infos/politique/presidentielle-2027-qui-sont-les-candidats-declares-1598133",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "TV83 — Le mouvement citoyen À nous maintenant émerge",
+      "url": "https://www.tv83.info/le-mouvement-citoyen-a-nous-maintenant-emerge/",
+      "date": "2026-05-23"
+    },
+    {
+      "nom": "À nous maintenant (site du mouvement) — page d'accueil",
+      "url": "https://www.anousmaintenant.fr",
+      "date": "2026-12-15"
     }
   ],
   "positionnement": {
@@ -51,6 +113,6 @@
     ],
     "note": "À nous maintenant : parti non noté par la Chapel Hill Expert Survey 2024 et sans classement publié (pas de page Wikipédia)."
   },
-  "mis_a_jour": "2026-12-15T08:23:00+01:00",
+  "mis_a_jour": "2026-12-15T08:51:47+01:00",
   "photo_source": "Photo fournie à la rédaction (source d'origine non précisée)"
 }
