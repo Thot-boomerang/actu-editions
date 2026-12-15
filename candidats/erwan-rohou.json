@@ -8,7 +8,103 @@
   "declare_le": null,
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/erwan-rohou.jpg",
   "parrainages": null,
-  "en_bref": "Ingénieur, candidat du Mouvement écologiste indépendant, il a annoncé sa candidature en septembre 2026.",
+  "en_bref": "Erwan Rohou est ingénieur. Il dirige l'entretien du tramway de Luxembourg, après 25 ans à la SNCF. Il est le candidat du MEI (Mouvement écologiste indépendant), un parti écologiste qui se dit ni de droite ni de gauche. Il défend le nucléaire, s'oppose aux éoliennes en mer et veut d'abord économiser l'énergie. Son parti l'a choisi fin août 2026. Il doit encore réunir 500 signatures d'élus.",
+  "bio": "Erwan Rohou est né en août 1969 à Brest et a grandi en Bretagne, notamment à Lannion. Il a 57 ans. Ingénieur diplômé de l'Université de technologie de Compiègne, il est entré à la SNCF en 1993 pour s'occuper de l'informatique embarquée du TGV, et y a travaillé pendant 25 ans. Depuis avril 2019, il dirige la maintenance du tramway de Luxembourg, où il vit.\n\nEn 2016, il s'est engagé auprès de Rama Yade, ancienne ministre, dans son mouvement La France qui ose. Il a été candidat aux élections législatives de 2017 à Paris. En 2021, il a rejoint le MEI (Mouvement écologiste indépendant), un parti fondé en 1994 par Antoine Waechter, et il est entré dans sa direction. Aux élections européennes de 2024, il figurait en 25e position sur la liste menée par Yann Wehrling.\n\nLe MEI l'a désigné comme candidat lors de sa réunion de Rodez, les 28 et 29 août 2026, et a lancé sa campagne à Strasbourg en septembre. Antoine Waechter, candidat écologiste à la présidentielle de 1988, dirige sa campagne. Erwan Rohou défend une écologie « au-delà de la droite et de la gauche », favorable au nucléaire et opposée aux éoliennes en mer.\n\nComme tous les candidats, il doit réunir 500 signatures d'élus (les « parrainages ») pour pouvoir se présenter. Antoine Waechter n'y était pas parvenu en 2017 ni en 2022.",
+  "parcours": [
+    {
+      "debut": "2017-06",
+      "fin": "2017-06",
+      "fonction": "Candidat aux élections législatives dans la 13e circonscription de Paris"
+    },
+    {
+      "debut": "2019-04",
+      "fin": null,
+      "fonction": "Directeur de la maintenance de l'exploitant du tramway de Luxembourg"
+    },
+    {
+      "debut": "2021",
+      "fin": null,
+      "fonction": "Membre du bureau national du Mouvement écologiste indépendant (MEI)"
+    },
+    {
+      "debut": "2024-06",
+      "fin": "2024-06",
+      "fonction": "Candidat (25e position) sur la liste de Yann Wehrling aux élections européennes"
+    },
+    {
+      "debut": "2026-08",
+      "fin": null,
+      "fonction": "Candidat du MEI à l'élection présidentielle de 2027"
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Nucléaire et économies d'énergie",
+      "position": "Il estime que le nucléaire est une énergie qui rejette peu de CO2 et que la France peut attendre la mise en service de 14 nouveaux réacteurs EPR2. Pour lui, il faut d'abord consommer moins et mieux : « l'efficacité énergétique est la première énergie bas-carbone ».",
+      "evolution": null,
+      "source": {
+        "nom": "Mouvement écologiste indépendant (site du parti) — Décarboner sans dénaturer, texte signé Erwan Rohou (page sans date)",
+        "url": "https://les-ecologistes-mei.org/decarboner-sans-denaturer-refonder-la-politique-energetique-francaise/",
+        "date": "2026-12-15"
+      },
+      "axe": "ecologie"
+    },
+    {
+      "sujet": "Éoliennes en mer",
+      "position": "Le 3 décembre 2026, il est venu à Plouharnel (Morbihan) soutenir les opposants aux projets d'éoliennes en mer. Son parti estime que l'éolien en mer ne répond pas aux besoins énergétiques du pays, à cause de ses caractéristiques techniques et de son coût.",
+      "evolution": null,
+      "source": {
+        "nom": "France 3 Bretagne — Qui est ce Breton candidat à l'élection présidentielle ?",
+        "url": "https://france3-regions.franceinfo.fr/bretagne/morbihan/vannes/qui-est-ce-breton-candidat-a-l-election-presidentielle-3460547.html",
+        "date": "2026-12-04"
+      },
+      "axe": "ecologie"
+    },
+    {
+      "sujet": "Europe et défense",
+      "position": "Le projet de son parti pour 2027 veut renforcer l'ONU et l'autonomie de l'Europe. Il estime que l'Europe « doit développer les moyens nécessaires pour assurer sa sécurité et réduire ses dépendances ».",
+      "evolution": null,
+      "source": {
+        "nom": "Mouvement écologiste indépendant (site du parti) — Projet politique du MEI pour 2027 (page sans date)",
+        "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+        "date": "2026-12-15"
+      },
+      "axe": "international"
+    },
+    {
+      "sujet": "Institutions",
+      "position": "Le projet de son parti propose d'élire les députés de façon plus proportionnelle (selon le score de chaque parti) et de développer le référendum d'initiative citoyenne (RIC).",
+      "evolution": null,
+      "source": {
+        "nom": "Mouvement écologiste indépendant (site du parti) — Projet politique du MEI pour 2027 (page sans date)",
+        "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+        "date": "2026-12-15"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "Transports",
+      "position": "Le projet de son parti donne la priorité aux trains du quotidien et veut limiter la construction de nouvelles routes.",
+      "evolution": null,
+      "source": {
+        "nom": "Mouvement écologiste indépendant (site du parti) — Projet politique du MEI pour 2027 (page sans date)",
+        "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+        "date": "2026-12-15"
+      },
+      "axe": "services_publics"
+    },
+    {
+      "sujet": "Finances publiques",
+      "position": "Le projet de son parti juge nécessaire de maîtriser les dépenses et la dette de l'État, pour garder des marges de manœuvre.",
+      "evolution": null,
+      "source": {
+        "nom": "Mouvement écologiste indépendant (site du parti) — Projet politique du MEI pour 2027 (page sans date)",
+        "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+        "date": "2026-12-15"
+      },
+      "axe": "economie_emploi"
+    }
+  ],
   "controverses": [],
   "controverses_verifiees": true,
   "sources": [
@@ -16,6 +112,21 @@
       "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
       "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
       "date": "2026-12-03"
+    },
+    {
+      "nom": "Info du jour — Le Mouvement écologiste indépendant a désigné son candidat à la présidentielle",
+      "url": "https://infodujour.fr/politique/elections/presidentielles/86679-le-mouvement-ecologiste-independant-a-designe-son-candidat-a-la-presidentielle",
+      "date": "2026-09-02"
+    },
+    {
+      "nom": "France 3 Bretagne — Qui est ce Breton candidat à l'élection présidentielle ?",
+      "url": "https://france3-regions.franceinfo.fr/bretagne/morbihan/vannes/qui-est-ce-breton-candidat-a-l-election-presidentielle-3460547.html",
+      "date": "2026-12-04"
+    },
+    {
+      "nom": "Mouvement écologiste indépendant (site du parti) — Erwan Rohou (page sans date)",
+      "url": "https://les-ecologistes-mei.org/erwan-rohou/",
+      "date": "2026-12-15"
     }
   ],
   "positionnement": {
@@ -61,6 +172,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-15T08:23:00+01:00",
+  "mis_a_jour": "2026-12-15T08:54:25+01:00",
   "photo_source": "Photo fournie à la rédaction (source d'origine non précisée)"
 }
