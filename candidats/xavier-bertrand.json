@@ -8,7 +8,117 @@
   "declare_le": null,
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/xavier-bertrand.jpg",
   "parrainages": null,
-  "en_bref": "Président de la région Hauts-de-France et ancien ministre (Santé, Travail). Le 27 août 2026, à l'université d'été du Medef, il a affirmé qu'il « sera » candidat, en ajoutant que « le moment n'est pas venu » de se déclarer officiellement. Il veut se présenter en candidat indépendant, sans primaire, alors que LR a investi Bruno Retailleau. Il doit trancher d'ici la fin de l'année.",
+  "en_bref": "Xavier Bertrand est président de la région Hauts-de-France depuis 2016. Il a été ministre de la Santé, puis du Travail, sous Jacques Chirac et Nicolas Sarkozy. Il est membre de LR (Les Républicains, parti de droite) et a créé son mouvement, Nous France. Il veut donner plus de pouvoir aux régions et aux villes, aider d'abord la classe moyenne et réformer la santé. Il a dit qu'il serait candidat et compte se déclarer en janvier 2027.",
+  "bio": "Xavier Bertrand est né le 21 mars 1965 à Châlons-sur-Marne (aujourd'hui Châlons-en-Champagne). Avant de faire de la politique à plein temps, il a été agent général d'assurances, de 1992 à 2004.\n\nIl commence en politique à Saint-Quentin (Aisne), dont il est adjoint au maire, puis maire de 2010 à 2016. Il est élu député de l'Aisne en 2002. Il est ministre de la Santé de 2005 à 2007 sous Jacques Chirac, puis ministre du Travail sous Nicolas Sarkozy, de 2007 à 2009 et de 2010 à 2012. Il dirige aussi l'UMP (l'ancien nom de LR) comme secrétaire général de 2008 à 2010. Depuis janvier 2016, il préside la région Hauts-de-France ; il a été réélu en 2021. Il quitte LR fin 2017, y revient en 2021, et perd la même année le vote interne de LR pour la présidentielle de 2022, remporté par Valérie Pécresse. En 2022, il lance son mouvement, Nous France, associé à LR.\n\nDébut août 2026, dans un entretien au Figaro, il annonce qu'il se présentera en « candidat indépendant », hors de LR, qui a choisi Bruno Retailleau. Le 27 août 2026, à l'université d'été du Medef (la principale organisation patronale), il affirme : « Je le serai », en précisant que « le moment n'est pas venu » de se déclarer. Il refuse de participer à une primaire de la droite et du centre. Il dit vouloir donner la priorité à la classe moyenne et défendre une « République des territoires », avec un État recentré sur la sécurité, la justice et l'immigration.\n\nLe 7 décembre 2026, dans La Voix du Nord, il annonce qu'il se déclarera officiellement en janvier 2027. Son programme est préparé par 24 groupes de travail de Nous France. Il dit avoir le soutien de maires, de parlementaires et de présidents de départements.",
+  "parcours": [
+    {
+      "debut": "1995-06",
+      "fin": "2010-10",
+      "fonction": "Adjoint au maire de Saint-Quentin (Aisne)"
+    },
+    {
+      "debut": "1998",
+      "fin": "2002",
+      "fonction": "Conseiller général de l'Aisne"
+    },
+    {
+      "debut": "2002",
+      "fin": "2016-01",
+      "fonction": "Député de la 2e circonscription de l'Aisne (avec des interruptions pendant ses fonctions de ministre)"
+    },
+    {
+      "debut": "2004-03",
+      "fin": "2005-05",
+      "fonction": "Secrétaire d'État chargé de l'Assurance maladie"
+    },
+    {
+      "debut": "2005-06",
+      "fin": "2007-03",
+      "fonction": "Ministre de la Santé et des Solidarités"
+    },
+    {
+      "debut": "2007-05",
+      "fin": "2009-01",
+      "fonction": "Ministre du Travail, des Relations sociales et de la Solidarité"
+    },
+    {
+      "debut": "2008-12",
+      "fin": "2010-11",
+      "fonction": "Secrétaire général de l'UMP"
+    },
+    {
+      "debut": "2010-10",
+      "fin": "2016-01",
+      "fonction": "Maire de Saint-Quentin (Aisne)"
+    },
+    {
+      "debut": "2010-11",
+      "fin": "2012-05",
+      "fonction": "Ministre du Travail, de l'Emploi et de la Santé"
+    },
+    {
+      "debut": "2016-01",
+      "fin": null,
+      "fonction": "Président du conseil régional des Hauts-de-France (d'abord Nord-Pas-de-Calais-Picardie)"
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Économie et retraites",
+      "position": "Il veut donner la priorité à la classe moyenne et réduire les dépenses sociales. Il défend aussi la retraite par capitalisation, c'est-à-dire une épargne placée par chacun pour sa propre retraite.",
+      "evolution": null,
+      "source": {
+        "nom": "LCP — Présidentielle : Xavier Bertrand indique « tester ses idées » et envisager de concourir en tant que « candidat indépendant »",
+        "url": "https://lcp.fr/actualites/presidentielle-xavier-bertrand-indique-tester-ses-idees-et-envisager-de-concourir-en",
+        "date": "2026-08-03"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Institutions et territoires",
+      "position": "Il estime que « le fonctionnement centralisé de notre pays ne peut plus tenir ». Il défend une « République des territoires », où l'État se concentrerait sur ses missions régaliennes, comme la sécurité et la justice, et laisserait plus de place aux territoires.",
+      "evolution": null,
+      "source": {
+        "nom": "Public Sénat — Xavier Bertrand estime que le gouvernement est « un pickpocket qui fait les poches des élus locaux tous les ans »",
+        "url": "https://www.publicsenat.fr/actualites/territoires/xavier-bertrand-estime-que-le-gouvernement-est-un-pickpocket-qui-fait-les-poches-des-elus-locaux-tous-les-ans",
+        "date": "2026-10-16"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "Santé",
+      "position": "Il veut réformer en profondeur le système de santé. Il rappelle que la loi de 2004, qu'il a fait voter quand il était au gouvernement, n'a jamais été revue en détail.",
+      "evolution": null,
+      "source": {
+        "nom": "La Voix du Nord (repris sur le site de Nous France) — « Être le candidat de plus aujourd'hui, ce serait une erreur » : pourquoi Xavier Bertrand attend son heure pour se déclarer à la présidentielle",
+        "url": "https://www.nousfrance.fr/2026/12/etre-le-candidat-de-plus-aujourdhui-ce-serait-une-erreur-pourquoi-xavier-bertrand-attend-son-heure-pour-se-declarer-a-la-presidentielle-la-voix-du-nord/",
+        "date": "2026-12-07"
+      },
+      "axe": "services_publics"
+    },
+    {
+      "sujet": "Immigration et Royaume-Uni",
+      "position": "Il critique l'accord passé entre Jordan Bardella (RN) et le Britannique Nigel Farage, qui prévoit de renvoyer en France des migrants interceptés dans les eaux britanniques. Pour lui, ce n'est « pas l'image de la France » et Jordan Bardella a proposé de devenir « un sous-traitant de la Grande-Bretagne ».",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Immigration : Jordan Bardella « a proposé de devenir un sous-traitant de la Grande-Bretagne », tacle Xavier Bertrand",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/immigration-jordan-bardella-a-propose-de-devenir-un-sous-traitant-de-la-grande-bretagne-tacle-xavier-bertrand_8178881.html",
+        "date": "2026-09-05"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "Sécurité et justice",
+      "position": "Lors de sa précédente campagne, en 2021, il proposait des peines minimales obligatoires pour les crimes et délits les plus graves, 20 000 places de prison en plus et une majorité pénale abaissée à 15 ans. Ses priorités étaient la lutte contre les bandes, le trafic de drogue et le terrorisme.",
+      "evolution": null,
+      "source": {
+        "nom": "France 3 Hauts-de-France — Peine minimale, places de prison, majorité pénale : les propositions sécuritaires de Xavier Bertrand à Saint-Quentin",
+        "url": "https://france3-regions.franceinfo.fr/hauts-de-france/aisne/xavier-bertrand-a-saint-quentin-dans-l-aisne-pour-presenter-ses-propositions-sur-le-theme-de-la-securite-2251381.html",
+        "date": "2021-09-15"
+      },
+      "axe": "securite"
+    }
+  ],
   "controverses": [],
   "controverses_verifiees": true,
   "sources": [
@@ -21,6 +131,26 @@
       "nom": "LCP — Présidentielle 2027 : la liste des candidats déclarés et potentiels",
       "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
       "date": "2026-12-03"
+    },
+    {
+      "nom": "LCP — Présidentielle : Xavier Bertrand indique « tester ses idées » et envisager de concourir en tant que « candidat indépendant »",
+      "url": "https://lcp.fr/actualites/presidentielle-xavier-bertrand-indique-tester-ses-idees-et-envisager-de-concourir-en",
+      "date": "2026-08-03"
+    },
+    {
+      "nom": "La Voix du Nord (repris sur le site de Nous France) — Pourquoi Xavier Bertrand attend son heure pour se déclarer à la présidentielle",
+      "url": "https://www.nousfrance.fr/2026/12/etre-le-candidat-de-plus-aujourdhui-ce-serait-une-erreur-pourquoi-xavier-bertrand-attend-son-heure-pour-se-declarer-a-la-presidentielle-la-voix-du-nord/",
+      "date": "2026-12-07"
+    },
+    {
+      "nom": "Sud Radio — La biographie et le CV de Xavier Bertrand",
+      "url": "https://www.sudradio.fr/la-biographie-et-le-cv-de-xavier-bertrand",
+      "date": "2026-12-15"
+    },
+    {
+      "nom": "Wikipédia — Xavier Bertrand (dates des mandats)",
+      "url": "https://fr.wikipedia.org/wiki/Xavier_Bertrand",
+      "date": "2026-12-15"
     }
   ],
   "positionnement": {
@@ -42,6 +172,6 @@
     },
     "note": "Xavier Bertrand est membre des Républicains depuis 2021 ; son parti Nous France, associé à LR, n'est ni noté par l'enquête ni classé à part."
   },
-  "mis_a_jour": "2026-12-15T08:23:00+01:00",
+  "mis_a_jour": "2026-12-15T08:54:58+01:00",
   "photo_source": "Wikimedia Commons — fichier « Xavier_Bertrand_-_2025_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:Xavier_Bertrand_-_2025_%28cropped%29.jpg)"
 }
