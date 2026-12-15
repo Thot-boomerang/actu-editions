@@ -55,10 +55,15 @@
         {
           "titre": "TVA à 5,5 % sur l'énergie",
           "detail": "Dans son discours d'Orléans du 25 octobre 2026, il reprend la proposition du RN de ramener la TVA de 20 % à 5,5 % sur les carburants, le gaz, l'électricité et le fioul.",
+          "en_clair": "La TVA est une taxe comprise dans le prix de ce qu'on achète. Sur les carburants, le gaz, l'électricité et le fioul, elle est aujourd'hui de 20 %. Il veut la ramener à 5,5 %.",
           "source": {
             "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
             "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
             "date": "2026-10-25"
+          },
+          "bilan_votes": {
+            "reponse": "oui_parti",
+            "phrase": "Les députés de son parti ont voté pour 3 fois à l'Assemblée, en 2022, 2025 et 2026. La mesure a été rejetée chaque fois."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -68,6 +73,7 @@
               "institution": "AN",
               "date": "2026-11-02",
               "texte": "Amendement n° 635 de Mme Le Pen après l'article 16 du projet de loi de finances pour 2027 (première lecture)",
+              "en_clair": "Les députés de son parti ont voté pour un amendement de Marine Le Pen : TVA à 5,5 % sur l'énergie et les carburants. Rejeté.",
               "scrutin": "Scrutin n° 9488, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -84,6 +90,7 @@
               "institution": "AN",
               "date": "2025-11-20",
               "texte": "Amendement n° 792 de Mme Le Pen après l'article 25 du projet de loi de finances pour 2026 (première lecture)",
+              "en_clair": "Les députés de son parti ont voté pour un amendement de Marine Le Pen : TVA à 5,5 % sur le gaz, l'électricité, le fioul et les carburants. Rejeté.",
               "scrutin": "Scrutin n° 4038, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -100,6 +107,7 @@
               "institution": "AN",
               "date": "2022-07-23",
               "texte": "Amendement n° 520 de Mme Le Pen après l'article 3 du projet de loi de finances rectificative pour 2022 (première lecture)",
+              "en_clair": "Les députés de son parti ont voté pour un amendement de Marine Le Pen qui mettait l'énergie et les carburants au taux réduit de TVA, 5,5 %. Rejeté.",
               "scrutin": "Scrutin n° 109, 16e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -115,10 +123,15 @@
         {
           "titre": "TVA supprimée sur cent produits de première nécessité",
           "detail": "Suppression de la TVA sur cent produits de première nécessité et des impôts de production, annoncée dans le même discours.",
+          "en_clair": "La TVA est une taxe comprise dans le prix de ce qu'on achète. Il veut la supprimer sur cent produits de première nécessité. Il veut aussi supprimer les impôts de production, payés par les entreprises sur leur activité, et non sur leurs bénéfices.",
           "source": {
             "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
             "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
             "date": "2026-10-25"
+          },
+          "bilan_votes": {
+            "reponse": "oui_parti",
+            "phrase": "Les députés de son parti ont voté 3 fois pour la TVA à zéro sur ces produits. Rejetée deux fois, elle a été adoptée en 2026 par 30 voix contre 28."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -128,6 +141,7 @@
               "institution": "AN",
               "date": "2026-11-02",
               "texte": "Amendement n° 641 de M. Jean-Philippe Tanguy et l'amendement identique suivant après l'article 16 du projet de loi de finances pour 2027 (première lecture)",
+              "en_clair": "Les députés de son parti ont voté pour supprimer la TVA sur des produits de base d'alimentation et d'hygiène, choisis par le gouvernement. Adopté par 30 voix contre 28.",
               "scrutin": "Scrutin n° 9498, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -144,6 +158,7 @@
               "institution": "AN",
               "date": "2024-10-26",
               "texte": "Amendement n° 918 de M. Jean-Philippe Tanguy après l'article 10 du projet de loi de finances pour 2025 (première lecture)",
+              "en_clair": "Les députés de son parti ont voté pour un amendement supprimant la TVA sur des produits de base d'alimentation et d'hygiène. Rejeté.",
               "scrutin": "Scrutin n° 153, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -160,6 +175,7 @@
               "institution": "AN",
               "date": "2022-07-23",
               "texte": "Amendement n° 522 de Mme Le Pen après l'article 3 du projet de loi de finances rectificative pour 2022 (première lecture)",
+              "en_clair": "Les députés de son parti ont voté pour un amendement de Marine Le Pen : TVA à 0 % sur des produits de base d'alimentation et d'hygiène. Rejeté.",
               "scrutin": "Scrutin n° 113, 16e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -181,10 +197,15 @@
         {
           "titre": "Pilier de retraite par capitalisation",
           "detail": "Lors de la présentation de la réforme des retraites de Marine Le Pen le 17 novembre 2026, il a détaillé le pilier de capitalisation obligatoire : selon le RN, un complément d'environ 340 euros par mois pour une carrière complète au Smic.",
+          "en_clair": "Aujourd'hui, les retraites sont payées par les cotisations de ceux qui travaillent. Il veut y ajouter une épargne obligatoire, placée au nom de chacun. Selon le RN, elle donnerait environ 340 euros de plus par mois après une carrière complète au Smic, le salaire minimum.",
           "source": {
             "nom": "France 24 — Réforme des retraites de Marine Le Pen : départ à 60 ou 62 ans, capitalisation",
             "url": "https://www.france24.com/fr/france/20261117-france-presidentielle-2027-reforme-des-retraites-marine-le-pen-depart-a-60-ou-62-ans-capitalisation-conditions-durcies",
             "date": "2026-11-17"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -198,10 +219,15 @@
         {
           "titre": "Présomption de légitime défense pour les forces de l'ordre",
           "detail": "Présomption de légitime défense pour les policiers et gendarmes, principe du « casseur-payeur ».",
+          "en_clair": "La légitime défense permet de riposter à une attaque sans être puni. Il veut qu'elle soit présumée pour les policiers et gendarmes : admise au départ, sauf preuve contraire. Il veut aussi que les casseurs paient les dégâts : c'est le « casseur-payeur ».",
           "source": {
             "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
             "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
             "date": "2026-10-25"
+          },
+          "bilan_votes": {
+            "reponse": "oui_parti",
+            "phrase": "Les députés de son parti ont soutenu cette présomption 2 fois en 2026. L'Assemblée l'a adoptée, mais ce n'était qu'une première étape."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -211,6 +237,7 @@
               "institution": "AN",
               "date": "2026-07-07",
               "texte": "Ensemble de la proposition de loi visant à reconnaître une présomption de légitime défense pour les forces de l'ordre, dans l'exercice de leurs fonctions (première lecture)",
+              "en_clair": "Les députés de son parti ont voté pour la loi créant cette présomption pour policiers et gendarmes. Adoptée en première lecture : d'autres étapes restent à franchir.",
               "scrutin": "Scrutin n° 7987, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -227,6 +254,7 @@
               "institution": "AN",
               "date": "2026-01-22",
               "texte": "Amendement n° 1 de M. Vicot et les amendements identiques suivants de suppression de l'article unique de la proposition de loi visant à reconnaître une présomption de légitime défense pour les forces de l'ordre, dans l'exercice de leurs fonctions (première lecture)",
+              "en_clair": "Les députés de son parti ont voté « contre » un amendement qui voulait supprimer cette présomption : ils défendaient donc la mesure. Rejeté.",
               "scrutin": "Scrutin n° 5127, 17e législature",
               "vote": "contre",
               "sens": "meme_sens",
@@ -242,10 +270,15 @@
         {
           "titre": "Majorité pénale à 16 ans et peines minimales",
           "detail": "Abaisser la majorité pénale à 16 ans, instaurer des peines minimales et suspendre les allocations familiales des familles de mineurs récidivistes.",
+          "en_clair": "La majorité pénale est l'âge où l'on est jugé comme un adulte : 18 ans aujourd'hui. Il veut la baisser à 16 ans. Il veut aussi des peines minimales et suspendre les allocations familiales des parents de mineurs récidivistes.",
           "source": {
             "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
             "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
             "date": "2026-10-25"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Les députés de son parti ont voté pour des textes plus sévères envers les mineurs délinquants. Aucun ne baissait la majorité pénale à 16 ans."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -255,6 +288,7 @@
               "institution": "AN",
               "date": "2025-05-13",
               "texte": "Ensemble de la proposition de loi visant à renforcer l'autorité de la justice à l'égard des mineurs délinquants et de leurs parents (texte de la commission mixte paritaire)",
+              "en_clair": "Les députés de son parti ont voté pour le texte final d'une loi plus sévère envers les mineurs délinquants et leurs parents. Elle ne baisse pas la majorité pénale.",
               "scrutin": "Scrutin n° 1624, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -271,6 +305,7 @@
               "institution": "AN",
               "date": "2025-03-21",
               "texte": "Amendement n° 77 de M. Gillet après l'article 24 (examen prioritaire) de la proposition de loi visant à sortir la France du piège du narcotrafic (première lecture)",
+              "en_clair": "Les députés de son parti ont voté pour suspendre les allocations familiales des parents d'enfants coupables de trafic de drogue. Rejeté à égalité, 40 voix contre 40.",
               "scrutin": "Scrutin n° 1110, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -287,6 +322,7 @@
               "institution": "AN",
               "date": "2023-03-02",
               "texte": "Article premier de la proposition de loi visant à mieux lutter contre la récidive (première lecture)",
+              "en_clair": "Les députés de son parti ont voté pour un article d'un autre groupe créant une peine minimale pour certaines violences en récidive. Rejeté.",
               "scrutin": "Scrutin n° 1105, 16e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -308,10 +344,15 @@
         {
           "titre": "Réduire l'immigration légale",
           "detail": "Il affirme que « La France ne peut plus accueillir 500 000 immigrés légaux par an » et défend l'expulsion systématique des délinquants et criminels étrangers.",
+          "en_clair": "L'immigration légale, ce sont les étrangers qui viennent en France avec un titre de séjour. Selon lui, la France ne peut plus en accueillir 500 000 par an. Il veut aussi expulser systématiquement les étrangers délinquants ou criminels.",
           "source": {
             "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
             "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
             "date": "2026-10-25"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Au Parlement européen, il a voté contre deux textes qui facilitaient la venue de travailleurs étrangers. Aucun de ses votes ne réduisait directement l'immigration légale."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -321,6 +362,7 @@
               "institution": "PE",
               "date": "2026-03-10",
               "texte": "Création d'une réserve européenne de talents (accord provisoire)",
+              "en_clair": "Au Parlement européen, il a voté contre une plateforme européenne pour recruter des travailleurs venus de pays hors de l'Union. Adoptée.",
               "scrutin": null,
               "vote": "contre",
               "sens": "meme_sens",
@@ -337,6 +379,7 @@
               "institution": "PE",
               "date": "2024-03-13",
               "texte": "Refonte de la directive « permis unique » de séjour et de travail pour les ressortissants de pays tiers (accord provisoire)",
+              "en_clair": "Au Parlement européen, il a voté contre une loi européenne simplifiant le permis de séjour et de travail des étrangers hors Union. Adoptée.",
               "scrutin": null,
               "vote": "contre",
               "sens": "meme_sens",
@@ -353,6 +396,7 @@
               "institution": "PE",
               "date": "2026-06-17",
               "texte": "Règlement sur le retour des ressortissants de pays tiers en situation irrégulière (accord provisoire)",
+              "en_clair": "Au Parlement européen, il a voté pour des règles sur le renvoi des étrangers en situation irrégulière. Cela concerne les expulsions, pas l'immigration légale. Adopté.",
               "scrutin": null,
               "vote": "pour",
               "sens": "nuance",
@@ -374,10 +418,15 @@
         {
           "titre": "Prix national de l'électricité",
           "detail": "Revenir à un prix national de l'électricité « conforme au prix de production », hors des règles européennes de tarification.",
+          "en_clair": "Aujourd'hui, le prix de l'électricité en France suit des règles fixées au niveau européen. Il veut revenir à un prix national, calculé selon ce que coûte la production d'électricité en France.",
           "source": {
             "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
             "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
             "date": "2026-10-25"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Les députés de son parti ont voté pour un prix fondé sur le coût de production en France. Lui a voté contre une réforme européenne qui ne sortait pas des règles communes."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -387,6 +436,7 @@
               "institution": "PE",
               "date": "2024-04-11",
               "texte": "Réforme de l'organisation du marché de l'électricité de l'Union : règlement (accord provisoire)",
+              "en_clair": "Au Parlement européen, il a voté contre une réforme du marché européen de l'électricité, qui en changeait les règles sans en sortir. Adoptée.",
               "scrutin": null,
               "vote": "contre",
               "sens": "nuance",
@@ -403,6 +453,7 @@
               "institution": "AN",
               "date": "2025-06-16",
               "texte": "Le sous-amendement n° 751 de M. Jean-Philippe Tanguy à l'amendement n° 279 de M. Alfandari et aux amendements identiques suivants à l'article 1er A de la proposition de loi portant programmation nationale énergie et climat pour les années 2025 à 2035 (première lecture)",
+              "en_clair": "Les députés de son parti ont voté pour fixer chaque année un objectif de prix de l'électricité, calculé sur son coût de production en France. Adopté.",
               "scrutin": "Scrutin n° 2428, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -419,6 +470,7 @@
               "institution": "AN",
               "date": "2025-06-16",
               "texte": "Le sous-amendement n° 762 de M. Jean-Philippe Tanguy à l'amendement n° 371 de M. Brugerolles à l'article premier de la proposition de loi portant programmation nationale énergie et climat pour les années 2025 à 2035 (première lecture)",
+              "en_clair": "Les députés de son parti ont voté pour préciser que cet objectif visait la sortie des règles européennes de fixation du prix. Adopté.",
               "scrutin": "Scrutin n° 2444, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
