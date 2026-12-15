@@ -8,7 +8,93 @@
   "declare_le": "2026-09-06",
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/fabien-roussel.jpg",
   "parrainages": null,
-  "en_bref": "Secrétaire national du PCF et maire de Saint-Amand-les-Eaux (Nord), déjà candidat en 2022 (2,28 %). Sa candidature a été approuvée par 72 % des militants communistes lors d'un vote du 3 au 6 septembre 2026, puis officialisée au 20 h de TF1 le 6 septembre. Il refuse toute primaire et se présente de façon autonome face à Mélenchon. Il est autour de 1 à 3 % dans les sondages.",
+  "en_bref": "Fabien Roussel est maire de Saint-Amand-les-Eaux, une ville du Nord. Il dirige depuis 2018 le PCF (Parti communiste français) et avait déjà été candidat en 2022. Il veut un Smic (salaire minimum) à 2 200 euros brut, 500 000 fonctionnaires de plus et 60 000 policiers, gendarmes et douaniers de proximité. Il a annoncé sa candidature le 6 septembre 2026 sur TF1, après un vote des militants communistes.",
+  "bio": "Fabien Roussel est né le 16 avril 1969 à Béthune (Pas-de-Calais). Il a d'abord été journaliste : stagiaire au journal L'Humanité en 1989, puis pigiste pour France 3 au milieu des années 1990.\n\nIl est conseiller municipal de Saint-Amand-les-Eaux (Nord) depuis 2014. Élu député du Nord en 2017, il perd son siège en 2024, face au Rassemblement national. Il dirige le PCF (Parti communiste français) depuis novembre 2018 et a été réélu à sa tête en juillet 2026. En janvier 2025, il devient maire de Saint-Amand-les-Eaux, après la démission d'Alain Bocquet. Il est réélu dès le premier tour des élections municipales de mars 2026. À la présidentielle de 2022, il avait obtenu 2,28 % des voix.\n\nLes militants communistes ont approuvé sa candidature à 72 % lors d'un vote organisé du 3 au 6 septembre 2026. Il l'a officialisée le soir du 6 septembre, au journal de 20 heures de TF1, en disant vouloir porter « un projet de rupture ». Il met en avant les salaires, l'industrie, l'énergie, les services publics et la sécurité, qu'il présente comme « un service public qui doit être garanti par l'État ».\n\nLe 3 décembre 2026, sur France 2, il a assuré qu'il serait « présent sur la ligne de départ pour cette élection présidentielle, quoi qu'il arrive ». Il estime qu'« un candidat unique de la gauche, ça ne permet pas de gagner ». Comme tous les candidats, il doit réunir 500 parrainages d'élus.",
+  "parcours": [
+    {
+      "debut": "2017-06",
+      "fin": "2024-06",
+      "fonction": "Député de la 20e circonscription du Nord"
+    },
+    {
+      "debut": "2018-11-25",
+      "fin": null,
+      "fonction": "Secrétaire national du Parti communiste français (PCF), réélu en juillet 2026"
+    },
+    {
+      "debut": "2025-01-30",
+      "fin": null,
+      "fonction": "Maire de Saint-Amand-les-Eaux (Nord), réélu en mars 2026"
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Salaires",
+      "position": "Il réclame « un Smic brut à 2 200 euros et une indexation des salaires sur le Smic ». Il estime que « la politique de l'offre n'a pas marché » et veut « une politique de relance ».",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Mobilisations sociales, colère des lycéens, présidentielle... Le « 8h30 franceinfo » de Fabien Roussel",
+        "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/mobilisations-sociales-colere-des-lyceens-presidentielle-le-8h30-franceinfo-de-fabien-roussel_8244898.html",
+        "date": "2026-11-03"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Impôts",
+      "position": "Il veut trouver 80 milliards d'euros de recettes en plus chaque année. Pour cela, il propose de rétablir l'ISF (impôt sur la fortune), de supprimer la « flat tax » sur les revenus du capital, d'augmenter l'impôt des grandes sociétés et de lutter contre la fraude fiscale.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Présidentielle 2027 : Fabien Roussel propose la mise en place de 60 000 « policiers, gendarmes et douaniers » de proximité",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html",
+        "date": "2026-11-12"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Services publics et école",
+      "position": "Il propose de créer 500 000 postes de fonctionnaires et d'augmenter tout de suite de 10 % le point d'indice, qui sert à calculer leur salaire. Pour l'école, il veut recruter 90 000 enseignants et supprimer Parcoursup.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Présidentielle 2027 : Fabien Roussel propose la mise en place de 60 000 « policiers, gendarmes et douaniers » de proximité",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html",
+        "date": "2026-11-12"
+      },
+      "axe": "services_publics"
+    },
+    {
+      "sujet": "Sécurité",
+      "position": "Il veut 60 000 policiers, gendarmes et douaniers de proximité en plus, notamment pour lutter contre le trafic de drogue. Il estime que « la sécurité est un service public qui doit être garanti par l'État ».",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Présidentielle 2027 : Fabien Roussel propose la mise en place de 60 000 « policiers, gendarmes et douaniers » de proximité",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html",
+        "date": "2026-11-12"
+      },
+      "axe": "securite"
+    },
+    {
+      "sujet": "Énergie et industrie",
+      "position": "Il propose de doubler la part de l'industrie dans l'économie française. Il veut aussi doubler la production d'électricité nucléaire, renouvelable et hydraulique.",
+      "evolution": null,
+      "source": {
+        "nom": "France 24 — Présidentielle 2027 : Fabien Roussel officialise sa candidature avec le PCF",
+        "url": "https://www.france24.com/fr/france/20260906-pr%C3%A9sidentielle-2027-fabien-roussel-officialise-sa-candidature-avec-le-pcf",
+        "date": "2026-09-06"
+      },
+      "axe": "ecologie"
+    },
+    {
+      "sujet": "Guerre en Ukraine",
+      "position": "Il estime qu'« il faut mettre tous les moyens possibles diplomatiques pour aboutir à un cessez-le-feu ». Il dit : « Je n'ai pas confiance dans les Américains qui vont décider à notre place et aller négocier avec Poutine. »",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Prix des carburants : « J'appelle les Français à se mobiliser, comme nous avons su le faire en 2018 avec les Gilets jaunes », demande Fabien Roussel",
+        "url": "https://www.franceinfo.fr/politique/prix-des-carburants-j-appelle-les-francais-a-se-mobiliser-comme-nous-avons-su-le-faire-en-2018-avec-les-gilets-jaunes-demande-fabien-roussel_8187953.html",
+        "date": "2026-09-11"
+      },
+      "axe": "international"
+    }
+  ],
   "controverses": [
     {
       "titre": "Soupçons d'emploi fictif d'assistant parlementaire (2009-2014)",
@@ -43,6 +129,21 @@
       "nom": "LCP — Fabien Roussel officiellement candidat du PCF",
       "url": "https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389",
       "date": "2026-09-06"
+    },
+    {
+      "nom": "franceinfo — Présidentielle 2027 : « Un candidat unique à gauche ne permet pas de gagner », affirme Fabien Roussel",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-un-candidat-unique-a-gauche-ne-permet-pas-de-gagner-affirme-fabien-roussel-qui-promet-d-etre-sur-la-ligne-de-depart-en-avril_8313291.html",
+      "date": "2026-12-03"
+    },
+    {
+      "nom": "ICI — Après Alain Bocquet, le nouveau maire de Saint-Amand-les-Eaux est Fabien Roussel",
+      "url": "https://www.ici.fr/infos/politique/apres-alain-bocquet-le-nouveau-maire-de-saint-amand-les-eaux-est-fabien-roussel-9408005",
+      "date": "2025-01-30"
+    },
+    {
+      "nom": "Ministère de l'Intérieur — Résultats des municipales 2026 à Saint-Amand-les-Eaux (1er tour)",
+      "url": "https://www.resultats-elections.interieur.gouv.fr/municipales2026/ensemble_geographique/32/59/59526/",
+      "date": "2026-12-15"
     }
   ],
   "positionnement": {
@@ -63,6 +164,6 @@
       "date": "2026-12-13"
     }
   },
-  "mis_a_jour": "2026-12-15T07:48:00+01:00",
+  "mis_a_jour": "2026-12-15T08:53:56+01:00",
   "photo_source": "Wikimedia Commons — fichier « Roussel_Fabien_1.jpg » (https://commons.wikimedia.org/wiki/File:Roussel_Fabien_1.jpg)"
 }
