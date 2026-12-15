@@ -8,7 +8,108 @@
   "declare_le": null,
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/jean-lassalle.jpg",
   "parrainages": null,
-  "en_bref": "Ancien député des Pyrénées-Atlantiques (2002-2022) et ancien maire de Lourdios-Ichère, candidat en 2017 (1,21 %) et 2022 (3,13 %). Il veut se présenter de nouveau sous la bannière de son mouvement Résistons, avec le référendum d'initiative citoyenne et la défense de la ruralité. Il fait dépendre sa candidature du financement (cagnotte lancée en juillet 2026) et des 500 parrainages.",
+  "en_bref": "Jean Lassalle est un ancien berger du Béarn, dans les Pyrénées. Il a été maire de son village pendant 40 ans et député de 2002 à 2022. Il a fondé son mouvement, Résistons. Il défend les campagnes, les agriculteurs et le RIC, un référendum que les citoyens pourraient lancer eux-mêmes. Le 14 décembre 2026, il a confirmé qu'il serait candidat pour la troisième fois. Il lui faut encore réunir 500 signatures d'élus.",
+  "bio": "Jean Lassalle est né en 1955 à Lourdios-Ichère, un village de la vallée d'Aspe, dans le Béarn (Pyrénées-Atlantiques). Il a été berger.\n\nIl a été maire de Lourdios-Ichère de 1977 à 2017, puis député des Pyrénées-Atlantiques de 2002 à 2022. Il vient du centre : il a été à l'UDF puis au MoDem, le parti de François Bayrou, avant de rompre avec lui en 2016. Cette année-là, il a fondé son propre mouvement, Résistons. Il a été candidat à la présidentielle en 2017 (1,21 % des voix) et en 2022 (3,13 %). Aux élections européennes de 2024, il a mené la liste Alliance rurale, avec la Fédération nationale des chasseurs, qui n'a pas eu d'élu.\n\nEn juillet 2026, il a lancé une cagnotte pour financer une nouvelle campagne. Il dit vouloir se présenter « contre le système, mais pour la France » et regrette que les petits partis n'aient pas d'aide pour faire campagne. Le 14 décembre 2026, sur ICI Béarn Bigorre, il a confirmé être candidat une troisième fois, en expliquant : « ça me manquait ».\n\nÀ cette date, il disait avoir environ 160 parrainages d'élus sur les 500 nécessaires, et financer sa campagne surtout avec son propre argent.",
+  "parcours": [
+    {
+      "debut": "1977",
+      "fin": "2017",
+      "fonction": "Maire de Lourdios-Ichère (Pyrénées-Atlantiques)"
+    },
+    {
+      "debut": "2002",
+      "fin": "2022",
+      "fonction": "Député des Pyrénées-Atlantiques"
+    },
+    {
+      "debut": "2016",
+      "fin": null,
+      "fonction": "Fondateur et président du mouvement Résistons"
+    },
+    {
+      "debut": "2017",
+      "fin": "2017",
+      "fonction": "Candidat à l'élection présidentielle (1,21 %)"
+    },
+    {
+      "debut": "2022",
+      "fin": "2022",
+      "fonction": "Candidat à l'élection présidentielle (3,13 %)"
+    },
+    {
+      "debut": "2024",
+      "fin": "2024",
+      "fonction": "Tête de liste Alliance rurale aux élections européennes"
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Agriculteurs",
+      "position": "Il propose de soutenir financièrement les conjoints d'agriculteurs, c'est-à-dire les maris ou femmes qui travaillent sur l'exploitation.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ?",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      },
+      "axe": "ecologie"
+    },
+    {
+      "sujet": "Petits partis et démocratie",
+      "position": "Il estime que les élections sont organisées pour les grands partis et regrette que les petits partis n'aient aucune aide financière pour faire campagne. Pour lui, ce n'est pas la démocratie.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo (avec ICI Béarn Bigorre) — Présidentielle 2027 : Jean Lassalle lance une cagnotte pour pouvoir être de nouveau candidat à l'élection",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-jean-lassalle-lance-une-cagnotte-pour-pouvoir-etre-de-nouveau-candidat-a-l-election_8102522.html",
+        "date": "2026-07-15"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "Services publics à la campagne",
+      "position": "Il déplore la disparition des services publics dans les campagnes, les déserts médicaux et le manque d'enseignants dans certains établissements.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Élections européennes : « Alliance rurale est le retour du bon sens », propose la tête de liste Jean Lassalle",
+        "url": "https://www.franceinfo.fr/elections/elections-europeennes-alliance-rurale-est-le-retour-du-bon-sens-propose-la-tete-de-liste-jean-lassalle_6519086.html",
+        "date": "2024-05-01"
+      },
+      "axe": "services_publics"
+    },
+    {
+      "sujet": "Impôts et salaires",
+      "position": "En 2022, il proposait de rétablir l'ISF (l'impôt sur la fortune), de porter le Smic à 1 400 euros nets par mois et de supprimer certains impôts pour les entreprises installées dans les communes de moins de 15 000 habitants.",
+      "evolution": null,
+      "source": {
+        "nom": "France 24 — Présidentielle : quelles sont les propositions économiques des candidats ?",
+        "url": "https://www.france24.com/fr/france/20220405-pr%C3%A9sidentielle-quelles-sont-les-propositions-%C3%A9conomiques-des-candidats",
+        "date": "2022-04-05"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Énergie",
+      "position": "En 2022, il voulait garder les centrales nucléaires et miser sur l'énergie solaire et l'énergie de la mer plutôt que sur les éoliennes.",
+      "evolution": null,
+      "source": {
+        "nom": "France 24 (AFP) — Présidentielle : Jean Lassalle, candidat de la ruralité",
+        "url": "https://www.france24.com/fr/info-en-continu/20220331-pr%C3%A9sidentielle-jean-lassalle-candidat-de-la-ruralit%C3%A9",
+        "date": "2022-03-31"
+      },
+      "axe": "ecologie"
+    },
+    {
+      "sujet": "Référendum d'initiative citoyenne",
+      "position": "En 2022, il proposait de rétablir le RIC (référendum d'initiative citoyenne) et de créer un service national universel, militaire ou civil.",
+      "evolution": null,
+      "source": {
+        "nom": "France 24 (AFP) — Présidentielle : Jean Lassalle, candidat de la ruralité",
+        "url": "https://www.france24.com/fr/info-en-continu/20220331-pr%C3%A9sidentielle-jean-lassalle-candidat-de-la-ruralit%C3%A9",
+        "date": "2022-03-31"
+      },
+      "axe": "autres"
+    }
+  ],
   "controverses": [
     {
       "titre": "Enquête pour viol et agression sexuelle, classée sans suite",
@@ -105,6 +206,26 @@
       "nom": "LCP — Présidentielle 2027 : la liste des candidats déclarés et potentiels",
       "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
       "date": "2026-12-03"
+    },
+    {
+      "nom": "ICI Béarn Bigorre — Présidentielle 2027 : « ça me manquait », Jean Lassalle repart en campagne mais doit réunir suffisamment d'argent",
+      "url": "https://www.ici.fr/emissions/l-invite-de-la-redaction-de-ici-bearn-bigorre/presidentielle-2027-ca-me-manquait-jean-lassalle-repart-en-campagne-mais-doit-reunir-suffisamment-d-argent-8570491",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "franceinfo — Présidentielle 2027 : Jean Lassalle lance une cagnotte pour pouvoir être de nouveau candidat à l'élection",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-jean-lassalle-lance-une-cagnotte-pour-pouvoir-etre-de-nouveau-candidat-a-l-election_8102522.html",
+      "date": "2026-07-15"
+    },
+    {
+      "nom": "franceinfo — Jean Lassalle (page de présentation)",
+      "url": "https://www.franceinfo.fr/politique/jean-lassalle/",
+      "date": "2026-12-15"
+    },
+    {
+      "nom": "ICI — Présidentielle 2027 : qui sont les candidats déclarés ? (mis à jour le 14/12/2026)",
+      "url": "https://www.ici.fr/infos/politique/presidentielle-2027-qui-sont-les-candidats-declares-1598133",
+      "date": "2026-12-14"
     }
   ],
   "positionnement": {
@@ -150,6 +271,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-15T07:52:00+01:00",
+  "mis_a_jour": "2026-12-15T08:51:41+01:00",
   "photo_source": "Wikimedia Commons — fichier « Jean_Lassalle.jpg » (https://commons.wikimedia.org/wiki/File:Jean_Lassalle.jpg)"
 }
