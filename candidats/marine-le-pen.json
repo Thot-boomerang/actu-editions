@@ -55,10 +55,15 @@
         {
           "titre": "TVA à 5,5 % sur l'énergie",
           "detail": "Ramener la TVA de 20 % à 5,5 % sur les carburants, le fioul, le gaz et l'électricité. Selon franceinfo, la baisse sur les carburants se heurte au droit européen, qui fixe un plancher de 15 %.",
+          "en_clair": "La TVA est une taxe comprise dans le prix de ce qu'on achète. Elle passerait de 20 % à 5,5 % sur les carburants, le fioul, le gaz et l'électricité. Selon franceinfo, le droit européen interdit de descendre sous 15 % pour les carburants.",
           "source": {
             "nom": "franceinfo — Face à la nouvelle flambée des carburants, que proposent les candidats ?",
             "url": "https://www.franceinfo.fr/economie/automobile/essence/baisse-des-taxes-blocage-des-prix-hausse-des-aides-ciblees-face-a-la-nouvelle-flambee-des-carburants-que-proposent-les-candidats-a-la-presidentielle_8198603.html",
             "date": "2026-09-18"
+          },
+          "bilan_votes": {
+            "reponse": "oui",
+            "phrase": "Elle a voté pour deux fois, les députés de son parti une troisième fois. Les trois fois, la mesure a été rejetée."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -68,6 +73,7 @@
               "institution": "AN",
               "date": "2025-11-20",
               "texte": "Amendement n° 792 de Mme Le Pen après l'article 25 du projet de loi de finances pour 2026 (première lecture)",
+              "en_clair": "Son amendement pour une TVA à 5,5 % sur le gaz, l'électricité, le fioul et les carburants. Rejeté.",
               "scrutin": "Scrutin n° 4038, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -84,6 +90,7 @@
               "institution": "AN",
               "date": "2022-07-23",
               "texte": "Amendement n° 520 de Mme Le Pen après l'article 3 du projet de loi de finances rectificative pour 2022 (première lecture)",
+              "en_clair": "Son amendement qui plaçait le gaz, l'électricité, le fioul et les carburants dans la TVA réduite à 5,5 %. Rejeté.",
               "scrutin": "Scrutin n° 109, 16e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -100,6 +107,7 @@
               "institution": "AN",
               "date": "2026-11-02",
               "texte": "Amendement n° 635 de Mme Le Pen après l'article 16 du projet de loi de finances pour 2027 (première lecture)",
+              "en_clair": "Les députés de son parti ont voté pour son amendement de TVA à 5,5 % sur le gaz, l'électricité, le fioul et les carburants. Rejeté.",
               "scrutin": "Scrutin n° 9488, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -115,10 +123,15 @@
         {
           "titre": "Supprimer trois impôts de production",
           "detail": "Suppression de la CFE, de la CVAE et de la C3S, annoncée lors du Grand Oral de la Construction le 19 novembre 2026.",
+          "en_clair": "La CFE, la CVAE et la C3S sont des impôts payés par les entreprises, calculés sur leur activité et non sur leurs bénéfices. Elle veut supprimer ces trois impôts.",
           "source": {
             "nom": "Site de campagne de Marine Le Pen — Plan pour le logement (Grand Oral de la Construction)",
             "url": "https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
             "date": "2026-11-19"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Les députés de son parti ont voté deux fois pour supprimer la CVAE, sans succès. Aucun vote ne portait sur les deux autres impôts."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -128,6 +141,7 @@
               "institution": "AN",
               "date": "2026-11-02",
               "texte": "Amendement n° 672 de M. Jean-Philippe Tanguy et l'amendement identique suivant après l'article 15 du projet de loi de finances pour 2027 (première lecture)",
+              "en_clair": "Les députés de son parti ont voté pour supprimer la CVAE dès le 1er janvier 2027. Rejeté.",
               "scrutin": "Scrutin n° 9469, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -144,6 +158,7 @@
               "institution": "AN",
               "date": "2024-10-26",
               "texte": "Amendement de suppression n° 817 de M. Jean-Philippe Tanguy à l'article 15 (examen prioritaire) du projet de loi de finances pour 2025 (première lecture)",
+              "en_clair": "Le gouvernement voulait repousser de trois ans la fin de la CVAE. Les députés de son parti ont voté pour annuler ce report. Rejeté.",
               "scrutin": "Scrutin n° 126, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -159,10 +174,15 @@
         {
           "titre": "Abroger les lois SRU et ZAN",
           "detail": "Supprimer les lois SRU et ZAN (zéro artificialisation nette), ne plus permettre au DPE d'interdire la location et viser 100 000 logements sociaux par an.",
+          "en_clair": "La loi SRU impose des logements sociaux dans la plupart des villes. La loi ZAN limite la construction sur les terres naturelles et agricoles. Elle les supprimerait, laisserait louer les logements mal notés au diagnostic énergétique (DPE) et viserait 100 000 logements sociaux par an.",
           "source": {
             "nom": "Site de campagne de Marine Le Pen — Plan pour le logement (Grand Oral de la Construction)",
             "url": "https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
             "date": "2026-11-19"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Elle a voté pour laisser louer les logements mal notés au DPE et pour assouplir la loi ZAN, pas pour supprimer les lois SRU et ZAN."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -172,6 +192,7 @@
               "institution": "AN",
               "date": "2024-10-31",
               "texte": "Amendement de suppression n° 1 de M. Coulomme et les amendements identiques suivants à l'article unique de la proposition de loi visant à réduire les contraintes énergétiques pesant sur l'offre locative et à juguler leurs effets sur la crise du logement (première lecture)",
+              "en_clair": "Elle a voté « contre » pour défendre la loi de son parti, qui permettait de louer des logements mal notés au DPE. La loi a quand même été vidée.",
               "scrutin": "Scrutin n° 219, 17e législature",
               "vote": "contre",
               "sens": "meme_sens",
@@ -188,6 +209,7 @@
               "institution": "AN",
               "date": "2023-06-27",
               "texte": "Ensemble de la proposition de loi visant à renforcer l'accompagnement des élus locaux dans la mise en œuvre de la lutte contre l'artificialisation des sols (première lecture)",
+              "en_clair": "Une loi qui assouplissait l'application de la loi ZAN, sans la supprimer. Adoptée.",
               "scrutin": "Scrutin n° 2046, 16e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -204,6 +226,7 @@
               "institution": "AN",
               "date": "2026-11-17",
               "texte": "Amendement n° 85 de M. Falcon à l'article 6 (examen prioritaire) du projet de loi visant la relance et la décentralisation du logement (première lecture)",
+              "en_clair": "Les députés de son parti ont voté pour supprimer l'interdiction de louer les logements les plus mal notés au DPE. Adopté par 108 voix contre 102.",
               "scrutin": "Scrutin n° 9919, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -225,10 +248,15 @@
         {
           "titre": "Départ entre 60 et 62 ans selon l'âge du premier emploi",
           "detail": "Âge légal à 60 ans avec 40 annuités pour un premier emploi stable avant 20 ans, jusqu'à 62 ans avec 42 annuités à partir de 23 ans ; abrogation de la réforme de 2023 au 1er janvier 2028. Présenté le 17 novembre 2026.",
+          "en_clair": "Elle annulerait la réforme des retraites de 2023 au 1er janvier 2028. Avec un premier emploi stable avant 20 ans, on partirait à 60 ans après 40 années cotisées. À partir de 23 ans, ce serait 62 ans et 42 années.",
           "source": {
             "nom": "France 24 — Réforme des retraites de Marine Le Pen : départ à 60 ou 62 ans, capitalisation",
             "url": "https://www.france24.com/fr/france/20261117-france-presidentielle-2027-reforme-des-retraites-marine-le-pen-depart-a-60-ou-62-ans-capitalisation-conditions-durcies",
             "date": "2026-11-17"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Elle a voté pour annuler la réforme de 2023, puis pour la suspendre. Son nouveau système, de 60 à 62 ans, n'a pas été voté."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -238,6 +266,7 @@
               "institution": "AN",
               "date": "2024-10-31",
               "texte": "Ensemble de la proposition de loi visant à restaurer un système de retraite plus juste en annulant les dernières réformes portant sur l'âge de départ et le nombre d'annuités (première lecture)",
+              "en_clair": "Une loi de son parti pour annuler les dernières réformes sur l'âge de départ et la durée de cotisation. Rejetée.",
               "scrutin": "Scrutin n° 217, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -254,6 +283,7 @@
               "institution": "AN",
               "date": "2025-06-05",
               "texte": "La proposition de résolution visant à abroger la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023 dite réforme des retraites",
+              "en_clair": "Une résolution demandant d'annuler la réforme des retraites de 2023 (sans valeur de loi). Adoptée.",
               "scrutin": "Scrutin n° 2257, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -270,6 +300,7 @@
               "institution": "AN",
               "date": "2025-11-12",
               "texte": "Article 45 bis (examen prioritaire) du projet de loi de financement de la sécurité sociale pour 2026 (première lecture)",
+              "en_clair": "Un article du budget de la Sécurité sociale qui suspendait la réforme de 2023 jusqu'au 1er janvier 2028, sans l'annuler. Adopté.",
               "scrutin": "Scrutin n° 3684, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -285,10 +316,15 @@
         {
           "titre": "Pilier de retraite par capitalisation obligatoire",
           "detail": "Second pilier obligatoire, d'abord pour les actifs de 52 ans au plus ; le RN vise un fonds d'environ 900 milliards d'euros en une génération, sans que le mécanisme soit précisé selon Public Sénat.",
+          "en_clair": "Aujourd'hui, les retraites sont surtout payées par les cotisations de ceux qui travaillent. Elle ajouterait une épargne retraite obligatoire et placée, d'abord pour les actifs de 52 ans au plus. Selon Public Sénat, son fonctionnement n'est pas encore précisé.",
           "source": {
             "nom": "Public Sénat — Que contient la réforme des retraites présentée par Marine Le Pen ?",
             "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
             "date": "2026-11-17"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni d'elle ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -302,10 +338,15 @@
         {
           "titre": "Expulsion automatique des étrangers délinquants",
           "detail": "Expulsion automatique et définitive des étrangers délinquants, annoncée dans le discours d'Orléans du 25 octobre 2026.",
+          "en_clair": "Les étrangers qui commettent des délits seraient expulsés de France automatiquement. Ils ne pourraient jamais revenir.",
           "source": {
             "nom": "Site de campagne de Marine Le Pen — Discours de Marine Le Pen à Orléans",
             "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
             "date": "2026-10-25"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Elle a voté pour faciliter l'expulsion d'étrangers jugés dangereux. Aucun vote ne portait sur une expulsion automatique."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -315,6 +356,7 @@
               "institution": "AN",
               "date": "2024-10-31",
               "texte": "Amendement de suppression n° 1 de Mme Élisa Martin et les amendements identiques suivants à l'article premier de la proposition de loi visant à assouplir les conditions d'expulsion des étrangers constituant une menace grave pour l'ordre public (première lecture)",
+              "en_clair": "Elle a voté « contre » pour défendre la loi de son parti, qui facilitait l'expulsion des étrangers menaçant gravement l'ordre public. L'article a quand même été supprimé.",
               "scrutin": "Scrutin n° 218, 17e législature",
               "vote": "contre",
               "sens": "meme_sens",
@@ -331,6 +373,7 @@
               "institution": "AN",
               "date": "2023-12-19",
               "texte": "Ensemble du projet de loi pour contrôler l'immigration, améliorer l'intégration (texte de la commission mixte paritaire)",
+              "en_clair": "La loi immigration de 2023, bien plus large, qui comprenait des mesures pour renvoyer des étrangers. Adoptée.",
               "scrutin": "Scrutin n° 3213, 16e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -347,6 +390,7 @@
               "institution": "AN",
               "date": "2022-12-01",
               "texte": "Amendement de suppression n° 3 de M. Kerbrat et les amendements identiques suivants à l'article premier de la proposition de loi portant création d'une juridiction spécialisée dans l'expulsion des étrangers délinquants (première lecture)",
+              "en_clair": "Les députés de son parti ont voté « contre » pour défendre une loi créant un tribunal chargé d'expulser les étrangers délinquants. L'article a quand même été supprimé.",
               "scrutin": "Scrutin n° 657, 16e législature",
               "vote": "contre",
               "sens": "meme_sens",
@@ -362,10 +406,15 @@
         {
           "titre": "Cartels considérés comme organisations terroristes",
           "detail": "Traiter les cartels de la drogue comme des organisations terroristes et appliquer le principe du « casseur-payeur ».",
+          "en_clair": "Les cartels sont de grands réseaux de trafic de drogue. Ils seraient traités comme des organisations terroristes. Avec le principe « casseur-payeur », celui qui casse paierait les dégâts.",
           "source": {
             "nom": "Site de campagne de Marine Le Pen — Discours de Marine Le Pen à Orléans",
             "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
             "date": "2026-10-25"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Elle a voté pour une loi contre le trafic de drogue. Aucun vote ne traitait les cartels comme des terroristes."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -375,6 +424,7 @@
               "institution": "AN",
               "date": "2025-04-29",
               "texte": "Ensemble de la proposition de loi visant à sortir la France du piège du narcotrafic (texte de la commission mixte paritaire)",
+              "en_clair": "Une loi contre le trafic de drogue et le crime organisé. Elle ne dit pas que les cartels sont des organisations terroristes.",
               "scrutin": "Scrutin n° 1473, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -391,6 +441,7 @@
               "institution": "AN",
               "date": "2025-12-17",
               "texte": "La déclaration du Gouvernement portant sur la lutte contre le narcotrafic et la criminalité organisée (application de l'article 50-1 de la Constitution)",
+              "en_clair": "Un vote sur une déclaration du gouvernement contre le trafic de drogue, sans effet sur la loi.",
               "scrutin": "Scrutin n° 4802, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -412,10 +463,15 @@
         {
           "titre": "Référendum sur l'immigration par l'article 11",
           "detail": "Réviser la Constitution par référendum (article 11) pour mettre fin au droit du sol et au regroupement familial et instaurer la priorité nationale dans l'accès aux aides sociales. Le président du Conseil constitutionnel, Richard Ferrand, estime que cette voie « n'existe pas ».",
+          "en_clair": "Par référendum, elle changerait la Constitution pour supprimer le droit du sol (devenir français en naissant en France) et le regroupement familial, et donner la priorité aux Français pour les aides sociales. Le président du Conseil constitutionnel dit que cette voie « n'existe pas ».",
           "source": {
             "nom": "France 24 (AFP) — Référendum : le président du Conseil constitutionnel s'oppose aux projets de Le Pen",
             "url": "https://www.france24.com/fr/info-en-continu/20261013-r%C3%A9f%C3%A9rendum-le-pr%C3%A9sident-du-conseil-constitutionnel-s-oppose-aux-projets-de-le-pen-col%C3%A8re-au-rn",
             "date": "2026-10-13"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Elle a voté des textes voisins, sur le droit du sol à Mayotte et sur l'immigration algérienne. Aucun ne portait sur ce référendum."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -425,6 +481,7 @@
               "institution": "AN",
               "date": "2025-02-06",
               "texte": "Amendement n° 7 de M. Gillet et l'amendement identique suivant de rédaction globale de l'article unique de la proposition de loi visant à renforcer les conditions d'accès à la nationalité française à Mayotte (première lecture)",
+              "en_clair": "Elle a voté pour supprimer le droit du sol à Mayotte seulement, par une loi et non par référendum. Rejeté.",
               "scrutin": "Scrutin n° 697, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -441,6 +498,7 @@
               "institution": "AN",
               "date": "2025-10-30",
               "texte": "La proposition de résolution visant à dénoncer les accords franco-algériens du 27 décembre 1968 (article 34-1 de la Constitution)",
+              "en_clair": "Une résolution (sans valeur de loi) demandant de mettre fin à l'accord de 1968 qui encadre l'immigration algérienne. Adoptée.",
               "scrutin": "Scrutin n° 3260, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -457,6 +515,7 @@
               "institution": "AN",
               "date": "2025-02-06",
               "texte": "Ensemble de la proposition de loi visant à renforcer les conditions d'accès à la nationalité française à Mayotte (première lecture)",
+              "en_clair": "Les députés de son parti ont voté une loi qui limite le droit du sol à Mayotte seulement. Adoptée.",
               "scrutin": "Scrutin n° 738, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -472,10 +531,15 @@
         {
           "titre": "Suspendre l'aide au développement aux Comores",
           "detail": "Suspendre l'aide au développement aux Comores tant qu'elles ne reprennent pas leurs ressortissants, dans le programme pour les outre-mer présenté le 27 novembre 2026.",
+          "en_clair": "Les Comores sont un pays voisin de Mayotte, qui reçoit une aide de la France pour se développer. Elle suspendrait cette aide tant que les Comores ne reprennent pas leurs citoyens renvoyés par la France.",
           "source": {
             "nom": "Site de campagne de Marine Le Pen — La France au grand large : une vision pour l'Outre-mer",
             "url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
             "date": "2026-11-27"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Elle s'est abstenue en 2021 sur une loi d'aide aux pays pauvres en général. Aucun vote ne visait les Comores."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -485,6 +549,7 @@
               "institution": "AN",
               "date": "2021-03-02",
               "texte": "Ensemble du projet de loi de programmation relatif au développement solidaire et à la lutte contre les inégalités mondiales (première lecture)",
+              "en_clair": "Elle s'est abstenue sur une loi qui organisait l'aide de la France aux pays pauvres, en général. Les Comores n'y étaient pas visées.",
               "scrutin": "Scrutin n° 3454, 15e législature",
               "vote": "abstention",
               "sens": "nuance",
@@ -506,10 +571,15 @@
         {
           "titre": "Remplacer le principe de précaution",
           "detail": "Retirer de la Constitution le principe de précaution, au profit d'un « principe de réparation », par référendum.",
+          "en_clair": "Le principe de précaution, inscrit dans la Constitution, oblige l'État à agir face à un risque grave pour l'environnement, même s'il n'est pas encore prouvé. Elle le retirerait par référendum et le remplacerait par un « principe de réparation ».",
           "source": {
             "nom": "France 24 (AFP) — Le Pen veut un référendum pour retirer le « principe de précaution » de la Constitution",
             "url": "https://www.france24.com/fr/info-en-continu/20261202-environnement-le-pen-veut-un-r%C3%A9f%C3%A9rendum-pour-retirer-le-principe-de-pr%C3%A9caution-de-la-constitution",
             "date": "2026-12-02"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni d'elle ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -517,10 +587,15 @@
         {
           "titre": "Prix national de l'électricité",
           "detail": "La France fixerait seule son prix intérieur de l'électricité et négocierait ses ventes ; relance du traité Euratom pour construire des réacteurs.",
+          "en_clair": "Aujourd'hui, le prix de l'électricité en France dépend en partie des règles du marché européen. La France fixerait seule ce prix et négocierait ses ventes. Elle relancerait aussi Euratom, un traité européen sur le nucléaire, pour construire des réacteurs.",
           "source": {
             "nom": "Site de campagne de Marine Le Pen — Déplacement à Bruxelles, « Pour une Renaissance européenne »",
             "url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
             "date": "2026-10-14"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Elle a voté pour un prix de l'électricité calculé sur ce qu'elle coûte à produire en France. Le texte entier a ensuite été rejeté."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -530,6 +605,7 @@
               "institution": "AN",
               "date": "2025-06-16",
               "texte": "Le sous-amendement n° 751 de M. Jean-Philippe Tanguy à l'amendement n° 279 de M. Alfandari et aux amendements identiques suivants à l'article 1er A de la proposition de loi portant programmation nationale énergie et climat pour les années 2025 à 2035 (première lecture)",
+              "en_clair": "Elle a voté pour fixer chaque année un objectif de prix de l'électricité, calculé sur ce qu'elle coûte à produire en France. Adopté.",
               "scrutin": "Scrutin n° 2428, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -546,6 +622,7 @@
               "institution": "AN",
               "date": "2025-06-24",
               "texte": "Ensemble de la proposition de loi portant programmation nationale pour l'énergie et le climat pour les années 2025 à 2035 (première lecture)",
+              "en_clair": "Un texte large sur la politique de l'énergie jusqu'en 2035, modifié pendant le débat. Rejeté.",
               "scrutin": "Scrutin n° 2653, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -562,6 +639,7 @@
               "institution": "AN",
               "date": "2025-06-16",
               "texte": "Le sous-amendement n° 762 de M. Jean-Philippe Tanguy à l'amendement n° 371 de M. Brugerolles à l'article premier de la proposition de loi portant programmation nationale énergie et climat pour les années 2025 à 2035 (première lecture)",
+              "en_clair": "Les députés de son parti ont voté pour viser la sortie des règles européennes qui fixent le prix de l'énergie. Adopté.",
               "scrutin": "Scrutin n° 2444, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -583,10 +661,15 @@
         {
           "titre": "Un hôpital pédiatrique à Mayotte",
           "detail": "Un hôpital pédiatrique doté d'urgences pédiatriques à Mayotte, promis lors de son déplacement du 13 décembre 2026, sans chiffrage.",
+          "en_clair": "Mayotte est un département français de l'océan Indien. Elle y promet un hôpital pour enfants, avec des urgences pour enfants. Le coût n'a pas été chiffré.",
           "source": {
             "nom": "France 24 (AFP) — Hôpital pédiatrique, port de pêche : à Mayotte, Le Pen multiplie les promesses",
             "url": "https://www.france24.com/fr/info-en-continu/20261213-h%C3%B4pital-p%C3%A9diatrique-port-de-p%C3%AAche-%C3%A0-mayotte-le-pen-multiplie-les-promesses",
             "date": "2026-12-13"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Elle a voté une loi plus large pour Mayotte, avec des dépenses de santé. Rien n'y vise un hôpital pour enfants."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -596,6 +679,7 @@
               "institution": "AN",
               "date": "2025-07-09",
               "texte": "Ensemble du projet de loi de programmation pour la refondation de Mayotte (texte de la commission mixte paritaire)",
+              "en_clair": "Une loi qui planifie des investissements pour Mayotte, dont la santé. Elle ne prévoit pas d'hôpital pour enfants en particulier.",
               "scrutin": "Scrutin n° 2975, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -617,10 +701,15 @@
         {
           "titre": "Proportionnelle avec prime majoritaire",
           "detail": "Instaurer un scrutin proportionnel avec prime majoritaire et rétablir le recours au référendum.",
+          "en_clair": "Aujourd'hui, les députés sont élus un par un, dans chaque circonscription. Avec la proportionnelle, chaque parti aurait des sièges selon son score, et celui arrivé en tête en recevrait en plus. Elle veut aussi recourir de nouveau au référendum.",
           "source": {
             "nom": "Site de campagne de Marine Le Pen — Discours de Marine Le Pen à Orléans",
             "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
             "date": "2026-10-25"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni d'elle ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -628,10 +717,15 @@
         {
           "titre": "Gouvernement d'union nationale",
           "detail": "Nommer Jordan Bardella à Matignon à la tête d'un gouvernement « d'union nationale » ouvert à d'autres formations que le RN.",
+          "en_clair": "Si elle est élue, Jordan Bardella deviendrait Premier ministre, le chef du gouvernement. Ce gouvernement « d'union nationale » serait ouvert à d'autres partis que le sien, le Rassemblement national (RN).",
           "source": {
             "nom": "franceinfo — Dans une interview à Valeurs actuelles, Marine Le Pen assure qu'il n'y a « aucune chance » qu'elle ne soit pas candidate",
             "url": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html",
             "date": "2026-12-02"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni d'elle ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -645,10 +739,15 @@
         {
           "titre": "Plafonner la contribution nette au budget européen",
           "detail": "Plafonnement strict de la contribution nette de la France à 5 milliards d'euros.",
+          "en_clair": "La France verse au budget de l'Union européenne plus d'argent qu'elle n'en reçoit. Elle limiterait cette différence, la « contribution nette », à 5 milliards d'euros par an au plus.",
           "source": {
             "nom": "Site de campagne de Marine Le Pen — Déplacement à Bruxelles, « Pour une Renaissance européenne »",
             "url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
             "date": "2026-10-14"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Elle et son parti ont voté pour réduire l'argent versé à l'Union européenne, pas pour un plafond fixe. Une baisse a été adoptée, une autre rejetée."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -658,6 +757,7 @@
               "institution": "AN",
               "date": "2024-10-25",
               "texte": "Amendement n° 1012 de M. Jean-Philippe Tanguy à l'article 40 (examen prioritaire) du projet de loi de finances pour 2025 (première lecture)",
+              "en_clair": "Elle a voté pour baisser de 5 milliards d'euros l'argent versé par la France à l'Union européenne en 2025. Adopté.",
               "scrutin": "Scrutin n° 101, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -674,6 +774,7 @@
               "institution": "AN",
               "date": "2025-11-13",
               "texte": "Article 45 (examen prioritaire) du projet de loi de finances pour 2026 (première lecture)",
+              "en_clair": "Elle a voté contre l'article qui fixait l'argent versé à l'Union européenne en 2026. Adopté. Ce vote ne portait pas sur un plafond.",
               "scrutin": "Scrutin n° 3722, 17e législature",
               "vote": "contre",
               "sens": "nuance",
@@ -690,6 +791,7 @@
               "institution": "AN",
               "date": "2026-10-14",
               "texte": "Amendement n° 746 de M. Jean-Philippe Tanguy à l'article 55 (examen prioritaire) du projet de loi de finances pour 2027 (première lecture)",
+              "en_clair": "Les députés de son parti ont voté pour ramener l'argent versé à l'Union européenne de 30,9 à 19,8 milliards d'euros. Rejeté.",
               "scrutin": "Scrutin n° 8709, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -705,10 +807,15 @@
         {
           "titre": "Refus de tout élargissement",
           "detail": "Refuser tout nouvel élargissement de l'Union européenne et appliquer une préférence européenne dans la commande publique.",
+          "en_clair": "D'autres pays demandent à entrer dans l'Union européenne. Elle refuserait toute nouvelle entrée. Pour les achats de l'État et des collectivités, elle favoriserait les entreprises européennes.",
           "source": {
             "nom": "Site de campagne de Marine Le Pen — Déplacement à Bruxelles, « Pour une Renaissance européenne »",
             "url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
             "date": "2026-10-14"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Les députés de son parti ont voté une fois contre toute nouvelle entrée dans l'Union européenne, une autre fois sur l'Ukraine seulement. Les deux fois, c'est rejeté."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -718,6 +825,7 @@
               "institution": "AN",
               "date": "2026-05-11",
               "texte": "Amendement n° 3 de M. Chenu à l'article unique de la proposition de résolution européenne visant à condamner la dérive illibérale et autoritaire du gouvernement géorgien et à réaffirmer notre soutien au destin européen de la Géorgie",
+              "en_clair": "Dans une résolution sur la Géorgie (sans valeur de loi), les députés de son parti ont voté pour refuser toute nouvelle entrée dans l'Union européenne. Rejeté.",
               "scrutin": "Scrutin n° 6523, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -734,6 +842,7 @@
               "institution": "AN",
               "date": "2025-03-12",
               "texte": "Amendement n° 33 de M. Ciotti et les amendements identiques suivants à l'article unique de la proposition de résolution européenne appelant au renforcement du soutien à l'Ukraine",
+              "en_clair": "Les députés de son parti ont voté l'amendement d'un autre parti pour ne plus parler d'accélérer l'entrée de l'Ukraine dans l'Union européenne. Rejeté.",
               "scrutin": "Scrutin n° 973, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -755,10 +864,15 @@
         {
           "titre": "Arrêt de l'aide financière à l'Ukraine",
           "detail": "Dans son discours de Rome du 6 décembre 2026, elle plaide pour un arrêt de l'aide financière à Kiev.",
+          "en_clair": "L'Ukraine est en guerre contre la Russie et reçoit de l'aide de nombreux pays. Dans un discours à Rome, le 6 décembre 2026, elle a plaidé pour arrêter l'aide financière à l'Ukraine.",
           "source": {
             "nom": "Toute l'Europe — À Rome, Marine Le Pen et Giorgia Meloni plaident pour un rapprochement des droites européennes",
             "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/a-rome-marine-le-pen-et-giorgia-meloni-plaident-pour-un-rapprochement-des-droites-europeennes/",
             "date": "2026-12-06"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Elle s'est abstenue deux fois sur le soutien à l'Ukraine. Aucun vote ne portait sur l'arrêt de l'aide financière."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -768,6 +882,7 @@
               "institution": "AN",
               "date": "2025-03-12",
               "texte": "Article unique de la proposition de résolution européenne appelant au renforcement du soutien à l'Ukraine",
+              "en_clair": "Elle s'est abstenue sur une résolution (sans valeur de loi) appelant à renforcer le soutien à l'Ukraine. Adoptée.",
               "scrutin": "Scrutin n° 988, 17e législature",
               "vote": "abstention",
               "sens": "nuance",
@@ -784,6 +899,7 @@
               "institution": "AN",
               "date": "2024-03-12",
               "texte": "La déclaration du Gouvernement relative au débat sur l'accord de sécurité franco-ukrainien et la situation en Ukraine (application de l'article 50-1 de la Constitution)",
+              "en_clair": "Elle s'est abstenue sur une déclaration du gouvernement à propos de l'accord de sécurité avec l'Ukraine, sans effet sur la loi.",
               "scrutin": "Scrutin n° 3461, 16e législature",
               "vote": "abstention",
               "sens": "nuance",
@@ -799,10 +915,15 @@
         {
           "titre": "Dissuasion nucléaire exclusivement nationale",
           "detail": "Une armée nationale sans mutualisation et la « disposition exclusive » de l'arme nucléaire.",
+          "en_clair": "La dissuasion nucléaire, c'est avoir l'arme atomique pour empêcher qu'un pays attaque la France. Elle veut que la France en garde seule le contrôle, avec une armée nationale qui ne met pas ses moyens en commun avec d'autres pays.",
           "source": {
             "nom": "Site de campagne de Marine Le Pen — Discours de Marine Le Pen à Orléans",
             "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
             "date": "2026-10-25"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Elle a voté deux lois sur les dépenses militaires, plus larges. Aucun vote ne portait sur le partage de l'arme nucléaire."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -812,6 +933,7 @@
               "institution": "AN",
               "date": "2026-07-01",
               "texte": "Ensemble du projet de loi actualisant la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense (texte de la commission mixte paritaire)",
+              "en_clair": "Une loi qui met à jour les dépenses militaires jusqu'en 2030, dont la dissuasion nationale. Elle est bien plus large que la proposition.",
               "scrutin": "Scrutin n° 7905, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -828,6 +950,7 @@
               "institution": "AN",
               "date": "2023-07-12",
               "texte": "Ensemble du projet de loi relatif à la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense (texte de la commission mixte paritaire)",
+              "en_clair": "La loi qui fixe les dépenses militaires de 2024 à 2030. Elle est bien plus large que la proposition.",
               "scrutin": "Scrutin n° 2256, 16e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -844,6 +967,7 @@
               "institution": "AN",
               "date": "2025-03-12",
               "texte": "Amendement n° 4 de M. Sitzenstuhl à l'article unique de la proposition de résolution européenne appelant au renforcement du soutien à l'Ukraine",
+              "en_clair": "Les députés de son parti ont voté contre l'amendement d'un autre parti pour une défense européenne, voire une armée européenne. Adopté. Il ne parlait pas du nucléaire.",
               "scrutin": "Scrutin n° 977, 17e législature",
               "vote": "contre",
               "sens": "nuance",
