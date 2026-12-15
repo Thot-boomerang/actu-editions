@@ -8,7 +8,77 @@
   "declare_le": null,
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/clara-egger.jpg",
   "parrainages": null,
-  "en_bref": "Politologue, elle porte la candidature de Solution démocratique, mouvement qui milite pour le référendum d'initiative citoyenne. Elle a déclaré une nouvelle candidature en 2026.",
+  "en_bref": "Clara Egger est chercheuse en science politique dans une université des Pays-Bas. Elle est originaire de l'Ardèche. Elle est candidate pour Solution démocratique, un parti qui se dit ni de gauche ni de droite. Elle veut créer le RIC (référendum d'initiative citoyenne), pour que les citoyens puissent changer la Constitution, et donner plus de pouvoir aux communes. Elle a annoncé sa candidature en avril 2026.",
+  "bio": "Clara Egger a 38 ans et elle est originaire de l'Ardèche. Elle est politologue : elle enseigne et fait de la recherche à l'université Érasme de Rotterdam, aux Pays-Bas. Elle étudie la façon dont les États et les démocraties gèrent les crises (guerres, épidémies, climat). Elle a aussi écrit des livres sur le référendum d'initiative citoyenne (RIC), dont « Le RIC expliqué à tous » (2019).\n\nElle a déjà essayé de se présenter à la présidentielle de 2022, avec le collectif Espoir RIC. Elle n'a obtenu que 36 signatures d'élus, sur les 500 nécessaires, et n'a donc pas pu être candidate. Le collectif est ensuite devenu un parti, Solution démocratique. Elle n'a jamais été élue.\n\nSolution démocratique a annoncé sa candidature pour 2027 en avril 2026. Elle se présente comme une candidate « transpartisane », « sans clivage gauche-droite », qui veut d'abord changer les règles du jeu politique. Son projet : si elle est élue, organiser dès octobre 2027 deux référendums, l'un pour créer le RIC constituant, l'autre pour permettre aux communes de pratiquer la démocratie directe. Elle veut être une présidente « arbitre », qui veille à ce que le gouvernement n'empiète pas sur le pouvoir du Parlement.\n\nComme tous les candidats, elle doit réunir 500 signatures d'élus (les « parrainages ») pour pouvoir se présenter.",
+  "parcours": [
+    {
+      "debut": "2021",
+      "fin": "2022",
+      "fonction": "Candidate à la présidentielle de 2022 avec le collectif Espoir RIC (36 parrainages, non qualifiée)"
+    },
+    {
+      "debut": "2026-04",
+      "fin": null,
+      "fonction": "Candidate de Solution démocratique à l'élection présidentielle de 2027"
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "RIC constituant",
+      "position": "Elle veut organiser, si elle est élue, un référendum pour modifier l'article 89 de la Constitution. Le but : permettre aux citoyens de lancer eux-mêmes un référendum pour changer la Constitution (le RIC constituant).",
+      "evolution": null,
+      "source": {
+        "nom": "Solution démocratique (site du parti) — Présidentielle 2027 : découvrez le programme de notre candidat (page sans date)",
+        "url": "https://solutiondemocratique.fr/notre-solution/calendrier-president/",
+        "date": "2026-12-15"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "Communes",
+      "position": "Elle propose un second référendum pour que les communes puissent choisir elles-mêmes leurs règles électorales et pratiquer la démocratie directe à leur échelle.",
+      "evolution": null,
+      "source": {
+        "nom": "Solution démocratique (site du parti) — Présidentielle 2027 : découvrez le programme de notre candidat (page sans date)",
+        "url": "https://solutiondemocratique.fr/notre-solution/calendrier-president/",
+        "date": "2026-12-15"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "Rôle du président",
+      "position": "Elle veut être un président « arbitre » plutôt qu'un chef de gouvernement. Elle propose de nommer d'abord un gouvernement de transition, chargé seulement d'organiser les deux référendums.",
+      "evolution": null,
+      "source": {
+        "nom": "Solution démocratique (site du parti) — Présidentielle 2027 : découvrez le programme de notre candidat (page sans date)",
+        "url": "https://solutiondemocratique.fr/notre-solution/calendrier-president/",
+        "date": "2026-12-15"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "Élections et parrainages",
+      "position": "Elle estime que le mode de scrutin majoritaire, combiné aux parrainages, fait de la présidentielle un « espace institutionnel particulièrement fermé ». Pour elle, « il est temps d'apporter des changements constitutionnels pour plus de démocratie ».",
+      "evolution": null,
+      "source": {
+        "nom": "Solution démocratique (site du parti) — Présidentielle 2027 : le système électoral ne peut produire que des insatisfaits",
+        "url": "https://solutiondemocratique.fr/presidentielle-2027-le-systeme-electoral-ne-peut-produire-que-des-insatisfaits/",
+        "date": "2026-06-08"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "École",
+      "position": "Elle estime que « la politique éducative ne relève pas des compétences du président de la République ». Selon elle, avec le RIC, l'école serait davantage à l'écoute des citoyens.",
+      "evolution": null,
+      "source": {
+        "nom": "News Tank Éducation & Recherche — Présidentielle 2027 : « La politique éducative ne relève pas du président » (Clara Egger, candidate)",
+        "url": "https://education.newstank.fr/article/view/453989/presidentielle-2027-chercheuse-clara-egger-candidate-politique-educative.html",
+        "date": "2026-09-18"
+      },
+      "axe": "services_publics"
+    }
+  ],
   "controverses": [],
   "controverses_verifiees": true,
   "sources": [
@@ -16,6 +86,21 @@
       "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
       "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
       "date": "2026-12-03"
+    },
+    {
+      "nom": "Solution démocratique (site du parti) — Présidentielle 2027 : Clara Egger annonce sa candidature",
+      "url": "https://solutiondemocratique.fr/presidentielle2027-annonce-candidature-clara-egger/",
+      "date": "2026-04-19"
+    },
+    {
+      "nom": "Solution démocratique (site du parti) — Qui est Clara Egger, candidate à l'élection présidentielle 2027 (page sans date fiable)",
+      "url": "https://solutiondemocratique.fr/clara-egger/",
+      "date": "2026-12-15"
+    },
+    {
+      "nom": "Université Érasme de Rotterdam — Fiche de Clara Egger",
+      "url": "https://www.eur.nl/en/people/clara-egger",
+      "date": "2026-12-15"
     }
   ],
   "positionnement": {
@@ -26,6 +111,6 @@
     "etiquette": "Non classé",
     "note": "Positions connues seulement sur les institutions (RIC, décentralisation) : pas assez d'éléments pour la placer sur l'axe gauche-droite."
   },
-  "mis_a_jour": "2026-12-15T08:23:00+01:00",
+  "mis_a_jour": "2026-12-15T08:54:22+01:00",
   "photo_source": "Wikimedia Commons — fichier « Clara_Egger.jpg » (https://commons.wikimedia.org/wiki/File:Clara_Egger.jpg)"
 }
