@@ -889,53 +889,126 @@
   "controverses": [
     {
       "titre": "Condamnation définitive pour ses propos sur Pétain",
-      "resume": "Pour avoir affirmé sur CNews, en octobre 2019, que le maréchal Pétain « avait sauvé les juifs français », Éric Zemmour a été relaxé en première instance (2021) et en appel (2022), avant que la Cour de cassation n'annule ces décisions. Rejugé, il a été condamné le 2 avril 2025 à 10 000 euros d'amende pour contestation de crime contre l'humanité. La Cour de cassation a rejeté son pourvoi le 24 novembre 2026 : la condamnation est **définitive**. Il avait dénoncé une « justice politique » et affirmé n'avoir « à aucun moment souhaité \"défendre Pétain\" ».",
+      "resume": "En octobre 2019 sur CNews, Éric Zemmour a affirmé que le maréchal Pétain « avait sauvé les juifs français » pendant la Seconde Guerre mondiale. Poursuivi pour contestation de crime contre l'humanité, il a d'abord été relaxé par le tribunal de Paris en 2021 puis par la cour d'appel en 2022, avant que la Cour de cassation n'annule ces décisions et ordonne un nouveau procès.\n\nRejugé, il a été condamné le 2 avril 2025 à 10 000 euros d'amende, plus un euro de dommages et intérêts à chacune des cinq associations parties civiles. Il a affirmé n'avoir « à aucun moment souhaité \"défendre Pétain\" », a dénoncé dans un communiqué une « justice politique » et s'est pourvu en cassation. La Cour de cassation a rejeté ce pourvoi le 24 novembre 2026 : la condamnation est **définitive**.",
       "sources": [
         {
-          "nom": "franceinfo — Zemmour définitivement condamné (Pétain)",
+          "nom": "franceinfo — Éric Zemmour définitivement condamné pour contestation de l'existence de crime contre l'humanité après avoir affirmé que le maréchal Pétain avait sauvé les juifs français",
           "url": "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-definitivement-condamne-pour-contestation-de-l-existence-de-crime-contre-l-humanite-apres-avoir-affirme-que-le-marechal-petain-avait-sauve-les-juifs-francais_8297988.html",
           "date": "2026-11-24"
         },
         {
-          "nom": "The Times of Israel (AFP) — Zemmour condamné à 10 000 euros d'amende",
+          "nom": "The Times of Israel (AFP) — « Pétain sauveur de juifs français » : Zemmour condamné à 10 000 euros d'amende",
           "url": "https://fr.timesofisrael.com/petain-sauveur-de-juifs-francais-zemmour-condamne-a-10-000-euros-damende/",
           "date": "2025-04-02"
         }
-      ]
+      ],
+      "categorie": "justice",
+      "statut": "condamnation_definitive",
+      "date": "2019-10",
+      "en_clair": "Il a été condamné pour avoir dit à la télévision que Pétain, le chef de la France qui collaborait avec l'Allemagne nazie, avait « sauvé » les juifs français, ce que la justice considère comme une remise en cause d'un crime contre l'humanité (la Shoah).",
+      "reponse": "Il dit n'avoir jamais voulu « défendre Pétain » et dénonce une « justice politique »."
+    },
+    {
+      "titre": "Condamnation définitive pour son discours à la « Convention de la droite » (2019)",
+      "resume": "Le 28 septembre 2019, lors de la « Convention de la droite » à Paris, Éric Zemmour a notamment qualifié des immigrés de « colonisateurs », parlé d'« islamisation de la rue » et affirmé que « tous nos problèmes aggravés par l'immigration sont aggravés par l'islam ». Le 25 septembre 2020, le tribunal correctionnel de Paris l'a condamné à 10 000 euros d'amende pour injure publique et provocation publique à la haine ; son avocat, Olivier Pardo, avait estimé que le tribunal n'avait « pas fait une application juste de la loi ».\n\nRelaxé ensuite en appel, il a vu cette relaxe annulée par la Cour de cassation, puis a été condamné en 2024 par la cour d'appel de Paris à 15 000 euros d'amende. La Cour de cassation a rejeté son pourvoi le 17 septembre 2025 : la condamnation est **définitive**.",
+      "sources": [
+        {
+          "nom": "La Libre Belgique — Zemmour définitivement condamné pour racisme : « Les lois n'admettent pas que la haine puisse servir de fondement à notre société »",
+          "url": "https://www.lalibre.be/international/europe/2025/09/17/zemmour-definitivement-condamne-pour-racisme-les-lois-nadmettent-pas-que-la-haine-puisse-servir-de-fondement-a-notre-societe-2UQ2WKE7W5HYXJ3SKA2BHBG4YQ/",
+          "date": "2025-09-17"
+        },
+        {
+          "nom": "Puremédias (Ozap) — Discours lors de la Convention de la droite : Éric Zemmour condamné à 10 000 euros d'amende",
+          "url": "https://www.ozap.com/actu/discours-lors-de-la-convention-de-la-droite-eric-zemmour-condamne-a-10-000-euros-d-amende/597271",
+          "date": "2020-09-25"
+        }
+      ],
+      "categorie": "justice",
+      "statut": "condamnation_definitive",
+      "date": "2019-09-28",
+      "en_clair": "Il a été condamné pour un discours où il présentait les immigrés et l'islam comme des envahisseurs, ce que la justice considère comme une incitation à la haine.",
+      "reponse": "Son avocat a contesté la décision de première instance ; aucune réaction publique d'Éric Zemmour à la décision définitive n'a été trouvée."
     },
     {
       "titre": "Condamnation définitive pour ses propos sur les mineurs isolés",
-      "resume": "En septembre 2020 sur CNews, il avait qualifié les mineurs étrangers isolés de « voleurs », « assassins » et « violeurs ». Condamné en appel en septembre 2024 pour complicité d'injure publique et de provocation à la haine (100 jours-amende à 100 euros, soit 10 000 euros), il a vu son pourvoi rejeté par la Cour de cassation le 2 décembre 2025 : la condamnation est **définitive**. Le même jour, sa condamnation pour diffamation envers l'avocat Patrick Klugman (1 000 euros d'amende) est aussi devenue définitive. Éric Zemmour dénonce de manière générale des poursuites pour « délits d'opinions ».",
+      "resume": "Le 29 septembre 2020 sur CNews, Éric Zemmour a dit des mineurs étrangers isolés : « ils sont voleurs, ils sont assassins, ils sont violeurs ». Condamné le 17 janvier 2022 par le tribunal correctionnel de Paris pour complicité d'injure publique et de provocation à la haine, il a vu cette peine confirmée en appel en septembre 2024 : 100 jours-amende à 100 euros, soit 10 000 euros. Son avocat, Olivier Pardo, avait alors parlé d'une condamnation « particulièrement injuste » et formé un pourvoi.\n\nLa Cour de cassation a rejeté ce pourvoi le 2 décembre 2025 : la condamnation est **définitive**. Le même jour, sa condamnation à 1 000 euros d'amende pour diffamation envers l'avocat Patrick Klugman, prononcée le 5 décembre 2024 pour des propos tenus sur France 2 en avril 2022, est aussi devenue définitive.",
       "sources": [
         {
-          "nom": "Le Club des juristes — La Cour de cassation confirme deux condamnations",
+          "nom": "Le Club des juristes — La Cour de cassation confirme deux condamnations d'Éric Zemmour pour complicité d'injure publique, provocation à la haine et pour diffamation",
           "url": "https://www.leclubdesjuristes.com/en-bref/la-cour-de-cassation-confirme-deux-condamnations-deric-zemmour-pour-complicite-dinjure-publique-provocation-a-la-haine-et-pour-diffamation-13229/",
           "date": "2025-12-03"
         },
         {
-          "nom": "Brut (AFP) — Mineurs isolés : Zemmour définitivement condamné",
+          "nom": "Brut (AFP) — Mineurs isolés : Éric Zemmour définitivement condamné pour complicité de provocation à la haine",
           "url": "https://www.brut.media/fr/articles/france/politique/mineurs-isoles-eric-zemmour-definitivement-condamne-pour-complicite-de-provocation-a-la-haine",
           "date": "2025-12-02"
+        },
+        {
+          "nom": "La Libre Belgique (AFP) — Éric Zemmour condamné et relaxé en appel dans deux affaires distinctes",
+          "url": "https://www.lalibre.be/international/europe/2024/09/12/eric-zemmour-condamne-et-relaxe-en-appel-dans-deux-affaires-distinctes-5Q6K776HTBCJTKNFDMZNLIJN2Y/",
+          "date": "2024-09-12"
         }
-      ]
+      ],
+      "categorie": "justice",
+      "statut": "condamnation_definitive",
+      "date": "2020-09-29",
+      "en_clair": "Il a été condamné pour avoir traité à la télévision les jeunes étrangers arrivés en France sans leurs parents de voleurs, d'assassins et de violeurs, ce que la justice considère comme une incitation à la haine.",
+      "reponse": "Son avocat avait jugé la condamnation « particulièrement injuste » et s'était pourvu en cassation, sans succès."
     },
     {
       "titre": "Enquête sur des prêts de particuliers à Reconquête",
-      "resume": "Une information judiciaire a été ouverte à Paris en janvier 2025, après un signalement de la Commission nationale des comptes de campagne, sur des prêts accordés par des particuliers au parti entre 2021 et 2023. Convoqué en vue d'une éventuelle mise en examen, Éric Zemmour a été placé le 27 novembre 2026 sous le statut de **témoin assisté** : il n'est pas poursuivi à ce stade et reste présumé innocent. Son avocat, Olivier Pardo, indique qu'il « conteste toute infraction pénale ».",
+      "resume": "Une information judiciaire a été ouverte à Paris en janvier 2025, après un signalement de la Commission nationale des comptes de campagne et des financements politiques (CNCCFP), sur des prêts accordés par des particuliers à son parti Reconquête entre 2021 et 2023. Elle porte sur le prêt « à titre habituel » d'une personne physique à un parti, l'acceptation de tels prêts par un parti et des dons dépassant le plafond annuel de 7 500 euros.\n\nConvoqué en vue d'une éventuelle mise en examen, Éric Zemmour a été placé le 27 novembre 2026 sous le statut de **témoin assisté**, pour l'acceptation de prêts consentis à titre habituel : il n'est pas poursuivi à ce stade et reste présumé innocent. Selon son avocat, le juge d'instruction a estimé, malgré les réquisitions du parquet, qu'il n'existait pas d'indices graves ou concordants justifiant une mise en examen. L'avocat, Olivier Pardo, indique qu'« Éric Zemmour conteste toute infraction pénale ».",
       "sources": [
         {
-          "nom": "franceinfo — Zemmour témoin assisté dans l'affaire des prêts",
+          "nom": "franceinfo — Éric Zemmour placé sous le statut de témoin assisté dans l'affaire des prêts accordés au parti Reconquête",
           "url": "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-place-sous-le-statut-de-temoin-assiste-dans-l-affaire-des-prets-accordes-au-parti-reconquete_8303232.html",
           "date": "2026-11-27"
         },
         {
-          "nom": "France 24 (AFP) — Prêts consentis à Reconquête",
+          "nom": "France 24 (AFP) — Prêts consentis au parti Reconquête : Éric Zemmour placé sous le statut de témoin assisté",
           "url": "https://www.france24.com/fr/info-en-continu/20261127-pr%C3%AAts-consentis-au-parti-reconqu%C3%AAte-%C3%A9ric-zemmour-plac%C3%A9-sous-le-statut-de-t%C3%A9moin-assist%C3%A9",
           "date": "2026-11-27"
+        },
+        {
+          "nom": "La Gazette France (AFP) — Prêts consentis au parti Reconquête : Éric Zemmour placé sous le statut de témoin assisté",
+          "url": "https://www.lagazettefrance.fr/article/prets-consentis-au-parti-reconquete-eric-zemmour-place-sous-le-statut-de-temoin-assiste",
+          "date": "2026-11-27"
         }
-      ]
+      ],
+      "categorie": "justice",
+      "statut": "enquete",
+      "date": "2025-01",
+      "en_clair": "La justice enquête pour savoir si son parti a emprunté de l'argent à des particuliers de façon répétée, ce que la loi sur le financement des partis interdit ; à ce stade, il est seulement témoin assisté, c'est-à-dire pas poursuivi.",
+      "reponse": "Son avocat affirme qu'il « conteste toute infraction pénale »."
+    },
+    {
+      "titre": "Injure raciste envers Hapsatou Sy (« votre prénom est une insulte à la France »)",
+      "resume": "En septembre 2018, lors de l'enregistrement de l'émission « Les Terriens du dimanche » sur C8, Éric Zemmour a lancé à la chroniqueuse Hapsatou Sy : « Mademoiselle, c'est votre prénom qui est une insulte à la France. » Le 12 janvier 2023, le tribunal de Paris l'a condamné pour injure raciste à 4 000 euros d'amende, plus 3 000 euros de dommages et intérêts et 2 000 euros de frais d'avocat ; son avocat avait jugé que la décision n'avait « pas de sens juridique ».\n\nLa cour d'appel de Paris a confirmé cette condamnation le 28 mars 2024. Éric Zemmour a alors dénoncé des « juges politisés » et annoncé un pourvoi en cassation. Selon la presse juridique spécialisée, ce pourvoi a été rejeté fin août ou début septembre 2025, ce qui rendrait la condamnation **définitive** (voir « doutes »).",
+      "sources": [
+        {
+          "nom": "La Libre Belgique (Belga) — Éric Zemmour condamné à une amende pour injure raciste envers l'ex-chroniqueuse Hapsatou Sy",
+          "url": "https://www.lalibre.be/international/europe/2023/01/12/eric-zemmour-condamne-a-une-amende-pour-injure-raciste-envers-lex-chroniqueuse-hapsatou-sy-JWOJTOJTRBHOHNWUXOYUY2Z3WI/",
+          "date": "2023-01-12"
+        },
+        {
+          "nom": "Konbini — Prénom d'Hapsatou Sy « insulte à la France » : la condamnation d'Éric Zemmour pour injure raciste confirmée en appel",
+          "url": "https://www.konbini.com/societe/prenom-dhapsatou-sy-insulte-a-la-france-la-condamnation-deric-zemmour-pour-injure-raciste-confirmee-en-appel/",
+          "date": "2024-03-28"
+        },
+        {
+          "nom": "Le Monde du droit — « Insulte à la France » : Éric Zemmour définitivement condamné",
+          "url": "https://www.lemondedudroit.fr/judiciaire/326-droit-penal/100479-insulte-a-la-france-eric-zemmour-definitivement-condamne.html",
+          "date": "2025-09-03"
+        }
+      ],
+      "categorie": "justice",
+      "statut": "condamnation_definitive",
+      "date": "2018-09",
+      "en_clair": "Il a été condamné pour avoir dit à une chroniqueuse de télévision que son prénom était « une insulte à la France », ce que la justice considère comme une injure raciste.",
+      "reponse": "Il dénonce des « juges politisés » et s'était pourvu en cassation."
     }
   ],
+  "controverses_verifiees": true,
   "soutiens": [
     {
       "nom": "Sarah Knafo",
@@ -1078,6 +1151,6 @@
       "date": "2026-11-23"
     }
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "mis_a_jour": "2026-12-15T07:48:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « Portrait_d'Éric_Zemmour,_avril_2022.jpg » (https://commons.wikimedia.org/wiki/File:Portrait_d%27%C3%89ric_Zemmour%2C_avril_2022.jpg)"
 }
