@@ -9,6 +9,8 @@
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/clara-egger.jpg",
   "parrainages": null,
   "en_bref": "Politologue, elle porte la candidature de Solution démocratique, mouvement qui milite pour le référendum d'initiative citoyenne. Elle a déclaré une nouvelle candidature en 2026.",
+  "controverses": [],
+  "controverses_verifiees": true,
   "sources": [
     {
       "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
@@ -24,6 +26,6 @@
     "etiquette": "Non classé",
     "note": "Positions connues seulement sur les institutions (RIC, décentralisation) : pas assez d'éléments pour la placer sur l'axe gauche-droite."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "mis_a_jour": "2026-12-15T08:23:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « Clara_Egger.jpg » (https://commons.wikimedia.org/wiki/File:Clara_Egger.jpg)"
 }
