@@ -50,10 +50,15 @@
         {
           "titre": "Aucun nouvel impôt pendant cinq ans",
           "detail": "Pas de nouvel impôt sur le quinquennat, avec un moratoire sur les nouvelles normes et la fin de la surtransposition des règles européennes.",
+          "en_clair": "Il promet de ne créer aucun nouvel impôt pendant les cinq ans du mandat. Il veut aussi une pause dans les nouvelles normes, et ne plus durcir les règles européennes quand la France les applique.",
           "source": {
             "nom": "Avec Édouard 2027 — programme, finances publiques",
             "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
             "date": "2026-11-30"
+          },
+          "bilan_votes": {
+            "reponse": "oui_parti",
+            "phrase": "Les députés de son parti ont voté 2 fois contre un nouvel impôt sur les très grandes fortunes, en 2025."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -63,6 +68,7 @@
               "institution": "AN",
               "date": "2025-10-31",
               "texte": "Amendement n° 1 de Mme Sas après l'article 3 du projet de loi de finances pour 2026 (impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros)",
+              "en_clair": "Les députés de son parti ont voté contre la « taxe Zucman », un impôt de 2 % sur les patrimoines de plus de 100 millions d'euros. Rejetée.",
               "scrutin": "Scrutin n° 3299, 17e législature",
               "vote": "contre",
               "sens": "meme_sens",
@@ -79,6 +85,7 @@
               "institution": "AN",
               "date": "2025-02-20",
               "texte": "Proposition de loi instaurant un impôt plancher de 2 % sur le patrimoine des ultra riches (première lecture), vote sur l'ensemble",
+              "en_clair": "Les députés de son parti ont voté contre un nouvel impôt minimal de 2 % sur les très grandes fortunes. Adopté au premier examen.",
               "scrutin": "Scrutin n° 881, 17e législature",
               "vote": "contre",
               "sens": "meme_sens",
@@ -94,10 +101,15 @@
         {
           "titre": "50 milliards d'euros d'impôts de production en moins",
           "detail": "Baisse des impôts de production présentée comme une « politique de l'offre » pour aider les entreprises à investir en France.",
+          "en_clair": "Les impôts de production sont payés par les entreprises sur leur activité, qu'elles fassent des bénéfices ou non. Il veut les baisser de 50 milliards d'euros pour aider les entreprises à investir en France.",
           "source": {
             "nom": "Avec Édouard 2027 — programme",
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-30"
+          },
+          "bilan_votes": {
+            "reponse": "oui_parti",
+            "phrase": "Les députés de son parti ont voté une fois, en 2025, pour garder la fin plus rapide d'un impôt de production."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -107,6 +119,7 @@
               "institution": "AN",
               "date": "2025-10-27",
               "texte": "Amendements de suppression n° 237 et identiques à l'article 11 du projet de loi de finances pour 2026 (première lecture)",
+              "en_clair": "Les députés de son parti ont voté « contre » pour garder la fin, avancée à 2028, de la CVAE, un impôt payé par les entreprises. Suppression rejetée.",
               "scrutin": "Scrutin n° 3154, 17e législature",
               "vote": "contre",
               "sens": "meme_sens",
@@ -122,10 +135,15 @@
         {
           "titre": "Allocation familiale de 350 € dès le premier enfant",
           "detail": "Mesure du volet famille, avec un prêt à taux zéro à chaque naissance.",
+          "en_clair": "Aujourd'hui, les familles d'un seul enfant ne touchent pas d'allocations familiales. Il propose une allocation de 350 € dès le premier enfant, et un prêt à taux zéro, donc sans intérêts, à chaque naissance.",
           "source": {
             "nom": "Avec Édouard 2027 — programme",
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-30"
+          },
+          "bilan_votes": {
+            "reponse": "non",
+            "phrase": "Les députés de son parti ont voté 2 fois contre les allocations dès le premier enfant, en 2025. Ce texte ne fixait pas de montant."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -135,6 +153,7 @@
               "institution": "AN",
               "date": "2025-06-05",
               "texte": "Proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lecture), vote sur l'ensemble",
+              "en_clair": "Les députés de son parti ont voté contre une loi versant les allocations familiales dès le premier enfant, sans montant de 350 €. Adoptée au premier examen.",
               "scrutin": "Scrutin n° 2272, 17e législature",
               "vote": "contre",
               "sens": "sens_contraire",
@@ -151,6 +170,7 @@
               "institution": "AN",
               "date": "2025-06-05",
               "texte": "Article premier de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lecture)",
+              "en_clair": "Les députés de son parti ont voté contre l'article central de cette loi : les allocations familiales dès le premier enfant.",
               "scrutin": "Scrutin n° 2266, 17e législature",
               "vote": "contre",
               "sens": "sens_contraire",
@@ -172,10 +192,15 @@
         {
           "titre": "Départ à 65 ans et 45 ans de cotisation",
           "detail": "Relèvement progressif « en moins de dix ans », sans hausse de cotisations ni baisse des pensions selon le programme ; maintien des départs anticipés pour carrières longues, handicap, incapacité et invalidité.",
+          "en_clair": "La réforme de 2023 visait un départ à la retraite à 64 ans. Il veut aller à 65 ans, avec 45 ans de cotisation, en moins de dix ans. Les départs anticipés (carrières longues, handicap, invalidité) resteraient.",
           "source": {
             "nom": "Avec Édouard 2027 — programme, retraites",
             "url": "https://www.edouardphilippe.fr/programme/retraites",
             "date": "2026-11-30"
+          },
+          "bilan_votes": {
+            "reponse": "oui_parti",
+            "phrase": "Les députés de son parti ont voté 3 fois pour garder le recul de l'âge de départ. Jamais encore pour aller à 65 ans."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -185,6 +210,7 @@
               "institution": "AN",
               "date": "2025-11-12",
               "texte": "Article 45 bis du projet de loi de financement de la sécurité sociale pour 2026 (première lecture)",
+              "en_clair": "Les députés de son parti ont voté contre la pause du passage à 64 ans jusqu'à la présidentielle. Cette pause a été adoptée.",
               "scrutin": "Scrutin n° 3684, 17e législature",
               "vote": "contre",
               "sens": "meme_sens",
@@ -201,6 +227,7 @@
               "institution": "AN",
               "date": "2024-10-31",
               "texte": "Proposition de loi visant à restaurer un système de retraite plus juste en annulant les dernières réformes portant sur l'âge de départ et le nombre d'annuités (première lecture), vote sur l'ensemble",
+              "en_clair": "Les députés de son parti ont voté contre une loi qui annulait les hausses de l'âge de départ et de la durée de cotisation. Pas adoptée.",
               "scrutin": "Scrutin n° 217, 17e législature",
               "vote": "contre",
               "sens": "meme_sens",
@@ -217,6 +244,7 @@
               "institution": "AN",
               "date": "2025-06-05",
               "texte": "Proposition de résolution visant à abroger la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023 dite réforme des retraites",
+              "en_clair": "Les députés de son parti ont voté contre une résolution (sans valeur de loi) demandant d'abroger la réforme de 2023. Adoptée.",
               "scrutin": "Scrutin n° 2257, 17e législature",
               "vote": "contre",
               "sens": "meme_sens",
@@ -232,10 +260,15 @@
         {
           "titre": "Capitalisation collective pour tous les salariés",
           "detail": "Une part de capitalisation s'ajouterait à la répartition, et chaque Français recevrait un premier versement de 500 € de l'État sur un plan d'épargne retraite dès son premier emploi.",
+          "en_clair": "Aujourd'hui, les retraites sont payées par les cotisations de ceux qui travaillent. Il veut y ajouter une épargne placée pour chacun. Au premier emploi, l'État verserait 500 € sur un plan d'épargne retraite.",
           "source": {
             "nom": "Avec Édouard 2027 — programme, retraites",
             "url": "https://www.edouardphilippe.fr/programme/retraites",
             "date": "2026-11-30"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni des députés de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -243,10 +276,15 @@
         {
           "titre": "Trois jours de carence et chômage limité à 12 mois avant 50 ans",
           "detail": "Trois jours de carence pour les arrêts maladie dans le privé comme dans le public ; indemnisation du chômage limitée à 12 mois pour les moins de 50 ans.",
+          "en_clair": "Les jours de carence sont les premiers jours d'un arrêt maladie, qui ne sont pas indemnisés. Il en veut trois, dans le privé comme dans le public. Avant 50 ans, le chômage serait versé 12 mois au plus.",
           "source": {
             "nom": "Avec Édouard 2027 — programme, finances publiques",
             "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
             "date": "2026-11-30"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Son parti a voté 2 fois pour réduire ou adapter le chômage, jamais pour une limite à 12 mois. Aucun vote sur les jours de carence."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -256,6 +294,7 @@
               "institution": "AN",
               "date": "2026-06-02",
               "texte": "Projet de loi portant transposition de l'avenant n° 3 du 25 février 2026 au protocole d'accord du 10 novembre 2023 relatif à l'assurance chômage (deuxième lecture), vote sur l'ensemble",
+              "en_clair": "Les députés de son parti ont voté pour pouvoir réduire le chômage versé après une rupture conventionnelle (départ négocié avec l'employeur). Pas de limite à 12 mois.",
               "scrutin": "Scrutin n° 7260, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -272,6 +311,7 @@
               "institution": "AN",
               "date": "2022-11-15",
               "texte": "Projet de loi portant mesures d'urgence relatives au fonctionnement du marché du travail en vue du plein emploi (texte de la commission mixte paritaire), vote sur l'ensemble",
+              "en_clair": "Les députés de son parti ont voté pour une loi qui permet d'adapter les règles du chômage selon l'état de l'emploi. Pas de limite à 12 mois.",
               "scrutin": "Scrutin n° 567, 16e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -293,10 +333,15 @@
         {
           "titre": "État d'urgence contre le narcotrafic",
           "detail": "Mesure phare du volet sécurité, avec un pouvoir de police renforcé pour les maires.",
+          "en_clair": "Le narcotrafic, c'est le trafic de drogue à grande échelle. Il propose contre lui un « état d'urgence », un régime d'exception qui donne plus de pouvoirs aux autorités. Les maires auraient aussi plus de pouvoirs de police.",
           "source": {
             "nom": "Avec Édouard 2027 — programme",
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-30"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Son parti a voté pour la loi contre le narcotrafic de 2025, mais elle ne crée pas d'état d'urgence."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -306,6 +351,7 @@
               "institution": "AN",
               "date": "2025-04-29",
               "texte": "Proposition de loi visant à sortir la France du piège du narcotrafic (texte de la commission mixte paritaire), vote sur l'ensemble",
+              "en_clair": "Les députés de son parti ont voté pour la loi contre le narcotrafic : procureurs dédiés, plus de moyens d'enquête, prison plus stricte. Pas d'état d'urgence.",
               "scrutin": "Scrutin n° 1473, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -322,6 +368,7 @@
               "institution": "AN",
               "date": "2025-04-01",
               "texte": "Proposition de loi visant à sortir la France du piège du narcotrafic (première lecture), vote sur l'ensemble",
+              "en_clair": "Même loi, au premier examen : les députés de son parti ont voté pour.",
               "scrutin": "Scrutin n° 1194, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -338,6 +385,7 @@
               "institution": "AN",
               "date": "2025-12-17",
               "texte": "Déclaration du Gouvernement portant sur la lutte contre le narcotrafic et la criminalité organisée (article 50-1 de la Constitution)",
+              "en_clair": "Les députés de son parti ont approuvé une déclaration du gouvernement sur le narcotrafic. Ce vote ne change aucune loi.",
               "scrutin": "Scrutin n° 4802, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -353,10 +401,15 @@
         {
           "titre": "Rétablissement des peines planchers",
           "detail": "Avec des peines de prison courtes dès la première infraction.",
+          "en_clair": "Les peines planchers sont des peines minimales que le juge doit en principe prononcer pour certains délits. Il veut les rétablir, avec de courtes peines de prison dès la première infraction.",
           "source": {
             "nom": "Avec Édouard 2027 — programme",
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-30"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Son parti a voté pour de très courtes peines de prison, pas pour des peines planchers. Six de ses députés ont voté contre des peines minimales en 2026."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -366,6 +419,7 @@
               "institution": "AN",
               "date": "2025-04-03",
               "texte": "Proposition de loi visant à faire exécuter les peines d'emprisonnement ferme (première lecture), vote sur l'ensemble",
+              "en_clair": "Une loi écrite par des députés de son parti, qui l'ont votée : elle permet à nouveau de très courtes peines de prison ferme. Pas de peines planchers.",
               "scrutin": "Scrutin n° 1262, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -382,6 +436,7 @@
               "institution": "AN",
               "date": "2026-07-09",
               "texte": "Amendement n° 672 de M. Guitton après l'article 3 du projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (première lecture)",
+              "en_clair": "Les députés de son parti ont voté contre des peines minimales pour les refus de s'arrêter face à la police et les rodéos motorisés. Rejeté. Six ont voté.",
               "scrutin": "Scrutin n° 8073, 17e législature",
               "vote": "contre",
               "sens": "nuance",
@@ -397,10 +452,15 @@
         {
           "titre": "30 000 places de prison pour les peines courtes",
           "detail": "Places dédiées à l'exécution des courtes peines.",
+          "en_clair": "Il veut créer 30 000 places de prison réservées aux personnes condamnées à de courtes peines, pour qu'elles y fassent leur temps de prison.",
           "source": {
             "nom": "Avec Édouard 2027 — programme",
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-30"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Son parti a voté pour les courtes peines et pour les moyens de la justice, mais aucun de ces textes ne crée ces 30 000 places."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -410,6 +470,7 @@
               "institution": "AN",
               "date": "2025-04-03",
               "texte": "Proposition de loi visant à faire exécuter les peines d'emprisonnement ferme (première lecture), vote sur l'ensemble",
+              "en_clair": "Les députés de son parti ont voté pour que les courtes peines de prison ferme soient vraiment faites. Ce texte ne crée pas de places de prison.",
               "scrutin": "Scrutin n° 1262, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -426,6 +487,7 @@
               "institution": "AN",
               "date": "2023-10-10",
               "texte": "Projet de loi d'orientation et de programmation du ministère de la justice 2023-2027 (texte de la commission mixte paritaire), vote sur l'ensemble",
+              "en_clair": "Les députés de son parti ont voté pour la loi qui fixe les moyens de la justice jusqu'en 2027, prisons comprises. Un texte bien plus large.",
               "scrutin": "Scrutin n° 2719, 16e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -442,6 +504,7 @@
               "institution": "AN",
               "date": "2023-07-18",
               "texte": "Projet de loi d'orientation et de programmation du ministère de la justice 2023-2027 (première lecture), vote sur l'ensemble",
+              "en_clair": "Même loi, au premier examen : les députés de son parti ont voté pour.",
               "scrutin": "Scrutin n° 2356, 16e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -463,10 +526,15 @@
         {
           "titre": "Diviser par deux l'immigration légale",
           "detail": "Objectif de revenir au niveau d'il y a 15 ans, avec des quotas d'immigration de travail.",
+          "en_clair": "L'immigration légale, ce sont les étrangers qui viennent en France avec un titre de séjour. Il veut la diviser par deux, pour revenir au niveau d'il y a 15 ans, avec un nombre fixé à l'avance pour le travail.",
           "source": {
             "nom": "Avec Édouard 2027 — programme, immigration",
             "url": "https://www.edouardphilippe.fr/programme/immigration",
             "date": "2026-11-30"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Son parti a voté en 2023 pour durcir l'entrée et le séjour des étrangers, mais ce texte ne fixe pas de baisse chiffrée."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -476,6 +544,7 @@
               "institution": "AN",
               "date": "2023-12-19",
               "texte": "Projet de loi pour contrôler l'immigration, améliorer l'intégration (texte de la commission mixte paritaire), vote sur l'ensemble",
+              "en_clair": "Les députés de son parti ont voté pour la loi immigration de 2023, qui durcissait l'entrée et le séjour. Le Conseil constitutionnel en a ensuite annulé une partie.",
               "scrutin": "Scrutin n° 3213, 16e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -492,6 +561,7 @@
               "institution": "AN",
               "date": "2023-12-11",
               "texte": "Motion de rejet préalable, déposée par Mme Cyrielle Chatelain, du projet de loi pour contrôler l'immigration, améliorer l'intégration (première lecture)",
+              "en_clair": "Les députés de son parti ont voté « contre » une motion qui rejetait la loi immigration sans débat : ils voulaient en discuter. La motion a été adoptée.",
               "scrutin": "Scrutin n° 3203, 16e législature",
               "vote": "contre",
               "sens": "nuance",
@@ -507,10 +577,15 @@
         {
           "titre": "Moratoire sur le regroupement familial",
           "detail": "Suspension pendant toute la durée du quinquennat.",
+          "en_clair": "Le regroupement familial permet à un étranger installé légalement en France de faire venir sa famille proche. Il veut le suspendre pendant les cinq ans du mandat.",
           "source": {
             "nom": "Avec Édouard 2027 — programme, immigration",
             "url": "https://www.edouardphilippe.fr/programme/immigration",
             "date": "2026-11-30"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Son parti a voté en 2023 pour durcir le regroupement familial, pas pour le suspendre."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -520,6 +595,7 @@
               "institution": "AN",
               "date": "2023-12-19",
               "texte": "Projet de loi pour contrôler l'immigration, améliorer l'intégration (texte de la commission mixte paritaire), vote sur l'ensemble",
+              "en_clair": "Les députés de son parti ont voté pour la loi immigration de 2023, qui durcissait le regroupement familial sans le suspendre. Point annulé ensuite par le Conseil constitutionnel.",
               "scrutin": "Scrutin n° 3213, 16e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -535,10 +611,15 @@
         {
           "titre": "Dénoncer l'accord franco-algérien de 1968",
           "detail": "Les ressortissants algériens relèveraient des règles communes ; le programme prévoit aussi des « centres de retour » hors de l'UE dans le cadre du nouveau règlement européen.",
+          "en_clair": "Un accord de 1968 donne aux Algériens des règles à part pour venir et vivre en France. Il veut y mettre fin, pour qu'ils suivent les règles communes. Il prévoit aussi des « centres de retour » hors de l'Union européenne.",
           "source": {
             "nom": "Avec Édouard 2027 — programme, immigration",
             "url": "https://www.edouardphilippe.fr/programme/immigration",
             "date": "2026-11-30"
+          },
+          "bilan_votes": {
+            "reponse": "oui_parti",
+            "phrase": "Les députés de son parti ont voté pour, 2 fois, en 2023 et 2025. Ces textes n'avaient pas valeur de loi."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -548,6 +629,7 @@
               "institution": "AN",
               "date": "2025-10-30",
               "texte": "Proposition de résolution visant à dénoncer les accords franco-algériens du 27 décembre 1968 (article 34-1 de la Constitution)",
+              "en_clair": "Les députés de son parti ont voté pour une résolution (sans valeur de loi) demandant de mettre fin à l'accord. Adoptée à une voix près, 185 contre 184.",
               "scrutin": "Scrutin n° 3260, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -564,6 +646,7 @@
               "institution": "AN",
               "date": "2023-12-07",
               "texte": "Proposition de résolution appelant à la dénonciation, par les autorités françaises, de l'accord franco-algérien du 27 décembre 1968 (art. 34-1 de la Constitution)",
+              "en_clair": "Les députés de son parti ont voté pour une résolution (sans valeur de loi) demandant de mettre fin à l'accord. Pas adoptée.",
               "scrutin": "Scrutin n° 3183, 16e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -585,10 +668,15 @@
         {
           "titre": "Relance du nucléaire",
           "detail": "Avec une baisse du prix de l'électricité pour les industriels et un soutien au véhicule électrique d'occasion.",
+          "en_clair": "Il veut relancer le nucléaire. Il promet aussi une électricité moins chère pour les industriels et une aide pour acheter une voiture électrique d'occasion.",
           "source": {
             "nom": "Avec Édouard 2027 — programme",
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-30"
+          },
+          "bilan_votes": {
+            "reponse": "oui_parti",
+            "phrase": "Les députés de son parti ont voté 2 fois en 2023 pour accélérer la construction de réacteurs. Aucun vote sur le prix de l'électricité."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -598,6 +686,7 @@
               "institution": "AN",
               "date": "2023-05-16",
               "texte": "Projet de loi relatif à l'accélération des procédures liées à la construction de nouvelles installations nucléaires à proximité de sites nucléaires existants et au fonctionnement des installations existantes (texte de la commission mixte paritaire), vote sur l'ensemble",
+              "en_clair": "Les députés de son parti ont voté pour la loi qui accélère la construction de nouveaux réacteurs près des centrales existantes. Rien sur le prix de l'électricité.",
               "scrutin": "Scrutin n° 1533, 16e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -614,6 +703,7 @@
               "institution": "AN",
               "date": "2023-03-21",
               "texte": "Projet de loi relatif à l'accélération des procédures liées à la construction de nouvelles installations nucléaires à proximité de sites nucléaires existants et au fonctionnement des installations existantes (première lecture), vote sur l'ensemble",
+              "en_clair": "Même loi, au premier examen : les députés de son parti ont voté pour.",
               "scrutin": "Scrutin n° 1243, 16e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -630,6 +720,7 @@
               "institution": "AN",
               "date": "2024-04-09",
               "texte": "Projet de loi relatif à l'organisation de la gouvernance de la sûreté nucléaire et de la radioprotection pour répondre au défi de la relance de la filière nucléaire (texte de la commission mixte paritaire), vote sur l'ensemble",
+              "en_clair": "Les députés de son parti ont voté pour réorganiser les organismes qui contrôlent la sûreté nucléaire, dans le cadre de la relance du nucléaire.",
               "scrutin": "Scrutin n° 3662, 16e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -645,10 +736,15 @@
         {
           "titre": "Grand plan de sécurité climatique",
           "detail": "Adaptation au changement climatique : climatisation et rénovation des bâtiments publics, stockage et réutilisation de l'eau.",
+          "en_clair": "Il veut un grand plan pour adapter le pays au changement climatique : climatiser et rénover les bâtiments publics, stocker l'eau et la réutiliser.",
           "source": {
             "nom": "Avec Édouard 2027 — programme",
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-30"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Son parti a voté une fois, en 2024, un texte sans valeur de loi sur l'adaptation au climat, surtout pour les villes côtières."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -658,6 +754,7 @@
               "institution": "AN",
               "date": "2024-05-30",
               "texte": "Proposition de résolution visant à adapter et mutualiser nos politiques publiques au changement climatique, notamment à destination des villes côtières et insulaires (art. 34-1 de la Constitution)",
+              "en_clair": "Les députés de son parti ont voté pour une résolution (sans valeur de loi) sur l'adaptation au climat, surtout des villes côtières et des îles. Adoptée sans voix contre.",
               "scrutin": "Scrutin n° 3990, 16e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -679,10 +776,15 @@
         {
           "titre": "Chaque médecin déployé une semaine par an partout en France",
           "detail": "Mesure contre les déserts médicaux.",
+          "en_clair": "Les déserts médicaux sont des endroits où il manque des médecins. Il veut que chaque médecin aille travailler une semaine par an là où on a besoin de lui, partout en France.",
           "source": {
             "nom": "Avec Édouard 2027 — programme",
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-30"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Son parti a voté 2 textes contre les déserts médicaux, mais aucun n'oblige les médecins à une semaine par an."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -692,6 +794,7 @@
               "institution": "AN",
               "date": "2023-12-12",
               "texte": "Proposition de loi visant à améliorer l'accès aux soins par l'engagement territorial des professionnels (texte de la commission mixte paritaire), vote sur l'ensemble",
+              "en_clair": "Les députés de son parti ont voté pour une loi sur l'accès aux soins qui mise sur l'engagement des soignants. Pas d'obligation d'une semaine par an.",
               "scrutin": "Scrutin n° 3206, 16e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -708,6 +811,7 @@
               "institution": "AN",
               "date": "2025-05-07",
               "texte": "Proposition de loi visant à lutter contre les déserts médicaux, d'initiative transpartisane (première lecture), vote sur l'ensemble",
+              "en_clair": "Les députés de son parti ont voté pour encadrer l'installation des médecins là où il y en a déjà beaucoup. Seuls six d'entre eux ont voté.",
               "scrutin": "Scrutin n° 1607, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -723,10 +827,15 @@
         {
           "titre": "Nouvelles obligations vaccinales",
           "detail": "Dont la vaccination contre le HPV, pour éradiquer le cancer du col de l'utérus, dans une politique de prévention pour les femmes et les enfants.",
+          "en_clair": "Il veut rendre obligatoires de nouveaux vaccins, dont celui contre le HPV, un virus qui peut causer le cancer du col de l'utérus. Le but est de faire disparaître ce cancer.",
           "source": {
             "nom": "Avec Édouard 2027 — programme",
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-30"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Son parti a voté une fois, en 2023, pour garder un autre vaccin obligatoire : celui contre le covid pour les soignants."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -736,6 +845,7 @@
               "institution": "AN",
               "date": "2023-05-04",
               "texte": "Proposition de loi portant abrogation de l'obligation vaccinale contre la covid-19 dans les secteurs médicaux, paramédicaux et d'aide à la personne et visant à la réintégration des professionnels et étudiants suspendus (première lecture), vote sur l'ensemble",
+              "en_clair": "Les députés de son parti ont voté « contre » la fin du vaccin covid obligatoire pour les soignants, donc pour le garder. Ce n'est pas un vaccin du programme.",
               "scrutin": "Scrutin n° 1462, 16e législature",
               "vote": "contre",
               "sens": "nuance",
@@ -757,10 +867,15 @@
         {
           "titre": "+20 % pour le salaire des professeurs",
           "detail": "Hausse de rémunération des enseignants.",
+          "en_clair": "Il veut augmenter de 20 % le salaire des professeurs. Un professeur payé 2 000 € par mois toucherait alors 2 400 €.",
           "source": {
             "nom": "Avec Édouard 2027 — programme",
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-30"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "Aucun vote trouvé sur ce sujet, ni de lui ni des députés de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -768,10 +883,15 @@
         {
           "titre": "Un statut d'école publique autonome",
           "detail": "Nouveau statut d'établissement public.",
+          "en_clair": "Il veut créer un nouveau statut pour les écoles publiques. Elles seraient plus autonomes, c'est-à-dire plus libres de s'organiser elles-mêmes.",
           "source": {
             "nom": "Avec Édouard 2027 — programme",
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-30"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni des députés de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -779,10 +899,15 @@
         {
           "titre": "Classes de maternelle moins chargées",
           "detail": "Réduction de la taille des classes en maternelle.",
+          "en_clair": "Il veut réduire le nombre d'élèves par classe en maternelle, l'école des plus petits avant le CP.",
           "source": {
             "nom": "Avec Édouard 2027 — programme",
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-30"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni des députés de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -796,10 +921,15 @@
         {
           "titre": "Des « votations annuelles »",
           "detail": "Un article 11 bis de la Constitution, sur le modèle suisse, permettrait aux Français de se prononcer régulièrement sur de grandes orientations dont le Parlement devrait tenir compte.",
+          "en_clair": "Sur le modèle de la Suisse, les Français voteraient chaque année sur de grandes orientations. Le Parlement devrait en tenir compte. Il faudrait pour cela modifier la Constitution.",
           "source": {
             "nom": "LCP — Philippe veut des « votations annuelles »",
             "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les",
             "date": "2026-12-11"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni des députés de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -807,10 +937,15 @@
         {
           "titre": "Une règle d'or budgétaire adoptée par référendum",
           "detail": "Inscription dans la Constitution, par référendum en début de quinquennat, d'une trajectoire de rétablissement des comptes ; objectif de déficit sous 2,5 % du PIB, soit près de 150 milliards d'euros d'économies.",
+          "en_clair": "Il veut faire voter par référendum un plan pour remettre les comptes de l'État en ordre, inscrit dans la Constitution. Le déficit passerait sous 2,5 % du PIB, la richesse produite en un an : près de 150 milliards d'économies.",
           "source": {
             "nom": "Avec Édouard 2027 — programme, finances publiques",
             "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
             "date": "2026-11-30"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Son parti a voté en 2022 un plan de baisse du déficit, mais sans l'inscrire dans la Constitution."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -820,6 +955,7 @@
               "institution": "AN",
               "date": "2022-10-25",
               "texte": "Projet de loi de programmation des finances publiques pour les années 2023 à 2027 (première lecture), vote sur l'ensemble",
+              "en_clair": "Les députés de son parti ont voté pour une loi qui prévoyait de baisser le déficit sur plusieurs années, sans Constitution ni référendum. Pas adoptée au premier examen.",
               "scrutin": "Scrutin n° 361, 16e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -841,10 +977,15 @@
         {
           "titre": "Un « verrou Schengen » sur les régularisations",
           "detail": "Aucun État de l'UE ne pourrait régulariser massivement au-delà d'un seuil fixé en commun sans l'accord préalable de ses partenaires.",
+          "en_clair": "Régulariser, c'est donner un titre de séjour à des étrangers sans papiers. Au-delà d'un seuil commun, un pays de l'Union européenne ne pourrait plus le faire en grand nombre sans l'accord des autres.",
           "source": {
             "nom": "Avec Édouard 2027 — programme, immigration",
             "url": "https://www.edouardphilippe.fr/programme/immigration",
             "date": "2026-11-30"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Un seul vote proche, en 2026 : ses députés ont voté contre un texte sur Schengen qui ne parlait pas des régularisations."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -854,6 +995,7 @@
               "institution": "AN",
               "date": "2026-10-08",
               "texte": "Proposition de résolution visant à refonder l'espace Schengen en instaurant une double frontière nationale et européenne (article 34-1 de la Constitution)",
+              "en_clair": "Les députés de son parti ont voté contre une résolution (sans valeur de loi) pour contrôler les frontières de la France et de l'Europe. Pas adoptée. Cinq ont voté.",
               "scrutin": "Scrutin n° 8611, 17e législature",
               "vote": "contre",
               "sens": "nuance",
@@ -869,10 +1011,15 @@
         {
           "titre": "Pacte européen de puissance numérique",
           "detail": "Construire une souveraineté technologique européenne, avec 100 000 ingénieurs formés par an en France.",
+          "en_clair": "Il veut que l'Europe maîtrise ses propres technologies numériques, sans dépendre d'autres pays. Pour cela, la France formerait 100 000 ingénieurs par an.",
           "source": {
             "nom": "Avec Édouard 2027 — programme",
             "url": "https://www.edouardphilippe.fr/programme",
             "date": "2026-11-30"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni des députés de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -886,10 +1033,15 @@
         {
           "titre": "Loi de « massification » des armées",
           "detail": "Passer de 45 000 à 250 000 réservistes, et viser une production de munitions de l'ordre de 700 000 obus par an.",
+          "en_clair": "Les réservistes sont des civils formés qui peuvent renforcer l'armée quand elle en a besoin. Par une loi, il veut passer de 45 000 à 250 000 réservistes et produire environ 700 000 obus par an.",
           "source": {
             "nom": "Avec Édouard 2027 — programme, défense",
             "url": "https://www.edouardphilippe.fr/programme/defense",
             "date": "2026-11-30"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Son parti a voté 3 fois les lois qui fixent les moyens de l'armée jusqu'en 2030, sans ces chiffres de réservistes et d'obus."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -899,6 +1051,7 @@
               "institution": "AN",
               "date": "2026-07-01",
               "texte": "Projet de loi actualisant la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense (texte de la commission mixte paritaire), vote sur l'ensemble",
+              "en_clair": "Les députés de son parti ont voté pour la mise à jour des moyens de l'armée jusqu'en 2030, sans les 250 000 réservistes ni les 700 000 obus.",
               "scrutin": "Scrutin n° 7905, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -915,6 +1068,7 @@
               "institution": "AN",
               "date": "2026-05-19",
               "texte": "Projet de loi actualisant la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense (première lecture), vote sur l'ensemble",
+              "en_clair": "Même loi, au premier examen : les députés de son parti ont voté pour.",
               "scrutin": "Scrutin n° 6736, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -931,6 +1085,7 @@
               "institution": "AN",
               "date": "2023-07-12",
               "texte": "Projet de loi relatif à la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense (texte de la commission mixte paritaire), vote sur l'ensemble",
+              "en_clair": "Les députés de son parti ont voté pour la loi qui fixe les moyens de l'armée de 2024 à 2030, réserve comprise.",
               "scrutin": "Scrutin n° 2256, 16e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -946,10 +1101,15 @@
         {
           "titre": "Service national obligatoire et universel",
           "detail": "Pour chaque classe d'âge (environ 600 000 jeunes), avec une option militaire ou plusieurs options civiles ; ce n'est pas un service militaire selon le programme.",
+          "en_clair": "Tous les jeunes d'une même année, environ 600 000, feraient un service obligatoire. Ils choisiraient une option militaire ou une option civile. Selon le programme, ce n'est pas un service militaire.",
           "source": {
             "nom": "Avec Édouard 2027 — programme, défense",
             "url": "https://www.edouardphilippe.fr/programme/defense",
             "date": "2026-11-30"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni des députés de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -957,10 +1117,15 @@
         {
           "titre": "Soutien à l'Ukraine et adhésion à l'OTAN",
           "detail": "Soutien financier et opérationnel ; l'Ukraine aurait vocation à rejoindre l'OTAN et à être ancrée à l'UE.",
+          "en_clair": "L'OTAN est une alliance militaire entre des pays d'Europe et d'Amérique du Nord. Il veut continuer à aider l'Ukraine, en argent et sur le terrain, et qu'elle puisse rejoindre l'OTAN et se rapprocher de l'Union européenne.",
           "source": {
             "nom": "Avec Édouard 2027 — programme, défense",
             "url": "https://www.edouardphilippe.fr/programme/defense",
             "date": "2026-11-30"
+          },
+          "bilan_votes": {
+            "reponse": "oui_parti",
+            "phrase": "Les députés de son parti ont voté 3 fois pour soutenir l'Ukraine, de 2022 à 2025. Aucun vote sur l'OTAN."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -970,6 +1135,7 @@
               "institution": "AN",
               "date": "2025-03-12",
               "texte": "Article unique de la proposition de résolution européenne appelant au renforcement du soutien à l'Ukraine",
+              "en_clair": "Les députés de son parti ont voté pour un texte (sans valeur de loi) demandant plus de soutien à l'Ukraine. Adopté.",
               "scrutin": "Scrutin n° 988, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -986,6 +1152,7 @@
               "institution": "AN",
               "date": "2024-03-12",
               "texte": "Déclaration du Gouvernement relative au débat sur l'accord de sécurité franco-ukrainien et la situation en Ukraine (article 50-1 de la Constitution)",
+              "en_clair": "Les députés de son parti ont approuvé l'accord de sécurité entre la France et l'Ukraine. Ce vote ne portait pas sur l'OTAN.",
               "scrutin": "Scrutin n° 3461, 16e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -1002,6 +1169,7 @@
               "institution": "AN",
               "date": "2022-11-30",
               "texte": "Proposition de résolution affirmant le soutien de l'Assemblée nationale à l'Ukraine et condamnant la guerre menée par la Fédération de Russie (art. 34-1 de la Constitution)",
+              "en_clair": "Les députés de son parti ont voté pour une résolution (sans valeur de loi) de soutien à l'Ukraine face à la guerre russe. Adoptée par 303 voix contre 1.",
               "scrutin": "Scrutin n° 652, 16e législature",
               "vote": "pour",
               "sens": "meme_sens",
