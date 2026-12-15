@@ -9,6 +9,56 @@
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/elisabeth-borne.jpg",
   "parrainages": null,
   "en_bref": "Ancienne Première ministre (2022-2024), députée du Calvados. Interrogée sur une primaire du bloc central, elle a dit avoir « des idées à porter au débat », sans se déclarer. Le 13 novembre 2026, elle a appelé à un rassemblement « de Bernard Cazeneuve à Xavier Bertrand » et écarté une primaire allant jusqu'à David Lisnard.",
+  "controverses": [
+    {
+      "titre": "Plainte devant la Cour de justice de la République sur les suicides de soignants, classée sans suite",
+      "resume": "Le 10 avril 2025, une plainte a été déposée devant la Cour de justice de la République (CJR), seule juridiction compétente pour juger des ministres pour des faits commis dans leurs fonctions. Elle visait Élisabeth Borne, alors ministre de l'Éducation nationale, de l'Enseignement supérieur et de la Recherche, ainsi que Catherine Vautrin et Yannick Neuder, pour harcèlement moral et homicide involontaire notamment, après des suicides de soignants à l'hôpital public. Une vingtaine de plaignants, dont des proches de soignants décédés, étaient représentés par l'avocate Christelle Mazza.\n\nLe 26 juin 2025, le procureur général près la Cour de cassation, Rémy Heitz, a annoncé que la commission des requêtes de la CJR avait classé la plainte, faute d'éléments de nature à caractériser « un crime ou un délit » commis par les ministres. Selon franceinfo, les plaignants ne peuvent plus former de recours. L'avocate des plaignants a dénoncé un « scandale d'Etat ». Aucune réaction des ministres visés n'est rapportée.",
+      "sources": [
+        {
+          "nom": "franceinfo (avec AFP) — Suicides de soignants à l'hôpital : une plainte visant Elisabeth Borne, Catherine Vautrin et Yannick Neuder classée sans suite",
+          "url": "https://www.franceinfo.fr/societe/justice/suicides-de-soignants-a-l-hopital-une-plainte-visant-elisabeth-borne-catherine-vautrin-et-yannick-neuder-classee-sans-suite_7339032.html",
+          "date": "2025-06-26"
+        },
+        {
+          "nom": "Le Club des juristes — Suicides et harcèlement moral à l'hôpital public : une plainte visant Elisabeth Borne, Catherine Vautrin et Yannick Neuder classée sans suite",
+          "url": "https://www.leclubdesjuristes.com/en-bref/suicides-et-harcelement-moral-a-lhopital-public-une-plainte-visant-elisabeth-borne-catherine-vautrin-et-yannick-neuder-classee-sans-suite-11271/",
+          "date": "2025-06-27"
+        }
+      ],
+      "categorie": "justice",
+      "statut": "classement",
+      "date": "2025-04-10",
+      "en_clair": "Des familles de soignants qui se sont suicidés accusaient trois ministres, dont elle, d'être responsables de la pression subie à l'hôpital ; la Cour de justice de la République, le tribunal spécial des ministres, a classé l'affaire.",
+      "reponse": null
+    },
+    {
+      "titre": "Le Rassemblement national qualifié d'« héritier de Pétain »",
+      "resume": "Dans un entretien à Radio J diffusé le dimanche 28 mai 2023, alors qu'elle était Première ministre, Élisabeth Borne a présenté le Rassemblement national (RN) comme un « héritier » de Philippe Pétain, le chef du régime de Vichy qui a collaboré avec l'Allemagne nazie. Elle a ajouté, selon l'AFP : « je continue à penser que c'est une idéologie dangereuse ».\n\nLe mardi 30 mai 2023, en Conseil des ministres, Emmanuel Macron a déclaré, selon des participants cités par l'AFP, que « le combat contre l'extrême droite ne passe plus par des arguments moraux », ce qui a été lu comme un recadrage. Le RN a dénoncé les propos de la Première ministre, et plusieurs responsables de droite et de gauche ont à leur tour critiqué le président. Le 31 mai 2023, Emmanuel Macron a redit publiquement « toute [sa] confiance » à Élisabeth Borne. Ces propos n'ont donné lieu à aucune procédure judiciaire.",
+      "sources": [
+        {
+          "nom": "Public Sénat — Macron recadre Borne sur Pétain : du « cynisme » et une « banalisation du RN », selon Olivier Marleix",
+          "url": "https://www.publicsenat.fr/actualites/politique/macron-recadre-borne-sur-petain-du-cynisme-et-une-banalisation-du-rn-selon-olivier-marleix",
+          "date": "2023-05-31"
+        },
+        {
+          "nom": "The Times of Israel (dépêche AFP) — Le RN « héritier de Pétain » selon Borne : Macron prend ses distances",
+          "url": "https://fr.timesofisrael.com/le-rn-heritier-de-petain-selon-borne-macron-prend-ses-distances/",
+          "date": "2023-05-31"
+        },
+        {
+          "nom": "The Times of Israel (dépêche AFP) — « Héritier de Pétain » : Macron sévèrement critiqué pour son recadrage de Borne",
+          "url": "https://fr.timesofisrael.com/heritier-de-petain-macron-severement-critique-pour-son-recadrage-de-borne/",
+          "date": "2023-05-31"
+        }
+      ],
+      "categorie": "propos",
+      "statut": "sans_suite_judiciaire",
+      "date": "2023-05-28",
+      "en_clair": "Elle a comparé le RN au maréchal Pétain, qui a dirigé la France en collaborant avec les nazis, et Emmanuel Macron a laissé entendre que ce n'était pas la bonne façon de le combattre.",
+      "reponse": null
+    }
+  ],
+  "controverses_verifiees": true,
   "sources": [
     {
       "nom": "franceinfo — Élisabeth Borne écarte une primaire allant jusqu'à David Lisnard",
@@ -39,6 +89,6 @@
       "date": "2026-12-11"
     }
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "mis_a_jour": "2026-12-15T08:23:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « La_Première_ministre_française_Élisabeth_Borne_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:La_Premi%C3%A8re_ministre_fran%C3%A7aise_%C3%89lisabeth_Borne_%28cropped%29.jpg)"
 }
