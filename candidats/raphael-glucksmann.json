@@ -55,10 +55,15 @@
         {
           "titre": "Nouveau contrat social et fiscal",
           "detail": "Rééquilibrer la taxation entre le travail, le capital, la retraite et l'héritage pour mettre fin à la « sécession des ultrariches » ; les modalités ne sont pas encore précisées (livre Nous avons encore envie, mai 2026).",
+          "en_clair": "Il veut changer la façon dont sont taxés le travail, le capital (les revenus de l'argent placé), les retraites et l'héritage. Il vise surtout les plus riches. Les détails ne sont pas encore connus.",
           "source": {
             "nom": "LCP — Raphaël Glucksmann dévoile les premières lignes de son possible programme",
             "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
             "date": "2026-05-26"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Au Parlement européen, il a voté sur l'impôt des multinationales et contre l'évasion fiscale. Pas sur le partage des impôts en France."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -68,6 +73,7 @@
               "institution": "PE",
               "date": "2022-05-19",
               "texte": "Directive sur un niveau minimum mondial d'imposition des groupes multinationaux (avis du Parlement)",
+              "en_clair": "Au Parlement européen, il a voté pour un impôt minimum de 15 % sur les très grandes entreprises multinationales. Rien sur l'héritage ou le patrimoine.",
               "scrutin": "Vote par appel nominal, A9-0140/2022",
               "vote": "pour",
               "sens": "nuance",
@@ -84,6 +90,7 @@
               "institution": "PE",
               "date": "2021-10-21",
               "texte": "Résolution sur les Pandora Papers : lutte contre le blanchiment, l'évasion et l'évitement fiscaux",
+              "en_clair": "Au Parlement européen, une résolution contre l'évasion fiscale, après les révélations des Pandora Papers. Sans valeur de loi. Adoptée.",
               "scrutin": "Vote par appel nominal, RC-B9-0530/2021",
               "vote": "pour",
               "sens": "nuance",
@@ -99,10 +106,15 @@
         {
           "titre": "État d'urgence industrielle",
           "detail": "Proclamer l'état d'urgence industrielle et assumer un « bras de fer » commercial avec la Chine, avec un mécanisme européen de réaction rapide face aux importations massives.",
+          "en_clair": "Il proclamerait un « état d'urgence industrielle ». Il accepte un « bras de fer » commercial avec la Chine. L'Europe aurait un moyen de réagir vite quand des produits importés arrivent en masse.",
           "source": {
             "nom": "Toute l'Europe — Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
             "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
             "date": "2026-12-08"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Au Parlement européen, il a voté pour limiter les importations d'acier et pour des outils de défense commerciale. Rien sur un état d'urgence industrielle."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -112,6 +124,7 @@
               "institution": "PE",
               "date": "2026-05-19",
               "texte": "Règlement sur les effets commerciaux négatifs des surcapacités mondiales sur le marché de l'acier de l'UE",
+              "en_clair": "Au Parlement européen, il a voté pour limiter les importations d'acier par des quotas, avec une taxe plus forte au-delà.",
               "scrutin": "Vote par appel nominal, A10-0012/2026",
               "vote": "pour",
               "sens": "meme_sens",
@@ -128,6 +141,7 @@
               "institution": "PE",
               "date": "2023-10-03",
               "texte": "Règlement sur l'instrument anti-coercition (protection contre la coercition économique de pays tiers)",
+              "en_clair": "Au Parlement européen, il a voté un outil qui permet à l'UE de riposter quand un pays la met sous pression économique. Il ne vise pas que la Chine.",
               "scrutin": "Vote par appel nominal, A9-0246/2022",
               "vote": "pour",
               "sens": "nuance",
@@ -144,6 +158,7 @@
               "institution": "PE",
               "date": "2022-11-10",
               "texte": "Règlement sur les subventions étrangères faussant le marché intérieur",
+              "en_clair": "Au Parlement européen, il a voté pour que l'UE puisse enquêter sur les aides de pays étrangers à leurs entreprises présentes en Europe.",
               "scrutin": "Vote par appel nominal, A9-0135/2022",
               "vote": "pour",
               "sens": "nuance",
@@ -165,10 +180,15 @@
         {
           "titre": "Âge de départ selon l'espérance de vie en bonne santé",
           "detail": "Intégrer l'espérance de vie en bonne santé dans le calcul des retraites : départ plus tôt pour les carrières hachées et les métiers difficiles, plus tard pour ceux qui vivent plus longtemps en bonne santé, comme les cadres.",
+          "en_clair": "L'espérance de vie en bonne santé, c'est le nombre d'années vécues sans maladie ni handicap. Elle compterait pour l'âge de la retraite : départ plus tôt pour les métiers durs et les carrières coupées, plus tard pour les cadres, par exemple.",
           "source": {
             "nom": "LCP — Raphaël Glucksmann dévoile les premières lignes de son possible programme",
             "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
             "date": "2026-05-26"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -182,10 +202,15 @@
         {
           "titre": "Convention citoyenne sur l'immigration",
           "detail": "Réunir une convention de citoyens tirés au sort, dont les propositions donneraient lieu à des textes de loi votés au Parlement.",
+          "en_clair": "Une convention citoyenne réunit des citoyens tirés au sort pour réfléchir à un sujet. Celle-ci porterait sur l'immigration. Ses propositions deviendraient des textes de loi soumis au vote du Parlement.",
           "source": {
             "nom": "LCP — Raphaël Glucksmann dévoile les premières lignes de son possible programme",
             "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
             "date": "2026-05-26"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -199,10 +224,15 @@
         {
           "titre": "Doubler les renouvelables, prolonger le nucléaire",
           "detail": "Doubler les capacités françaises d'énergies renouvelables d'ici 2035 et prolonger et sécuriser le parc nucléaire existant (premier volet du programme écologique, présenté le 9 novembre 2026 avec Yannick Jadot).",
+          "en_clair": "La France doublerait d'ici 2035 sa capacité à produire de l'énergie renouvelable, comme le solaire ou l'éolien. Les centrales nucléaires actuelles seraient prolongées et mieux sécurisées.",
           "source": {
             "nom": "Toute l'Europe — Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
             "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
             "date": "2026-12-08"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Au Parlement européen, il a voté pour plus d'énergies renouvelables. Sur le nucléaire, il a voté pour qu'il ne soit pas classé « durable », avec le gaz."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -212,6 +242,7 @@
               "institution": "PE",
               "date": "2023-09-12",
               "texte": "Révision de la directive sur les énergies renouvelables (accord avec le Conseil)",
+              "en_clair": "Au Parlement européen, il a voté pour un objectif de 42,5 % d'énergies renouvelables dans l'UE en 2030. Rien sur le nucléaire.",
               "scrutin": "Vote par appel nominal, A9-0208/2022",
               "vote": "pour",
               "sens": "meme_sens",
@@ -228,6 +259,7 @@
               "institution": "PE",
               "date": "2024-04-25",
               "texte": "Règlement pour une industrie « zéro net » (Net-Zero Industry Act)",
+              "en_clair": "Au Parlement européen, il a voté pour aider à fabriquer en Europe les technologies sans carbone, dont les renouvelables et le nucléaire.",
               "scrutin": "Vote par appel nominal, A9-0343/2023",
               "vote": "pour",
               "sens": "nuance",
@@ -244,6 +276,7 @@
               "institution": "PE",
               "date": "2022-07-06",
               "texte": "Objection à l'acte délégué ajoutant certaines activités nucléaires et gazières à la taxonomie européenne",
+              "en_clair": "Au Parlement européen, il a voté « pour » une objection qui voulait empêcher de classer le nucléaire et le gaz parmi les investissements durables. Rejetée.",
               "scrutin": "Vote par appel nominal, B9-0338/2022",
               "vote": "pour",
               "sens": "nuance",
@@ -259,10 +292,15 @@
         {
           "titre": "Taxer les activités les plus polluantes",
           "detail": "Renforcer la fiscalité sur le transport aérien, les jets privés et les yachts, et défendre une taxe européenne sur les superprofits pétroliers et gaziers.",
+          "en_clair": "Le transport aérien, les jets privés et les yachts seraient davantage taxés. Il défendrait aussi une taxe européenne sur les « superprofits », les bénéfices exceptionnels des compagnies de pétrole et de gaz.",
           "source": {
             "nom": "Toute l'Europe — Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
             "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
             "date": "2026-12-08"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Au Parlement européen, il a voté pour faire payer aux compagnies aériennes tous leurs droits à polluer. Rien sur les jets, les yachts ou les superprofits."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -272,6 +310,7 @@
               "institution": "PE",
               "date": "2023-04-18",
               "texte": "Révision du système d'échange de quotas d'émission pour l'aviation (accord avec le Conseil)",
+              "en_clair": "Au Parlement européen, il a voté pour supprimer peu à peu les droits à polluer gratuits des compagnies aériennes. Elles devront tous les acheter dès 2026.",
               "scrutin": "Vote par appel nominal, A9-0155/2022",
               "vote": "pour",
               "sens": "meme_sens",
@@ -288,6 +327,7 @@
               "institution": "PE",
               "date": "2023-09-13",
               "texte": "Règlement ReFuelEU Aviation sur les carburants d'aviation durables",
+              "en_clair": "Au Parlement européen, il a voté pour obliger les avions à utiliser une part de carburants « durables ». C'est une obligation, pas une taxe.",
               "scrutin": "Vote par appel nominal, A9-0199/2022",
               "vote": "pour",
               "sens": "nuance",
@@ -304,6 +344,7 @@
               "institution": "PE",
               "date": "2023-04-18",
               "texte": "Révision du système d'échange de quotas d'émission de l'UE (accord avec le Conseil)",
+              "en_clair": "Au Parlement européen, il s'est abstenu sur la réforme du marché des droits à polluer, qui durcit les objectifs de baisse des émissions.",
               "scrutin": "Vote par appel nominal, A9-0162/2022",
               "vote": "abstention",
               "sens": "nuance",
@@ -325,10 +366,15 @@
         {
           "titre": "Revaloriser les enseignants",
           "detail": "Augmenter substantiellement le salaire des enseignants et le nombre d'adultes face aux élèves, en réduisant les postes administratifs ; appliquer un principe de mixité sociale à l'enseignement privé.",
+          "en_clair": "Les enseignants seraient nettement mieux payés. Il y aurait plus d'adultes avec les élèves et moins de postes administratifs. Les écoles privées devraient accueillir des élèves de milieux sociaux variés.",
           "source": {
             "nom": "LCP — Raphaël Glucksmann dévoile les premières lignes de son possible programme",
             "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
             "date": "2026-05-26"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -336,10 +382,15 @@
         {
           "titre": "Service civique obligatoire de dix mois",
           "detail": "Instaurer un service civique obligatoire de dix mois pour tous les jeunes (Ehpad, écoles, services publics), la dimension militaire restant fondée sur le volontariat.",
+          "en_clair": "Le service civique est une mission d'intérêt général confiée à un jeune. Il deviendrait obligatoire pour tous, pendant dix mois, par exemple en maison de retraite, à l'école ou dans les services publics. La partie militaire resterait volontaire.",
           "source": {
             "nom": "LCP — Raphaël Glucksmann dévoile les premières lignes de son possible programme",
             "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
             "date": "2026-05-26"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -353,10 +404,15 @@
         {
           "titre": "Fin de l'unanimité",
           "detail": "Étendre le vote à la majorité qualifiée au Conseil de l'UE, notamment en politique étrangère et en fiscalité, et augmenter le budget européen par de nouvelles ressources propres.",
+          "en_clair": "Aujourd'hui, les pays de l'UE doivent souvent tous être d'accord, notamment en politique étrangère et sur les impôts. Une majorité renforcée de pays suffirait. Le budget européen aurait aussi de nouvelles recettes à lui.",
           "source": {
             "nom": "Toute l'Europe — Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
             "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
             "date": "2026-12-08"
+          },
+          "bilan_votes": {
+            "reponse": "oui",
+            "phrase": "Au Parlement européen, il a voté pour décider plus souvent à la majorité et pour de nouvelles recettes européennes."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -366,6 +422,7 @@
               "institution": "PE",
               "date": "2023-11-22",
               "texte": "Résolution sur les propositions du Parlement européen pour la modification des traités",
+              "en_clair": "Au Parlement européen, une résolution demandant de changer les traités pour décider plus souvent à la majorité, y compris sur les sanctions.",
               "scrutin": "Vote par appel nominal, A9-0337/2023",
               "vote": "pour",
               "sens": "meme_sens",
@@ -382,6 +439,7 @@
               "institution": "PE",
               "date": "2023-11-09",
               "texte": "Système des ressources propres de l'UE (avis du Parlement)",
+              "en_clair": "Au Parlement européen, il a donné un avis favorable à trois nouvelles recettes pour le budget de l'UE, dont celles du marché du carbone.",
               "scrutin": "Vote par appel nominal, A9-0295/2023",
               "vote": "pour",
               "sens": "meme_sens",
@@ -398,6 +456,7 @@
               "institution": "PE",
               "date": "2023-05-10",
               "texte": "Résolution « Ressources propres : un nouveau départ pour les finances de l'UE »",
+              "en_clair": "Au Parlement européen, une résolution demandant de nouvelles recettes pour l'UE, comme une taxe sur les transactions financières et sur les crypto-actifs.",
               "scrutin": "Vote par appel nominal, A9-0155/2023",
               "vote": "pour",
               "sens": "meme_sens",
@@ -413,10 +472,15 @@
         {
           "titre": "Préférence européenne",
           "detail": "Instaurer une préférence européenne dans la commande publique (« Buy European Act ») pour la défense, la transition écologique et le numérique.",
+          "en_clair": "Quand l'État et les services publics achètent, ils devraient d'abord choisir des produits européens. Cela concernerait la défense, la transition écologique et le numérique. C'est le « Buy European Act », « achetez européen ».",
           "source": {
             "nom": "Toute l'Europe — Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
             "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
             "date": "2026-12-08"
+          },
+          "bilan_votes": {
+            "reponse": "oui",
+            "phrase": "Au Parlement européen, il a voté deux fois pour réserver l'argent européen de la défense surtout à du matériel fabriqué en Europe."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -426,6 +490,7 @@
               "institution": "PE",
               "date": "2025-11-25",
               "texte": "Programme européen pour l'industrie de la défense (EDIP) (accord avec le Conseil)",
+              "en_clair": "Au Parlement européen, il a voté un programme qui finance du matériel de défense fait surtout en Europe : au plus 35 % de pièces venues de pays extérieurs à l'UE et à ses partenaires.",
               "scrutin": "Vote par appel nominal, A10-0084/2025",
               "vote": "pour",
               "sens": "meme_sens",
@@ -442,6 +507,7 @@
               "institution": "PE",
               "date": "2023-09-12",
               "texte": "Instrument de renforcement de l'industrie européenne de la défense par des acquisitions conjointes (EDIRPA)",
+              "en_clair": "Au Parlement européen, il a voté pour financer des achats communs d'armement, avec au moins 65 % de pièces venues de l'UE ou de pays associés.",
               "scrutin": "Vote par appel nominal, A9-0161/2023",
               "vote": "pour",
               "sens": "meme_sens",
@@ -458,6 +524,7 @@
               "institution": "PE",
               "date": "2022-06-09",
               "texte": "Instrument relatif aux marchés publics internationaux (accord avec le Conseil)",
+              "en_clair": "Au Parlement européen, il a voté pour limiter l'accès aux marchés publics européens des pays qui ferment les leurs. C'est de la réciprocité, pas une préférence européenne.",
               "scrutin": "Vote par appel nominal, A9-0337/2021",
               "vote": "pour",
               "sens": "nuance",
@@ -473,10 +540,15 @@
         {
           "titre": "Indépendance numérique",
           "detail": "Lancer un « plan IA européen », créer un réseau social européen et une « Ceca de la tech et de l'IA », quitte à avancer à moins de 27 États.",
+          "en_clair": "L'Europe lancerait un plan pour l'intelligence artificielle (IA) et son propre réseau social. Elle créerait une « Ceca de la tech », sur le modèle de la Ceca, la première union européenne du charbon et de l'acier. Elle pourrait se faire avec une partie seulement des 27 pays de l'UE.",
           "source": {
             "nom": "Toute l'Europe — Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
             "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
             "date": "2026-12-08"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Au Parlement européen, il a voté pour plusieurs textes sur l'IA et les puces électroniques. Aucun ne crée de réseau social ni de « Ceca de la tech »."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -486,6 +558,7 @@
               "institution": "PE",
               "date": "2025-12-17",
               "texte": "Modification du règlement de l'entreprise commune EuroHPC (gigafactories d'IA)",
+              "en_clair": "Au Parlement européen, il a voté pour encadrer la création en Europe de très grands centres de calcul pour l'IA.",
               "scrutin": "Vote par appel nominal, A10-0241/2025",
               "vote": "pour",
               "sens": "nuance",
@@ -502,6 +575,7 @@
               "institution": "PE",
               "date": "2023-07-11",
               "texte": "Règlement européen sur les semi-conducteurs (Chips Act)",
+              "en_clair": "Au Parlement européen, il a voté pour porter à 20 % la part de l'Europe dans la production mondiale de puces électroniques.",
               "scrutin": "Vote par appel nominal, A9-0014/2023",
               "vote": "pour",
               "sens": "nuance",
@@ -518,6 +592,7 @@
               "institution": "PE",
               "date": "2024-03-13",
               "texte": "Règlement sur l'intelligence artificielle (AI Act)",
+              "en_clair": "Au Parlement européen, il a voté la première loi européenne qui encadre l'IA selon ses risques. Des règles, pas un plan d'investissement.",
               "scrutin": "Vote par appel nominal, A9-0188/2023",
               "vote": "pour",
               "sens": "nuance",
@@ -539,10 +614,15 @@
         {
           "titre": "Parapluie nucléaire français pour l'Europe",
           "detail": "Proposer aux partenaires européens une nouvelle architecture de sécurité fondée sur l'extension du parapluie nucléaire français (meeting du 6 décembre 2026).",
+          "en_clair": "La France est le seul pays de l'UE à avoir l'arme nucléaire. Il proposerait aux autres pays européens que cette protection les couvre aussi, dans une nouvelle organisation de leur sécurité.",
           "source": {
             "nom": "Toute l'Europe — Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
             "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
             "date": "2026-12-08"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -550,10 +630,15 @@
         {
           "titre": "Saisir les avoirs russes gelés",
           "detail": "Renforcer l'aide militaire et financière à l'Ukraine et utiliser les avoirs russes gelés en Europe pour financer sa résistance.",
+          "en_clair": "Avec ses sanctions contre la Russie, l'Europe a gelé, c'est-à-dire bloqué, des fonds russes. Ils seraient saisis pour financer la résistance de l'Ukraine. L'aide militaire et financière à ce pays augmenterait.",
           "source": {
             "nom": "Toute l'Europe — Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
             "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
             "date": "2026-12-08"
+          },
+          "bilan_votes": {
+            "reponse": "oui",
+            "phrase": "Au Parlement européen, il a voté deux fois pour demander la saisie des avoirs russes gelés au profit de l'Ukraine."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -563,6 +648,7 @@
               "institution": "PE",
               "date": "2025-03-12",
               "texte": "Résolution sur la poursuite du soutien indéfectible de l'UE à l'Ukraine après trois ans de guerre",
+              "en_clair": "Au Parlement européen, une résolution demandant de confisquer les avoirs de l'État russe pour défendre et reconstruire l'Ukraine. Sans valeur de loi.",
               "scrutin": "Vote par appel nominal, RC-B10-0156/2025",
               "vote": "pour",
               "sens": "meme_sens",
@@ -579,6 +665,7 @@
               "institution": "PE",
               "date": "2024-10-22",
               "texte": "Mécanisme de coopération pour les prêts à l'Ukraine et assistance macrofinancière exceptionnelle",
+              "en_clair": "Au Parlement européen, il a voté un prêt à l'Ukraine remboursé par les gains tirés des avoirs russes gelés, pas par les avoirs eux-mêmes.",
               "scrutin": "Vote par appel nominal, A10-0006/2024",
               "vote": "pour",
               "sens": "nuance",
@@ -595,6 +682,7 @@
               "institution": "PE",
               "date": "2024-09-19",
               "texte": "Résolution sur la poursuite du soutien financier et militaire des États membres à l'Ukraine",
+              "en_clair": "Au Parlement européen, une résolution demandant des règles pour confisquer les avoirs russes gelés et indemniser l'Ukraine. Sans valeur de loi.",
               "scrutin": "Vote par appel nominal, RC-B10-0028/2024",
               "vote": "pour",
               "sens": "meme_sens",
