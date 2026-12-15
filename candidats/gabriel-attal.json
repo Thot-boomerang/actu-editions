@@ -70,10 +70,15 @@
         {
           "titre": "Le « droit au brut »",
           "detail": "Suppression de la CSG sur les revenus d'activité, pour « jusqu'à 270 € nets de plus par mois » selon le programme.",
+          "en_clair": "La CSG est un prélèvement sur les revenus, dont les salaires, qui sert à financer la Sécurité sociale. Il veut la supprimer sur les revenus du travail. Selon son programme, cela donnerait jusqu'à 270 euros nets de plus par mois.",
           "source": {
             "nom": "Attal président — programme, travail",
             "url": "https://attalpresident.fr/programme/thematiques/travail",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "En 2017, il a voté un budget qui relevait la CSG, en échange de la baisse d'autres prélèvements sur les salaires. Ce n'était pas une suppression."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -83,6 +88,7 @@
               "institution": "AN",
               "date": "2017-10-31",
               "texte": "L'ensemble du projet de loi de financement de la sécurité sociale pour 2018 (première lecture)",
+              "en_clair": "Il a voté pour le budget 2018 de la Sécurité sociale, qui augmentait la CSG et supprimait en échange des cotisations maladie et chômage des salariés.",
               "scrutin": "Scrutin n° 208, 15e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -98,10 +104,15 @@
         {
           "titre": "Déficit sous 3 % avant 2032, zéro déficit en 2037",
           "detail": "Avec « aucune hausse d'impôts pendant 5 ans » et 100 000 postes en moins dans l'État et les collectivités.",
+          "en_clair": "Le déficit, c'est quand les pouvoirs publics dépensent plus qu'ils ne gagnent. Il veut le passer sous 3 % du PIB, la richesse produite en un an, avant 2032, puis à zéro en 2037. Sans hausse d'impôts, avec 100 000 postes publics en moins.",
           "source": {
             "nom": "Attal président — programme, finances publiques",
             "url": "https://attalpresident.fr/programme/thematiques/finances-publiques",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "En 2017, il a voté un plan de baisse du déficit, avec d'autres dates et d'autres chiffres. En 2022, son parti a soutenu le plan suivant, rejeté."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -111,6 +122,7 @@
               "institution": "AN",
               "date": "2017-10-24",
               "texte": "L'ensemble du projet de loi de programmation des finances publiques pour les années 2018 à 2022 (première lecture)",
+              "en_clair": "Il a voté pour une loi qui traçait la baisse du déficit public de 2018 à 2022, avec un calendrier et des chiffres différents de sa proposition.",
               "scrutin": "Scrutin n° 183, 15e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -127,6 +139,7 @@
               "institution": "AN",
               "date": "2022-10-25",
               "texte": "L'ensemble du projet de loi de programmation des finances publiques pour les années 2023 à 2027 (première lecture)",
+              "en_clair": "Les députés de son parti ont voté pour un plan visant un déficit sous 3 % du PIB en 2027. Rejeté par 309 voix contre 243.",
               "scrutin": "Scrutin n° 361, 16e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -142,10 +155,15 @@
         {
           "titre": "1 000 € versés par l'État à chaque nouveau-né",
           "detail": "Mesure du volet économie, aux côtés d'une « loi de paix fiscale et normative sur 5 ans ».",
+          "en_clair": "L'État verserait 1 000 euros pour chaque nouveau-né. La mesure va avec une « loi de paix fiscale et normative » sur 5 ans, c'est-à-dire une promesse de stabilité des impôts et des règles.",
           "source": {
             "nom": "Attal président — programme, économie",
             "url": "https://attalpresident.fr/programme/thematiques/economie",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -159,10 +177,15 @@
         {
           "titre": "Supprimer l'âge légal de départ à la retraite",
           "detail": "Seule la durée de cotisation compterait, dans un système universel aux mêmes règles pour tous, avec une part de capitalisation et un pilotage confié aux partenaires sociaux.",
+          "en_clair": "Aujourd'hui, la loi fixe un âge minimum pour partir à la retraite. Il veut le supprimer : seule compterait la durée de cotisation. Un système unique pour tous, avec une part d'épargne placée, serait piloté par les syndicats et le patronat.",
           "source": {
             "nom": "Attal président — programme, travail",
             "url": "https://attalpresident.fr/programme/thematiques/travail",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Aucun texte voté ne supprimait l'âge légal. Il a voté contre l'annulation des dernières réformes et s'est abstenu sur la pause de celle de 2023."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -172,6 +195,7 @@
               "institution": "AN",
               "date": "2024-10-31",
               "texte": "L'ensemble de la proposition de loi visant à restaurer un système de retraite plus juste en annulant les dernières réformes portant sur l’âge de départ et le nombre d’annuités (première lecture)",
+              "en_clair": "Il a voté contre une loi qui annulait les dernières réformes sur l'âge de départ et la durée de cotisation. Rejetée.",
               "scrutin": "Scrutin n° 217, 17e législature",
               "vote": "contre",
               "sens": "nuance",
@@ -188,6 +212,7 @@
               "institution": "AN",
               "date": "2025-11-12",
               "texte": "L'article 45 bis (examen prioritaire) du projet de loi de financement de la sécurité sociale pour 2026 (première lecture)",
+              "en_clair": "Il s'est abstenu sur la suspension de la réforme des retraites de 2023 jusqu'en 2028, votée dans le budget de la Sécurité sociale. Adoptée.",
               "scrutin": "Scrutin n° 3684, 17e législature",
               "vote": "abstention",
               "sens": "nuance",
@@ -204,6 +229,7 @@
               "institution": "AN",
               "date": "2020-03-05",
               "texte": "L'ensemble du projet de loi organique relatif au système universel de retraite (première lecture)",
+              "en_clair": "Les députés de son parti ont voté pour une loi accompagnant la création d'un système universel de retraite. Adoptée par l'Assemblée. Elle ne supprimait pas l'âge légal.",
               "scrutin": "Scrutin n° 2732, 15e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -219,10 +245,15 @@
         {
           "titre": "Supprimer le plafond légal d'heures supplémentaires",
           "detail": "Mesure du volet travail.",
+          "en_clair": "Les heures supplémentaires sont celles travaillées au-delà de la durée normale. Aujourd'hui, la loi en limite le nombre. Il veut supprimer ce plafond.",
           "source": {
             "nom": "Attal président — programme, travail",
             "url": "https://attalpresident.fr/programme/thematiques/travail",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Les députés de son parti ont voté pour alléger les impôts sur les heures supplémentaires. Pas pour supprimer le plafond d'heures."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -232,6 +263,7 @@
               "institution": "AN",
               "date": "2022-08-04",
               "texte": "L'ensemble du projet de loi de finances rectificative pour 2022 (texte de la commission mixte paritaire)",
+              "en_clair": "Les députés de son parti ont voté un budget qui dispensait d'impôt jusqu'à 7 500 euros d'heures supplémentaires par an, contre 5 000. Rien sur le plafond d'heures.",
               "scrutin": "Scrutin n° 191, 16e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -248,6 +280,7 @@
               "institution": "AN",
               "date": "2018-12-20",
               "texte": "L'ensemble du projet de loi portant mesures d'urgence économiques et sociales (première lecture)",
+              "en_clair": "Les députés de son parti ont voté pour supprimer impôt et cotisations des salariés sur les heures supplémentaires, en 2018. Le plafond d'heures restait le même.",
               "scrutin": "Scrutin n° 1613, 15e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -263,10 +296,15 @@
         {
           "titre": "Réformer l'assurance chômage",
           "detail": "Objectif de cinq milliards d'euros d'économies.",
+          "en_clair": "L'assurance chômage verse une allocation aux personnes qui ont perdu leur emploi. Il veut en changer les règles pour économiser cinq milliards d'euros.",
           "source": {
             "nom": "Attal président — programme, finances publiques",
             "url": "https://attalpresident.fr/programme/thematiques/finances-publiques",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Il a voté en 2026 pour raccourcir l'indemnisation après un départ à l'amiable. Son autre vote, en 2018, portait sur une loi plus large."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -276,6 +314,7 @@
               "institution": "AN",
               "date": "2026-06-02",
               "texte": "L'ensemble du projet de loi portant transposition de l'avenant n° 3 du 25 février 2026 au protocole d'accord du 10 novembre 2023 relatif à l'assurance chômage (deuxième lecture)",
+              "en_clair": "Il a voté pour raccourcir l'indemnisation chômage après une rupture conventionnelle, un départ à l'amiable. La loi reprend un accord entre syndicats et patronat.",
               "scrutin": "Scrutin n° 7260, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -292,6 +331,7 @@
               "institution": "AN",
               "date": "2018-08-01",
               "texte": "L'ensemble du projet de loi pour la liberté de choisir son avenir professionnel (lecture définitive)",
+              "en_clair": "Il a voté pour une loi large sur l'emploi : elle ouvrait l'assurance chômage aux démissionnaires et aux indépendants, et réformait la formation.",
               "scrutin": "Scrutin n° 1116, 15e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -308,6 +348,7 @@
               "institution": "AN",
               "date": "2022-11-15",
               "texte": "L'ensemble du projet de loi portant mesures d'urgence relatives au fonctionnement du marché du travail en vue du plein emploi (texte de la commission mixte paritaire)",
+              "en_clair": "Les députés de son parti ont voté pour une loi permettant d'adapter les règles d'indemnisation chômage selon la situation de l'emploi.",
               "scrutin": "Scrutin n° 567, 16e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -329,10 +370,15 @@
         {
           "titre": "Une police municipale armée dans chaque ville de plus de 10 000 habitants",
           "detail": "Avec 47 000 réservistes sur la voie publique.",
+          "en_clair": "La police municipale est la police d'une ville, sous l'autorité du maire. Il veut une police municipale armée dans chaque ville de plus de 10 000 habitants, et 47 000 réservistes, des volontaires en renfort, dans les rues.",
           "source": {
             "nom": "Attal président — programme, sécurité",
             "url": "https://attalpresident.fr/programme/thematiques/securite-et-ordre-public",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Les députés de son parti ont voté pour donner plus de pouvoirs aux polices municipales. Le texte ne les rendait ni obligatoires ni armées."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -342,6 +388,7 @@
               "institution": "AN",
               "date": "2021-04-15",
               "texte": "L'ensemble de la proposition de loi pour une sécurité globale préservant les libertés (texte de la commission mixte paritaire)",
+              "en_clair": "Les députés de son parti ont voté pour la loi « sécurité globale », qui donnait plus de pouvoirs aux polices municipales, sans les armer ni les imposer.",
               "scrutin": "Scrutin n° 3658, 15e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -357,10 +404,15 @@
         {
           "titre": "Recruter 3 000 magistrats et greffiers",
           "detail": "Pour raccourcir les délais de jugement.",
+          "en_clair": "Les magistrats sont les juges et les procureurs. Les greffiers les assistent et tiennent les dossiers. Il veut en recruter 3 000 pour que la justice juge plus vite.",
           "source": {
             "nom": "Attal président — programme, justice",
             "url": "https://attalpresident.fr/programme/thematiques/justice",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Les députés de son parti ont voté pour plus de moyens pour la justice, dont 1 500 magistrats de plus en 2023."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -370,6 +422,7 @@
               "institution": "AN",
               "date": "2023-10-10",
               "texte": "L'ensemble du projet de loi d'orientation et de programmation du ministère de la justice 2023-2027 (texte de la commission mixte paritaire)",
+              "en_clair": "Les députés de son parti ont voté pour le texte final d'une loi sur la justice prévoyant notamment 1 500 magistrats de plus, de 2023 à 2027.",
               "scrutin": "Scrutin n° 2719, 16e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -386,6 +439,7 @@
               "institution": "AN",
               "date": "2019-01-23",
               "texte": "L'ensemble du projet de loi de programmation 2018-2022 et de réforme pour la justice (nouvelle lecture)",
+              "en_clair": "Les députés de son parti ont voté pour une loi large sur la justice, qui augmentait ses moyens et ses emplois de 2018 à 2022.",
               "scrutin": "Scrutin n° 1633, 15e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -401,10 +455,15 @@
         {
           "titre": "Comparution immédiate pour les mineurs",
           "detail": "Mesure du volet justice.",
+          "en_clair": "La comparution immédiate, c'est être jugé très vite, juste après sa garde à vue. Il veut l'ouvrir aux mineurs. Le Conseil constitutionnel, qui vérifie les lois, a censuré cette mesure dans sa loi de 2025.",
           "source": {
             "nom": "Attal président — programme, justice",
             "url": "https://attalpresident.fr/programme/thematiques/justice",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "oui",
+            "phrase": "Il a voté 2 fois pour sa propre loi, qui la prévoyait pour certains mineurs de 16 ans et plus. Cette partie a ensuite été censurée."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -414,6 +473,7 @@
               "institution": "AN",
               "date": "2025-05-13",
               "texte": "L'ensemble de la proposition de loi visant à renforcer l'autorité de la justice à l'égard des mineurs délinquants et de leurs parents (texte de la commission mixte paritaire)",
+              "en_clair": "Il a voté pour le texte final de sa loi : comparution immédiate pour certains mineurs d'au moins 16 ans. Mesure censurée ensuite par le Conseil constitutionnel.",
               "scrutin": "Scrutin n° 1624, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -430,6 +490,7 @@
               "institution": "AN",
               "date": "2025-02-13",
               "texte": "L'ensemble de la proposition de loi visant à restaurer l'autorité de la justice à l'égard des mineurs délinquants et de leurs parents (première lecture)",
+              "en_clair": "Il a voté pour sa loi sur la justice des mineurs, au premier passage à l'Assemblée. Elle prévoyait la comparution immédiate dès 16 ans, dans certains cas.",
               "scrutin": "Scrutin n° 805, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -451,10 +512,15 @@
         {
           "titre": "Des quotas migratoires votés par le Parlement",
           "detail": "Révisés tous les deux ans, par métier, zone géographique et nationalité.",
+          "en_clair": "Des quotas migratoires sont des nombres fixés d'étrangers admis à venir en France. Il veut que le Parlement, députés et sénateurs, les vote tous les deux ans, par métier, par zone géographique et par nationalité.",
           "source": {
             "nom": "Attal président — programme, immigration",
             "url": "https://attalpresident.fr/programme/thematiques/immigration",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Les députés de son parti ont voté pour une loi qui prévoyait des objectifs chiffrés débattus au Parlement. Cette partie a été censurée en 2024."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -464,6 +530,7 @@
               "institution": "AN",
               "date": "2023-12-19",
               "texte": "L'ensemble du projet de loi pour contrôler l'immigration, améliorer l'intégration (texte de la commission mixte paritaire)",
+              "en_clair": "Les députés de son parti ont voté pour la loi immigration de 2023, dont des objectifs chiffrés fixés chaque année au Parlement. Mesure censurée par le Conseil constitutionnel.",
               "scrutin": "Scrutin n° 3213, 16e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -479,10 +546,15 @@
         {
           "titre": "Un système d'immigration à points",
           "detail": "Pour organiser une immigration choisie.",
+          "en_clair": "Dans une immigration à points, un étranger peut venir s'il réunit assez de points, gagnés selon des critères fixés à l'avance. Il veut ce système pour organiser une immigration « choisie ».",
           "source": {
             "nom": "Attal président — programme, immigration",
             "url": "https://attalpresident.fr/programme/thematiques/immigration",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -490,10 +562,15 @@
         {
           "titre": "3 000 places de rétention en plus d'ici 2030",
           "detail": "Construction par une loi d'urgence, présentée comme une opération d'intérêt national.",
+          "en_clair": "Les centres de rétention retiennent des étrangers en situation irrégulière en attendant leur renvoi. Il veut 3 000 places de plus d'ici 2030, construites grâce à une loi d'urgence et présentées comme une « opération d'intérêt national ».",
           "source": {
             "nom": "Attal président — programme, immigration",
             "url": "https://attalpresident.fr/programme/thematiques/immigration",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Il a voté 3 fois pour allonger ou faciliter la rétention des étrangers. Aucun de ces textes ne créait de places."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -503,6 +580,7 @@
               "institution": "AN",
               "date": "2026-06-16",
               "texte": "L'ensemble de la proposition de loi visant à renforcer la sécurité, la rétention administrative et la prévention des risques d’attentat (texte de la commission mixte paritaire)",
+              "en_clair": "Il a voté pour le texte final d'une loi de 2026 qui allonge la rétention de certains étrangers jugés dangereux. Rien sur le nombre de places.",
               "scrutin": "Scrutin n° 7405, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -519,6 +597,7 @@
               "institution": "AN",
               "date": "2025-07-08",
               "texte": "L'ensemble de la proposition de loi visant à faciliter le maintien en rétention des personnes condamnées pour des faits d’une particulière gravité et présentant de forts risques de récidive (première lecture)",
+              "en_clair": "Il a voté pour une loi facilitant le maintien en rétention d'étrangers condamnés pour des faits très graves. Rien sur le nombre de places.",
               "scrutin": "Scrutin n° 2958, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -535,6 +614,7 @@
               "institution": "AN",
               "date": "2018-04-22",
               "texte": "L'ensemble du projet de loi pour une immigration maîtrisée, un droit d'asile effectif et une intégration réussie (première lecture)",
+              "en_clair": "Il a voté pour la loi asile et immigration de 2018, qui doublait la durée maximale de rétention, de 45 à 90 jours. Pas de places en plus.",
               "scrutin": "Scrutin n° 578, 15e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -556,10 +636,15 @@
         {
           "titre": "Réduire de moitié les émissions de gaz à effet de serre en dix ans",
           "detail": "Avec un plan Eau « sans impôts nouveaux ».",
+          "en_clair": "Les gaz à effet de serre, rejetés surtout en brûlant pétrole, gaz et charbon, réchauffent le climat. Il veut diviser ces rejets par deux en dix ans, avec un plan pour l'eau « sans impôts nouveaux ».",
           "source": {
             "nom": "Attal président — programme, écologie",
             "url": "https://attalpresident.fr/programme/thematiques/ecologie",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Ses votes touchent au climat, sans cet objectif chiffré. Il a voté pour la fin du pétrole et du gaz extraits en France, et contre un plan énergie-climat en 2025."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -569,6 +654,7 @@
               "institution": "AN",
               "date": "2025-06-24",
               "texte": "L'ensemble de la proposition de loi portant programmation nationale pour l'énergie et le climat pour les années 2025 à 2035 (première lecture)",
+              "en_clair": "Il a voté contre un plan national énergie-climat pour 2025-2035, plus large que sa proposition. Rejeté par 377 voix contre 142.",
               "scrutin": "Scrutin n° 2653, 17e législature",
               "vote": "contre",
               "sens": "nuance",
@@ -585,6 +671,7 @@
               "institution": "AN",
               "date": "2017-10-10",
               "texte": "L'ensemble du projet de loi mettant fin à la recherche ainsi qu'à l'exploitation des hydrocarbures conventionnels et non conventionnels et portant diverses dispositions relatives à l'environnement (première lecture)",
+              "en_clair": "Il a voté pour une loi qui arrête la recherche et l'extraction de pétrole et de gaz en France d'ici 2040.",
               "scrutin": "Scrutin n° 139, 15e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -601,6 +688,7 @@
               "institution": "AN",
               "date": "2021-07-20",
               "texte": "L'ensemble du projet de loi portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets (texte de la commission mixte paritaire)",
+              "en_clair": "Les députés de son parti ont voté pour la loi Climat et résilience de 2021 : des mesures pour réduire les émissions dans plusieurs secteurs.",
               "scrutin": "Scrutin n° 3891, 15e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -616,10 +704,15 @@
         {
           "titre": "Stabilité des prix de l'électricité sur cinq ans",
           "detail": "Garantie de stabilité des prix.",
+          "en_clair": "Le prix de l'électricité peut changer d'une année à l'autre. Il veut garantir qu'il reste stable pendant cinq ans.",
           "source": {
             "nom": "Attal président — programme, énergie",
             "url": "https://attalpresident.fr/programme/thematiques/energie",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Les députés de son parti ont voté contre puis pour une loi sur EDF qui touchait aux tarifs. Elle ne garantissait pas des prix stables."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -629,6 +722,7 @@
               "institution": "AN",
               "date": "2024-02-29",
               "texte": "L'ensemble de la proposition de loi visant à protéger le groupe Électricité de France d'un démembrement (troisième lecture)",
+              "en_clair": "Les députés de son parti ont voté pour la loi protégeant EDF, qui ouvrait aussi les prix encadrés par l'État aux très petites entreprises et petites communes.",
               "scrutin": "Scrutin n° 3373, 16e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -645,6 +739,7 @@
               "institution": "AN",
               "date": "2023-05-04",
               "texte": "L'ensemble de la proposition de loi visant à protéger le groupe Électricité de France d'un démembrement (deuxième lecture)",
+              "en_clair": "Les députés de son parti ont voté contre cette même loi sur EDF lors d'un passage précédent, en 2023. Elle a quand même été adoptée.",
               "scrutin": "Scrutin n° 1482, 16e législature",
               "vote": "contre",
               "sens": "nuance",
@@ -660,10 +755,15 @@
         {
           "titre": "Une voiture électrique française à 10 000 euros",
           "detail": "Mesure du volet énergie.",
+          "en_clair": "Il veut qu'une voiture électrique française soit vendue 10 000 euros. C'est une mesure de son programme sur l'énergie.",
           "source": {
             "nom": "Attal président — programme, énergie",
             "url": "https://attalpresident.fr/programme/thematiques/energie",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -677,10 +777,15 @@
         {
           "titre": "Une réponse médicale en 48 heures pour chaque Français",
           "detail": "Mesure d'accès aux soins.",
+          "en_clair": "Il veut que chaque Français puisse obtenir une réponse médicale en 48 heures au plus. C'est une mesure pour faciliter l'accès aux soins.",
           "source": {
             "nom": "Attal président — programme, santé",
             "url": "https://attalpresident.fr/programme/thematiques/sante",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Les députés de son parti ont voté 2 lois sur l'accès aux soins, sans délai de réponse fixé. Ils se sont divisés sur un troisième texte."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -690,6 +795,7 @@
               "institution": "AN",
               "date": "2025-05-07",
               "texte": "L'ensemble de la proposition de loi visant à lutter contre les déserts médicaux, d'initiative transpartisane (première lecture)",
+              "en_clair": "Les députés de son parti se sont divisés, 4 pour et 4 contre, sur une loi contre les déserts médicaux (zones sans assez de médecins) qui encadrait leur installation. Adoptée.",
               "scrutin": "Scrutin n° 1607, 17e législature",
               "vote": "partage",
               "sens": "nuance",
@@ -706,6 +812,7 @@
               "institution": "AN",
               "date": "2023-12-12",
               "texte": "L'ensemble de la proposition de loi visant à améliorer l'accès aux soins par l'engagement territorial des professionnels (texte de la commission mixte paritaire)",
+              "en_clair": "Les députés de son parti ont voté pour une loi de 2023 sur l'organisation des soins dans les territoires. Pas de délai de réponse médicale.",
               "scrutin": "Scrutin n° 3206, 16e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -722,6 +829,7 @@
               "institution": "AN",
               "date": "2023-05-10",
               "texte": "L'ensemble de la proposition de loi portant amélioration de l'accès aux soins par la confiance aux personnels de santé (texte de la commission mixte paritaire)",
+              "en_clair": "Les députés de son parti ont voté pour une loi permettant de consulter certains soignants sans passer par un médecin. Pas de délai de réponse fixé.",
               "scrutin": "Scrutin n° 1488, 16e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -737,10 +845,15 @@
         {
           "titre": "Diagnostiquer l'endométriose en un an au lieu de sept",
           "detail": "Mesure du volet santé.",
+          "en_clair": "L'endométriose est une maladie gynécologique, souvent très douloureuse. Aujourd'hui, il faut environ sept ans pour la diagnostiquer. Il veut ramener ce délai à un an.",
           "source": {
             "nom": "Attal président — programme, santé",
             "url": "https://attalpresident.fr/programme/thematiques/sante",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Les députés de son parti ont soutenu en 2022 une meilleure prise en charge de cette maladie. Rien sur le délai de diagnostic."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -750,6 +863,7 @@
               "institution": "AN",
               "date": "2022-01-13",
               "texte": "La proposition de résolution visant à reconnaître l'endométriose comme une affection longue durée (article 34-1 de la Constitution)",
+              "en_clair": "Les députés de son parti ont voté une résolution (sans valeur de loi) pour classer l'endométriose en maladie de longue durée, mieux remboursée. Adoptée sans opposition.",
               "scrutin": "Scrutin n° 4288, 15e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -771,10 +885,15 @@
         {
           "titre": "Moins de vingt élèves par classe en primaire d'ici cinq ans",
           "detail": "Avec un objectif de 100 % de remplacement des professeurs absents.",
+          "en_clair": "Il veut moins de vingt élèves par classe à l'école primaire d'ici cinq ans. Il veut aussi que tous les professeurs absents soient remplacés.",
           "source": {
             "nom": "Attal président — programme, éducation",
             "url": "https://attalpresident.fr/programme/thematiques/education",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -782,10 +901,15 @@
         {
           "titre": "200 à 500 € nets de plus par mois pour les enseignants",
           "detail": "Hausse de rémunération des professeurs.",
+          "en_clair": "Il veut augmenter le salaire des enseignants de 200 à 500 euros nets par mois, c'est-à-dire ce qu'ils touchent vraiment sur leur compte.",
           "source": {
             "nom": "Attal président — programme, éducation",
             "url": "https://attalpresident.fr/programme/thematiques/education",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -793,10 +917,15 @@
         {
           "titre": "Rétablir le redoublement et un certificat d'études en fin de CM2",
           "detail": "Mesures du volet éducation.",
+          "en_clair": "Redoubler, c'est refaire une année quand on est en difficulté. Il veut rétablir le redoublement, ainsi qu'un certificat d'études : un diplôme passé en fin de CM2, la dernière année de l'école primaire.",
           "source": {
             "nom": "Attal président — programme, éducation",
             "url": "https://attalpresident.fr/programme/thematiques/education",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -810,10 +939,15 @@
         {
           "titre": "Une journée référendaire par an",
           "detail": "Les Français trancheraient chaque année de grandes orientations ; la réforme institutionnelle serait soumise à référendum.",
+          "en_clair": "Un référendum, c'est quand les citoyens répondent directement par oui ou non à une question. Il veut une journée de référendums chaque année, sur de grandes orientations. Sa réforme des institutions passerait aussi par référendum.",
           "source": {
             "nom": "Attal président — programme, démocratie",
             "url": "https://attalpresident.fr/programme/thematiques/democratie",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -821,10 +955,15 @@
         {
           "titre": "350 députés et 200 sénateurs",
           "detail": "Réduction du nombre de parlementaires.",
+          "en_clair": "Les députés et les sénateurs forment le Parlement, qui vote les lois. Il veut réduire leur nombre à 350 députés et 200 sénateurs.",
           "source": {
             "nom": "Attal président — programme, démocratie",
             "url": "https://attalpresident.fr/programme/thematiques/democratie",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -832,10 +971,15 @@
         {
           "titre": "Faire du maire « l'élu le plus puissant de France »",
           "detail": "Pouvoirs renforcés pour les maires et suppression d'un échelon territorial.",
+          "en_clair": "Il veut donner plus de pouvoirs aux maires, pour faire du maire « l'élu le plus puissant de France ». Il veut aussi supprimer un échelon territorial, c'est-à-dire un niveau d'administration locale, comme le département ou la région.",
           "source": {
             "nom": "Attal président — programme, démocratie",
             "url": "https://attalpresident.fr/programme/thematiques/democratie",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Les députés de son parti ont voté des textes sur les élus locaux, dont plus de pouvoirs de police pour les maires en 2019. Aucun ne supprimait d'échelon."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -845,6 +989,7 @@
               "institution": "AN",
               "date": "2025-12-08",
               "texte": "L'ensemble de la proposition de loi portant création d'un statut de l'élu local (deuxième lecture)",
+              "en_clair": "Les députés de son parti ont voté pour un « statut de l'élu local », qui fixe les conditions de travail des élus locaux. Adopté par 109 voix contre 0.",
               "scrutin": "Scrutin n° 4691, 17e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -861,6 +1006,7 @@
               "institution": "AN",
               "date": "2019-12-19",
               "texte": "L'ensemble du projet de loi relatif à l'engagement dans la vie locale et à la proximité de l'action publique (texte de la commission mixte paritaire)",
+              "en_clair": "Les députés de son parti ont voté pour une loi de 2019 qui renforçait notamment les pouvoirs de police du maire et les droits des élus locaux.",
               "scrutin": "Scrutin n° 2408, 15e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -877,6 +1023,7 @@
               "institution": "AN",
               "date": "2022-02-03",
               "texte": "La proposition de résolution pour la création du conseiller territorial (article 34-1 de la Constitution)",
+              "en_clair": "Les députés de son parti ont voté pour une résolution (sans valeur de loi) créant un conseiller territorial, élu au département et à la région. Aucun échelon supprimé.",
               "scrutin": "Scrutin n° 4358, 15e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -898,10 +1045,15 @@
         {
           "titre": "Bâtir les « États-Unis d'Europe »",
           "detail": "Intégration économique renforcée autour d'un noyau de huit à dix pays volontaires, selon ses propos sur France 2.",
+          "en_clair": "Il veut bâtir des « États-Unis d'Europe » : une Europe plus unie sur l'économie, autour d'un groupe de huit à dix pays volontaires. Il l'a dit sur France 2.",
           "source": {
             "nom": "franceinfo — Ce qu'il faut retenir de Gabriel Attal dans « L'Heure de vérité »",
             "url": "https://www.franceinfo.fr/politique/gabriel-attal/primaire-racisme-referendums-ia-ce-qu-il-faut-retenir-de-l-interview-de-gabriel-attal-dans-l-emission-l-heure-de-verite-sur-france-2_8290544.html",
             "date": "2026-11-19"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -909,10 +1061,15 @@
         {
           "titre": "Préparer le retour du Royaume-Uni dans l'Union européenne",
           "detail": "Mesure du volet politique étrangère.",
+          "en_clair": "Le Royaume-Uni a quitté l'Union européenne : c'est le Brexit. Il veut préparer son retour dans l'Union.",
           "source": {
             "nom": "Attal président — programme, politique étrangère",
             "url": "https://attalpresident.fr/programme/thematiques/politique-etrangere",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -920,10 +1077,15 @@
         {
           "titre": "Refuser le traité Mercosur",
           "detail": "Avec des clauses miroirs dans tous les accords commerciaux et une taxation des produits chinois vendus à perte.",
+          "en_clair": "Le Mercosur est un groupe de pays d'Amérique du Sud. Il refuse l'accord commercial entre ce groupe et l'Union européenne. Il veut que les produits importés suivent les mêmes règles qu'en Europe (« clauses miroirs ») et taxer les produits chinois vendus à perte.",
           "source": {
             "nom": "Attal président — programme, politique étrangère",
             "url": "https://attalpresident.fr/programme/thematiques/politique-etrangere",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Il a approuvé en 2024 l'opposition du gouvernement à cet accord. En 2025, les députés de son parti se sont abstenus sur un texte demandant de s'y opposer."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -933,6 +1095,7 @@
               "institution": "AN",
               "date": "2024-11-26",
               "texte": "La déclaration du Gouvernement portant sur les négociations en cours relatives à l'accord d'association entre l'Union européenne et le Mercosur (application de l'article 50-1 de la Constitution)",
+              "en_clair": "Il a voté pour la position du gouvernement, opposé en l'état à l'accord avec le Mercosur. Vote sans valeur de loi, approuvé par 485 voix contre 69.",
               "scrutin": "Scrutin n° 456, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -949,6 +1112,7 @@
               "institution": "AN",
               "date": "2025-11-27",
               "texte": "La proposition de résolution invitant le Gouvernement de la République française à s’opposer à l’adoption de l’accord commercial entre l’Union européenne et le Mercosur (article 34-1 de la Constitution)",
+              "en_clair": "Les cinq députés de son parti présents se sont abstenus sur une résolution (sans valeur de loi) demandant au gouvernement de s'opposer à l'accord. Adoptée.",
               "scrutin": "Scrutin n° 4244, 17e législature",
               "vote": "abstention",
               "sens": "nuance",
@@ -965,6 +1129,7 @@
               "institution": "AN",
               "date": "2023-06-13",
               "texte": "La proposition de résolution relative à l'accord commercial entre l'Union européenne et le Mercosur (article 34-1 de la Constitution)",
+              "en_clair": "Les députés de son parti ont voté pour une résolution (sans valeur de loi) sur l'accord avec le Mercosur. Adoptée par 281 voix contre 58.",
               "scrutin": "Scrutin n° 1804, 16e législature",
               "vote": "pour",
               "sens": "nuance",
@@ -986,10 +1151,15 @@
         {
           "titre": "Effort de défense à 3 % du PIB en 2032, puis 3,5 % en 2035",
           "detail": "Avec un Livre blanc de la défense publié dès 2027.",
+          "en_clair": "L'effort de défense, c'est l'argent donné à l'armée, compté en part du PIB, la richesse produite par le pays. Il veut 3 % en 2032, puis 3,5 % en 2035. Un Livre blanc, document de stratégie, paraîtrait dès 2027.",
           "source": {
             "nom": "Attal président — programme, défense",
             "url": "https://attalpresident.fr/programme/thematiques/defense",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "oui",
+            "phrase": "Il a voté 2 fois pour hausser les moyens des armées, en 2018 et 2026, mais avec des objectifs plus bas ou différents."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -999,6 +1169,7 @@
               "institution": "AN",
               "date": "2026-07-01",
               "texte": "L'ensemble du projet de loi actualisant la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense (texte de la commission mixte paritaire)",
+              "en_clair": "Il a voté pour le texte final de la mise à jour du plan de dépenses militaires 2024-2030, qui hausse les moyens de défense. Sans objectif de 3 %. Adopté.",
               "scrutin": "Scrutin n° 7905, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -1015,6 +1186,7 @@
               "institution": "AN",
               "date": "2018-03-27",
               "texte": "L'ensemble du projet de loi relatif à la programmation militaire pour les années 2019 à 2025 et portant diverses dispositions intéressant la défense (première lecture)",
+              "en_clair": "Il a voté pour le plan de dépenses militaires 2019-2025, qui visait un effort de défense de 2 % du PIB en 2025.",
               "scrutin": "Scrutin n° 433, 15e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -1031,6 +1203,7 @@
               "institution": "AN",
               "date": "2023-07-12",
               "texte": "L'ensemble du projet de loi relatif à la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense (texte de la commission mixte paritaire)",
+              "en_clair": "Les députés de son parti ont voté pour le plan de dépenses militaires 2024-2030, qui augmentait les crédits de la défense, avec d'autres objectifs chiffrés.",
               "scrutin": "Scrutin n° 2256, 16e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -1046,10 +1219,15 @@
         {
           "titre": "Mobiliser les avoirs russes gelés pour l'Ukraine",
           "detail": "Pour « faire payer la guerre à la Russie ».",
+          "en_clair": "Après l'invasion de l'Ukraine, de l'argent et des biens russes ont été bloqués en Europe : ce sont les avoirs gelés. Il veut s'en servir pour aider l'Ukraine et « faire payer la guerre à la Russie ».",
           "source": {
             "nom": "Attal président — programme, politique étrangère",
             "url": "https://attalpresident.fr/programme/thematiques/politique-etrangere",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "oui",
+            "phrase": "En 2025, il a voté pour un texte demandant de saisir ces avoirs pour l'Ukraine. Ce texte n'a pas valeur de loi."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -1059,6 +1237,7 @@
               "institution": "AN",
               "date": "2025-03-12",
               "texte": "L'article unique de la proposition de résolution européenne appelant au renforcement du soutien à l'Ukraine",
+              "en_clair": "Il a voté pour une résolution (sans valeur de loi) demandant à l'Union européenne de saisir les avoirs russes gelés pour soutenir l'Ukraine. Adoptée.",
               "scrutin": "Scrutin n° 988, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -1075,6 +1254,7 @@
               "institution": "AN",
               "date": "2025-03-12",
               "texte": "L'amendement n° 5 de Mme Le Grip à l'article unique de la proposition de résolution européenne appelant au renforcement du soutien à l'Ukraine",
+              "en_clair": "Les députés de son parti ont voté un amendement qu'il cosignait : saisir ces avoirs pour l'aide militaire à l'Ukraine. Adopté par 150 voix contre 103. Lui n'a pas voté.",
               "scrutin": "Scrutin n° 981, 17e législature",
               "vote": "pour",
               "sens": "meme_sens",
@@ -1090,10 +1270,15 @@
         {
           "titre": "Étendre le parapluie nucléaire français à l'Europe",
           "detail": "Avec un bouclier européen contre les missiles et les drones.",
+          "en_clair": "La France possède l'arme nucléaire, qui sert à dissuader toute attaque contre ses intérêts vitaux. Il veut étendre cette protection à l'Europe, avec un bouclier européen contre les missiles et les drones.",
           "source": {
             "nom": "Attal président — programme, politique étrangère",
             "url": "https://attalpresident.fr/programme/thematiques/politique-etrangere",
             "date": "2026-12-12"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
