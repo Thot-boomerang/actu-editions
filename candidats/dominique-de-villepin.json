@@ -573,53 +573,111 @@
   ],
   "controverses": [
     {
-      "titre": "Affaire des statuettes reçues au Quai d'Orsay (classée sans suite)",
-      "resume": "Dans « Complément d'enquête » (France 2, 30 avril 2026), le lobbyiste Robert Bourgi a affirmé avoir servi d'intermédiaire pour offrir à Dominique de Villepin, alors ministre des Affaires étrangères (2002-2004), deux statuettes de Napoléon payées par Blaise Compaoré, alors président du Burkina Faso, et par un homme d'affaires italien. Après la diffusion, il les a rendues au Quai d'Orsay ; il a reconnu « une erreur » tout en dénonçant une « volonté de nuire » de l'entourage de Nicolas Sarkozy. Le parquet national financier a ouvert une enquête préliminaire le 19 mai 2026 pour recel de détournement de fonds publics, puis l'a **classée sans suite** le 4 décembre 2026, aucune infraction ne pouvant être caractérisée « avec une force probante suffisante ».",
+      "titre": "Affaire des statuettes de Napoléon reçues au Quai d'Orsay (classée sans suite)",
+      "resume": "Dans « Complément d'enquête » (France 2, 30 avril 2026), le lobbyiste Robert Bourgi a affirmé avoir servi d'intermédiaire pour offrir à Dominique de Villepin, alors ministre des Affaires étrangères (2002-2004), deux statuettes de Napoléon payées par Blaise Compaoré, alors président du Burkina Faso, et par l'homme d'affaires italien Gian Angelo Perrucci ; selon lui, elles auraient coûté 75 000 et 50 000 euros, montants contestés par l'entourage de Dominique de Villepin. Il a rendu les statuettes au Quai d'Orsay le 4 mai 2026.\n\nLe 10 mai 2026, il a reconnu : « C'était une erreur, je n'aurais pas dû les accepter », en ajoutant qu'il n'existait alors « pas d'encadrement de ces situations ». Il a dit ignorer leur provenance réelle et dénoncé une « volonté de nuire » de Robert Bourgi.\n\nLe Parquet national financier a ouvert une enquête préliminaire le 19 mai 2026 pour recel de détournement de fonds publics ; Dominique de Villepin a été entendu en audition libre (sans garde à vue) à la mi-juillet 2026. Le 4 décembre 2026, l'enquête a été **classée sans suite** : selon le procureur financier Pascal Prache, aucune infraction « n'était susceptible d'être caractérisée avec une force probante suffisante », et les faits étaient de toute façon prescrits (trop anciens pour être poursuivis).",
       "sources": [
         {
-          "nom": "franceinfo — Enquête ouverte sur les statuettes",
+          "nom": "franceinfo — Statuettes reçues au Quai d'Orsay par Dominique de Villepin : une enquête ouverte pour recel de détournement de fonds publics",
           "url": "https://www.franceinfo.fr/faits-divers/statuettes-recues-au-quai-d-orsay-par-dominique-de-villepin-une-enquete-ouverte-pour-recel-de-detournement-de-fonds-publics_8016425.html",
           "date": "2026-05-20"
         },
         {
-          "nom": "France 24 (AFP) — Villepin a rendu les statuettes",
+          "nom": "France 24 (AFP) — Villepin a rendu les statuettes qu'il avait reçues en cadeau au Quai d'Orsay, selon son entourage",
           "url": "https://www.france24.com/fr/info-en-continu/20260504-villepin-a-rendu-les-statuettes-qu-il-avait-re%C3%A7ues-en-cadeau-au-quai-d-orsay-selon-son-entourage",
           "date": "2026-05-04"
         },
         {
-          "nom": "CNews — L'enquête classée sans suite",
-          "url": "https://www.cnews.fr/france/2026-12-04/affaire-des-statuettes-lenquete-visant-dominique-de-villepin-classee-sans-suite",
-          "date": "2026-12-04"
+          "nom": "franceinfo — Affaire des statuettes : Dominique de Villepin a été entendu en audition libre mi-juillet",
+          "url": "https://www.franceinfo.fr/politique/affaire-des-statuettes-dominique-de-villepin-a-ete-entendu-en-audition-libre-mi-juillet_8124329.html",
+          "date": "2026-07-27"
         },
         {
-          "nom": "Ouest-France — L'enquête classée sans suite",
-          "url": "https://www.ouest-france.fr/politique/dominique-de-villepin/affaire-des-statuettes-lenquete-visant-dominique-de-villepin-lorsquil-etait-ministre-des-affaires-etrangeres-a-ete-classee-sans-suite-b77e99e0-efda-11f1-bc2f-c3f38f7e51a5",
+          "nom": "La DH (Belga) — France : l'enquête sur les statuettes reçues par Dominique de Villepin classée sans suite",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/04/france-lenquete-sur-les-statuettes-recues-par-dominique-de-villepin-classee-sans-suite-NGLTEWRNQFDZVBQTPI5UE6N3ZA/",
           "date": "2026-12-04"
         }
-      ]
+      ],
+      "categorie": "justice",
+      "statut": "classement",
+      "date": "2026-04-30",
+      "en_clair": "On lui a reproché d'avoir gardé, quand il était ministre, deux statuettes de valeur payées par un chef d'État étranger et un homme d'affaires ; la justice a finalement abandonné l'enquête.",
+      "reponse": "Il a reconnu « une erreur », rendu les statuettes et dénoncé une « volonté de nuire » de Robert Bourgi."
     },
     {
-      "titre": "Affaire Clearstream (relaxé)",
-      "resume": "Dominique de Villepin était poursuivi pour complicité dans une machination visant à faire croire, à l'aide de listings bancaires falsifiés, que Nicolas Sarkozy détenait des comptes occultes. Il a été **relaxé** par le tribunal correctionnel de Paris le 28 janvier 2010, relaxe confirmée par la cour d'appel de Paris le 14 septembre 2011. Il dénonçait un « procès politique » et s'est dit, après l'appel, « plus fort qu'avant ».",
+      "titre": "Affaire Clearstream (relaxé en première instance et en appel)",
+      "resume": "En 2004, de faux listings bancaires de la société luxembourgeoise Clearstream laissaient croire que Nicolas Sarkozy et d'autres personnalités détenaient des comptes cachés. Dominique de Villepin, alors ministre, a été mis en examen en juillet 2007 pour « complicité de dénonciation calomnieuse, recel de vol et d'abus de confiance et complicité d'usage de faux », soupçonné d'avoir participé à cette manipulation ou de l'avoir laissée se poursuivre ; il affirmait : « A aucun moment, je n'ai demandé d'enquête sur des personnalités politiques ».\n\nLe 28 janvier 2010, le tribunal correctionnel de Paris l'a **relaxé** de tous les chefs de poursuite, alors qu'il encourait 18 mois de prison avec sursis et 45 000 euros d'amende. Le parquet a fait appel ; le 14 septembre 2011, la cour d'appel de Paris a confirmé sa relaxe. Après le premier jugement, il avait déclaré : « After an ordeal of many years, my innocence has been recognised » (« Après des années d'épreuve, mon innocence a été reconnue »).",
       "sources": [
         {
-          "nom": "MoneyVox (AFP) — Clearstream : Villepin relaxé",
+          "nom": "La Libre Belgique — Villepin mis en examen",
+          "url": "https://www.lalibre.be/international/2007/07/28/villepin-mis-en-examen-JCTIUMRK2ZG6RKYFV2V65KP6Y4/",
+          "date": "2007-07-28"
+        },
+        {
+          "nom": "The Irish Times — Villepin acquitted in Sarkozy smear case",
+          "url": "https://www.irishtimes.com/news/villepin-acquitted-in-sarkozy-smear-case-1.1243683",
+          "date": "2010-01-29"
+        },
+        {
+          "nom": "Al Jazeera — Ex-French PM's Clearstream acquittal upheld",
+          "url": "https://www.aljazeera.com/news/2011/9/14/ex-french-pms-clearstream-acquittal-upheld",
+          "date": "2011-09-14"
+        },
+        {
+          "nom": "MoneyVox (AFP) — Clearstream : Villepin relaxé, Gergorin jugé coupable",
           "url": "https://www.moneyvox.fr/actu/14701/clearstream-villepin-relaxe-gergorin-juge-coupable",
           "date": "2010-01-28"
-        },
-        {
-          "nom": "Arab News (Reuters) — Appeals court clears Villepin",
-          "url": "https://www.arabnews.com/node/391015",
-          "date": "2011-09-14"
-        },
-        {
-          "nom": "Slate — Clearstream : Villepin relaxé en appel",
-          "url": "https://www.slate.fr/story/43691/clearstream-villepin-relaxe-en-appel",
-          "date": "2011-09-14"
         }
-      ]
+      ],
+      "categorie": "justice",
+      "statut": "relaxe",
+      "date": "2004",
+      "en_clair": "On l'accusait d'avoir participé à un coup monté avec de faux fichiers bancaires pour salir Nicolas Sarkozy ; la justice l'a déclaré non coupable, deux fois.",
+      "reponse": "Il a toujours clamé son innocence, reconnue par la justice en 2010 puis en appel en 2011."
+    },
+    {
+      "titre": "Activités de conseil et conférences rémunérées liées à la Chine",
+      "resume": "Le 4 décembre 2025, la cellule investigation de Radio France a publié une enquête sur ses activités privées depuis son départ de Matignon en 2007. Selon elle, en décembre 2008, des conférences en Chine lui ont été proposées pour 900 000 yuans (environ 94 000 euros à l'époque), payés par les municipalités de Chengdu et Zhengzhou ; l'enquête recense une cinquantaine d'interventions en Chine et sa présence aux conseils consultatifs de plusieurs sociétés financières chinoises (UCRG, Minsheng, Cedarlake). Elle relève aussi ses félicitations publiques au président chinois Xi Jinping.\n\nDominique de Villepin estime que ses activités chinoises représentent 8 à 10 % de son chiffre d'affaires et affirme : « 90% de ces événements sont bénévoles ! » et « Je n'ai jamais travaillé pour des puissances étrangères ». Le 17 décembre 2025, il a rejeté toute complaisance envers Pékin : « Je n'aurais aucun complexe à dire ce que j'ai à dire à la Chine. » Aucune procédure judiciaire n'est liée à ces activités.",
+      "sources": [
+        {
+          "nom": "franceinfo (cellule investigation de Radio France) — Révélations sur les affaires chinoises de Dominique de Villepin",
+          "url": "https://www.franceinfo.fr/enquetes-franceinfo/revelations-sur-les-affaires-chinoises-de-dominique-de-villepin_7656172.html",
+          "date": "2025-12-04"
+        },
+        {
+          "nom": "Le Journal du Dimanche — Accusations de liens avec le Qatar et la Chine : Dominique de Villepin se compare au loup mal-aimé d'Intermarché",
+          "url": "https://www.lejdd.fr/politique/accusations-de-liens-avec-le-qatar-et-la-chine-dominique-de-villepin-se-compare-au-loup-mal-aime-dintermarche-165108",
+          "date": "2025-12-17"
+        }
+      ],
+      "categorie": "argent",
+      "statut": "sans_suite_judiciaire",
+      "date": "2025-12-04",
+      "en_clair": "Des journalistes ont révélé qu'il a été payé pour des conférences et des postes de conseiller liés à la Chine, ce qui pose la question de son indépendance s'il devient président.",
+      "reponse": "Il affirme n'avoir « jamais travaillé pour des puissances étrangères » et que la Chine ne pèse que 8 à 10 % de ses revenus."
+    },
+    {
+      "titre": "Propos sur la « domination financière » dans « Quotidien » (novembre 2023)",
+      "resume": "Invité de l'émission « Quotidien » (TMC) le 23 novembre 2023, Dominique de Villepin a réagi à l'éviction de l'actrice Melissa Barrera du film « Scream VII » après ses messages sur la guerre à Gaza, en évoquant « en filigrane la domination financière sur les médias et le monde de l'art, de la musique, qui pèse lourd ».\n\nDes personnalités, dont l'acteur Richard Berry et le député Meyer Habib, ont jugé ces propos antisémites. BFMTV, qui lui avait attribué à l'antenne le 26 novembre une phrase sur « la finance juive », a présenté ses excuses le 28 novembre pour « une formulation inexacte et malheureuse » : il n'avait pas fait référence à la religion juive. Invité de LCI le 26 novembre 2023, Dominique de Villepin a nié tout antisémitisme. Ces propos n'ont fait l'objet d'aucune procédure judiciaire.",
+      "sources": [
+        {
+          "nom": "The Times of Israel en français (avec l'AFP) — Dominique de Villepin accusé de véhiculer des poncifs antisémites",
+          "url": "https://fr.timesofisrael.com/dominique-de-villepin-accuse-de-vehiculer-des-poncifs-antisemites/",
+          "date": "2023-11-26"
+        },
+        {
+          "nom": "Puremédias — BFMTV présente ses excuses après avoir déformé des propos de Dominique de Villepin",
+          "url": "https://www.ozap.com/actu/-il-denonce-la-domination-de-la-finance-juive-bfmtv-presente-ses-excuses-apres-avoir-deforme-des-propos-de-dominique-de-villepin/639973",
+          "date": "2023-11-28"
+        }
+      ],
+      "categorie": "propos",
+      "statut": "sans_suite_judiciaire",
+      "date": "2023-11-23",
+      "en_clair": "À la télévision, il a parlé d'une « domination financière » sur les médias et la culture, une phrase que certains ont accusée de reprendre un vieux cliché antisémite.",
+      "reponse": "Il nie tout antisémitisme ; BFMTV s'est excusée d'avoir déformé ses propos."
     }
   ],
+  "controverses_verifiees": true,
   "soutiens": [
     {
       "nom": "Laurent de Gaulle",
@@ -798,6 +856,6 @@
     ],
     "note": "La France humaniste : parti non noté par la Chapel Hill Expert Survey 2024 et sans classement publié (pas de page Wikipédia)."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "mis_a_jour": "2026-12-15T07:47:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_2_cropped.jpg » (https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_2_cropped.jpg)"
 }
