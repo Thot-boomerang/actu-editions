@@ -40,10 +40,15 @@
         {
           "titre": "Baisse des droits de succession",
           "detail": "Il promet de baisser les droits de succession « au maximum du possible » pendant le quinquennat ; pas d'impôt de succession sur une entreprise familiale tant que les enfants ne la vendent pas.",
+          "en_clair": "Les droits de succession sont un impôt sur ce qu'on reçoit à la mort d'un proche. Il promet de les baisser le plus possible. Une entreprise familiale n'en paierait pas tant que les enfants la gardent.",
           "source": {
             "nom": "Les Républicains — « Je serai le président qui baissera les impôts de succession »",
             "url": "https://republicains.fr/actualites/2026/08/26/je-serai-le-president-qui-baissera-les-impots-de-succession/",
             "date": "2026-08-26"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Il a voté deux fois pour alléger l'impôt sur certains dons et héritages, mais contre une baisse plus large proposée par un autre groupe."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -53,6 +58,7 @@
               "institution": "Senat",
               "date": "2026-11-23",
               "texte": "PLF 2027 : amendement n° I-1705 (groupe Union nationale pour les territoires) portant de 100 000 à 150 000 euros l'abattement sur les donations et successions entre parents et enfants",
+              "en_clair": "Il a voté contre un amendement d'un autre groupe : la somme transmise sans impôt aux enfants passait de 100 000 à 150 000 euros. Rejeté.",
               "scrutin": "Scrutin n° 155, session 2026-2027",
               "vote": "contre",
               "sens": "nuance",
@@ -69,6 +75,7 @@
               "institution": "Senat",
               "date": "2023-11-25",
               "texte": "PLF 2024 : amendement n° I-1641 rectifié bis présenté par Bruno Retailleau",
+              "en_clair": "Son amendement : pas d'impôt, pour un temps, sur le premier don ou héritage d'un logement neuf acheté en 2024 ou 2025. Adopté.",
               "scrutin": "Scrutin n° 67, session 2023-2024",
               "vote": "pour",
               "sens": "meme_sens",
@@ -85,6 +92,7 @@
               "institution": "Senat",
               "date": "2023-11-25",
               "texte": "PLF 2024 : amendement n° I-168 de la commission des finances",
+              "en_clair": "Un amendement pour ne pas taxer l'argent donné en famille pour acheter son logement principal ou faire des travaux d'économies d'énergie. Adopté.",
               "scrutin": "Scrutin n° 68, session 2023-2024",
               "vote": "pour",
               "sens": "meme_sens",
@@ -100,10 +108,15 @@
         {
           "titre": "Non-remplacement de fonctionnaires",
           "detail": "Ne pas remplacer tous les fonctionnaires partant à la retraite, soit une économie d'« à peu près 250 000 postes » selon lui.",
+          "en_clair": "Chaque année, des fonctionnaires partent à la retraite. Il propose de ne pas tous les remplacer. Selon lui, l'État aurait ainsi à peu près 250 000 postes en moins.",
           "source": {
             "nom": "Les Républicains — « Je serai la surprise de cette élection » (entretien)",
             "url": "https://republicains.fr/actualites/2026/07/01/je-serai-la-surprise-de-cette-election/",
             "date": "2026-07-01"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Un seul vote voisin : en 2025, les sénateurs de son parti ont refusé une baisse de 402 postes proposée par le gouvernement."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -113,6 +126,7 @@
               "institution": "Senat",
               "date": "2025-01-22",
               "texte": "PLF 2025 : amendement n° II-2220 du Gouvernement à l'article 48 (plafonds d'emplois)",
+              "en_clair": "Les sénateurs de son parti ont voté contre un amendement du gouvernement qui retirait 402 postes à des organismes de l'État. Rejeté. Lui était ministre.",
               "scrutin": "Scrutin n° 173, session 2024-2025",
               "vote": "contre",
               "sens": "nuance",
@@ -134,10 +148,15 @@
         {
           "titre": "Seuil « zéro cotisation »",
           "detail": "Mesure présentée par Les Républicains pour « travailler plus et gagner plus » ; le détail figure dans une note technique du parti.",
+          "en_clair": "Les cotisations sont prélevées sur les salaires pour payer la Sécurité sociale et les retraites. Son parti propose un « seuil zéro cotisation », pour que travailler plus rapporte plus. Le détail est dans une note du parti.",
           "source": {
             "nom": "Les Républicains — Nos propositions (consulté le 14 décembre 2026)",
             "url": "https://republicains.fr/nos-propositions/",
             "date": "2026-12-14"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Aucun vote sur les cotisations. Il a voté sur l'impôt des heures supplémentaires : une fois pour, une fois contre."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -147,6 +166,7 @@
               "institution": "Senat",
               "date": "2026-11-29",
               "texte": "PLF 2027 : amendement n° A-5 du Gouvernement en seconde délibération à l'article 2 (heures supplémentaires)",
+              "en_clair": "Il a voté contre une hausse, de 7 500 à 10 000 euros, du plafond d'heures supplémentaires sans impôt sur le revenu, proposée par le gouvernement. Rejeté.",
               "scrutin": "Scrutin n° 205, session 2026-2027",
               "vote": "contre",
               "sens": "nuance",
@@ -163,6 +183,7 @@
               "institution": "Senat",
               "date": "2022-08-03",
               "texte": "Projet de loi portant mesures d'urgence pour la protection du pouvoir d'achat : texte de la commission mixte paritaire",
+              "en_clair": "Il a voté pour une loi large sur le pouvoir d'achat. Elle montait notamment à 7 500 euros le plafond d'heures supplémentaires sans impôt sur le revenu.",
               "scrutin": "Scrutin n° 152, session 2021-2022",
               "vote": "pour",
               "sens": "nuance",
@@ -178,10 +199,15 @@
         {
           "titre": "Revenu d'incitation à l'activité et compte social unique",
           "detail": "Programme des Républicains : un revenu d'incitation à l'activité pour encourager la reprise d'emploi et un compte social unique pour « réduire l'assistance ».",
+          "en_clair": "Son parti propose un « revenu d'incitation à l'activité », pour encourager la reprise d'un emploi. Il propose aussi un « compte social unique », pour « réduire l'assistance ». Le détail de ces deux mesures n'est pas donné.",
           "source": {
             "nom": "Les Républicains — Nos propositions (consulté le 14 décembre 2026)",
             "url": "https://republicains.fr/nos-propositions/",
             "date": "2026-12-14"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Il a voté des textes voisins sur le RSA, une aide aux personnes sans revenu suffisant, mais aucun ne crée ces deux mesures."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -191,6 +217,7 @@
               "institution": "Senat",
               "date": "2023-11-09",
               "texte": "Projet de loi pour le plein emploi : texte de la commission mixte paritaire",
+              "en_clair": "La loi « plein emploi » : les personnes au RSA sont inscrites d'office comme demandeurs d'emploi, avec au moins 15 heures d'activité par semaine.",
               "scrutin": "Scrutin n° 29, session 2023-2024",
               "vote": "pour",
               "sens": "nuance",
@@ -207,6 +234,7 @@
               "institution": "Senat",
               "date": "2022-07-28",
               "texte": "Projet de loi pouvoir d'achat : amendement n° 83 rectifié (Vincent Segouin) à l'article 5",
+              "en_clair": "Un amendement pour limiter la hausse du RSA et de l'ASS, deux aides sociales, à 3,5 % au lieu de 4 %. Rejeté.",
               "scrutin": "Scrutin n° 129, session 2021-2022",
               "vote": "pour",
               "sens": "nuance",
@@ -222,10 +250,15 @@
         {
           "titre": "Travail des seniors",
           "detail": "Programme des Républicains : « libérer le travail des seniors qui ont tous leurs trimestres ».",
+          "en_clair": "Pour partir avec une retraite complète, il faut avoir travaillé un certain nombre de trimestres. Son parti veut « libérer le travail » des seniors qui les ont tous. Le détail n'est pas donné.",
           "source": {
             "nom": "Les Républicains — Nos propositions (consulté le 14 décembre 2026)",
             "url": "https://republicains.fr/nos-propositions/",
             "date": "2026-12-14"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Il a voté la réforme des retraites de 2023, qui contenait des mesures pour l'emploi des seniors. Aucun vote sur cette mesure précise."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -235,6 +268,7 @@
               "institution": "Senat",
               "date": "2023-03-16",
               "texte": "Projet de loi de financement rectificative de la sécurité sociale pour 2023 (réforme des retraites) : texte de la commission mixte paritaire",
+              "en_clair": "Il a voté pour la réforme des retraites de 2023 : âge de départ passé de 62 à 64 ans, avec des mesures pour l'emploi des seniors.",
               "scrutin": "Scrutin n° 251, session 2022-2023",
               "vote": "pour",
               "sens": "nuance",
@@ -251,6 +285,7 @@
               "institution": "Senat",
               "date": "2025-07-10",
               "texte": "Projet de loi transposant les accords nationaux interprofessionnels en faveur de l'emploi des salariés expérimentés : texte de la commission mixte paritaire",
+              "en_clair": "Les sénateurs de son parti ont voté une loi qui crée un contrat pour les chômeurs d'au moins 60 ans. Lui était ministre.",
               "scrutin": "Scrutin n° 353, session 2024-2025",
               "vote": "pour",
               "sens": "nuance",
@@ -272,10 +307,15 @@
         {
           "titre": "Peines minimales obligatoires",
           "detail": "Une « charte de l'ordre républicain » de valeur constitutionnelle instaurerait un droit à la sécurité et rendrait les peines minimales obligatoires.",
+          "en_clair": "Une peine minimale est la plus petite peine qu'un juge peut donner pour un crime ou un délit. Il veut la rendre obligatoire. Ce serait écrit dans la Constitution, dans une « charte de l'ordre républicain ».",
           "source": {
             "nom": "Les Républicains — « En France, la seule cour suprême, c'est le peuple » (entretien au Figaro)",
             "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
             "date": "2026-09-02"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Son seul vote proche : il a voté pour écarter un texte qui créait des peines minimales pour les violences contre policiers et pompiers."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -285,6 +325,7 @@
               "institution": "Senat",
               "date": "2026-12-10",
               "texte": "Proposition de loi visant à instaurer des peines planchers pour les crimes et délits commis contre les membres de la force publique et les pompiers : amendements de suppression de l'article unique",
+              "en_clair": "Il a voté pour supprimer le seul article d'un texte créant des peines minimales pour les violences contre policiers et pompiers. Le texte a été rejeté.",
               "scrutin": "Scrutin n° 260, session 2026-2027",
               "vote": "pour",
               "sens": "nuance",
@@ -300,10 +341,15 @@
         {
           "titre": "Cour disciplinaire de la magistrature",
           "detail": "Remplacer le Conseil supérieur de la magistrature, pour la discipline des magistrats, par une cour comprenant des citoyens tirés au sort, qui pourrait être saisie par les citoyens, les supérieurs hiérarchiques des magistrats ou le ministre de la Justice.",
+          "en_clair": "Aujourd'hui, le Conseil supérieur de la magistrature juge les fautes des juges et des procureurs. Il veut confier ce rôle à une cour où siégeraient aussi des citoyens tirés au sort. Les citoyens pourraient s'y plaindre d'un magistrat.",
           "source": {
             "nom": "Les Républicains — « Il faut créer une cour disciplinaire de la magistrature » (entretien)",
             "url": "https://republicains.fr/actualites/2026/06/06/il-faut-creer-une-cour-disciplinaire-de-la-magistrature/",
             "date": "2026-06-06"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Il a voté une réforme de la responsabilité des magistrats, mais rien qui crée cette cour."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -313,6 +359,7 @@
               "institution": "Senat",
               "date": "2023-06-13",
               "texte": "Projet de loi organique relatif à l'ouverture, la modernisation et la responsabilité du corps judiciaire",
+              "en_clair": "Il a voté pour une loi qui change les règles de responsabilité des magistrats. Elle ne crée pas de cour avec des citoyens tirés au sort.",
               "scrutin": "Scrutin n° 301, session 2022-2023",
               "vote": "pour",
               "sens": "nuance",
@@ -329,6 +376,7 @@
               "institution": "Senat",
               "date": "2023-06-08",
               "texte": "Projet de loi organique sur le corps judiciaire : amendement n° 58 rectifié bis présenté par Bruno Retailleau",
+              "en_clair": "Son amendement : une charte de règles de conduite pour les magistrats, écrite par le Conseil supérieur de la magistrature. Adopté.",
               "scrutin": "Scrutin n° 298, session 2022-2023",
               "vote": "pour",
               "sens": "nuance",
@@ -350,10 +398,15 @@
         {
           "titre": "Fin du droit du sol",
           "detail": "Abolir le droit du sol, mettre fin aux naturalisations automatiques et supprimer le droit au mariage pour les étrangers sous obligation de quitter le territoire (OQTF), via la charte de l'ordre républicain.",
+          "en_clair": "Le droit du sol permet à un enfant né en France de parents étrangers de devenir français, sous conditions. Il veut le supprimer et mettre fin aux naturalisations automatiques. Les étrangers ayant reçu l'ordre de quitter la France (OQTF) ne pourraient plus se marier.",
           "source": {
             "nom": "Les Républicains — « En France, la seule cour suprême, c'est le peuple » (entretien au Figaro)",
             "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
             "date": "2026-09-02"
+          },
+          "bilan_votes": {
+            "reponse": "oui",
+            "phrase": "Il a voté deux fois pour que la nationalité ne soit plus automatique pour ces enfants. Son parti a voté pour interdire le mariage des étrangers en situation irrégulière."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -363,6 +416,7 @@
               "institution": "Senat",
               "date": "2023-11-14",
               "texte": "Projet de loi pour contrôler l'immigration, améliorer l'intégration (première lecture au Sénat)",
+              "en_clair": "Il a voté le texte du Sénat sur l'immigration. Parmi d'autres mesures, il obligeait les enfants nés en France de parents étrangers à demander la nationalité.",
               "scrutin": "Scrutin n° 43, session 2023-2024",
               "vote": "pour",
               "sens": "meme_sens",
@@ -379,6 +433,7 @@
               "institution": "Senat",
               "date": "2023-11-08",
               "texte": "Projet de loi immigration : amendement n° 344 rectifié (Valérie Boyer) à l'article 2 bis, cosigné par Bruno Retailleau",
+              "en_clair": "Un amendement qu'il a signé : pour devenir français par le droit du sol, le demander entre 16 et 18 ans, après dix ans en France. Rejeté.",
               "scrutin": "Scrutin n° 25, session 2023-2024",
               "vote": "pour",
               "sens": "meme_sens",
@@ -395,6 +450,7 @@
               "institution": "Senat",
               "date": "2025-02-20",
               "texte": "Proposition de loi visant à interdire un mariage en France lorsque l'un des futurs époux réside de façon irrégulière sur le territoire",
+              "en_clair": "Les sénateurs de son parti ont voté pour interdire le mariage quand l'un des deux est en situation irrégulière. Lui était ministre.",
               "scrutin": "Scrutin n° 209, session 2024-2025",
               "vote": "pour",
               "sens": "meme_sens",
@@ -410,10 +466,15 @@
         {
           "titre": "Schengen réservé aux Européens",
           "detail": "Libre circulation dans l'espace Schengen pour les seuls Européens et « visas territorialisés » limités au pays qui les délivre.",
+          "en_clair": "L'espace Schengen est une zone de pays européens où l'on passe les frontières sans contrôle. Il veut que seuls les Européens y circulent librement. Un visa donné par un pays ne vaudrait que pour ce pays.",
           "source": {
             "nom": "Les Républicains — « L'espace Schengen doit être réservé aux Européens » (entretien au JDD)",
             "url": "https://republicains.fr/actualites/2026/08/02/lespace-schengen-doit-etre-reserve-aux-europeens/",
             "date": "2026-08-02"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -427,10 +488,15 @@
         {
           "titre": "Centrales nucléaires prolongées à 80 ans",
           "detail": "Fixer d'emblée un horizon de 80 ans aux centrales et confirmer la commande de huit EPR2 supplémentaires dans les deux premières années, si l'avancement des six premiers est satisfaisant.",
+          "en_clair": "Il veut prévoir dès le départ que les centrales nucléaires fonctionnent 80 ans. Dans ses deux premières années, il commanderait huit réacteurs EPR2, un nouveau modèle, en plus des six premiers, si leur chantier avance bien.",
           "source": {
             "nom": "franceinfo — Que proposent les candidats à la présidentielle sur le nucléaire ?",
             "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/construire-de-nouveaux-reacteurs-prolonger-la-duree-de-vie-des-centrales-que-proposent-les-candidats-a-la-presidentielle-sur-le-nucleaire_8318088.html",
             "date": "2026-12-08"
+          },
+          "bilan_votes": {
+            "reponse": "oui",
+            "phrase": "Il a voté deux fois pour la loi qui accélère la construction de réacteurs. Elle ne fixe pas de durée de 80 ans."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -440,6 +506,7 @@
               "institution": "Senat",
               "date": "2023-05-09",
               "texte": "Projet de loi d'accélération des procédures liées à la construction de nouvelles installations nucléaires : texte de la commission mixte paritaire",
+              "en_clair": "Il a voté la loi pour construire plus vite de nouveaux réacteurs. Le Sénat y a retiré l'objectif de baisser la part du nucléaire à 50 %.",
               "scrutin": "Scrutin n° 281, session 2022-2023",
               "vote": "pour",
               "sens": "meme_sens",
@@ -456,6 +523,7 @@
               "institution": "Senat",
               "date": "2023-01-24",
               "texte": "Projet de loi d'accélération du nucléaire (première lecture au Sénat)",
+              "en_clair": "Premier vote du Sénat sur cette même loi pour relancer le nucléaire.",
               "scrutin": "Scrutin n° 110, session 2022-2023",
               "vote": "pour",
               "sens": "meme_sens",
@@ -472,6 +540,7 @@
               "institution": "Senat",
               "date": "2024-10-16",
               "texte": "Proposition de loi portant programmation nationale et simplification normative dans le secteur économique de l'énergie (première lecture)",
+              "en_clair": "Les sénateurs de son parti ont voté un texte prévoyant au moins 14 nouveaux réacteurs EPR2 d'ici 2050. Lui, ministre, n'a pas voté.",
               "scrutin": "Scrutin n° 10, session 2024-2025",
               "vote": "pour",
               "sens": "meme_sens",
@@ -487,10 +556,15 @@
         {
           "titre": "Fin des subventions aux nouvelles capacités éoliennes et solaires",
           "detail": "Programme des Républicains : stopper le subventionnement de nouvelles capacités éoliennes et photovoltaïques et contenir les coûts de réseau.",
+          "en_clair": "Aujourd'hui, l'État aide à financer les nouvelles éoliennes et les nouveaux panneaux solaires. Son parti veut arrêter ces aides pour les nouvelles installations. Il veut aussi limiter le coût du réseau électrique.",
           "source": {
             "nom": "Les Républicains — Nos propositions (consulté le 14 décembre 2026)",
             "url": "https://republicains.fr/nos-propositions/",
             "date": "2026-12-14"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Aucun vote sur les aides aux nouvelles installations. Il a voté des textes voisins, dans des sens différents."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -500,6 +574,7 @@
               "institution": "Senat",
               "date": "2023-02-07",
               "texte": "Projet de loi relatif à l'accélération de la production d'énergies renouvelables : texte de la commission mixte paritaire",
+              "en_clair": "Il a voté contre la loi pour installer plus vite éoliennes et panneaux solaires. Elle ne parle pas d'aides. Le Sénat l'a adoptée.",
               "scrutin": "Scrutin n° 125, session 2022-2023",
               "vote": "contre",
               "sens": "nuance",
@@ -516,6 +591,7 @@
               "institution": "Senat",
               "date": "2022-11-04",
               "texte": "Projet de loi relatif à l'accélération de la production d'énergies renouvelables (première lecture au Sénat)",
+              "en_clair": "Premier vote du Sénat sur cette même loi. Cette fois, il a voté pour.",
               "scrutin": "Scrutin n° 29, session 2022-2023",
               "vote": "pour",
               "sens": "nuance",
@@ -532,6 +608,7 @@
               "institution": "Senat",
               "date": "2026-12-06",
               "texte": "PLF 2027 : amendements de suppression de l'article 82 (dispositifs de soutien aux énergies renouvelables)",
+              "en_clair": "Il a voté « contre » des amendements qui retiraient un article baissant les prix garantis à d'anciennes installations solaires. Il soutenait donc l'article. Amendements rejetés.",
               "scrutin": "Scrutin n° 238, session 2026-2027",
               "vote": "contre",
               "sens": "nuance",
@@ -553,10 +630,15 @@
         {
           "titre": "Mieux payer les professeurs",
           "detail": "Mesure du programme éducation des Républicains, sans chiffrage sur la page du parti.",
+          "en_clair": "Les Républicains, son parti, promettent d'augmenter le salaire des professeurs. La page du parti ne donne aucun chiffre sur cette hausse.",
           "source": {
             "nom": "Les Républicains — Nos propositions (consulté le 14 décembre 2026)",
             "url": "https://republicains.fr/nos-propositions/",
             "date": "2026-12-14"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -564,10 +646,15 @@
         {
           "titre": "« Mille écoles libres dans l'école publique »",
           "detail": "Mesure du programme éducation des Républicains, sans détail sur la page du parti.",
+          "en_clair": "Son parti promet « mille écoles libres dans l'école publique ». La page du parti ne dit pas ce que ces écoles feraient de différent.",
           "source": {
             "nom": "Les Républicains — Nos propositions (consulté le 14 décembre 2026)",
             "url": "https://republicains.fr/nos-propositions/",
             "date": "2026-12-14"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Il a voté pour plus de liberté des écoles en 2023. Mais le détail de cette promesse n'est pas publié."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -577,6 +664,7 @@
               "institution": "Senat",
               "date": "2023-04-11",
               "texte": "Proposition de loi pour une école de la liberté, de l'égalité des chances et de la laïcité (Max Brisson)",
+              "en_clair": "Un texte donnant plus de liberté aux écoles, collèges et lycées (organisation, personnel, moyens) et de l'autorité aux directeurs d'école.",
               "scrutin": "Scrutin n° 271, session 2022-2023",
               "vote": "pour",
               "sens": "nuance",
@@ -598,10 +686,15 @@
         {
           "titre": "Référendum sur un pacte constitutionnel",
           "detail": "Soumettre à référendum dès la rentrée 2027 une révision de la Constitution : référendum ouvert à toute question législative (article 11) et référendum d'initiative partagée avec moitié moins que les 5 millions de signatures actuelles.",
+          "en_clair": "Un référendum, c'est quand les électeurs décident eux-mêmes par un vote. Il veut pouvoir en organiser sur toutes les questions de loi. Un référendum lancé par des élus et des citoyens demanderait deux fois moins de signatures qu'aujourd'hui (5 millions).",
           "source": {
             "nom": "Les Républicains — « En France, la seule cour suprême, c'est le peuple » (entretien au Figaro)",
             "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
             "date": "2026-09-02"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Un seul vote proche : il a voté contre un référendum sur la réforme des retraites. Ce vote ne changeait pas les règles du référendum."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -611,6 +704,7 @@
               "institution": "Senat",
               "date": "2023-03-03",
               "texte": "Motion tendant à soumettre au référendum le projet de loi de financement rectificative de la sécurité sociale pour 2023 (retraites)",
+              "en_clair": "Il a voté contre une motion de la gauche qui demandait un référendum sur la réforme des retraites. Rejetée.",
               "scrutin": "Scrutin n° 139, session 2022-2023",
               "vote": "contre",
               "sens": "nuance",
@@ -626,10 +720,15 @@
         {
           "titre": "« Censurer la censure » du Conseil constitutionnel",
           "detail": "Quand le Conseil constitutionnel censure une loi, le président pourrait la soumettre au peuple par référendum ou au Parlement réuni en Congrès.",
+          "en_clair": "Le Conseil constitutionnel vérifie que les lois respectent la Constitution et peut les annuler. Il veut que le président puisse alors faire revoter la loi par référendum, ou par les députés et sénateurs réunis ensemble.",
           "source": {
             "nom": "Les Républicains — « En France, la seule cour suprême, c'est le peuple » (entretien au Figaro)",
             "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
             "date": "2026-09-02"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -643,10 +742,15 @@
         {
           "titre": "Droit européen sous la Constitution",
           "detail": "Préciser à l'article 88 de la Constitution que le droit européen ne prime sur la loi que s'il respecte la Constitution et la répartition des compétences ; permettre à une loi organique de revenir sur une jurisprudence européenne contraire aux « intérêts fondamentaux » de la France. Il dit ne pas vouloir de « Frexit juridique ».",
+          "en_clair": "Aujourd'hui, le droit européen passe avant les lois françaises. Il veut qu'il ne passe avant que s'il respecte la Constitution. Une loi pourrait écarter une décision de juges européens contraire aux « intérêts fondamentaux » de la France.",
           "source": {
             "nom": "Les Républicains — « En France, la seule cour suprême, c'est le peuple » (entretien au Figaro)",
             "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
             "date": "2026-09-02"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -660,10 +764,15 @@
         {
           "titre": "100 milliards d'euros pour la défense en fin de quinquennat",
           "detail": "Nouveau Livre blanc de la défense dès 2027 et loi de programmation militaire avec une trajectoire « sanctuarisée » pour atteindre 100 milliards d'euros à la fin du quinquennat.",
+          "en_clair": "Une loi de programmation militaire fixe l'argent des armées pour plusieurs années. Il en ferait voter une nouvelle, pour que le budget de la défense atteigne 100 milliards d'euros à la fin de son mandat.",
           "source": {
             "nom": "Les Républicains — « L'unité nationale, première de nos armes » (tribune de Bruno Retailleau)",
             "url": "https://republicains.fr/actualites/2026/07/14/lunite-nationale-premiere-de-nos-armes/",
             "date": "2026-07-14"
+          },
+          "bilan_votes": {
+            "reponse": "oui",
+            "phrase": "Il a voté les deux lois qui augmentent l'argent des armées, en 2023 et en 2026."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -673,6 +782,7 @@
               "institution": "Senat",
               "date": "2026-06-30",
               "texte": "Projet de loi actualisant la programmation militaire pour 2024-2030 : texte de la commission mixte paritaire",
+              "en_clair": "Il a voté la mise à jour de la loi sur l'argent des armées : 36 milliards d'euros de plus sur 2026-2030.",
               "scrutin": "Scrutin n° 323, session 2025-2026",
               "vote": "pour",
               "sens": "meme_sens",
@@ -689,6 +799,7 @@
               "institution": "Senat",
               "date": "2023-07-13",
               "texte": "Projet de loi de programmation militaire 2024-2030 : texte de la commission mixte paritaire",
+              "en_clair": "Il a voté la loi qui prévoit 413,3 milliards d'euros pour les armées de 2024 à 2030.",
               "scrutin": "Scrutin n° 331, session 2022-2023",
               "vote": "pour",
               "sens": "meme_sens",
@@ -704,10 +815,15 @@
         {
           "titre": "Alliances bilatérales européennes",
           "detail": "Rester dans l'OTAN en l'européanisant et constituer un réseau d'alliances bilatérales de défense entre Européens, Royaume-Uni compris ; créer une réserve territorialisée.",
+          "en_clair": "L'OTAN est une alliance militaire entre les États-Unis, le Canada et des pays européens. Il veut y rester, en donnant plus de place aux Européens. Il veut aussi des alliances de défense entre pays européens, Royaume-Uni compris.",
           "source": {
             "nom": "Les Républicains — « L'unité nationale, première de nos armes » (tribune de Bruno Retailleau)",
             "url": "https://republicains.fr/actualites/2026/07/14/lunite-nationale-premiere-de-nos-armes/",
             "date": "2026-07-14"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Il a voté des accords proches, avec l'Allemagne, l'Ukraine et l'OTAN, mais rien sur ce réseau d'alliances européennes."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -717,6 +833,7 @@
               "institution": "Senat",
               "date": "2024-03-13",
               "texte": "Déclaration du Gouvernement sur l'accord de sécurité franco-ukrainien et la situation en Ukraine (article 50-1)",
+              "en_clair": "Un vote sans valeur de loi sur l'accord de sécurité entre la France et l'Ukraine. L'Ukraine n'est pas dans l'Union européenne.",
               "scrutin": "Scrutin n° 155, session 2023-2024",
               "vote": "pour",
               "sens": "nuance",
@@ -733,6 +850,7 @@
               "institution": "Senat",
               "date": "2019-07-03",
               "texte": "Projet de loi autorisant la ratification du traité d'Aix-la-Chapelle sur la coopération et l'intégration franco-allemandes",
+              "en_clair": "Il a voté le traité d'Aix-la-Chapelle entre la France et l'Allemagne, qui porte en partie sur la défense.",
               "scrutin": "Scrutin n° 161, session 2018-2019",
               "vote": "pour",
               "sens": "nuance",
@@ -749,6 +867,7 @@
               "institution": "Senat",
               "date": "2022-07-21",
               "texte": "Projet de loi autorisant la ratification des protocoles d'adhésion de la Finlande et de la Suède à l'OTAN",
+              "en_clair": "Il a voté l'entrée de la Finlande et de la Suède dans l'OTAN.",
               "scrutin": "Scrutin n° 124, session 2021-2022",
               "vote": "pour",
               "sens": "nuance",
