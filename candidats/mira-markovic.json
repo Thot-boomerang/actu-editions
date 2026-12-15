@@ -8,7 +8,66 @@
   "declare_le": "2026-10-02",
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/mira-markovic.jpg",
   "parrainages": null,
-  "en_bref": "Psychologue et élue municipale à Paris, elle a été désignée candidate du Parti animaliste, annoncée le 2 octobre 2026. Elle propose notamment un ministère de la Condition animale indépendant et l'interdiction de la corrida et de la chasse. En 2022, la candidate du parti n'avait réuni que 139 parrainages.",
+  "en_bref": "Mira Markovic est une ancienne psychologue. Elle a cofondé en 2016 le Parti animaliste, un parti qui défend les animaux, et elle en est coprésidente. Elle a été élue conseillère de Paris en 2020. Avec son parti, elle veut créer un ministère de la Condition animale et mettre fin à l'élevage intensif, à la chasse et à la corrida. Son parti a annoncé sa candidature le 2 octobre 2026.",
+  "bio": "Mira Markovic a été psychologue : elle a soigné des personnes pendant 17 ans avant de se consacrer à la cause animale. Peu d'informations publiques existent sur ses origines et ses études.\n\nEn 2016, elle cofonde le Parti animaliste, dont elle est aujourd'hui coprésidente. Ce parti se dit « transpartisan », c'est-à-dire ni de droite ni de gauche. En 2020, elle est élue conseillère de Paris dans le 18e arrondissement, sur la liste « Paris en Commun-Écologie pour Paris ». En 2026, elle dirige la campagne de son parti pour les élections municipales.\n\nLe Parti animaliste a annoncé sa candidature à la présidentielle le 2 octobre 2026. Elle succède à Hélène Thouy, la candidate du parti en 2022, qui n'avait pas obtenu assez de parrainages d'élus. Elle assume une « candidature de témoignage », pour que la cause animale soit présente dans le débat. Son parti avait prévu son premier grand discours de campagne lors de son congrès des 10 ans, le 14 novembre 2026 à Paris.\n\nPour pouvoir se présenter, elle doit réunir les signatures de 500 élus.",
+  "parcours": [
+    {
+      "debut": "2016",
+      "fin": null,
+      "fonction": "Cofondatrice puis coprésidente du Parti animaliste"
+    },
+    {
+      "debut": "2020-06",
+      "fin": "2026",
+      "fonction": "Conseillère de Paris (18e arrondissement), élue sur la liste « Paris en Commun-Écologie pour Paris » (mandat 2020-2026)"
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Ministère des animaux",
+      "position": "Son parti demande la création d'« un ministère indépendant de la Condition animale », chargé de défendre les animaux au gouvernement.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "Élevage, chasse et corrida",
+      "position": "Son parti veut mettre fin à l'élevage intensif, à la chasse et à la corrida.",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      },
+      "axe": "ecologie"
+    },
+    {
+      "sujet": "Alimentation",
+      "position": "Son parti propose de réduire de 40 % la consommation de produits d'origine animale d'ici 2030, puis de 70 % d'ici 2050. Dans les cantines publiques, il veut au moins deux menus végétariens par semaine et une option végétarienne chaque jour.",
+      "evolution": null,
+      "source": {
+        "nom": "Parti animaliste — page d'accueil du site officiel",
+        "url": "https://parti-animaliste.fr/",
+        "date": "2026-12-15"
+      },
+      "axe": "ecologie"
+    },
+    {
+      "sujet": "Alliances politiques",
+      "position": "Aux municipales de 2026, son parti s'est allié à des listes de gauche comme de droite. Elle explique : « Peu importe la couleur politique de l'individu, à partir du moment où il a vraiment envie de faire changer les choses ».",
+      "evolution": null,
+      "source": {
+        "nom": "Reporterre — Pourquoi le Parti animaliste a-t-il accepté d'intégrer des listes de droite ?",
+        "url": "https://reporterre.net/Des-sujets-ni-de-droite-ni-de-gauche-le-Parti-animaliste-fait-une-percee-aux-municipales",
+        "date": "2026-03-26"
+      },
+      "axe": "autres"
+    }
+  ],
   "controverses": [],
   "controverses_verifiees": true,
   "sources": [
@@ -21,6 +80,26 @@
       "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ? (liste au 03/12/2026)",
       "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
       "date": "2026-12-03"
+    },
+    {
+      "nom": "ICI — Présidentielle 2027 : qui sont les candidats déclarés ?",
+      "url": "https://www.ici.fr/infos/politique/presidentielle-2027-qui-sont-les-candidats-declares-1598133",
+      "date": "2026-12-14"
+    },
+    {
+      "nom": "Ville de Paris — fiche d'élue de Douchka Markovic, conseillère de Paris (mandat 2020-2026)",
+      "url": "https://www.paris.fr/pages/douchka-markovic-7941",
+      "date": "2025-04-10"
+    },
+    {
+      "nom": "Parti animaliste — Mira Markovic 2027",
+      "url": "https://parti-animaliste.fr/mira-markovic-2027",
+      "date": "2026-12-15"
+    },
+    {
+      "nom": "Parti animaliste — Congrès des 10 ans du Parti animaliste : un mouvement politique est né (communiqué)",
+      "url": "https://parti-animaliste.fr/news/communique-de-presse/congres-des-10-ans-du-parti-animaliste-un-mouvement-politique-est-ne",
+      "date": "2026-10-22"
     }
   ],
   "positionnement": {
@@ -36,6 +115,6 @@
     },
     "note": "Parti monothématique (cause animale) qui se dit transpartisan : pas de position connue sur l'économie, l'immigration ou l'Europe pour la placer."
   },
-  "mis_a_jour": "2026-12-15T08:26:00+01:00",
+  "mis_a_jour": "2026-12-15T08:54:05+01:00",
   "photo_source": "Photo fournie à la rédaction (source d'origine non précisée)"
 }
