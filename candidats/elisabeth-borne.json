@@ -8,7 +8,123 @@
   "declare_le": null,
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/elisabeth-borne.jpg",
   "parrainages": null,
-  "en_bref": "Ancienne Première ministre (2022-2024), députée du Calvados. Interrogée sur une primaire du bloc central, elle a dit avoir « des idées à porter au débat », sans se déclarer. Le 13 novembre 2026, elle a appelé à un rassemblement « de Bernard Cazeneuve à Xavier Bertrand » et écarté une primaire allant jusqu'à David Lisnard.",
+  "en_bref": "Élisabeth Borne est députée du Calvados. Elle a été Première ministre d'Emmanuel Macron de 2022 à 2024. Elle est membre de Renaissance, le parti du président, mais a quitté sa direction en mai 2026 pour lancer son mouvement, Bâtissons ensemble. Elle veut rassembler « de la gauche réformiste à la droite modérée » et créer une aide de 500 euros par mois pour les jeunes diplômés. Elle n'est pas candidate déclarée.",
+  "bio": "Élisabeth Borne est née le 18 avril 1961 à Paris. Elle a 65 ans. Ingénieure formée à l'École polytechnique et à l'École des ponts et chaussées, elle a fait carrière dans l'administration et les entreprises publiques. Elle a été préfète de la région Poitou-Charentes (2013-2014), directrice du cabinet de la ministre de l'Écologie Ségolène Royal (2014-2015), puis présidente de la RATP, l'entreprise des transports parisiens (2015-2017).\n\nAvec Emmanuel Macron, elle a été ministre des Transports, de la Transition écologique puis du Travail, de 2017 à 2022. Elle a été Première ministre de mai 2022 à janvier 2024, la deuxième femme à occuper ce poste. Élue députée du Calvados en 2022 et réélue en 2024, elle a été ensuite ministre de l'Éducation nationale de décembre 2024 à octobre 2025, puis elle est revenue à l'Assemblée nationale.\n\nEn mai 2026, elle a publié un livre, « Réveillons-nous ! », qui appelle à un « rassemblement républicain et démocrate ». Le même mois, elle a quitté la direction de Renaissance en disant être « en désaccord avec la ligne actuelle » du parti, dirigé par Gabriel Attal, tout en restant adhérente. Elle se consacre à son mouvement, Bâtissons ensemble, qui veut « rassembler au-delà des partis ». À ce moment-là, elle disait qu'une candidature n'était « pas du tout le sens de (sa) démarche ».\n\nElle ne s'est pas déclarée candidate. Interrogée en novembre 2026 sur une primaire du centre et de la droite, elle a répondu : « J'ai des idées à porter au débat. » Elle refuse une primaire qui irait jusqu'à David Lisnard et dit qu'elle ne soutiendrait pas Bruno Retailleau ou David Lisnard s'ils la gagnaient.",
+  "parcours": [
+    {
+      "debut": "2013",
+      "fin": "2014",
+      "fonction": "Préfète de la région Poitou-Charentes et de la Vienne"
+    },
+    {
+      "debut": "2014",
+      "fin": "2015",
+      "fonction": "Directrice du cabinet de Ségolène Royal, ministre de l'Écologie"
+    },
+    {
+      "debut": "2015",
+      "fin": "2017",
+      "fonction": "Présidente-directrice générale de la RATP"
+    },
+    {
+      "debut": "2017",
+      "fin": "2019",
+      "fonction": "Ministre des Transports"
+    },
+    {
+      "debut": "2019",
+      "fin": "2020",
+      "fonction": "Ministre de la Transition écologique et solidaire"
+    },
+    {
+      "debut": "2020",
+      "fin": "2022",
+      "fonction": "Ministre du Travail, de l'Emploi et de l'Insertion"
+    },
+    {
+      "debut": "2022-05-16",
+      "fin": "2024-01",
+      "fonction": "Première ministre"
+    },
+    {
+      "debut": "2024-12",
+      "fin": "2025-10",
+      "fonction": "Ministre d'État, ministre de l'Éducation nationale, de l'Enseignement supérieur et de la Recherche"
+    },
+    {
+      "debut": "2025-11",
+      "fin": null,
+      "fonction": "Députée de la 6e circonscription du Calvados (de retour à l'Assemblée après le gouvernement ; élue en 2022 et 2024)"
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Rassemblement et primaire",
+      "position": "Elle veut rassembler « de la gauche réformiste à la droite modérée, de Bernard Cazeneuve à Xavier Bertrand ou François Baroin ». Elle ne croit pas à « la primaire telle qu'elle est proposée jusqu'à David Lisnard » et estime que le centre n'est pas « une force d'appoint de la droite ».",
+      "evolution": null,
+      "source": {
+        "nom": "franceinfo — Élisabeth Borne écarte une primaire allant jusqu'à David Lisnard en vue de l'élection présidentielle de 2027",
+        "url": "https://www.franceinfo.fr/elections/elisabeth-borne-ecarte-une-primaire-allant-jusqu-a-david-lisnard-en-vue-de-l-election-presidentielle-de-2027_8280728.html",
+        "date": "2026-11-13"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "Jeunes diplômés",
+      "position": "Elle propose une « allocation temporaire de l'ordre de 500 euros par mois, jusqu'à un an » pour les jeunes diplômés en difficulté, sous conditions de ressources et de recherche d'emploi. Elle veut aussi les aider à reprendre une formation après leur premier emploi.",
+      "evolution": null,
+      "source": {
+        "nom": "LCP — Jeunes diplômés : Élisabeth Borne propose une « allocation temporaire » de 500 euros par mois, sous conditions",
+        "url": "https://lcp.fr/actualites/jeunes-diplomes-elisabeth-borne-propose-une-allocation-temporaire-de-500-euros-par-mois",
+        "date": "2026-11-04"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Dépenses publiques",
+      "position": "Elle reproche aux responsables politiques de « laisser filer les dépenses de santé et de retraites, au détriment de la nouvelle génération ». Elle veut « totalement revoir le contrat entre la nation et la jeunesse ».",
+      "evolution": null,
+      "source": {
+        "nom": "LCP — Jeunes diplômés : Élisabeth Borne propose une « allocation temporaire » de 500 euros par mois, sous conditions",
+        "url": "https://lcp.fr/actualites/jeunes-diplomes-elisabeth-borne-propose-une-allocation-temporaire-de-500-euros-par-mois",
+        "date": "2026-11-04"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Europe et défense",
+      "position": "Elle veut bâtir une « Europe puissance », alors que « la guerre est revenue sur le continent européen ». Elle estime que « l'Europe ne doit pas être un espace où nous organisons nos dépendances ».",
+      "evolution": null,
+      "source": {
+        "nom": "MoDem (site du parti) — UR 2026 : intervention d'Élisabeth Borne",
+        "url": "https://www.mouvementdemocrate.fr/universite-de-rentree/ur-2026-intervention-delisabeth-borne-video-8507-video",
+        "date": "2026-09-20"
+      },
+      "axe": "international"
+    },
+    {
+      "sujet": "École",
+      "position": "Elle estime que l'« interdiction brutale » du téléphone portable au lycée a été « une mesure déclencheuse » et qu'elle « mérite d'être interrogée ». Elle dit que « la jeunesse a raison de nous alerter ».",
+      "evolution": null,
+      "source": {
+        "nom": "LCP — Jeunes diplômés : Élisabeth Borne propose une « allocation temporaire » de 500 euros par mois, sous conditions",
+        "url": "https://lcp.fr/actualites/jeunes-diplomes-elisabeth-borne-propose-une-allocation-temporaire-de-500-euros-par-mois",
+        "date": "2026-11-04"
+      },
+      "axe": "services_publics"
+    },
+    {
+      "sujet": "Façon de gouverner",
+      "position": "Elle s'oppose à un « pouvoir solitaire et un peu vertical ». Elle cite le respect du droit international, du Conseil constitutionnel et de la Constitution parmi ses désaccords avec la ligne de Renaissance.",
+      "evolution": null,
+      "source": {
+        "nom": "Blick — Borne se retire de la direction de Renaissance",
+        "url": "https://www.blick.ch/fr/monde/france/france-borne-se-retire-de-la-direction-de-renaissance-id21925935.html",
+        "date": "2026-05-06"
+      },
+      "axe": "autres"
+    }
+  ],
   "controverses": [
     {
       "titre": "Plainte devant la Cour de justice de la République sur les suicides de soignants, classée sans suite",
@@ -69,6 +185,21 @@
       "nom": "LCP — Présidentielle 2027 : la liste des candidats déclarés et potentiels",
       "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
       "date": "2026-12-03"
+    },
+    {
+      "nom": "BFMTV (via Yahoo Actualités) — « Nous ne sommes pas une force d'appoint de la droite » : Élisabeth Borne contre une primaire « du bloc central jusqu'à David Lisnard »",
+      "url": "https://fr.news.yahoo.com/ne-force-dappoint-droite-%C3%A9lisabeth-082514242.html",
+      "date": "2026-11-04"
+    },
+    {
+      "nom": "Sud Radio — La biographie et le CV d'Élisabeth Borne (page sans date)",
+      "url": "https://www.sudradio.fr/la-biographie-et-le-cv-delisabeth-borne",
+      "date": "2026-12-15"
+    },
+    {
+      "nom": "Datan — Fiche de députée d'Élisabeth Borne (page sans date)",
+      "url": "https://datan.fr/deputes/calvados-14/depute_elisabeth-borne",
+      "date": "2026-12-15"
     }
   ],
   "positionnement": {
@@ -89,6 +220,6 @@
       "date": "2026-12-11"
     }
   },
-  "mis_a_jour": "2026-12-15T08:23:00+01:00",
+  "mis_a_jour": "2026-12-15T08:54:47+01:00",
   "photo_source": "Wikimedia Commons — fichier « La_Première_ministre_française_Élisabeth_Borne_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:La_Premi%C3%A8re_ministre_fran%C3%A7aise_%C3%89lisabeth_Borne_%28cropped%29.jpg)"
 }
