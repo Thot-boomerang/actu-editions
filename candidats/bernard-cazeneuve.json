@@ -9,6 +9,61 @@
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/bernard-cazeneuve.jpg",
   "parrainages": null,
   "en_bref": "Ancien Premier ministre (2016-2017) et ancien ministre de l'Intérieur sous François Hollande, il a quitté le PS en 2022 et fondé La Convention. Le 16 juillet 2026, dans Le Parisien, il a dit « présenter sa candidature » et a publié une « Lettre aux Français » de 86 pages, tout en refusant la primaire socialiste. Son entourage a parlé d'une « étape supplémentaire », pas d'une déclaration formelle.",
+  "controverses": [
+    {
+      "titre": "Mort de Rémi Fraisse à Sivens (2014) : sa gestion comme ministre de l'Intérieur critiquée",
+      "resume": "Dans la nuit du 25 au 26 octobre 2014, Rémi Fraisse, militant écologiste de 21 ans, est tué par une grenade offensive lancée par un gendarme lors d'affrontements sur le chantier du barrage de Sivens (Tarn), alors que Bernard Cazeneuve est ministre de l'Intérieur.\n\nAprès la publication par Le Monde et Mediapart d'auditions de gendarmes, il est accusé d'avoir voulu cacher la cause de la mort. Le 13 novembre 2014, il le dément et affirme que ces auditions « n'ont jamais été portés à ma connaissance ». En mai 2017, Jean-Luc Mélenchon le désigne comme « le gars qui s'est occupé de l'assassinat de Rémi Fraisse » ; Bernard Cazeneuve annonce une plainte pour diffamation.\n\nSur le plan judiciaire, le gendarme a bénéficié d'un non-lieu en janvier 2018, confirmé en appel puis en cassation : aucun procès pénal n'a eu lieu. Le 27 février 2025, la Cour européenne des droits de l'homme (CEDH) a condamné la France, c'est-à-dire l'État, pour violation du droit à la vie, en pointant des failles du cadre légal et de la préparation de l'opération. Aucune procédure ne vise Bernard Cazeneuve lui-même.",
+      "sources": [
+        {
+          "nom": "Tendance Ouest (AFP) — Mort de Rémi Fraisse : Cazeneuve se défend d'avoir caché la vérité",
+          "url": "https://www.tendanceouest.com/actualite-84044-paris-afp-mort-de-remi-fraisse-cazeneuve-se-defend-d-avoir-cache-la-verite",
+          "date": "2014-11-13"
+        },
+        {
+          "nom": "Public Sénat — Cazeneuve va porter plainte contre Mélenchon pour diffamation",
+          "url": "https://www.publicsenat.fr/actualites/politique/cazeneuve-va-porter-plainte-contre-melenchon-pour-diffamation-61139",
+          "date": "2017-05-29"
+        },
+        {
+          "nom": "RTBF — France : l'ancien Premier ministre Bernard Cazeneuve va porter plainte contre Mélenchon",
+          "url": "https://www.rtbf.be/article/france-l-ancien-premier-ministre-bernard-cazeneuve-va-porter-plainte-contre-melenchon-9619626",
+          "date": "2017-05-29"
+        },
+        {
+          "nom": "Public Sénat — Mort de Rémi Fraisse : la France condamnée par la CEDH, l'aboutissement d'un long cheminement judiciaire",
+          "url": "https://www.publicsenat.fr/actualites/societe/mort-de-remi-fraisse-la-france-condamnee-par-la-cedh-laboutissement-dun-long-cheminement-judiciaire",
+          "date": "2025-02-27"
+        }
+      ],
+      "categorie": "polemique",
+      "statut": "sans_suite_judiciaire",
+      "date": "2014-10-26",
+      "en_clair": "On lui reproche, comme ministre responsable des gendarmes, la façon dont il a géré la mort d'un jeune manifestant tué par une grenade, et ce qu'il en a dit ensuite.",
+      "reponse": "Il nie avoir voulu cacher quoi que ce soit et a annoncé une plainte pour diffamation contre Jean-Luc Mélenchon, qui l'accusait."
+    },
+    {
+      "titre": "Polémique sur la sécurité lors de l'attentat de Nice (2016)",
+      "resume": "Le 14 juillet 2016, un attentat au camion fait 84 morts sur la promenade des Anglais, à Nice. Bernard Cazeneuve, ministre de l'Intérieur, est accusé par l'opposition de droite d'un dispositif de sécurité insuffisant, et le Front national demande sa démission dès le lendemain. Le 22 juillet 2016, François Hollande lui renouvelle publiquement sa confiance.\n\nSandra Bertin, policière municipale chargée de la vidéosurveillance à Nice, affirme ensuite avoir subi des pressions de personnes liées au ministère de l'Intérieur pour modifier son rapport sur le dispositif policier du soir de l'attentat. Bernard Cazeneuve dénonce « une campagne de vilénies » et annonce une plainte pour diffamation ; le Premier ministre Manuel Valls le défend comme « un homme intègre ». Le gouvernement annonce un rapport de l'Inspection générale de la police nationale (IGPN) sur le dispositif.\n\nAucune procédure ne vise Bernard Cazeneuve lui-même.",
+      "sources": [
+        {
+          "nom": "DH Les Sports+ (AFP) — Hollande affirme son soutien à son ministre de l'Intérieur fragilisé depuis l'attentat de Nice",
+          "url": "https://www.dhnet.be/actu/monde/2016/07/22/hollande-affirme-son-soutien-a-son-ministre-de-linterieur-fragilise-depuis-lattentat-de-nice-KT7BRBIAYVE63HOFI5IKHONCSE/",
+          "date": "2016-07-22"
+        },
+        {
+          "nom": "Tendance Ouest (AFP) — Nice : face à la polémique, Hollande et Valls montent au créneau",
+          "url": "https://www.tendanceouest.com/actualite-190267-paris-afp-nice-face-a-la-polemique-hollande-et-valls-montent-au-creneau",
+          "date": "2016-07-25"
+        }
+      ],
+      "categorie": "polemique",
+      "statut": "sans_suite_judiciaire",
+      "date": "2016-07",
+      "en_clair": "On lui a reproché, comme ministre chargé de la police, un manque de policiers le soir de l'attentat de Nice et des pressions pour modifier un rapport, ce qu'il conteste.",
+      "reponse": "Il dénonce « une campagne de vilénies » et a annoncé une plainte pour diffamation contre la policière qui l'accusait."
+    }
+  ],
+  "controverses_verifiees": true,
   "sources": [
     {
       "nom": "Ouest-France — Bernard Cazeneuve « présente sa candidature » mais ne participera pas à la primaire socialiste",
@@ -69,6 +124,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "mis_a_jour": "2026-12-15T07:38:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « Bernard_Cazeneuve,_(42399145362)_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:Bernard_Cazeneuve%2C_%2842399145362%29_%28cropped%29.jpg)"
 }
