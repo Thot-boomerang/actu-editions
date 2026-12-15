@@ -9,6 +9,35 @@
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/matthieu-pigasse.jpg",
   "parrainages": null,
   "en_bref": "Banquier d'affaires et patron de presse (Combat, Les Inrockuptibles, Radio Nova). Il se dit « disponible pour la gauche » et « ne ferme aucune porte », mais n'a pas participé à la primaire sociale-démocrate. Ses ambitions semblent en retrait depuis l'automne 2026.",
+  "controverses": [
+    {
+      "titre": "Contrat de la dette du Venezuela obtenu sans mise en concurrence",
+      "resume": "Matthieu Pigasse dirige le bureau parisien de la banque d'affaires américaine Centerview Partners. En mai 2026, le Venezuela, dirigé par Delcy Rodríguez, confie à Centerview le conseil pour restructurer sa dette, évaluée à plus de 150 milliards de dollars. Selon Reuters (27 mai 2026), le choix s'est fait « sans procédure de mise en concurrence formelle », d'après huit sources, et Matthieu Pigasse y a joué un rôle clé ; cela soulève, selon l'agence, des interrogations sur l'équité et la transparence de l'attribution.\n\nLe 4 décembre 2026, la cellule investigation de Radio France revient sur les réseaux qui ont mené à ce contrat : selon elle, la commission pourrait atteindre 240 millions de dollars, et l'ancien émissaire de Donald Trump Mauricio Claver-Carone reconnaît avoir défendu Centerview auprès de Delcy Rodríguez. Une ONG vénézuélienne, Transparencia Venezuela, demande un audit. Aucune procédure judiciaire n'est engagée.\n\nMatthieu Pigasse a déclaré à Reuters : « Je connais Delcy Rodriguez et travaille avec elle depuis 15 ans ». Centerview affirme avoir été choisie pour la compétence de son équipe et dit que Mauricio Claver-Carone n'a pas participé à sa proposition.",
+      "sources": [
+        {
+          "nom": "BFM Bourse (Reuters) — Venezuela : Pigasse a joué un rôle clé dans l'attribution à Centerview d'un contrat sur la dette",
+          "url": "https://www.tradingsat.com/actualites/marches-financiers/marche-venezuela-pigasse-a-joue-un-role-cle-dans-l-attribution-a-centerview-d-un-contrat-sur-la-dette-1163980.html",
+          "date": "2026-05-28"
+        },
+        {
+          "nom": "franceinfo (cellule investigation de Radio France) — Matthieu Pigasse : les réseaux du « banquier de gauche » au pays de Trump",
+          "url": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-matthieu-pigasse-les-reseaux-du-banquier-de-gauche-au-pays-de-trump_8313234.html",
+          "date": "2026-12-04"
+        },
+        {
+          "nom": "franceinfo — Le Venezuela confie sa dette colossale au banquier français Matthieu Pigasse",
+          "url": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/le-venezuela-confie-sa-dette-colossale-au-banquier-francais-matthieu-pigasse_8001029.html",
+          "date": "2026-05-27"
+        }
+      ],
+      "categorie": "polemique",
+      "statut": "sans_suite_judiciaire",
+      "date": "2026-05",
+      "en_clair": "Sa banque a obtenu un très gros contrat pour aider le Venezuela à gérer ses dettes, sans que d'autres banques puissent se présenter, grâce à ses liens avec la dirigeante du pays.",
+      "reponse": "Il dit connaître la dirigeante vénézuélienne depuis 15 ans et affirme qu'« on ne peut pas dire » qu'il travaille pour les intérêts américains."
+    }
+  ],
+  "controverses_verifiees": true,
   "sources": [
     {
       "nom": "France 24 (AFP) — Vacances luxueuses, primaire : les ambitions présidentielles de Pigasse contrariées",
@@ -59,6 +88,6 @@
     ],
     "note": "Candidat sans étiquette : pas de note d'experts ni de classement de parti."
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "mis_a_jour": "2026-12-15T08:27:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « Eurocks2026_TDM_MP_NathanFabry.jpg » (https://commons.wikimedia.org/wiki/File:Eurocks2026_TDM_MP_NathanFabry.jpg)"
 }
