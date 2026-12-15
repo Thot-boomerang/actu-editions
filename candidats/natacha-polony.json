@@ -8,7 +8,130 @@
   "declare_le": "2026-10-14",
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/natacha-polony.jpg",
   "parrainages": null,
-  "en_bref": "Journaliste et essayiste, ancienne directrice de la rédaction de Marianne (2018-2024). Elle a annoncé sa candidature le 14 octobre 2026 sur France Inter, avec un projet centré sur la souveraineté et la production nationale. Elle est soutenue par Jean-Pierre Chevènement, le MRC et République souveraine. Elle est autour de 1 à 3 % dans les sondages.",
+  "en_bref": "Natacha Polony est journaliste et essayiste. Elle a dirigé la rédaction du magazine Marianne de 2018 à 2024. Elle n'appartient à aucun parti et a lancé son propre mouvement, « Nous sommes la France ». Elle veut relancer la production en France, augmenter les salaires nets de 250 euros par mois et mieux former et payer les professeurs. Elle a annoncé sa candidature le 14 octobre 2026 sur France Inter.",
+  "bio": "Natacha Polony est née le 15 avril 1975 à Paris. Elle a obtenu l'agrégation de lettres modernes (un concours pour devenir professeur) en 1999 et a brièvement enseigné le français dans un lycée de Seine-Saint-Denis. Elle est ensuite devenue journaliste, spécialiste de l'éducation, à Marianne puis au Figaro, avant d'être chroniqueuse à la télévision et à la radio. De 2018 à 2024, elle a dirigé la rédaction de l'hebdomadaire Marianne. Elle dirige aussi la revue L'Audace !.\n\nEn 2001, elle s'est engagée au Mouvement des citoyens, le parti de Jean-Pierre Chevènement, ancien ministre de gauche. En 2002, elle a été candidate aux élections législatives à Paris et a obtenu 2,24 % des voix. Elle n'a jamais eu de mandat d'élue.\n\nEn septembre 2026, elle a lancé un mouvement pour rassembler les « orphelins de la politique », sous le slogan « Nous sommes la France ». Elle a annoncé sa candidature le 14 octobre 2026 sur France Inter : « Nous sommes dans le chaos, j'estime que la situation m'oblige, donc oui, je suis candidate à l'élection présidentielle. » Elle dit vouloir une « candidature de rassemblement » et une politique centrée sur la production en France. Le 1er novembre 2026, elle a annoncé avoir reçu le soutien de Jean-Pierre Chevènement.\n\nElle a tenu son premier grand meeting le 12 décembre 2026 à Paris, où elle a présenté 15 mesures. Comme tous les candidats, elle doit réunir 500 signatures d'élus (les « parrainages ») pour pouvoir se présenter.",
+  "parcours": [
+    {
+      "debut": "1999",
+      "fin": "2000",
+      "fonction": "Professeure de lettres stagiaire dans un lycée d'Épinay-sur-Seine"
+    },
+    {
+      "debut": "2002",
+      "fin": "2002",
+      "fonction": "Candidate aux élections législatives à Paris pour le Pôle républicain (2,24 %)"
+    },
+    {
+      "debut": "2002",
+      "fin": "2009",
+      "fonction": "Journaliste à Marianne (rubrique éducation)"
+    },
+    {
+      "debut": "2009",
+      "fin": "2011",
+      "fonction": "Journaliste au Figaro (rubrique éducation)"
+    },
+    {
+      "debut": "2018",
+      "fin": "2024",
+      "fonction": "Directrice de la rédaction de l'hebdomadaire Marianne"
+    },
+    {
+      "debut": "2026-10-14",
+      "fin": null,
+      "fonction": "Candidate déclarée à l'élection présidentielle de 2027 (« Nous sommes la France »)"
+    }
+  ],
+  "positions": [
+    {
+      "sujet": "Production en France",
+      "position": "Elle veut un « état d'urgence de la production ». Elle propose de donner la priorité aux produits français dans les achats de l'État et de mettre fin aux aides aux entreprises qui ne produisent pas en France.",
+      "evolution": null,
+      "source": {
+        "nom": "LCP — « Oui, je suis candidate à la présidentielle », annonce Natacha Polony",
+        "url": "https://lcp.fr/actualites/natacha-polony-annonce-sa-candidature-a-l-election-presidentielle-443808",
+        "date": "2026-10-14"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Salaires",
+      "position": "Elle propose d'augmenter les salaires nets de 250 euros par mois pour les salariés gagnant jusqu'à 4 500 euros brut. Ce serait financé en remplaçant une partie des cotisations par une CSG (un impôt prélevé sur tous les revenus) élargie.",
+      "evolution": null,
+      "source": {
+        "nom": "Natacha Polony 2027 (site de campagne) — Les 15 mesures",
+        "url": "https://www.npolony.fr/",
+        "date": "2026-12-15"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "École",
+      "position": "Elle veut recréer les Écoles normales pour former les professeurs, avec 100 heures de formation par an, et augmenter leur salaire d'au moins 20 %. Elle propose aussi des examens nationaux anonymes du collège à la terminale.",
+      "evolution": null,
+      "source": {
+        "nom": "Natacha Polony 2027 (site de campagne) — Les 15 mesures",
+        "url": "https://www.npolony.fr/",
+        "date": "2026-12-15"
+      },
+      "axe": "services_publics"
+    },
+    {
+      "sujet": "Déserts médicaux",
+      "position": "Elle propose d'envoyer 20 000 médecins dans les zones qui en manquent, grâce à un service obligatoire de trois ans dans les territoires.",
+      "evolution": null,
+      "source": {
+        "nom": "Natacha Polony 2027 (site de campagne) — Les 15 mesures",
+        "url": "https://www.npolony.fr/",
+        "date": "2026-12-15"
+      },
+      "axe": "services_publics"
+    },
+    {
+      "sujet": "Sécurité",
+      "position": "Elle veut des peines de prison ferme appliquées tout de suite dès la première condamnation pour violence ou pour trafic de drogue.",
+      "evolution": null,
+      "source": {
+        "nom": "Natacha Polony 2027 (site de campagne) — Les 15 mesures",
+        "url": "https://www.npolony.fr/",
+        "date": "2026-12-15"
+      },
+      "axe": "securite"
+    },
+    {
+      "sujet": "Immigration",
+      "position": "Elle propose un « Grand Plan immigration » qui encadrerait le regroupement familial, le droit d'asile et la délivrance des visas.",
+      "evolution": null,
+      "source": {
+        "nom": "Natacha Polony 2027 (site de campagne) — Les 15 mesures",
+        "url": "https://www.npolony.fr/",
+        "date": "2026-12-15"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "Référendum d'initiative citoyenne",
+      "position": "Elle veut créer le référendum d'initiative citoyenne (RIC) : avec assez de signatures, les citoyens pourraient proposer une loi, en supprimer une récente ou modifier la Constitution.",
+      "evolution": null,
+      "source": {
+        "nom": "Natacha Polony 2027 (site de campagne) — Les 15 mesures",
+        "url": "https://www.npolony.fr/",
+        "date": "2026-12-15"
+      },
+      "axe": "autres"
+    },
+    {
+      "sujet": "Eau",
+      "position": "Elle propose un « Grand Plan Eau » : rénover les réseaux, réutiliser les eaux usées et garantir l'eau potable 24 heures sur 24 dans les outre-mer d'ici 2032.",
+      "evolution": null,
+      "source": {
+        "nom": "Natacha Polony 2027 (site de campagne) — Les 15 mesures",
+        "url": "https://www.npolony.fr/",
+        "date": "2026-12-15"
+      },
+      "axe": "ecologie"
+    }
+  ],
   "controverses": [
     {
       "titre": "Propos sur le génocide des Tutsi au Rwanda : relaxée en 2022",
@@ -53,6 +176,21 @@
       "nom": "LCP — « Oui, je suis candidate à la présidentielle », annonce Natacha Polony",
       "url": "https://lcp.fr/actualites/natacha-polony-annonce-sa-candidature-a-l-election-presidentielle-443808",
       "date": "2026-10-14"
+    },
+    {
+      "nom": "Sud Radio — La biographie et le CV de Natacha Polony (page sans date)",
+      "url": "https://www.sudradio.fr/la-biographie-et-le-cv-de-natacha-polony",
+      "date": "2026-12-15"
+    },
+    {
+      "nom": "Ma Commune Info — Présidentielle : Jean-Pierre Chevènement apporte son soutien à la candidature de Natacha Polony",
+      "url": "https://www.macommune.info/presidentielle-jean-pierre-chevenement-apporte-son-soutien-a-la-candidature-de-natacha-polony/",
+      "date": "2026-11-01"
+    },
+    {
+      "nom": "Natacha Polony 2027 (site de campagne) — Nous sommes la France",
+      "url": "https://www.npolony.fr/",
+      "date": "2026-12-15"
     }
   ],
   "positionnement": {
@@ -93,6 +231,6 @@
     ],
     "note": "Candidat sans étiquette : pas de note d'experts ni de classement de parti."
   },
-  "mis_a_jour": "2026-12-15T07:47:00+01:00",
+  "mis_a_jour": "2026-12-15T08:42:04+01:00",
   "photo_source": "Wikimedia Commons — fichier « Natacha_Polony_Cannes_2015.jpg » (https://commons.wikimedia.org/wiki/File:Natacha_Polony_Cannes_2015.jpg)"
 }
