@@ -1185,8 +1185,86 @@
   ],
   "controverses": [
     {
-      "titre": "Messages antisémites relayés sur ses comptes Facebook (décembre 2026)",
-      "resume": "Le 9 décembre 2026, Mediapart a publié une enquête recensant au moins six messages antisémites ou complotistes relayés entre juin et septembre 2026 sur les comptes Facebook officiel et personnel de Jean-Luc Mélenchon ; la plupart ont été supprimés. L'enquête n'établit pas qu'il en est l'auteur. LFI parle d'« erreurs » de partage commises par ses modérateurs, sans intention malveillante, et Jean-Luc Mélenchon a dénoncé une « campagne d'accusation d'antisémitisme ».",
+      "titre": "Condamnation après la perquisition au siège de LFI",
+      "resume": "Le 16 octobre 2018, des perquisitions ont été menées au siège de La France insoumise, dans le cadre de deux enquêtes du parquet de Paris (comptes de la campagne présidentielle de 2017 et emploi d'assistants d'eurodéputés). Des altercations ont alors opposé des responsables insoumis aux policiers et au magistrat présents.\n\nLe 9 décembre 2019, le tribunal correctionnel de Bobigny a condamné Jean-Luc Mélenchon à trois mois de prison avec sursis et 8 000 euros d'amende, notamment pour rébellion et provocation à la rébellion, en suivant les réquisitions du parquet. Quatre de ses proches ont été condamnés à des amendes ; Alexis Corbière a été relaxé.\n\nJean-Luc Mélenchon a qualifié la décision de « jugement politique » et a annoncé le jour même qu'il ne ferait pas appel : la condamnation est donc définitive.",
+      "sources": [
+        {
+          "nom": "Public Sénat (AFP) — Mélenchon condamné à trois mois avec sursis pour la perquisition houleuse à LFI",
+          "url": "https://www.publicsenat.fr/actualites/politique/melenchon-condamne-a-trois-mois-avec-sursis-pour-la-perquisition-houleuse-a-lfi",
+          "date": "2019-12-09"
+        },
+        {
+          "nom": "Public Sénat — Perquisition à LFI : Jean-Luc Mélenchon condamné à trois mois de prison avec sursis",
+          "url": "https://www.publicsenat.fr/actualites/politique/perquisition-a-lfi-jean-luc-melenchon-condamne-a-trois-mois-de-prison-avec-sursis",
+          "date": "2019-12-09"
+        },
+        {
+          "nom": "Le Parisien — Jean-Luc Mélenchon condamné à trois mois de prison avec sursis pour rébellion et provocation",
+          "url": "https://www.leparisien.fr/politique/jean-luc-melenchon-condamne-a-trois-mois-de-prison-avec-sursis-pour-rebellion-et-provocation-09-12-2019-8212674.php",
+          "date": "2019-12-09"
+        }
+      ],
+      "categorie": "justice",
+      "statut": "condamnation_definitive",
+      "date": "2018-10-16",
+      "en_clair": "Il a été condamné pour s'être opposé avec force, et avoir poussé d'autres à le faire, aux policiers et au magistrat venus fouiller les locaux de son parti, La France insoumise (LFI).",
+      "reponse": "Il a parlé d'un « jugement politique » mais n'a pas fait appel."
+    },
+    {
+      "titre": "Enquête sur les comptes de sa campagne présidentielle de 2017",
+      "resume": "En avril 2018, le parquet de Paris a ouvert une enquête sur les comptes de la campagne présidentielle 2017 de Jean-Luc Mélenchon, après des signalements de la Commission nationale des comptes de campagne (CNCCFP) puis de Tracfin, le service anti-blanchiment de Bercy ; le dossier a ensuite été confié à des juges d'instruction. Les enquêteurs soupçonnent notamment la société Mediascop, dirigée par Sophia Chikirou, d'avoir surfacturé certaines prestations, ce qui pourrait constituer une escroquerie au préjudice de l'État, qui rembourse une partie des dépenses de campagne.\n\nSelon l'AFP (1er juin 2026), l'instruction est terminée depuis début mai 2026, avec quatre mises en examen : l'association L'Ère du peuple, la mandataire financière de la campagne, le député Bastien Lachaud et Sophia Chikirou. **Jean-Luc Mélenchon n'a été ni entendu par les juges ni mis en examen.** Le parquet doit maintenant prendre ses réquisitions, puis les juges décideront d'un éventuel procès. Les personnes mises en examen sont présumées innocentes.\n\nLFI affirme qu'il n'y aura « aucun procès » et qu'une contre-expertise demandée par Mediascop a montré qu'il n'y avait eu aucune surfacturation.",
+      "sources": [
+        {
+          "nom": "La Gazette France (AFP) — Comptes de campagne 2017 de LFI : fin des investigations à Paris",
+          "url": "https://www.lagazettefrance.fr/article/comptes-de-campagne-2017-de-lfi-fin-des-investigations-a-paris",
+          "date": "2026-06-01"
+        },
+        {
+          "nom": "Le Club des juristes — Quatre mises en examen dans l'affaire des comptes de campagne de LFI de 2017",
+          "url": "https://www.leclubdesjuristes.com/en-bref/quatre-mises-en-examen-dans-laffaire-des-comptes-de-campagnes-de-lfi-de-2017-16141/",
+          "date": "2026-06-02"
+        }
+      ],
+      "categorie": "justice",
+      "statut": "enquete",
+      "date": "2018-04",
+      "en_clair": "La justice cherche à savoir si des dépenses de sa campagne de 2017, en partie remboursées par l'État, ont été gonflées ; plusieurs de ses proches sont poursuivis, mais lui-même ne l'est pas.",
+      "reponse": "LFI nie toute surfacturation et affirme qu'il n'y aura aucun procès."
+    },
+    {
+      "titre": "Enquête sur ses assistants au Parlement européen (close sans mise en examen)",
+      "resume": "Le 22 mars 2017, le parquet de Paris a ouvert une enquête pour abus de confiance visant une vingtaine d'eurodéputés de tous bords, après un signalement de l'eurodéputée FN Sophie Montel. Le 18 juillet 2017, l'enquête a été élargie à Jean-Luc Mélenchon, eurodéputé de 2009 à 2017, et à quatre de ses anciens assistants : il s'agissait de vérifier si de l'argent du Parlement européen destiné à payer ses assistants avait servi à rémunérer des personnes travaillant en fait pour son parti. Le dossier a ensuite été confié à des juges d'instruction, et des perquisitions ont eu lieu le 16 octobre 2018.\n\nSelon l'AFP (1er juin 2026), ce dossier « dit des assistants parlementaires » a été récemment clôturé **sans qu'aucune personne soit mise en examen**.\n\nJean-Luc Mélenchon a toujours contesté : en juillet 2017, il a affirmé qu'« aucun de mes assistants n'a jamais exercé aucune responsabilité politique » et annoncé une plainte pour « dénonciation calomnieuse » contre Sophie Montel.",
+      "sources": [
+        {
+          "nom": "Public Sénat (AFP) — Assistants d'eurodéputés : l'enquête élargie à Jean-Luc Mélenchon",
+          "url": "https://www.publicsenat.fr/actualites/politique/assistants-d-eurodeputes-l-enquete-elargie-a-jean-luc-melenchon-76177",
+          "date": "2017-07-18"
+        },
+        {
+          "nom": "Public Sénat (AFP) — Assistants d'eurodéputés : Mélenchon va porter plainte pour « dénonciation calomnieuse »",
+          "url": "https://www.publicsenat.fr/actualites/politique/assistants-d-eurodeputes-melenchon-va-porter-plainte-pour-denonciation-calomnieuse",
+          "date": "2017-07-19"
+        },
+        {
+          "nom": "La Gazette France (AFP) — Comptes de campagne 2017 de LFI : fin des investigations à Paris",
+          "url": "https://www.lagazettefrance.fr/article/comptes-de-campagne-2017-de-lfi-fin-des-investigations-a-paris",
+          "date": "2026-06-01"
+        },
+        {
+          "nom": "Le Club des juristes — Quatre mises en examen dans l'affaire des comptes de campagne de LFI de 2017",
+          "url": "https://www.leclubdesjuristes.com/en-bref/quatre-mises-en-examen-dans-laffaire-des-comptes-de-campagnes-de-lfi-de-2017-16141/",
+          "date": "2026-06-02"
+        }
+      ],
+      "categorie": "justice",
+      "statut": "non_lieu",
+      "date": "2017-07-18",
+      "en_clair": "La justice a cherché à savoir s'il avait payé avec l'argent du Parlement européen des assistants qui travaillaient en fait pour son parti ; l'enquête s'est terminée sans que personne soit poursuivi.",
+      "reponse": "Il a toujours nié et avait porté plainte pour dénonciation calomnieuse contre l'élue qui l'avait signalé."
+    },
+    {
+      "titre": "Messages antisémites relayés sur ses comptes Facebook",
+      "resume": "Le 9 décembre 2026, Mediapart a publié une enquête recensant au moins six messages antisémites ou complotistes partagés entre juin et septembre 2026 sur les comptes Facebook de Jean-Luc Mélenchon : quatre sur sa page officielle et deux sur sa page personnelle. La plupart ont été supprimés sans explication. Il n'est pas accusé d'avoir écrit ces messages, qui venaient d'autres comptes.\n\nLFI attribue ces partages à des « erreurs » de modérateurs et affirme qu'« aucune de ces erreurs n'était malveillante ». Jean-Luc Mélenchon s'est dit sur X « triste de voir Mediapart relayer la campagne d'accusation d'antisémitisme contre moi ». Des responsables de gauche, dont l'écologiste Marine Tondelier, ont appelé à la vigilance.",
       "sources": [
         {
           "nom": "franceinfo — Ce que l'on sait des messages antisémites relayés sur les comptes Facebook de Jean-Luc Mélenchon",
@@ -1194,29 +1272,40 @@
           "date": "2026-12-10"
         },
         {
-          "nom": "Public Sénat — 67 % des adhérents écologistes approuvent la coalition avec LFI",
-          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
-          "date": "2026-12-13"
+          "nom": "LCP — Mediapart accuse les comptes Facebook de Jean-Luc Mélenchon d'avoir partagé des publications antisémites",
+          "url": "https://www.lcp.fr/actualites/mediapart-accuse-les-comptes-facebook-de-jean-luc-melenchon-d-avoir-partage-des",
+          "date": "2026-12-10"
         }
-      ]
+      ],
+      "categorie": "polemique",
+      "statut": "sans_suite_judiciaire",
+      "date": "2026-12-09",
+      "en_clair": "Des messages hostiles aux juifs ont été partagés depuis ses pages Facebook ; son équipe dit que ce sont des erreurs de manipulation.",
+      "reponse": "Son équipe parle d'erreurs sans intention de nuire, et il dénonce une campagne d'accusation d'antisémitisme contre lui."
     },
     {
-      "titre": "Condamnation après la perquisition au siège de LFI (2018-2019)",
-      "resume": "Lors des perquisitions du 16 octobre 2018 au siège de La France insoumise, menées dans le cadre d'enquêtes judiciaires, des altercations ont opposé des insoumis aux policiers et au parquet. Le 9 décembre 2019, le tribunal correctionnel de Bobigny a condamné Jean-Luc Mélenchon à trois mois de prison avec sursis et 8 000 euros d'amende pour intimidation et rébellion. Il a dénoncé « un jugement politique ».",
+      "titre": "Plaisanterie sur la prononciation du nom « Epstein »",
+      "resume": "Le 26 février 2026, lors d'un meeting à Lyon en soutien à la candidate LFI aux municipales, Jean-Luc Mélenchon a ironisé sur la prononciation du nom de Jeffrey Epstein : « Je voulais dire ‘’Epstine’’ pardon, ça fait plus russe ‘’Epstine’’ ». Ces propos lui ont valu des accusations d'antisémitisme, notamment de la part de Fabien Roussel (PCF), Olivier Faure (PS) et Marine Tondelier (Les Écologistes).\n\nIl s'est d'abord défendu sur X en expliquant avoir ironisé sur la volonté de « russifier » le problème. Quelques jours plus tard, après avoir aussi déformé le nom de Raphaël Glucksmann lors d'un meeting à Perpignan, il s'est excusé le 2 mars 2026 : « J'en suis le premier désolé pensant à ceux que cela blesse », ajoutant : « On ne m'y reprendra pas ».",
       "sources": [
         {
-          "nom": "Le Parisien — Jean-Luc Mélenchon condamné à trois mois de prison avec sursis pour rébellion et provocation",
-          "url": "https://www.leparisien.fr/politique/jean-luc-melenchon-condamne-a-trois-mois-de-prison-avec-sursis-pour-rebellion-et-provocation-09-12-2019-8212674.php",
-          "date": "2019-12-09"
+          "nom": "Public Sénat — « Epstine » : Jean-Luc Mélenchon a-t-il enterré la perspective d'une gauche unie ?",
+          "url": "https://www.publicsenat.fr/actualites/politique/epstine-jean-luc-melenchon-a-t-il-enterre-la-perspective-dune-gauche-unie",
+          "date": "2026-02-27"
         },
         {
-          "nom": "20 Minutes — Des altercations entre Insoumis et policiers pendant les perquisitions",
-          "url": "https://www.20minutes.fr/politique/2355687-20181017-video-perquisitions-chez-melenchon-lfi-images-altercations-policiers",
-          "date": "2018-10-17"
+          "nom": "La Libre Belgique (AFP) — Mélenchon, comparé à Jean-Marie Le Pen, s'excuse d'avoir « déformé par erreur » le nom de Glucksmann",
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/03/02/melenchon-compare-a-jean-marie-le-pen-sexcuse-davoir-deforme-par-erreur-le-nom-de-glucksmann-JGXG3MHL5JGQ5NWZRCV3M4LLTY/",
+          "date": "2026-03-02"
         }
-      ]
+      ],
+      "categorie": "propos",
+      "statut": "sans_suite_judiciaire",
+      "date": "2026-02-26",
+      "en_clair": "Il s'est moqué de la façon de prononcer le nom d'une personne d'origine juive, ce que beaucoup ont jugé antisémite, c'est-à-dire hostile aux juifs.",
+      "reponse": "Il nie être antisémite, mais s'est excusé d'avoir déformé des noms et a dit qu'on ne l'y reprendrait pas."
     }
   ],
+  "controverses_verifiees": true,
   "soutiens": [
     {
       "nom": "Stéphane Peu et une partie du groupe GDR",
@@ -1409,6 +1498,6 @@
       "date": "2026-12-14"
     }
   },
-  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "mis_a_jour": "2026-12-15T01:01:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « Jean_Luc_Mélenchon_en_mai_2026-_55261894422_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:Jean_Luc_M%C3%A9lenchon_en_mai_2026-_55261894422_%28cropped%29.jpg)"
 }
