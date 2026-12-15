@@ -65,10 +65,15 @@
         {
           "titre": "Réduire les dépenses publiques de 280 milliards d'euros par an",
           "detail": "Plan qui atteindrait 280 milliards d'euros d'économies annuelles « dès 2032 », selon son propre chiffrage : la moitié pour financer des baisses d'impôts, l'autre moitié pour supprimer le déficit. Il cite notamment la suppression de plus d'une centaine d'agences de l'État, dont France Travail et l'Ademe (30 milliards selon lui), et de l'aide publique au développement (14 milliards).",
+          "en_clair": "Les dépenses publiques, c'est l'argent dépensé par l'État et les services publics. Il veut les réduire de 280 milliards d'euros par an dès 2032, selon son calcul. La moitié servirait à baisser les impôts, l'autre à supprimer le déficit.",
           "source": {
             "nom": "Le JDD — Entretien avec Éric Zemmour",
             "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
             "date": "2026-11-15"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Le sénateur de son parti a voté contre les budgets de l'État pour 2023 et 2024. Ces votes ne portaient pas sur une baisse chiffrée."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -78,6 +83,7 @@
               "institution": "Senat",
               "date": "2023-12-12",
               "texte": "Projet de loi de finances pour 2024 : vote sur l'ensemble",
+              "en_clair": "Le sénateur de son parti a voté contre l'ensemble du budget de l'État pour 2024. Le budget a été adopté.",
               "scrutin": "Scrutin n° 98, session 2023-2024",
               "vote": "contre",
               "sens": "nuance",
@@ -94,6 +100,7 @@
               "institution": "Senat",
               "date": "2022-12-06",
               "texte": "Projet de loi de finances pour 2023 : vote sur l'ensemble",
+              "en_clair": "Le sénateur de son parti a voté contre l'ensemble du budget de l'État pour 2023. Le budget a été adopté.",
               "scrutin": "Scrutin n° 94, session 2022-2023",
               "vote": "contre",
               "sens": "nuance",
@@ -109,10 +116,15 @@
         {
           "titre": "Supprimer la CSG sur les revenus d'activité",
           "detail": "Annoncée lors de son premier meeting de campagne, à Toulon : suppression de « la CSG pour tous les actifs de France ».",
+          "en_clair": "La CSG est un prélèvement sur les revenus, dont les salaires, qui sert à financer la Sécurité sociale. Il veut la supprimer sur les revenus du travail, pour « tous les actifs de France ».",
           "source": {
             "nom": "franceinfo — Premier meeting d'Éric Zemmour à Toulon",
             "url": "https://www.franceinfo.fr/elections/je-serai-le-candidat-de-la-liberte-de-pensee-de-parler-de-dire-ce-que-vous-voyez-clame-eric-zemmour-lors-de-son-premier-meeting-de-campagne-presidentielle_8294024.html",
             "date": "2026-11-21"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "Il n'a jamais siégé au Parlement, et on n'a trouvé aucun vote de son parti sur ce sujet."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -120,10 +132,15 @@
         {
           "titre": "Supprimer les droits de succession",
           "detail": "Annoncée au meeting de Toulon du 21 novembre 2026, avec la suppression de la CSG sur les revenus d'activité.",
+          "en_clair": "Les droits de succession sont un impôt sur ce qu'on reçoit à la mort d'un proche. Il veut les supprimer. Il l'a annoncé à Toulon, le 21 novembre 2026, lors de son premier meeting de campagne.",
           "source": {
             "nom": "franceinfo — Premier meeting d'Éric Zemmour à Toulon",
             "url": "https://www.franceinfo.fr/elections/je-serai-le-candidat-de-la-liberte-de-pensee-de-parler-de-dire-ce-que-vous-voyez-clame-eric-zemmour-lors-de-son-premier-meeting-de-campagne-presidentielle_8294024.html",
             "date": "2026-11-21"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "Il n'a jamais siégé au Parlement, et on n'a trouvé aucun vote de son parti sur ce sujet."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -137,10 +154,15 @@
         {
           "titre": "Passer à la retraite par capitalisation",
           "detail": "Il juge le système par répartition « condamné par la démographie » et propose un « plan de transition » pour en sortir.",
+          "en_clair": "Aujourd'hui, les retraites sont payées par les cotisations de ceux qui travaillent : c'est la répartition. Avec la capitalisation, chacun épargne pour sa propre retraite. Il veut passer à ce système, avec un « plan de transition ».",
           "source": {
             "nom": "Le JDD — Entretien avec Éric Zemmour",
             "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
             "date": "2026-11-15"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Un seul vote voisin : le sénateur de son parti a voté contre la réforme des retraites de 2023, qui ne parlait pas de capitalisation."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -150,6 +172,7 @@
               "institution": "Senat",
               "date": "2023-03-16",
               "texte": "Projet de loi de financement rectificative de la sécurité sociale pour 2023 (réforme des retraites) : texte de la commission mixte paritaire",
+              "en_clair": "Le sénateur de son parti a voté contre la réforme des retraites de 2023, qui repoussait l'âge de départ de 62 à 64 ans. Adoptée.",
               "scrutin": "Scrutin n° 251, session 2022-2023",
               "vote": "contre",
               "sens": "nuance",
@@ -165,10 +188,15 @@
         {
           "titre": "Limiter le RSA à trois ans et réserver aux Français les aides sociales non contributives",
           "detail": "Mesures qu'il chiffre respectivement à 5 et 20 milliards d'euros d'économies, dans le cadre de son plan de réduction des dépenses.",
+          "en_clair": "Le RSA est une aide pour les personnes sans revenu suffisant. Il veut la limiter à trois ans, et réserver aux Français les aides versées sans avoir cotisé. Selon son calcul, cela économiserait 5 milliards d'euros pour la première mesure, 20 pour la seconde.",
           "source": {
             "nom": "Le JDD — Entretien avec Éric Zemmour",
             "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
             "date": "2026-11-15"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Aucun vote sur ces deux mesures. Le sénateur de son parti a voté contre, ou s'est abstenu, sur des textes voisins."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -178,6 +206,7 @@
               "institution": "Senat",
               "date": "2023-12-19",
               "texte": "Projet de loi pour contrôler l'immigration, améliorer l'intégration : texte de la commission mixte paritaire",
+              "en_clair": "Le sénateur de son parti a voté contre la loi immigration finale, qui imposait aux étrangers non européens cinq ans en France ou 30 mois de travail pour certaines aides.",
               "scrutin": "Scrutin n° 109, session 2023-2024",
               "vote": "contre",
               "sens": "nuance",
@@ -194,6 +223,7 @@
               "institution": "Senat",
               "date": "2023-11-14",
               "texte": "Projet de loi pour contrôler l'immigration, améliorer l'intégration : vote sur l'ensemble en première lecture",
+              "en_clair": "Le sénateur de son parti s'est abstenu sur la loi immigration du Sénat, qui imposait cinq ans en France aux étrangers non européens pour certaines aides.",
               "scrutin": "Scrutin n° 43, session 2023-2024",
               "vote": "abstention",
               "sens": "nuance",
@@ -210,6 +240,7 @@
               "institution": "Senat",
               "date": "2022-07-28",
               "texte": "Projet de loi pouvoir d'achat : amendement n° 83 rectifié (Vincent Segouin) à l'article 5",
+              "en_clair": "Le sénateur de son parti s'est abstenu sur un amendement limitant la hausse du RSA à 3,5 % au lieu de 4 %. Rejeté.",
               "scrutin": "Scrutin n° 129, session 2021-2022",
               "vote": "abstention",
               "sens": "nuance",
@@ -225,10 +256,15 @@
         {
           "titre": "Ne pas renouveler 800 000 emplois dans la fonction publique",
           "detail": "Sans licenciement, par non-remplacement de départs ; 2,2 millions d'emplois seraient « sanctuarisés » (enseignants, militaires, policiers, soignants).",
+          "en_clair": "Il veut 800 000 emplois de fonctionnaires en moins, sans licencier : les départs ne seraient pas remplacés. Les enseignants, militaires, policiers et soignants, soit 2,2 millions d'emplois, seraient protégés.",
           "source": {
             "nom": "franceinfo — Éric Zemmour veut supprimer 800 000 postes",
             "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
             "date": "2026-11-12"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "Il n'a jamais siégé au Parlement, et on n'a trouvé aucun vote de son parti sur ce sujet."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -242,10 +278,15 @@
         {
           "titre": "Construire 100 000 places de prison et recruter 40 000 surveillants",
           "detail": "Places construites « très rapidement » en préfabriqué, selon le candidat.",
+          "en_clair": "Il veut construire 100 000 nouvelles places de prison, en préfabriqué pour aller « très rapidement ». Il veut aussi recruter 40 000 surveillants de prison.",
           "source": {
             "nom": "franceinfo — Éric Zemmour veut supprimer 800 000 postes",
             "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
             "date": "2026-11-12"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "Il n'a jamais siégé au Parlement, et on n'a trouvé aucun vote de son parti sur ce sujet."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -253,10 +294,15 @@
         {
           "titre": "Rétablir des peines planchers et cumuler les peines",
           "detail": "Peines minimales pour les délinquants et « accumulation des peines » à la place de la confusion des peines.",
+          "en_clair": "Une peine plancher est la plus petite peine qu'un juge peut donner. Il veut en rétablir. Aujourd'hui, une personne condamnée pour plusieurs faits peut ne purger que la peine la plus lourde. Il veut que les peines s'additionnent.",
           "source": {
             "nom": "franceinfo — Éric Zemmour veut supprimer 800 000 postes",
             "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
             "date": "2026-11-12"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "Il n'a jamais siégé au Parlement, et on n'a trouvé aucun vote de son parti sur ce sujet."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -264,10 +310,15 @@
         {
           "titre": "Supprimer les aménagements de peine",
           "detail": "Suppression des aménagements décidés par le juge de l'application des peines ; il souhaite aussi que les magistrats soient « responsables de leurs actes ».",
+          "en_clair": "Aujourd'hui, le juge de l'application des peines peut changer la façon dont une peine de prison est faite, par exemple avec un bracelet électronique. Il veut supprimer ces aménagements. Il veut aussi que les juges soient « responsables de leurs actes ».",
           "source": {
             "nom": "franceinfo — Éric Zemmour veut supprimer 800 000 postes",
             "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
             "date": "2026-11-12"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "Il n'a jamais siégé au Parlement, et on n'a trouvé aucun vote de son parti sur ce sujet."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -281,10 +332,15 @@
         {
           "titre": "« Deux millions d'immigrés en moins » à la fin du quinquennat",
           "detail": "Objectif d'« immigration négative » : expulser les délinquants étrangers incarcérés et les étrangers au chômage depuis plus de six mois.",
+          "en_clair": "Il veut qu'à la fin de son mandat, la France compte deux millions d'immigrés de moins. Il expulserait les étrangers en prison pour un délit ou un crime, et ceux au chômage depuis plus de six mois.",
           "source": {
             "nom": "Sud Radio (AFP) — Éric Zemmour officialise sa candidature",
             "url": "https://www.sudradio.fr/societe/eric-zemmour-annonce-sa-candidature-a-la-presidentielle-pour-conserver-une-france-francaise",
             "date": "2026-11-10"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Aucun vote sur cet objectif. Ses élus ont voté sur des textes voisins, parfois pour, parfois contre."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -294,6 +350,7 @@
               "institution": "Senat",
               "date": "2023-12-19",
               "texte": "Projet de loi pour contrôler l'immigration, améliorer l'intégration : texte de la commission mixte paritaire",
+              "en_clair": "Le sénateur de son parti a voté contre la loi immigration de 2023, qui durcissait le séjour, le regroupement familial et les expulsions. Adoptée.",
               "scrutin": "Scrutin n° 109, session 2023-2024",
               "vote": "contre",
               "sens": "nuance",
@@ -310,6 +367,7 @@
               "institution": "PE",
               "date": "2026-06-17",
               "texte": "Règlement établissant un système commun de retour des ressortissants de pays tiers en séjour irrégulier (accord provisoire)",
+              "en_clair": "Au Parlement européen, ses élus ont voté pour une règle commune qui oblige les étrangers sans droit de séjour à quitter l'Union. Adoptée.",
               "scrutin": null,
               "vote": "pour",
               "sens": "nuance",
@@ -326,6 +384,7 @@
               "institution": "PE",
               "date": "2024-04-10",
               "texte": "Règlement relatif à la gestion de l'asile et de la migration (pacte sur la migration et l'asile, accord provisoire)",
+              "en_clair": "Au Parlement européen, ses élus ont voté contre le pacte européen qui répartit les demandeurs d'asile entre les pays. Adopté.",
               "scrutin": null,
               "vote": "contre",
               "sens": "nuance",
@@ -341,10 +400,15 @@
         {
           "titre": "Expulser les étrangers au chômage depuis plus de six mois",
           "detail": "Y compris lorsqu'ils sont en situation régulière, une position durcie par rapport à ses propositions précédentes.",
+          "en_clair": "Il veut expulser les étrangers au chômage depuis plus de six mois, même s'ils ont le droit d'être en France. Ses propositions précédentes n'allaient pas aussi loin.",
           "source": {
             "nom": "franceinfo — Éric Zemmour officialise sa candidature",
             "url": "https://www.franceinfo.fr/elections/presidentielle/eric-zemmour-leader-du-parti-d-extreme-droite-reconquete-officialise-sa-candidature-a-la-presidentielle_8276858.html",
             "date": "2026-11-10"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Aucun texte voté ne vise les étrangers au chômage. Ses élus ont voté pour un texte voisin et se sont abstenus sur un autre."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -354,6 +418,7 @@
               "institution": "PE",
               "date": "2026-06-17",
               "texte": "Règlement établissant un système commun de retour des ressortissants de pays tiers en séjour irrégulier (accord provisoire)",
+              "en_clair": "Au Parlement européen, ses élus ont voté pour renforcer l'expulsion des étrangers sans droit de séjour. Adopté. Le texte ne parle pas du chômage.",
               "scrutin": null,
               "vote": "pour",
               "sens": "nuance",
@@ -370,6 +435,7 @@
               "institution": "Senat",
               "date": "2023-11-14",
               "texte": "Projet de loi pour contrôler l'immigration, améliorer l'intégration : vote sur l'ensemble en première lecture",
+              "en_clair": "Le sénateur de son parti s'est abstenu sur la loi immigration du Sénat, qui facilitait l'expulsion d'étrangers condamnés à au moins trois ans.",
               "scrutin": "Scrutin n° 43, session 2023-2024",
               "vote": "abstention",
               "sens": "nuance",
@@ -385,10 +451,15 @@
         {
           "titre": "Organiser un référendum sur l'immigration",
           "detail": "Selon lui, « seul un référendum » peut imposer ces mesures face au Conseil constitutionnel ; il propose aussi de bloquer les visas des dirigeants des pays qui refusent de reprendre leurs ressortissants.",
+          "en_clair": "Un référendum, c'est quand les électeurs décident eux-mêmes par un vote. Selon lui, « seul un référendum » peut imposer ses mesures sur l'immigration face au Conseil constitutionnel, qui vérifie que les lois respectent la Constitution.",
           "source": {
             "nom": "Le JDD — Entretien avec Éric Zemmour",
             "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
             "date": "2026-11-15"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Le sénateur de son parti a voté pour faciliter un type de référendum, mais pas sur l'immigration. Le texte a été rejeté."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -398,6 +469,7 @@
               "institution": "Senat",
               "date": "2023-11-22",
               "texte": "Proposition de loi constitutionnelle visant à faciliter le déclenchement du référendum d'initiative partagée : vote sur l'ensemble",
+              "en_clair": "Le sénateur de son parti a voté pour faciliter le référendum lancé par des élus et des citoyens. Rejeté.",
               "scrutin": "Scrutin n° 64, session 2023-2024",
               "vote": "pour",
               "sens": "nuance",
@@ -419,10 +491,15 @@
         {
           "titre": "Supprimer le soutien public aux énergies intermittentes",
           "detail": "Mesure qu'il chiffre à « près de 8 milliards » d'euros d'économies par an.",
+          "en_clair": "Les énergies intermittentes, comme l'éolien et le solaire, ne produisent pas en continu. Aujourd'hui, l'État les aide. Il veut supprimer ce soutien, ce qui économiserait « près de 8 milliards » d'euros par an selon lui.",
           "source": {
             "nom": "Le JDD — Entretien avec Éric Zemmour",
             "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
             "date": "2026-11-15"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Aucun vote sur cette aide. Au Parlement européen, ses élus ont voté contre ou se sont abstenus sur des textes pour plus d'énergies renouvelables."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -432,6 +509,7 @@
               "institution": "PE",
               "date": "2023-09-12",
               "texte": "Directive sur les énergies renouvelables (RED III, accord provisoire)",
+              "en_clair": "Au Parlement européen, ses élus ont voté contre une loi européenne visant 42,5 % d'énergies renouvelables dans l'Union en 2030. Adoptée.",
               "scrutin": null,
               "vote": "contre",
               "sens": "nuance",
@@ -448,6 +526,7 @@
               "institution": "PE",
               "date": "2022-12-14",
               "texte": "Modification des directives énergies renouvelables, performance énergétique des bâtiments et efficacité énergétique (REPowerEU)",
+              "en_clair": "Au Parlement européen, ses élus se sont abstenus sur un texte pour développer plus vite les énergies renouvelables. Adopté.",
               "scrutin": null,
               "vote": "abstention",
               "sens": "nuance",
@@ -464,6 +543,7 @@
               "institution": "PE",
               "date": "2022-02-15",
               "texte": "Résolution sur une stratégie européenne pour les énergies renouvelables en mer",
+              "en_clair": "Au Parlement européen, ses élus ont voté contre une résolution, sans valeur de loi, pour développer les énergies renouvelables en mer, comme l'éolien. Adoptée.",
               "scrutin": null,
               "vote": "contre",
               "sens": "nuance",
@@ -485,10 +565,15 @@
         {
           "titre": "Supprimer le numerus clausus en médecine",
           "detail": "Suppression du nombre limité de places dans les facultés de médecine.",
+          "en_clair": "Le « numerus clausus » désigne une limite au nombre d'étudiants admis en médecine. Il veut supprimer ce nombre limité de places dans les facultés de médecine.",
           "source": {
             "nom": "franceinfo — Éric Zemmour veut supprimer 800 000 postes",
             "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
             "date": "2026-11-12"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "Il n'a jamais siégé au Parlement, et on n'a trouvé aucun vote de son parti sur ce sujet."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -496,10 +581,15 @@
         {
           "titre": "Exonérer d'impôt sur le revenu les médecins retraités qui reprennent une activité",
           "detail": "Il propose de solliciter les quelque 100 000 médecins retraités et de permettre aux pharmaciens et infirmiers de traiter les petites affections.",
+          "en_clair": "Il veut que les médecins retraités qui reprennent le travail ne paient pas d'impôt sur le revenu. Il compte sur près de 100 000 d'entre eux. Pharmaciens et infirmiers pourraient soigner les petites maladies.",
           "source": {
             "nom": "franceinfo — Éric Zemmour veut supprimer 800 000 postes",
             "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
             "date": "2026-11-12"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "Il n'a jamais siégé au Parlement, et on n'a trouvé aucun vote de son parti sur ce sujet."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -513,10 +603,15 @@
         {
           "titre": "Mettre fin au collège unique",
           "detail": "Orientation à partir de la classe de 4e, notamment vers l'enseignement professionnel.",
+          "en_clair": "Aujourd'hui, tous les élèves suivent le même collège jusqu'à la 3e : c'est le « collège unique ». Il veut orienter les élèves dès la 4e, notamment vers l'enseignement professionnel.",
           "source": {
             "nom": "franceinfo — Éric Zemmour veut supprimer 800 000 postes",
             "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
             "date": "2026-11-12"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "Il n'a jamais siégé au Parlement, et on n'a trouvé aucun vote de son parti sur ce sujet."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -530,10 +625,15 @@
         {
           "titre": "Supprimer l'Arcom",
           "detail": "Il estime que le régulateur de l'audiovisuel, créé « pour faire respecter la liberté d'expression », « tend, de plus en plus, à l'empêcher ».",
+          "en_clair": "L'Arcom est l'autorité qui surveille la télévision, la radio et une partie d'internet. Il veut la supprimer. Selon lui, elle empêche de plus en plus la liberté d'expression qu'elle devait faire respecter.",
           "source": {
             "nom": "franceinfo — Premier meeting d'Éric Zemmour à Toulon",
             "url": "https://www.franceinfo.fr/elections/je-serai-le-candidat-de-la-liberte-de-pensee-de-parler-de-dire-ce-que-vous-voyez-clame-eric-zemmour-lors-de-son-premier-meeting-de-campagne-presidentielle_8294024.html",
             "date": "2026-11-21"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Aucun vote sur l'Arcom elle-même. Au Parlement européen, ses élus ont voté sur deux textes qui la concernent : une fois pour, une fois contre."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -543,6 +643,7 @@
               "institution": "PE",
               "date": "2024-03-13",
               "texte": "Règlement européen sur la liberté des médias (accord provisoire)",
+              "en_clair": "Au Parlement européen, ses élus ont voté contre une loi européenne sur la liberté des médias, qui encadre des autorités comme l'Arcom. Adoptée.",
               "scrutin": null,
               "vote": "contre",
               "sens": "nuance",
@@ -559,6 +660,7 @@
               "institution": "PE",
               "date": "2022-07-05",
               "texte": "Règlement sur les services numériques (DSA, accord provisoire)",
+              "en_clair": "Au Parlement européen, ses élus ont voté pour une loi européenne sur les services en ligne, que l'Arcom fait appliquer en France. Adoptée.",
               "scrutin": null,
               "vote": "pour",
               "sens": "nuance",
@@ -574,10 +676,15 @@
         {
           "titre": "Préserver l'anonymat sur internet",
           "detail": "Présenté comme une défense de la « liberté numérique » face aux associations, juges, responsables politiques ou modérateurs.",
+          "en_clair": "Il veut que chacun puisse continuer à écrire sur internet sans donner son vrai nom. Il le présente comme une défense de la « liberté numérique » face aux associations, juges, élus ou modérateurs.",
           "source": {
             "nom": "franceinfo — Premier meeting d'Éric Zemmour à Toulon",
             "url": "https://www.franceinfo.fr/elections/je-serai-le-candidat-de-la-liberte-de-pensee-de-parler-de-dire-ce-que-vous-voyez-clame-eric-zemmour-lors-de-son-premier-meeting-de-campagne-presidentielle_8294024.html",
             "date": "2026-11-21"
+          },
+          "bilan_votes": {
+            "reponse": "aucun",
+            "phrase": "Il n'a jamais siégé au Parlement, et on n'a trouvé aucun vote de son parti sur ce sujet."
           },
           "votes_verifies": true,
           "votes_lies": []
@@ -585,10 +692,15 @@
         {
           "titre": "Abolir la loi sur la base de laquelle il a été condamné",
           "detail": "Il qualifie de « loi liberticide » le texte qui a fondé ses condamnations pour des propos.",
+          "en_clair": "Il a été condamné par la justice pour des propos. Il veut supprimer la loi qui a permis ces condamnations. Il la qualifie de « loi liberticide ».",
           "source": {
             "nom": "Sud Radio (AFP) — Éric Zemmour officialise sa candidature",
             "url": "https://www.sudradio.fr/societe/eric-zemmour-annonce-sa-candidature-a-la-presidentielle-pour-conserver-une-france-francaise",
             "date": "2026-11-10"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Aucun vote sur cette loi française. Au Parlement européen, ses élus ont voté contre un texte européen sur les discours de haine."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -598,6 +710,7 @@
               "institution": "PE",
               "date": "2024-01-18",
               "texte": "Résolution sur l'extension de la liste des infractions pénales de l'UE aux discours de haine et aux crimes de haine",
+              "en_clair": "Au Parlement européen, ses élus ont voté contre une résolution, sans valeur de loi, pour punir les discours de haine de la même façon dans toute l'Union. Adoptée.",
               "scrutin": null,
               "vote": "contre",
               "sens": "nuance",
@@ -619,10 +732,15 @@
         {
           "titre": "Supprimer l'aide publique au développement",
           "detail": "Mesure qu'il chiffre à 14 milliards d'euros, dans le cadre de son plan d'économies.",
+          "en_clair": "L'aide publique au développement, c'est l'argent que la France donne pour aider des pays en développement. Il veut la supprimer, ce qui économiserait 14 milliards d'euros selon lui.",
           "source": {
             "nom": "Le JDD — Entretien avec Éric Zemmour",
             "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
             "date": "2026-11-15"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Aucun vote sur l'aide française. Au Parlement européen, ses élus ont voté trois fois contre des textes sur l'aide européenne au développement."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -632,6 +750,7 @@
               "institution": "PE",
               "date": "2026-11-25",
               "texte": "Instrument « Europe dans le monde » (Global Europe) 2028-2034 : décision d'engager les négociations interinstitutionnelles",
+              "en_clair": "Au Parlement européen, ses élus ont voté contre l'ouverture des négociations sur le fonds d'action de l'Union dans le monde, aide au développement comprise. Adopté.",
               "scrutin": null,
               "vote": "contre",
               "sens": "nuance",
@@ -648,6 +767,7 @@
               "institution": "PE",
               "date": "2026-06-16",
               "texte": "Résolution sur le renforcement de la coopération au développement pour traiter les migrations irrégulières et leurs causes",
+              "en_clair": "Au Parlement européen, ses élus ont voté contre une résolution, sans valeur de loi, pour plus d'aide aux pays d'où partent des migrants. Adoptée.",
               "scrutin": null,
               "vote": "contre",
               "sens": "nuance",
@@ -664,6 +784,7 @@
               "institution": "PE",
               "date": "2023-12-12",
               "texte": "Résolution sur la mise en œuvre de l'instrument de voisinage, de coopération au développement et de coopération internationale (Europe dans le monde)",
+              "en_clair": "Au Parlement européen, ses élus ont voté contre une résolution, sans valeur de loi, qui jugeait l'aide européenne au développement trop faible. Adoptée.",
               "scrutin": null,
               "vote": "contre",
               "sens": "nuance",
@@ -679,10 +800,15 @@
         {
           "titre": "Faire pression sur les pays d'origine par les visas",
           "detail": "Bloquer les visas des dirigeants des pays qui refusent de reprendre leurs ressortissants visés par une obligation de quitter le territoire (OQTF), et envisager la saisie de leurs biens.",
+          "en_clair": "Certains pays refusent de reprendre leurs habitants que la France veut expulser (OQTF, l'ordre de quitter la France). Il bloquerait les visas de leurs dirigeants et envisagerait de saisir leurs biens.",
           "source": {
             "nom": "Le JDD — Entretien avec Éric Zemmour",
             "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
             "date": "2026-11-15"
+          },
+          "bilan_votes": {
+            "reponse": "en_partie",
+            "phrase": "Aucun vote sur les visas. Au Parlement européen, ses élus ont voté contre un texte commercial qui prévoit une pression voisine."
           },
           "votes_verifies": true,
           "votes_lies": [
@@ -692,6 +818,7 @@
               "institution": "PE",
               "date": "2026-04-28",
               "texte": "Règlement sur le système de préférences tarifaires généralisées (SPG)",
+              "en_clair": "Au Parlement européen, ses élus ont voté contre des avantages commerciaux pour les pays en développement, retirables s'ils ne reprennent pas leurs migrants. Adopté.",
               "scrutin": null,
               "vote": "contre",
               "sens": "nuance",
