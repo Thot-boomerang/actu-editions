@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-16T22:46:50+01:00",
+  "mis_a_jour": "2026-12-16T22:47:22+01:00",
   "questions": [
     {
       "id": "aide-militaire-ukraine",
@@ -354,6 +354,11 @@
           "candidat": "jean-francois-legendre",
           "precision": "Son manifeste juge qu'une « économie de guerre » n'est pas une bonne décision, sans parler de l'Ukraine ni de l'aide militaire.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "olivier-becht",
+          "precision": "Interrogé sur l'Ukraine (Sud Radio, 11/10/2026), il répond seulement qu'il faut protéger les Français des crises extérieures ; rien d'autre trouvé.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -690,6 +695,11 @@
         {
           "candidat": "delphine-batho",
           "precision": "Son programme parle d'une « stratégie de défense en profondeur » face à la Russie, sans rien sur l'OTAN.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "olivier-becht",
+          "precision": "Il veut bâtir une défense européenne dans le « premier cercle » de son Europe des trois cercles, sans rien dire de l'OTAN.",
           "statut": "sans_position"
         }
       ]
@@ -2111,6 +2121,11 @@
           "candidat": "jean-francois-legendre",
           "precision": "Son manifeste évoque un salaire minimum pour les petits agriculteurs, sans rien sur le SMIC.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "florian-philippot",
+          "precision": "Son projet 2026-2027 n'en parle pas ; son programme de 2021-2022 promettait seulement une « augmentation générale des salaires » sans toucher au SMIC par la loi.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -2446,6 +2461,16 @@
         {
           "candidat": "jean-francois-legendre",
           "precision": "Son manifeste veut augmenter les impôts des seuls hauts revenus, sans parler d'impôt sur la fortune.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "olivier-becht",
+          "precision": "Son site parle d'alléger les droits de succession, pas d'impôt sur la fortune.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "florian-philippot",
+          "precision": "Son projet 2026-2027 parle de justice fiscale pour les classes moyennes et de moindre taxation des petits héritages, pas d'impôt sur la fortune.",
           "statut": "sans_position"
         }
       ]
@@ -3135,6 +3160,21 @@
           "candidat": "delphine-batho",
           "precision": "Son programme (pages « priorités » de son site) n'aborde pas ce point ; rien trouvé dans ses déclarations depuis 2022.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "marine-le-pen",
+          "precision": "Rien sur la durée légale du travail dans son discours d'Orléans (25/10/2026) ni dans ses pages de campagne ; elle parle seulement de faire entrer les jeunes plus tôt sur le marché du travail.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "olivier-becht",
+          "precision": "Rien trouvé dans son site de campagne (refondations, actualités, journal du Tour de France) ni dans ses entretiens Sud Radio, ni par recherche web.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "florian-philippot",
+          "precision": "Absent de son « Projet pour la France » 2026-2027 (lu en entier) et aucune déclaration depuis 2022 trouvée par recherche web.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -3445,6 +3485,11 @@
         {
           "candidat": "jean-francois-legendre",
           "precision": "Rien sur ce point dans son manifeste « 64 % vers une alternative citoyenne en France » ni sur le site de son mouvement ; aucune couverture média trouvée.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "marine-le-pen",
+          "precision": "Sa table ronde santé du 31/01/2026 (Le Quotidien du médecin) est réservée aux abonnés ; la modulation du tarif des consultations selon le lieu d'installation date de son programme 2022.",
           "statut": "sans_position"
         }
       ]
@@ -3837,6 +3882,16 @@
           "candidat": "jean-francois-legendre",
           "precision": "Son manifeste s'interroge sur le maintien du baccalauréat, sans rien sur Parcoursup.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "marine-le-pen",
+          "precision": "Son discours d'Orléans parle de l'école (lecture, mérite) mais pas de Parcoursup ni de l'accès à l'université.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "florian-philippot",
+          "precision": "Absent de son « Projet pour la France » 2026-2027 (lu en entier) et aucune déclaration depuis 2022 trouvée par recherche web.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4116,6 +4171,16 @@
           "candidat": "jean-francois-legendre",
           "precision": "Son manifeste prévoit de nouvelles unités du RAID et du GIGN, sans annoncer d'évolution du nombre total d'agents publics.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "marine-le-pen",
+          "precision": "Aucun chiffre ni engagement sur le nombre d'agents publics trouvé dans ses discours et pages de campagne.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "olivier-becht",
+          "precision": "Rien trouvé dans son site de campagne (refondations, actualités, journal du Tour de France) ni dans ses entretiens Sud Radio, ni par recherche web.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4363,6 +4428,16 @@
         {
           "candidat": "jean-francois-legendre",
           "precision": "Rien sur ce point dans son manifeste « 64 % vers une alternative citoyenne en France » ni sur le site de son mouvement ; aucune couverture média trouvée.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "olivier-becht",
+          "precision": "Rien trouvé dans son site de campagne (refondations, actualités, journal du Tour de France) ni dans ses entretiens Sud Radio, ni par recherche web.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "florian-philippot",
+          "precision": "Rien dans son projet 2026-2027 ; sa seule déclaration trouvée (garder France Télévisions et Radio France indépendants) date de son passage au FN, avant 2022.",
           "statut": "sans_position"
         }
       ]
@@ -4666,6 +4741,16 @@
           "candidat": "delphine-batho",
           "precision": "Son programme (pages « priorités » de son site) n'aborde pas ce point ; rien trouvé dans ses déclarations depuis 2022.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "marine-le-pen",
+          "precision": "Les peines planchers figurent dans les « 22 mesures » du RN et dans son programme de 2017, mais aucune déclaration de sa part depuis 2022 n'a été trouvée ; à Orléans elle parle de « la certitude de la peine ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "olivier-becht",
+          "precision": "Rien trouvé dans son site de campagne (refondations, actualités, journal du Tour de France) ni dans ses entretiens Sud Radio, ni par recherche web.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4956,6 +5041,11 @@
           "candidat": "delphine-batho",
           "precision": "Son programme (pages « priorités » de son site) n'aborde pas ce point ; rien trouvé dans ses déclarations depuis 2022.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "marine-le-pen",
+          "precision": "L'objectif de 85 000 places vient des « 22 mesures » du RN, et les 40 000 places supplémentaires de son programme de 2017 ; rien de sa part depuis 2022.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -5203,6 +5293,11 @@
           "candidat": "jean-francois-legendre",
           "precision": "Son manifeste veut des peines plus lourdes et appliquées, sans parler de légitime défense des policiers.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "florian-philippot",
+          "precision": "Son projet 2026-2027 veut une police de proximité et recentrer les policiers sur leurs missions, sans parler de légitime défense.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -5426,6 +5521,21 @@
         {
           "candidat": "jean-francois-legendre",
           "precision": "Son manifeste cite le trafic de drogue parmi les causes de la délinquance, sans proposition sur la loi sur le cannabis.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "marine-le-pen",
+          "precision": "Aucune déclaration trouvée sur la loi sur le cannabis.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "olivier-becht",
+          "precision": "Rien trouvé dans son site de campagne (refondations, actualités, journal du Tour de France) ni dans ses entretiens Sud Radio, ni par recherche web.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "florian-philippot",
+          "precision": "Rien dans son projet 2026-2027 ; son programme de novembre 2021 parlait seulement de « lutte amplifiée contre le trafic de drogues ».",
           "statut": "sans_position"
         }
       ]
@@ -5856,6 +5966,16 @@
           "candidat": "mira-markovic",
           "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "marine-le-pen",
+          "precision": "Elle se dit « très favorable au soutien au nucléaire » et veut que les pays européens construisent des réacteurs français, sans engagement trouvé sur de nouveaux réacteurs en France ; le RN critique le coût du programme EPR2.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "ID, l'Info Durable (AFP) — Présidentielle : large soutien à la relance du nucléaire, mais son coût interroge",
+            "url": "https://www.linfodurable.fr/environnement/presidentielle-large-soutien-la-relance-du-nucleaire-mais-son-cout-interroge-59973",
+            "date": "2026-12-08"
+          }
         }
       ]
     },
@@ -6434,6 +6554,16 @@
           "candidat": "jean-francois-legendre",
           "precision": "Rien sur ce point dans son manifeste « 64 % vers une alternative citoyenne en France » ni sur le site de son mouvement ; aucune couverture média trouvée.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "olivier-becht",
+          "precision": "Il veut accélérer le passage de l'automobile à l'électrique, sans dire s'il garde l'échéance de 2035.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Becht 2027 (site de campagne) — Pas-de-Calais, quand la détresse cohabite avec l'envie de s'en sortir",
+            "url": "https://becht2027.fr/tour-de-france/journal/etape-du-21-novembre-pas-de-calais/",
+            "date": "2026-11-21"
+          }
         }
       ]
     },
@@ -6720,6 +6850,23 @@
         {
           "candidat": "raphael-glucksmann",
           "precision": "Il veut réformer la PAC et aider les agriculteurs passant au bio, sans position trouvée sur les règles des pesticides.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "marine-le-pen",
+          "option": "assouplir",
+          "formulation": "Défendre la loi Duplomb, qui réintroduit un pesticide néonicotinoïde interdit",
+          "precision": "Message sur X de l'été 2025, rapporté par Reporterre ; elle avait voté la loi.",
+          "statut": "position",
+          "source": {
+            "nom": "Reporterre — L'écologie selon Marine Le Pen ? Tout pour les fossiles et l'agriculture productiviste",
+            "url": "https://reporterre.net/Clim-fossiles-et-agro-industrie-l-ecologie-selon-Marine-Le-Pen",
+            "date": "2026-07-09"
+          }
+        },
+        {
+          "candidat": "florian-philippot",
+          "precision": "Son projet 2026-2027 veut sortir de la PAC et favoriser le bio, sans rien dire des pesticides.",
           "statut": "sans_position"
         }
       ]
@@ -7427,6 +7574,16 @@
           "candidat": "delphine-batho",
           "precision": "Son programme (pages « priorités » de son site) n'aborde pas ce point ; rien trouvé dans ses déclarations depuis 2022.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "olivier-becht",
+          "precision": "Son programme veut remanier le code de l'entrée et du séjour et faire de l'intégration une condition du séjour, sans parler du droit du sol.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "florian-philippot",
+          "precision": "Son projet 2026-2027 conditionne l'obtention de la nationalité à la maîtrise du français, sans parler du droit du sol.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -7679,6 +7836,16 @@
         {
           "candidat": "delphine-batho",
           "precision": "Son programme (pages « priorités » de son site) n'aborde pas ce point ; rien trouvé dans ses déclarations depuis 2022.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "olivier-becht",
+          "precision": "Rien trouvé dans son site de campagne (refondations, actualités, journal du Tour de France) ni dans ses entretiens Sud Radio, ni par recherche web.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "florian-philippot",
+          "precision": "Absent de son « Projet pour la France » 2026-2027 (lu en entier) et aucune déclaration depuis 2022 trouvée par recherche web.",
           "statut": "sans_position"
         }
       ]
@@ -8362,6 +8529,16 @@
           "candidat": "jean-francois-legendre",
           "precision": "Rien sur ce point dans son manifeste « 64 % vers une alternative citoyenne en France » ni sur le site de son mouvement ; aucune couverture média trouvée.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "olivier-becht",
+          "precision": "Son pacte démocratique parle d'un RIC, pas du mode d'élection des députés.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "florian-philippot",
+          "precision": "La « proportionnelle intégrale à toutes les élections » figure dans son programme présidentiel daté de novembre 2021 (avant 2022), pas dans son projet 2026-2027.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -8644,6 +8821,11 @@
         {
           "candidat": "jean-francois-legendre",
           "precision": "Rien sur ce point dans son manifeste « 64 % vers une alternative citoyenne en France » ni sur le site de son mouvement ; aucune couverture média trouvée.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "olivier-becht",
+          "precision": "Rien trouvé dans son site de campagne (refondations, actualités, journal du Tour de France) ni dans ses entretiens Sud Radio, ni par recherche web.",
           "statut": "sans_position"
         }
       ]
