@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-16T22:36:09+01:00",
+  "mis_a_jour": "2026-12-16T22:36:46+01:00",
   "questions": [
     {
       "id": "aide-militaire-ukraine",
@@ -1947,6 +1947,18 @@
             "url": "https://www.edouardphilippe.fr/programme/travail",
             "date": "2026-11-30"
           }
+        },
+        {
+          "candidat": "gabriel-attal",
+          "option": "non",
+          "formulation": "Augmenter le salaire net en supprimant la CSG, sans coup de pouce au SMIC",
+          "precision": "Juge la revalorisation du gouvernement positive mais insuffisante ; ne propose pas de hausse du SMIC par la loi.",
+          "statut": "position",
+          "source": {
+            "nom": "Attal président — Gabriel Attal sur France Inter : SMIC, salaires, primaire",
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-france-inter-smic-droit-au-brut-primaire-2027",
+            "date": "2026-11-10"
+          }
         }
       ]
     },
@@ -2847,6 +2859,16 @@
             "url": "https://www.info-chalon.com/articles/2026/10/09/114461/presidentielle-abrogation-des-35h-retablissement-des-frontieres-nationales-decheance-des-mandats-pour-les-ennemis-de-l-interieur-gilles-platret-s-elance-dans-la-presidentielle-2027/",
             "date": "2026-10-09"
           }
+        },
+        {
+          "candidat": "gabriel-attal",
+          "precision": "Il veut supprimer le plafond légal d'heures supplémentaires, sans rien dire de la durée légale de 35 heures elle-même.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Attal président — Supprimer le plafond légal d'heures supplémentaires",
+            "url": "https://attalpresident.fr/programme/mesures/supprimer-plafond-heures-supplementaires",
+            "date": "2026-09-29"
+          }
         }
       ]
     },
@@ -3113,6 +3135,16 @@
             "nom": "franceinfo — Présidentielle 2027 : Eric Zemmour souhaite supprimer 800 000 postes dans la fonction publique",
             "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
             "date": "2026-11-12"
+          }
+        },
+        {
+          "candidat": "gabriel-attal",
+          "precision": "Prévoit seulement de répartir 3 000 docteurs juniors (internes) dans les territoires qui manquent de médecins, sans se prononcer sur la liberté d'installation.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Attal président — Une réponse médicale en 48 heures pour chaque Français",
+            "url": "https://attalpresident.fr/programme/mesures/reponse-medicale-48-heures",
+            "date": "2026-11-24"
           }
         }
       ]
@@ -3683,6 +3715,18 @@
             "nom": "franceinfo — Présidentielle 2027 : Bruno Retailleau veut « économiser 300 000 postes » dans la fonction publique « grâce à l'intelligence artificielle »",
             "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html",
             "date": "2026-11-12"
+          }
+        },
+        {
+          "candidat": "gabriel-attal",
+          "option": "reduire",
+          "formulation": "Supprimer 100 000 postes dans l'État et les collectivités, sans licenciement",
+          "precision": "Par départs volontaires et non-remplacement de départs en retraite ; Éducation, Armées, Justice et Intérieur épargnés.",
+          "statut": "position",
+          "source": {
+            "nom": "Attal président — Cent mille postes en moins dans l'État et les collectivités",
+            "url": "https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins",
+            "date": "2026-07-03"
           }
         }
       ]
@@ -4377,6 +4421,16 @@
             "nom": "France 3 Bourgogne-Franche-Comté — Gilles Platret, le maire de Chalon-sur-Saône, se déclare candidat à l'élection présidentielle : « je m'engage résolument vers 2027 »",
             "url": "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/saone-et-loire/chalon-sur-saone/gilles-platret-le-maire-de-chalon-sur-saone-se-declare-candidat-a-l-election-presidentielle-je-m-engage-resolument-vers-2027-3430416.html",
             "date": "2026-10-09"
+          }
+        },
+        {
+          "candidat": "gabriel-attal",
+          "precision": "Veut une loi d'urgence pour construire plus vite prisons et centres de rétention, sans dire s'il ajoute des places au plan existant.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Attal président — Construire prisons et centres de rétention par une loi d'urgence",
+            "url": "https://attalpresident.fr/programme/mesures/prisons-operation-interet-national",
+            "date": "2026-08-02"
           }
         }
       ]
@@ -7041,12 +7095,12 @@
         },
         {
           "candidat": "raphael-glucksmann",
-          "precision": "Promet de faire voter la proportionnelle aux législatives dès son élection, sans en préciser la forme.",
+          "precision": "Promet de faire voter la proportionnelle aux législatives dès son élection, mais n'a pas dit si elle serait intégrale ou partielle (précision annoncée pour janvier).",
           "statut": "ambigu",
           "source": {
-            "nom": "franceinfo — S'il est élu, Raphaël Glucksmann promet l'instauration de la proportionnelle",
-            "url": "https://www.franceinfo.fr/politique/raphael-glucksmann/video-s-il-est-elu-raphael-glucksmann-promet-l-instauration-de-la-proportionnelle-avant-de-dissoudre-l-assemblee-nationale_8317320.html",
-            "date": "2026-12-06"
+            "nom": "LCP — Proportionnelle pour les législatives : comment la proposition de Raphaël Glucksmann pourrait-elle être mise en œuvre ?",
+            "url": "https://lcp.fr/actualites/proportionnelle-pour-les-elections-legislatives-comment-la-proposition-de-raphael",
+            "date": "2026-12-11"
           }
         },
         {
