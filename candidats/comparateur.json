@@ -9495,7 +9495,7 @@
           "libelle": "Non"
         }
       ],
-      "ordonnee": false,
+      "ordonnee": true,
       "reponses": [
         {
           "candidat": "marine-le-pen",
