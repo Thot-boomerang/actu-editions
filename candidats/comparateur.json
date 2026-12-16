@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-16T22:47:22+01:00",
+  "mis_a_jour": "2026-12-16T22:48:03+01:00",
   "questions": [
     {
       "id": "aide-militaire-ukraine",
@@ -359,6 +359,27 @@
           "candidat": "olivier-becht",
           "precision": "Interrogé sur l'Ukraine (Sud Radio, 11/10/2026), il répond seulement qu'il faut protéger les Français des crises extérieures ; rien d'autre trouvé.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "option": "maintenir",
+          "formulation": "Poursuivre au même niveau le soutien financier et militaire de la France à l'Ukraine",
+          "precision": "Selon Toute l'Europe, il l'a défendu sur BFMTV le 3 novembre 2026 ; il veut en revanche limiter l'accès des produits agricoles ukrainiens au marché européen.",
+          "statut": "position",
+          "source": {
+            "nom": "Toute l'Europe — Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau",
+            "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/",
+            "date": "2026-12-04"
+          }
+        },
+        {
+          "candidat": "jean-lassalle",
+          "precision": "Aucune déclaration trouvée sur l'aide militaire à l'Ukraine ; son programme 2022 veut seulement faire contrôler les ventes d'armes par le Parlement.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "erwan-rohou",
+          "statut": "sans_position"
         }
       ]
     },
@@ -700,6 +721,11 @@
         {
           "candidat": "olivier-becht",
           "precision": "Il veut bâtir une défense européenne dans le « premier cercle » de son Europe des trois cercles, sans rien dire de l'OTAN.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "erwan-rohou",
+          "precision": "Seul le programme général du MEI, non signé par lui, dit qu'une défense européenne rendrait l'OTAN inutile « à terme » ; rien de sa part.",
           "statut": "sans_position"
         }
       ]
@@ -1116,6 +1142,18 @@
           "candidat": "delphine-batho",
           "precision": "En 2022, elle refusait tout nouvel élargissement sans « refonte démocratique » de l'Europe, sans dire quelles compétences donner à l'UE.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-lassalle",
+          "option": "moins-integration",
+          "formulation": "Faire débattre et voter par le Parlement toute législation d'origine européenne",
+          "precision": "Programme de la campagne 2022, rubrique « Dans l'Europe des Nations » ; il veut aussi revoir la participation de la France au budget européen. Rien de plus récent trouvé.",
+          "statut": "position",
+          "source": {
+            "nom": "Résistons ! (site de campagne de Jean Lassalle) — Le projet, programme de la présidentielle 2022 (page sans date ; programme PDF daté du 25/02/2022)",
+            "url": "https://resistons-france.fr/",
+            "date": "2022-02-25"
+          }
         }
       ]
     },
@@ -1710,6 +1748,18 @@
           "candidat": "delphine-batho",
           "precision": "Elle s'opposait à la réforme de 2019, mais rien trouvé sur l'âge de départ qu'elle veut depuis 2022.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-lassalle",
+          "option": "autre",
+          "formulation": "Fixer l'âge de la retraite selon les annuités de cotisation",
+          "precision": "Programme de la campagne 2022, sans âge légal chiffré. Rien de plus récent trouvé.",
+          "statut": "position",
+          "source": {
+            "nom": "Résistons ! (site de campagne de Jean Lassalle) — Le projet, programme de la présidentielle 2022 (page sans date ; programme PDF daté du 25/02/2022)",
+            "url": "https://resistons-france.fr/",
+            "date": "2022-02-25"
+          }
         }
       ]
     },
@@ -2126,6 +2176,10 @@
           "candidat": "florian-philippot",
           "precision": "Son projet 2026-2027 n'en parle pas ; son programme de 2021-2022 promettait seulement une « augmentation générale des salaires » sans toucher au SMIC par la loi.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "erwan-rohou",
+          "statut": "sans_position"
         }
       ]
     },
@@ -2471,6 +2525,15 @@
         {
           "candidat": "florian-philippot",
           "precision": "Son projet 2026-2027 parle de justice fiscale pour les classes moyennes et de moindre taxation des petits héritages, pas d'impôt sur la fortune.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "precision": "Rien sur l'IFI dans ses déclarations de campagne lues ; seul un ancien vote des sénateurs LR pour le supprimer apparaît, ce qui ne compte pas.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "erwan-rohou",
           "statut": "sans_position"
         }
       ]
@@ -2860,6 +2923,11 @@
           "candidat": "mira-markovic",
           "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-lassalle",
+          "precision": "Son programme 2022 propose un « audit citoyen de la dette », sans dire comment réduire le déficit.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -3174,6 +3242,14 @@
         {
           "candidat": "florian-philippot",
           "precision": "Absent de son « Projet pour la France » 2026-2027 (lu en entier) et aucune déclaration depuis 2022 trouvée par recherche web.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-lassalle",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "erwan-rohou",
           "statut": "sans_position"
         }
       ]
@@ -3490,6 +3566,20 @@
         {
           "candidat": "marine-le-pen",
           "precision": "Sa table ronde santé du 31/01/2026 (Le Quotidien du médecin) est réservée aux abonnés ; la modulation du tarif des consultations selon le lieu d'installation date de son programme 2022.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "precision": "Son plan d'économies d'octobre 2026 parle de surveiller les prescriptions des médecins, pas de leur installation.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-lassalle",
+          "precision": "Son programme 2022 veut plus de places en études de médecine réparties sur le territoire et un hôpital à moins de 40 minutes, sans rien sur l'installation des médecins.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "erwan-rohou",
           "statut": "sans_position"
         }
       ]
@@ -3892,6 +3982,15 @@
           "candidat": "florian-philippot",
           "precision": "Absent de son « Projet pour la France » 2026-2027 (lu en entier) et aucune déclaration depuis 2022 trouvée par recherche web.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-lassalle",
+          "precision": "Son programme 2022 veut revenir sur la réforme du bac, sans rien sur Parcoursup.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "erwan-rohou",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4181,6 +4280,21 @@
           "candidat": "olivier-becht",
           "precision": "Rien trouvé dans son site de campagne (refondations, actualités, journal du Tour de France) ni dans ses entretiens Sud Radio, ni par recherche web.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-lassalle",
+          "precision": "Son programme 2022 prévoit de recruter 6 000 gendarmes et policiers, plus de magistrats et 100 000 infirmiers et aides-soignants, sans dire si le nombre total d'agents publics doit augmenter.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Résistons ! (site de campagne de Jean Lassalle) — Le projet, programme de la présidentielle 2022 (page sans date ; programme PDF daté du 25/02/2022)",
+            "url": "https://resistons-france.fr/",
+            "date": "2022-02-25"
+          }
+        },
+        {
+          "candidat": "erwan-rohou",
+          "precision": "Il parle de « moins d'État » seulement pour le soutien public à certains trains, pas du nombre d'agents.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4438,6 +4552,25 @@
         {
           "candidat": "florian-philippot",
           "precision": "Rien dans son projet 2026-2027 ; sa seule déclaration trouvée (garder France Télévisions et Radio France indépendants) date de son passage au FN, avant 2022.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "precision": "Son plan d'économies prévoit de « gros efforts » sur l'audiovisuel public, sans dire s'il s'agit de baisser le budget ou de privatiser.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Public Sénat — Présidentielle 2027 : Bruno Retailleau s'engage sur un plan d'économies de près de 200 milliards d'euros, s'il est élu",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu",
+            "date": "2026-10-12"
+          }
+        },
+        {
+          "candidat": "jean-lassalle",
+          "precision": "Son programme 2022 parle seulement du financement public des médias privés, pas de l'audiovisuel public.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "erwan-rohou",
           "statut": "sans_position"
         }
       ]
@@ -4751,6 +4884,14 @@
           "candidat": "olivier-becht",
           "precision": "Rien trouvé dans son site de campagne (refondations, actualités, journal du Tour de France) ni dans ses entretiens Sud Radio, ni par recherche web.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-lassalle",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "erwan-rohou",
+          "statut": "sans_position"
         }
       ]
     },
@@ -5046,6 +5187,25 @@
           "candidat": "marine-le-pen",
           "precision": "L'objectif de 85 000 places vient des « 22 mesures » du RN, et les 40 000 places supplémentaires de son programme de 2017 ; rien de sa part depuis 2022.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "precision": "Son plan anti-trafics d'avril 2026 allonge la détention provisoire, sans objectif de places de prison dans les pages lues.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-lassalle",
+          "precision": "Son programme de 2022 veut « lancer un plan de construction de prisons », sans dire combien de places ni si c'est plus que prévu.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Résistons ! (site de campagne de Jean Lassalle) — Le projet, programme de la présidentielle 2022 (page sans date ; programme PDF daté du 25/02/2022)",
+            "url": "https://resistons-france.fr/",
+            "date": "2022-02-25"
+          }
+        },
+        {
+          "candidat": "erwan-rohou",
+          "statut": "sans_position"
         }
       ]
     },
@@ -5298,6 +5458,18 @@
           "candidat": "florian-philippot",
           "precision": "Son projet 2026-2027 veut une police de proximité et recentrer les policiers sur leurs missions, sans parler de légitime défense.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-lassalle",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "erwan-rohou",
+          "statut": "sans_position"
         }
       ]
     },
@@ -5536,6 +5708,34 @@
         {
           "candidat": "florian-philippot",
           "precision": "Rien dans son projet 2026-2027 ; son programme de novembre 2021 parlait seulement de « lutte amplifiée contre le trafic de drogues ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "option": "interdiction",
+          "formulation": "Refuser de légaliser le cannabis et sanctionner les consommateurs par des amendes",
+          "precision": "Déclaration de février 2025, quand il était ministre de l'Intérieur ; il parle des amendes forfaitaires déjà prévues par la loi.",
+          "statut": "position",
+          "source": {
+            "nom": "Public Sénat — Consommateurs de drogue : Bruno Retailleau « assume une campagne de culpabilisation »",
+            "url": "https://www.publicsenat.fr/actualites/societe/consommateurs-de-drogue-bruno-retailleau-assume-une-campagne-de-culpabilisation",
+            "date": "2025-02-06"
+          }
+        },
+        {
+          "candidat": "jean-lassalle",
+          "option": "legaliser",
+          "formulation": "Légaliser le cannabis en encadrant strictement sa vente",
+          "precision": "Programme de la campagne 2022. Rien de plus récent trouvé.",
+          "statut": "position",
+          "source": {
+            "nom": "Résistons ! (site de campagne de Jean Lassalle) — Le projet, programme de la présidentielle 2022 (page sans date ; programme PDF daté du 25/02/2022)",
+            "url": "https://resistons-france.fr/",
+            "date": "2022-02-25"
+          }
+        },
+        {
+          "candidat": "erwan-rohou",
           "statut": "sans_position"
         }
       ]
@@ -5976,6 +6176,18 @@
             "url": "https://www.linfodurable.fr/environnement/presidentielle-large-soutien-la-relance-du-nucleaire-mais-son-cout-interroge-59973",
             "date": "2026-12-08"
           }
+        },
+        {
+          "candidat": "jean-lassalle",
+          "option": "relancer",
+          "formulation": "Prolonger de 25 ans les vieilles centrales et développer des réacteurs de 4e génération",
+          "precision": "Programme de la campagne 2022 ; en mars 2022, l'AFP le disait « favorable au maintien des centrales nucléaires ». Rien de plus récent trouvé.",
+          "statut": "position",
+          "source": {
+            "nom": "Résistons ! (site de campagne de Jean Lassalle) — Le projet, programme de la présidentielle 2022 (page sans date ; programme PDF daté du 25/02/2022)",
+            "url": "https://resistons-france.fr/",
+            "date": "2022-02-25"
+          }
         }
       ]
     },
@@ -6320,6 +6532,16 @@
           "candidat": "jean-francois-legendre",
           "precision": "Rien sur ce point dans son manifeste « 64 % vers une alternative citoyenne en France » ni sur le site de son mouvement ; aucune couverture média trouvée.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-lassalle",
+          "precision": "Son programme 2022 veut interdire les projets éoliens que les maires n'ont pas validés et préférer le solaire et l'énergie de la mer, sans dire s'il faut arrêter l'éolien.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Résistons ! (site de campagne de Jean Lassalle) — Le projet, programme de la présidentielle 2022 (page sans date ; programme PDF daté du 25/02/2022)",
+            "url": "https://resistons-france.fr/",
+            "date": "2022-02-25"
+          }
         }
       ]
     },
@@ -6564,6 +6786,19 @@
             "url": "https://becht2027.fr/tour-de-france/journal/etape-du-21-novembre-pas-de-calais/",
             "date": "2026-11-21"
           }
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-lassalle",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "erwan-rohou",
+          "precision": "Ses textes sur l'énergie et les transports ne parlent pas de l'échéance de 2035.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -6868,6 +7103,23 @@
           "candidat": "florian-philippot",
           "precision": "Son projet 2026-2027 veut sortir de la PAC et favoriser le bio, sans rien dire des pesticides.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-lassalle",
+          "precision": "Il critique la paperasse imposée aux agriculteurs (octobre 2026), sans rien sur les pesticides.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "erwan-rohou",
+          "option": "reduire",
+          "formulation": "Sortir des pesticides d'ici 2040 et interdire sans attendre les plus dangereux",
+          "precision": "Il veut accompagner les agriculteurs plutôt que les contraindre, sans dérogation pour les produits les plus dangereux.",
+          "statut": "position",
+          "source": {
+            "nom": "Mouvement écologiste indépendant (site du parti) — Pesticides : accompagner les agriculteurs plutôt que contraindre, texte signé Erwan Rohou",
+            "url": "https://les-ecologistes-mei.org/pesticides-accompagner-les-agriculteurs-plutot-que-contraindre/",
+            "date": "2026-12-09"
+          }
         }
       ]
     },
@@ -7274,6 +7526,16 @@
           "candidat": "delphine-batho",
           "precision": "Son programme (pages « priorités » de son site) n'aborde pas ce point ; rien trouvé dans ses déclarations depuis 2022.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-lassalle",
+          "precision": "Son programme 2022 parle seulement de renforcer les douanes contre l'immigration illégale.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "erwan-rohou",
+          "precision": "Seul le programme général du MEI, non signé par lui, vise un solde migratoire « équilibré » ; rien de sa part.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -7584,6 +7846,14 @@
           "candidat": "florian-philippot",
           "precision": "Son projet 2026-2027 conditionne l'obtention de la nationalité à la maîtrise du français, sans parler du droit du sol.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-lassalle",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "erwan-rohou",
+          "statut": "sans_position"
         }
       ]
     },
@@ -7846,6 +8116,14 @@
         {
           "candidat": "florian-philippot",
           "precision": "Absent de son « Projet pour la France » 2026-2027 (lu en entier) et aucune déclaration depuis 2022 trouvée par recherche web.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-lassalle",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "erwan-rohou",
           "statut": "sans_position"
         }
       ]
@@ -8539,6 +8817,11 @@
           "candidat": "florian-philippot",
           "precision": "La « proportionnelle intégrale à toutes les élections » figure dans son programme présidentiel daté de novembre 2021 (avant 2022), pas dans son projet 2026-2027.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-lassalle",
+          "precision": "Son programme 2022 veut le RIC et la reconnaissance du vote blanc, sans rien sur la proportionnelle.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -8826,6 +9109,15 @@
         {
           "candidat": "olivier-becht",
           "precision": "Rien trouvé dans son site de campagne (refondations, actualités, journal du Tour de France) ni dans ses entretiens Sud Radio, ni par recherche web.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-lassalle",
+          "precision": "Seule une question écrite de député antérieure à 2012 a été trouvée, trop ancienne pour être retenue.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "erwan-rohou",
           "statut": "sans_position"
         }
       ]
