@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-16T22:34:04+01:00",
+  "mis_a_jour": "2026-12-16T22:34:12+01:00",
   "questions": [
     {
       "id": "aide-militaire-ukraine",
@@ -1859,6 +1859,18 @@
             "url": "https://becht2027.fr/tour-de-france/journal/etape-du-14-novembre-moselle/",
             "date": "2026-11-14"
           }
+        },
+        {
+          "candidat": "edouard-philippe",
+          "option": "non",
+          "formulation": "Augmenter le salaire net en baissant la dépense sociale",
+          "precision": "Pas de hausse du SMIC proposée ; heures au-delà de 35 heures exonérées d'impôt et de cotisations salariales.",
+          "statut": "position",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme, travail",
+            "url": "https://www.edouardphilippe.fr/programme/travail",
+            "date": "2026-11-30"
+          }
         }
       ]
     },
@@ -2143,6 +2155,18 @@
           "candidat": "thierry-breton",
           "precision": "Pas candidat déclaré ni programme publié ; aucune déclaration trouvée sur ce sujet.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "eric-zemmour",
+          "option": "supprimer",
+          "formulation": "Supprimer l'impôt sur la fortune et les droits de succession",
+          "precision": "L'impôt sur la fortune en vigueur est l'IFI ; page de priorités non datée, lue le 16/12/2026.",
+          "statut": "position",
+          "source": {
+            "nom": "Site d'Éric Zemmour — Nos priorités pour les Français",
+            "url": "https://www.ericzemmour.fr/priorites",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -2486,6 +2510,18 @@
             "nom": "À nous maintenant — Manifeste « 64 % : vers une alternative citoyenne en France », par Jean-François Legendre",
             "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
             "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "eric-zemmour",
+          "option": "depenses",
+          "formulation": "Réaliser 280 milliards d'euros d'économies tout en baissant les impôts",
+          "precision": "Le plan détaillé (budget2027.fr, plan de Sarah Knafo, sa directrice de campagne) réserve 140 milliards aux baisses d'impôts et 140 au déficit.",
+          "statut": "position",
+          "source": {
+            "nom": "Var Actu — Éric Zemmour à Toulon, les annonces à retenir de son premier meeting pour 2027",
+            "url": "https://www.varactu.fr/eric-zemmour-a-toulon-les-annonces-a-retenir-de-son-premier-meeting-pour-2027/",
+            "date": "2026-11-22"
           }
         }
       ]
@@ -2968,6 +3004,16 @@
             "url": "https://becht2027.fr/projet-france/les-5-refondations/refondation-sante/",
             "date": "2026-12-16"
           }
+        },
+        {
+          "candidat": "eric-zemmour",
+          "precision": "Il ne propose que des mesures incitatives (fin du numerus clausus, médecins retraités exonérés d'impôt) sans dire s'il refuse toute régulation de l'installation.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "franceinfo — Présidentielle 2027 : Eric Zemmour souhaite supprimer 800 000 postes dans la fonction publique",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
+            "date": "2026-11-12"
+          }
         }
       ]
     },
@@ -3300,6 +3346,16 @@
             "url": "https://www.sudradio.fr/politique/olivier-becht-je-suis-candidat-a-lelection-presidentielle-et-jirai-jusquau-bout",
             "date": "2026-10-11"
           }
+        },
+        {
+          "candidat": "edouard-philippe",
+          "precision": "Il veut que chaque université choisisse son mode de sélection et refonder l'enseignement supérieur, sans dire ce qu'il ferait de Parcoursup.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme, école",
+            "url": "https://www.edouardphilippe.fr/programme/ecole",
+            "date": "2026-11-30"
+          }
         }
       ]
     },
@@ -3458,6 +3514,30 @@
           "candidat": "thierry-breton",
           "precision": "Pas candidat déclaré ni programme publié ; aucune déclaration trouvée sur ce sujet.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "eric-zemmour",
+          "option": "reduire",
+          "formulation": "Ne pas renouveler 800 000 emplois publics, sans licenciement",
+          "precision": "Enseignants, militaires, policiers et soignants seraient épargnés (2,2 millions d'emplois « sanctuarisés »).",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Présidentielle 2027 : Eric Zemmour souhaite supprimer 800 000 postes dans la fonction publique",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
+            "date": "2026-11-12"
+          }
+        },
+        {
+          "candidat": "edouard-philippe",
+          "option": "reduire",
+          "formulation": "Supprimer 250 000 postes de fonctionnaires en cinq ans, sans licenciement",
+          "precision": "Dans les fonctions de bureau, un seul départ à la retraite sur trois serait remplacé.",
+          "statut": "position",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme, finances publiques",
+            "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+            "date": "2026-11-30"
+          }
         }
       ]
     },
@@ -3597,6 +3677,17 @@
           "candidat": "thierry-breton",
           "precision": "Pas candidat déclaré ni programme publié ; aucune déclaration trouvée sur ce sujet.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "eric-zemmour",
+          "option": "privatiser",
+          "formulation": "Privatiser le service public de l'audiovisuel",
+          "statut": "position",
+          "source": {
+            "nom": "Var Actu — Éric Zemmour à Toulon, les annonces à retenir de son premier meeting pour 2027",
+            "url": "https://www.varactu.fr/eric-zemmour-a-toulon-les-annonces-a-retenir-de-son-premier-meeting-pour-2027/",
+            "date": "2026-11-22"
+          }
         }
       ]
     },
@@ -4413,6 +4504,18 @@
           "candidat": "thierry-breton",
           "precision": "Pas candidat déclaré ni programme publié ; aucune déclaration trouvée sur ce sujet.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "edouard-philippe",
+          "option": "durcir",
+          "formulation": "Infliger des amendes plus fortes aux consommateurs de drogue",
+          "precision": "Amendes « réellement payées, au besoin prélevées sur les prestations sociales » ; aucune légalisation proposée.",
+          "statut": "position",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme, sécurité",
+            "url": "https://www.edouardphilippe.fr/programme/securite",
+            "date": "2026-11-30"
+          }
         }
       ]
     },
@@ -5075,6 +5178,16 @@
             "url": "https://becht2027.fr/actualites/cop31-antalya-a-echoue-la-france-elle-peut-agir/",
             "date": "2026-11-24"
           }
+        },
+        {
+          "candidat": "edouard-philippe",
+          "precision": "Il veut « développer les renouvelables là où elles sont efficaces », sans rien dire de l'éolien ni du rythme.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme, énergie",
+            "url": "https://www.edouardphilippe.fr/programme/energie",
+            "date": "2026-11-30"
+          }
         }
       ]
     },
@@ -5418,6 +5531,16 @@
             "nom": "À nous maintenant — Manifeste « 64 % : vers une alternative citoyenne en France », par Jean-François Legendre",
             "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
             "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "edouard-philippe",
+          "precision": "Il propose « zéro surtransposition agricole » (pas de règle française plus stricte que l'Europe), sans citer les pesticides.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Avec Édouard 2027 — programme, entreprises et industrie",
+            "url": "https://www.edouardphilippe.fr/programme/entreprises",
+            "date": "2026-11-30"
           }
         }
       ]
@@ -6532,6 +6655,18 @@
             "nom": "À nous maintenant — Manifeste « 64 % : vers une alternative citoyenne en France », par Jean-François Legendre",
             "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
             "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "eric-zemmour",
+          "option": "referendum-elargi",
+          "formulation": "Rendre obligatoire le référendum pour les traités européens et la Constitution",
+          "precision": "Programme de 2022, sans mention du RIC ; en 2026, il propose aussi un référendum sur l'immigration.",
+          "statut": "position",
+          "source": {
+            "nom": "Public Sénat — Présidentielle 2022 : Éric Zemmour détaille son programme et assume le terme « remigration »",
+            "url": "https://www.publicsenat.fr/actualites/non-classe/presidentielle-2022-eric-zemmour-detaille-son-programme-et-assume-le-terme",
+            "date": "2022-03-23"
           }
         }
       ]
