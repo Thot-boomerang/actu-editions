@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-16T22:29:04+01:00",
+  "mis_a_jour": "2026-12-16T22:31:25+01:00",
   "questions": [
     {
       "id": "aide-militaire-ukraine",
@@ -230,6 +230,31 @@
         {
           "candidat": "antoine-mikolajczak",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "bernard-cazeneuve",
+          "precision": "Il dit soutenir l'Ukraine qui résiste, sans dire s'il faut augmenter, maintenir ou réduire l'aide militaire française.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "La Convention — Discours de Bernard Cazeneuve, Cergy-Pontoise, dimanche 16 novembre 2025",
+            "url": "https://www.la-convention.fr/discours_de_bernard_cazeneuve_cergy_pontoise_dimanche_16_novembre_2025",
+            "date": "2025-11-16"
+          }
+        },
+        {
+          "candidat": "francois-hollande",
+          "precision": "Il veut confisquer les avoirs russes gelés au profit de l'effort de guerre ukrainien, sans se prononcer sur le niveau de l'aide militaire française.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "franceinfo — Défense européenne, réarmement, candidature de Boris Vallaud... le « 8h30 franceinfo » de François Hollande",
+            "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/defense-europeenne-rearmement-candidature-de-boris-vallaud-le-8h30-franceinfo-de-francois-hollande_7098318.html",
+            "date": "2025-03-13"
+          }
+        },
+        {
+          "candidat": "clara-egger",
+          "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -445,6 +470,26 @@
         },
         {
           "candidat": "antoine-mikolajczak",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "teddy-riner",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "bernard-cazeneuve",
+          "option": "rester",
+          "formulation": "Rester dans l'OTAN tout en contribuant à l'Europe de la défense",
+          "statut": "position",
+          "source": {
+            "nom": "La Convention — Lettre aux Français de Bernard Cazeneuve",
+            "url": "https://www.la-convention.fr/lettre",
+            "date": "2026-07-15"
+          }
+        },
+        {
+          "candidat": "clara-egger",
+          "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
           "statut": "sans_position"
         }
       ]
@@ -711,6 +756,49 @@
           "candidat": "antoine-mikolajczak",
           "precision": "Son programme demande seulement que la commande publique française et européenne privilégie la souveraineté.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "teddy-riner",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "natacha-polony",
+          "option": "moins-integration",
+          "formulation": "Faire de l'Europe une relation entre États et limiter le rôle de la Commission",
+          "precision": "Sans quitter l'Union ni l'euro ; elle s'oppose aussi à un marché unique de la défense.",
+          "statut": "position",
+          "source": {
+            "nom": "Sud Radio — Natacha Polony : « Je lance un appel aux orphelins de la politique »",
+            "url": "https://www.sudradio.fr/sud-radio/natacha-polony-je-lance-un-appel-aux-orphelins-de-la-politique",
+            "date": "2026-09-15"
+          }
+        },
+        {
+          "candidat": "bernard-cazeneuve",
+          "option": "plus-integration",
+          "formulation": "Décider à la majorité dans l'UE et créer une politique industrielle commune",
+          "precision": "fin de la règle de l'unanimité, budget et politique industrielle communs",
+          "statut": "position",
+          "source": {
+            "nom": "La Convention — Lettre aux Français de Bernard Cazeneuve",
+            "url": "https://www.la-convention.fr/lettre",
+            "date": "2026-07-15"
+          }
+        },
+        {
+          "candidat": "clara-egger",
+          "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "erwan-rohou",
+          "precision": "Le projet veut une « Europe politique » où les États coordonnent davantage leurs politiques, sans dire s'il faut transférer des compétences.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Mouvement écologiste indépendant (site du parti) — Le projet politique du MEI pour 2027, rubrique Présidentielle 2027 (page sans date, consultée le 16/12/2026)",
+            "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -1147,6 +1235,48 @@
           "candidat": "antoine-mikolajczak",
           "precision": "Son programme cite les retraites parmi les sujets à simplifier, sans parler d'âge de départ.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "teddy-riner",
+          "precision": "Il juge une réforme nécessaire et veut garder la répartition avec une part de capitalisation possible, mais ne dit pas quel âge de départ il veut (LCP, 10/11/2026).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "bernard-cazeneuve",
+          "precision": "Il refuse de reculer encore l'âge légal et préfère jouer sur la durée de cotisation, sans dire quel âge légal il retient.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "La Convention — Lettre aux Français de Bernard Cazeneuve",
+            "url": "https://www.la-convention.fr/lettre",
+            "date": "2026-07-15"
+          }
+        },
+        {
+          "candidat": "francois-hollande",
+          "option": "autre",
+          "formulation": "Fixer l'âge légal de départ à la retraite autour de 63 ans",
+          "precision": "puis allonger peu à peu la durée de cotisation",
+          "statut": "position",
+          "source": {
+            "nom": "LCP — Présidentielle: François Hollande propose la retraite à 63 ans et dira « en décembre » s'il est candidat",
+            "url": "https://lcp.fr/actualites/presidentielle-francois-hollande-propose-la-retraite-a-63-ans-et-dira-en-decembre-s-il",
+            "date": "2026-08-27"
+          }
+        },
+        {
+          "candidat": "clara-egger",
+          "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "erwan-rohou",
+          "precision": "Le projet veut que les règles de départ tiennent compte de la durée de cotisation, sans fixer d'âge ni de système.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Mouvement écologiste indépendant (site du parti) — Le projet politique du MEI pour 2027, rubrique Présidentielle 2027 (page sans date, consultée le 16/12/2026)",
+            "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -1384,6 +1514,63 @@
         {
           "candidat": "antoine-mikolajczak",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "teddy-riner",
+          "option": "non",
+          "formulation": "Augmenter le salaire net en réduisant l'écart avec le brut",
+          "precision": "Il ne parle pas du SMIC lui-même ; il veut alléger ce qui sépare le brut du net.",
+          "statut": "position",
+          "source": {
+            "nom": "Public Sénat — Présidentielle 2027 : Teddy Riner au défi de transformer son capital sympathie en capital électoral",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-teddy-riner-au-defi-de-transformer-son-capital-sympathie-en-capital-electoral",
+            "date": "2026-11-10"
+          }
+        },
+        {
+          "candidat": "natacha-polony",
+          "option": "non",
+          "formulation": "Augmenter les salaires nets de 250 € par mois en basculant des cotisations vers la CSG",
+          "precision": "Elle ne parle pas du SMIC lui-même ; la hausse vise les salaires jusqu'à 4 500 € brut.",
+          "statut": "position",
+          "source": {
+            "nom": "Natacha Polony 2027 (site de campagne) — Les 15 mesures",
+            "url": "https://www.npolony.fr/projet/mesures",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "candidat": "bernard-cazeneuve",
+          "precision": "Rien trouvé sur le SMIC dans sa Lettre aux Français ni dans ses entretiens lisibles.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-hollande",
+          "option": "non",
+          "formulation": "Rapprocher le salaire net du brut en baissant les cotisations salariales",
+          "precision": "financé par une TVA portée progressivement de 20 % à 24 % ; il ne parle pas du SMIC",
+          "statut": "position",
+          "source": {
+            "nom": "LCP — Présidentielle: François Hollande propose la retraite à 63 ans et dira « en décembre » s'il est candidat",
+            "url": "https://lcp.fr/actualites/presidentielle-francois-hollande-propose-la-retraite-a-63-ans-et-dira-en-decembre-s-il",
+            "date": "2026-08-27"
+          }
+        },
+        {
+          "candidat": "matthieu-pigasse",
+          "option": "forte-hausse",
+          "formulation": "Augmenter le SMIC de 20 %, à environ 1 773 euros net par mois",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Matthieu Pigasse se dit « prêt » à être candidat à la présidentielle si la gauche a besoin de lui",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/matthieu-pigasse-se-dit-pret-a-etre-candidat-a-la-presidentielle-si-la-gauche-a-besoin-de-lui_8056535.html",
+            "date": "2026-06-11"
+          }
+        },
+        {
+          "candidat": "clara-egger",
+          "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -1577,6 +1764,45 @@
             "url": "https://parti-equinoxe.fr/contre-budget-2027/",
             "date": "2026-12-16"
           }
+        },
+        {
+          "candidat": "teddy-riner",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "natacha-polony",
+          "precision": "Elle veut « réformer la fiscalité des très hauts patrimoines et des héritages » sans dire s'il s'agit d'un impôt sur la fortune.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Natacha Polony 2027 (site de campagne) — Discours du premier meeting (Paris, 12 décembre 2026)",
+            "url": "https://www.npolony.fr/discours/premier-meeting",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "candidat": "bernard-cazeneuve",
+          "precision": "Il regrette la suppression de l'ISF et veut taxer « réellement » les très grandes fortunes, sans dire sous quelle forme.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "La Convention — Lettre aux Français de Bernard Cazeneuve",
+            "url": "https://www.la-convention.fr/lettre",
+            "date": "2026-07-15"
+          }
+        },
+        {
+          "candidat": "francois-hollande",
+          "precision": "Il refuse la taxe Zucman mais veut taxer les patrimoines de plus de 10 millions d'euros, sans dire s'il rétablit l'ISF.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "franceinfo — « Notre devoir, c'est d'être prêt » : pas officiellement candidat à la présidentielle, François Hollande publie un livre avec plus de 80 propositions",
+            "url": "https://www.franceinfo.fr/politique/francois-hollande/notre-devoir-c-est-d-etre-pret-pas-officiellement-candidat-a-la-presidentielle-francois-hollande-publie-un-livre-avec-plus-de-80-propositions_8164793.html",
+            "date": "2026-08-27"
+          }
+        },
+        {
+          "candidat": "clara-egger",
+          "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -1809,6 +2035,43 @@
             "url": "https://parti-equinoxe.fr/contre-budget-2027/",
             "date": "2026-12-16"
           }
+        },
+        {
+          "candidat": "natacha-polony",
+          "option": "mixte",
+          "formulation": "Ramener le déficit sous 3 % du PIB en 2032 par des économies et plus d'impôt progressif",
+          "precision": "Elle vise 30 milliards d'euros en revoyant les niches fiscales et refuse les coupes dans les services utiles.",
+          "statut": "position",
+          "source": {
+            "nom": "Natacha Polony 2027 (site de campagne) — Discours du premier meeting (Paris, 12 décembre 2026)",
+            "url": "https://www.npolony.fr/discours/premier-meeting",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "candidat": "bernard-cazeneuve",
+          "precision": "Il veut faire contribuer les plus hauts revenus et « dépenser plus efficacement », sans dire comment se partagent hausses d'impôts et économies.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "La Convention — Discours de Bernard Cazeneuve, Cergy-Pontoise, dimanche 16 novembre 2025",
+            "url": "https://www.la-convention.fr/discours_de_bernard_cazeneuve_cergy_pontoise_dimanche_16_novembre_2025",
+            "date": "2025-11-16"
+          }
+        },
+        {
+          "candidat": "clara-egger",
+          "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "erwan-rohou",
+          "precision": "Le projet juge nécessaire de maîtriser les finances publiques, sans dire s'il faut passer par des économies ou des recettes.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Mouvement écologiste indépendant (site du parti) — Le projet politique du MEI pour 2027, rubrique Présidentielle 2027 (page sans date, consultée le 16/12/2026)",
+            "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -1983,6 +2246,15 @@
         {
           "candidat": "antoine-mikolajczak",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "bernard-cazeneuve",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "clara-egger",
+          "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -2134,6 +2406,33 @@
             "url": "https://parti-equinoxe.fr/programme-2027/",
             "date": "2026-12-16"
           }
+        },
+        {
+          "candidat": "teddy-riner",
+          "precision": "Il a visité l'hôpital de Saint-Denis et dit vouloir mettre la santé au cœur de ses priorités, sans mesure sur l'installation des médecins.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "natacha-polony",
+          "option": "obligation-partielle",
+          "formulation": "Imposer trois ans de service dans les territoires aux nouveaux médecins",
+          "precision": "Pour déployer 20 000 médecins (10 000 généralistes et 10 000 spécialistes) dans les déserts médicaux.",
+          "statut": "position",
+          "source": {
+            "nom": "Natacha Polony 2027 (site de campagne) — Les 15 mesures",
+            "url": "https://www.npolony.fr/projet/mesures",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "candidat": "bernard-cazeneuve",
+          "precision": "Il constate le manque de médecins dans certains territoires, sans proposer de règle d'installation.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "clara-egger",
+          "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -2385,6 +2684,19 @@
         {
           "candidat": "antoine-mikolajczak",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "teddy-riner",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "bernard-cazeneuve",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "clara-egger",
+          "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -2467,6 +2779,20 @@
           "candidat": "antoine-mikolajczak",
           "precision": "Son contre-budget revalorise l'hôpital et les enseignants du premier degré, sans objectif sur le nombre d'agents.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "teddy-riner",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "bernard-cazeneuve",
+          "precision": "Il note que l'État emploie beaucoup de fonctionnaires, sans annoncer de hausse ou de baisse de leur nombre.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "clara-egger",
+          "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -2545,6 +2871,20 @@
         },
         {
           "candidat": "antoine-mikolajczak",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "teddy-riner",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "bernard-cazeneuve",
+          "precision": "Il veut limiter la concentration des médias privés, rien sur l'audiovisuel public.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "clara-egger",
+          "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
           "statut": "sans_position"
         }
       ]
@@ -2739,6 +3079,31 @@
         {
           "candidat": "antoine-mikolajczak",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "teddy-riner",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "natacha-polony",
+          "option": "oui",
+          "formulation": "Instaurer des peines planchers de prison ferme dès la première condamnation",
+          "precision": "Pour les violences et le narcotrafic, sans attendre la récidive.",
+          "statut": "position",
+          "source": {
+            "nom": "Natacha Polony 2027 (site de campagne) — Les 15 mesures",
+            "url": "https://www.npolony.fr/projet/mesures",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "candidat": "bernard-cazeneuve",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "clara-egger",
+          "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -2906,6 +3271,28 @@
         {
           "candidat": "antoine-mikolajczak",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "teddy-riner",
+          "precision": "Après une visite de prison, il a jugé qu'elles ne sont « pas des cinq étoiles » sans donner de solution.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "bernard-cazeneuve",
+          "option": "alternatives",
+          "formulation": "Ne plus faire de la prison la réponse par défaut",
+          "precision": "il veut sortir du « tout-comparution immédiate » face à la surpopulation carcérale",
+          "statut": "position",
+          "source": {
+            "nom": "La Convention — Lettre aux Français de Bernard Cazeneuve",
+            "url": "https://www.la-convention.fr/lettre",
+            "date": "2026-07-15"
+          }
+        },
+        {
+          "candidat": "clara-egger",
+          "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -3053,6 +3440,19 @@
         {
           "candidat": "antoine-mikolajczak",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "teddy-riner",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "bernard-cazeneuve",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "clara-egger",
+          "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -3135,6 +3535,20 @@
         },
         {
           "candidat": "antoine-mikolajczak",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "teddy-riner",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "bernard-cazeneuve",
+          "precision": "Il veut une réponse « implacable » au trafic de drogue, sans se prononcer sur la loi sur le cannabis.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "clara-egger",
+          "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
           "statut": "sans_position"
         }
       ]
@@ -3337,12 +3751,14 @@
         },
         {
           "candidat": "natacha-polony",
-          "precision": "Elle demande une « politique urgente de défense du nucléaire » sans dire s'il faut de nouveaux réacteurs.",
-          "statut": "ambigu",
+          "option": "relancer",
+          "formulation": "Relancer le programme nucléaire et rendre à EDF un monopole public",
+          "precision": "Elle ne chiffre pas de nouveaux réacteurs ; elle cite aussi la recherche sur la 4e génération, le thorium et la fusion.",
+          "statut": "position",
           "source": {
-            "nom": "Sud Radio — Natacha Polony : « Je lance un appel aux orphelins de la politique »",
-            "url": "https://www.sudradio.fr/sud-radio/natacha-polony-je-lance-un-appel-aux-orphelins-de-la-politique",
-            "date": "2026-09-15"
+            "nom": "Natacha Polony 2027 (site de campagne) — Discours du premier meeting (Paris, 12 décembre 2026)",
+            "url": "https://www.npolony.fr/discours/premier-meeting",
+            "date": "2026-12-12"
           }
         },
         {
@@ -3424,6 +3840,37 @@
           "source": {
             "nom": "Équinoxe (site du parti) — Contre-budget 2027, avec une section signée d'Antoine Mikolajczak (page sans date, consultée le 16/12/2026)",
             "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "teddy-riner",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "bernard-cazeneuve",
+          "option": "relancer",
+          "formulation": "Assumer la filière nucléaire et planifier le renouvellement des centrales",
+          "statut": "position",
+          "source": {
+            "nom": "La Convention — Lettre aux Français de Bernard Cazeneuve",
+            "url": "https://www.la-convention.fr/lettre",
+            "date": "2026-07-15"
+          }
+        },
+        {
+          "candidat": "clara-egger",
+          "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "erwan-rohou",
+          "option": "relancer",
+          "formulation": "Compter sur la mise en service de 14 nouveaux réacteurs EPR2",
+          "statut": "position",
+          "source": {
+            "nom": "Mouvement écologiste indépendant (site du parti) — Décarboner sans dénaturer, texte signé Erwan Rohou (page sans date, consultée le 16/12/2026)",
+            "url": "https://les-ecologistes-mei.org/decarboner-sans-denaturer-refonder-la-politique-energetique-francaise/",
             "date": "2026-12-16"
           }
         }
@@ -3629,6 +4076,37 @@
             "url": "https://parti-equinoxe.fr/contre-budget-2027/",
             "date": "2026-12-16"
           }
+        },
+        {
+          "candidat": "teddy-riner",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "bernard-cazeneuve",
+          "precision": "Il parle de « rationaliser » les investissements dans les renouvelables, sans dire s'il veut plus ou moins d'éoliennes.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "La Convention — Lettre aux Français de Bernard Cazeneuve",
+            "url": "https://www.la-convention.fr/lettre",
+            "date": "2026-07-15"
+          }
+        },
+        {
+          "candidat": "clara-egger",
+          "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "erwan-rohou",
+          "option": "arreter",
+          "formulation": "Ne plus ajouter de capacités éoliennes et solaires intermittentes",
+          "precision": "Il ne propose pas formellement de moratoire ; il soutient les opposants aux projets d'éoliennes en mer.",
+          "statut": "position",
+          "source": {
+            "nom": "Mouvement écologiste indépendant (site du parti) — Décarboner sans dénaturer, texte signé Erwan Rohou (page sans date, consultée le 16/12/2026)",
+            "url": "https://les-ecologistes-mei.org/decarboner-sans-denaturer-refonder-la-politique-energetique-francaise/",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -3743,6 +4221,19 @@
         {
           "candidat": "antoine-mikolajczak",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "teddy-riner",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "bernard-cazeneuve",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "clara-egger",
+          "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -3831,6 +4322,20 @@
             "url": "https://parti-equinoxe.fr/programme-2027/",
             "date": "2026-12-16"
           }
+        },
+        {
+          "candidat": "teddy-riner",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "bernard-cazeneuve",
+          "precision": "Il évoque les produits répandus dans les champs, sans proposer de règle.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "clara-egger",
+          "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4076,6 +4581,54 @@
         {
           "candidat": "antoine-mikolajczak",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "teddy-riner",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "natacha-polony",
+          "option": "baisse",
+          "formulation": "Durcir le regroupement familial et conditionner la délivrance des visas",
+          "precision": "« Grand Plan immigration » pour « maîtriser les flux migratoires », sans objectif chiffré de baisse.",
+          "statut": "position",
+          "source": {
+            "nom": "Natacha Polony 2027 (site de campagne) — Les 15 mesures",
+            "url": "https://www.npolony.fr/projet/mesures",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "candidat": "bernard-cazeneuve",
+          "precision": "Il ne parle que de lutter contre l'immigration irrégulière, pas du niveau de l'immigration légale.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-hollande",
+          "option": "baisse",
+          "formulation": "Resserrer les règles du regroupement familial",
+          "precision": "pas d'objectif chiffré sur le niveau global",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — « Notre devoir, c'est d'être prêt » : pas officiellement candidat à la présidentielle, François Hollande publie un livre avec plus de 80 propositions",
+            "url": "https://www.franceinfo.fr/politique/francois-hollande/notre-devoir-c-est-d-etre-pret-pas-officiellement-candidat-a-la-presidentielle-francois-hollande-publie-un-livre-avec-plus-de-80-propositions_8164793.html",
+            "date": "2026-08-27"
+          }
+        },
+        {
+          "candidat": "sylvain-durif",
+          "precision": "Il se dit « contre les frontières » mais ajoute que l'immigration « ce n'est pas une farce », sans aucune mesure : trop vague pour choisir un niveau.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Le Tribunal du Net — Sylvain Durif, « Grand Monarque », candidat à la présidentielle 2027",
+            "url": "https://www.letribunaldunet.fr/politique/sylvain-durif-grand-monarque-candidat-presidentielle-2027.html",
+            "date": "2026-08-25"
+          }
+        },
+        {
+          "candidat": "clara-egger",
+          "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4275,6 +4828,20 @@
         {
           "candidat": "antoine-mikolajczak",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "teddy-riner",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "bernard-cazeneuve",
+          "precision": "Seules des déclarations de 2015, comme ministre, ont été trouvées : non retenues.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "clara-egger",
+          "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4408,6 +4975,20 @@
         },
         {
           "candidat": "antoine-mikolajczak",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "teddy-riner",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "bernard-cazeneuve",
+          "precision": "Seules des déclarations de 2015, comme ministre, ont été trouvées : non retenues.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "clara-egger",
+          "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
           "statut": "sans_position"
         }
       ]
@@ -4625,6 +5206,50 @@
           "candidat": "antoine-mikolajczak",
           "precision": "Son programme parle de vote blanc et d'un Sénat tiré au sort, pas de référendum d'initiative citoyenne.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "teddy-riner",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "natacha-polony",
+          "option": "oui",
+          "formulation": "Instaurer le référendum d'initiative citoyenne sur le modèle suisse",
+          "precision": "Les lois budgétaires en seraient exclues.",
+          "statut": "position",
+          "source": {
+            "nom": "Natacha Polony 2027 (site de campagne) — Discours du premier meeting (Paris, 12 décembre 2026)",
+            "url": "https://www.npolony.fr/discours/premier-meeting",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "candidat": "bernard-cazeneuve",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "clara-egger",
+          "option": "oui",
+          "formulation": "Créer un référendum d'initiative citoyenne pour changer la Constitution",
+          "precision": "Elle veut le faire adopter par un référendum organisé dès 2027.",
+          "statut": "position",
+          "source": {
+            "nom": "Solution démocratique (site du parti) — Présidentielle 2027 : découvrez le programme de notre candidat (page sans date, consultée le 16/12/2026)",
+            "url": "https://solutiondemocratique.fr/notre-solution/calendrier-president/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "erwan-rohou",
+          "option": "oui",
+          "formulation": "Ajouter le référendum d'initiative citoyenne comme outil de décision",
+          "precision": "Avec un débat contradictoire et des règles claires.",
+          "statut": "position",
+          "source": {
+            "nom": "Mouvement écologiste indépendant (site du parti) — Le projet politique du MEI pour 2027, rubrique Présidentielle 2027 (page sans date, consultée le 16/12/2026)",
+            "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -4784,6 +5409,37 @@
           "source": {
             "nom": "Équinoxe (site du parti) — Programme 2027 (page sans date, consultée le 16/12/2026)",
             "url": "https://parti-equinoxe.fr/programme-2027/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "teddy-riner",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "bernard-cazeneuve",
+          "option": "partielle",
+          "formulation": "Introduire une dose de proportionnelle aux élections législatives",
+          "statut": "position",
+          "source": {
+            "nom": "La Convention — Lettre aux Français de Bernard Cazeneuve",
+            "url": "https://www.la-convention.fr/lettre",
+            "date": "2026-07-15"
+          }
+        },
+        {
+          "candidat": "clara-egger",
+          "precision": "Elle critique le scrutin majoritaire et veut que les communes puissent adopter la proportionnelle, sans proposition pour l'élection des députés.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "erwan-rohou",
+          "option": "partielle",
+          "formulation": "Élire les députés de façon plus proportionnelle",
+          "statut": "position",
+          "source": {
+            "nom": "Mouvement écologiste indépendant (site du parti) — Le projet politique du MEI pour 2027, rubrique Présidentielle 2027 (page sans date, consultée le 16/12/2026)",
+            "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
             "date": "2026-12-16"
           }
         }
@@ -4958,6 +5614,20 @@
         },
         {
           "candidat": "antoine-mikolajczak",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "teddy-riner",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "bernard-cazeneuve",
+          "precision": "Il évoque la fin de vie comme une question « essentielle et complexe », sans se prononcer sur l'aide à mourir.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "clara-egger",
+          "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
           "statut": "sans_position"
         }
       ]
