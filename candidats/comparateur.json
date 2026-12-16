@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-16T22:50:55+01:00",
+  "mis_a_jour": "2026-12-16T23:21:10+01:00",
   "questions": [
     {
       "id": "aide-militaire-ukraine",
@@ -5091,8 +5091,15 @@
         },
         {
           "candidat": "jean-luc-melenchon",
-          "precision": "Rien dans son programme 2027 ni dans ses déclarations ; seuls des amendements des députés LFI (2025) s'y opposent.",
-          "statut": "sans_position"
+          "option": "non",
+          "formulation": "Refuser les peines automatiques, autre nom des peines planchers",
+          "precision": "Billet de novembre 2024 ; il fait une exception pour l'inéligibilité des élus condamnés pour corruption.",
+          "statut": "position",
+          "source": {
+            "nom": "melenchon.fr (blog de Jean-Luc Mélenchon) — Est-ce que ça va mieux en l'expliquant ?",
+            "url": "https://melenchon.fr/2024/11/16/est-ce-que-ca-va-mieux-en-lexpliquant/",
+            "date": "2024-11-16"
+          }
         },
         {
           "candidat": "xavier-bertrand",
@@ -5285,12 +5292,14 @@
         },
         {
           "candidat": "jordan-bardella",
-          "precision": "Il promet que des places de prison seront créées, sans chiffre ni comparaison avec le programme prévu.",
-          "statut": "ambigu",
+          "option": "forte-hausse",
+          "formulation": "Combler un manque de 30 000 à 40 000 places de prison",
+          "precision": "Il chiffre le manque de places lors d'une visite de prison en Martinique, sans calendrier de construction.",
+          "statut": "position",
           "source": {
-            "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
-            "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
-            "date": "2026-10-25"
+            "nom": "franceinfo — REPORTAGE. En déplacement en Martinique, Jordan Bardella rappelle le programme du RN concernant les prisons",
+            "url": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-en-deplacement-aux-antilles-a-visite-la-prison-de-la-martinique_8310657.html",
+            "date": "2026-12-02"
           }
         },
         {
@@ -5305,8 +5314,13 @@
         },
         {
           "candidat": "christian-collovati",
-          "precision": "Son site de campagne ne traite pas ce sujet et aucune autre déclaration n'a été trouvée.",
-          "statut": "sans_position"
+          "precision": "Il veut des lieux, distincts des prisons, dans chaque département pour enfermer avant jugement toutes les personnes liées au trafic de drogue, sans parler du nombre de places de prison.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Le peuple français 2027 (site de campagne de Christian Collovati) — Election présidentielle 2027 (page sans date, consultée le 16/12/2026)",
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "date": "2026-12-16"
+          }
         },
         {
           "candidat": "francis-lalanne",
@@ -5474,8 +5488,14 @@
         },
         {
           "candidat": "bruno-retailleau",
-          "precision": "Son plan anti-trafics d'avril 2026 allonge la détention provisoire, sans objectif de places de prison dans les pages lues.",
-          "statut": "sans_position"
+          "option": "forte-hausse",
+          "formulation": "Construire 40 000 places de prison supplémentaires",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Présidentielle 2027 : Bruno Retailleau veut \"économiser 300 000 postes\" dans la fonction publique grâce à l'intelligence artificielle",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html",
+            "date": "2026-11-12"
+          }
         },
         {
           "candidat": "jean-lassalle",
@@ -5523,6 +5543,7 @@
         }
       ],
       "ordonnee": true,
+      "boussole": true,
       "reponses": [
         {
           "candidat": "marine-le-pen",
@@ -5838,8 +5859,13 @@
         },
         {
           "candidat": "christian-collovati",
-          "precision": "Son site de campagne ne traite pas ce sujet et aucune autre déclaration n'a été trouvée.",
-          "statut": "sans_position"
+          "precision": "Il veut la peine de mort pour les narcotrafiquants (par référendum) mais ne dit rien de la loi sur le cannabis ni de sa consommation.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Le peuple français 2027 (site de campagne de Christian Collovati) — Election présidentielle 2027 (page sans date, consultée le 16/12/2026)",
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "date": "2026-12-16"
+          }
         },
         {
           "candidat": "francis-lalanne",
@@ -5947,8 +5973,13 @@
         },
         {
           "candidat": "david-lisnard",
-          "precision": "Il parle de lutte contre le narcotrafic, mais rien sur la loi sur le cannabis.",
-          "statut": "sans_position"
+          "precision": "Il s'est dit ouvert à un débat sur la dépénalisation, sans proposition, et France 2 le présente au même moment comme opposé à la légalisation.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Sud Radio — Philippe Juvin : « On peut battre Le Pen et Mélenchon ! »",
+            "url": "https://www.sudradio.fr/sud-radio/philippe-juvin-on-peut-battre-le-pen-et-melenchon-cest-quand-meme-extraordinaire",
+            "date": "2026-12-11"
+          }
         },
         {
           "candidat": "elisabeth-borne",
@@ -5984,8 +6015,15 @@
         },
         {
           "candidat": "nicolas-dupont-aignan",
-          "precision": "Les pages Sécurité et Justice du programme et ses entretiens Sud Radio 2026 visent le narcotrafic, sans rien dire de la loi sur la consommation de cannabis.",
-          "statut": "sans_position"
+          "option": "interdiction",
+          "formulation": "Refuser la légalisation du cannabis, mauvais pour la santé",
+          "precision": "Réponse donnée à Konbini pendant la campagne présidentielle de 2022, rapportée par franceinfo en 2023 ; rien de plus récent.",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Faut-il légaliser le cannabis ?",
+            "url": "https://www.franceinfo.fr/replay-radio/entre-les-lignes/faut-il-legaliser-le-cannabis_5603534.html",
+            "date": "2023-01-29"
+          }
         },
         {
           "candidat": "eric-zemmour",
@@ -6961,6 +6999,7 @@
         }
       ],
       "ordonnee": true,
+      "boussole": true,
       "reponses": [
         {
           "candidat": "raphael-glucksmann",
@@ -9418,6 +9457,7 @@
         }
       ],
       "ordonnee": false,
+      "boussole": true,
       "reponses": [
         {
           "candidat": "marine-le-pen",
