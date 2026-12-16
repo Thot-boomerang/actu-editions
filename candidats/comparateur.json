@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-16T22:31:25+01:00",
+  "mis_a_jour": "2026-12-16T22:31:58+01:00",
   "questions": [
     {
       "id": "aide-militaire-ukraine",
@@ -2433,6 +2433,23 @@
           "candidat": "clara-egger",
           "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "dominique-de-villepin",
+          "precision": "Le programme (chapitre 13, proposition 122) promet un accès rapide à un professionnel de santé et un maillage de structures de soins, sans parler de l'installation des médecins.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "nicolas-dupont-aignan",
+          "option": "obligation-partielle",
+          "formulation": "Faire participer les nouveaux médecins à l'effort dans les territoires les moins dotés",
+          "precision": "Modalités à concerter ; s'y ajoutent des bourses contre cinq ans d'installation en zone sous-dotée et des exonérations.",
+          "statut": "position",
+          "source": {
+            "nom": "Debout la France — Projet : santé",
+            "url": "https://www.debout-la-france.fr/projet/sante/",
+            "date": "2026-12-15"
+          }
         }
       ]
     },
@@ -2697,6 +2714,17 @@
           "candidat": "clara-egger",
           "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "nicolas-dupont-aignan",
+          "option": "reformer",
+          "formulation": "Réformer Parcoursup pour le rendre équitable et transparent",
+          "statut": "position",
+          "source": {
+            "nom": "Debout la France — Projet : instruction publique",
+            "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+            "date": "2026-10-12"
+          }
         }
       ]
     },
@@ -2793,6 +2821,27 @@
           "candidat": "clara-egger",
           "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "dominique-de-villepin",
+          "option": "stable",
+          "formulation": "Stabiliser le nombre de fonctionnaires et redéployer vers les postes de première ligne",
+          "statut": "position",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 6",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "candidat": "nicolas-dupont-aignan",
+          "precision": "Il prévoit des dizaines de milliers de recrutements (forces de l'ordre, aides-soignants) mais supprime des agences, l'échelon régional et des intercommunalités, sans chiffre global sur le nombre d'agents.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Debout la France — Projet : économie et finances",
+            "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+            "date": "2026-12-15"
+          }
         }
       ]
     },
@@ -2886,6 +2935,30 @@
           "candidat": "clara-egger",
           "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "dominique-de-villepin",
+          "option": "garder",
+          "formulation": "Financer l'audiovisuel public par une part fixe de 4 % de l'impôt sur le revenu",
+          "precision": "Le programme parle de budgets « stabilisés, durables et suffisants » et d'une commission citoyenne qui audite les lignes éditoriales, sans annoncer de hausse des moyens.",
+          "statut": "position",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 3",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+            "date": "2026-11-20"
+          }
+        },
+        {
+          "candidat": "nicolas-dupont-aignan",
+          "option": "garder",
+          "formulation": "Diviser par deux son budget et le ramener à deux chaînes de télévision et deux de radio",
+          "precision": "Le budget passerait de 4 à 2 milliards d'euros, recentré sur ses « missions originelles ».",
+          "statut": "position",
+          "source": {
+            "nom": "Debout la France — Projet : culture et patrimoine",
+            "url": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
+            "date": "2026-12-04"
+          }
         }
       ]
     },
@@ -3103,6 +3176,11 @@
         {
           "candidat": "clara-egger",
           "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "dominique-de-villepin",
+          "precision": "Le programme (chapitres 3 et 7) traite de l'exécution des peines mais pas des peines minimales.",
           "statut": "sans_position"
         }
       ]
@@ -3453,6 +3531,11 @@
           "candidat": "clara-egger",
           "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "dominique-de-villepin",
+          "precision": "Rien dans le programme ni dans la presse lue.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -3549,6 +3632,11 @@
         {
           "candidat": "clara-egger",
           "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "dominique-de-villepin",
+          "precision": "Le programme ne parle que du narcotrafic ; ses déclarations pour une contravention datent de la campagne 2012, trop anciennes.",
           "statut": "sans_position"
         }
       ]
@@ -4234,6 +4322,11 @@
           "candidat": "clara-egger",
           "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "dominique-de-villepin",
+          "precision": "Le programme propose un leasing social de voitures électriques sans parler de l'échéance de 2035.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4336,6 +4429,18 @@
           "candidat": "clara-egger",
           "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "dominique-de-villepin",
+          "option": "reduire",
+          "formulation": "Réduire de moitié l'usage des pesticides d'ici 2030",
+          "precision": "Avec un Institut de santé environnementale chargé d'étudier leurs effets sur la santé.",
+          "statut": "position",
+          "source": {
+            "nom": "La France humaniste — Programme, chapitre 22",
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html",
+            "date": "2026-11-20"
+          }
         }
       ]
     },
@@ -4629,6 +4734,18 @@
           "candidat": "clara-egger",
           "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "nicolas-dupont-aignan",
+          "option": "baisse",
+          "formulation": "Suspendre le regroupement familial et lier l'immigration de travail au taux de chômage",
+          "precision": "Avec des quotas d'étudiants étrangers par filière et par pays ; aucun chiffre global de baisse.",
+          "statut": "position",
+          "source": {
+            "nom": "Debout la France — Projet : immigration et assimilation",
+            "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+            "date": "2026-12-15"
+          }
         }
       ]
     },
@@ -4989,6 +5106,11 @@
         {
           "candidat": "clara-egger",
           "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "dominique-de-villepin",
+          "precision": "Le programme cite l'AME seulement pour compter les étrangers en situation irrégulière, sans dire s'il faut la garder ou la changer.",
           "statut": "sans_position"
         }
       ]
@@ -5442,6 +5564,11 @@
             "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
             "date": "2026-12-16"
           }
+        },
+        {
+          "candidat": "dominique-de-villepin",
+          "precision": "Le programme ne propose pas de changer le mode de scrutin des députés.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -5628,6 +5755,11 @@
         {
           "candidat": "clara-egger",
           "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "dominique-de-villepin",
+          "precision": "Le programme (proposition 152) veut généraliser les soins palliatifs mais ne se prononce pas sur l'aide à mourir.",
           "statut": "sans_position"
         }
       ]
