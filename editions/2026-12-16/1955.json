@@ -1,0 +1,597 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-16-1955",
+  "creneau": "1955",
+  "publie_le": "2026-12-16T19:35:00+01:00",
+  "titre_edition": "Le point du soir",
+  "notification": {
+    "titre": "Deux Casques bleus tués en Syrie",
+    "texte": "Un tir israélien a touché un site de l'ONU sur le Golan. Israël parle d'une erreur et s'excuse.",
+    "presidentielle": "La cérémonie est jeudi aux Invalides. Le RN y sera aussi, malgré le souhait de la famille.",
+    "monde": "Un tir israélien a touché un site de l'ONU sur le Golan. Israël parle d'une erreur et s'excuse."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-16-1955-1",
+      "rubrique": "monde",
+      "titre": "Deux Casques bleus tués en Syrie",
+      "texte": "Un tir israélien a touché un site de l'ONU sur le Golan. Israël parle d'une erreur et s'excuse.",
+      "article_id": "2026-12-16-syrie-casques-bleus"
+    },
+    {
+      "id": "2026-12-16-1955-2",
+      "rubrique": "presidentielle",
+      "titre": "La famille Kolinka sera à l'hommage",
+      "texte": "La cérémonie est jeudi aux Invalides. Le RN y sera aussi, malgré le souhait de la famille.",
+      "article_id": "2026-12-14-kolinka-hommage-rn"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Kolinka : la famille sera aux Invalides",
+      "texte": "La famille de Ginette Kolinka assistera jeudi 17 décembre à l'hommage national, malgré la présence annoncée du RN. Macron et le grand rabbin ont demandé au parti de réfléchir à sa venue.",
+      "article_id": "2026-12-14-kolinka-hommage-rn",
+      "date": "2026-12-16T18:30:00+01:00"
+    },
+    {
+      "titre": "Le Pen : attente de la Cour de cassation",
+      "texte": "La Cour décide mercredi en fin de journée si les QPC de Marine Le Pen vont au Conseil constitutionnel. Sur BFMTV, elle dit pouvoir faire campagne « avec un boulet au pied ».",
+      "article_id": "2026-12-14-le-pen-cassation-qpc",
+      "date": "2026-12-16T16:39:48+01:00"
+    },
+    {
+      "titre": "Ukraine : Zelensky à Paris, Freyja en 2027",
+      "texte": "Macron annonce le test du premier intercepteur antibalistique ukraino-européen Freyja début 2027, lors de la visite de Zelensky à l'Élysée mercredi 16 décembre.",
+      "article_id": "2026-12-15-zelensky-paris-defense-antiaerienne",
+      "date": "2026-12-16T17:32:47+01:00"
+    },
+    {
+      "titre": "Ukraine : 2 004 prisonniers échangés",
+      "texte": "Russie et Ukraine ont échangé 2 004 prisonniers en deux jours en Biélorussie, le plus grand échange de la guerre (BBC). Kushner évoque 3 404 au total.",
+      "article_id": "2026-12-15-ukraine-echange-prisonniers",
+      "date": "2026-12-16T12:36:02+01:00"
+    },
+    {
+      "titre": "Syrie : deux Casques bleus tués",
+      "texte": "Deux soldats népalais de l'ONU sont morts sur le Golan, touchés par un tir d'artillerie israélien. Israël parle d'une erreur et s'excuse (BBC).",
+      "article_id": "2026-12-16-syrie-casques-bleus",
+      "date": "2026-12-16T17:46:13+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-14-kolinka-hommage-rn",
+      "rubrique": "campagne",
+      "importance": 1,
+      "titre": "Hommage à Ginette Kolinka : la famille sera présente jeudi aux Invalides, le RN maintient sa venue",
+      "chapo": "À la veille de l'hommage national, la famille de la rescapée d'Auschwitz assistera à la cérémonie malgré la présence annoncée du RN, selon Le Monde. Emmanuel Macron et le grand rabbin de France ont demandé au parti de réfléchir à sa venue.",
+      "resume": "Ginette Kolinka, rescapée d'Auschwitz-Birkenau, est morte la semaine dernière à 101 ans. Un hommage national doit lui être rendu **jeudi 17 décembre au matin aux Invalides**, sous la présidence d'Emmanuel Macron. Sa famille s'oppose à la présence de représentants du Rassemblement national (RN).\n\nMardi 15 décembre, en marge d'un déplacement à La Réunion, Marine Le Pen, candidate du RN, a jugé « normal » que des représentants de son parti y assistent : « les représentants de la nation, ce sont les députés, et l'ensemble des députés doit être représenté ». Elle a ajouté : « Si la famille y voit un inconvénient, ils peuvent refuser l'hommage national. »\n\nSébastien Chenu, président du groupe RN à l'Assemblée nationale, avait indiqué plus tôt sur franceinfo : « Nous serons présents parce que nous sommes invités ». Ginette Kolinka avait dit en novembre, dans une interview à RTL, qu'elle ne voterait jamais pour Marine Le Pen, en raison de ses idées et de sa condamnation pour détournement de fonds publics ; après sa mort, Marine Le Pen lui avait rendu hommage sur X.\n\n**Mise à jour du mardi 15 décembre au soir.** Selon franceinfo, la famille envisage de ne pas assister à l'hommage si le RN y est présent. À l'Assemblée nationale, où une minute de silence a été observée dans l'après-midi, des élus de gauche critiquent la position du parti : Stéphane Peu, président du groupe communiste, parle d'une « question de dignité » ; Boris Vallaud, président du groupe socialiste, dénonce « pas de limites dans l'indignité » ; l'écologiste Benjamin Lucas demande à Emmanuel Macron de prendre position. Les macronistes rappellent que la coutume veut que le président invite à un hommage national tous les présidents de groupe parlementaire, quelle que soit leur couleur politique.\n\nÀ droite, le député Philippe Juvin, député de la droite, regrette que tous les députés ne puissent pas « communier dans la même mémoire », mais suggère à ses collègues de ne pas venir si la famille met une « exigence aussi claire ». Selon 20 Minutes, Marine Le Pen a répondu qu'« aucune famille n'est obligée d'accepter un hommage national » et a suggéré à la famille d'organiser un hommage privé. Selon franceinfo, elle laisse aussi entendre qu'elle regrette d'avoir respecté la volonté de la famille de Robert Badinter en février 2024, où le RN n'avait pas fait le déplacement. Libération titre, dans son direct, que La France insoumise n'ira pas à la cérémonie si la famille la boycotte.\n\n**Mise à jour du mercredi 16 décembre.** Interrogé en marge du G20 en Floride mardi 15 décembre, Emmanuel Macron a déclaré que « l'esprit de décence et la dignité devraient conduire chacun à réfléchir » et a appelé le RN à « tirer les conclusions » de l'opposition de la famille, selon franceinfo. Mercredi, le grand rabbin de France, Haïm Korsia, a invité le RN, sur franceinfo, à faire « un pas de retrait » en renonçant à assister à la cérémonie, conformément au souhait de la famille. Il a rappelé que le parti avait renoncé à l'hommage national à Robert Badinter à la demande de ses proches, tout en relevant la proximité de l'élection présidentielle cette fois-ci, selon Le Figaro (AFP).\n\nSelon les titres de Le Monde et de France 24 mercredi, le RN maintient sa présence ; franceinfo précise que des membres du parti seront bien aux Invalides.\n\n**Mise à jour du mercredi 16 décembre au soir.** Selon le titre de Le Monde, la famille de Ginette Kolinka assistera à la cérémonie malgré la présence du RN. Sur franceinfo, le grand rabbin Haïm Korsia a regretté la polémique et que le RN « fasse la sourde oreille » aux demandes de la famille (résumé de franceinfo). Selon le titre du direct de Libération, Jean-Luc Mélenchon, candidat de La France insoumise, dénonce un « coup de force » de Marine Le Pen. Le RN n'a pas renoncé à venir à ce stade. La cérémonie a lieu jeudi 17 décembre au matin.",
+      "pour_comprendre": "Un **hommage national** est une cérémonie officielle organisée par l'État, ici aux Invalides à Paris. Ginette Kolinka était une rescapée de la Shoah, déportée au camp d'Auschwitz-Birkenau.\n\nLe **Rassemblement national** (RN, classé à l'extrême droite) a des députés à l'Assemblée nationale ; Sébastien Chenu préside son groupe. Les députés sont invités aux cérémonies officielles, ce qui explique la polémique.",
+      "citations": [
+        {
+          "texte": "Nous serons présents parce que nous sommes invités",
+          "auteur": "Sébastien Chenu, président du groupe RN à l'Assemblée nationale",
+          "source": {
+            "nom": "LCP — Hommage national à Ginette Kolinka : malgré l'opposition de la famille, le RN annonce qu'il sera présent",
+            "url": "https://lcp.fr/actualites/hommage-national-a-ginette-kolinka-malgre-l-opposition-de-la-famille-le-rn-annonce-qu-il",
+            "date": "2026-12-15"
+          }
+        },
+        {
+          "texte": "Un hommage national ne peut se faire en excluant une partie de la nation",
+          "auteur": "Marine Le Pen, candidate du RN",
+          "source": {
+            "nom": "franceinfo — « Question de dignité », « exigence claire », « indécence crasse »… : à l'Assemblée nationale, la volonté du RN de se rendre à l'hommage ne passe pas",
+            "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/une-question-de-dignite-le-rn-maintient-sa-venue-a-l-hommage-a-ginette-kolinka-malgre-la-demande-de-sa-famille_8330322.html",
+            "date": "2026-12-15"
+          }
+        },
+        {
+          "texte": "C'est une question de dignité, c'est une question de respect.",
+          "auteur": "Stéphane Peu, président du groupe communiste à l'Assemblée nationale",
+          "source": {
+            "nom": "franceinfo — « Question de dignité », « exigence claire », « indécence crasse »… : à l'Assemblée nationale, la volonté du RN de se rendre à l'hommage ne passe pas",
+            "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/une-question-de-dignite-le-rn-maintient-sa-venue-a-l-hommage-a-ginette-kolinka-malgre-la-demande-de-sa-famille_8330322.html",
+            "date": "2026-12-15"
+          }
+        },
+        {
+          "texte": "à partir du moment où la famille met une exigence aussi claire, je suggère à mes collègues de ne pas venir, même si je comprends leur déception.",
+          "auteur": "Philippe Juvin, député de la droite",
+          "source": {
+            "nom": "franceinfo — « Question de dignité », « exigence claire », « indécence crasse »… : à l'Assemblée nationale, la volonté du RN de se rendre à l'hommage ne passe pas",
+            "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/une-question-de-dignite-le-rn-maintient-sa-venue-a-l-hommage-a-ginette-kolinka-malgre-la-demande-de-sa-famille_8330322.html",
+            "date": "2026-12-15"
+          }
+        },
+        {
+          "texte": "L'esprit de décence et la dignité devraient conduire chacun à réfléchir",
+          "auteur": "Emmanuel Macron, président de la République",
+          "source": {
+            "nom": "franceinfo — Hommage national à Ginette Kolinka : Emmanuel Macron appelle le RN à « l'esprit de décence »",
+            "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-l-esprit-de-decence_8331465.html",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "texte": "Honorer quelqu'un, c'est respecter sa volonté",
+          "auteur": "Haïm Korsia, grand rabbin de France",
+          "source": {
+            "nom": "Le Figaro (AFP) — Hommage à Ginette Kolinka : le grand rabbin de France invite le RN à faire « un pas de retrait »",
+            "url": "https://www.lefigaro.fr/actualite-france/hommage-a-ginette-kolinka-le-grand-rabbin-de-france-invite-le-rn-a-faire-un-pas-de-retrait-20261216",
+            "date": "2026-12-16"
+          }
+        }
+      ],
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Monde — Hommage national à Ginette Kolinka : sa famille assistera à la cérémonie malgré la présence du RN",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/16/hommage-national-a-ginette-kolinka-sa-famille-assistera-a-la-ceremonie-malgre-la-presence-du-rn_6822240_3224.html",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "franceinfo — « Honorer quelqu'un, c'est respecter sa volonté », estime Haïm Korsia",
+          "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/haim-korsia-grand-rabbin-de-france_8331843.html",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "franceinfo — Hommage national à Ginette Kolinka : Emmanuel Macron appelle le RN à « l'esprit de décence »",
+          "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-l-esprit-de-decence_8331465.html",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "Le Figaro (AFP) — Hommage à Ginette Kolinka : le grand rabbin de France invite le RN à faire « un pas de retrait »",
+          "url": "https://www.lefigaro.fr/actualite-france/hommage-a-ginette-kolinka-le-grand-rabbin-de-france-invite-le-rn-a-faire-un-pas-de-retrait-20261216",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "franceinfo — Hommage national à Ginette Kolinka : la présence du RN à la cérémonie embarrasse et divise",
+          "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-la-presence-du-rn-a-la-ceremonie-embarrasse-et-divise",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "LCP — Hommage national à Ginette Kolinka : malgré l'opposition de la famille, le RN annonce qu'il sera présent",
+          "url": "https://lcp.fr/actualites/hommage-national-a-ginette-kolinka-malgre-l-opposition-de-la-famille-le-rn-annonce-qu-il",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "franceinfo — Hommage à Ginette Kolinka : sa famille refuse la présence du RN",
+          "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-sa-famille-refuse-la-presence-du-rn_8330475.html",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "franceinfo — « Question de dignité », « exigence claire », « indécence crasse »… : à l'Assemblée nationale, la volonté du RN de se rendre à l'hommage ne passe pas",
+          "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/une-question-de-dignite-le-rn-maintient-sa-venue-a-l-hommage-a-ginette-kolinka-malgre-la-demande-de-sa-famille_8330322.html",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "20 Minutes — Hommage national à Ginette Kolinka : le RN justifie sa présence et répond à la famille",
+          "url": "https://www.20minutes.fr/politique/4270246-20261215-hommage-national-ginette-kolinka-rn-justifie-presence-repond-famille-veut-voir",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "Libération — EN DIRECT, présence du RN à l'hommage national rendu à Ginette Kolinka : LFI n'ira pas si la famille boycotte la cérémonie",
+          "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-les-dates-discutees-ce-mardi-au-ministere-de-linterieur-20261215_QKSPA7DMPREIVKPG2MLWCSWY6M/",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-16T18:30:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-14-le-pen-cassation-qpc",
+      "rubrique": "coulisses",
+      "importance": 1,
+      "titre": "Affaire des assistants du FN : Marine Le Pen se dit prête à faire campagne « avec un boulet au pied » ; décision de la Cour de cassation sur ses QPC attendue en fin de journée",
+      "chapo": "La Cour de cassation doit dire mercredi en fin de journée si elle transmet au Conseil constitutionnel les questions de Marine Le Pen. Sur BFMTV, la candidate du RN a évoqué une campagne avec une peine à exécuter.",
+      "resume": "Condamnée en appel en juillet pour détournement de fonds publics européens, avec son parti et dix autres cadres, Marine Le Pen a écopé de trois ans de prison dont un an ferme aménageable sous bracelet électronique, de 100 000 euros d'amende et de **45 mois d'inéligibilité** (dont 15 ferme). Son **pourvoi en cassation suspend la peine**, ce qui lui permet de faire campagne.\n\nL'audience sur les **questions prioritaires de constitutionnalité (QPC)** déposées par la défense est fixée au **mercredi 16 décembre à 10 h** ; la décision est attendue le jour même. Le parquet général préconise de ne pas les transmettre au Conseil constitutionnel.\n\nSi aucune QPC n'est transmise, la Cour de cassation examinerait les pourvois le **4 mars 2027**, avec une décision attendue environ quatre semaines plus tard, vers le début avril. Si une QPC est transmise, le Conseil constitutionnel dispose de trois mois pour statuer et l'examen des pourvois pourrait glisser au début juin 2027, après le second tour. La Cour s'est engagée à rendre sa décision avant la présidentielle.\n\nLes juristes divergent sur la situation actuelle : l'ancien président de chambre Didier Guérin estime que l'inéligibilité de première instance s'applique toujours, tandis que le procureur général Rémy Heitz avait estimé en juillet que le pourvoi ne fait pas « revivre » le jugement de première instance. Marine Le Pen a répété début décembre qu'elle serait candidate.\n\n**Mise à jour du mercredi 16 décembre à 11 h 25.** L'audience s'est ouverte à 10 h ; la décision est attendue en fin d'après-midi, selon LCP. Les magistrats ne se prononcent pas sur le fond : ils apprécient si la question est sérieuse avant de la transmettre, ou non, au Conseil constitutionnel. L'avocat général a déjà fait savoir qu'à ses yeux elle ne l'est pas, comme l'avaient jugé le tribunal correctionnel et la cour d'appel. Marine Le Pen soutient que le détournement de fonds publics suppose que l'auteur soit une « personne chargée d'une mission de service public », ce qui ne pourrait pas être retenu pour un député européen, fonction qu'elle occupait à l'époque des faits (LCP).\n\nSelon franceinfo, qui compte 11 QPC, trois scénarios existent : si l'une est transmise, l'audience de cassation ne pourra pas avoir lieu avant l'élection ; si toutes sont rejetées, elle se tiendrait comme prévu le 4 mars ; la candidate pourrait aussi se désister peu avant, ce qui rendrait la condamnation définitive. Depuis La Réunion, où elle fait campagne, Marine Le Pen a dit n'avoir « pas d'état d'esprit particulier ». \n\n**Mise à jour du mercredi 16 décembre au soir.** Au moment de la rédaction, la décision de la Cour n'était pas connue de la rédaction : cette édition ne la présente donc pas. Sur BFMTV, Marine Le Pen a déclaré qu'elle ferait campagne « avec un boulet au pied » en cas de rejet de son pourvoi. Elle a estimé que les Français seraient « scandalisés » si elle devait exécuter sa peine d'un an sous bracelet électronique, selon franceinfo. Selon franceinfo, si les QPC sont rejetées, une audience sur le pourvoi se tiendrait le 4 mars, avec une décision environ un mois plus tard, soit quelques jours avant le premier tour.",
+      "pour_comprendre": "La **Cour de cassation** ne rejuge pas les faits : elle vérifie que le droit a été correctement appliqué. Si elle rejette le pourvoi, la condamnation devient définitive.\n\nUne **QPC** permet à un justiciable de contester la conformité à la Constitution d'une loi qui lui est appliquée. Le juge décide d'abord si la question est « nouvelle ou sérieuse » avant de la transmettre au Conseil constitutionnel.\n\nL'**inéligibilité** interdit de se présenter à une élection. C'est le **Conseil constitutionnel** qui publie la liste officielle des candidats à la présidentielle, après vérification des parrainages.",
+      "citations": [
+        {
+          "texte": "Les avocats vont faire leur travail et la Cour de cassation passera",
+          "auteur": "Marine Le Pen, candidate du RN",
+          "source": {
+            "nom": "franceinfo — Examen des QPC dans le pourvoi de Marine Le Pen : les trois scénarios possibles pour la candidate RN à l'Élysée",
+            "url": "https://www.franceinfo.fr/politique/marine-le-pen/examen-des-qpc-dans-le-pourvoi-de-marine-le-pen-les-trois-scenarios-possibles-pour-la-candidate-rn-a-l-elysee_8331585.html",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "texte": "Je ferai campagne avec un boulet au pied, avec les mains liées dans le dos, s'il s'agit de sauver mon pays",
+          "auteur": "Marine Le Pen, candidate du RN, sur BFMTV",
+          "source": {
+            "nom": "franceinfo — Marine Le Pen se dit prête à mener sa campagne présidentielle « avec un boulet au pied » pour « sauver » la France",
+            "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-se-dit-prete-a-mener-sa-campagne-presidentielle-avec-un-boulet-au-pied-pour-sauver-la-france_8332059.html",
+            "date": "2026-12-16"
+          }
+        }
+      ],
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Marine Le Pen se dit prête à mener sa campagne présidentielle « avec un boulet au pied » pour « sauver » la France",
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-se-dit-prete-a-mener-sa-campagne-presidentielle-avec-un-boulet-au-pied-pour-sauver-la-france_8332059.html",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "LCP — Présidentielle 2027 : ce que Marine Le Pen peut espérer de la Cour de cassation ce mercredi",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-ce-que-marine-le-pen-peut-esperer-de-la-cour-de-cassation-ce",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "franceinfo — Examen des QPC dans le pourvoi de Marine Le Pen : les trois scénarios possibles pour la candidate RN à l'Élysée",
+          "url": "https://www.franceinfo.fr/politique/marine-le-pen/examen-des-qpc-dans-le-pourvoi-de-marine-le-pen-les-trois-scenarios-possibles-pour-la-candidate-rn-a-l-elysee_8331585.html",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "franceinfo — Si l'examen du pourvoi de Marine Le Pen se tient le 4 mars 2027, que peut-il se passer ?",
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/si-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-se-tient-le-4-mars-2027-que-peut-il-se-passer-pour-la-candidate-du-rn-a-la-presidentielle_8325306.html",
+          "date": "2026-12-11"
+        },
+        {
+          "nom": "franceinfo (AFP) — Le parquet général préconise de ne pas transmettre les QPC de Marine Le Pen",
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/proces-du-rn-en-cassation-le-parquet-general-preconise-de-ne-pas-transmettre-les-questions-prioritaires-de-constitutionnalite-de-marine-le-pen-au-conseil-constitutionnel_8323371.html",
+          "date": "2026-12-10"
+        }
+      ],
+      "publie_le": "2026-12-16T18:20:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-16-retailleau-lisnard-ralliement",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Retailleau refuse de répondre sur un éventuel ralliement à Lisnard et poursuit sa campagne",
+      "chapo": "Interrogé mardi 15 décembre sur la dynamique de David Lisnard à droite, le candidat des Républicains a dit continuer sa campagne. Dans son camp, on évoque une décision « fin janvier-début février ».",
+      "resume": "Mardi 15 décembre, Bruno Retailleau, candidat des Républicains (LR), a présenté un plan de 3 milliards d'euros consacré à la protection de l'enfance. Interrogé par la presse sur David Lisnard et sur un éventuel retrait, il a répondu : « Je n'y répondrai pas », avant d'ajouter qu'il continuait sa campagne. Plusieurs réunions publiques sont prévues cette semaine à Valence, La Ciotat, Nîmes et Sète, selon 20 Minutes.\n\nSelon 20 Minutes, la candidature de David Lisnard, maire de Cannes et fondateur de Nouvelle Énergie, bouscule celle du sénateur de Vendée, devancé dans les sondages. Un porte-parole de Bruno Retailleau, Pierre-Henri Dumont, assure que les deux hommes « ne seront pas candidat[s] l'un contre l'autre » et que le camp LR « avisera fin janvier-début février » ; le vice-président du mouvement, Julien Aubert, juge qu'il est « encore trop tôt ». Un cadre LR cité sous couvert d'anonymat évoque en revanche une résignation interne, tandis qu'un soutien de David Lisnard, le député LR Éric Pauget, affirme que la suite est écrite.\n\nL'article précise que la campagne de Bruno Retailleau, au budget de 11 millions d'euros, est entièrement financée par le parti, et que la primaire de la droite et du centre est « définitivement enterrée ». Aucune des deux équipes n'a annoncé de ralliement à ce stade.",
+      "pour_comprendre": "**Bruno Retailleau** préside Les Républicains (LR, droite) et est sénateur de Vendée. **David Lisnard**, maire de Cannes, a quitté LR ; il préside l'Association des maires de France (dont il se met « en réserve » à partir du 15 janvier) et le mouvement Nouvelle Énergie. Tous deux visent le même électorat de droite : si les deux se présentent, leurs voix se partagent, d'où les discussions sur un éventuel retrait de l'un des deux.",
+      "citations": [
+        {
+          "texte": "Je n'y répondrai pas",
+          "auteur": "Bruno Retailleau, candidat des Républicains",
+          "source": {
+            "nom": "20 Minutes — Présidentielle 2027 : « Il cherche la porte de sortie… » Bruno Retailleau va-t-il bientôt rallier David Lisnard ?",
+            "url": "https://www.20minutes.fr/politique/4270186-20261216-presidentielle-2027-cherche-porte-sortie-bruno-retailleau-va-bientot-rallier-david-lisnard",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "texte": "on avisera fin janvier-début février",
+          "auteur": "Pierre-Henri Dumont, porte-parole de Bruno Retailleau",
+          "source": {
+            "nom": "20 Minutes — Présidentielle 2027 : « Il cherche la porte de sortie… » Bruno Retailleau va-t-il bientôt rallier David Lisnard ?",
+            "url": "https://www.20minutes.fr/politique/4270186-20261216-presidentielle-2027-cherche-porte-sortie-bruno-retailleau-va-bientot-rallier-david-lisnard",
+            "date": "2026-12-16"
+          }
+        }
+      ],
+      "candidats": [
+        "bruno-retailleau",
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Présidentielle 2027 : « Il cherche la porte de sortie… » Bruno Retailleau va-t-il bientôt rallier David Lisnard ?",
+          "url": "https://www.20minutes.fr/politique/4270186-20261216-presidentielle-2027-cherche-porte-sortie-bruno-retailleau-va-bientot-rallier-david-lisnard",
+          "date": "2026-12-16"
+        }
+      ],
+      "publie_le": "2026-12-16T05:32:36+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-16-attal-jusqu-au-bout",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Gabriel Attal veut aller « jusqu'au bout » de sa candidature malgré des sondages en baisse",
+      "chapo": "Le candidat de Renaissance dit ne plus se sentir lié par un accord avec Édouard Philippe, après l'échec de son idée de primaire. Son équipe prépare une opération de terrain pour les fêtes de fin d'année.",
+      "resume": "Selon franceinfo, Gabriel Attal, ancien Premier ministre et candidat de Renaissance, veut maintenir sa candidature alors que son idée d'une primaire de la droite et du centre n'a jamais vu le jour. Au Figaro, lundi 14 décembre, il a déclaré : « Face au refus des autres, je garde donc ma liberté totale et je continue ma campagne avec un objectif : gagner cette élection ». Édouard Philippe, ancien Premier ministre, avait toujours refusé cette primaire.\n\nSon équipe prépare pour les fêtes une opération de communication nommée en interne « dinde de Noël XXL » : courriers aux Français, distribution de programmes, outil d'intelligence artificielle destiné aux sympathisants pour répondre aux proches en désaccord, et dîner de Noël avec des électeurs d'autres candidats, ainsi que des contenus pour les réseaux sociaux.\n\nSur les sondages, franceinfo cite Mathieu Gallard, directeur d'études chez Ipsos : Gabriel Attal aurait perdu « la moitié de son électorat » entre début septembre et début décembre, passant de 7 % à 3 % dans l'hypothèse où d'autres personnalités de son espace politique sont candidates. L'article ne précise ni le commanditaire ni les dates de terrain : ces chiffres sont à prendre comme un ordre de grandeur, et un sondage est une photographie, pas une prévision.",
+      "pour_comprendre": "Une **primaire** est un vote interne à un camp pour désigner un seul candidat et éviter de diviser ses voix. Gabriel Attal en proposait une entre lui et Édouard Philippe, deux figures issues de la majorité présidentielle d'Emmanuel Macron ; elle n'a pas eu lieu.",
+      "citations": [
+        {
+          "texte": "Face au refus des autres, je garde donc ma liberté totale et je continue ma campagne avec un objectif : gagner cette élection",
+          "auteur": "Gabriel Attal, candidat de Renaissance (propos au Figaro, rapportés par franceinfo)",
+          "source": {
+            "nom": "franceinfo — « Il a perdu la main » : pourquoi Gabriel Attal entend aller « jusqu'au bout » malgré une campagne présidentielle plombée",
+            "url": "https://www.franceinfo.fr/elections/il-a-perdu-la-main-pourquoi-gabriel-attal-entend-aller-jusqu-au-bout-malgre-une-campagne-presidentielle-plombee_8330211.html",
+            "date": "2026-12-16"
+          }
+        }
+      ],
+      "candidats": [
+        "gabriel-attal",
+        "edouard-philippe"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — « Il a perdu la main » : pourquoi Gabriel Attal entend aller « jusqu'au bout » malgré une campagne présidentielle plombée",
+          "url": "https://www.franceinfo.fr/elections/il-a-perdu-la-main-pourquoi-gabriel-attal-entend-aller-jusqu-au-bout-malgre-une-campagne-presidentielle-plombee_8330211.html",
+          "date": "2026-12-16"
+        }
+      ],
+      "publie_le": "2026-12-16T06:01:42+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-16-sondage-ifop-figaro",
+      "rubrique": "sondage",
+      "importance": 2,
+      "titre": "Sondage Ifop-Fiducial pour Le Figaro, LCI et Sud Radio : Mélenchon et Glucksmann gagnent un peu de terrain, Lisnard se stabilise",
+      "chapo": "Selon Le Figaro, qui publie ce sondage mercredi 16 décembre, les candidats de La France insoumise et de Place publique progressent légèrement, alors que celui de Cannes se stabilise. Tous restent loin de Marine Le Pen.",
+      "resume": "Le Figaro publie mercredi 16 décembre un sondage Ifop-Fiducial réalisé pour Le Figaro, LCI et Sud Radio. D'après le journal, à quatre mois du premier tour, Jean-Luc Mélenchon (La France insoumise) et Raphaël Glucksmann (Place publique) gagnent un peu de terrain, tandis que David Lisnard, maire de Cannes, se stabilise. Ils restent « relégués loin de Marine Le Pen », écrit Le Figaro.\n\nL'article est réservé aux abonnés : la rédaction n'a pu lire que son introduction publique. Les pourcentages, les dates de terrain, l'échantillon et la marge d'erreur ne sont donc pas vérifiés ici. Ce sondage n'est pas ajouté au tableau des sondages ni à la moyenne tant que ces informations ne sont pas disponibles en accès libre.\n\nLe journal rappelle que le premier tour est prévu le 18 avril 2027 si le calendrier ne change pas, et que l'hypothèse d'une primaire à droite et au centre s'est évanouie, selon Gabriel Attal.",
+      "pour_comprendre": "Un sondage est une photographie à un instant donné, pas une prévision. Il faut toujours regarder qui l'a payé, quand il a été fait, auprès de combien de personnes et quelle hypothèse de candidats il teste.",
+      "citations": [],
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "raphael-glucksmann",
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro — Présidentielle 2027 : tirée par Mélenchon et Glucksmann, la gauche se remobilise face à Lisnard… Découvrez le sondage du Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-tiree-par-melenchon-et-glucksmann-la-gauche-se-remobilise-face-a-lisnard-decouvrez-le-sondage-du-figaro-20261216",
+          "date": "2026-12-16"
+        }
+      ],
+      "publie_le": "2026-12-16T19:00:04+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-16-autain-exclue-accord-lfi-ecologistes",
+      "rubrique": "coulisses",
+      "importance": 3,
+      "titre": "Clémentine Autain, écartée de l'accord entre LFI et Les Écologistes, appelle ses électeurs à la soutenir",
+      "chapo": "Dans une lettre à ses électeurs, la députée dénonce une mise à l'écart politique : une candidature LFI portant le logo des Écologistes se présentera face à elle aux prochaines législatives.",
+      "resume": "Selon 20 Minutes, Clémentine Autain, députée et fondatrice du mouvement L'Après, a adressé une lettre à ses électeurs après son exclusion de l'accord conclu le 1er décembre entre La France insoumise (LFI) et Les Écologistes. Elle écrit que les Écologistes ont accepté que des circonscriptions de députés sortants de L'Après (dont celles d'Alexis Corbière, Hendrik Davi, Danielle Simonnet et la sienne) soient réservées à LFI.\n\nElle estime que cette éviction est « pleinement politique » et demande un soutien « humain et politique », mais aussi financier. Elle rappelle avoir appelé à voter pour Jean-Luc Mélenchon à la présidentielle « parce qu'il porte le programme dont [elle se sent] le plus proche », malgré leurs désaccords, et critique Marine Tondelier. Le texte ne rapporte pas, à ce stade, de réponse de LFI ni des Écologistes.\n\nL'accord concerne les élections législatives et l'organisation de la gauche à l'approche de la présidentielle ; la députée s'était un temps déclarée candidate à la présidentielle avant de renoncer.",
+      "pour_comprendre": "**LFI** et **Les Écologistes** ont conclu un accord de coalition le 1er décembre. Les anciens Insoumis réunis dans **L'Après**, partis après des désaccords avec Jean-Luc Mélenchon, siègent dans le groupe des Écologistes à l'Assemblée nationale : l'accord leur oppose donc des candidats de l'alliance dans leurs circonscriptions.",
+      "citations": [
+        {
+          "texte": "La liberté a un prix. Et je n'ai pas transigé avec elle.",
+          "auteur": "Clémentine Autain, députée",
+          "source": {
+            "nom": "20 Minutes — Présidentielle 2027 : Clémentine Autain lâchée par les Écologistes après l'accord avec LFI",
+            "url": "https://www.20minutes.fr/politique/4270377-20261216-presidentielle-2027-clementine-autain-lachee-ecologistes-apres-accord-lfi",
+            "date": "2026-12-16"
+          }
+        }
+      ],
+      "candidats": [
+        "clementine-autain",
+        "jean-luc-melenchon",
+        "marine-tondelier"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Présidentielle 2027 : Clémentine Autain lâchée par les Écologistes après l'accord avec LFI",
+          "url": "https://www.20minutes.fr/politique/4270377-20261216-presidentielle-2027-clementine-autain-lachee-ecologistes-apres-accord-lfi",
+          "date": "2026-12-16"
+        }
+      ],
+      "publie_le": "2026-12-16T10:36:38+01:00",
+      "nouveau": false
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-15-zelensky-paris-defense-antiaerienne",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Ukraine : Zelensky à l'Élysée, Macron annonce le test du premier intercepteur antibalistique Freyja début 2027",
+      "chapo": "Emmanuel Macron et Volodymyr Zelensky ont réuni mercredi 16 décembre à Paris la « coalition antibalistique ». Le président français vise un test de l'intercepteur Freyja début 2027, après des frappes russes qui ont fait au moins sept morts à Kiev mardi.",
+      "resume": "Des missiles russes ont tué au moins sept personnes à Kiev mardi 15 décembre, a indiqué le maire, Vitali Klitschko, qui fait aussi état de 12 blessés, de dégâts sur des infrastructures essentielles et de coupures de chauffage dans deux quartiers, selon franceinfo. Une autre personne est morte dans une frappe sur Dnipro, d'après le gouverneur régional. Al Jazeera donne un bilan plus large : au moins sept morts à Kiev, deux dans la région de Dnipropetrovsk et de Zaporijjia, deux dans celle de Kirovohrad, et au moins 20 blessés dont quatre enfants, selon des responsables. Volodymyr Zelensky a accusé la Russie d'essayer de faire en sorte que la paix ne se rapproche pas.\n\nLe président ukrainien est attendu mercredi 16 décembre à Paris pour une réunion avec une dizaine de pays sur un projet d'intercepteur de missiles balistiques, selon l'Élysée. Cette « coalition antibalistique » travaille sur le projet « Freyja », initié par Kiev, qui vise à mettre au point un système de défense antibalistique alternatif au Patriot américain mais plus abordable, selon franceinfo. La réunion est pilotée côté français par la ministre déléguée aux Armées, Alice Rufo, et côté ukrainien par Roustem Oumerov, et des entreprises y sont associées ; Emmanuel Macron et Volodymyr Zelensky doivent ensuite retrouver en visioconférence des dirigeants des pays associés, selon l'Élysée (annonce du mardi 15 décembre).\n\n**Mise à jour du mercredi 16 décembre au soir.** Selon Le Figaro, Emmanuel Macron a annoncé le test du premier intercepteur antibalistique ukraino-européen Freyja « début 2027 », avec l'objectif de valider le concept industriel et de lancer les premières capacités de production fin 2027, tout en admettant que ces jalons sont « extrêmement ambitieux ». Il a appelé les pays qui le peuvent à fournir des intercepteurs de missiles à l'Ukraine. Volodymyr Zelensky a accusé Vladimir Poutine de vouloir « briser » l'Ukraine cet hiver en visant les civils. La coalition, créée le 13 juillet à Paris, réunit plus d'une dizaine de pays.",
+      "pour_comprendre": "Un missile **balistique** suit une trajectoire très haute et très rapide, ce qui le rend difficile à intercepter ; le Patriot est le système américain utilisé par l'Ukraine pour s'en défendre. L'Ukraine demande depuis des mois davantage d'intercepteurs. Les frappes ont eu lieu pendant l'échange de prisonniers, qui n'annonce ni cessez-le-feu ni accord de paix.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro — « Coalition antibalistique », « accélérer le soutien à l'Ukraine » : ce qu'il faut retenir de la visite de Zelensky à l'Élysée",
+          "url": "https://www.lefigaro.fr/international/coalition-antibalistique-accelerer-le-soutien-a-l-ukraine-ce-qu-il-faut-retenir-de-la-visite-de-zelensky-a-l-elysee-20261216",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "franceinfo — DIRECT. Guerre en Ukraine : des frappes russes font sept morts à Kiev, quelques heures avant une visite de Volodymyr Zelensky à Paris",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "Al Jazeera — Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "franceinfo — Le président ukrainien, Volodymyr Zelensky, reçu à Paris mercredi pour une réunion sur la défense antiaérienne",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-president-ukrainien-volodymyr-zelensky-sera-a-paris-mercredi-pour-une-reunion-sur-la-defense-antiaerienne_8330286.html",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "Ouest-France — Ukraine : Volodymyr Zelensky assistera mercredi à Paris à une réunion sur un projet d'intercepteur de missiles",
+          "url": "https://www.ouest-france.fr/europe/ukraine/volodymyr-zelensky/ukraine-zelensky-assistera-mercredi-a-paris-a-une-reunion-sur-un-projet-dintercepteur-de-missiles-60eccb8c-f882-11f1-bc35-f5b0b2963f67",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-16T17:32:47+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-15-ukraine-echange-prisonniers",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "positif": true,
+      "titre": "Ukraine : plus de 2 000 prisonniers échangés en deux jours, le plus grand échange depuis le début de la guerre",
+      "chapo": "Selon la BBC, 2 004 prisonniers ont été échangés mardi 15 et mercredi 16 décembre en Biélorussie, en présence des émissaires américains Steve Witkoff et Jared Kushner.",
+      "resume": "Selon franceinfo, l'Ukraine et la Russie ont procédé mardi 15 décembre, à la frontière biélorusse, à la première journée du plus important échange de prisonniers depuis le début du conflit. Les 500 prisonniers de guerre de chaque camp ont été échangés ; au total, 1 700 hommes de part et d'autre doivent rentrer chez eux, selon la Maison-Blanche. Un nouvel échange doit avoir lieu mercredi 16 décembre, a annoncé la médiatrice russe pour les droits humains, Iana Lantratova.\n\nDes journalistes de l'AFP ont vu des familles attendre sous des tentes chauffées dans le nord de l'Ukraine, près de l'hôpital de Tchernihiv où les soldats les plus affaiblis doivent être pris en charge. Le précédent échange d'ampleur remontait à mai 2025 : 1 000 personnes de chaque camp, après des pourparlers à Istanbul.\n\nEnviron 10 000 Ukrainiens étaient déjà rentrés avant cet échange, selon franceinfo. Il resterait, selon certaines estimations, des milliers de prisonniers ukrainiens, dont des civils arrêtés dans les territoires occupés, difficiles à localiser. L'échange avait été annoncé vendredi 11 décembre avec les trêves de fin d'année.\n\n**Mise à jour du mercredi 16 décembre.** Selon la BBC, le premier volet de l'échange a eu lieu mardi en Biélorussie : 500 personnes de chaque côté, dont des blessés graves et des malades du côté ukrainien, d'après Volodymyr Zelensky. Il s'agit du 78e échange depuis 2022, selon l'Ukraine, et il avait été convenu lors des derniers pourparlers entre la Russie, l'Ukraine et les États-Unis à Abou Dhabi le mois dernier. D'après la BBC, le total attendu dépasse 3 000 personnes ; Al Jazeera parle de plus de 3 000 prisonniers échangés en deux jours. Un ancien prisonnier cité par la BBC a dit ressentir du bonheur « pour la première fois en cinq ans » (traduction). Dans le même temps, la Russie a frappé Kiev dans la nuit (voir l'article sur les frappes et la visite de Volodymyr Zelensky à Paris) : un échange de prisonniers n'annonce ni cessez-le-feu ni accord de paix.\n\n**Mise à jour du mercredi 16 décembre au soir.** Selon la BBC, 502 prisonniers de chaque camp ont été échangés mercredi, soit 2 004 en deux jours, le plus grand échange depuis le début de l'invasion en février 2022. Jared Kushner a dit que 3 404 personnes seraient échangées au total, un chiffre pas encore atteint ; l'agence russe Tass évoque 700 militaires supplémentaires d'ici la fin de l'année. Les émissaires américains ont aussi rencontré l'équipe de négociation ukrainienne à la frontière. Les chiffres définitifs restent à confirmer.",
+      "pour_comprendre": "Les échanges de prisonniers sont l'un des rares sujets sur lesquels Russes et Ukrainiens continuent de se parler pendant la guerre, par l'intermédiaire de services de renseignement et de médiateurs. Ils n'annoncent pas à eux seuls un cessez-le-feu ni un accord de paix : les combats et les frappes se poursuivent.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "BBC — Russia and Ukraine begin largest prisoner exchange of the war",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "Al Jazeera — Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "franceinfo — Le plus grand échange de prisonniers depuis le début de la guerre en Ukraine a commencé mardi, avec 500 militaires de chaque camp",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-plus-grand-echange-de-prisonnier-depuis-le-debut-de-la-guerre-en-ukraine-commence-a-partir-de-mardi_8330403.html",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "Le Monde — En direct, guerre en Ukraine : le plus important échange de prisonniers entre Moscou et Kiev depuis le début de la guerre en 2022 a débuté",
+          "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-le-plus-important-echange-de-prisonniers-entre-moscou-et-kiev-depuis-le-debut-de-la-guerre-en-2022-a-debute_6821338_3210.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-16T13:36:02+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-14-g20-miami",
+      "rubrique": "monde",
+      "region": "Monde",
+      "importance": 2,
+      "titre": "G20 de Miami : Trump clôt le sommet en disant que Poutine veut un accord mais pas Zelensky ; la déclaration finale ne mentionne pas l'Ukraine",
+      "chapo": "Le sommet s'est achevé mardi 15 décembre sur de fortes divisions entre Washington et ses alliés sur la guerre en Ukraine et sur l'intelligence artificielle. La présidence du G20 passe au Royaume-Uni.",
+      "resume": "Le sommet du **G20**, organisé par Donald Trump en Floride, s'est terminé mardi 15 décembre. Lors de sa conférence de presse finale, le président américain a dit croire que Vladimir Poutine « veut conclure un accord » et ne pas penser que Volodymyr Zelensky le veuille, tout en admettant qu'il peut se tromper, selon la BBC et franceinfo. Il a défendu sa relation avec le président russe comme « positive ».\n\nLa déclaration finale du sommet ne mentionne pas la guerre en Ukraine, ce que « regrette » Emmanuel Macron, qui a rappelé que la Russie a commencé la guerre, selon la BBC. Lundi, Vladimir Poutine, intervenu par vidéo, avait demandé la levée des sanctions et dit que la guerre n'était « pas une invasion » ; le Premier ministre britannique Andy Burnham lui avait répondu que lui seul pouvait y mettre fin par un cessez-le-feu durable. Le Brésil a refusé de signer la déclaration, selon Courrier international. L'Ukraine n'était pas représentée.\n\nLe sommet a aussi montré une division sur la régulation de l'intelligence artificielle (IA) : Donald Trump a rejeté « catégoriquement » toute régulation mondiale de l'IA, selon franceinfo. La présidence du G20 passe au Royaume-Uni, qui organisera le prochain sommet à Manchester en novembre 2027.",
+      "pour_comprendre": "Le **G20** réunit les 19 plus grandes économies du monde et l'Union européenne. Cette année, les États-Unis en assurent la présidence et en fixent les invités. La Russie est visée par des sanctions européennes depuis son invasion de l'Ukraine en 2022 ; ses relations avec les Européens sont donc très tendues.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine",
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "franceinfo — DIRECT. Guerre en Ukraine : des frappes russes font sept morts à Kiev, quelques heures avant une visite de Volodymyr Zelensky à Paris",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "Courrier international — Au G20 de Miami, une déclaration finale muette sur l'Ukraine, que le Brésil refuse de signer",
+          "url": "https://www.courrierinternational.com/article/diplomatie-au-g20-de-miami-une-declaration-finale-que-le-bresil-refuse-de-signer-et-qui-passe-l-ukraine-sous-silence_295815",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "franceinfo — « Il y a différents points de vue » : au sommet du G20, l'invitation de Vladimir Poutine cristallise les tensions avec les Européens",
+          "url": "https://www.franceinfo.fr/monde/g20/il-y-a-differents-points-de-vue-au-sommet-du-g20-l-invitation-de-vladimir-poutine-par-donald-trump-cristallise-les-tensions-avec-les-europeens_8329773.html",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "franceinfo — Entre appels à la régulation et concurrence internationale, l'intelligence artificielle est au centre des discussions lors du sommet du G20",
+          "url": "https://www.franceinfo.fr/monde/g20/entre-appels-a-la-regulation-et-concurrence-internationale-l-intelligence-artificielle-est-au-centre-des-discussions-lors-du-sommet-du-g20_8330256.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-16T03:32:11+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-16-ue-inde-accord-libre-echange",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 2,
+      "titre": "Le Premier ministre indien Narendra Modi à Bruxelles pour signer l'accord de libre-échange entre l'Inde et l'Union européenne",
+      "chapo": "Les négociations, lancées en 2007, ont duré près de vingt ans. L'accord doit être signé mercredi 16 décembre, premier jour d'une visite de deux jours.",
+      "resume": "Narendra Modi se rend mercredi 16 décembre à Bruxelles pour signer un accord de libre-échange entre l'Inde et l'Union européenne (UE), selon Al Jazeera. Les pourparlers ont commencé en 2007 et ont été suspendus et retardés à plusieurs reprises à cause de désaccords. Le texte avait été annoncé en janvier ; il doit être finalisé cette semaine. Cette visite est la première du Premier ministre indien à Bruxelles depuis dix ans, à la fin d'une tournée qui l'a mené en Tchéquie, au Canada et aux États-Unis.\n\nL'accord couvre environ deux milliards de personnes, un marché de près de 27 000 milliards de dollars et environ 25 % du produit intérieur brut mondial, selon Al Jazeera. Les droits de douane seraient supprimés ou réduits sur 99 % des exportations indiennes vers l'UE et 97 % des exportations européennes vers l'Inde, pour un commerce annuel de 180 milliards de dollars, sans date d'expiration. L'UE estime que ses exportations vers l'Inde doubleraient, que l'accord soutiendrait environ 800 000 emplois et lui ferait économiser 4 milliards d'euros de droits de douane. L'Inde obtiendrait un accès préférentiel pour des produits agricoles (thé, café, fruits, légumes) et pourrait accroître ses exportations d'acier.\n\nSelon Al Jazeera, Bruxelles cherche à renforcer ses partenariats hors des États-Unis, avec lesquels les relations se dégradent sous la seconde présidence de Donald Trump, notamment à cause des droits de douane ; New Delhi signe aussi de nouveaux accords après des tensions commerciales avec Washington.",
+      "pour_comprendre": "Un **accord de libre-échange** supprime ou réduit les droits de douane entre les pays signataires pour faciliter les échanges. Il doit ensuite être approuvé selon les procédures de chaque partie avant d'entrer en vigueur ; la signature n'est donc qu'une étape. L'Inde est le pays le plus peuplé du monde.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Modi in Brussels: What's on the agenda as EU, India set to sign trade deal?",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal",
+          "date": "2026-12-16"
+        }
+      ],
+      "publie_le": "2026-12-16T06:09:41+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-16-syrie-casques-bleus",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Syrie : deux Casques bleus népalais tués par un tir d'artillerie israélien sur le Golan, Israël parle d'une erreur",
+      "chapo": "Selon le secrétaire général de l'ONU, António Guterres, deux soldats de la paix du Népal sont morts et douze autres ont été blessés mercredi 16 décembre. L'armée israélienne dit que le tir a touché « par inadvertance » un site de l'ONU.",
+      "resume": "Deux Casques bleus népalais de la Force des Nations unies chargée d'observer le dégagement (FNUOD) ont été tués mercredi 16 décembre, quand leur position près du mont Hermon, dans le sud de la Syrie, a été touchée par un tir d'artillerie israélien, selon António Guterres. Douze autres soldats népalais ont été blessés, a-t-il dit. Le gouvernement israélien donne un bilan de quatre morts, selon la BBC.\n\nL'armée israélienne affirme qu'un obus tiré lors d'une opération dans la « zone de sécurité » du sud de la Syrie a frappé « par inadvertance » une installation de l'ONU. Israël a présenté ses excuses au Népal et annoncé une enquête. Le ministre népalais des Affaires étrangères, Shishir Khanal, a condamné une attaque « inacceptable » et une « violation grave du droit international ». Le gouvernement syrien a condamné ce qu'il décrit comme un « ciblage » d'une position de l'ONU.",
+      "pour_comprendre": "La FNUOD surveille depuis 1974 la zone tampon entre la Syrie et le plateau du Golan, que la plupart des Israéliens occupent depuis 1967. Après la chute de Bachar al-Assad il y a deux ans, l'armée israélienne a pénétré dans une partie de cette zone, ainsi que sur le mont Hermon. Les Casques bleus sont des soldats prêtés par des pays membres de l'ONU pour surveiller un cessez-le-feu ou une frontière.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "RFI — Syrie : deux Casques bleus de l'ONU tués dans une frappe accidentelle d'Israël",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261216-syrie-des-membres-de-l-onu-tu%C3%A9s-dans-une-frappe-accidentelle-d-isra%C3%ABl",
+          "date": "2026-12-16"
+        }
+      ],
+      "publie_le": "2026-12-16T17:08:00+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-16-cuba-prisonniers",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 3,
+      "titre": "Cuba annonce la libération de plus de 700 prisonniers avant Noël, dont des opposants selon la presse d'opposition",
+      "chapo": "Le ministère cubain des Affaires étrangères parle de 709 grâces présidentielles, troisième vague de l'année. Seuls quelques cas étaient confirmés mercredi 16 décembre, selon la BBC.",
+      "resume": "Le gouvernement cubain affirme que 709 personnes ont reçu une grâce présidentielle avant la fin de leur peine, à l'occasion des fêtes de Noël, dans le cadre d'un processus négocié avec les États-Unis et le Vatican, selon la BBC. Les médias d'opposition ne confirmaient qu'une poignée de libérations : au moins dix prisonniers politiques, selon le site 14ymedio, dont des participants aux manifestations de 2021.\n\nLe ministère ne donne pas de calendrier : les libérations se feront « progressivement ». Environ 50 prisonniers avaient été libérés en mars et plus de 2 000 en avril, selon la BBC. Human Rights Watch estime que Cuba détient des centaines de prisonniers politiques. Ce chiffre de 709 est une annonce officielle, pas encore vérifiée de manière indépendante.",
+      "pour_comprendre": "Cuba est dirigée par un parti unique, le Parti communiste. Les manifestations du 11 juillet 2021 sont les plus grandes depuis des décennies sur l'île. Les États-Unis font pression sur La Havane, notamment en bloquant des livraisons de pétrole.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o",
+          "date": "2026-12-16"
+        }
+      ],
+      "publie_le": "2026-12-16T18:45:00+01:00",
+      "nouveau": true
+    }
+  ]
+}
