@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-16T22:48:49+01:00",
+  "mis_a_jour": "2026-12-16T22:50:39+01:00",
   "questions": [
     {
       "id": "aide-militaire-ukraine",
@@ -385,6 +385,16 @@
           "candidat": "matthieu-pigasse",
           "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "gilles-platret",
+          "precision": "Il veut « contraindre Poutine » tout en dialoguant avec lui, sans dire s'il faut poursuivre, augmenter ou réduire l'aide militaire (juillet 2024).",
+          "statut": "ambigu",
+          "source": {
+            "nom": "info-chalon.com — LEGISLATIVES - 5ème circonscription de Saône-et-Loire - quelques thèmes abordés par Gilles Platret (Divers Droite)",
+            "url": "https://www.info-chalon.com/articles/2024/07/05/91391/legislatives-5eme-circonscription-de-saone-et-loire-quelques-themes-abordes-par-gilles-platret-divers-droite/",
+            "date": "2024-07-05"
+          }
         }
       ]
     },
@@ -741,6 +751,21 @@
         {
           "candidat": "matthieu-pigasse",
           "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "gabriel-attal",
+          "precision": "Son programme (défense européenne, parapluie nucléaire, États-Unis d'Europe) ne dit rien de la place de la France dans l'OTAN ; rien trouvé ailleurs.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "selma-labib",
+          "precision": "Elle dit seulement que les Ukrainiens ne décideront pas de leur sort « en s'en remettant à l'Otan » (meeting du 28/11/2026), sans se prononcer sur la place de la France dans l'OTAN.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "gilles-platret",
+          "precision": "Rien trouvé ; en 2022 il saluait seulement une position « pas aveuglément atlantiste » d'Emmanuel Macron (Public Sénat, 16/06/2022).",
           "statut": "sans_position"
         }
       ]
@@ -1183,6 +1208,21 @@
             "nom": "France 24 (AFP) — Présidentielle : Matthieu Pigasse se dit « prêt » si la gauche a besoin de lui",
             "url": "https://www.france24.com/fr/info-en-continu/20260611-pr%C3%A9sidentielle-matthieu-pigasse-se-dit-pr%C3%AAt-si-la-gauche-a-besoin-de-lui",
             "date": "2026-06-11"
+          }
+        },
+        {
+          "candidat": "selma-labib",
+          "precision": "Elle décrit l'Union européenne comme une puissance en concurrence pour les marchés (meeting du 28/11/2026), sans dire ce que la France devrait faire.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "gilles-platret",
+          "precision": "Il refuse le fédéralisme et de nouvelles pertes de souveraineté (septembre 2022), sans dire s'il veut reprendre des compétences à l'UE ou garder le cadre actuel.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Creusot-infos — Gilles Platret : « Il ne faut pas donner d'air à ce gouvernement et je souhaite qu'il soit renversé »",
+            "url": "https://www.creusot-infos.com/news/bourgogne-franche-comte/bourgogne-franche-comte/gilles-platret-il-ne-faut-pas-donner-d-air-a-ce-gouvernement-et-je-souhaite-qu-il-soit-renverse-print.html",
+            "date": "2022-09-19"
           }
         }
       ]
@@ -1795,6 +1835,11 @@
           "candidat": "matthieu-pigasse",
           "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "selma-labib",
+          "precision": "Elle refuse la retraite à 67 ans et critique les 62 ans avec 42 annuités de Marine Le Pen (Fête de l'Humanité, 12/09/2026), sans dire quel âge elle veut.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -2215,6 +2260,16 @@
         {
           "candidat": "erwan-rohou",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "gilles-platret",
+          "precision": "Il rejette le SMIC à 1 600 euros proposé par LFI (juillet 2024), sans dire s'il refuse tout coup de pouce par la loi.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "info-chalon.com — Gilles Platret veut lancer un nouveau parti",
+            "url": "https://www.info-chalon.com/articles/2024/07/17/91679/gilles-platret-veut-lancer-un-nouveau-parti/",
+            "date": "2024-07-17"
+          }
         }
       ]
     },
@@ -2592,6 +2647,21 @@
             "url": "https://questions.assemblee-nationale.fr/dyn/opendata/CRCANR5L17S2026PO874480N060.html",
             "date": "2026-04-02"
           }
+        },
+        {
+          "candidat": "gabriel-attal",
+          "precision": "Il refuse la taxe Zucman et veut une taxation minimale des grandes fortunes au niveau international, sans dire ce qu'il fait de l'IFI en France.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Attal président — « Arrêter de sacrifier l'avenir au présent » : Gabriel Attal détaille son programme économique sur Aktionnaire",
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-aktionnaire-programme-economique",
+            "date": "2026-12-11"
+          }
+        },
+        {
+          "candidat": "gilles-platret",
+          "precision": "Rien trouvé : pas de programme publié, et ni ses discours de candidature (octobre 2026) ni ses entretiens lus n'en parlent.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -2994,6 +3064,16 @@
         {
           "candidat": "matthieu-pigasse",
           "precision": "Il se dit contre l'austérité et proche de LFI sur l'annulation partielle de la dette publique, sans dire comment réduire le déficit.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "selma-labib",
+          "precision": "Elle rejette le budget d'austérité et l'interdiction des budgets en déficit dans la Constitution, sans proposer de manière de réduire le déficit.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "gilles-platret",
+          "precision": "Il veut « réduire la dette en dessous de 100 % du PIB » (BFMTV, 09/10/2026) sans dire par quels moyens.",
           "statut": "sans_position"
         }
       ]
@@ -3668,6 +3748,16 @@
           "candidat": "matthieu-pigasse",
           "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "selma-labib",
+          "precision": "Rien trouvé dans ses discours (Fête de l'Humanité, Paris) ni sur le site de sa campagne.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "gilles-platret",
+          "precision": "Il veut seulement « garantir l'offre de soins » (info-chalon, 05/07/2024), sans parler de l'installation des médecins.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4088,6 +4178,11 @@
           "candidat": "matthieu-pigasse",
           "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "gilles-platret",
+          "precision": "Il veut la fin de l'autonomie des universités (BFMTV, 09/10/2026), sans parler de Parcoursup.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4407,6 +4502,16 @@
           "candidat": "matthieu-pigasse",
           "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "selma-labib",
+          "precision": "Elle dénonce les coupes dans l'école et chez les pompiers, sans annoncer de nombre de postes.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "gilles-platret",
+          "precision": "Il veut « mettre fin à la gestion par la Haute fonction publique », sans parler du nombre d'agents.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4705,6 +4810,21 @@
             "url": "https://questions.assemblee-nationale.fr/dyn/opendata/CRCANR5L17S2026PO874480N060.html",
             "date": "2026-04-02"
           }
+        },
+        {
+          "candidat": "gabriel-attal",
+          "precision": "Rien dans son programme en ligne ni dans ses actualités de campagne récentes.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "selma-labib",
+          "precision": "Elle critique « les médias des milliardaires », sans rien dire de l'audiovisuel public.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "gilles-platret",
+          "precision": "Rien trouvé : pas de programme publié, et ni ses discours de candidature (octobre 2026) ni ses entretiens lus n'en parlent.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -5034,6 +5154,28 @@
           "candidat": "matthieu-pigasse",
           "precision": "Il veut rétablir la police de proximité, sans position sur les peines planchers.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "gabriel-attal",
+          "precision": "Son programme supprime les réductions de peine des multirécidivistes mais ne parle pas de peines minimales ; l'article Public Sénat du 12/09/2025 sur les peines minimales ne lui attribue pas cette idée.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "selma-labib",
+          "precision": "Rien trouvé dans ses discours de campagne (Fête de l'Humanité, Rouen, Paris) ni sur le site de son parti ; pas de programme publié.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "gilles-platret",
+          "option": "oui",
+          "formulation": "Rétablir les peines planchers",
+          "precision": "Déclaration de la campagne législative de juillet 2024 ; rien de plus récent trouvé.",
+          "statut": "position",
+          "source": {
+            "nom": "info-chalon.com — LEGISLATIVES - 5ème circonscription de Saône-et-Loire - quelques thèmes abordés par Gilles Platret (Divers Droite)",
+            "url": "https://www.info-chalon.com/articles/2024/07/05/91391/legislatives-5eme-circonscription-de-saone-et-loire-quelques-themes-abordes-par-gilles-platret-divers-droite/",
+            "date": "2024-07-05"
+          }
         }
       ]
     },
@@ -5357,6 +5499,11 @@
           "candidat": "matthieu-pigasse",
           "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "selma-labib",
+          "precision": "Rien trouvé dans ses discours de campagne (Fête de l'Humanité, Rouen, Paris) ni sur le site de son parti ; pas de programme publié.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -5636,6 +5783,21 @@
           "candidat": "matthieu-pigasse",
           "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "gabriel-attal",
+          "precision": "Rien trouvé dans son programme ni dans les articles lus.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "selma-labib",
+          "precision": "Elle dénonce la répression policière, sans rien dire de la présomption de légitime défense.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "gilles-platret",
+          "precision": "Rien trouvé : pas de programme publié, et ni ses discours de candidature (octobre 2026) ni ses entretiens lus n'en parlent.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -5907,6 +6069,21 @@
         {
           "candidat": "matthieu-pigasse",
           "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "gabriel-attal",
+          "precision": "La seule déclaration trouvée (favorable à un débat sur la légalisation, Public Sénat) date d'avant 2022 ; rien de récent.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "selma-labib",
+          "precision": "Rien trouvé dans ses discours de campagne (Fête de l'Humanité, Rouen, Paris) ni sur le site de son parti ; pas de programme publié.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "gilles-platret",
+          "precision": "Rien trouvé : pas de programme publié, et ni ses discours de candidature (octobre 2026) ni ses entretiens lus n'en parlent.",
           "statut": "sans_position"
         }
       ]
@@ -6374,6 +6551,21 @@
             "url": "https://www.france24.com/fr/info-en-continu/20260611-pr%C3%A9sidentielle-matthieu-pigasse-se-dit-pr%C3%AAt-si-la-gauche-a-besoin-de-lui",
             "date": "2026-06-11"
           }
+        },
+        {
+          "candidat": "selma-labib",
+          "precision": "Rien trouvé dans ses discours de campagne (Fête de l'Humanité, Rouen, Paris) ni sur le site de son parti ; pas de programme publié.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "gilles-platret",
+          "precision": "Il défend le parc nucléaire et critique l'objectif de le ramener à 50 % de l'électricité (septembre 2022), sans dire s'il veut de nouveaux réacteurs.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Creusot-infos — Gilles Platret : « Il ne faut pas donner d'air à ce gouvernement et je souhaite qu'il soit renversé »",
+            "url": "https://www.creusot-infos.com/news/bourgogne-franche-comte/bourgogne-franche-comte/gilles-platret-il-ne-faut-pas-donner-d-air-a-ce-gouvernement-et-je-souhaite-qu-il-soit-renverse-print.html",
+            "date": "2022-09-19"
+          }
         }
       ]
     },
@@ -6737,6 +6929,16 @@
           "candidat": "matthieu-pigasse",
           "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "selma-labib",
+          "precision": "Rien trouvé dans ses discours de campagne (Fête de l'Humanité, Rouen, Paris) ni sur le site de son parti ; pas de programme publié.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "gilles-platret",
+          "precision": "Ses déclarations contre l'éolien trouvées datent des régionales de 2021, avant la période retenue ; rien depuis 2022.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -7007,6 +7209,21 @@
         {
           "candidat": "matthieu-pigasse",
           "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "gabriel-attal",
+          "precision": "Son programme soutient la voiture électrique (voiture française à 10 000 euros, leasing, bonus) sans parler de la fin des ventes de voitures thermiques en 2035.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "selma-labib",
+          "precision": "Rien trouvé dans ses discours de campagne (Fête de l'Humanité, Rouen, Paris) ni sur le site de son parti ; pas de programme publié.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "gilles-platret",
+          "precision": "Rien trouvé : pas de programme publié, et ni ses discours de candidature (octobre 2026) ni ses entretiens lus n'en parlent.",
           "statut": "sans_position"
         }
       ]
@@ -7337,6 +7554,21 @@
         {
           "candidat": "matthieu-pigasse",
           "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "gabriel-attal",
+          "precision": "Son programme et son entretien à La Manche Libre (10/12/2026) parlent de simplification des normes agricoles, pas des pesticides ; rien de lisible trouvé sur la loi Duplomb.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "selma-labib",
+          "precision": "Rien trouvé dans ses discours de campagne (Fête de l'Humanité, Rouen, Paris) ni sur le site de son parti ; pas de programme publié.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "gilles-platret",
+          "precision": "Il veut « soutenir davantage l'agriculture française » (BFMTV, 09/10/2026), sans parler des pesticides.",
           "statut": "sans_position"
         }
       ]
@@ -7759,6 +7991,16 @@
           "candidat": "matthieu-pigasse",
           "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "gilles-platret",
+          "precision": "Il écarte l'immigration zéro et veut une immigration « contrôlée » (juillet 2024), avec des quotas fixés par le Parlement « en fonction des besoins », sans dire s'il veut la baisser.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "info-chalon.com — Gilles Platret veut lancer un nouveau parti",
+            "url": "https://www.info-chalon.com/articles/2024/07/17/91679/gilles-platret-veut-lancer-un-nouveau-parti/",
+            "date": "2024-07-17"
+          }
         }
       ]
     },
@@ -8087,6 +8329,28 @@
           "candidat": "matthieu-pigasse",
           "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "gabriel-attal",
+          "precision": "Rien trouvé dans son programme (volet immigration) ni dans les recherches.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "selma-labib",
+          "precision": "Elle réclame l'égalité des droits entre Français et étrangers et la régularisation des sans-papiers, sans parler du droit du sol.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "gilles-platret",
+          "option": "supprimer",
+          "formulation": "Supprimer le droit du sol",
+          "precision": "Déclaration de la campagne législative de juillet 2024 ; rien de plus récent trouvé.",
+          "statut": "position",
+          "source": {
+            "nom": "info-chalon.com — LEGISLATIVES - 5ème circonscription de Saône-et-Loire - quelques thèmes abordés par Gilles Platret (Divers Droite)",
+            "url": "https://www.info-chalon.com/articles/2024/07/05/91391/legislatives-5eme-circonscription-de-saone-et-loire-quelques-themes-abordes-par-gilles-platret-divers-droite/",
+            "date": "2024-07-05"
+          }
         }
       ]
     },
@@ -8371,6 +8635,26 @@
         {
           "candidat": "matthieu-pigasse",
           "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "gabriel-attal",
+          "precision": "Premier ministre, il a annoncé en janvier 2024 une réforme de l'AME par décret sur la base du rapport Evin-Stefanini, sans que la page dise s'il s'agit de la restreindre ; rien dans son programme 2027.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Public Sénat — Réforme AME : Gabriel Attal a-t-il vraiment « trahi » la promesse gouvernementale ?",
+            "url": "https://www.publicsenat.fr/actualites/politique/reforme-ame-gabriel-attal-a-t-il-vraiment-trahi-la-promesse-gouvernementale",
+            "date": "2024-01-30"
+          }
+        },
+        {
+          "candidat": "selma-labib",
+          "precision": "Elle réclame la régularisation de tous les sans-papiers, mais ne parle pas de l'AME.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "gilles-platret",
+          "precision": "Rien trouvé : pas de programme publié, et ni ses discours de candidature (octobre 2026) ni ses entretiens lus n'en parlent.",
           "statut": "sans_position"
         }
       ]
@@ -8755,6 +9039,21 @@
           "candidat": "matthieu-pigasse",
           "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "selma-labib",
+          "precision": "Elle critique le référendum sur la préférence nationale de Marine Le Pen, sans position propre sur le RIC.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "gilles-platret",
+          "precision": "Il juge « plus que nécessaire » un référendum sur l'immigration (juillet 2024), sans parler du RIC ni d'un élargissement général du référendum.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "info-chalon.com — LEGISLATIVES - 5ème circonscription de Saône-et-Loire - quelques thèmes abordés par Gilles Platret (Divers Droite)",
+            "url": "https://www.info-chalon.com/articles/2024/07/05/91391/legislatives-5eme-circonscription-de-saone-et-loire-quelques-themes-abordes-par-gilles-platret-divers-droite/",
+            "date": "2024-07-05"
+          }
         }
       ]
     },
@@ -9088,6 +9387,16 @@
           "candidat": "matthieu-pigasse",
           "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "gabriel-attal",
+          "precision": "Son programme réduit l'Assemblée à 350 députés sans parler du mode de scrutin ; France 24 (30/04/2025) rapporte seulement qu'il juge « délétère » d'échanger la proportionnelle contre le cumul des mandats. Une position « favorable à titre personnel » apparaît dans des résultats de recherche, mais les pages (Europe 1, Ouest-France) n'ont pas pu être lues.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "selma-labib",
+          "precision": "Elle estime que « jamais un bulletin dans l'urne ne changera nos vies », sans parler du mode de scrutin.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -9399,6 +9708,16 @@
         {
           "candidat": "matthieu-pigasse",
           "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "selma-labib",
+          "precision": "Rien trouvé dans ses discours de campagne (Fête de l'Humanité, Rouen, Paris) ni sur le site de son parti ; pas de programme publié.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "gilles-platret",
+          "precision": "Rien trouvé : pas de programme publié, et ni ses discours de candidature (octobre 2026) ni ses entretiens lus n'en parlent.",
           "statut": "sans_position"
         }
       ]
