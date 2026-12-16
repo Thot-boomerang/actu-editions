@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-16T22:32:46+01:00",
+  "mis_a_jour": "2026-12-16T22:32:59+01:00",
   "questions": [
     {
       "id": "aide-militaire-ukraine",
@@ -269,6 +269,28 @@
             "nom": "NPA-Révolutionnaires (site officiel) — Intervention de Selma Labib, conductrice de bus et candidate du NPA-R, au meeting du 28 novembre",
             "url": "https://npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r",
             "date": "2026-11-28"
+          }
+        },
+        {
+          "candidat": "fabien-roussel",
+          "option": "reduire",
+          "formulation": "Livrer à l'Ukraine des armes de défense, pas des armes pour frapper la Russie",
+          "precision": "Déclaration de mars 2024 ; en 2026, il insiste surtout sur un cessez-le-feu obtenu par la diplomatie.",
+          "statut": "position",
+          "source": {
+            "nom": "Sud Radio — Ukraine : « Je ne veux pas que la France entre en guerre contre la Russie », déclare Fabien Roussel",
+            "url": "https://www.sudradio.fr/linvite-politique/ukraine-je-ne-veux-pas-que-la-france-entre-en-guerre-contre-la-russie-declare-fabien-roussel",
+            "date": "2024-03-07"
+          }
+        },
+        {
+          "candidat": "nathalie-arthaud",
+          "precision": "Elle dénonce les livraisons d'armes comme profitant aux industriels de l'armement et la hausse du budget militaire, sans dire ce qu'il faudrait faire de l'aide à l'Ukraine.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Lutte ouvrière — Meeting du 26 septembre 2026 : discours de Nathalie Arthaud (texte publié par sa campagne)",
+            "url": "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html",
+            "date": "2026-09-26"
           }
         }
       ]
@@ -846,6 +868,10 @@
             "url": "https://www.revolutionpermanente.fr/Vaincre-le-grand-patronat-ou-capituler-Anasse-Kazib-presente-sa-candidature-au-meeting-de-RP",
             "date": "2026-11-24"
           }
+        },
+        {
+          "candidat": "fabien-roussel",
+          "statut": "sans_position"
         }
       ]
     },
@@ -1333,6 +1359,18 @@
             "nom": "UPR (site officiel) — Programme 2022 : programme présidentiel de François Asselineau et législatif de l'UPR",
             "url": "https://upr.fr/notre-programme/programme-2022",
             "date": "2022-02-15"
+          }
+        },
+        {
+          "candidat": "nathalie-arthaud",
+          "option": "60",
+          "formulation": "Revenir à la retraite à 60 ans",
+          "precision": "Page de présentation non datée, consultée le 15/12/2026.",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Nathalie Arthaud (page de présentation de la candidate)",
+            "url": "https://www.franceinfo.fr/politique/nathalie-arthaud/",
+            "date": "2026-12-15"
           }
         }
       ]
@@ -2232,6 +2270,11 @@
             "url": "https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/",
             "date": "2026-12-16"
           }
+        },
+        {
+          "candidat": "fabien-roussel",
+          "precision": "Il veut 80 milliards d'euros de recettes en plus par an (franceinfo, 12/11/2026), mais pour financer ses mesures : rien trouvé sur la réduction du déficit.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -2431,6 +2474,11 @@
             "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
             "date": "2026-09-12"
           }
+        },
+        {
+          "candidat": "fabien-roussel",
+          "precision": "Les 32 heures figurent dans son programme de 2022 ; aucune page lue ne le confirme pour 2027.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -2664,6 +2712,10 @@
             "url": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
             "date": "2026-12-16"
           }
+        },
+        {
+          "candidat": "fabien-roussel",
+          "statut": "sans_position"
         }
       ]
     },
@@ -2963,6 +3015,18 @@
             "url": "https://www.delphinebatho.fr/mouvement-lyceen-ecoutons-la-jeunesse/",
             "date": "2026-10-03"
           }
+        },
+        {
+          "candidat": "fabien-roussel",
+          "option": "supprimer",
+          "formulation": "Abroger Parcoursup",
+          "precision": "Il veut aussi abroger la réforme du bac de Jean-Michel Blanquer.",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Présidentielle 2027 : Fabien Roussel propose la mise en place de 60 000 « policiers, gendarmes et douaniers » de proximité",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html",
+            "date": "2026-11-12"
+          }
         }
       ]
     },
@@ -3100,6 +3164,17 @@
           "candidat": "anasse-kazib",
           "precision": "Il réclame des « investissements massifs dans les services publics » et 15 élèves par classe, sans annoncer de nombre de postes.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "fabien-roussel",
+          "option": "augmenter",
+          "formulation": "Créer 500 000 postes d'agents publics",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Présidentielle 2027 : Fabien Roussel propose la mise en place de 60 000 « policiers, gendarmes et douaniers » de proximité",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html",
+            "date": "2026-11-12"
+          }
         }
       ]
     },
@@ -3224,6 +3299,10 @@
         },
         {
           "candidat": "anasse-kazib",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "fabien-roussel",
           "statut": "sans_position"
         }
       ]
@@ -3464,6 +3543,10 @@
         {
           "candidat": "anasse-kazib",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "fabien-roussel",
+          "statut": "sans_position"
         }
       ]
     },
@@ -3661,6 +3744,10 @@
         {
           "candidat": "anasse-kazib",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "fabien-roussel",
+          "statut": "sans_position"
         }
       ]
     },
@@ -3835,6 +3922,10 @@
           "candidat": "anasse-kazib",
           "precision": "Il veut dissoudre les unités spéciales de police, mais rien trouvé sur la présomption de légitime défense.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "fabien-roussel",
+          "statut": "sans_position"
         }
       ]
     },
@@ -3944,6 +4035,10 @@
         },
         {
           "candidat": "anasse-kazib",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "fabien-roussel",
           "statut": "sans_position"
         }
       ]
@@ -4545,6 +4640,16 @@
             "url": "https://www.delphinebatho.fr/priorites/la-beaute-pour-vivre-mieux/",
             "date": "2026-12-16"
           }
+        },
+        {
+          "candidat": "fabien-roussel",
+          "precision": "Il veut doubler la production d'électricité nucléaire, renouvelable et hydraulique, sans rien dire de l'éolien en particulier.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "France 24 — Présidentielle 2027 : Fabien Roussel officialise sa candidature avec le PCF",
+            "url": "https://www.france24.com/fr/france/20260906-pr%C3%A9sidentielle-2027-fabien-roussel-officialise-sa-candidature-avec-le-pcf",
+            "date": "2026-09-06"
+          }
         }
       ]
     },
@@ -4684,6 +4789,10 @@
         },
         {
           "candidat": "anasse-kazib",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "fabien-roussel",
           "statut": "sans_position"
         }
       ]
@@ -4826,6 +4935,16 @@
             "nom": "Delphine Batho 2027 (site de campagne) — La pleine santé",
             "url": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
             "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "fabien-roussel",
+          "precision": "Il demande d'interdire l'entrée en France de produits venant de pays qui utilisent l'acétamipride, sans se prononcer sur les règles françaises elles-mêmes.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Public Sénat — Agriculture : la bataille autour de la loi Duplomb n'est pas terminée",
+            "url": "https://www.publicsenat.fr/actualites/environnement/agriculture-la-bataille-autour-de-la-loi-duplomb-nest-pas-terminee",
+            "date": "2025-08-26"
           }
         }
       ]
@@ -5154,6 +5273,23 @@
             "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
             "date": "2026-09-12"
           }
+        },
+        {
+          "candidat": "fabien-roussel",
+          "precision": "Il propose de régulariser les travailleurs sans papiers (2022), mais rien trouvé sur le niveau de l'immigration légale.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "nathalie-arthaud",
+          "option": "plus-ouverte",
+          "formulation": "Défendre la liberté de circulation et d'installation des travailleurs",
+          "precision": "Elle se dit solidaire des migrants et veut à terme un monde sans frontières.",
+          "statut": "position",
+          "source": {
+            "nom": "Lutte ouvrière (journal) — Un système insoutenable ! (rencontre à Sciences Po Bordeaux)",
+            "url": "https://lutte-ouvriere.org/portail/journal/systeme-insoutenable-210551.html",
+            "date": "2026-12-09"
+          }
         }
       ]
     },
@@ -5381,6 +5517,10 @@
         {
           "candidat": "anasse-kazib",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "fabien-roussel",
+          "statut": "sans_position"
         }
       ]
     },
@@ -5541,6 +5681,10 @@
         },
         {
           "candidat": "anasse-kazib",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "fabien-roussel",
           "statut": "sans_position"
         }
       ]
@@ -5806,6 +5950,11 @@
         {
           "candidat": "anasse-kazib",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "fabien-roussel",
+          "precision": "Seule déclaration trouvée favorable au RIC : janvier 2019, trop ancienne.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -6020,6 +6169,16 @@
           "candidat": "anasse-kazib",
           "precision": "Il veut la fin de la Ve République et du Sénat, sans se prononcer sur le mode d'élection des députés.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "fabien-roussel",
+          "precision": "En mai 2025, il juge la proportionnelle « pas la priorité » et attend le texte complet avant de se prononcer.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "La Gazette France (AFP) — La proportionnelle n'est « pas la priorité » pour Fabien Roussel",
+            "url": "https://www.lagazettefrance.fr/article/la-proportionnelle-n-est-pas-la-priorite-pour-fabien-roussel",
+            "date": "2025-05-22"
+          }
         }
       ]
     },
@@ -6230,6 +6389,11 @@
         },
         {
           "candidat": "anasse-kazib",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "fabien-roussel",
+          "precision": "Une déclaration de juin 2026 est signalée par un site tiers, mais aucune page lisible de média ou du candidat ne la confirme.",
           "statut": "sans_position"
         }
       ]
