@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-16T22:45:33+01:00",
+  "mis_a_jour": "2026-12-16T22:46:50+01:00",
   "questions": [
     {
       "id": "aide-militaire-ukraine",
@@ -349,6 +349,11 @@
           "candidat": "mira-markovic",
           "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-francois-legendre",
+          "precision": "Son manifeste juge qu'une « économie de guerre » n'est pas une bonne décision, sans parler de l'Ukraine ni de l'aide militaire.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -675,6 +680,16 @@
         {
           "candidat": "mira-markovic",
           "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "raphael-glucksmann",
+          "precision": "Il défend une Europe capable d'assurer davantage sa propre défense, sans se prononcer sur la place de la France dans l'OTAN.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "delphine-batho",
+          "precision": "Son programme parle d'une « stratégie de défense en profondeur » face à la Russie, sans rien sur l'OTAN.",
           "statut": "sans_position"
         }
       ]
@@ -1085,6 +1100,11 @@
         {
           "candidat": "mira-markovic",
           "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "delphine-batho",
+          "precision": "En 2022, elle refusait tout nouvel élargissement sans « refonte démocratique » de l'Europe, sans dire quelles compétences donner à l'UE.",
           "statut": "sans_position"
         }
       ]
@@ -1675,6 +1695,11 @@
           "candidat": "mira-markovic",
           "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "delphine-batho",
+          "precision": "Elle s'opposait à la réforme de 2019, mais rien trouvé sur l'âge de départ qu'elle veut depuis 2022.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -2076,6 +2101,16 @@
           "candidat": "mira-markovic",
           "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "delphine-batho",
+          "precision": "Son programme (pages « priorités » de son site) n'aborde pas ce point ; rien trouvé dans ses déclarations depuis 2022.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-francois-legendre",
+          "precision": "Son manifeste évoque un salaire minimum pour les petits agriculteurs, sans rien sur le SMIC.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -2401,6 +2436,16 @@
         {
           "candidat": "mira-markovic",
           "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "delphine-batho",
+          "precision": "Son programme (pages « priorités » de son site) n'aborde pas ce point ; rien trouvé dans ses déclarations depuis 2022.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-francois-legendre",
+          "precision": "Son manifeste veut augmenter les impôts des seuls hauts revenus, sans parler d'impôt sur la fortune.",
           "statut": "sans_position"
         }
       ]
@@ -3080,6 +3125,16 @@
           "candidat": "mira-markovic",
           "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "raphael-glucksmann",
+          "precision": "Programme complet annoncé pour janvier 2027 ; aucune déclaration trouvée sur ce point après une seconde recherche.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "delphine-batho",
+          "precision": "Son programme (pages « priorités » de son site) n'aborde pas ce point ; rien trouvé dans ses déclarations depuis 2022.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -3380,6 +3435,16 @@
         {
           "candidat": "mira-markovic",
           "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "raphael-glucksmann",
+          "precision": "Ses propositions santé de juin 2025 parlent de pilotage local et de soins de proximité, sans se prononcer sur la régulation de l'installation des médecins.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-francois-legendre",
+          "precision": "Rien sur ce point dans son manifeste « 64 % vers une alternative citoyenne en France » ni sur le site de son mouvement ; aucune couverture média trouvée.",
           "statut": "sans_position"
         }
       ]
@@ -3767,6 +3832,11 @@
           "candidat": "mira-markovic",
           "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-francois-legendre",
+          "precision": "Son manifeste s'interroge sur le maintien du baccalauréat, sans rien sur Parcoursup.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4031,6 +4101,21 @@
           "candidat": "mira-markovic",
           "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "raphael-glucksmann",
+          "precision": "Veut plus d'adultes face aux élèves en réduisant les postes administratifs (mai 2026), sans annoncer d'évolution nette du nombre d'agents.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "delphine-batho",
+          "precision": "Elle dénonce les classes surchargées et les professeurs non remplacés, et veut recentrer l'État sur ses grandes missions, sans annoncer de nombre de postes.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-francois-legendre",
+          "precision": "Son manifeste prévoit de nouvelles unités du RAID et du GIGN, sans annoncer d'évolution du nombre total d'agents publics.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4263,6 +4348,21 @@
         {
           "candidat": "mira-markovic",
           "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "raphael-glucksmann",
+          "precision": "Programme complet annoncé pour janvier 2027 ; aucune déclaration trouvée sur ce point après une seconde recherche.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "delphine-batho",
+          "precision": "Son programme (pages « priorités » de son site) n'aborde pas ce point ; rien trouvé dans ses déclarations depuis 2022.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-francois-legendre",
+          "precision": "Rien sur ce point dans son manifeste « 64 % vers une alternative citoyenne en France » ni sur le site de son mouvement ; aucune couverture média trouvée.",
           "statut": "sans_position"
         }
       ]
@@ -4556,6 +4656,16 @@
           "candidat": "mira-markovic",
           "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "raphael-glucksmann",
+          "precision": "Programme complet annoncé pour janvier 2027 ; aucune déclaration trouvée sur ce point après une seconde recherche.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "delphine-batho",
+          "precision": "Son programme (pages « priorités » de son site) n'aborde pas ce point ; rien trouvé dans ses déclarations depuis 2022.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4836,6 +4946,16 @@
           "candidat": "mira-markovic",
           "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "raphael-glucksmann",
+          "precision": "Programme complet annoncé pour janvier 2027 ; aucune déclaration trouvée sur ce point après une seconde recherche.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "delphine-batho",
+          "precision": "Son programme (pages « priorités » de son site) n'aborde pas ce point ; rien trouvé dans ses déclarations depuis 2022.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -5068,6 +5188,21 @@
           "candidat": "mira-markovic",
           "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "raphael-glucksmann",
+          "precision": "Programme complet annoncé pour janvier 2027 ; aucune déclaration trouvée sur ce point après une seconde recherche.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "delphine-batho",
+          "precision": "Son programme (pages « priorités » de son site) n'aborde pas ce point ; rien trouvé dans ses déclarations depuis 2022.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-francois-legendre",
+          "precision": "Son manifeste veut des peines plus lourdes et appliquées, sans parler de légitime défense des policiers.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -5271,6 +5406,26 @@
         {
           "candidat": "mira-markovic",
           "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "raphael-glucksmann",
+          "precision": "En 2024, il juge que chasser les fumeurs de joints n'est pas la solution, sans dire s'il veut dépénaliser, légaliser ou garder la loi.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Public Sénat — Narcotrafic : de courtes peines de prison pour les consommateurs de drogue, une proposition qui divise les mondes judiciaires et politiques",
+            "url": "https://www.publicsenat.fr/actualites/politique/narcotrafic-de-courtes-peines-de-prison-pour-les-consommateurs-de-drogue-une-proposition-qui-divise-les-mondes-judiciaires-et-politiques",
+            "date": "2024-11-04"
+          }
+        },
+        {
+          "candidat": "delphine-batho",
+          "precision": "Son programme (pages « priorités » de son site) n'aborde pas ce point ; rien trouvé dans ses déclarations depuis 2022.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-francois-legendre",
+          "precision": "Son manifeste cite le trafic de drogue parmi les causes de la délinquance, sans proposition sur la loi sur le cannabis.",
           "statut": "sans_position"
         }
       ]
@@ -6040,6 +6195,11 @@
           "candidat": "mira-markovic",
           "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-francois-legendre",
+          "precision": "Rien sur ce point dans son manifeste « 64 % vers une alternative citoyenne en France » ni sur le site de son mouvement ; aucune couverture média trouvée.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -6263,6 +6423,16 @@
         {
           "candidat": "mira-markovic",
           "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "delphine-batho",
+          "precision": "Elle veut réduire la dépendance à la voiture ; rien trouvé depuis 2022 sur la fin des ventes de voitures thermiques en 2035.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-francois-legendre",
+          "precision": "Rien sur ce point dans son manifeste « 64 % vers une alternative citoyenne en France » ni sur le site de son mouvement ; aucune couverture média trouvée.",
           "statut": "sans_position"
         }
       ]
@@ -6545,6 +6715,11 @@
         {
           "candidat": "mira-markovic",
           "precision": "Elle a jugé « triste et décevant » le vote de la loi Duplomb (Reporterre, 26/03/2026) sans parler des pesticides ; les demandes d'interdiction de l'acétamipride sont des communiqués du parti, pas d'elle.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "raphael-glucksmann",
+          "precision": "Il veut réformer la PAC et aider les agriculteurs passant au bio, sans position trouvée sur les règles des pesticides.",
           "statut": "sans_position"
         }
       ]
@@ -6947,6 +7122,11 @@
           "candidat": "mira-markovic",
           "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "delphine-batho",
+          "precision": "Son programme (pages « priorités » de son site) n'aborde pas ce point ; rien trouvé dans ses déclarations depuis 2022.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -7237,6 +7417,16 @@
           "candidat": "mira-markovic",
           "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "raphael-glucksmann",
+          "precision": "Ses propositions sur l'immigration ne sont pas encore dévoilées (Toute l'Europe, 8 décembre 2026) ; rien trouvé sur le droit du sol.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "delphine-batho",
+          "precision": "Son programme (pages « priorités » de son site) n'aborde pas ce point ; rien trouvé dans ses déclarations depuis 2022.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -7479,6 +7669,16 @@
         {
           "candidat": "mira-markovic",
           "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "raphael-glucksmann",
+          "precision": "Ses propositions sur l'immigration ne sont pas encore dévoilées (Toute l'Europe, 8 décembre 2026) ; rien trouvé sur l'AME.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "delphine-batho",
+          "precision": "Son programme (pages « priorités » de son site) n'aborde pas ce point ; rien trouvé dans ses déclarations depuis 2022.",
           "statut": "sans_position"
         }
       ]
@@ -7843,6 +8043,16 @@
           "candidat": "mira-markovic",
           "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "raphael-glucksmann",
+          "precision": "Programme complet annoncé pour janvier 2027 ; aucune déclaration trouvée sur ce point après une seconde recherche.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "delphine-batho",
+          "precision": "Elle veut « abolir la concentration des pouvoirs par le présidentialisme » et parle de « délibération citoyenne », sans se prononcer sur le RIC.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -8142,6 +8352,16 @@
           "candidat": "mira-markovic",
           "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "delphine-batho",
+          "precision": "Son programme (pages « priorités » de son site) n'aborde pas ce point ; rien trouvé dans ses déclarations depuis 2022.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-francois-legendre",
+          "precision": "Rien sur ce point dans son manifeste « 64 % vers une alternative citoyenne en France » ni sur le site de son mouvement ; aucune couverture média trouvée.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -8414,6 +8634,16 @@
         {
           "candidat": "mira-markovic",
           "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "raphael-glucksmann",
+          "precision": "Programme complet annoncé pour janvier 2027 ; aucune déclaration trouvée sur ce point après une seconde recherche.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-francois-legendre",
+          "precision": "Rien sur ce point dans son manifeste « 64 % vers une alternative citoyenne en France » ni sur le site de son mouvement ; aucune couverture média trouvée.",
           "statut": "sans_position"
         }
       ]
