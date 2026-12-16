@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-16T22:48:03+01:00",
+  "mis_a_jour": "2026-12-16T22:48:49+01:00",
   "questions": [
     {
       "id": "aide-militaire-ukraine",
@@ -380,6 +380,11 @@
         {
           "candidat": "erwan-rohou",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "matthieu-pigasse",
+          "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -726,6 +731,16 @@
         {
           "candidat": "erwan-rohou",
           "precision": "Seul le programme général du MEI, non signé par lui, dit qu'une défense européenne rendrait l'OTAN inutile « à terme » ; rien de sa part.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "nathalie-arthaud",
+          "precision": "Rien trouvé depuis 2022 ; en 2022, Public Sénat notait qu'elle n'avait « pas formulé de proposition claire » sur l'OTAN.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "matthieu-pigasse",
+          "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
           "statut": "sans_position"
         }
       ]
@@ -1153,6 +1168,21 @@
             "nom": "Résistons ! (site de campagne de Jean Lassalle) — Le projet, programme de la présidentielle 2022 (page sans date ; programme PDF daté du 25/02/2022)",
             "url": "https://resistons-france.fr/",
             "date": "2022-02-25"
+          }
+        },
+        {
+          "candidat": "nathalie-arthaud",
+          "precision": "Rien trouvé de sa main sur l'avenir de la France dans l'Union européenne.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "matthieu-pigasse",
+          "precision": "Il se dit « un Européen convaincu », à la différence de LFI, sans dire s'il veut plus ou moins d'intégration européenne.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "France 24 (AFP) — Présidentielle : Matthieu Pigasse se dit « prêt » si la gauche a besoin de lui",
+            "url": "https://www.france24.com/fr/info-en-continu/20260611-pr%C3%A9sidentielle-matthieu-pigasse-se-dit-pr%C3%AAt-si-la-gauche-a-besoin-de-lui",
+            "date": "2026-06-11"
           }
         }
       ]
@@ -1760,6 +1790,11 @@
             "url": "https://resistons-france.fr/",
             "date": "2022-02-25"
           }
+        },
+        {
+          "candidat": "matthieu-pigasse",
+          "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -2535,6 +2570,28 @@
         {
           "candidat": "erwan-rohou",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "edouard-philippe",
+          "precision": "Rien depuis 2022 sur l'ISF, l'IFI ou un impôt sur les grandes fortunes ; son programme promet seulement « aucun nouvel impôt pendant cinq ans » (ses déclarations sur l'ISF datent de 2017-2018).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "nathalie-arthaud",
+          "precision": "Elle veut « faire payer les riches » en réquisitionnant les profits des grands groupes, sans proposition sur un impôt sur la fortune.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "matthieu-pigasse",
+          "option": "renforcer",
+          "formulation": "Taxer les très grandes fortunes sur le modèle de la taxe Zucman",
+          "precision": "Devant une commission d'enquête de l'Assemblée, il propose une taxe de 0,2 % sur les ultrariches pour financer l'audiovisuel public.",
+          "statut": "position",
+          "source": {
+            "nom": "Assemblée nationale — Commission d'enquête sur l'audiovisuel public, compte rendu n° 60 (audition des actionnaires de Mediawan)",
+            "url": "https://questions.assemblee-nationale.fr/dyn/opendata/CRCANR5L17S2026PO874480N060.html",
+            "date": "2026-04-02"
+          }
         }
       ]
     },
@@ -2928,6 +2985,16 @@
           "candidat": "jean-lassalle",
           "precision": "Son programme 2022 propose un « audit citoyen de la dette », sans dire comment réduire le déficit.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "nathalie-arthaud",
+          "precision": "Elle présente la dette comme le fruit des « cadeaux à la bourgeoisie », sans proposition pour réduire le déficit.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "matthieu-pigasse",
+          "precision": "Il se dit contre l'austérité et proche de LFI sur l'annulation partielle de la dette publique, sans dire comment réduire le déficit.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -3250,6 +3317,11 @@
         },
         {
           "candidat": "erwan-rohou",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "matthieu-pigasse",
+          "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
           "statut": "sans_position"
         }
       ]
@@ -3580,6 +3652,21 @@
         },
         {
           "candidat": "erwan-rohou",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "nathalie-arthaud",
+          "precision": "Elle veut « réfléchir à un système » d'installation des médecins selon les besoins des populations, « quitte à les aider », sans choisir entre obligation et incitations (2022).",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Lutte ouvrière — Réponse de Nathalie Arthaud à l'Association de citoyens contre les déserts médicaux",
+            "url": "https://audio.lutte-ouvriere.org/medias/presentation/fichiers/2022/03/Deserts-medicaux.pdf",
+            "date": "2022-02-15"
+          }
+        },
+        {
+          "candidat": "matthieu-pigasse",
+          "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
           "statut": "sans_position"
         }
       ]
@@ -3991,6 +4078,16 @@
         {
           "candidat": "erwan-rohou",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "nathalie-arthaud",
+          "precision": "Elle dénonce « la sélection dans le système éducatif » sans proposition sur Parcoursup.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "matthieu-pigasse",
+          "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4295,6 +4392,21 @@
           "candidat": "erwan-rohou",
           "precision": "Il parle de « moins d'État » seulement pour le soutien public à certains trains, pas du nombre d'agents.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "nathalie-arthaud",
+          "precision": "Elle réclame des « plans d'embauches massives » de professionnels de santé à l'école, à l'université et dans les services publics (2022), sans annonce générale sur le nombre d'agents publics.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Lutte ouvrière — Réponse de Nathalie Arthaud à l'Association de citoyens contre les déserts médicaux",
+            "url": "https://audio.lutte-ouvriere.org/medias/presentation/fichiers/2022/03/Deserts-medicaux.pdf",
+            "date": "2022-02-15"
+          }
+        },
+        {
+          "candidat": "matthieu-pigasse",
+          "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4572,6 +4684,27 @@
         {
           "candidat": "erwan-rohou",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "edouard-philippe",
+          "precision": "Absent de son programme et rien trouvé dans la presse.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "nathalie-arthaud",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "matthieu-pigasse",
+          "option": "garder",
+          "formulation": "Défendre l'audiovisuel public et son budget, financé par une taxe sur les ultrariches",
+          "precision": "Il juge son budget modeste face à l'Allemagne ou au Royaume-Uni ; il est aussi actionnaire de Mediawan, producteur pour France Télévisions.",
+          "statut": "position",
+          "source": {
+            "nom": "Assemblée nationale — Commission d'enquête sur l'audiovisuel public, compte rendu n° 60 (audition des actionnaires de Mediawan)",
+            "url": "https://questions.assemblee-nationale.fr/dyn/opendata/CRCANR5L17S2026PO874480N060.html",
+            "date": "2026-04-02"
+          }
         }
       ]
     },
@@ -4892,6 +5025,15 @@
         {
           "candidat": "erwan-rohou",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "nathalie-arthaud",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "matthieu-pigasse",
+          "precision": "Il veut rétablir la police de proximité, sans position sur les peines planchers.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -5206,6 +5348,15 @@
         {
           "candidat": "erwan-rohou",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "nathalie-arthaud",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "matthieu-pigasse",
+          "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -5469,6 +5620,21 @@
         },
         {
           "candidat": "erwan-rohou",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "edouard-philippe",
+          "precision": "Absent de son programme (pages sécurité et justice) et rien trouvé dans la presse.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "nathalie-arthaud",
+          "precision": "Elle dénonce la répression policière des manifestations, sans position sur la légitime défense des policiers.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "matthieu-pigasse",
+          "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
           "statut": "sans_position"
         }
       ]
@@ -5736,6 +5902,11 @@
         },
         {
           "candidat": "erwan-rohou",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "matthieu-pigasse",
+          "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
           "statut": "sans_position"
         }
       ]
@@ -6188,6 +6359,21 @@
             "url": "https://resistons-france.fr/",
             "date": "2022-02-25"
           }
+        },
+        {
+          "candidat": "nathalie-arthaud",
+          "precision": "Rien trouvé de sa main depuis 2022 (un site de synthèse lui prête une relance du nucléaire, sans source primaire).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "matthieu-pigasse",
+          "precision": "Il ne veut pas « sortir du nucléaire », sans dire s'il faut construire de nouveaux réacteurs.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "France 24 (AFP) — Présidentielle : Matthieu Pigasse se dit « prêt » si la gauche a besoin de lui",
+            "url": "https://www.france24.com/fr/info-en-continu/20260611-pr%C3%A9sidentielle-matthieu-pigasse-se-dit-pr%C3%AAt-si-la-gauche-a-besoin-de-lui",
+            "date": "2026-06-11"
+          }
         }
       ]
     },
@@ -6542,6 +6728,15 @@
             "url": "https://resistons-france.fr/",
             "date": "2022-02-25"
           }
+        },
+        {
+          "candidat": "nathalie-arthaud",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "matthieu-pigasse",
+          "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -6798,6 +6993,20 @@
         {
           "candidat": "erwan-rohou",
           "precision": "Ses textes sur l'énergie et les transports ne parlent pas de l'échéance de 2035.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "edouard-philippe",
+          "precision": "Rien trouvé ; son programme propose seulement une aide à la voiture électrique d'occasion.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "nathalie-arthaud",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "matthieu-pigasse",
+          "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
           "statut": "sans_position"
         }
       ]
@@ -7120,6 +7329,15 @@
             "url": "https://les-ecologistes-mei.org/pesticides-accompagner-les-agriculteurs-plutot-que-contraindre/",
             "date": "2026-12-09"
           }
+        },
+        {
+          "candidat": "nathalie-arthaud",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "matthieu-pigasse",
+          "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -7536,6 +7754,11 @@
           "candidat": "erwan-rohou",
           "precision": "Seul le programme général du MEI, non signé par lui, vise un solde migratoire « équilibré » ; rien de sa part.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "matthieu-pigasse",
+          "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -7854,6 +8077,16 @@
         {
           "candidat": "erwan-rohou",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "nathalie-arthaud",
+          "precision": "Rien trouvé ; elle défend la liberté de circulation et dénonce la « chasse aux sans-papiers », sans parler du droit du sol.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "matthieu-pigasse",
+          "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -8124,6 +8357,20 @@
         },
         {
           "candidat": "erwan-rohou",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "edouard-philippe",
+          "precision": "Des sites de synthèse lui prêtent une AME transformée en aide médicale d'urgence (entretien à L'Express, payant) ou maintenue « sous forme contrôlée » (vidéo BFMTV) : aucune source primaire lisible, non retenu.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "nathalie-arthaud",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "matthieu-pigasse",
+          "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
           "statut": "sans_position"
         }
       ]
@@ -8498,6 +8745,16 @@
           "candidat": "delphine-batho",
           "precision": "Elle veut « abolir la concentration des pouvoirs par le présidentialisme » et parle de « délibération citoyenne », sans se prononcer sur le RIC.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "nathalie-arthaud",
+          "precision": "Elle juge que « notre vie ne dépend pas du cirque électoral », sans proposition sur le RIC.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "matthieu-pigasse",
+          "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -8822,6 +9079,15 @@
           "candidat": "jean-lassalle",
           "precision": "Son programme 2022 veut le RIC et la reconnaissance du vote blanc, sans rien sur la proportionnelle.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "nathalie-arthaud",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "matthieu-pigasse",
+          "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -9118,6 +9384,21 @@
         },
         {
           "candidat": "erwan-rohou",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "edouard-philippe",
+          "precision": "À titre personnel, il juge qu'aider à mourir peut être « sain », mais dit que l'inscrire dans la loi pose des problèmes « redoutablement complexes » (janvier 2025).",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Orange Actu (6Medias) — Fin de vie : Édouard Philippe se confie sur son parcours personnel sans être pour une inscription dans la loi",
+            "url": "https://actu.orange.fr/politique/fin-de-vie-edouard-philippe-se-confie-sur-son-parcours-personnel-sans-etre-pour-une-inscription-dans-la-loi-magic-CNT000002hd3Ip.html",
+            "date": "2025-01-27"
+          }
+        },
+        {
+          "candidat": "matthieu-pigasse",
+          "precision": "Pas de programme publié ; rien trouvé dans ses entretiens.",
           "statut": "sans_position"
         }
       ]
