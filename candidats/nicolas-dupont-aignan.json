@@ -192,15 +192,15 @@
     "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
-    "famille": "droite",
-    "etiquette": "Droite à extrême droite",
+    "famille": "droite_radicale",
+    "etiquette": "Droite à extrême droite gaulliste",
     "methode_etiquette": "publiee",
     "source_etiquette": {
-      "nom": "Wikipédia — Debout la France (infobox, positionnement)",
-      "url": "https://fr.wikipedia.org/w/index.php?title=Debout_la_France&oldid=241605469",
-      "date": "2026-11-23"
+      "nom": "Wikipédia — Debout la France (infobox : positionnement « Droite à extrême droite », idéologie « Gaullisme »)",
+      "url": "https://fr.wikipedia.org/w/index.php?title=Debout_la_France&oldid=242357540",
+      "date": "2026-12-16"
     },
-    "justification": "Il propose de sortir de l'Union européenne s'il est élu et demandait en 2023 de sortir de Schengen et de rétablir les frontières nationales. Il s'était allié à Marine Le Pen au second tour de 2017, avant de prendre ses distances. Il est placé entre LR et le RN, plus près du RN.",
+    "justification": "Il propose de sortir de l'Union européenne s'il est élu et demandait en 2023 de sortir de Schengen et de rétablir les frontières nationales. Il s'était allié à Marine Le Pen au second tour de 2017, avant de prendre ses distances. Il est placé entre LR et le RN, plus près du RN. Wikipédia classe Debout la France de la droite à l'extrême droite : il est rangé dans la droite radicale.",
     "reperes": [
       {
         "parti": "Les Républicains",

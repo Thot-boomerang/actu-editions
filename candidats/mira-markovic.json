@@ -107,13 +107,22 @@
     "base": "parti",
     "parti_reference": null,
     "famille": "inclassable",
-    "etiquette": "Attrape-tout",
-    "source_etiquette": {
-      "nom": "Wikipédia — Parti animaliste (infobox, positionnement)",
-      "url": "https://fr.wikipedia.org/w/index.php?title=Parti_animaliste&oldid=241372001",
-      "date": "2026-11-15"
-    },
-    "note": "Parti monothématique (cause animale) qui se dit transpartisan : pas de position connue sur l'économie, l'immigration ou l'Europe pour la placer."
+    "etiquette": "Animaliste hors clivage",
+    "note": "Parti monothématique (cause animale) qui se dit transpartisan : pas de position connue sur l'économie, l'immigration ou l'Europe pour la placer.",
+    "methode_etiquette": "estimation",
+    "justification": "Le Parti animaliste se consacre à la cause animale : il veut un ministère de la Condition animale et la fin de l'élevage intensif, de la chasse et de la corrida. Wikipédia le classe « attrape-tout », un classement trop vague pour une étiquette. Le parti se dit transpartisan et n'a pas de position connue sur l'économie, l'immigration ou l'Europe : il n'est pas placé sur l'échelle.",
+    "sources_estimation": [
+      {
+        "nom": "Ouest-France — Le Parti animaliste annonce la candidature de Mira Markovic",
+        "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-le-parti-animaliste-annonce-la-candidature-de-mira-markovic-c82c7bca-be8b-11f1-b7db-555e86a524f6",
+        "date": "2026-10-02"
+      },
+      {
+        "nom": "Parti animaliste — Mira Markovic 2027",
+        "url": "https://parti-animaliste.fr/mira-markovic-2027",
+        "date": "2026-12-15"
+      }
+    ]
   },
   "mis_a_jour": "2026-12-15T08:54:05+01:00",
   "photo_source": "Site du Parti animaliste — page « Mira Markovic 2027 », bannière légendée « Mira Markovic est la candidate du Parti animaliste à l'élection présidentielle 2027 » (https://parti-animaliste.fr/mira-markovic-2027), consultée le 16/12/2026"

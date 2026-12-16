@@ -24,7 +24,7 @@
       "statut": "declare",
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/jean-luc-melenchon.jpg",
       "echelle": 0.8,
-      "famille": "gauche",
+      "famille": "gauche_radicale",
       "methode_echelle": "experts",
       "nb_casseroles": 5
     },
@@ -102,7 +102,7 @@
       "statut": "declare",
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/gabriel-attal.jpg",
       "echelle": 6.3,
-      "famille": "centre",
+      "famille": "centre_droit",
       "methode_echelle": "experts",
       "nb_casseroles": 0
     },
@@ -128,7 +128,7 @@
       "statut": "declare",
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/teddy-riner.jpg",
       "echelle": 6.5,
-      "famille": "centre",
+      "famille": "centre_droit",
       "methode_echelle": "estimation",
       "nb_casseroles": 3
     },
@@ -141,7 +141,7 @@
       "statut": "declare",
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/nicolas-dupont-aignan.jpg",
       "echelle": 8.5,
-      "famille": "droite",
+      "famille": "droite_radicale",
       "methode_echelle": "estimation",
       "nb_casseroles": 1
     },
@@ -206,7 +206,7 @@
       "statut": "declare",
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/antoine-mikolajczak-v2.jpg",
       "echelle": 3.5,
-      "famille": "gauche",
+      "famille": "centre_gauche",
       "methode_echelle": "estimation",
       "nb_casseroles": 0
     },
@@ -318,7 +318,7 @@
       "statut": "retire",
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/clementine-autain.jpg",
       "echelle": 1.0,
-      "famille": "gauche",
+      "famille": "gauche_radicale",
       "methode_echelle": "estimation",
       "nb_casseroles": 0
     },
@@ -344,7 +344,7 @@
       "statut": "pressenti",
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/elisabeth-borne.jpg",
       "echelle": 6.3,
-      "famille": "centre",
+      "famille": "centre_droit",
       "methode_echelle": "experts",
       "nb_casseroles": 2
     },
@@ -382,8 +382,8 @@
       "couleur": "#283747",
       "statut": "declare",
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/florian-philippot-v2.jpg",
-      "echelle": 8.8,
-      "famille": "droite",
+      "echelle": 8.5,
+      "famille": "droite_radicale",
       "methode_echelle": "estimation",
       "nb_casseroles": 3
     },
@@ -435,7 +435,7 @@
       "statut": "retire",
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/francois-ruffin.jpg",
       "echelle": 1.5,
-      "famille": "gauche",
+      "famille": "gauche_radicale",
       "methode_echelle": "estimation",
       "nb_casseroles": 0
     },
@@ -576,7 +576,7 @@
       "statut": "retire",
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/marine-tondelier.jpg",
       "echelle": 2.3,
-      "famille": "centre_gauche",
+      "famille": "gauche",
       "methode_echelle": "experts",
       "nb_casseroles": 0
     },
@@ -614,7 +614,7 @@
       "statut": "declare",
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/olivier-becht.jpg",
       "echelle": 6.5,
-      "famille": "centre",
+      "famille": "centre_droit",
       "methode_echelle": "estimation",
       "nb_casseroles": 0
     },
@@ -703,7 +703,7 @@
       "statut": "pressenti",
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/thierry-breton.jpg",
       "echelle": 6.5,
-      "famille": "centre",
+      "famille": "centre_droit",
       "methode_echelle": "estimation",
       "nb_casseroles": 1
     },

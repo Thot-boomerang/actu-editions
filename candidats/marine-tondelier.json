@@ -31,13 +31,14 @@
       "url": "https://github.com/chesdata/chesdata.github.io/releases/download/ches-europe/CHES_2024_final_v2.csv",
       "date": "2026-12-14"
     },
-    "famille": "centre_gauche",
+    "famille": "gauche",
     "etiquette": "Centre gauche à gauche radicale",
     "source_etiquette": {
       "nom": "Wikipédia — Les Écologistes (infobox, positionnement)",
       "url": "https://fr.wikipedia.org/w/index.php?title=Les_%C3%89cologistes&oldid=242306983",
       "date": "2026-12-14"
-    }
+    },
+    "note": "Fourchette « centre gauche à gauche radicale » : famille gauche, au milieu de la fourchette."
   },
   "mis_a_jour": "2026-12-15T08:40:32+01:00",
   "photo_source": "Wikimedia Commons — fichier « Huma2023MarineTondelier_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:Huma2023MarineTondelier_%28cropped%29.jpg)"

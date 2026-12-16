@@ -164,13 +164,14 @@
       "date": "2026-12-14"
     },
     "famille": "droite",
-    "etiquette": "Droite",
+    "etiquette": "Droite conservatrice",
     "source_etiquette": {
-      "nom": "Wikipédia — Les Républicains (infobox, positionnement)",
+      "nom": "Wikipédia — Les Républicains (infobox : positionnement « Droite », idéologie « Conservatisme »)",
       "url": "https://fr.wikipedia.org/w/index.php?title=Les_R%C3%A9publicains&oldid=241580360",
       "date": "2026-11-22"
     },
-    "note": "Xavier Bertrand est membre des Républicains depuis 2021 ; son parti Nous France, associé à LR, n'est ni noté par l'enquête ni classé à part."
+    "note": "Xavier Bertrand est membre des Républicains depuis 2021 ; son parti Nous France, associé à LR, n'est ni noté par l'enquête ni classé à part.",
+    "methode_etiquette": "publiee"
   },
   "mis_a_jour": "2026-12-15T08:54:58+01:00",
   "photo_source": "Wikimedia Commons — fichier « Xavier_Bertrand_-_2025_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:Xavier_Bertrand_-_2025_%28cropped%29.jpg)"

@@ -209,27 +209,27 @@
     }
   ],
   "positionnement": {
-    "echelle": 8.8,
+    "echelle": 8.5,
     "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
-    "famille": "droite",
-    "etiquette": "Droite à extrême droite",
+    "famille": "droite_radicale",
+    "etiquette": "Droite à extrême droite souverainiste",
     "methode_etiquette": "publiee",
     "source_etiquette": {
-      "nom": "Wikipédia — Les Patriotes (parti politique) (infobox, positionnement)",
+      "nom": "Wikipédia — Les Patriotes (parti politique) (infobox : positionnement « Droite à extrême droite », idéologie « Souverainisme »)",
       "url": "https://fr.wikipedia.org/w/index.php?title=Les_Patriotes_%28parti_politique%29&oldid=241380210",
       "date": "2026-11-15"
     },
-    "justification": "Ancien vice-président du FN, il veut faire sortir la France de l'Union européenne et de l'OTAN. franceinfo classe Les Patriotes à l'extrême droite. Il est placé au niveau du RN, dont il est issu.",
+    "justification": "Ancien vice-président du FN, il veut faire sortir la France de l'Union européenne et de l'OTAN. Wikipédia classe Les Patriotes de la droite à l'extrême droite, franceinfo à l'extrême droite. Il est placé entre LR et le RN, au plus près du RN, et rangé dans la droite radicale, comme Debout la France.",
     "reperes": [
+      {
+        "parti": "Les Républicains",
+        "echelle": 7.7
+      },
       {
         "parti": "Rassemblement national",
         "echelle": 8.8
-      },
-      {
-        "parti": "Reconquête",
-        "echelle": 9.7
       }
     ],
     "sources_estimation": [

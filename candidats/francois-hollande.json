@@ -192,12 +192,14 @@
       "date": "2026-12-14"
     },
     "famille": "centre_gauche",
-    "etiquette": "Centre gauche à gauche",
+    "etiquette": "Centre gauche à gauche progressiste",
     "source_etiquette": {
-      "nom": "Wikipédia — Parti socialiste (France) (infobox, positionnement)",
-      "url": "https://fr.wikipedia.org/w/index.php?title=Parti_socialiste_%28France%29&oldid=242200243",
-      "date": "2026-12-12"
-    }
+      "nom": "Wikipédia — Parti socialiste (France) (infobox : positionnement « Centre gauche à gauche », idéologie « Progressisme »)",
+      "url": "https://fr.wikipedia.org/w/index.php?title=Parti_socialiste_%28France%29&oldid=242359539",
+      "date": "2026-12-16"
+    },
+    "methode_etiquette": "publiee",
+    "note": "Fourchette « centre gauche à gauche » : famille centre gauche, la plus proche de la note d'experts (3,5)."
   },
   "mis_a_jour": "2026-12-15T08:54:50+01:00",
   "photo_source": "Wikimedia Commons — fichier « François_Hollande_-_Ceremony_of_Honour_for_Jacques_Delors_-_2024.jpg » (https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Hollande_-_Ceremony_of_Honour_for_Jacques_Delors_-_2024.jpg)"

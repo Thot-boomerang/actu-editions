@@ -1453,12 +1453,13 @@
       "date": "2026-12-14"
     },
     "famille": "extreme_droite",
-    "etiquette": "Extrême droite",
+    "etiquette": "Extrême droite nationaliste",
     "source_etiquette": {
-      "nom": "Wikipédia — Rassemblement national (infobox, positionnement)",
+      "nom": "Wikipédia — Rassemblement national (infobox : positionnement « Extrême droite », idéologie « Nationalisme »)",
       "url": "https://fr.wikipedia.org/w/index.php?title=Rassemblement_national&oldid=242170564",
       "date": "2026-12-11"
-    }
+    },
+    "methode_etiquette": "publiee"
   },
   "mis_a_jour": "2026-12-15T08:39:13+01:00",
   "photo_source": "Wikimedia Commons — fichier « Marine_Le_Pen_2025_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_2025_%28cropped%29.jpg)"

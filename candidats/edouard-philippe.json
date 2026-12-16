@@ -1626,12 +1626,13 @@
       "date": "2026-12-14"
     },
     "famille": "centre_droit",
-    "etiquette": "Centre droit",
+    "etiquette": "Centre droit libéral",
     "source_etiquette": {
-      "nom": "Wikipédia — Horizons (infobox, positionnement)",
+      "nom": "Wikipédia — Horizons (infobox : positionnement « Centre droit », idéologie « Libéralisme économique »)",
       "url": "https://fr.wikipedia.org/w/index.php?title=Horizons&oldid=241738774",
       "date": "2026-11-27"
-    }
+    },
+    "methode_etiquette": "publiee"
   },
   "mis_a_jour": "2026-12-15T08:39:41+01:00",
   "photo_source": "Wikimedia Commons — fichier « Édouard_Philippe_à_Châlons-en-Champagne_en_2023._(cropped).jpg » (https://commons.wikimedia.org/wiki/File:%C3%89douard_Philippe_%C3%A0_Ch%C3%A2lons-en-Champagne_en_2023._%28cropped%29.jpg)"

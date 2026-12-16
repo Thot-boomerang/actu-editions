@@ -1144,12 +1144,13 @@
       "date": "2026-12-14"
     },
     "famille": "extreme_droite",
-    "etiquette": "Extrême droite",
+    "etiquette": "Extrême droite nationaliste",
     "source_etiquette": {
-      "nom": "Wikipédia — Reconquête (parti politique) (infobox, positionnement)",
+      "nom": "Wikipédia — Reconquête (parti politique) (infobox : positionnement « Extrême droite », idéologie « Nationalisme »)",
       "url": "https://fr.wikipedia.org/w/index.php?title=Reconqu%C3%AAte_%28parti_politique%29&oldid=241605654",
       "date": "2026-11-23"
-    }
+    },
+    "methode_etiquette": "publiee"
   },
   "mis_a_jour": "2026-12-15T08:39:47+01:00",
   "photo_source": "Wikimedia Commons — fichier « Portrait_d'Éric_Zemmour,_avril_2022.jpg » (https://commons.wikimedia.org/wiki/File:Portrait_d%27%C3%89ric_Zemmour%2C_avril_2022.jpg)"

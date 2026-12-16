@@ -1490,13 +1490,15 @@
       "url": "https://github.com/chesdata/chesdata.github.io/releases/download/ches-europe/CHES_2024_final_v2.csv",
       "date": "2026-12-14"
     },
-    "famille": "gauche",
-    "etiquette": "Gauche à gauche radicale",
+    "famille": "gauche_radicale",
+    "etiquette": "Gauche à gauche radicale écosocialiste",
     "source_etiquette": {
-      "nom": "Wikipédia — La France insoumise (infobox, positionnement)",
-      "url": "https://fr.wikipedia.org/w/index.php?title=La_France_insoumise&oldid=242305439",
-      "date": "2026-12-14"
-    }
+      "nom": "Wikipédia — La France insoumise (infobox : positionnement « Gauche à gauche radicale », idéologie « Écosocialisme »)",
+      "url": "https://fr.wikipedia.org/w/index.php?title=La_France_insoumise&oldid=242369906",
+      "date": "2026-12-16"
+    },
+    "methode_etiquette": "publiee",
+    "note": "Fourchette « gauche à gauche radicale » : famille gauche radicale, la plus proche de la note d'experts (0,8)."
   },
   "mis_a_jour": "2026-12-15T08:39:31+01:00",
   "photo_source": "Wikimedia Commons — fichier « Jean_Luc_Mélenchon_en_mai_2026-_55261894422_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:Jean_Luc_M%C3%A9lenchon_en_mai_2026-_55261894422_%28cropped%29.jpg)"

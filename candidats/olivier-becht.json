@@ -165,15 +165,10 @@
     "methode_echelle": "estimation",
     "base": "parti",
     "parti_reference": null,
-    "famille": "centre",
-    "etiquette": "Centre",
-    "methode_etiquette": "publiee",
-    "source_etiquette": {
-      "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déclarés ? (classement par famille politique)",
-      "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
-      "date": "2026-12-03"
-    },
-    "justification": "Ancien ministre d'Élisabeth Borne, il se définit comme d'« extrême centre ». Il veut plus de fédéralisme dans la République, un noyau dur européen de six à huit États et un contrat social conditionné à un emploi, une formation ou du bénévolat. Il est placé au niveau de Renaissance et d'Horizons.",
+    "famille": "centre_droit",
+    "etiquette": "Centre droit fédéraliste",
+    "methode_etiquette": "estimation",
+    "justification": "Ancien ministre d'Élisabeth Borne, il se définit comme d'« extrême centre ». Il veut plus de fédéralisme dans la République, un noyau dur européen de six à huit États et un contrat social conditionné à un emploi, une formation ou du bénévolat. Il est placé au niveau de Renaissance et d'Horizons. Placé au niveau de Renaissance et d'Horizons, il est rangé comme eux au centre droit.",
     "reperes": [
       {
         "parti": "Renaissance",

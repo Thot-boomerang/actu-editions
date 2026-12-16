@@ -1647,13 +1647,15 @@
       "url": "https://github.com/chesdata/chesdata.github.io/releases/download/ches-europe/CHES_2024_final_v2.csv",
       "date": "2026-12-14"
     },
-    "famille": "centre",
-    "etiquette": "Centre à droite",
+    "famille": "centre_droit",
+    "etiquette": "Centre à droite social-libéral",
     "source_etiquette": {
-      "nom": "Wikipédia — Renaissance (parti) (infobox, positionnement)",
-      "url": "https://fr.wikipedia.org/w/index.php?title=Renaissance_%28parti%29&oldid=242170954",
-      "date": "2026-12-11"
-    }
+      "nom": "Wikipédia — Renaissance (parti) (infobox : positionnement « Centre à droite », idéologie « Social-libéralisme »)",
+      "url": "https://fr.wikipedia.org/w/index.php?title=Renaissance_%28parti%29&oldid=242370516",
+      "date": "2026-12-16"
+    },
+    "methode_etiquette": "publiee",
+    "note": "Fourchette « centre à droite » : famille centre droit, au milieu de la fourchette et au niveau de la note d'experts (6,3)."
   },
   "mis_a_jour": "2026-12-15T08:39:51+01:00",
   "photo_source": "Wikimedia Commons — fichier « Gabriel_Attal_2025_(close_crop).jpg » (https://commons.wikimedia.org/wiki/File:Gabriel_Attal_2025_%28close_crop%29.jpg)"

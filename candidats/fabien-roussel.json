@@ -157,12 +157,13 @@
       "date": "2026-12-14"
     },
     "famille": "gauche_radicale",
-    "etiquette": "Gauche radicale",
+    "etiquette": "Gauche radicale communiste",
     "source_etiquette": {
-      "nom": "Wikipédia — Parti communiste français (infobox, positionnement)",
+      "nom": "Wikipédia — Parti communiste français (infobox : positionnement « Gauche radicale », idéologie « Communisme »)",
       "url": "https://fr.wikipedia.org/w/index.php?title=Parti_communiste_fran%C3%A7ais&oldid=242242997",
       "date": "2026-12-13"
-    }
+    },
+    "methode_etiquette": "publiee"
   },
   "mis_a_jour": "2026-12-15T08:53:56+01:00",
   "photo_source": "Wikimedia Commons — fichier « Roussel_Fabien_1.jpg » (https://commons.wikimedia.org/wiki/File:Roussel_Fabien_1.jpg)"
