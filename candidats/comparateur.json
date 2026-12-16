@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-16T23:23:40+01:00",
+  "mis_a_jour": "2026-12-16T23:23:43+01:00",
   "questions": [
     {
       "id": "aide-militaire-ukraine",
@@ -5862,7 +5862,6 @@
         }
       ],
       "ordonnee": true,
-      "boussole": true,
       "reponses": [
         {
           "candidat": "augustin-billetdoux",
@@ -8438,7 +8437,6 @@
         }
       ],
       "ordonnee": true,
-      "boussole": true,
       "reponses": [
         {
           "candidat": "jean-luc-melenchon",
