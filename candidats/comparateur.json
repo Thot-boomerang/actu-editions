@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-16T22:35:28+01:00",
+  "mis_a_jour": "2026-12-16T22:36:09+01:00",
   "questions": [
     {
       "id": "aide-militaire-ukraine",
@@ -982,6 +982,28 @@
             "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
             "date": "2026-12-16"
           }
+        },
+        {
+          "candidat": "elisabeth-borne",
+          "option": "plus-integration",
+          "formulation": "Bâtir une Europe puissance qui agit ensemble pour la sécurité et l'industrie",
+          "precision": "Elle estime qu'aucun pays européen ne peut peser seul.",
+          "statut": "position",
+          "source": {
+            "nom": "MoDem (site du parti) — UR 2026 : intervention d'Élisabeth Borne",
+            "url": "https://www.mouvementdemocrate.fr/universite-de-rentree/ur-2026-intervention-delisabeth-borne-video-8507-video",
+            "date": "2026-09-20"
+          }
+        },
+        {
+          "candidat": "xavier-bertrand",
+          "precision": "Il exclut toute sortie de l'UE mais juge que les règles européennes empêchent la France de choisir qui entre ; rien ne permet de trancher entre le cadre actuel et moins d'intégration.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "franceinfo — RN, réforme des retraites, « gigafactory », Vertbaudet... Ce qu'il faut retenir de l'interview de Xavier Bertrand",
+            "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/rn-reforme-des-retraites-gigafactory-vertbaudet-ce-qu-il-faut-retenir-de-l-interview-de-xavier-bertrand_5828270.html",
+            "date": "2023-05-31"
+          }
         }
       ]
     },
@@ -1523,6 +1545,38 @@
             "nom": "À nous maintenant — Manifeste « 64 % : vers une alternative citoyenne en France », par Jean-François Legendre",
             "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
             "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "elisabeth-borne",
+          "precision": "Elle dit que ceux qui le peuvent doivent travailler un peu plus longtemps, sans donner d'âge légal ; en octobre 2025 elle s'était dite ouverte à suspendre la réforme de 2023 (64 ans) qu'elle avait portée.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Sud Radio — Élisabeth Borne : « Une femme présidente serait une bonne chose pour notre pays »",
+            "url": "https://www.sudradio.fr/linvite-politique/elisabeth-borne-une-femme-presidente-ce-serait-une-bonne-chose-pour-notre-pays",
+            "date": "2026-05-19"
+          }
+        },
+        {
+          "candidat": "xavier-bertrand",
+          "option": "65-plus",
+          "formulation": "Porter progressivement l'âge de la retraite à 65 ans, sauf pour les métiers usants",
+          "precision": "Déclaration d'octobre 2022 ; en 2026 il défend aussi la retraite par capitalisation, sans redonner d'âge.",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Pour Xavier Bertrand, la politique migratoire est un « échec terrible depuis des années et des années »",
+            "url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/pour-xavier-bertrand-la-politique-migratoire-est-un-echec-terrible-depuis-des-annees-et-des-annees_5448655.html",
+            "date": "2022-10-30"
+          }
+        },
+        {
+          "candidat": "gilles-platret",
+          "precision": "La page rapporte qu'il veut « partir avec un temps plein plus tôt à 65 ans », formule qui semble viser le taux plein et non l'âge légal ; impossible de choisir une option.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "info-chalon.com — PRESIDENTIELLE - Abrogation des 35h, rétablissement des frontières nationales, déchéance des mandats pour les ennemis de l'intérieur : Gilles Platret s'élance dans la présidentielle 2027",
+            "url": "https://www.info-chalon.com/articles/2026/10/09/114461/presidentielle-abrogation-des-35h-retablissement-des-frontieres-nationales-decheance-des-mandats-pour-les-ennemis-de-l-interieur-gilles-platret-s-elance-dans-la-presidentielle-2027/",
+            "date": "2026-10-09"
           }
         }
       ]
@@ -2545,6 +2599,18 @@
             "url": "https://www.varactu.fr/eric-zemmour-a-toulon-les-annonces-a-retenir-de-son-premier-meeting-pour-2027/",
             "date": "2026-11-22"
           }
+        },
+        {
+          "candidat": "xavier-bertrand",
+          "option": "depenses",
+          "formulation": "Réduire les dépenses de l'État plutôt qu'augmenter les impôts",
+          "precision": "En août 2026, son projet prévoit aussi une « réduction des dépenses sociales » (LCP, 03/08/2026).",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Budget 2026 : « LFI et le RN souhaitent qu'il n'y ait pas de budget, que le gouvernement tombe », affirme Xavier Bertrand",
+            "url": "https://www.franceinfo.fr/politique/xavier-bertrand/budget-2026-lfi-et-le-rn-souhaitent-qu-il-n-y-ait-pas-de-budget-que-le-gouvernement-tombe-affirme-xavier-bertrand-president-lr-de-la-region-hauts-de-france_7607141.html",
+            "date": "2025-11-10"
+          }
         }
       ]
     },
@@ -2768,6 +2834,18 @@
             "nom": "À nous maintenant — Manifeste « 64 % : vers une alternative citoyenne en France », par Jean-François Legendre",
             "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
             "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "gilles-platret",
+          "option": "assouplir",
+          "formulation": "Abroger les 35 heures et revenir à une semaine de 39 heures",
+          "precision": "Il veut relever la durée légale, ce qui va au-delà d'un simple assouplissement.",
+          "statut": "position",
+          "source": {
+            "nom": "info-chalon.com — PRESIDENTIELLE - Abrogation des 35h, rétablissement des frontières nationales, déchéance des mandats pour les ennemis de l'intérieur : Gilles Platret s'élance dans la présidentielle 2027",
+            "url": "https://www.info-chalon.com/articles/2026/10/09/114461/presidentielle-abrogation-des-35h-retablissement-des-frontieres-nationales-decheance-des-mandats-pour-les-ennemis-de-l-interieur-gilles-platret-s-elance-dans-la-presidentielle-2027/",
+            "date": "2026-10-09"
           }
         }
       ]
@@ -3780,6 +3858,17 @@
             "url": "https://www.unenouvelleenergie.fr/questions/david-lisnard-veut-il-privatiser-les-services-publics/",
             "date": "2026-05-07"
           }
+        },
+        {
+          "candidat": "elisabeth-borne",
+          "option": "garder",
+          "formulation": "Garder un service public audiovisuel, face à la concentration des médias",
+          "statut": "position",
+          "source": {
+            "nom": "Sud Radio — Élisabeth Borne : « Une femme présidente serait une bonne chose pour notre pays »",
+            "url": "https://www.sudradio.fr/linvite-politique/elisabeth-borne-une-femme-presidente-ce-serait-une-bonne-chose-pour-notre-pays",
+            "date": "2026-05-19"
+          }
         }
       ]
     },
@@ -4279,6 +4368,16 @@
             "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
             "date": "2026-12-16"
           }
+        },
+        {
+          "candidat": "gilles-platret",
+          "precision": "Il dénonce les places de prison promises et jamais construites, sans dire combien il en veut ni s'il veut aller au-delà du plan prévu.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "France 3 Bourgogne-Franche-Comté — Gilles Platret, le maire de Chalon-sur-Saône, se déclare candidat à l'élection présidentielle : « je m'engage résolument vers 2027 »",
+            "url": "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/saone-et-loire/chalon-sur-saone/gilles-platret-le-maire-de-chalon-sur-saone-se-declare-candidat-a-l-election-presidentielle-je-m-engage-resolument-vers-2027-3430416.html",
+            "date": "2026-10-09"
+          }
         }
       ]
     },
@@ -4634,6 +4733,18 @@
           "candidat": "david-lisnard",
           "precision": "Il parle de lutte contre le narcotrafic, mais rien sur la loi sur le cannabis.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "elisabeth-borne",
+          "option": "interdiction",
+          "formulation": "Refuser la légalisation du cannabis",
+          "precision": "Déclaration de juin 2023, quand elle était Première ministre ; rien de plus récent trouvé.",
+          "statut": "position",
+          "source": {
+            "nom": "Brut — Élisabeth Borne, sur la légalisation du cannabis : « Cela ne me paraît pas être la bonne voie. »",
+            "url": "https://www.brut.media/fr/videos/france/politique/elisabeth-borne-sur-la-legalisation-du-cannabis",
+            "date": "2023-06-20"
+          }
         }
       ]
     },
@@ -5013,6 +5124,18 @@
             "nom": "À nous maintenant — Manifeste « 64 % : vers une alternative citoyenne en France », par Jean-François Legendre",
             "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
             "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "elisabeth-borne",
+          "option": "relancer",
+          "formulation": "Relancer le nucléaire avec de nouveaux réacteurs EPR",
+          "precision": "Déclaration de mars 2023, quand elle était Première ministre, devant des députés ; rien de plus récent trouvé.",
+          "statut": "position",
+          "source": {
+            "nom": "Connaissance des énergies (AFP) — Relance du nucléaire : « on ne raisonne plus de la même façon », justifie Elisabeth Borne",
+            "url": "https://www.connaissancedesenergies.org/afp/relance-du-nucleaire-ne-raisonne-plus-de-la-meme-facon-justifie-elisabeth-borne-230302",
+            "date": "2023-03-02"
           }
         }
       ]
@@ -5704,6 +5827,18 @@
             "nom": "Les Républicains (entretien au Télégramme) — Produire en France, la meilleure des solutions écologiques",
             "url": "https://republicains.fr/actualites/2026/09/16/produire-en-france-la-meilleure-des-solutions-ecologiques/",
             "date": "2026-09-16"
+          }
+        },
+        {
+          "candidat": "elisabeth-borne",
+          "option": "reduire",
+          "formulation": "Réduire l'usage des pesticides pour protéger la biodiversité",
+          "precision": "Propos rapportés en mai 2023, quand elle était Première ministre ; rien de plus récent trouvé.",
+          "statut": "position",
+          "source": {
+            "nom": "L'info durable (AFP) — La France ira « au bout » du Pacte vert, promet Borne",
+            "url": "https://www.linfodurable.fr/la-france-ira-au-bout-du-pacte-vert-promet-borne-38667",
+            "date": "2023-05-26"
           }
         }
       ]
@@ -6517,6 +6652,16 @@
             "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
             "date": "2026-12-16"
           }
+        },
+        {
+          "candidat": "elisabeth-borne",
+          "precision": "En novembre 2023 elle juge l'AME « nécessaire », mais en décembre 2023 elle annonce une réforme de l'AME pour début 2024 sans en préciser le contenu.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "LCP — Projet de loi immigration : Élisabeth Borne annonce une réforme de l'Aide médicale d'État début 2024",
+            "url": "https://lcp.fr/index%2Ephp/actualites/projet-de-loi-immigration-elisabeth-borne-annonce-une-reforme-de-l-aide-medicale-d-etat",
+            "date": "2023-12-18"
+          }
         }
       ]
     },
@@ -7069,6 +7214,29 @@
         {
           "candidat": "david-lisnard",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "elisabeth-borne",
+          "option": "partielle",
+          "formulation": "Introduire une dose de proportionnelle aux élections législatives",
+          "precision": "Elle le redit à l'université de rentrée du MoDem le 20 septembre 2026.",
+          "statut": "position",
+          "source": {
+            "nom": "Sud Radio — Élisabeth Borne : « Une femme présidente serait une bonne chose pour notre pays »",
+            "url": "https://www.sudradio.fr/linvite-politique/elisabeth-borne-une-femme-presidente-ce-serait-une-bonne-chose-pour-notre-pays",
+            "date": "2026-05-19"
+          }
+        },
+        {
+          "candidat": "gilles-platret",
+          "option": "non",
+          "formulation": "Élire les députés au scrutin uninominal à un tour, à l'anglo-saxonne",
+          "statut": "position",
+          "source": {
+            "nom": "info-chalon.com — PRESIDENTIELLE - Abrogation des 35h, rétablissement des frontières nationales, déchéance des mandats pour les ennemis de l'intérieur : Gilles Platret s'élance dans la présidentielle 2027",
+            "url": "https://www.info-chalon.com/articles/2026/10/09/114461/presidentielle-abrogation-des-35h-retablissement-des-frontieres-nationales-decheance-des-mandats-pour-les-ennemis-de-l-interieur-gilles-platret-s-elance-dans-la-presidentielle-2027/",
+            "date": "2026-10-09"
+          }
         }
       ]
     },
