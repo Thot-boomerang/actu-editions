@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-16T22:45:24+01:00",
+  "mis_a_jour": "2026-12-16T22:45:33+01:00",
   "questions": [
     {
       "id": "aide-militaire-ukraine",
@@ -339,6 +339,16 @@
           "candidat": "elisabeth-borne",
           "precision": "Elle salue le courage des Ukrainiens et rappelle le doublement du budget des armées (MoDem, 20/09/2026), sans se prononcer sur l'aide militaire à venir.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "eric-zemmour",
+          "precision": "Aucune déclaration lisible sur le niveau de l'aide militaire ; dans un entretien de mars 2025 (Hungarian Conservative) il parle de cessez-le-feu avec perte de territoires et refuse l'entrée de l'Ukraine dans l'OTAN, sans se prononcer sur les livraisons d'armes.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "mira-markovic",
+          "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -655,6 +665,16 @@
         {
           "candidat": "elisabeth-borne",
           "precision": "Aucune déclaration sur la place de la France dans l'OTAN dans les pages lues.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-hollande",
+          "precision": "Il appelle l'Europe à renforcer son autonomie stratégique, sans rien dire de la place de la France dans l'OTAN dans les pages lues.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "mira-markovic",
+          "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
           "statut": "sans_position"
         }
       ]
@@ -1048,6 +1068,23 @@
         {
           "candidat": "sylvain-durif",
           "precision": "Aucune déclaration trouvée : pas de programme publié lisible (Sud Radio annonce « 50 engagements » sans en citer aucun ; durif2027.com ne renvoie pas vers sa campagne) et trois recherches générales (16/12/2026) n'ont rien donné de vérifiable.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-hollande",
+          "option": "plus-integration",
+          "formulation": "Créer une Europe à plusieurs vitesses, avec un noyau d'États pour la défense",
+          "precision": "Six à huit États piloteraient la défense et les « industries d'avenir, du numérique et de l'intelligence artificielle » ; propositions de son livre « Unir » (septembre 2026).",
+          "statut": "position",
+          "source": {
+            "nom": "Euronews — Nouveau livre de Hollande, un manifeste sous forme de programme pour la présidentielle",
+            "url": "https://fr.euronews.com/2026/09/03/presidentielle-francois-hollande-devoile-son-plan-pour-la-france-dans-un-livre-sans-se-dec",
+            "date": "2026-09-03"
+          }
+        },
+        {
+          "candidat": "mira-markovic",
+          "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
           "statut": "sans_position"
         }
       ]
@@ -1633,6 +1670,11 @@
           "candidat": "natacha-polony",
           "precision": "Elle propose de désindexer les pensions au-delà de 2 500 euros par mois, mais ne dit rien de l'âge de départ.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "mira-markovic",
+          "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -2029,6 +2071,11 @@
           "candidat": "elisabeth-borne",
           "precision": "Aucune déclaration sur le SMIC dans les pages lues.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "mira-markovic",
+          "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -2349,6 +2396,11 @@
         {
           "candidat": "nicolas-dupont-aignan",
           "precision": "Ni le programme Économie et finances de Debout la France ni ses entretiens 2026 lus ne parlent de l'IFI ou d'un impôt sur la fortune ; seules des positions de 2017 existent.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "mira-markovic",
+          "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
           "statut": "sans_position"
         }
       ]
@@ -2728,6 +2780,16 @@
           "candidat": "elisabeth-borne",
           "precision": "Elle critique le financement du modèle social par la dette et le fait de « laisser filer les dépenses de santé et de retraites », sans dire comment réduire le déficit.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-hollande",
+          "precision": "Il veut « rétablir sur plusieurs années les comptes publics » et la dette est un thème de son livre, mais aucune page lue ne dit par quels moyens (impôts ou dépenses).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "mira-markovic",
+          "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -3003,6 +3065,20 @@
         {
           "candidat": "nicolas-dupont-aignan",
           "precision": "Le programme défiscalise les heures au-delà de 1 607 heures par an sans toucher à la durée légale ; la volonté de « faire sauter le verrou des 35 heures » date de 2017.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "eric-zemmour",
+          "precision": "En 2022 il voulait seulement exonérer d'impôt et de cotisations les heures supplémentaires (« travailler plus pour gagner plus »), sans toucher à la durée légale ; rien de récent trouvé.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-hollande",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "mira-markovic",
+          "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
           "statut": "sans_position"
         }
       ]
@@ -3295,6 +3371,15 @@
         {
           "candidat": "sylvain-durif",
           "precision": "Aucune déclaration trouvée : pas de programme publié lisible (Sud Radio annonce « 50 engagements » sans en citer aucun ; durif2027.com ne renvoie pas vers sa campagne) et trois recherches générales (16/12/2026) n'ont rien donné de vérifiable.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-hollande",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "mira-markovic",
+          "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
           "statut": "sans_position"
         }
       ]
@@ -3668,6 +3753,20 @@
           "candidat": "elisabeth-borne",
           "precision": "Aucune déclaration sur Parcoursup elle-même dans les pages lues.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "eric-zemmour",
+          "precision": "Rien trouvé ; le plan budgétaire de Sarah Knafo cite une « réforme de l'enseignement supérieur » sans parler de Parcoursup, et ce n'est pas une déclaration du candidat.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-hollande",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "mira-markovic",
+          "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -3923,6 +4022,15 @@
           "candidat": "elisabeth-borne",
           "precision": "Elle veut « plus de policiers et de gendarmes » (Sud Radio, 19/05/2026), sans se prononcer sur le nombre total d'agents publics.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-hollande",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "mira-markovic",
+          "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4146,6 +4254,15 @@
         {
           "candidat": "natacha-polony",
           "precision": "Rien sur l'audiovisuel public dans son programme ni dans ses entretiens lus.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-hollande",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "mira-markovic",
+          "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
           "statut": "sans_position"
         }
       ]
@@ -4430,6 +4547,15 @@
           "candidat": "elisabeth-borne",
           "precision": "En novembre 2025 elle critique la « surenchère de mesures éculées » après les faits divers, sans citer les peines planchers.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-hollande",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "mira-markovic",
+          "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4701,6 +4827,15 @@
           "candidat": "elisabeth-borne",
           "precision": "Elle veut « plus de moyens pour la justice », sans parler du nombre de places de prison.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-hollande",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "mira-markovic",
+          "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4924,6 +5059,15 @@
           "candidat": "elisabeth-borne",
           "precision": "Aucune déclaration sur la légitime défense des policiers dans les pages lues.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-hollande",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "mira-markovic",
+          "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -5112,6 +5256,21 @@
         {
           "candidat": "nicolas-dupont-aignan",
           "precision": "Les pages Sécurité et Justice du programme et ses entretiens Sud Radio 2026 visent le narcotrafic, sans rien dire de la loi sur la consommation de cannabis.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "eric-zemmour",
+          "precision": "Seule trace : une réflexion sur une légalisation encadrée en 2021 sur CNews, avant sa candidature de 2022, donc hors période ; rien depuis.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-hollande",
+          "precision": "Seules traces : son refus de dépénaliser en 2012, hors période ; rien depuis 2022.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "mira-markovic",
+          "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
           "statut": "sans_position"
         }
       ]
@@ -5525,6 +5684,23 @@
           "candidat": "sylvain-durif",
           "precision": "Aucune déclaration trouvée : pas de programme publié lisible (Sud Radio annonce « 50 engagements » sans en citer aucun ; durif2027.com ne renvoie pas vers sa campagne) et trois recherches générales (16/12/2026) n'ont rien donné de vérifiable.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-hollande",
+          "option": "relancer",
+          "formulation": "Construire au moins deux à quatre nouveaux EPR et prolonger les centrales existantes",
+          "precision": "Il veut développer en même temps nucléaire et renouvelables (débat de Terra Nova, juin 2026).",
+          "statut": "position",
+          "source": {
+            "nom": "Les énergies renouvelables (ECOinfos) — Nucléaire et renouvelable : Hollande veut faire monter les deux",
+            "url": "https://www.les-energies-renouvelables.eu/article/actualites/energies/nucleaire-et-renouvelable-hollande-veut-faire-monter-les-deux-1080/",
+            "date": "2026-07-01"
+          }
+        },
+        {
+          "candidat": "mira-markovic",
+          "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -5837,6 +6013,33 @@
           "candidat": "elisabeth-borne",
           "precision": "Elle veut accélérer la sortie des énergies fossiles (MoDem, 20/09/2026), sans parler de l'éolien.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "eric-zemmour",
+          "option": "arreter",
+          "formulation": "Interdire tout nouveau projet d'éoliennes sur terre et en mer",
+          "precision": "Programme présidentiel de 2022 ; en 2026, le plan budgétaire de sa directrice de campagne Sarah Knafo prévoit la « fin du soutien public aux énergies renouvelables », sans contredire cette mesure.",
+          "statut": "position",
+          "source": {
+            "nom": "L'info durable — Le programme écolo d'Éric Zemmour",
+            "url": "https://www.linfodurable.fr/politique/le-programme-ecolo-deric-zemmour-31380",
+            "date": "2022-03-29"
+          }
+        },
+        {
+          "candidat": "francois-hollande",
+          "precision": "Il veut développer à la fois le nucléaire et les renouvelables et réduire les délais, sans dire s'il faut accélérer l'éolien.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Les énergies renouvelables (ECOinfos) — Nucléaire et renouvelable : Hollande veut faire monter les deux",
+            "url": "https://www.les-energies-renouvelables.eu/article/actualites/energies/nucleaire-et-renouvelable-hollande-veut-faire-monter-les-deux-1080/",
+            "date": "2026-07-01"
+          }
+        },
+        {
+          "candidat": "mira-markovic",
+          "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -6046,6 +6249,20 @@
         {
           "candidat": "elisabeth-borne",
           "precision": "Aucune déclaration lisible trouvée sur la fin des ventes de voitures thermiques en 2035.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "eric-zemmour",
+          "precision": "Seul le programme de Reconquête pour les européennes de 2024 (liste qu'il ne conduisait pas) propose de supprimer l'interdiction de 2035 ; aucune déclaration du candidat lui-même trouvée.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-hollande",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "mira-markovic",
+          "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
           "statut": "sans_position"
         }
       ]
@@ -6314,6 +6531,20 @@
         {
           "candidat": "nicolas-dupont-aignan",
           "precision": "Les pages Agriculture et Environnement veulent bloquer les importations hors normes françaises, sans se prononcer sur les règles des pesticides en France.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "eric-zemmour",
+          "precision": "En 2022, il voulait seulement financer la robotique agricole pour réduire l'usage des pesticides, sans règle nouvelle ; le programme européen 2024 de Reconquête (stopper les interdictions sans étude d'impact) n'est pas son programme de campagne.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-hollande",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "mira-markovic",
+          "precision": "Elle a jugé « triste et décevant » le vote de la loi Duplomb (Reporterre, 26/03/2026) sans parler des pesticides ; les demandes d'interdiction de l'acétamipride sont des communiqués du parti, pas d'elle.",
           "statut": "sans_position"
         }
       ]
@@ -6711,6 +6942,11 @@
           "candidat": "elisabeth-borne",
           "precision": "Aucune déclaration sur le niveau de l'immigration légale trouvée dans une page lisible.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "mira-markovic",
+          "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -6991,6 +7227,16 @@
             "url": "https://www.publicsenat.fr/actualites/politique/droit-du-sol-le-gouvernement-relance-le-debat-sur-limmigration-en-ordre-disperse",
             "date": "2025-02-07"
           }
+        },
+        {
+          "candidat": "francois-hollande",
+          "precision": "Son livre durcit le regroupement familial et veut fixer des volumes d'immigration de travail, mais aucune page lue ne parle du droit du sol.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "mira-markovic",
+          "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -7224,6 +7470,15 @@
         {
           "candidat": "natacha-polony",
           "precision": "Rien sur l'AME dans son programme ni dans ses entretiens lus.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-hollande",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "mira-markovic",
+          "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
           "statut": "sans_position"
         }
       ]
@@ -7571,6 +7826,23 @@
           "candidat": "elisabeth-borne",
           "precision": "Aucune déclaration sur le RIC dans les pages lues.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-hollande",
+          "option": "referendum-elargi",
+          "formulation": "Développer le recours au référendum, dont un sur la décentralisation",
+          "precision": "Le référendum resterait à l'initiative du président ; il ne parle pas de RIC.",
+          "statut": "position",
+          "source": {
+            "nom": "Acteurs publics — François Hollande veut un référendum sur la décentralisation pour « alléger » le millefeuille territorial",
+            "url": "https://acteurspublics.fr/articles/francois-hollande-veut-un-referendum-sur-la-decentralisation-pour-alleger-le-millefeuille-territorial/",
+            "date": "2026-09-16"
+          }
+        },
+        {
+          "candidat": "mira-markovic",
+          "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -7857,6 +8129,19 @@
           "candidat": "nicolas-dupont-aignan",
           "precision": "La page Démocratie du programme veut passer de 577 à 500 députés sans parler du mode de scrutin ; sa proposition d'une dose de proportionnelle date de 2017-2018.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "eric-zemmour",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-hollande",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "mira-markovic",
+          "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -8114,6 +8399,21 @@
         {
           "candidat": "elisabeth-borne",
           "precision": "En 2022-2023, Première ministre, elle a lancé la convention citoyenne sans donner son avis ; seul un vote de députée est connu, ce qui ne compte pas comme déclaration.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "eric-zemmour",
+          "precision": "Seul un site agrégateur lui prête une opposition, sans déclaration datée ni source primaire lisible.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-hollande",
+          "precision": "Seule trace : son engagement de 2012 sur « l'assistance médicalisée pour finir sa vie dans la dignité », hors période ; un vote de député ne compte pas comme déclaration.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "mira-markovic",
+          "precision": "Aucune déclaration de la candidate trouvée : ni programme présidentiel publié (sa page de campagne et le communiqué du 02/10/2026 ne portent que sur la cause animale), ni entretien sur ce sujet ; les textes du parti ne sont pas son programme.",
           "statut": "sans_position"
         }
       ]
