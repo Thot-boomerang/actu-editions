@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-16T22:31:58+01:00",
+  "mis_a_jour": "2026-12-16T22:32:46+01:00",
   "questions": [
     {
       "id": "aide-militaire-ukraine",
@@ -30,9 +30,9 @@
       "reponses": [
         {
           "candidat": "marine-le-pen",
-          "option": "maintenir",
+          "option": "reduire",
           "formulation": "Garder armes défensives et formation, arrêter l'aide financière en six mois",
-          "precision": "Elle maintiendrait la formation, les armes défensives et l'aide humanitaire, mais arrêterait l'aide financière bilatérale dans les six mois.",
+          "precision": "Elle garderait la formation, les armes défensives et l'aide humanitaire, mais arrêterait l'aide financière bilatérale dans les six mois.",
           "statut": "position",
           "source": {
             "nom": "Toute l'Europe — Programmes de la présidentielle 2027 : l'Europe des nations de Marine Le Pen",
@@ -255,6 +255,21 @@
           "candidat": "clara-egger",
           "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "anasse-kazib",
+          "precision": "Son programme refuse « pas un euro pour la guerre » et la hausse des crédits militaires, sans parler explicitement de l'aide à l'Ukraine.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "selma-labib",
+          "precision": "Elle juge mensonger le réarmement présenté comme une aide aux Ukrainiens, sans dire si la France doit poursuivre, réduire ou arrêter son aide militaire.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "NPA-Révolutionnaires (site officiel) — Intervention de Selma Labib, conductrice de bus et candidate du NPA-R, au meeting du 28 novembre",
+            "url": "https://npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r",
+            "date": "2026-11-28"
+          }
         }
       ]
     },
@@ -491,6 +506,28 @@
           "candidat": "clara-egger",
           "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-lassalle",
+          "option": "sortir-organisation",
+          "formulation": "Faire de la sortie de l'OTAN une priorité absolue après la guerre",
+          "precision": "Déclaration de mars 2022 ; rien de plus récent trouvé.",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Présidentielle 2022 : Jean Lassalle veut toujours sortir de l'Otan",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/presidentielle-2022-jean-lassalle-veut-toujours-sortir-de-lotan_5053966.html",
+            "date": "2022-03-30"
+          }
+        },
+        {
+          "candidat": "anasse-kazib",
+          "precision": "Il reprend le mot d'ordre « ni Poutine, ni Otan » sans dire s'il veut sortir de l'OTAN ou de son commandement intégré.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Révolution permanente — « Militarisme, extrême-droite : construire un internationalisme ouvrier » : discours d'Anasse Kazib",
+            "url": "https://www.revolutionpermanente.fr/Militarisme-extreme-droite-construire-un-INTERNATIONALISME-ouvrier-discours-d-Anasse-Kazib",
+            "date": "2025-05-24"
+          }
         }
       ]
     },
@@ -798,6 +835,16 @@
             "nom": "Mouvement écologiste indépendant (site du parti) — Le projet politique du MEI pour 2027, rubrique Présidentielle 2027 (page sans date, consultée le 16/12/2026)",
             "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
             "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "anasse-kazib",
+          "precision": "Il dénonce une « Union européenne des patrons » sans dire s'il veut la quitter, la réformer ou en réduire les compétences.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Révolution permanente — « Vaincre le grand patronat ou capituler » : Anasse Kazib présente sa candidature au meeting de RP",
+            "url": "https://www.revolutionpermanente.fr/Vaincre-le-grand-patronat-ou-capituler-Anasse-Kazib-presente-sa-candidature-au-meeting-de-RP",
+            "date": "2026-11-24"
           }
         }
       ]
@@ -1277,6 +1324,16 @@
             "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
             "date": "2026-12-16"
           }
+        },
+        {
+          "candidat": "francois-asselineau",
+          "precision": "Son programme de 2022 veut arrêter les réformes des retraites sans fixer d'âge légal ; rien de plus récent trouvé.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "UPR (site officiel) — Programme 2022 : programme présidentiel de François Asselineau et législatif de l'UPR",
+            "url": "https://upr.fr/notre-programme/programme-2022",
+            "date": "2022-02-15"
+          }
         }
       ]
     },
@@ -1571,6 +1628,42 @@
           "candidat": "clara-egger",
           "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-asselineau",
+          "option": "hausse",
+          "formulation": "Augmenter le SMIC brut de 24 % sur le quinquennat",
+          "precision": "Programme de 2022 ; la page ne dit pas si les revalorisations automatiques sont comprises.",
+          "statut": "position",
+          "source": {
+            "nom": "UPR (site officiel) — Programme 2022 : programme présidentiel de François Asselineau et législatif de l'UPR",
+            "url": "https://upr.fr/notre-programme/programme-2022",
+            "date": "2022-02-15"
+          }
+        },
+        {
+          "candidat": "jean-lassalle",
+          "option": "hausse",
+          "formulation": "Porter le SMIC à 1 400 euros net",
+          "precision": "Proposition de la campagne 2022 ; rien de plus récent trouvé.",
+          "statut": "position",
+          "source": {
+            "nom": "France 24 — Présidentielle : quelles sont les propositions économiques des candidats ?",
+            "url": "https://www.france24.com/fr/france/20220405-pr%C3%A9sidentielle-quelles-sont-les-propositions-%C3%A9conomiques-des-candidats",
+            "date": "2022-04-05"
+          }
+        },
+        {
+          "candidat": "selma-labib",
+          "option": "forte-hausse",
+          "formulation": "Ne laisser aucun revenu sous 2 000 euros net",
+          "precision": "Elle ne parle pas du SMIC en tant que tel ; elle veut aussi augmenter salaires et pensions de 400 euros par mois.",
+          "statut": "position",
+          "source": {
+            "nom": "NPA-Révolutionnaires (site officiel) — Intervention de Selma Labib à la fête de l'Humanité 2026",
+            "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+            "date": "2026-09-12"
+          }
         }
       ]
     },
@@ -1803,6 +1896,48 @@
           "candidat": "clara-egger",
           "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-asselineau",
+          "precision": "Il propose un impôt exceptionnel de solidarité sur quelques dizaines de très grandes fortunes (programme 2022), sans parler de l'ISF ni de l'IFI.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "UPR (site officiel) — Programme 2022 : programme présidentiel de François Asselineau et législatif de l'UPR",
+            "url": "https://upr.fr/notre-programme/programme-2022",
+            "date": "2022-02-15"
+          }
+        },
+        {
+          "candidat": "jean-lassalle",
+          "option": "retablir-isf",
+          "formulation": "Rétablir l'impôt sur la fortune (ISF)",
+          "precision": "Proposition de la campagne 2022 ; rien de plus récent trouvé.",
+          "statut": "position",
+          "source": {
+            "nom": "France 24 — Présidentielle : quelles sont les propositions économiques des candidats ?",
+            "url": "https://www.france24.com/fr/france/20220405-pr%C3%A9sidentielle-quelles-sont-les-propositions-%C3%A9conomiques-des-candidats",
+            "date": "2022-04-05"
+          }
+        },
+        {
+          "candidat": "anasse-kazib",
+          "precision": "Il ne propose pas d'impôt sur la fortune : il juge que taxer les riches ne suffit pas et veut les exproprier.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Anasse 2027 (site de campagne) — Programme 2027",
+            "url": "https://anasse2027.fr/programme",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "selma-labib",
+          "precision": "Elle juge la taxe Zucman de 2 % trop faible (« une aumône ») et veut exproprier les grands groupes, sans proposer d'impôt sur la fortune précis.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "NPA-Révolutionnaires (site officiel) — Intervention de Selma Labib, conductrice de bus et candidate du NPA-R, au meeting du 28 novembre",
+            "url": "https://npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r",
+            "date": "2026-11-28"
+          }
         }
       ]
     },
@@ -2072,6 +2207,31 @@
             "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
             "date": "2026-12-16"
           }
+        },
+        {
+          "candidat": "francois-asselineau",
+          "precision": "Le programme 2022 annonce un grand plan d'économies, mais ne parle ni du déficit ni de la dette.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "anasse-kazib",
+          "precision": "Il refuse l'austérité et la dette (« Cette dette n'est pas la nôtre ») mais ne dit pas vouloir réduire le déficit.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Anasse 2027 (site de campagne) — Programme 2027",
+            "url": "https://anasse2027.fr/programme",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "delphine-batho",
+          "precision": "Elle veut « vaincre la spirale de l'explosion de la dette » en investissant dans la sortie des énergies fossiles, sans dire si elle passerait par des économies ou des impôts.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Delphine Batho 2027 (site de campagne) — La sécurité climatique et la paix",
+            "url": "https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -2255,6 +2415,22 @@
           "candidat": "clara-egger",
           "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-asselineau",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "selma-labib",
+          "option": "baisser",
+          "formulation": "Diminuer fortement le temps de travail sans perte de salaire",
+          "precision": "Elle ne fixe pas de nouvelle durée légale.",
+          "statut": "position",
+          "source": {
+            "nom": "NPA-Révolutionnaires (site officiel) — Intervention de Selma Labib à la fête de l'Humanité 2026",
+            "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+            "date": "2026-09-12"
+          }
         }
       ]
     },
@@ -2449,6 +2625,44 @@
             "nom": "Debout la France — Projet : santé",
             "url": "https://www.debout-la-france.fr/projet/sante/",
             "date": "2026-12-15"
+          }
+        },
+        {
+          "candidat": "francois-asselineau",
+          "option": "incitations",
+          "formulation": "Majorer de 20 % les actes des médecins exerçant dans les déserts médicaux",
+          "precision": "Programme de 2022.",
+          "statut": "position",
+          "source": {
+            "nom": "UPR (site officiel) — Programme 2022 : programme présidentiel de François Asselineau et législatif de l'UPR",
+            "url": "https://upr.fr/notre-programme/programme-2022",
+            "date": "2022-02-15"
+          }
+        },
+        {
+          "candidat": "florian-philippot",
+          "precision": "Le projet veut créer des centres de santé locaux, sans dire s'il faut contraindre ou inciter les médecins à s'installer.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Les Patriotes — Projet pour la France, édition 2026-2027 (PDF)",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+            "date": "2026-09-30"
+          }
+        },
+        {
+          "candidat": "anasse-kazib",
+          "precision": "Rien trouvé sur l'installation des médecins.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "delphine-batho",
+          "option": "reguler",
+          "formulation": "Réguler l'installation des médecins et créer des centres de santé",
+          "statut": "position",
+          "source": {
+            "nom": "Delphine Batho 2027 (site de campagne) — La pleine santé",
+            "url": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
+            "date": "2026-12-16"
           }
         }
       ]
@@ -2725,6 +2939,30 @@
             "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
             "date": "2026-10-12"
           }
+        },
+        {
+          "candidat": "francois-asselineau",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "selma-labib",
+          "precision": "Sa campagne réclame « l'abrogation de la sélection » sans dire ce qu'elle ferait de Parcoursup.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "NPA-Révolutionnaires (site officiel) — Selma Labib, une candidate ouvrière et révolutionnaire pour en finir avec le capitalisme !",
+            "url": "https://npa-revolutionnaires.org/articles/samedi-28-novembre-conference-de-presse-et-meeting-du-npa-r-de-lancement-de-campagne-selma-labib-une-candidate-ouvriere-et-revolutionnaire-pour-en-finir-avec-le-capitalisme",
+            "date": "2026-11-23"
+          }
+        },
+        {
+          "candidat": "delphine-batho",
+          "precision": "Elle critique le « stress de Parcoursup » et un avenir « arbitré par un algorithme », sans dire si elle veut le supprimer ou le réformer.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Delphine Batho 2027 (site de campagne) — Mouvement lycéen : écoutons la jeunesse",
+            "url": "https://www.delphinebatho.fr/mouvement-lyceen-ecoutons-la-jeunesse/",
+            "date": "2026-10-03"
+          }
         }
       ]
     },
@@ -2842,6 +3080,26 @@
             "url": "https://www.debout-la-france.fr/projet/economie-travail/",
             "date": "2026-12-15"
           }
+        },
+        {
+          "candidat": "francois-asselineau",
+          "precision": "Le programme 2022 prévoit des postes de soignants à l'hôpital, mais rien sur le nombre total d'agents publics.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "florian-philippot",
+          "precision": "Le projet vise 30 Md€ d'économies sur les « doublons » de la fonction publique territoriale, sans dire combien d'agents seraient concernés.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Les Patriotes — Projet pour la France, édition 2026-2027 (PDF)",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+            "date": "2026-09-30"
+          }
+        },
+        {
+          "candidat": "anasse-kazib",
+          "precision": "Il réclame des « investissements massifs dans les services publics » et 15 élèves par classe, sans annoncer de nombre de postes.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -2959,6 +3217,14 @@
             "url": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
             "date": "2026-12-04"
           }
+        },
+        {
+          "candidat": "francois-asselineau",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "anasse-kazib",
+          "statut": "sans_position"
         }
       ]
     },
@@ -3182,6 +3448,22 @@
           "candidat": "dominique-de-villepin",
           "precision": "Le programme (chapitres 3 et 7) traite de l'exécution des peines mais pas des peines minimales.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-asselineau",
+          "option": "oui",
+          "formulation": "Rétablir les peines planchers pour les récidivistes d'atteintes violentes",
+          "precision": "Programme de 2022.",
+          "statut": "position",
+          "source": {
+            "nom": "UPR (site officiel) — Programme 2022 : programme présidentiel de François Asselineau et législatif de l'UPR",
+            "url": "https://upr.fr/notre-programme/programme-2022",
+            "date": "2022-02-15"
+          }
+        },
+        {
+          "candidat": "anasse-kazib",
+          "statut": "sans_position"
         }
       ]
     },
@@ -3371,6 +3653,14 @@
           "candidat": "clara-egger",
           "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-asselineau",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "anasse-kazib",
+          "statut": "sans_position"
         }
       ]
     },
@@ -3536,6 +3826,15 @@
           "candidat": "dominique-de-villepin",
           "precision": "Rien dans le programme ni dans la presse lue.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-asselineau",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "anasse-kazib",
+          "precision": "Il veut dissoudre les unités spéciales de police, mais rien trouvé sur la présomption de légitime défense.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -3637,6 +3936,14 @@
         {
           "candidat": "dominique-de-villepin",
           "precision": "Le programme ne parle que du narcotrafic ; ses déclarations pour une contravention datent de la campagne 2012, trop anciennes.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-asselineau",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "anasse-kazib",
           "statut": "sans_position"
         }
       ]
@@ -3961,6 +4268,31 @@
             "url": "https://les-ecologistes-mei.org/decarboner-sans-denaturer-refonder-la-politique-energetique-francaise/",
             "date": "2026-12-16"
           }
+        },
+        {
+          "candidat": "francois-asselineau",
+          "precision": "Son site propose un grand référendum sur le nucléaire sans dire ce qu'il défend lui-même.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "UPR (site officiel) — page d'accueil",
+            "url": "https://www.upr.fr/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "anasse-kazib",
+          "precision": "Il veut exproprier le secteur de l'énergie, sans position sur le nucléaire.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "delphine-batho",
+          "precision": "Elle juge que le débat entre nucléaire et renouvelables « occulte l'essentiel » (baisser la consommation, sortir des fossiles) et ne dit pas quoi faire des centrales.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Delphine Batho 2027 (site de campagne) — Quelle politique énergétique pour la France ?",
+            "url": "https://www.delphinebatho.fr/quelle-politique-energetique-pour-la-france/",
+            "date": "2026-06-22"
+          }
         }
       ]
     },
@@ -4195,6 +4527,24 @@
             "url": "https://les-ecologistes-mei.org/decarboner-sans-denaturer-refonder-la-politique-energetique-francaise/",
             "date": "2026-12-16"
           }
+        },
+        {
+          "candidat": "francois-asselineau",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "anasse-kazib",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "delphine-batho",
+          "precision": "Elle critique les éoliennes implantées sans souci du paysage, sans dire s'il faut en construire plus ou moins.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Delphine Batho 2027 (site de campagne) — La beauté pour vivre mieux",
+            "url": "https://www.delphinebatho.fr/priorites/la-beaute-pour-vivre-mieux/",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -4327,6 +4677,14 @@
           "candidat": "dominique-de-villepin",
           "precision": "Le programme propose un leasing social de voitures électriques sans parler de l'échéance de 2035.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-asselineau",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "anasse-kazib",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4440,6 +4798,34 @@
             "nom": "La France humaniste — Programme, chapitre 22",
             "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html",
             "date": "2026-11-20"
+          }
+        },
+        {
+          "candidat": "francois-asselineau",
+          "option": "reduire",
+          "formulation": "Interdire les pesticides dangereux pour la santé, comme le glyphosate",
+          "precision": "Programme de 2022 ; sans perte de revenu pour les agriculteurs.",
+          "statut": "position",
+          "source": {
+            "nom": "UPR (site officiel) — Programme 2022 : programme présidentiel de François Asselineau et législatif de l'UPR",
+            "url": "https://upr.fr/notre-programme/programme-2022",
+            "date": "2022-02-15"
+          }
+        },
+        {
+          "candidat": "anasse-kazib",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "delphine-batho",
+          "option": "reduire",
+          "formulation": "Retirer les pesticides cancérigènes et sortir des pesticides en cinq ans",
+          "precision": "Elle a aussi saisi le Conseil constitutionnel, le 24 juillet 2026, contre la réautorisation de néonicotinoïdes.",
+          "statut": "position",
+          "source": {
+            "nom": "Delphine Batho 2027 (site de campagne) — La pleine santé",
+            "url": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
+            "date": "2026-12-16"
           }
         }
       ]
@@ -4746,6 +5132,28 @@
             "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
             "date": "2026-12-15"
           }
+        },
+        {
+          "candidat": "francois-asselineau",
+          "precision": "Il veut soumettre l'immigration à un grand référendum, sans fixer lui-même de niveau.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "UPR (site officiel) — page d'accueil",
+            "url": "https://www.upr.fr/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "selma-labib",
+          "option": "plus-ouverte",
+          "formulation": "Ouvrir les frontières et régulariser tous les sans-papiers",
+          "precision": "Elle le redit au meeting du 28 novembre 2026 : « ouvrons les frontières ».",
+          "statut": "position",
+          "source": {
+            "nom": "NPA-Révolutionnaires (site officiel) — Intervention de Selma Labib à la fête de l'Humanité 2026",
+            "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+            "date": "2026-09-12"
+          }
         }
       ]
     },
@@ -4959,6 +5367,20 @@
           "candidat": "clara-egger",
           "precision": "Sa campagne porte sur une seule mesure, la démocratie directe (RIC constituant et démocratie locale) ; rien trouvé sur ce sujet.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-asselineau",
+          "precision": "Son programme de 2022 confie à un référendum « les modifications à apporter au droit du sol », sans dire lesquelles il souhaite.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "UPR (site officiel) — Programme 2022 : programme présidentiel de François Asselineau et législatif de l'UPR",
+            "url": "https://upr.fr/notre-programme/programme-2022",
+            "date": "2022-02-15"
+          }
+        },
+        {
+          "candidat": "anasse-kazib",
+          "statut": "sans_position"
         }
       ]
     },
@@ -5111,6 +5533,14 @@
         {
           "candidat": "dominique-de-villepin",
           "precision": "Le programme cite l'AME seulement pour compter les étrangers en situation irrégulière, sans dire s'il faut la garder ou la changer.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-asselineau",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "anasse-kazib",
           "statut": "sans_position"
         }
       ]
@@ -5372,6 +5802,10 @@
             "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
             "date": "2026-12-16"
           }
+        },
+        {
+          "candidat": "anasse-kazib",
+          "statut": "sans_position"
         }
       ]
     },
@@ -5569,6 +6003,23 @@
           "candidat": "dominique-de-villepin",
           "precision": "Le programme ne propose pas de changer le mode de scrutin des députés.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-asselineau",
+          "option": "partielle",
+          "formulation": "Introduire une part de proportionnelle aux élections législatives",
+          "precision": "Programme de 2022.",
+          "statut": "position",
+          "source": {
+            "nom": "UPR (site officiel) — Programme 2022 : programme présidentiel de François Asselineau et législatif de l'UPR",
+            "url": "https://upr.fr/notre-programme/programme-2022",
+            "date": "2022-02-15"
+          }
+        },
+        {
+          "candidat": "anasse-kazib",
+          "precision": "Il veut la fin de la Ve République et du Sénat, sans se prononcer sur le mode d'élection des députés.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -5760,6 +6211,25 @@
         {
           "candidat": "dominique-de-villepin",
           "precision": "Le programme (proposition 152) veut généraliser les soins palliatifs mais ne se prononce pas sur l'aide à mourir.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francois-asselineau",
+          "precision": "Un compte rendu de réunion publique (décembre 2026) cite « la loi sur l'euthanasie » parmi des « agendas sociétaux », sans position explicite de sa part.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "florian-philippot",
+          "precision": "Le projet refuse l'incitation à l'euthanasie des personnes handicapées, sans position générale sur une loi d'aide à mourir.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Les Patriotes — Projet pour la France, édition 2026-2027 (PDF)",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+            "date": "2026-09-30"
+          }
+        },
+        {
+          "candidat": "anasse-kazib",
           "statut": "sans_position"
         }
       ]
