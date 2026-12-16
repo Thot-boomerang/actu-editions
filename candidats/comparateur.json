@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-16T23:21:10+01:00",
+  "mis_a_jour": "2026-12-16T23:23:40+01:00",
   "questions": [
     {
       "id": "aide-militaire-ukraine",
@@ -3277,8 +3277,15 @@
         },
         {
           "candidat": "fabien-roussel",
-          "precision": "Les 32 heures figurent dans son programme de 2022 ; aucune page lue ne le confirme pour 2027.",
-          "statut": "sans_position"
+          "option": "baisser",
+          "formulation": "Passer à la semaine de 32 heures",
+          "precision": "Programme présidentiel de 2022 ; aucune page lue ne le confirme ni ne le contredit pour 2027.",
+          "statut": "position",
+          "source": {
+            "nom": "Public Sénat — Présidentielle : Fabien Roussel présente 180 propositions pour « une France des jours heureux »",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-fabien-roussel-presente-180-propositions-pour-une-france-des-jours",
+            "date": "2022-01-24"
+          }
         },
         {
           "candidat": "christine-lagarde",
@@ -4640,7 +4647,13 @@
         },
         {
           "candidat": "fabien-roussel",
-          "statut": "sans_position"
+          "precision": "En 2022, il défend la télévision publique et la redevance, sans dire s'il veut renforcer ses moyens ; rien de plus récent trouvé.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Ozap — « Elysée 2022 » : « Vive la télévision publique et la redevance télé ! », lance Fabien Roussel sur France 2",
+            "url": "https://www.ozap.com/actu/-elysee-2022-vive-la-television-publique-et-la-redevance-tele-lance-fabien-roussel-sur-france-2/615213",
+            "date": "2022-03-25"
+          }
         },
         {
           "candidat": "christine-lagarde",
@@ -4748,8 +4761,13 @@
         },
         {
           "candidat": "raphael-glucksmann",
-          "precision": "Programme complet annoncé pour janvier 2027 ; aucune déclaration trouvée sur ce point après une seconde recherche.",
-          "statut": "sans_position"
+          "precision": "Il s'oppose à la fin de l'audiovisuel public prônée par Marine Le Pen, sans dire s'il veut renforcer ses moyens ou le réorganiser.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Public Sénat — Présidentielle 2027 : santé, justice, éducation, culture… Que retenir du grand oral des candidats sur les services publics",
+            "url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+            "date": "2026-11-12"
+          }
         },
         {
           "candidat": "delphine-batho",
@@ -6200,12 +6218,14 @@
         },
         {
           "candidat": "raphael-glucksmann",
-          "precision": "Prévoit de prolonger les réacteurs existants et la « pérennisation » du nucléaire, sans se prononcer sur de nouveaux réacteurs.",
-          "statut": "ambigu",
+          "option": "relancer",
+          "formulation": "Prolonger les réacteurs existants et lancer un programme de nouveaux réacteurs",
+          "precision": "Il en conditionne l'ampleur à une expertise de la Cour des comptes sur les coûts.",
+          "statut": "position",
           "source": {
-            "nom": "Campagne Glucksmann — Révolution écologique, « Sortir des fossiles pour retrouver notre souveraineté »",
-            "url": "https://glucks2027.fr/revolution-ecologique/souverainete/",
-            "date": "2026-11-09"
+            "nom": "Les Énergies Renouvelables — Glucksmann veut plus que doubler les renouvelables d'ici 2035, sans lâcher le nucléaire",
+            "url": "https://www.les-energies-renouvelables.eu/article/actualites/energies/glucksmann-veut-plus-que-doubler-les-renouvelables-dici-2035-sans-lacher-le-nucleaire-2522/",
+            "date": "2026-11-10"
           }
         },
         {
@@ -7674,12 +7694,14 @@
         },
         {
           "candidat": "raphael-glucksmann",
-          "precision": "Juge l'« immigration zéro » ni souhaitable ni possible et renvoie le sujet à une convention citoyenne.",
-          "statut": "ambigu",
+          "option": "plus-ouverte",
+          "formulation": "Régulariser quelque 300 000 travailleurs sans papiers",
+          "precision": "Il juge aussi que s'installer en France « n'est pas un droit universel » et renvoie le reste de la politique migratoire à une convention citoyenne.",
+          "statut": "position",
           "source": {
-            "nom": "LCP — Raphaël Glucksmann dévoile les premières lignes de son possible programme",
-            "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
-            "date": "2026-05-26"
+            "nom": "LCP — « Il faut sortir de l'hypocrisie » : les députés PS défendent un texte pour régulariser 300.000 travailleurs sans-papiers",
+            "url": "https://lcp.fr/actualites/il-faut-sortir-de-l-hypocrisie-les-deputes-ps-defendent-un-texte-pour-regulariser-300000",
+            "date": "2026-11-09"
           }
         },
         {
@@ -7935,8 +7957,15 @@
         },
         {
           "candidat": "fabien-roussel",
-          "precision": "Il propose de régulariser les travailleurs sans papiers (2022), mais rien trouvé sur le niveau de l'immigration légale.",
-          "statut": "sans_position"
+          "option": "plus-ouverte",
+          "formulation": "Régulariser tous les sans-papiers qui travaillent",
+          "precision": "Déclaration de février 2022 ; rien de plus récent trouvé sur l'immigration légale.",
+          "statut": "position",
+          "source": {
+            "nom": "Public Sénat — Immigration : Fabien Roussel propose la régularisation de tous les travailleurs sans papiers",
+            "url": "https://www.publicsenat.fr/actualites/politique/immigration-fabien-roussel-propose-la-regularisation-de-tous-les-travailleurs-sans",
+            "date": "2022-02-02"
+          }
         },
         {
           "candidat": "nathalie-arthaud",
@@ -8958,8 +8987,15 @@
         },
         {
           "candidat": "fabien-roussel",
-          "precision": "Seule déclaration trouvée favorable au RIC : janvier 2019, trop ancienne.",
-          "statut": "sans_position"
+          "option": "oui",
+          "formulation": "Permettre à un million de citoyens de déclencher un référendum",
+          "precision": "Programme présidentiel de 2022 (y compris sur la Constitution et les traités) ; rien de plus récent trouvé.",
+          "statut": "position",
+          "source": {
+            "nom": "Public Sénat — Présidentielle : RIC, RIP… 50 nuances de référendums dans les programmes des candidats",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-ric-rip-50-nuances-de-referendums-dans-les-programmes-des-candidats",
+            "date": "2022-02-15"
+          }
         },
         {
           "candidat": "christine-lagarde",
@@ -9057,8 +9093,15 @@
         },
         {
           "candidat": "raphael-glucksmann",
-          "precision": "Programme complet annoncé pour janvier 2027 ; aucune déclaration trouvée sur ce point après une seconde recherche.",
-          "statut": "sans_position"
+          "option": "oui",
+          "formulation": "Généraliser le référendum d'initiative citoyenne et délibératif",
+          "precision": "Les modalités (nombre de signatures, sujets, part délibérative) ne sont pas détaillées.",
+          "statut": "position",
+          "source": {
+            "nom": "LCP — Présidentielle 2027 : Raphaël Glucksmann promet la proportionnelle avant de dissoudre l'Assemblée",
+            "url": "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l",
+            "date": "2026-12-07"
+          }
         },
         {
           "candidat": "delphine-batho",
