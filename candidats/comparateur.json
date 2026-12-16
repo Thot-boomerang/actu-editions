@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-16T22:36:46+01:00",
+  "mis_a_jour": "2026-12-16T22:37:11+01:00",
   "questions": [
     {
       "id": "aide-militaire-ukraine",
@@ -161,12 +161,12 @@
         },
         {
           "candidat": "jordan-bardella",
-          "precision": "Il veut « aider l'Ukraine » sans envoyer d'argent, sans préciser la forme de l'aide, militaire comprise.",
+          "precision": "Il a critiqué le prêt européen de 90 milliards à l'Ukraine, contre lequel il a voté, mais ne dit pas s'il veut poursuivre, réduire ou arrêter l'aide militaire.",
           "statut": "ambigu",
           "source": {
-            "nom": "France 24 (AFP) — Bardella veut « aider l'Ukraine », mais sans lui « envoyer l'argent que la France n'a pas »",
-            "url": "https://www.france24.com/fr/info-en-continu/20260521-bardella-veut-aider-l-ukraine-mais-sans-lui-envoyer-l-argent-que-la-france-n-a-pas",
-            "date": "2026-05-21"
+            "nom": "Public Sénat — Jordan Bardella en Pologne : un déplacement qui ne lève pas les ambiguïtés du RN sur l'Ukraine et l'Europe",
+            "url": "https://www.publicsenat.fr/actualites/politique/jordan-bardella-en-pologne-un-deplacement-qui-ne-leve-pas-les-ambiguites-du-rn-sur-lukraine-et-leurope",
+            "date": "2026-06-19"
           }
         },
         {
@@ -3913,6 +3913,30 @@
             "url": "https://www.sudradio.fr/linvite-politique/elisabeth-borne-une-femme-presidente-ce-serait-une-bonne-chose-pour-notre-pays",
             "date": "2026-05-19"
           }
+        },
+        {
+          "candidat": "marine-le-pen",
+          "option": "privatiser",
+          "formulation": "Privatiser l'essentiel de l'audiovisuel public, hors outre-mer, international et une radio",
+          "precision": "Elle garderait une chaîne pour l'outre-mer, une chaîne internationale et une radio pour les crises.",
+          "statut": "position",
+          "source": {
+            "nom": "Euronews — Liberté d'informer : les principaux candidats à la présidentielle passent leur grand oral",
+            "url": "https://fr.euronews.com/2026/12/07/liberte-dinformer-les-principaux-candidats-a-la-presidentielle-passent-leur-grand-oral",
+            "date": "2026-12-07"
+          }
+        },
+        {
+          "candidat": "jordan-bardella",
+          "option": "privatiser",
+          "formulation": "Privatiser l'audiovisuel public pour faire des économies",
+          "precision": "Déclaration de la campagne législative de 2024 ; rien de plus récent trouvé.",
+          "statut": "position",
+          "source": {
+            "nom": "The Guardian (repris par Yahoo Actualités) — National Rally says it would privatise French public TV if it wins majority",
+            "url": "https://uk.news.yahoo.com/national-rally-says-privatise-french-172009659.html",
+            "date": "2024-06-17"
+          }
         }
       ]
     },
@@ -5191,6 +5215,16 @@
             "url": "https://www.connaissancedesenergies.org/afp/relance-du-nucleaire-ne-raisonne-plus-de-la-meme-facon-justifie-elisabeth-borne-230302",
             "date": "2023-03-02"
           }
+        },
+        {
+          "candidat": "jordan-bardella",
+          "precision": "Il veut faire du nucléaire le pilier du mix énergétique, sans dire s'il faut construire de nouveaux réacteurs.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "LCP — Législatives 2024 : pouvoir d'achat, immigration, école... Jordan Bardella dévoile le programme du RN",
+            "url": "https://lcp.fr/actualites/legislatives-2024-pouvoir-d-achat-immigration-ecole-jordan-bardella-devoile-le-programme",
+            "date": "2024-06-24"
+          }
         }
       ]
     },
@@ -5651,6 +5685,16 @@
         {
           "candidat": "david-lisnard",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "marine-le-pen",
+          "precision": "Elle juge le calendrier de 2035 intenable (2023), sans dire s'il faut le reporter, l'assouplir ou l'abandonner ; rien de plus récent trouvé.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "L'Info Durable — Ecologie : pour Le Pen, le plan de Macron « n'est pas une transition, mais une destruction »",
+            "url": "https://www.linfodurable.fr/ecologie-pour-le-pen-le-plan-de-macron-nest-pas-une-transition-mais-une-destruction-41246",
+            "date": "2023-09-26"
+          }
         }
       ]
     },
@@ -6268,6 +6312,18 @@
             "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
             "date": "2026-12-16"
           }
+        },
+        {
+          "candidat": "marine-le-pen",
+          "option": "baisse",
+          "formulation": "Mettre fin au regroupement familial par un référendum sur l'immigration",
+          "precision": "Pas d'objectif chiffré trouvé.",
+          "statut": "position",
+          "source": {
+            "nom": "France 24 (AFP) — Référendum : le président du Conseil constitutionnel s'oppose aux projets de Le Pen, colère au RN",
+            "url": "https://www.france24.com/fr/info-en-continu/20261013-r%C3%A9f%C3%A9rendum-le-pr%C3%A9sident-du-conseil-constitutionnel-s-oppose-aux-projets-de-le-pen-col%C3%A8re-au-rn",
+            "date": "2026-10-13"
+          }
         }
       ]
     },
@@ -6716,6 +6772,30 @@
             "url": "https://lcp.fr/index%2Ephp/actualites/projet-de-loi-immigration-elisabeth-borne-annonce-une-reforme-de-l-aide-medicale-d-etat",
             "date": "2023-12-18"
           }
+        },
+        {
+          "candidat": "marine-le-pen",
+          "option": "restreindre",
+          "formulation": "Remplacer l'AME par une aide d'urgence vitale",
+          "precision": "Proposition de loi de 2023 qu'elle a cosignée (nom dans le PDF du texte) ; rien de plus récent trouvé.",
+          "statut": "position",
+          "source": {
+            "nom": "Assemblée nationale — Proposition de loi n° 1473 portant sur la suppression de l'AME au profit de la création de l'aide d'urgence vitale",
+            "url": "https://www.assemblee-nationale.fr/dyn/16/textes/l16b1473_proposition-loi",
+            "date": "2023-07-04"
+          }
+        },
+        {
+          "candidat": "jordan-bardella",
+          "option": "restreindre",
+          "formulation": "Remplacer l'AME par une aide d'urgence, sans gratuité des soins",
+          "precision": "Déclaration sur BFMTV pendant la campagne législative de 2024 ; rien de plus récent trouvé.",
+          "statut": "position",
+          "source": {
+            "nom": "Institut Montaigne — Suppression de l'aide médicale d'État (AME) et remplacement par l'aide d'urgence vitale",
+            "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/suppression-de-laide-medicale-detat-ame-et-remplacement-par-laide-durgence-vitale/",
+            "date": "2024-06-14"
+          }
         }
       ]
     },
@@ -7029,6 +7109,18 @@
             "nom": "Public Sénat — Présidentielle 2022 : Éric Zemmour détaille son programme et assume le terme « remigration »",
             "url": "https://www.publicsenat.fr/actualites/non-classe/presidentielle-2022-eric-zemmour-detaille-son-programme-et-assume-le-terme",
             "date": "2022-03-23"
+          }
+        },
+        {
+          "candidat": "marine-le-pen",
+          "option": "oui",
+          "formulation": "Créer un référendum d'initiative populaire déclenché par deux millions de signatures",
+          "precision": "Limité au domaine législatif : il ne pourrait pas réviser la Constitution.",
+          "statut": "position",
+          "source": {
+            "nom": "Le Grand Continent — Comment Marine Le Pen veut présider la France. Entretien exclusif",
+            "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+            "date": "2026-12-09"
           }
         }
       ]
