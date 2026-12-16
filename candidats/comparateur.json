@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-16T22:34:12+01:00",
+  "mis_a_jour": "2026-12-16T22:35:28+01:00",
   "questions": [
     {
       "id": "aide-militaire-ukraine",
@@ -307,6 +307,18 @@
             "url": "https://www.publicsenat.fr/actualites/international/union-europeenne-il-faut-augmenter-notre-capacite-dindustrie-et-de-defense-ensemble-demande-thierry-breton",
             "date": "2024-01-18"
           }
+        },
+        {
+          "candidat": "david-lisnard",
+          "option": "maintenir",
+          "formulation": "Rester ferme dans le soutien à l'Ukraine, sans envoyer de troupes combattantes",
+          "precision": "Propos tenus sur France 2 le 10 décembre 2026, rapportés par l'AFP ; il ne chiffre pas l'aide.",
+          "statut": "position",
+          "source": {
+            "nom": "Kyiv Independent — Le Pen's rival reaffirms support for Ukraine",
+            "url": "https://kyivindependent.com/le-pens-surging-challenger-reaffirms-frances-support-for-ukraine/",
+            "date": "2026-12-11"
+          }
         }
       ]
     },
@@ -593,6 +605,16 @@
             "nom": "À nous maintenant — Manifeste « 64 % : vers une alternative citoyenne en France », par Jean-François Legendre",
             "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
             "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "david-lisnard",
+          "precision": "Seule une phrase de journaliste dit qu'il réaffirme la place de la France dans l'OTAN, sans dire s'il veut un pilier européen.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Kyiv Independent — Le Pen's rival reaffirms support for Ukraine",
+            "url": "https://kyivindependent.com/le-pens-surging-challenger-reaffirms-frances-support-for-ukraine/",
+            "date": "2026-12-11"
           }
         }
       ]
@@ -3356,6 +3378,16 @@
             "url": "https://www.edouardphilippe.fr/programme/ecole",
             "date": "2026-11-30"
           }
+        },
+        {
+          "candidat": "david-lisnard",
+          "precision": "La suppression de Parcoursup figure dans son volet santé ; la page ne dit pas si elle vaut pour toutes les filières.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Nouvelle Énergie — Comment David Lisnard compte-t-il lutter contre les déserts médicaux ?",
+            "url": "https://www.unenouvelleenergie.fr/questions/comment-david-lisnard-compte-t-il-lutter-contre-les-deserts-medicaux/",
+            "date": "2026-11-27"
+          }
         }
       ]
     },
@@ -3538,6 +3570,42 @@
             "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
             "date": "2026-11-30"
           }
+        },
+        {
+          "candidat": "jean-luc-melenchon",
+          "option": "augmenter",
+          "formulation": "Créer 10 000 postes d'enseignants et 10 000 postes de soignants",
+          "precision": "Chiffres de son budget pour la première année ; le programme prévoit aussi de recruter davantage de fonctionnaires de justice.",
+          "statut": "position",
+          "source": {
+            "nom": "Public Sénat — Présidentielle 2027 : Jean-Luc Mélenchon table sur 106 milliards de recettes supplémentaires et 82 milliards de dépenses nouvelles pour 2027",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027",
+            "date": "2026-10-14"
+          }
+        },
+        {
+          "candidat": "david-lisnard",
+          "option": "reduire",
+          "formulation": "Compter 400 000 à 450 000 agents publics en moins sur le quinquennat",
+          "precision": "En ne remplaçant pas tous les départs, à commencer par les fonctions administratives.",
+          "statut": "position",
+          "source": {
+            "nom": "Nouvelle Énergie — Quel candidat à la présidentielle 2027 veut réduire le nombre de fonctionnaires ?",
+            "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reduire-le-nombre-de-fonctionnaires/",
+            "date": "2026-11-22"
+          }
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "option": "reduire",
+          "formulation": "Ne pas renouveler 400 000 postes de fonctionnaires, en s'aidant de l'IA",
+          "precision": "En juillet 2026, il parlait d'« à peu près 250 000 postes » de non-remplacement.",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Présidentielle 2027 : Bruno Retailleau veut « économiser 300 000 postes » dans la fonction publique « grâce à l'intelligence artificielle »",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html",
+            "date": "2026-11-12"
+          }
         }
       ]
     },
@@ -3687,6 +3755,30 @@
             "nom": "Var Actu — Éric Zemmour à Toulon, les annonces à retenir de son premier meeting pour 2027",
             "url": "https://www.varactu.fr/eric-zemmour-a-toulon-les-annonces-a-retenir-de-son-premier-meeting-pour-2027/",
             "date": "2026-11-22"
+          }
+        },
+        {
+          "candidat": "jean-luc-melenchon",
+          "option": "renforcer",
+          "formulation": "Financer l'audiovisuel public par une contribution dédiée et faire élire ses présidents",
+          "precision": "Contribution « universelle et progressive » ; présidents de France Télévisions et Radio France élus au Parlement.",
+          "statut": "position",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « Le pouvoir au peuple »",
+            "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+            "date": "2026-11-06"
+          }
+        },
+        {
+          "candidat": "david-lisnard",
+          "option": "privatiser",
+          "formulation": "Privatiser France 2 et fermer, fusionner ou vendre d'autres chaînes publiques",
+          "precision": "Propos tenus sur franceinfo le 7 mai 2026.",
+          "statut": "position",
+          "source": {
+            "nom": "Nouvelle Énergie — David Lisnard veut-il privatiser les services publics ?",
+            "url": "https://www.unenouvelleenergie.fr/questions/david-lisnard-veut-il-privatiser-les-services-publics/",
+            "date": "2026-05-07"
           }
         }
       ]
@@ -3951,6 +4043,11 @@
             "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
             "date": "2026-12-16"
           }
+        },
+        {
+          "candidat": "jean-luc-melenchon",
+          "precision": "Rien dans son programme 2027 ni dans ses déclarations ; seuls des amendements des députés LFI (2025) s'y opposent.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4380,6 +4477,11 @@
             "url": "https://becht2027.fr/projet-france/les-5-refondations/refondation-securite/",
             "date": "2026-12-16"
           }
+        },
+        {
+          "candidat": "david-lisnard",
+          "precision": "Rien sur ce point sur son site de campagne ni dans la presse consultée.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4516,6 +4618,22 @@
             "url": "https://www.edouardphilippe.fr/programme/securite",
             "date": "2026-11-30"
           }
+        },
+        {
+          "candidat": "jean-luc-melenchon",
+          "option": "legaliser",
+          "formulation": "Légaliser le cannabis sous monopole d'État, usage médical et récréatif",
+          "statut": "position",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « Faire de la santé un enjeu global »",
+            "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+            "date": "2026-11-06"
+          }
+        },
+        {
+          "candidat": "david-lisnard",
+          "precision": "Il parle de lutte contre le narcotrafic, mais rien sur la loi sur le cannabis.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -5347,6 +5465,15 @@
             "url": "https://www.caradisiac.com/thierry-breton-nouveau-chantre-du-thermique-198993.htm",
             "date": "2022-11-07"
           }
+        },
+        {
+          "candidat": "jean-luc-melenchon",
+          "precision": "Le programme 2027 parle de voitures électriques légères mais pas de l'échéance 2035 ; seul un amendement de 2019 qu'il cosignait existe.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "david-lisnard",
+          "statut": "sans_position"
         }
       ]
     },
@@ -5541,6 +5668,42 @@
             "nom": "Avec Édouard 2027 — programme, entreprises et industrie",
             "url": "https://www.edouardphilippe.fr/programme/entreprises",
             "date": "2026-11-30"
+          }
+        },
+        {
+          "candidat": "jean-luc-melenchon",
+          "option": "reduire",
+          "formulation": "Réduire peu à peu les pesticides et interdire tout de suite glyphosate et néonicotinoïdes",
+          "precision": "Interdiction aussi d'importer des productions qui en contiennent.",
+          "statut": "position",
+          "source": {
+            "nom": "Mélenchon 2027 — L'Avenir en commun, « Les nouveaux droits de l'espèce : protéger les biens communs »",
+            "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+            "date": "2026-11-06"
+          }
+        },
+        {
+          "candidat": "david-lisnard",
+          "option": "assouplir",
+          "formulation": "Mettre fin aux surtranspositions et aligner les produits autorisés sur l'Europe",
+          "precision": "Il cite 454 matières actives autorisées en Europe contre 309 en France (tribune de 2023) ; « usage raisonné » des phytosanitaires.",
+          "statut": "position",
+          "source": {
+            "nom": "Nouvelle Énergie — Quel candidat à la présidentielle 2027 défend les agriculteurs ?",
+            "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-les-agriculteurs/",
+            "date": "2026-11-27"
+          }
+        },
+        {
+          "candidat": "bruno-retailleau",
+          "option": "assouplir",
+          "formulation": "Autoriser en France tout ce que l'Europe autorise et supprimer le principe de précaution",
+          "precision": "Il a aussi cosigné en 2025 une tribune défendant la loi Duplomb, qui réautorisait l'acétamipride.",
+          "statut": "position",
+          "source": {
+            "nom": "Les Républicains (entretien au Télégramme) — Produire en France, la meilleure des solutions écologiques",
+            "url": "https://republicains.fr/actualites/2026/09/16/produire-en-france-la-meilleure-des-solutions-ecologiques/",
+            "date": "2026-09-16"
           }
         }
       ]
@@ -6901,6 +7064,10 @@
         {
           "candidat": "thierry-breton",
           "precision": "Pas candidat déclaré ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "david-lisnard",
           "statut": "sans_position"
         }
       ]
