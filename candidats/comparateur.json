@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-16T22:43:47+01:00",
+  "mis_a_jour": "2026-12-16T22:45:24+01:00",
   "questions": [
     {
       "id": "aide-militaire-ukraine",
@@ -329,6 +329,16 @@
           "candidat": "sylvain-durif",
           "precision": "À Montauban (18/11/2026), il a appelé à « la paix, la paix, la paix » sans parler de l'aide militaire à l'Ukraine (Radio Totem) ; rien d'autre trouvé.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "natacha-polony",
+          "precision": "Ni son site de campagne (15 mesures, discours du 12/12/2026) ni ses entretiens lus (Sud Radio, LCP, franceinfo) ne parlent de l'aide militaire à l'Ukraine.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "elisabeth-borne",
+          "precision": "Elle salue le courage des Ukrainiens et rappelle le doublement du budget des armées (MoDem, 20/09/2026), sans se prononcer sur l'aide militaire à venir.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -635,6 +645,16 @@
         {
           "candidat": "sylvain-durif",
           "precision": "Aucune déclaration trouvée : pas de programme publié lisible (Sud Radio annonce « 50 engagements » sans en citer aucun ; durif2027.com ne renvoie pas vers sa campagne) et trois recherches générales (16/12/2026) n'ont rien donné de vérifiable.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "natacha-polony",
+          "precision": "Rien sur l'OTAN dans son site de campagne ni dans ses entretiens lus.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "elisabeth-borne",
+          "precision": "Aucune déclaration sur la place de la France dans l'OTAN dans les pages lues.",
           "statut": "sans_position"
         }
       ]
@@ -1608,6 +1628,11 @@
           "candidat": "sylvain-durif",
           "precision": "Aucune déclaration trouvée : pas de programme publié lisible (Sud Radio annonce « 50 engagements » sans en citer aucun ; durif2027.com ne renvoie pas vers sa campagne) et trois recherches générales (16/12/2026) n'ont rien donné de vérifiable.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "natacha-polony",
+          "precision": "Elle propose de désindexer les pensions au-delà de 2 500 euros par mois, mais ne dit rien de l'âge de départ.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -1999,6 +2024,11 @@
           "candidat": "sylvain-durif",
           "precision": "Aucune déclaration trouvée : pas de programme publié lisible (Sud Radio annonce « 50 engagements » sans en citer aucun ; durif2027.com ne renvoie pas vers sa campagne) et trois recherches générales (16/12/2026) n'ont rien donné de vérifiable.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "elisabeth-borne",
+          "precision": "Aucune déclaration sur le SMIC dans les pages lues.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -2309,6 +2339,16 @@
         {
           "candidat": "sylvain-durif",
           "precision": "Aucune déclaration trouvée : pas de programme publié lisible (Sud Radio annonce « 50 engagements » sans en citer aucun ; durif2027.com ne renvoie pas vers sa campagne) et trois recherches générales (16/12/2026) n'ont rien donné de vérifiable.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "elisabeth-borne",
+          "precision": "Aucune déclaration sur un impôt sur la fortune ou la taxe Zucman dans les pages lues.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "nicolas-dupont-aignan",
+          "precision": "Ni le programme Économie et finances de Debout la France ni ses entretiens 2026 lus ne parlent de l'IFI ou d'un impôt sur la fortune ; seules des positions de 2017 existent.",
           "statut": "sans_position"
         }
       ]
@@ -2683,6 +2723,11 @@
           "candidat": "sylvain-durif",
           "precision": "Aucune déclaration trouvée : pas de programme publié lisible (Sud Radio annonce « 50 engagements » sans en citer aucun ; durif2027.com ne renvoie pas vers sa campagne) et trois recherches générales (16/12/2026) n'ont rien donné de vérifiable.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "elisabeth-borne",
+          "precision": "Elle critique le financement du modèle social par la dette et le fait de « laisser filer les dépenses de santé et de retraites », sans dire comment réduire le déficit.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -2943,6 +2988,21 @@
         {
           "candidat": "sylvain-durif",
           "precision": "Aucune déclaration trouvée : pas de programme publié lisible (Sud Radio annonce « 50 engagements » sans en citer aucun ; durif2027.com ne renvoie pas vers sa campagne) et trois recherches générales (16/12/2026) n'ont rien donné de vérifiable.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "natacha-polony",
+          "precision": "Rien sur la durée légale du travail dans son programme ni dans ses entretiens lus.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "elisabeth-borne",
+          "precision": "Elle dit qu'« on travaille moins […] que nos voisins » mais en parlant des retraites et de l'emploi, pas de la durée légale du travail (Sud Radio, 19/05/2026).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "nicolas-dupont-aignan",
+          "precision": "Le programme défiscalise les heures au-delà de 1 607 heures par an sans toucher à la durée légale ; la volonté de « faire sauter le verrou des 35 heures » date de 2017.",
           "statut": "sans_position"
         }
       ]
@@ -3598,6 +3658,16 @@
           "candidat": "sylvain-durif",
           "precision": "Aucune déclaration trouvée : pas de programme publié lisible (Sud Radio annonce « 50 engagements » sans en citer aucun ; durif2027.com ne renvoie pas vers sa campagne) et trois recherches générales (16/12/2026) n'ont rien donné de vérifiable.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "natacha-polony",
+          "precision": "Elle veut adapter les places des filières aux besoins du pays, sans parler de Parcoursup.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "elisabeth-borne",
+          "precision": "Aucune déclaration sur Parcoursup elle-même dans les pages lues.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -3843,6 +3913,16 @@
           "candidat": "sylvain-durif",
           "precision": "Aucune déclaration trouvée : pas de programme publié lisible (Sud Radio annonce « 50 engagements » sans en citer aucun ; durif2027.com ne renvoie pas vers sa campagne) et trois recherches générales (16/12/2026) n'ont rien donné de vérifiable.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "natacha-polony",
+          "precision": "Elle veut une « réforme en profondeur de l'État » pour rationaliser les dépenses de fonctionnement et refuse de « fermer écoles et hôpitaux », sans parler du nombre d'agents.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "elisabeth-borne",
+          "precision": "Elle veut « plus de policiers et de gendarmes » (Sud Radio, 19/05/2026), sans se prononcer sur le nombre total d'agents publics.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4061,6 +4141,11 @@
         {
           "candidat": "sylvain-durif",
           "precision": "Aucune déclaration trouvée : pas de programme publié lisible (Sud Radio annonce « 50 engagements » sans en citer aucun ; durif2027.com ne renvoie pas vers sa campagne) et trois recherches générales (16/12/2026) n'ont rien donné de vérifiable.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "natacha-polony",
+          "precision": "Rien sur l'audiovisuel public dans son programme ni dans ses entretiens lus.",
           "statut": "sans_position"
         }
       ]
@@ -4340,6 +4425,11 @@
           "candidat": "sylvain-durif",
           "precision": "Aucune déclaration trouvée : pas de programme publié lisible (Sud Radio annonce « 50 engagements » sans en citer aucun ; durif2027.com ne renvoie pas vers sa campagne) et trois recherches générales (16/12/2026) n'ont rien donné de vérifiable.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "elisabeth-borne",
+          "precision": "En novembre 2025 elle critique la « surenchère de mesures éculées » après les faits divers, sans citer les peines planchers.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4601,6 +4691,16 @@
           "candidat": "sylvain-durif",
           "precision": "Aucune déclaration trouvée : pas de programme publié lisible (Sud Radio annonce « 50 engagements » sans en citer aucun ; durif2027.com ne renvoie pas vers sa campagne) et trois recherches générales (16/12/2026) n'ont rien donné de vérifiable.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "natacha-polony",
+          "precision": "Elle veut des peines planchers de prison ferme dès la première condamnation, sans parler du nombre de places de prison.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "elisabeth-borne",
+          "precision": "Elle veut « plus de moyens pour la justice », sans parler du nombre de places de prison.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4814,6 +4914,16 @@
           "candidat": "sylvain-durif",
           "precision": "Aucune déclaration trouvée : pas de programme publié lisible (Sud Radio annonce « 50 engagements » sans en citer aucun ; durif2027.com ne renvoie pas vers sa campagne) et trois recherches générales (16/12/2026) n'ont rien donné de vérifiable.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "natacha-polony",
+          "precision": "Rien sur la légitime défense des policiers dans son programme ni dans ses entretiens lus.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "elisabeth-borne",
+          "precision": "Aucune déclaration sur la légitime défense des policiers dans les pages lues.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -4992,6 +5102,16 @@
         {
           "candidat": "sylvain-durif",
           "precision": "Aucune déclaration trouvée : pas de programme publié lisible (Sud Radio annonce « 50 engagements » sans en citer aucun ; durif2027.com ne renvoie pas vers sa campagne) et trois recherches générales (16/12/2026) n'ont rien donné de vérifiable.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "natacha-polony",
+          "precision": "Elle vise le narcotrafic (prison ferme dès la première condamnation) mais ne dit rien de la consommation ni de la légalisation.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "nicolas-dupont-aignan",
+          "precision": "Les pages Sécurité et Justice du programme et ses entretiens Sud Radio 2026 visent le narcotrafic, sans rien dire de la loi sur la consommation de cannabis.",
           "statut": "sans_position"
         }
       ]
@@ -5707,6 +5827,16 @@
           "candidat": "sylvain-durif",
           "precision": "Aucune déclaration trouvée : pas de programme publié lisible (Sud Radio annonce « 50 engagements » sans en citer aucun ; durif2027.com ne renvoie pas vers sa campagne) et trois recherches générales (16/12/2026) n'ont rien donné de vérifiable.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "natacha-polony",
+          "precision": "Elle défend le nucléaire et évoque le retard français dans le renouvelable, sans position sur l'éolien.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "elisabeth-borne",
+          "precision": "Elle veut accélérer la sortie des énergies fossiles (MoDem, 20/09/2026), sans parler de l'éolien.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -5906,6 +6036,16 @@
         {
           "candidat": "sylvain-durif",
           "precision": "Aucune déclaration trouvée : pas de programme publié lisible (Sud Radio annonce « 50 engagements » sans en citer aucun ; durif2027.com ne renvoie pas vers sa campagne) et trois recherches générales (16/12/2026) n'ont rien donné de vérifiable.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "natacha-polony",
+          "precision": "Rien sur la fin des ventes de voitures thermiques en 2035.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "elisabeth-borne",
+          "precision": "Aucune déclaration lisible trouvée sur la fin des ventes de voitures thermiques en 2035.",
           "statut": "sans_position"
         }
       ]
@@ -6164,6 +6304,16 @@
         {
           "candidat": "sylvain-durif",
           "precision": "Aucune déclaration trouvée : pas de programme publié lisible (Sud Radio annonce « 50 engagements » sans en citer aucun ; durif2027.com ne renvoie pas vers sa campagne) et trois recherches générales (16/12/2026) n'ont rien donné de vérifiable.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "natacha-polony",
+          "precision": "Elle annonce un plan de souveraineté agricole et la réciprocité des normes sur les importations, sans parler des pesticides.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "nicolas-dupont-aignan",
+          "precision": "Les pages Agriculture et Environnement veulent bloquer les importations hors normes françaises, sans se prononcer sur les règles des pesticides en France.",
           "statut": "sans_position"
         }
       ]
@@ -6556,6 +6706,11 @@
           "candidat": "xavier-bertrand",
           "precision": "Quotas annuels votés par le Parlement proposés pendant la primaire LR de 2021 (Europe 1) ; rien de plus récent lu dans une source datée.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "elisabeth-borne",
+          "precision": "Aucune déclaration sur le niveau de l'immigration légale trouvée dans une page lisible.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -6819,6 +6974,23 @@
           "candidat": "sylvain-durif",
           "precision": "Aucune déclaration trouvée : pas de programme publié lisible (Sud Radio annonce « 50 engagements » sans en citer aucun ; durif2027.com ne renvoie pas vers sa campagne) et trois recherches générales (16/12/2026) n'ont rien donné de vérifiable.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "natacha-polony",
+          "precision": "Son « Grand Plan immigration » traite du regroupement familial, de l'asile et des visas, pas du droit du sol.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "elisabeth-borne",
+          "option": "garder",
+          "formulation": "Ne pas rouvrir le débat sur une réforme du droit du sol",
+          "precision": "En février 2025, ministre de l'Éducation, elle répondait à Gérald Darmanin qui voulait réformer la Constitution sur ce point ; elle ne parle pas de Mayotte.",
+          "statut": "position",
+          "source": {
+            "nom": "Public Sénat — Droit du sol : le gouvernement relance le débat sur l'immigration en ordre dispersé",
+            "url": "https://www.publicsenat.fr/actualites/politique/droit-du-sol-le-gouvernement-relance-le-debat-sur-limmigration-en-ordre-disperse",
+            "date": "2025-02-07"
+          }
         }
       ]
     },
@@ -7047,6 +7219,11 @@
         {
           "candidat": "sylvain-durif",
           "precision": "Aucune déclaration trouvée : pas de programme publié lisible (Sud Radio annonce « 50 engagements » sans en citer aucun ; durif2027.com ne renvoie pas vers sa campagne) et trois recherches générales (16/12/2026) n'ont rien donné de vérifiable.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "natacha-polony",
+          "precision": "Rien sur l'AME dans son programme ni dans ses entretiens lus.",
           "statut": "sans_position"
         }
       ]
@@ -7389,6 +7566,11 @@
           "candidat": "sylvain-durif",
           "precision": "Aucune déclaration trouvée : pas de programme publié lisible (Sud Radio annonce « 50 engagements » sans en citer aucun ; durif2027.com ne renvoie pas vers sa campagne) et trois recherches générales (16/12/2026) n'ont rien donné de vérifiable.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "elisabeth-borne",
+          "precision": "Aucune déclaration sur le RIC dans les pages lues.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -7665,6 +7847,16 @@
           "candidat": "sylvain-durif",
           "precision": "Aucune déclaration trouvée : pas de programme publié lisible (Sud Radio annonce « 50 engagements » sans en citer aucun ; durif2027.com ne renvoie pas vers sa campagne) et trois recherches générales (16/12/2026) n'ont rien donné de vérifiable.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "natacha-polony",
+          "precision": "Elle propose un RIC inspiré du modèle suisse, mais rien sur le mode d'élection des députés.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "nicolas-dupont-aignan",
+          "precision": "La page Démocratie du programme veut passer de 577 à 500 députés sans parler du mode de scrutin ; sa proposition d'une dose de proportionnelle date de 2017-2018.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -7912,6 +8104,16 @@
         {
           "candidat": "sylvain-durif",
           "precision": "Aucune déclaration trouvée : pas de programme publié lisible (Sud Radio annonce « 50 engagements » sans en citer aucun ; durif2027.com ne renvoie pas vers sa campagne) et trois recherches générales (16/12/2026) n'ont rien donné de vérifiable.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "natacha-polony",
+          "precision": "Rien sur la fin de vie dans son programme ni dans ses entretiens lus.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "elisabeth-borne",
+          "precision": "En 2022-2023, Première ministre, elle a lancé la convention citoyenne sans donner son avis ; seul un vote de députée est connu, ce qui ne compte pas comme déclaration.",
           "statut": "sans_position"
         }
       ]
