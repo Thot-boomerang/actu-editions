@@ -1,0 +1,1630 @@
+{
+  "schema_version": 1,
+  "mis_a_jour": "2026-12-16T09:14:57+01:00",
+  "questions": [
+    {
+      "id": "qp-retraite-60-62-premier-emploi",
+      "type": "qui_propose",
+      "axe": "economie_emploi",
+      "sujet": "Retraites",
+      "question": "Qui veut un départ à la retraite entre 60 et 62 ans, selon l'âge auquel on a eu son premier emploi stable ?",
+      "choix": [
+        "dominique-de-villepin",
+        "marine-le-pen",
+        "fabien-roussel",
+        "edouard-philippe"
+      ],
+      "reponse": "marine-le-pen",
+      "explication": "Marine Le Pen propose 60 ans pour un premier emploi stable avant 20 ans, jusqu'à 62 ans à partir de 23 ans. Fabien Roussel vise 60 ans pour tous, Édouard Philippe 65 ans, Dominique de Villepin une retraite par points où chacun choisit son âge.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "marine-le-pen",
+        "axe": "economie_emploi"
+      },
+      "sources": [
+        {
+          "nom": "France 24 — Réforme des retraites de Marine Le Pen : départ à 60 ou 62 ans, capitalisation",
+          "url": "https://www.france24.com/fr/france/20261117-france-presidentielle-2027-reforme-des-retraites-marine-le-pen-depart-a-60-ou-62-ans-capitalisation-conditions-durcies",
+          "date": "2026-11-17"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-ue-contribution-5-milliards",
+      "type": "qui_propose",
+      "axe": "international",
+      "sujet": "Union européenne",
+      "question": "Qui veut limiter à 5 milliards d'euros par an ce que la France paie à l'Union européenne de plus qu'elle n'en reçoit ?",
+      "choix": [
+        "raphael-glucksmann",
+        "marine-le-pen",
+        "francois-asselineau",
+        "gabriel-attal"
+      ],
+      "reponse": "marine-le-pen",
+      "explication": "Marine Le Pen veut plafonner à 5 milliards d'euros la contribution nette de la France au budget européen. Raphaël Glucksmann et Gabriel Attal veulent une Europe plus intégrée, François Asselineau veut quitter l'Union européenne.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "marine-le-pen",
+        "axe": "international"
+      },
+      "sources": [
+        {
+          "nom": "Site de campagne de Marine Le Pen — Déplacement à Bruxelles, « Pour une Renaissance européenne »",
+          "url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne",
+          "date": "2026-10-14"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-proportionnelle-prime-majoritaire",
+      "type": "qui_propose",
+      "axe": "autres",
+      "sujet": "Institutions",
+      "question": "Qui veut élire les députés à la proportionnelle, avec des sièges en plus pour le parti arrivé en tête ?",
+      "choix": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "edouard-philippe",
+        "bruno-retailleau"
+      ],
+      "reponse": "marine-le-pen",
+      "explication": "Marine Le Pen propose la proportionnelle avec une « prime » au parti arrivé en tête. Jean-Luc Mélenchon veut la proportionnelle pour tous les sièges, Édouard Philippe et Bruno Retailleau veulent garder l'élection actuelle, circonscription par circonscription.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "marine-le-pen",
+        "axe": "autres"
+      },
+      "sources": [
+        {
+          "nom": "Site de campagne de Marine Le Pen — Discours de Marine Le Pen à Orléans",
+          "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
+          "date": "2026-10-25"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-sortie-nucleaire-2060",
+      "type": "qui_propose",
+      "axe": "ecologie",
+      "sujet": "Nucléaire",
+      "question": "Qui veut fermer peu à peu les centrales nucléaires, pour n'avoir que des énergies renouvelables en 2060 au plus tard ?",
+      "choix": [
+        "fabien-roussel",
+        "edouard-philippe",
+        "jean-luc-melenchon",
+        "dominique-de-villepin"
+      ],
+      "reponse": "jean-luc-melenchon",
+      "explication": "Jean-Luc Mélenchon veut sortir progressivement du nucléaire et atteindre 100 % d'énergies renouvelables au plus tard en 2060. Édouard Philippe, Fabien Roussel et Dominique de Villepin veulent au contraire construire de nouveaux réacteurs.",
+      "difficulte": "facile",
+      "candidat_lien": {
+        "candidat": "jean-luc-melenchon",
+        "axe": "ecologie"
+      },
+      "sources": [
+        {
+          "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+          "date": "2026-11-06"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-abroger-legitime-defense-police",
+      "type": "qui_propose",
+      "axe": "securite",
+      "sujet": "Police",
+      "question": "Qui veut supprimer la loi qui présume qu'un policier ou un gendarme qui se sert de son arme agit en légitime défense ?",
+      "choix": [
+        "eric-zemmour",
+        "nicolas-dupont-aignan",
+        "jean-luc-melenchon",
+        "marine-le-pen"
+      ],
+      "reponse": "jean-luc-melenchon",
+      "explication": "Jean-Luc Mélenchon veut abroger la loi qui instaure cette présomption de légitime défense pour les forces de l'ordre. Marine Le Pen, Éric Zemmour et Nicolas Dupont-Aignan défendent au contraire cette présomption.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "jean-luc-melenchon",
+        "axe": "securite"
+      },
+      "sources": [
+        {
+          "nom": "Mélenchon 2027 — L'Avenir en commun, « Libertés publiques et sûreté »",
+          "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+          "date": "2026-11-06"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-ame-dans-la-secu",
+      "type": "qui_propose",
+      "axe": "autres",
+      "sujet": "Immigration",
+      "question": "Qui veut garder l'aide médicale d'État, qui soigne les étrangers sans papiers, et l'intégrer à la Sécurité sociale ?",
+      "choix": [
+        "david-lisnard",
+        "bruno-retailleau",
+        "jean-luc-melenchon",
+        "nicolas-dupont-aignan"
+      ],
+      "reponse": "jean-luc-melenchon",
+      "explication": "Jean-Luc Mélenchon veut garder l'aide médicale d'État et l'intégrer au régime général de la Sécurité sociale. David Lisnard et Bruno Retailleau veulent la limiter à certains soins, Nicolas Dupont-Aignan la remplacer par des dispensaires d'urgence.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "jean-luc-melenchon",
+        "axe": "autres"
+      },
+      "sources": [
+        {
+          "nom": "Mélenchon 2027 — L'Avenir en commun, « À chacun selon ses besoins »",
+          "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+          "date": "2026-11-06"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-100000-titres-de-sejour",
+      "type": "qui_propose",
+      "axe": "autres",
+      "sujet": "Immigration",
+      "question": "Qui veut limiter à 100 000 par an les titres de séjour, les papiers qui permettent à un étranger de vivre en France ?",
+      "choix": [
+        "nathalie-arthaud",
+        "gabriel-attal",
+        "anasse-kazib",
+        "david-lisnard"
+      ],
+      "reponse": "david-lisnard",
+      "explication": "David Lisnard veut limiter les titres de séjour à 100 000 par an. Nathalie Arthaud défend la liberté de circuler, Anasse Kazib veut régulariser tous les sans-papiers, Gabriel Attal des quotas votés par le Parlement, sans chiffre de baisse.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "david-lisnard",
+        "axe": "autres"
+      },
+      "sources": [
+        {
+          "nom": "France 24 — David Lisnard se pose en « meilleur antidote aux extrêmes »",
+          "url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
+          "date": "2026-12-10"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-400000-postes-fonctionnaires",
+      "type": "qui_propose",
+      "axe": "economie_emploi",
+      "sujet": "Dépenses publiques",
+      "question": "Qui propose de supprimer 400 000 postes de fonctionnaires pour réduire la dette ?",
+      "choix": [
+        "david-lisnard",
+        "eric-zemmour",
+        "gabriel-attal",
+        "bruno-retailleau"
+      ],
+      "reponse": "david-lisnard",
+      "explication": "Le programme du parti de David Lisnard prévoit 400 000 postes de fonctionnaires en moins. Bruno Retailleau parle d'environ 250 000 postes, Éric Zemmour de 800 000 et Gabriel Attal de 100 000.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "david-lisnard",
+        "axe": "economie_emploi"
+      },
+      "sources": [
+        {
+          "nom": "franceinfo — Invité de « L'Heure de vérité », David Lisnard va défendre son projet libéral",
+          "url": "https://www.franceinfo.fr/elections/ca-sera-un-bon-juge-de-paix-invite-de-l-heure-de-verite-david-lisnard-va-defendre-son-projet-liberal-face-aux-critiques-de-ses-adversaires_8318157.html",
+          "date": "2026-12-10"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-nucleaire-argent-des-renouvelables",
+      "type": "qui_propose",
+      "axe": "ecologie",
+      "sujet": "Énergie",
+      "question": "Qui veut construire de grands et de petits réacteurs nucléaires avec l'argent économisé sur les énergies renouvelables ?",
+      "choix": [
+        "serge-tinland",
+        "olivier-becht",
+        "david-lisnard",
+        "raphael-glucksmann"
+      ],
+      "reponse": "david-lisnard",
+      "explication": "David Lisnard veut de nouveaux réacteurs, grands et petits, payés par les sommes économisées sur les renouvelables. Serge Tinland veut fermer les centrales, Raphaël Glucksmann doubler les renouvelables, Olivier Becht miser à la fois sur le nucléaire et les renouvelables.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "david-lisnard",
+        "axe": "ecologie"
+      },
+      "sources": [
+        {
+          "nom": "franceinfo — Que proposent les candidats à la présidentielle sur le nucléaire ?",
+          "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/construire-de-nouveaux-reacteurs-prolonger-la-duree-de-vie-des-centrales-que-proposent-les-candidats-a-la-presidentielle-sur-le-nucleaire_8318088.html",
+          "date": "2026-12-08"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-ukraine-augmenter-aide",
+      "type": "qui_propose",
+      "axe": "international",
+      "sujet": "Ukraine",
+      "question": "Qui veut augmenter l'aide militaire à l'Ukraine, en la payant avec l'argent russe bloqué en Europe ?",
+      "choix": [
+        "francois-asselineau",
+        "edouard-philippe",
+        "raphael-glucksmann",
+        "marine-le-pen"
+      ],
+      "reponse": "raphael-glucksmann",
+      "explication": "Raphaël Glucksmann veut renforcer l'aide à l'Ukraine et la financer avec les avoirs russes gelés. Marine Le Pen garderait les armes défensives mais arrêterait l'aide financière, Édouard Philippe maintiendrait l'aide sans la hausser, François Asselineau l'arrêterait.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "raphael-glucksmann",
+        "axe": "international"
+      },
+      "sources": [
+        {
+          "nom": "Toute l'Europe — Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
+          "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+          "date": "2026-12-08"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-retraite-esperance-vie-bonne-sante",
+      "type": "qui_propose",
+      "axe": "economie_emploi",
+      "sujet": "Retraites",
+      "question": "Qui veut que l'âge de la retraite dépende des années qu'on peut espérer vivre en bonne santé selon son métier ?",
+      "choix": [
+        "david-lisnard",
+        "nicolas-dupont-aignan",
+        "raphael-glucksmann",
+        "nathalie-arthaud"
+      ],
+      "reponse": "raphael-glucksmann",
+      "explication": "Raphaël Glucksmann veut tenir compte de l'espérance de vie en bonne santé : départ plus tôt pour les métiers durs, plus tard pour les cadres. Nathalie Arthaud veut 60 ans, David Lisnard 65 ans, Nicolas Dupont-Aignan garder l'âge actuel de 62 ans et 9 mois.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "raphael-glucksmann",
+        "axe": "economie_emploi"
+      },
+      "sources": [
+        {
+          "nom": "LCP — Raphaël Glucksmann dévoile les premières lignes de son possible programme",
+          "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
+          "date": "2026-05-26"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-convention-citoyenne-immigration",
+      "type": "qui_propose",
+      "axe": "autres",
+      "sujet": "Immigration",
+      "question": "Qui veut confier la politique d'immigration à une convention de citoyens tirés au sort, avant un vote du Parlement ?",
+      "choix": [
+        "christian-collovati",
+        "eric-zemmour",
+        "raphael-glucksmann",
+        "edouard-philippe"
+      ],
+      "reponse": "raphael-glucksmann",
+      "explication": "Raphaël Glucksmann veut réunir une convention citoyenne dont les propositions seraient votées au Parlement. Édouard Philippe veut diviser par deux l'immigration légale, Éric Zemmour deux millions d'immigrés en moins, Christian Collovati renvoyer tous les sans-papiers.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "raphael-glucksmann",
+        "axe": "autres"
+      },
+      "sources": [
+        {
+          "nom": "LCP — Raphaël Glucksmann dévoile les premières lignes de son possible programme",
+          "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
+          "date": "2026-05-26"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-contribution-exceptionnelle-patrimoines",
+      "type": "qui_propose",
+      "axe": "economie_emploi",
+      "sujet": "Impôts",
+      "question": "Qui veut taxer une seule fois les plus grosses fortunes, pour rapporter 50 milliards d'euros ?",
+      "choix": [
+        "dominique-de-villepin",
+        "fabien-roussel",
+        "david-lisnard",
+        "raphael-glucksmann"
+      ],
+      "reponse": "raphael-glucksmann",
+      "explication": "Raphaël Glucksmann propose une contribution exceptionnelle, une seule année, sur les plus hauts patrimoines. David Lisnard veut supprimer l'impôt sur la fortune immobilière, Dominique de Villepin et Fabien Roussel rétablir chaque année l'impôt sur la fortune.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "raphael-glucksmann",
+        "axe": "economie_emploi"
+      },
+      "sources": [
+        {
+          "nom": "Campagne Glucksmann — Révolution écologique, « 200 milliards d'euros sur cinq ans »",
+          "url": "https://glucks2027.fr/revolution-ecologique/200-milliards/",
+          "date": "2026-11-09"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-medecin-une-semaine-par-an",
+      "type": "qui_propose",
+      "axe": "services_publics",
+      "sujet": "Déserts médicaux",
+      "question": "Qui veut que chaque médecin aille travailler une semaine par an là où il manque des médecins ?",
+      "choix": [
+        "natacha-polony",
+        "edouard-philippe",
+        "david-lisnard",
+        "antoine-mikolajczak"
+      ],
+      "reponse": "edouard-philippe",
+      "explication": "Édouard Philippe veut que chaque médecin exerce une semaine par an dans une zone qui en manque. Antoine Mikolajczak veut lier leur installation aux besoins des territoires, David Lisnard garder leur liberté avec des aides, Natacha Polony un service obligatoire de trois ans.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "edouard-philippe",
+        "axe": "services_publics"
+      },
+      "sources": [
+        {
+          "nom": "Avec Édouard 2027 — programme",
+          "url": "https://www.edouardphilippe.fr/programme",
+          "date": "2026-11-30"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-votations-annuelles",
+      "type": "qui_propose",
+      "axe": "autres",
+      "sujet": "Institutions",
+      "question": "Qui veut que les Français votent chaque année sur de grandes orientations, sans référendum lancé par les citoyens ?",
+      "choix": [
+        "dominique-de-villepin",
+        "nicolas-dupont-aignan",
+        "edouard-philippe",
+        "david-lisnard"
+      ],
+      "reponse": "edouard-philippe",
+      "explication": "Édouard Philippe propose des « votations » annuelles sur de grandes orientations, dont le Parlement tiendrait compte. David Lisnard, Nicolas Dupont-Aignan et Dominique de Villepin veulent un référendum que les citoyens pourraient lancer eux-mêmes.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "edouard-philippe",
+        "axe": "autres"
+      },
+      "sources": [
+        {
+          "nom": "LCP — Philippe veut des « votations annuelles »",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les",
+          "date": "2026-12-11"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-retraite-65-ans-45-annees",
+      "type": "qui_propose",
+      "axe": "economie_emploi",
+      "sujet": "Retraites",
+      "question": "Qui veut porter l'âge de départ à 65 ans, avec 45 années de cotisation, en moins de dix ans ?",
+      "choix": [
+        "fabien-roussel",
+        "edouard-philippe",
+        "marine-le-pen",
+        "francois-hollande"
+      ],
+      "reponse": "edouard-philippe",
+      "explication": "Édouard Philippe propose 65 ans et 45 ans de cotisation, avec un relèvement en moins de dix ans. Marine Le Pen veut un départ entre 60 et 62 ans, François Hollande autour de 63 ans, Fabien Roussel revenir à 60 ans.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "edouard-philippe",
+        "axe": "economie_emploi"
+      },
+      "sources": [
+        {
+          "nom": "Avec Édouard 2027 — programme, retraites",
+          "url": "https://www.edouardphilippe.fr/programme/retraites",
+          "date": "2026-11-30"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-centrales-80-ans",
+      "type": "qui_propose",
+      "axe": "ecologie",
+      "sujet": "Nucléaire",
+      "question": "Qui veut faire durer les centrales nucléaires 80 ans et commander 8 réacteurs de plus si les 6 premiers avancent bien ?",
+      "choix": [
+        "fabien-roussel",
+        "eric-zemmour",
+        "jean-luc-melenchon",
+        "bruno-retailleau"
+      ],
+      "reponse": "bruno-retailleau",
+      "explication": "Bruno Retailleau veut prolonger les centrales à 80 ans et commander huit EPR2 de plus si les six premiers avancent. Jean-Luc Mélenchon veut fermer les centrales au plus tard à 60 ans, Fabien Roussel construire 20 centrales, Éric Zemmour 14 réacteurs.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "bruno-retailleau",
+        "axe": "ecologie"
+      },
+      "sources": [
+        {
+          "nom": "franceinfo — Que proposent les candidats à la présidentielle sur le nucléaire ?",
+          "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/construire-de-nouveaux-reacteurs-prolonger-la-duree-de-vie-des-centrales-que-proposent-les-candidats-a-la-presidentielle-sur-le-nucleaire_8318088.html",
+          "date": "2026-12-08"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-droit-europeen-sous-constitution",
+      "type": "qui_propose",
+      "axe": "international",
+      "sujet": "Union européenne",
+      "question": "Qui veut que les règles européennes ne passent avant les lois françaises que si elles respectent la Constitution ?",
+      "choix": [
+        "florian-philippot",
+        "bruno-retailleau",
+        "raphael-glucksmann",
+        "dominique-de-villepin"
+      ],
+      "reponse": "bruno-retailleau",
+      "explication": "Bruno Retailleau veut l'écrire dans la Constitution, sans sortir de l'Union européenne. Raphaël Glucksmann et Dominique de Villepin veulent une Europe plus intégrée, Florian Philippot veut quitter l'Union européenne.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "bruno-retailleau",
+        "axe": "international"
+      },
+      "sources": [
+        {
+          "nom": "Les Républicains — « En France, la seule cour suprême, c'est le peuple » (entretien au Figaro)",
+          "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+          "date": "2026-09-02"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-parcoursup-selection-merite",
+      "type": "qui_propose",
+      "axe": "services_publics",
+      "sujet": "Université",
+      "question": "Qui veut remplacer Parcoursup par une plateforme qui sélectionne les étudiants selon leur mérite ?",
+      "choix": [
+        "bruno-retailleau",
+        "gabriel-attal",
+        "dominique-de-villepin",
+        "jean-luc-melenchon"
+      ],
+      "reponse": "bruno-retailleau",
+      "explication": "Bruno Retailleau veut une nouvelle plateforme qui assume une sélection au mérite à l'université. Jean-Luc Mélenchon veut supprimer Parcoursup et ouvrir l'université sans sélection, Gabriel Attal et Dominique de Villepin le garder en le réformant.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "bruno-retailleau",
+        "axe": "services_publics"
+      },
+      "sources": [
+        {
+          "nom": "LCP — Parcoursup : suppression, remplacement, réforme... Ce que proposent les candidats",
+          "url": "https://lcp.fr/actualites/parcoursup-suppression-remplacement-reforme-ce-que-proposent-les-candidats-a-la",
+          "date": "2026-10-26"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-100000-places-prison",
+      "type": "qui_propose",
+      "axe": "securite",
+      "sujet": "Prisons",
+      "question": "Qui veut construire 100 000 places de prison en préfabriqué et recruter 40 000 surveillants ?",
+      "choix": [
+        "edouard-philippe",
+        "nicolas-dupont-aignan",
+        "david-lisnard",
+        "eric-zemmour"
+      ],
+      "reponse": "eric-zemmour",
+      "explication": "Éric Zemmour veut 100 000 places de prison construites en préfabriqué et 40 000 surveillants. David Lisnard en promet 20 000, Édouard Philippe 30 000 et Nicolas Dupont-Aignan 40 000.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "eric-zemmour",
+        "axe": "securite"
+      },
+      "sources": [
+        {
+          "nom": "franceinfo — Éric Zemmour veut supprimer 800 000 postes",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
+          "date": "2026-11-12"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-supprimer-droits-succession",
+      "type": "qui_propose",
+      "axe": "economie_emploi",
+      "sujet": "Impôts",
+      "question": "Qui veut supprimer complètement l'impôt sur l'héritage, payé sur ce qu'on reçoit à la mort d'un proche ?",
+      "choix": [
+        "jean-luc-melenchon",
+        "eric-zemmour",
+        "bruno-retailleau",
+        "francois-hollande"
+      ],
+      "reponse": "eric-zemmour",
+      "explication": "Éric Zemmour veut supprimer les droits de succession. Bruno Retailleau veut les baisser le plus possible, Jean-Luc Mélenchon interdire d'hériter plus de 12 millions d'euros, François Hollande taxer une partie des grosses successions.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "eric-zemmour",
+        "axe": "economie_emploi"
+      },
+      "sources": [
+        {
+          "nom": "franceinfo — Premier meeting d'Éric Zemmour à Toulon",
+          "url": "https://www.franceinfo.fr/elections/je-serai-le-candidat-de-la-liberte-de-pensee-de-parler-de-dire-ce-que-vous-voyez-clame-eric-zemmour-lors-de-son-premier-meeting-de-campagne-presidentielle_8294024.html",
+          "date": "2026-11-21"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-deux-millions-immigres-en-moins",
+      "type": "qui_propose",
+      "axe": "autres",
+      "sujet": "Immigration",
+      "question": "Qui veut que la France compte deux millions d'immigrés de moins à la fin du mandat ?",
+      "choix": [
+        "gabriel-attal",
+        "eric-zemmour",
+        "david-lisnard",
+        "nathalie-arthaud"
+      ],
+      "reponse": "eric-zemmour",
+      "explication": "Éric Zemmour vise deux millions d'immigrés en moins, en expulsant notamment des étrangers au chômage depuis six mois. David Lisnard veut 100 000 titres de séjour par an et rejette cette idée, Gabriel Attal des quotas, Nathalie Arthaud la liberté de circuler.",
+      "difficulte": "facile",
+      "candidat_lien": {
+        "candidat": "eric-zemmour",
+        "axe": "autres"
+      },
+      "sources": [
+        {
+          "nom": "Sud Radio (AFP) — Éric Zemmour officialise sa candidature",
+          "url": "https://www.sudradio.fr/societe/eric-zemmour-annonce-sa-candidature-a-la-presidentielle-pour-conserver-une-france-francaise",
+          "date": "2026-11-10"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-supprimer-age-legal-retraite",
+      "type": "qui_propose",
+      "axe": "economie_emploi",
+      "sujet": "Retraites",
+      "question": "Qui veut supprimer l'âge légal de départ à la retraite, pour ne compter que les années de cotisation ?",
+      "choix": [
+        "david-lisnard",
+        "fabien-roussel",
+        "nicolas-dupont-aignan",
+        "gabriel-attal"
+      ],
+      "reponse": "gabriel-attal",
+      "explication": "Gabriel Attal veut supprimer l'âge légal : seule compterait la durée de cotisation. Fabien Roussel vise 60 ans, Nicolas Dupont-Aignan garder 62 ans et 9 mois, David Lisnard passer à 65 ans.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "gabriel-attal",
+        "axe": "economie_emploi"
+      },
+      "sources": [
+        {
+          "nom": "Attal président — programme, travail",
+          "url": "https://attalpresident.fr/programme/thematiques/travail",
+          "date": "2026-12-12"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-etats-unis-d-europe",
+      "type": "qui_propose",
+      "axe": "international",
+      "sujet": "Union européenne",
+      "question": "Qui veut une Europe fédérale sur l'économie, construite autour de huit à dix pays volontaires ?",
+      "choix": [
+        "eric-zemmour",
+        "nicolas-dupont-aignan",
+        "gabriel-attal",
+        "david-lisnard"
+      ],
+      "reponse": "gabriel-attal",
+      "explication": "Gabriel Attal veut une Europe fédérale sur l'économie, autour de huit à dix pays. David Lisnard veut redéfinir les compétences de l'UE sans fédéralisme, Éric Zemmour faire primer la loi française, Nicolas Dupont-Aignan dissoudre l'UE.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "gabriel-attal",
+        "axe": "international"
+      },
+      "sources": [
+        {
+          "nom": "franceinfo — Ce qu'il faut retenir de Gabriel Attal dans « L'Heure de vérité »",
+          "url": "https://www.franceinfo.fr/politique/gabriel-attal/primaire-racisme-referendums-ia-ce-qu-il-faut-retenir-de-l-interview-de-gabriel-attal-dans-l-emission-l-heure-de-verite-sur-france-2_8290544.html",
+          "date": "2026-11-19"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-350-deputes-200-senateurs",
+      "type": "qui_propose",
+      "axe": "autres",
+      "sujet": "Institutions",
+      "question": "Qui veut réduire le Parlement à 350 députés et 200 sénateurs ?",
+      "choix": [
+        "gabriel-attal",
+        "christian-collovati",
+        "antoine-mikolajczak",
+        "serge-tinland"
+      ],
+      "reponse": "gabriel-attal",
+      "explication": "Gabriel Attal veut 350 députés et 200 sénateurs. Christian Collovati veut un député et un sénateur par département, Serge Tinland supprimer le Sénat, Antoine Mikolajczak un Sénat tiré au sort parmi les élus locaux.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "gabriel-attal",
+        "axe": "autres"
+      },
+      "sources": [
+        {
+          "nom": "Attal président — programme, démocratie",
+          "url": "https://attalpresident.fr/programme/thematiques/democratie",
+          "date": "2026-12-12"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-isf-comme-en-2016",
+      "type": "qui_propose",
+      "axe": "economie_emploi",
+      "sujet": "Impôts",
+      "question": "Qui veut rétablir un impôt sur la fortune proche de celui de 2016, sans taxer les biens qui servent au travail ?",
+      "choix": [
+        "david-lisnard",
+        "raphael-glucksmann",
+        "matthieu-pigasse",
+        "dominique-de-villepin"
+      ],
+      "reponse": "dominique-de-villepin",
+      "explication": "Dominique de Villepin veut un impôt sur le patrimoine des 1 % les plus riches, proche de l'ISF de 2016. David Lisnard veut supprimer l'impôt sur la fortune immobilière, Matthieu Pigasse la « taxe Zucman » sur les très grandes fortunes, Raphaël Glucksmann une taxe exceptionnelle d'une année.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "dominique-de-villepin",
+        "axe": "economie_emploi"
+      },
+      "sources": [
+        {
+          "nom": "La France humaniste — Programme, chapitre 1",
+          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+          "date": "2026-11-20"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-carburants-entre-1-75-et-2-50",
+      "type": "qui_propose",
+      "axe": "ecologie",
+      "sujet": "Carburants",
+      "question": "Qui veut que les taxes sur l'essence baissent quand le litre dépasse 2,50 € et montent quand il passe sous 1,75 € ?",
+      "choix": [
+        "dominique-de-villepin",
+        "francis-lalanne",
+        "francois-hollande",
+        "marine-le-pen"
+      ],
+      "reponse": "dominique-de-villepin",
+      "explication": "Dominique de Villepin veut encadrer le prix des carburants entre 1,75 et 2,50 euros le litre. Marine Le Pen veut ramener leur TVA à 5,5 %, Francis Lalanne baisser fortement les taxes, François Hollande supprimer la TVA sur les carburants.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "dominique-de-villepin",
+        "axe": "ecologie"
+      },
+      "sources": [
+        {
+          "nom": "La France humaniste — Programme, chapitre 1",
+          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+          "date": "2026-11-20"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-etat-major-europeen-otan",
+      "type": "qui_propose",
+      "axe": "international",
+      "sujet": "OTAN",
+      "question": "Qui veut rester dans l'OTAN en y créant un pilier de défense européen, avec son propre état-major ?",
+      "choix": [
+        "florian-philippot",
+        "marine-le-pen",
+        "jordan-bardella",
+        "dominique-de-villepin"
+      ],
+      "reponse": "dominique-de-villepin",
+      "explication": "Dominique de Villepin veut réformer l'OTAN pour y créer un pilier européen avec un état-major européen. Florian Philippot veut quitter l'OTAN, Marine Le Pen son commandement intégré, Jordan Bardella rester comme aujourd'hui tant que dure la guerre en Ukraine.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "dominique-de-villepin",
+        "axe": "international"
+      },
+      "sources": [
+        {
+          "nom": "La France humaniste — Programme, chapitre 10",
+          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+          "date": "2026-11-20"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-parcoursup-reponses-plus-vite",
+      "type": "qui_propose",
+      "axe": "services_publics",
+      "sujet": "Université",
+      "question": "Qui veut garder Parcoursup, mais faire qu'il donne ses réponses plus vite aux lycéens ?",
+      "choix": [
+        "jordan-bardella",
+        "olivier-becht",
+        "anasse-kazib",
+        "raphael-glucksmann"
+      ],
+      "reponse": "jordan-bardella",
+      "explication": "Jordan Bardella veut réformer Parcoursup pour qu'il réponde plus vite. Raphaël Glucksmann et Anasse Kazib veulent le supprimer, Olivier Becht le remplacer par une orientation qui tient plus compte des épreuves du bac.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "jordan-bardella",
+        "axe": "services_publics"
+      },
+      "sources": [
+        {
+          "nom": "Site de campagne de Marine Le Pen — Discours de Jordan Bardella à Orléans",
+          "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
+          "date": "2026-10-25"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-otan-rester-pendant-la-guerre",
+      "type": "qui_propose",
+      "axe": "international",
+      "sujet": "OTAN",
+      "question": "Qui a refusé, en 2024, que la France quitte le commandement militaire de l'OTAN tant que dure la guerre en Ukraine ?",
+      "choix": [
+        "francois-asselineau",
+        "jordan-bardella",
+        "marine-le-pen",
+        "nicolas-dupont-aignan"
+      ],
+      "reponse": "jordan-bardella",
+      "explication": "En mars 2024, Jordan Bardella a refusé une sortie du commandement intégré de l'OTAN tant que dure la guerre. Marine Le Pen et Nicolas Dupont-Aignan veulent quitter ce commandement, François Asselineau quitter l'OTAN.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "jordan-bardella",
+        "axe": "international"
+      },
+      "sources": [
+        {
+          "nom": "franceinfo — Jordan Bardella contre une sortie du commandement intégré de l'Otan « en période de guerre »",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-jordan-bardella-contre-une-sortie-du-commandement-integre-de-l-otan-en-periode-de-guerre_6453899.html",
+          "date": "2024-03-28"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-assouplir-35-heures",
+      "type": "qui_propose",
+      "axe": "economie_emploi",
+      "sujet": "Temps de travail",
+      "question": "Qui veut assouplir les 35 heures sans les supprimer, pour que ceux qui le veulent gagnent plus en travaillant plus ?",
+      "choix": [
+        "gilles-platret",
+        "teddy-riner",
+        "anasse-kazib",
+        "jean-luc-melenchon"
+      ],
+      "reponse": "teddy-riner",
+      "explication": "Teddy Riner veut assouplir les 35 heures sans les remettre en cause. Jean-Luc Mélenchon veut garder les 35 heures et passer à 32 heures dans les métiers pénibles, Anasse Kazib passer à 28 heures, Gilles Platret revenir aux 39 heures.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "teddy-riner",
+        "axe": "economie_emploi"
+      },
+      "sources": [
+        {
+          "nom": "LCP — Retraites, salaires, sécurité : que propose Teddy Riner ?",
+          "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+          "date": "2026-11-10"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-smic-1600-cotisations",
+      "type": "qui_propose",
+      "axe": "economie_emploi",
+      "sujet": "Salaires",
+      "question": "Qui veut porter le SMIC à 1 600 euros net en baissant les cotisations payées par les salariés ?",
+      "choix": [
+        "matthieu-pigasse",
+        "nicolas-dupont-aignan",
+        "nathalie-arthaud",
+        "bruno-retailleau"
+      ],
+      "reponse": "nicolas-dupont-aignan",
+      "explication": "Nicolas Dupont-Aignan veut un SMIC à 1 600 euros net grâce à moins de cotisations salariales. Matthieu Pigasse veut 1 773 euros net, Nathalie Arthaud 2 200 euros net, Bruno Retailleau baisser les charges plutôt qu'augmenter le SMIC.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "nicolas-dupont-aignan",
+        "axe": "economie_emploi"
+      },
+      "sources": [
+        {
+          "nom": "Debout la France — Programme et plan de financement économique",
+          "url": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+          "date": "2026-11-16"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-500000-postes-fonctionnaires",
+      "type": "qui_propose",
+      "axe": "services_publics",
+      "sujet": "Services publics",
+      "question": "Qui veut créer 500 000 postes de fonctionnaires et augmenter tout de suite leur salaire de 10 % ?",
+      "choix": [
+        "bruno-retailleau",
+        "fabien-roussel",
+        "david-lisnard",
+        "eric-zemmour"
+      ],
+      "reponse": "fabien-roussel",
+      "explication": "Fabien Roussel veut 500 000 postes de fonctionnaires en plus et 10 % de hausse du point d'indice. David Lisnard, Bruno Retailleau et Éric Zemmour veulent au contraire réduire le nombre de fonctionnaires, de 250 000 à 800 000 postes.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "fabien-roussel",
+        "axe": "services_publics"
+      },
+      "sources": [
+        {
+          "nom": "franceinfo — Présidentielle 2027 : Fabien Roussel propose la mise en place de 60 000 « policiers, gendarmes et douaniers » de proximité",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html",
+          "date": "2026-11-12"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-60000-policiers-de-proximite",
+      "type": "qui_propose",
+      "axe": "securite",
+      "sujet": "Police",
+      "question": "Qui veut 60 000 policiers, gendarmes et douaniers de proximité en plus, surtout contre le trafic de drogue ?",
+      "choix": [
+        "olivier-becht",
+        "anasse-kazib",
+        "fabien-roussel",
+        "juan-branco"
+      ],
+      "reponse": "fabien-roussel",
+      "explication": "Fabien Roussel veut 60 000 policiers, gendarmes et douaniers de proximité en plus. Olivier Becht en veut 10 000 de plus, Juan Branco confier la police nationale aux communes, Anasse Kazib supprimer les unités spéciales de police.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "fabien-roussel",
+        "axe": "securite"
+      },
+      "sources": [
+        {
+          "nom": "franceinfo — Présidentielle 2027 : Fabien Roussel propose la mise en place de 60 000 « policiers, gendarmes et douaniers » de proximité",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html",
+          "date": "2026-11-12"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-medecins-service-trois-ans",
+      "type": "qui_propose",
+      "axe": "services_publics",
+      "sujet": "Déserts médicaux",
+      "question": "Qui veut envoyer 20 000 médecins là où il en manque, grâce à un service obligatoire de trois ans ?",
+      "choix": [
+        "edouard-philippe",
+        "david-lisnard",
+        "delphine-batho",
+        "natacha-polony"
+      ],
+      "reponse": "natacha-polony",
+      "explication": "Natacha Polony propose un service obligatoire de trois ans dans les territoires qui manquent de médecins. David Lisnard veut seulement des aides, Édouard Philippe une semaine par an pour chaque médecin, Delphine Batho réguler leur installation.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "natacha-polony",
+        "axe": "services_publics"
+      },
+      "sources": [
+        {
+          "nom": "Natacha Polony 2027 (site de campagne) — Les 15 mesures",
+          "url": "https://www.npolony.fr/",
+          "date": "2026-12-15"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-smic-2200-net",
+      "type": "qui_propose",
+      "axe": "economie_emploi",
+      "sujet": "Salaires",
+      "question": "Qui veut porter le SMIC à 2 200 euros net par mois, avec des salaires qui suivent la hausse des prix ?",
+      "choix": [
+        "nathalie-arthaud",
+        "raphael-glucksmann",
+        "nicolas-dupont-aignan",
+        "anasse-kazib"
+      ],
+      "reponse": "nathalie-arthaud",
+      "explication": "Nathalie Arthaud veut un SMIC à 2 200 euros net, indexé sur l'inflation. Anasse Kazib propose 2 000 euros net, Nicolas Dupont-Aignan 1 600 euros net, Raphaël Glucksmann 1 700 euros net.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "nathalie-arthaud",
+        "axe": "economie_emploi"
+      },
+      "sources": [
+        {
+          "nom": "Lutte ouvrière — Dépliant de campagne de Nathalie Arthaud",
+          "url": "https://www.nathalie-arthaud.info/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+          "date": "2026-11-03"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-semaine-28-heures",
+      "type": "qui_propose",
+      "axe": "economie_emploi",
+      "sujet": "Temps de travail",
+      "question": "Qui veut passer à la semaine de 28 heures, sans baisse de salaire ?",
+      "choix": [
+        "teddy-riner",
+        "christian-collovati",
+        "david-lisnard",
+        "anasse-kazib"
+      ],
+      "reponse": "anasse-kazib",
+      "explication": "Anasse Kazib veut partager le travail avec une semaine de 28 heures sans baisse de salaire. Teddy Riner veut assouplir les 35 heures, David Lisnard laisser chaque entreprise s'en écarter, Christian Collovati revenir aux 39 heures.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "anasse-kazib",
+        "axe": "economie_emploi"
+      },
+      "sources": [
+        {
+          "nom": "Révolution permanente — 28h, expropriation… : premières mesures de la candidature",
+          "url": "https://www.revolutionpermanente.fr/28h-expropriation-des-secteurs-strategiques-RP-presente-les-premieres-mesures-de-sa-candidature",
+          "date": "2026-09-16"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-senat-tire-au-sort",
+      "type": "qui_propose",
+      "axe": "autres",
+      "sujet": "Institutions",
+      "question": "Qui veut un Sénat tiré au sort parmi les élus locaux ?",
+      "choix": [
+        "antoine-mikolajczak",
+        "christian-collovati",
+        "gabriel-attal",
+        "serge-tinland"
+      ],
+      "reponse": "antoine-mikolajczak",
+      "explication": "Antoine Mikolajczak veut un Sénat tiré au sort parmi les élus locaux et des députés élus à la proportionnelle. Gabriel Attal veut 200 sénateurs, Serge Tinland supprimer le Sénat, Christian Collovati un seul sénateur par département.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "antoine-mikolajczak",
+        "axe": "autres"
+      },
+      "sources": [
+        {
+          "nom": "Équinoxe (site du parti) — Programme 2027",
+          "url": "https://parti-equinoxe.fr/programme-2027/",
+          "date": "2026-12-15"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-constitution-500-tires-au-sort",
+      "type": "qui_propose",
+      "axe": "autres",
+      "sujet": "Institutions",
+      "question": "Qui veut faire écrire une nouvelle Constitution par 500 citoyens tirés au sort ?",
+      "choix": [
+        "manolo-mlekuz",
+        "bruno-retailleau",
+        "clara-egger",
+        "benoit-mathieu"
+      ],
+      "reponse": "benoit-mathieu",
+      "explication": "Benoît Mathieu veut confier à 500 citoyens tirés au sort l'écriture d'une nouvelle Constitution. Manolo Mlekuz propose 200 citoyens, Bruno Retailleau modifier la Constitution actuelle par référendum, Clara Egger un référendum que les citoyens lanceraient eux-mêmes.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "benoit-mathieu",
+        "axe": "autres"
+      },
+      "sources": [
+        {
+          "nom": "Benoît Mathieu 2027 (site de campagne) — Programme",
+          "url": "https://benoitmathieu2027.fr/programme",
+          "date": "2026-12-15"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-constitution-200-tires-au-sort",
+      "type": "qui_propose",
+      "axe": "autres",
+      "sujet": "Institutions",
+      "question": "Qui veut qu'une assemblée de 200 citoyens tirés au sort écrive une nouvelle Constitution, soumise ensuite à référendum ?",
+      "choix": [
+        "bernard-cazeneuve",
+        "bruno-retailleau",
+        "benoit-mathieu",
+        "manolo-mlekuz"
+      ],
+      "reponse": "manolo-mlekuz",
+      "explication": "Manolo Mlekuz veut une assemblée de 200 citoyens tirés au sort pour écrire une nouvelle Constitution. Benoît Mathieu propose 500 citoyens, Bruno Retailleau modifier la Constitution actuelle par référendum, Bernard Cazeneuve revenir au mandat de 7 ans.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "manolo-mlekuz",
+        "axe": "autres"
+      },
+      "sources": [
+        {
+          "nom": "ICI Isère — « Il y a un vrai problème d'écoute » : à 20 ans il est candidat à la présidentielle et cherche des parrainages en Isère",
+          "url": "https://www.ici.fr/auvergne-rhone-alpes/isere-38/il-y-a-un-vrai-probleme-d-ecoute-a-20-ans-il-est-candidat-a-la-presidentielle-et-cherche-des-parrainages-en-isere-6140683",
+          "date": "2026-10-30"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-retour-septennat",
+      "type": "qui_propose",
+      "axe": "autres",
+      "sujet": "Institutions",
+      "question": "Qui veut revenir à un mandat présidentiel de 7 ans, le septennat ?",
+      "choix": [
+        "manolo-mlekuz",
+        "bernard-cazeneuve",
+        "benoit-mathieu",
+        "anasse-kazib"
+      ],
+      "reponse": "bernard-cazeneuve",
+      "explication": "Bernard Cazeneuve veut revenir au septennat, renforcer le Premier ministre et limiter le 49.3. Benoît Mathieu propose une présidence de 18 mois, Anasse Kazib la fin de la fonction de président, Manolo Mlekuz partir après l'adoption d'une nouvelle Constitution.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "bernard-cazeneuve",
+        "axe": "autres"
+      },
+      "sources": [
+        {
+          "nom": "franceinfo — « Si je peux être utile, je le serai » : Bernard Cazeneuve s'adresse aux Français et fait un pas de plus vers une candidature",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/si-je-peux-etre-utile-je-le-serai-bernard-cazeneuve-s-adresse-aux-francais-mais-maintient-le-suspense-sur-une-candidature-a-la-presidentielle-2027_8110241.html",
+          "date": "2026-07-16"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-un-elu-par-departement",
+      "type": "qui_propose",
+      "axe": "autres",
+      "sujet": "Institutions",
+      "question": "Qui veut réduire fortement le Parlement, avec un seul député et un seul sénateur par département ?",
+      "choix": [
+        "serge-tinland",
+        "christian-collovati",
+        "gabriel-attal",
+        "antoine-mikolajczak"
+      ],
+      "reponse": "christian-collovati",
+      "explication": "Christian Collovati veut un député et un sénateur par département. Gabriel Attal veut 350 députés et 200 sénateurs, Antoine Mikolajczak un Sénat tiré au sort parmi les élus locaux, Serge Tinland supprimer le Sénat.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "christian-collovati",
+        "axe": "autres"
+      },
+      "sources": [
+        {
+          "nom": "Le Peuple français 2027 (site de campagne de Christian Collovati)",
+          "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+          "date": "2026-12-15"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-ric-constituant-referendum",
+      "type": "qui_propose",
+      "axe": "autres",
+      "sujet": "Institutions",
+      "question": "Qui veut un référendum pour que les citoyens puissent ensuite lancer eux-mêmes un vote qui change la Constitution ?",
+      "choix": [
+        "bruno-retailleau",
+        "clara-egger",
+        "gabriel-attal",
+        "edouard-philippe"
+      ],
+      "reponse": "clara-egger",
+      "explication": "Clara Egger veut, par référendum, créer le RIC constituant, lancé par les citoyens. Édouard Philippe et Gabriel Attal proposent un vote chaque année sur de grandes orientations, Bruno Retailleau élargir le référendum actuel, sans RIC.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "clara-egger",
+        "axe": "autres"
+      },
+      "sources": [
+        {
+          "nom": "Solution démocratique (site du parti) — Présidentielle 2027 : découvrez le programme de notre candidat (page sans date)",
+          "url": "https://solutiondemocratique.fr/notre-solution/calendrier-president/",
+          "date": "2026-12-15"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-aide-a-mourir",
+      "type": "qui_propose",
+      "axe": "autres",
+      "sujet": "Fin de vie",
+      "question": "Qui veut autoriser une aide à mourir pour les malades, et l'a votée à l'Assemblée en juillet 2026 ?",
+      "choix": [
+        "delphine-batho",
+        "marine-le-pen",
+        "nicolas-dupont-aignan",
+        "bruno-retailleau"
+      ],
+      "reponse": "delphine-batho",
+      "explication": "Delphine Batho est pour l'aide à mourir, qu'elle a votée le 15 juillet 2026. Marine Le Pen, Bruno Retailleau et Nicolas Dupont-Aignan sont contre.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "delphine-batho",
+        "axe": "autres"
+      },
+      "sources": [
+        {
+          "nom": "Assemblée nationale — Scrutin n°8280, aide à mourir (lecture définitive)",
+          "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8280",
+          "date": "2026-07-15"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-contre-eolien-en-mer",
+      "type": "qui_propose",
+      "axe": "ecologie",
+      "sujet": "Éolien",
+      "question": "Qui soutient les opposants aux éoliennes en mer, jugées trop chères et mal adaptées aux besoins du pays ?",
+      "choix": [
+        "jean-luc-melenchon",
+        "gabriel-attal",
+        "raphael-glucksmann",
+        "erwan-rohou"
+      ],
+      "reponse": "erwan-rohou",
+      "explication": "Erwan Rohou est venu soutenir les opposants à l'éolien en mer, que son parti juge inadapté et coûteux. Jean-Luc Mélenchon et Gabriel Attal veulent accélérer l'éolien, Raphaël Glucksmann doubler les énergies renouvelables.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "erwan-rohou",
+        "axe": "ecologie"
+      },
+      "sources": [
+        {
+          "nom": "France 3 Bretagne — Qui est ce Breton candidat à l'élection présidentielle ?",
+          "url": "https://france3-regions.franceinfo.fr/bretagne/morbihan/vannes/qui-est-ce-breton-candidat-a-l-election-presidentielle-3460547.html",
+          "date": "2026-12-04"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-quitter-otan",
+      "type": "qui_propose",
+      "axe": "international",
+      "sujet": "OTAN",
+      "question": "Qui veut que la France quitte complètement l'OTAN, l'alliance militaire avec les États-Unis ?",
+      "choix": [
+        "marine-le-pen",
+        "bernard-cazeneuve",
+        "florian-philippot",
+        "bruno-retailleau"
+      ],
+      "reponse": "florian-philippot",
+      "explication": "Florian Philippot veut sortir complètement de l'OTAN. Marine Le Pen veut seulement quitter son commandement militaire intégré, Bruno Retailleau et Bernard Cazeneuve veulent y rester.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "florian-philippot",
+        "axe": "international"
+      },
+      "sources": [
+        {
+          "nom": "Les Patriotes — Projet pour la France, édition 2026-2027 (PDF)",
+          "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+          "date": "2026-09-30"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-arreter-aides-pays-en-guerre",
+      "type": "qui_propose",
+      "axe": "international",
+      "sujet": "Guerres",
+      "question": "Qui veut arrêter les aides aux pays en guerre et retirer les soldats français envoyés sur ces territoires ?",
+      "choix": [
+        "dominique-de-villepin",
+        "raphael-glucksmann",
+        "francis-lalanne",
+        "edouard-philippe"
+      ],
+      "reponse": "francis-lalanne",
+      "explication": "Francis Lalanne veut arrêter les aides aux pays en guerre et retirer les troupes françaises engagées. Raphaël Glucksmann veut augmenter l'aide à l'Ukraine, Édouard Philippe et Dominique de Villepin la maintenir.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "francis-lalanne",
+        "axe": "international"
+      },
+      "sources": [
+        {
+          "nom": "Site de campagne de Francis Lalanne — Le Projet",
+          "url": "https://dieudolalanne2027.com/programme",
+          "date": "2026-12-15"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-frexit-retour-au-franc",
+      "type": "qui_propose",
+      "axe": "international",
+      "sujet": "Union européenne",
+      "question": "Qui veut faire sortir la France de l'Union européenne et de l'euro, pour revenir au franc ?",
+      "choix": [
+        "jean-luc-melenchon",
+        "francois-asselineau",
+        "bruno-retailleau",
+        "marine-le-pen"
+      ],
+      "reponse": "francois-asselineau",
+      "explication": "François Asselineau veut le « Frexit » et le retour au franc. Marine Le Pen et Jean-Luc Mélenchon veulent changer certaines règles sans quitter l'UE, Bruno Retailleau écarte lui aussi une sortie.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "francois-asselineau",
+        "axe": "international"
+      },
+      "sources": [
+        {
+          "nom": "UPR (site du parti) — Le retour au franc",
+          "url": "https://www.upr.fr/le-retour-au-franc",
+          "date": "2026-12-15"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-tva-a-24",
+      "type": "qui_propose",
+      "axe": "economie_emploi",
+      "sujet": "Impôts",
+      "question": "Qui veut faire passer peu à peu la TVA de 20 % à 24 %, pour baisser les cotisations payées par les salariés ?",
+      "choix": [
+        "marine-le-pen",
+        "edouard-philippe",
+        "francois-hollande",
+        "gabriel-attal"
+      ],
+      "reponse": "francois-hollande",
+      "explication": "François Hollande veut monter la TVA à 24 % pour rapprocher le salaire net du brut. Marine Le Pen veut baisser la TVA sur l'énergie, Édouard Philippe et Gabriel Attal promettent de ne pas augmenter les impôts pendant cinq ans.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "francois-hollande",
+        "axe": "economie_emploi"
+      },
+      "sources": [
+        {
+          "nom": "LCP — Présidentielle : François Hollande propose la retraite à 63 ans et dira « en décembre » s'il est candidat",
+          "url": "https://lcp.fr/actualites/presidentielle-francois-hollande-propose-la-retraite-a-63-ans-et-dira-en-decembre-s-il",
+          "date": "2026-08-27"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-retour-39-heures",
+      "type": "qui_propose",
+      "axe": "economie_emploi",
+      "sujet": "Temps de travail",
+      "question": "Qui veut supprimer la loi des 35 heures et revenir aux 39 heures par semaine ?",
+      "choix": [
+        "nathalie-arthaud",
+        "jean-luc-melenchon",
+        "teddy-riner",
+        "gilles-platret"
+      ],
+      "reponse": "gilles-platret",
+      "explication": "Gilles Platret veut abolir les 35 heures et revenir aux 39 heures. Jean-Luc Mélenchon veut garder les 35 heures, Nathalie Arthaud partager le travail sans perte de salaire, Teddy Riner assouplir les 35 heures sans les supprimer.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "gilles-platret",
+        "axe": "economie_emploi"
+      },
+      "sources": [
+        {
+          "nom": "ICI Bourgogne — « Libre » et « déterminé » : le maire de Chalon-sur-Saône, Gilles Platret se déclare candidat à la Présidentielle",
+          "url": "https://www.ici.fr/emissions/l-invite-d-ici-matin-ici-bourgogne/libre-et-determine-le-maire-de-chalon-sur-saone-gilles-platret-se-declare-candidat-a-la-presidentielle-6724488",
+          "date": "2026-10-09"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-ric-lassalle",
+      "type": "qui_propose",
+      "axe": "autres",
+      "sujet": "Institutions",
+      "question": "Qui veut créer le référendum d'initiative citoyenne (RIC), un vote que les citoyens peuvent lancer eux-mêmes ?",
+      "choix": [
+        "jean-lassalle",
+        "bruno-retailleau",
+        "gabriel-attal",
+        "edouard-philippe"
+      ],
+      "reponse": "jean-lassalle",
+      "explication": "Jean Lassalle veut instaurer le RIC. Édouard Philippe et Gabriel Attal proposent plutôt un vote chaque année sur de grandes orientations, Bruno Retailleau ouvrir le référendum à toute loi, sans RIC.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "jean-lassalle",
+        "axe": "autres"
+      },
+      "sources": [
+        {
+          "nom": "franceinfo — Jean Lassalle, candidat à l'élection présidentielle 2027 (page candidat)",
+          "url": "https://www.franceinfo.fr/politique/jean-lassalle/",
+          "date": "2026-12-14"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-budgets-a-l-equilibre",
+      "type": "qui_propose",
+      "axe": "economie_emploi",
+      "sujet": "Dette",
+      "question": "Qui veut voter des budgets à l'équilibre, où l'État ne dépense pas plus que ce qu'il gagne ?",
+      "choix": [
+        "gabriel-attal",
+        "jean-francois-legendre",
+        "edouard-philippe",
+        "dominique-de-villepin"
+      ],
+      "reponse": "jean-francois-legendre",
+      "explication": "Jean-François Legendre veut des budgets à l'équilibre pour « briser la dette ». Dominique de Villepin vise un déficit de 2,9 % en 2031, Gabriel Attal zéro déficit seulement en 2037, Édouard Philippe un déficit sous 2,5 %.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "jean-francois-legendre",
+        "axe": "economie_emploi"
+      },
+      "sources": [
+        {
+          "nom": "À nous maintenant (site du mouvement) — page d'accueil",
+          "url": "https://www.anousmaintenant.fr",
+          "date": "2026-12-15"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-police-nationale-aux-communes",
+      "type": "qui_propose",
+      "axe": "securite",
+      "sujet": "Police",
+      "question": "Qui veut confier la police nationale aux communes, sauf la police judiciaire et le maintien de l'ordre ?",
+      "choix": [
+        "gabriel-attal",
+        "juan-branco",
+        "fabien-roussel",
+        "olivier-becht"
+      ],
+      "reponse": "juan-branco",
+      "explication": "Juan Branco veut confier la police nationale aux communes. Gabriel Attal veut ajouter une police municipale armée dans les villes de plus de 10 000 habitants, Fabien Roussel 60 000 policiers de l'État en plus, Olivier Becht 10 000.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "juan-branco",
+        "axe": "securite"
+      },
+      "sources": [
+        {
+          "nom": "Les Ruches (mouvement de Juan Branco) — La Voie, programme pour 2027",
+          "url": "https://ruches.org/le-projet",
+          "date": "2026-12-15"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-taxe-zucman",
+      "type": "qui_propose",
+      "axe": "economie_emploi",
+      "sujet": "Impôts",
+      "question": "Qui veut faire payer aux plus riches la « taxe Zucman », un impôt minimum sur les très grandes fortunes ?",
+      "choix": [
+        "matthieu-pigasse",
+        "david-lisnard",
+        "francois-hollande",
+        "edouard-philippe"
+      ],
+      "reponse": "matthieu-pigasse",
+      "explication": "Matthieu Pigasse estime que les plus riches devraient payer la taxe Zucman. François Hollande est contre, Édouard Philippe ne veut aucun nouvel impôt et David Lisnard veut supprimer l'impôt sur la fortune immobilière.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "matthieu-pigasse",
+        "axe": "economie_emploi"
+      },
+      "sources": [
+        {
+          "nom": "France 24 (AFP) — Vacances luxueuses, primaire : les ambitions présidentielles de Pigasse contrariées",
+          "url": "https://www.france24.com/fr/info-en-continu/20260924-vacances-luxueuses-primaire-les-ambitions-pr%C3%A9sidentielles-de-pigasse-contrari%C3%A9es",
+          "date": "2026-09-24"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-noyau-dur-europeen",
+      "type": "qui_propose",
+      "axe": "international",
+      "sujet": "Union européenne",
+      "question": "Qui veut un noyau dur de six à huit pays européens, pour peser face aux États-Unis et à la Chine ?",
+      "choix": [
+        "florian-philippot",
+        "david-lisnard",
+        "olivier-becht",
+        "marine-le-pen"
+      ],
+      "reponse": "olivier-becht",
+      "explication": "Olivier Becht veut un noyau dur de six, sept ou huit pays européens. Marine Le Pen et David Lisnard veulent rendre des pouvoirs aux États, Florian Philippot quitter l'Union européenne.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "olivier-becht",
+        "axe": "international"
+      },
+      "sources": [
+        {
+          "nom": "Sud Radio — Olivier Becht : « Je suis candidat à l'élection présidentielle et j'irai jusqu'au bout ! »",
+          "url": "https://www.sudradio.fr/politique/olivier-becht-je-suis-candidat-a-lelection-presidentielle-et-jirai-jusquau-bout",
+          "date": "2026-10-11"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-fermer-nucleaire-et-eoliennes",
+      "type": "qui_propose",
+      "axe": "ecologie",
+      "sujet": "Énergie",
+      "question": "Qui veut fermer toutes les centrales nucléaires et, en même temps, en finir avec les parcs éoliens ?",
+      "choix": [
+        "fabien-roussel",
+        "olivier-becht",
+        "serge-tinland",
+        "raphael-glucksmann"
+      ],
+      "reponse": "serge-tinland",
+      "explication": "Serge Tinland veut fermer toutes les centrales et mettre fin aux parcs éoliens. Fabien Roussel veut 20 nouvelles centrales, Olivier Becht mêler nucléaire et renouvelables, Raphaël Glucksmann prolonger le nucléaire et doubler les renouvelables.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "serge-tinland",
+        "axe": "ecologie"
+      },
+      "sources": [
+        {
+          "nom": "Site de campagne de Serge Tinland — Présidentielle 2027 (programme)",
+          "url": "https://www.sergetinland2027.fr/",
+          "date": "2026-12-15"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-monarchie",
+      "type": "qui_propose",
+      "axe": "autres",
+      "sujet": "Institutions",
+      "question": "Qui veut remplacer la République par une monarchie, dirigée par un roi ?",
+      "choix": [
+        "anasse-kazib",
+        "sylvain-durif",
+        "jean-luc-melenchon",
+        "manolo-mlekuz"
+      ],
+      "reponse": "sylvain-durif",
+      "explication": "Sylvain Durif veut une « monarchie absolue de droit divin ». Jean-Luc Mélenchon et Manolo Mlekuz veulent une nouvelle Constitution pour une VIe République, Anasse Kazib la fin de la Ve République et de la fonction de président.",
+      "difficulte": "facile",
+      "candidat_lien": {
+        "candidat": "sylvain-durif",
+        "axe": "autres"
+      },
+      "sources": [
+        {
+          "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déjà déclarés ?",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+          "date": "2026-12-03"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    },
+    {
+      "id": "qp-regle-or-1-pourcent",
+      "type": "qui_propose",
+      "axe": "economie_emploi",
+      "sujet": "Dette",
+      "question": "Qui veut inscrire dans la Constitution une règle qui ramène le déficit public à 1 % de la richesse du pays d'ici 2032 ?",
+      "choix": [
+        "dominique-de-villepin",
+        "thierry-breton",
+        "gabriel-attal",
+        "jean-francois-legendre"
+      ],
+      "reponse": "thierry-breton",
+      "explication": "Thierry Breton veut une « règle d'or » dans la Constitution : déficit à 1 % du PIB en 2032. Dominique de Villepin vise 2,9 % en 2031, Gabriel Attal moins de 3 % avant 2032, Jean-François Legendre des budgets à l'équilibre.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "thierry-breton",
+        "axe": "economie_emploi"
+      },
+      "sources": [
+        {
+          "nom": "Public Sénat — Écartée par Sébastien Lecornu, la règle d'or budgétaire est-elle une solution réaliste pour limiter le déficit public ?",
+          "url": "https://www.publicsenat.fr/actualites/economie/ecartee-par-sebastien-lecornu-la-regle-dor-budgetaire-est-elle-une-solution-realiste-pour-limiter-le-deficit-public",
+          "date": "2026-05-07"
+        }
+      ],
+      "mis_a_jour": "2026-12-16"
+    }
+  ]
+}
