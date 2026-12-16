@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-16T22:50:39+01:00",
+  "mis_a_jour": "2026-12-16T22:50:55+01:00",
   "questions": [
     {
       "id": "aide-militaire-ukraine",
@@ -5523,7 +5523,6 @@
         }
       ],
       "ordonnee": true,
-      "boussole": true,
       "reponses": [
         {
           "candidat": "marine-le-pen",
@@ -6962,7 +6961,6 @@
         }
       ],
       "ordonnee": true,
-      "boussole": true,
       "reponses": [
         {
           "candidat": "raphael-glucksmann",
@@ -9420,7 +9418,6 @@
         }
       ],
       "ordonnee": false,
-      "boussole": true,
       "reponses": [
         {
           "candidat": "marine-le-pen",
