@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-16T22:32:59+01:00",
+  "mis_a_jour": "2026-12-16T22:34:04+01:00",
   "questions": [
     {
       "id": "aide-militaire-ukraine",
@@ -292,6 +292,21 @@
             "url": "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html",
             "date": "2026-09-26"
           }
+        },
+        {
+          "candidat": "christine-lagarde",
+          "precision": "Pas candidate ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "thierry-breton",
+          "precision": "Seuls propos trouvés : en 2024, comme commissaire européen, sur la production de munitions de l'UE pour l'Ukraine ; rien depuis sur l'aide française.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Public Sénat — Union européenne : « Il faut augmenter notre capacité d'industrie et de défense ensemble », demande Thierry Breton",
+            "url": "https://www.publicsenat.fr/actualites/international/union-europeenne-il-faut-augmenter-notre-capacite-dindustrie-et-de-defense-ensemble-demande-thierry-breton",
+            "date": "2024-01-18"
+          }
         }
       ]
     },
@@ -549,6 +564,35 @@
             "nom": "Révolution permanente — « Militarisme, extrême-droite : construire un internationalisme ouvrier » : discours d'Anasse Kazib",
             "url": "https://www.revolutionpermanente.fr/Militarisme-extreme-droite-construire-un-INTERNATIONALISME-ouvrier-discours-d-Anasse-Kazib",
             "date": "2025-05-24"
+          }
+        },
+        {
+          "candidat": "christine-lagarde",
+          "precision": "Pas candidate ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "thierry-breton",
+          "option": "rester-pilier-europeen",
+          "formulation": "Bâtir un pilier européen de défense, interopérable comme dans l'OTAN",
+          "precision": "Il refuse une armée européenne commune et veut des équipements communs (satellites…).",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — « Un programme providentiel, c'est ce sur quoi j'essaye de travailler modestement », explique Thierry Breton",
+            "url": "https://www.franceinfo.fr/politique/presidentielle-2027-un-programme-providentiel-et-non-pas-un-homme-providentiel-c-est-sur-quoi-j-essaye-de-travailler-modestement-a-mon-niveau-explique-thierry-breton-ex-commissaire-europeen-au-marche-interieur_7808978.html",
+            "date": "2026-02-16"
+          }
+        },
+        {
+          "candidat": "jean-francois-legendre",
+          "option": "rester",
+          "formulation": "Rester dans les alliances internationales, dont l'OTAN, et les renforcer",
+          "precision": "Il cite ensemble l'UE, l'OTAN, l'ONU et l'OMC, sans proposer de pilier européen de défense.",
+          "statut": "position",
+          "source": {
+            "nom": "À nous maintenant — Manifeste « 64 % : vers une alternative citoyenne en France », par Jean-François Legendre",
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+            "date": "2026-12-16"
           }
         }
       ]
@@ -872,6 +916,50 @@
         {
           "candidat": "fabien-roussel",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "christine-lagarde",
+          "option": "plus-integration",
+          "formulation": "Étendre le vote à la majorité qualifiée et achever le marché intérieur européen",
+          "precision": "Discours prononcé comme présidente de la BCE, pas comme candidate ; elle juge que l'unanimité bloque les progrès.",
+          "statut": "position",
+          "source": {
+            "nom": "BCE — Transformer notre résilience en une véritable force : libérer le potentiel du marché intérieur européen (discours de Christine Lagarde)",
+            "url": "https://www.ecb.europa.eu/press/key/date/2025/html/ecb.sp251121~bd4c7eacd0.fr.html",
+            "date": "2025-11-21"
+          }
+        },
+        {
+          "candidat": "thierry-breton",
+          "precision": "Il veut une Europe forte et un fonds européen de défense de plusieurs centaines de milliards, mais refuse une Europe fédérale et veut laisser défense et diplomatie aux États.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Sud Radio — Ukraine : trois ans de guerre, « c'est un échec total de la stratégie de Vladimir Poutine », déclare Thierry Breton",
+            "url": "https://www.sudradio.fr/linvite-politique/ukraine-trois-ans-de-guerre-cest-un-echec-total-de-la-strategie-de-vladimir-poutine-declare-thierry-breton",
+            "date": "2025-02-24"
+          }
+        },
+        {
+          "candidat": "olivier-becht",
+          "option": "plus-integration",
+          "formulation": "Former un noyau dur de six à huit États européens volontaires",
+          "precision": "Il propose une « Europe des trois cercles » ; l'intégration renforcée concerne le noyau dur.",
+          "statut": "position",
+          "source": {
+            "nom": "Sud Radio — Olivier Becht : « Je suis candidat à l'élection présidentielle et j'irai jusqu'au bout ! »",
+            "url": "https://www.sudradio.fr/politique/olivier-becht-je-suis-candidat-a-lelection-presidentielle-et-jirai-jusquau-bout",
+            "date": "2026-10-11"
+          }
+        },
+        {
+          "candidat": "jean-francois-legendre",
+          "precision": "Il veut renégocier des directives jugées trop pénalisantes et regrette la souveraineté cédée à l'UE, mais veut aussi la renforcer et réformer l'unanimité.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "À nous maintenant — Manifeste « 64 % : vers une alternative citoyenne en France », par Jean-François Legendre",
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -1372,6 +1460,48 @@
             "url": "https://www.franceinfo.fr/politique/nathalie-arthaud/",
             "date": "2026-12-15"
           }
+        },
+        {
+          "candidat": "christine-lagarde",
+          "precision": "Elle juge que le système de retraite doit être réformé avec l'allongement de l'espérance de vie, sans dire quel âge de départ elle veut.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "BCE (entretien à La Croix) — Entretien avec Christine Lagarde",
+            "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in260930~10084a5f3d.fr.html",
+            "date": "2026-09-30"
+          }
+        },
+        {
+          "candidat": "thierry-breton",
+          "precision": "Il critique la suspension de la réforme de 2023 (passage à 64 ans) sans dire lui-même quel âge légal il veut.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "24matins — Retraites, budget, Élysée : Thierry Breton trace sa ligne",
+            "url": "https://www.24matins.fr/retraites-budget-elysee-thierry-breton-trace-sa-ligne-1419119",
+            "date": "2026-08-18"
+          }
+        },
+        {
+          "candidat": "olivier-becht",
+          "option": "autre",
+          "formulation": "Passer à une retraite par points, avec un minimum de 1 200 € par mois",
+          "precision": "Réforme négociée avec les partenaires sociaux puis soumise à référendum ; minimum pour une carrière complète.",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne Becht 2027 — Journal du tour : Cap sur la Moselle",
+            "url": "https://becht2027.fr/tour-de-france/journal/etape-du-14-novembre-moselle/",
+            "date": "2026-11-14"
+          }
+        },
+        {
+          "candidat": "jean-francois-legendre",
+          "precision": "Il juge irresponsable le passage à 60 ans en 1981 et cite 65 ans comme exemple de référendum, sans fixer l'âge qu'il veut.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "À nous maintenant — Manifeste « 64 % : vers une alternative citoyenne en France », par Jean-François Legendre",
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -1702,6 +1832,33 @@
             "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
             "date": "2026-09-12"
           }
+        },
+        {
+          "candidat": "christine-lagarde",
+          "precision": "Pas candidate ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "thierry-breton",
+          "option": "hausse",
+          "formulation": "Demander au gouvernement un geste sur la hausse du SMIC",
+          "precision": "Il ne chiffre pas la hausse souhaitée.",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Thierry Breton « ne ferme pas la porte » à une candidature pour l'élection présidentielle en 2027",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/thierry-breton-ne-ferme-pas-la-porte-a-une-candidature-pour-l-election-presidentielle-en-2027_8274176.html",
+            "date": "2026-11-09"
+          }
+        },
+        {
+          "candidat": "olivier-becht",
+          "precision": "Il veut que le salarié touche en net 60 % de toute hausse de salaire et un revenu jamais sous le SMIC, sans se prononcer sur une hausse du SMIC lui-même.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Site de campagne Becht 2027 — Journal du tour : Cap sur la Moselle",
+            "url": "https://becht2027.fr/tour-de-france/journal/etape-du-14-novembre-moselle/",
+            "date": "2026-11-14"
+          }
         }
       ]
     },
@@ -1976,6 +2133,16 @@
             "url": "https://npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r",
             "date": "2026-11-28"
           }
+        },
+        {
+          "candidat": "christine-lagarde",
+          "precision": "Pas candidate ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "thierry-breton",
+          "precision": "Pas candidat déclaré ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -2275,6 +2442,51 @@
           "candidat": "fabien-roussel",
           "precision": "Il veut 80 milliards d'euros de recettes en plus par an (franceinfo, 12/11/2026), mais pour financer ses mesures : rien trouvé sur la réduction du déficit.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "christine-lagarde",
+          "precision": "Elle dit qu'il faut revoir à la fois les impôts et les dépenses et met en garde contre trop d'impôts, sans choisir entre économies et recettes.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "BCE (entretien à La Croix) — Entretien avec Christine Lagarde",
+            "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in260930~10084a5f3d.fr.html",
+            "date": "2026-09-30"
+          }
+        },
+        {
+          "candidat": "thierry-breton",
+          "option": "depenses",
+          "formulation": "Faire 30 à 40 milliards d'euros d'économies par an, avec une règle d'or budgétaire",
+          "precision": "Économies visant retraites, fonction publique territoriale et organisation locale ; nous n'avons pas trouvé de déclaration de sa part sur les impôts.",
+          "statut": "position",
+          "source": {
+            "nom": "Économie Matin — Retraites : Thierry Breton vent debout contre une plus grande contribution des retraités",
+            "url": "https://www.economiematin.fr/retraites-thierry-breton-vent-debout-contre-grande-contribution-retraites",
+            "date": "2026-08-16"
+          }
+        },
+        {
+          "candidat": "olivier-becht",
+          "option": "depenses",
+          "formulation": "Redresser les comptes sans hausse d'impôts, avec un « rabot » de 3 % sur les dépenses",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne Becht 2027 — Journal du tour : Le Tour de France est lancé !",
+            "url": "https://becht2027.fr/tour-de-france/journal/etape-du-12-novembre-haut-rhin/",
+            "date": "2026-11-12"
+          }
+        },
+        {
+          "candidat": "jean-francois-legendre",
+          "option": "mixte",
+          "formulation": "Voter des budgets à l'équilibre en réduisant les versements de l'État",
+          "precision": "Pas de taxes nouvelles pour tous, mais des impôts en hausse pour les seuls hauts revenus et la lutte contre l'optimisation fiscale.",
+          "statut": "position",
+          "source": {
+            "nom": "À nous maintenant — Manifeste « 64 % : vers une alternative citoyenne en France », par Jean-François Legendre",
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -2479,6 +2691,26 @@
           "candidat": "fabien-roussel",
           "precision": "Les 32 heures figurent dans son programme de 2022 ; aucune page lue ne le confirme pour 2027.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "christine-lagarde",
+          "precision": "Pas candidate ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "thierry-breton",
+          "precision": "Pas candidat déclaré ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-francois-legendre",
+          "precision": "Il critique le passage aux 35 heures payées 39 sans proposer de changer la durée légale.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "À nous maintenant — Manifeste « 64 % : vers une alternative citoyenne en France », par Jean-François Legendre",
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -2716,6 +2948,26 @@
         {
           "candidat": "fabien-roussel",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "christine-lagarde",
+          "precision": "Pas candidate ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "thierry-breton",
+          "precision": "Pas candidat déclaré ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "olivier-becht",
+          "precision": "Il fixe un objectif (médecin traitant à moins de trente minutes) et veut former plus de soignants, sans dire s'il imposerait une obligation d'installation.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Site de campagne Becht 2027 — La refondation de la santé",
+            "url": "https://becht2027.fr/projet-france/les-5-refondations/refondation-sante/",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -3027,6 +3279,27 @@
             "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html",
             "date": "2026-11-12"
           }
+        },
+        {
+          "candidat": "christine-lagarde",
+          "precision": "Pas candidate ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "thierry-breton",
+          "precision": "Pas candidat déclaré ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "olivier-becht",
+          "option": "supprimer",
+          "formulation": "Supprimer Parcoursup et orienter les élèves par une épreuve de spécialité",
+          "statut": "position",
+          "source": {
+            "nom": "Sud Radio — Olivier Becht : « Je suis candidat à l'élection présidentielle et j'irai jusqu'au bout ! »",
+            "url": "https://www.sudradio.fr/politique/olivier-becht-je-suis-candidat-a-lelection-presidentielle-et-jirai-jusquau-bout",
+            "date": "2026-10-11"
+          }
         }
       ]
     },
@@ -3175,6 +3448,16 @@
             "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html",
             "date": "2026-11-12"
           }
+        },
+        {
+          "candidat": "christine-lagarde",
+          "precision": "Pas candidate ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "thierry-breton",
+          "precision": "Pas candidat déclaré ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -3303,6 +3586,16 @@
         },
         {
           "candidat": "fabien-roussel",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christine-lagarde",
+          "precision": "Pas candidate ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "thierry-breton",
+          "precision": "Pas candidat déclaré ni programme publié ; aucune déclaration trouvée sur ce sujet.",
           "statut": "sans_position"
         }
       ]
@@ -3547,6 +3840,26 @@
         {
           "candidat": "fabien-roussel",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "christine-lagarde",
+          "precision": "Pas candidate ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "thierry-breton",
+          "precision": "Pas candidat déclaré ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-francois-legendre",
+          "precision": "Il veut des peines plus lourdes et appliquées, sans parler de peines minimales obligatoires.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "À nous maintenant — Manifeste « 64 % : vers une alternative citoyenne en France », par Jean-François Legendre",
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -3748,6 +4061,36 @@
         {
           "candidat": "fabien-roussel",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "christine-lagarde",
+          "precision": "Pas candidate ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "thierry-breton",
+          "precision": "Pas candidat déclaré ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "olivier-becht",
+          "precision": "Il veut davantage de places en prison de haute sécurité, sans dire si c'est au-delà du programme déjà prévu.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Site de campagne Becht 2027 — La refondation de la sécurité",
+            "url": "https://becht2027.fr/projet-france/les-5-refondations/refondation-securite/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "jean-francois-legendre",
+          "precision": "Face aux prisons pleines, il propose des accords pour placer des détenus à l'étranger, sans parler de construire des places.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "À nous maintenant — Manifeste « 64 % : vers une alternative citoyenne en France », par Jean-François Legendre",
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -3926,6 +4269,26 @@
         {
           "candidat": "fabien-roussel",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "christine-lagarde",
+          "precision": "Pas candidate ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "thierry-breton",
+          "precision": "Pas candidat déclaré ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "olivier-becht",
+          "precision": "Il veut protéger les policiers qui agissent en légitime défense, sans parler d'une présomption de légitime défense.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Site de campagne Becht 2027 — La refondation de la sécurité",
+            "url": "https://becht2027.fr/projet-france/les-5-refondations/refondation-securite/",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -4039,6 +4402,16 @@
         },
         {
           "candidat": "fabien-roussel",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christine-lagarde",
+          "precision": "Pas candidate ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "thierry-breton",
+          "precision": "Pas candidat déclaré ni programme publié ; aucune déclaration trouvée sur ce sujet.",
           "statut": "sans_position"
         }
       ]
@@ -4388,6 +4761,38 @@
             "url": "https://www.delphinebatho.fr/quelle-politique-energetique-pour-la-france/",
             "date": "2026-06-22"
           }
+        },
+        {
+          "candidat": "christine-lagarde",
+          "precision": "Pas candidate ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "thierry-breton",
+          "precision": "Pas candidat déclaré ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "olivier-becht",
+          "option": "relancer",
+          "formulation": "Développer massivement l'électricité nucléaire et renouvelable",
+          "precision": "150 milliards d'euros sur vingt ans pour l'électricité décarbonée ; il ne chiffre pas les nouveaux réacteurs.",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne Becht 2027 — COP31 : Antalya a échoué. La France, elle, peut agir.",
+            "url": "https://becht2027.fr/actualites/cop31-antalya-a-echoue-la-france-elle-peut-agir/",
+            "date": "2026-11-24"
+          }
+        },
+        {
+          "candidat": "jean-francois-legendre",
+          "precision": "Il se dit résolument favorable au nucléaire sans dire s'il veut construire de nouveaux réacteurs.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "À nous maintenant — Manifeste « 64 % : vers une alternative citoyenne en France », par Jean-François Legendre",
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -4650,6 +5055,26 @@
             "url": "https://www.france24.com/fr/france/20260906-pr%C3%A9sidentielle-2027-fabien-roussel-officialise-sa-candidature-avec-le-pcf",
             "date": "2026-09-06"
           }
+        },
+        {
+          "candidat": "christine-lagarde",
+          "precision": "Pas candidate ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "thierry-breton",
+          "precision": "Pas candidat déclaré ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "olivier-becht",
+          "precision": "Il veut un développement massif des énergies renouvelables sans jamais citer l'éolien.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Site de campagne Becht 2027 — COP31 : Antalya a échoué. La France, elle, peut agir.",
+            "url": "https://becht2027.fr/actualites/cop31-antalya-a-echoue-la-france-elle-peut-agir/",
+            "date": "2026-11-24"
+          }
         }
       ]
     },
@@ -4794,6 +5219,21 @@
         {
           "candidat": "fabien-roussel",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "christine-lagarde",
+          "precision": "Pas candidate ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "thierry-breton",
+          "precision": "En 2022, comme commissaire européen, il comptait sur la clause de revoyure de 2026 tout en disant la décision définitive ; rien de plus récent trouvé.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Caradisiac — Thierry Breton nouveau chantre du thermique ?",
+            "url": "https://www.caradisiac.com/thierry-breton-nouveau-chantre-du-thermique-198993.htm",
+            "date": "2022-11-07"
+          }
         }
       ]
     },
@@ -4945,6 +5385,39 @@
             "nom": "Public Sénat — Agriculture : la bataille autour de la loi Duplomb n'est pas terminée",
             "url": "https://www.publicsenat.fr/actualites/environnement/agriculture-la-bataille-autour-de-la-loi-duplomb-nest-pas-terminee",
             "date": "2025-08-26"
+          }
+        },
+        {
+          "candidat": "christine-lagarde",
+          "precision": "Pas candidate ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "thierry-breton",
+          "precision": "Pas candidat déclaré ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "olivier-becht",
+          "option": "reduire",
+          "formulation": "Se passer des pesticides en dix ans avec un plan « Ambition Phyto Zéro »",
+          "precision": "« jamais au détriment de ceux qui produisent » ; il veut aussi supprimer la moitié des normes agricoles en deux ans.",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne Becht 2027 — Journal du tour : A la rencontre des agriculteurs et des médecins Meurthe-et-Mosellan",
+            "url": "https://becht2027.fr/tour-de-france/journal/etape-du-16-novembre-meurthe-et-moselle/",
+            "date": "2026-11-16"
+          }
+        },
+        {
+          "candidat": "jean-francois-legendre",
+          "option": "reduire",
+          "formulation": "Faire de la France l'exemple dans la réduction des produits phytosanitaires",
+          "statut": "position",
+          "source": {
+            "nom": "À nous maintenant — Manifeste « 64 % : vers une alternative citoyenne en France », par Jean-François Legendre",
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+            "date": "2026-12-16"
           }
         }
       ]
@@ -5290,6 +5763,36 @@
             "url": "https://lutte-ouvriere.org/portail/journal/systeme-insoutenable-210551.html",
             "date": "2026-12-09"
           }
+        },
+        {
+          "candidat": "christine-lagarde",
+          "precision": "Pas candidate ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "thierry-breton",
+          "precision": "Pas candidat déclaré ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "olivier-becht",
+          "precision": "Il veut « reprendre le contrôle » et une immigration « fondée sur le mérite et les projets », sans dire s'il veut en réduire le niveau.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Site de campagne Becht 2027 — La refondation de la sécurité",
+            "url": "https://becht2027.fr/projet-france/les-5-refondations/refondation-securite/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "jean-francois-legendre",
+          "precision": "Il veut des conditions plus strictes (demande préalable à l'ambassade, regroupement familial à revoir) et un plafond non chiffré, sans dire de combien réduire.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "À nous maintenant — Manifeste « 64 % : vers une alternative citoyenne en France », par Jean-François Legendre",
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -5521,6 +6024,28 @@
         {
           "candidat": "fabien-roussel",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "christine-lagarde",
+          "precision": "Pas candidate ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "thierry-breton",
+          "precision": "Pas candidat déclaré ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-francois-legendre",
+          "option": "restreindre",
+          "formulation": "Ne pas naturaliser les enfants nés en France de migrants accueillis au titre humanitaire",
+          "precision": "Il ne remet pas en cause le droit du sol pour les autres enfants.",
+          "statut": "position",
+          "source": {
+            "nom": "À nous maintenant — Manifeste « 64 % : vers une alternative citoyenne en France », par Jean-François Legendre",
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -5686,6 +6211,26 @@
         {
           "candidat": "fabien-roussel",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "christine-lagarde",
+          "precision": "Pas candidate ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "thierry-breton",
+          "precision": "Pas candidat déclaré ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "jean-francois-legendre",
+          "precision": "Il juge l'AME « humanitaire mais incohérent » sans dire s'il veut la garder, la réduire ou la supprimer.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "À nous maintenant — Manifeste « 64 % : vers une alternative citoyenne en France », par Jean-François Legendre",
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -5955,6 +6500,39 @@
           "candidat": "fabien-roussel",
           "precision": "Seule déclaration trouvée favorable au RIC : janvier 2019, trop ancienne.",
           "statut": "sans_position"
+        },
+        {
+          "candidat": "christine-lagarde",
+          "precision": "Pas candidate ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "thierry-breton",
+          "precision": "Pas candidat déclaré ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "olivier-becht",
+          "option": "oui",
+          "formulation": "Créer un référendum d'initiative citoyenne déclenché par 2 % des électeurs",
+          "precision": "Son site parle aussi d'un RIC permettant de saisir directement l'Assemblée nationale.",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne Becht 2027 — Journal du tour : Le Tour de France est lancé !",
+            "url": "https://becht2027.fr/tour-de-france/journal/etape-du-12-novembre-haut-rhin/",
+            "date": "2026-11-12"
+          }
+        },
+        {
+          "candidat": "jean-francois-legendre",
+          "option": "oui",
+          "formulation": "Instaurer le référendum d'initiative citoyenne (RIC) et celui d'initiative gouvernementale",
+          "statut": "position",
+          "source": {
+            "nom": "À nous maintenant — Manifeste « 64 % : vers une alternative citoyenne en France », par Jean-François Legendre",
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -6179,6 +6757,16 @@
             "url": "https://www.lagazettefrance.fr/article/la-proportionnelle-n-est-pas-la-priorite-pour-fabien-roussel",
             "date": "2025-05-22"
           }
+        },
+        {
+          "candidat": "christine-lagarde",
+          "precision": "Pas candidate ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "thierry-breton",
+          "precision": "Pas candidat déclaré ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -6394,6 +6982,16 @@
         {
           "candidat": "fabien-roussel",
           "precision": "Une déclaration de juin 2026 est signalée par un site tiers, mais aucune page lisible de média ou du candidat ne la confirme.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christine-lagarde",
+          "precision": "Pas candidate ni programme publié ; aucune déclaration trouvée sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "thierry-breton",
+          "precision": "Pas candidat déclaré ni programme publié ; aucune déclaration trouvée sur ce sujet.",
           "statut": "sans_position"
         }
       ]
