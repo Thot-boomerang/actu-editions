@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-14T23:23:49+01:00",
+  "mis_a_jour": "2026-12-16T22:29:04+01:00",
   "questions": [
     {
       "id": "aide-militaire-ukraine",
@@ -26,6 +26,7 @@
         }
       ],
       "ordonnee": true,
+      "boussole": true,
       "reponses": [
         {
           "candidat": "marine-le-pen",
@@ -167,6 +168,68 @@
             "url": "https://www.france24.com/fr/info-en-continu/20260521-bardella-veut-aider-l-ukraine-mais-sans-lui-envoyer-l-argent-que-la-france-n-a-pas",
             "date": "2026-05-21"
           }
+        },
+        {
+          "candidat": "augustin-billetdoux",
+          "precision": "Aucun programme écrit trouvé : son site (billetdoux2027.fr) ne contient qu'une vidéo de déclaration, et la presse ne cite que son « capitalisme de service public ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "benoit-mathieu",
+          "precision": "Il dit ne présenter volontairement aucun programme socio-économique : son programme porte seulement sur l'écriture d'une nouvelle Constitution par des citoyens tirés au sort.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christian-collovati",
+          "precision": "Son site de campagne ne traite pas ce sujet et aucune autre déclaration n'a été trouvée.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francis-lalanne",
+          "precision": "Son programme veut mettre fin aux « subventions allouées à des pays en guerre », sans nommer l'Ukraine ni parler d'aide militaire.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Dieudo Lalanne 2027 (site de campagne de Francis Lalanne) — Le Projet 2027",
+            "url": "https://dieudolalanne2027.com/programme",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "joel-cheve",
+          "precision": "Il refuse volontairement de prendre position sur les sujets précis : sa candidature porte seulement sur la « Remontée citoyenne » et la réforme des institutions.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "manolo-mlekuz",
+          "precision": "Son programme porte seulement sur une Assemblée constituante tirée au sort ; il dit vouloir changer la manière de décider, pas les décisions, et ne se prononce pas sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "serge-tinland",
+          "option": "arreter",
+          "formulation": "Arrêter les aides à l'Ukraine",
+          "precision": "Mesure inscrite dans le plan de financement de son programme, qui parle des aides à l'Ukraine en général.",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Présidentielle 2027 (programme et financement)",
+            "url": "https://www.sergetinland2027.fr/",
+            "date": "2026-10-12"
+          }
+        },
+        {
+          "candidat": "juan-branco",
+          "option": "arreter",
+          "formulation": "Arrêter les livraisons d'armes à l'Ukraine",
+          "statut": "position",
+          "source": {
+            "nom": "Les Ruches (mouvement de Juan Branco) — La Voie, programme pour 2027 (page sans date, consultée le 16/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "antoine-mikolajczak",
+          "statut": "sans_position"
         }
       ]
     },
@@ -194,6 +257,7 @@
         }
       ],
       "ordonnee": true,
+      "boussole": true,
       "reponses": [
         {
           "candidat": "marine-le-pen",
@@ -320,6 +384,68 @@
             "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-jordan-bardella-contre-une-sortie-du-commandement-integre-de-l-otan-en-periode-de-guerre_6453899.html",
             "date": "2024-03-28"
           }
+        },
+        {
+          "candidat": "augustin-billetdoux",
+          "precision": "Aucun programme écrit trouvé : son site (billetdoux2027.fr) ne contient qu'une vidéo de déclaration, et la presse ne cite que son « capitalisme de service public ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "benoit-mathieu",
+          "precision": "Il dit ne présenter volontairement aucun programme socio-économique : son programme porte seulement sur l'écriture d'une nouvelle Constitution par des citoyens tirés au sort.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christian-collovati",
+          "precision": "Son site de campagne ne traite pas ce sujet et aucune autre déclaration n'a été trouvée.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francis-lalanne",
+          "option": "sortir-organisation",
+          "formulation": "Sortir de l'OTAN",
+          "statut": "position",
+          "source": {
+            "nom": "Dieudo Lalanne 2027 (site de campagne de Francis Lalanne) — Le Projet 2027",
+            "url": "https://dieudolalanne2027.com/programme",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "joel-cheve",
+          "precision": "Il refuse volontairement de prendre position sur les sujets précis : sa candidature porte seulement sur la « Remontée citoyenne » et la réforme des institutions.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "manolo-mlekuz",
+          "precision": "Son programme porte seulement sur une Assemblée constituante tirée au sort ; il dit vouloir changer la manière de décider, pas les décisions, et ne se prononce pas sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "serge-tinland",
+          "option": "sortir-organisation",
+          "formulation": "Sortir immédiatement de l'OTAN",
+          "precision": "Sa page Politique extérieure parle seulement de quitter le commandement militaire intégré ; ses pages Militaire et Financement parlent de sortie totale.",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Militaire",
+            "url": "https://www.sergetinland2027.fr/militaire/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "juan-branco",
+          "precision": "Son programme prévoit un référendum sur la sortie de l'OTAN, sans trancher entre sortie du commandement intégré et sortie du traité.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Les Ruches (mouvement de Juan Branco) — La Voie, programme pour 2027 (page sans date, consultée le 16/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "antoine-mikolajczak",
+          "statut": "sans_position"
         }
       ]
     },
@@ -347,6 +473,7 @@
         }
       ],
       "ordonnee": true,
+      "boussole": true,
       "reponses": [
         {
           "candidat": "marine-le-pen",
@@ -514,6 +641,76 @@
             "url": "https://www.publicsenat.fr/actualites/politique/jordan-bardella-en-pologne-un-deplacement-qui-ne-leve-pas-les-ambiguites-du-rn-sur-lukraine-et-leurope",
             "date": "2026-06-19"
           }
+        },
+        {
+          "candidat": "augustin-billetdoux",
+          "precision": "Aucun programme écrit trouvé : son site (billetdoux2027.fr) ne contient qu'une vidéo de déclaration, et la presse ne cite que son « capitalisme de service public ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "benoit-mathieu",
+          "precision": "Il dit ne présenter volontairement aucun programme socio-économique : son programme porte seulement sur l'écriture d'une nouvelle Constitution par des citoyens tirés au sort.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christian-collovati",
+          "option": "moins-integration",
+          "formulation": "Suspendre tous les traités et décisions de l'UE jusqu'à fin 2027",
+          "precision": "Suspension présentée comme temporaire ; il ne propose pas de quitter l'UE. Il veut aussi sortir du marché européen de l'électricité.",
+          "statut": "position",
+          "source": {
+            "nom": "Le Peuple français 2027 (site de campagne de Christian Collovati) — Election présidentielle 2027",
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "francis-lalanne",
+          "option": "quitter",
+          "formulation": "Sortir de l'Union européenne et revenir au franc",
+          "statut": "position",
+          "source": {
+            "nom": "Dieudo Lalanne 2027 (site de campagne de Francis Lalanne) — Le Projet 2027",
+            "url": "https://dieudolalanne2027.com/programme",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "joel-cheve",
+          "precision": "Son programme dit seulement qu'il sera « prudent » sur les traités et soumettra toute nouvelle adhésion à l'UE au référendum, comme le prévoient les textes.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "manolo-mlekuz",
+          "precision": "Son programme porte seulement sur une Assemblée constituante tirée au sort ; il dit vouloir changer la manière de décider, pas les décisions, et ne se prononce pas sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "serge-tinland",
+          "precision": "Il propose un référendum sur la sortie de l'UE sans dire ce qu'il souhaite ; si le non l'emporte, il veut un retour à la souveraineté nationale au sein de l'UE.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Politique européenne",
+            "url": "https://www.sergetinland2027.fr/politique-europeenne/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "juan-branco",
+          "option": "quitter",
+          "formulation": "Se préparer à sortir de l'Union européenne, par référendum",
+          "precision": "Son programme prévoit des référendums sur l'appartenance à l'Union européenne et à l'euro.",
+          "statut": "position",
+          "source": {
+            "nom": "Sud Radio — L'avocat Juan Branco, candidat à la présidentielle",
+            "url": "https://www.sudradio.fr/sud-radio/lavocat-juan-branco-candidat-a-la-presidentielle",
+            "date": "2025-12-19"
+          }
+        },
+        {
+          "candidat": "antoine-mikolajczak",
+          "precision": "Son programme demande seulement que la commande publique française et européenne privilégie la souveraineté.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -626,6 +823,7 @@
         }
       ],
       "ordonnee": true,
+      "boussole": true,
       "reponses": [
         {
           "candidat": "marine-le-pen",
@@ -890,6 +1088,65 @@
             "url": "https://www.france24.com/fr/france/20261117-france-presidentielle-2027-reforme-des-retraites-marine-le-pen-depart-a-60-ou-62-ans-capitalisation-conditions-durcies",
             "date": "2026-11-17"
           }
+        },
+        {
+          "candidat": "augustin-billetdoux",
+          "precision": "Aucun programme écrit trouvé : son site (billetdoux2027.fr) ne contient qu'une vidéo de déclaration, et la presse ne cite que son « capitalisme de service public ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "benoit-mathieu",
+          "precision": "Il dit ne présenter volontairement aucun programme socio-économique : son programme porte seulement sur l'écriture d'une nouvelle Constitution par des citoyens tirés au sort.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christian-collovati",
+          "option": "autre",
+          "formulation": "Supprimer l'âge de départ et exiger 172 trimestres cotisés pour une pension pleine",
+          "precision": "Avec une décote en cas de départ avant 172 trimestres et une part de capitalisation.",
+          "statut": "position",
+          "source": {
+            "nom": "Le Peuple français 2027 (site de campagne de Christian Collovati) — Election présidentielle 2027",
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "francis-lalanne",
+          "precision": "Son programme de campagne (9 points) ne traite pas ce sujet et aucune déclaration écrite lisible n'a été trouvée (ses interviews sont surtout en vidéo).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "joel-cheve",
+          "precision": "Il refuse volontairement de prendre position sur les sujets précis : sa candidature porte seulement sur la « Remontée citoyenne » et la réforme des institutions.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "manolo-mlekuz",
+          "precision": "Son programme porte seulement sur une Assemblée constituante tirée au sort ; il dit vouloir changer la manière de décider, pas les décisions, et ne se prononce pas sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "serge-tinland",
+          "option": "60",
+          "formulation": "Fixer le départ à la retraite à 60 ans au plus tard, à taux plein dès 55 ans",
+          "precision": "Avec des aménagements pour les métiers pénibles.",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Social",
+            "url": "https://www.sergetinland2027.fr/social/",
+            "date": "2024-10-27"
+          }
+        },
+        {
+          "candidat": "juan-branco",
+          "precision": "Son programme prévoit d'aligner et de fusionner les régimes de retraite, sans fixer d'âge de départ.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "antoine-mikolajczak",
+          "precision": "Son programme cite les retraites parmi les sujets à simplifier, sans parler d'âge de départ.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -913,6 +1170,7 @@
         }
       ],
       "ordonnee": true,
+      "boussole": true,
       "reponses": [
         {
           "candidat": "marine-le-pen",
@@ -1071,6 +1329,61 @@
             "url": "https://www.franceinfo.fr/economie/pouvoir-achat/un-sparadrap-sur-une-plaie-immense-jordan-bardella-critique-la-hausse-du-smic-annoncee-par-le-gouvernement_8276999.html",
             "date": "2026-11-10"
           }
+        },
+        {
+          "candidat": "augustin-billetdoux",
+          "precision": "Aucun programme écrit trouvé : son site (billetdoux2027.fr) ne contient qu'une vidéo de déclaration, et la presse ne cite que son « capitalisme de service public ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "benoit-mathieu",
+          "precision": "Il dit ne présenter volontairement aucun programme socio-économique : son programme porte seulement sur l'écriture d'une nouvelle Constitution par des citoyens tirés au sort.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christian-collovati",
+          "precision": "Son site de campagne ne traite pas ce sujet et aucune autre déclaration n'a été trouvée.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francis-lalanne",
+          "precision": "Son programme de campagne (9 points) ne traite pas ce sujet et aucune déclaration écrite lisible n'a été trouvée (ses interviews sont surtout en vidéo).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "joel-cheve",
+          "precision": "Il refuse volontairement de prendre position sur les sujets précis : sa candidature porte seulement sur la « Remontée citoyenne » et la réforme des institutions.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "manolo-mlekuz",
+          "precision": "Son programme porte seulement sur une Assemblée constituante tirée au sort ; il dit vouloir changer la manière de décider, pas les décisions, et ne se prononce pas sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "serge-tinland",
+          "precision": "Il veut augmenter nettement le SMIC, mais son site donne deux montants : 1 600 € net (page Social) et 1 500 € net (page Économie).",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Social",
+            "url": "https://www.sergetinland2027.fr/social/",
+            "date": "2024-10-27"
+          }
+        },
+        {
+          "candidat": "juan-branco",
+          "option": "hausse",
+          "formulation": "Relever le SMIC national à 1 500 euros net et le moduler selon les territoires",
+          "statut": "position",
+          "source": {
+            "nom": "Les Ruches (mouvement de Juan Branco) — La Voie, programme pour 2027 (page sans date, consultée le 16/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "antoine-mikolajczak",
+          "statut": "sans_position"
         }
       ]
     },
@@ -1098,6 +1411,7 @@
         }
       ],
       "ordonnee": true,
+      "boussole": true,
       "reponses": [
         {
           "candidat": "marine-le-pen",
@@ -1195,6 +1509,74 @@
             "url": "https://www.pcf.fr/huma_25_discours_fr",
             "date": "2025-09-17"
           }
+        },
+        {
+          "candidat": "augustin-billetdoux",
+          "precision": "Aucun programme écrit trouvé : son site (billetdoux2027.fr) ne contient qu'une vidéo de déclaration, et la presse ne cite que son « capitalisme de service public ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "benoit-mathieu",
+          "precision": "Il dit ne présenter volontairement aucun programme socio-économique : son programme porte seulement sur l'écriture d'une nouvelle Constitution par des citoyens tirés au sort.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christian-collovati",
+          "precision": "Il refuse le retour de l'ISF mais ne dit pas s'il garde ou supprime l'impôt sur la fortune immobilière.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Le Peuple français 2027 (site de campagne de Christian Collovati) — Election présidentielle 2027",
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "francis-lalanne",
+          "precision": "Son programme de campagne (9 points) ne traite pas ce sujet et aucune déclaration écrite lisible n'a été trouvée (ses interviews sont surtout en vidéo).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "joel-cheve",
+          "precision": "Il refuse volontairement de prendre position sur les sujets précis : sa candidature porte seulement sur la « Remontée citoyenne » et la réforme des institutions.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "manolo-mlekuz",
+          "precision": "Son programme porte seulement sur une Assemblée constituante tirée au sort ; il dit vouloir changer la manière de décider, pas les décisions, et ne se prononce pas sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "serge-tinland",
+          "option": "retablir-isf",
+          "formulation": "Supprimer l'IFI et rétablir l'ISF",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Présidentielle 2027 (programme et financement)",
+            "url": "https://www.sergetinland2027.fr/",
+            "date": "2026-10-12"
+          }
+        },
+        {
+          "candidat": "juan-branco",
+          "option": "retablir-isf",
+          "formulation": "Rétablir l'ISF, avec un précompte sur les droits de succession",
+          "statut": "position",
+          "source": {
+            "nom": "Les Ruches (mouvement de Juan Branco) — La Voie, programme pour 2027 (page sans date, consultée le 16/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "antoine-mikolajczak",
+          "option": "retablir-isf",
+          "formulation": "Rétablir l'ISF sur le patrimoine non professionnel, avec le barème d'avant 2018",
+          "statut": "position",
+          "source": {
+            "nom": "Équinoxe (site du parti) — Contre-budget 2027, avec une section signée d'Antoine Mikolajczak (page sans date, consultée le 16/12/2026)",
+            "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -1218,6 +1600,7 @@
         }
       ],
       "ordonnee": true,
+      "boussole": true,
       "reponses": [
         {
           "candidat": "marine-le-pen",
@@ -1358,6 +1741,74 @@
             "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
             "date": "2026-10-25"
           }
+        },
+        {
+          "candidat": "augustin-billetdoux",
+          "precision": "Aucun programme écrit trouvé : son site (billetdoux2027.fr) ne contient qu'une vidéo de déclaration, et la presse ne cite que son « capitalisme de service public ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "benoit-mathieu",
+          "precision": "Il dit ne présenter volontairement aucun programme socio-économique : son programme porte seulement sur l'écriture d'une nouvelle Constitution par des citoyens tirés au sort.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christian-collovati",
+          "option": "depenses",
+          "formulation": "Réduire les dépenses et les aides pour baisser les impôts de tous",
+          "precision": "Son budget liste surtout des économies (suppressions d'agences, de subventions, de l'AME…).",
+          "statut": "position",
+          "source": {
+            "nom": "Le Peuple français 2027 (site de campagne de Christian Collovati) — Election présidentielle 2027",
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "francis-lalanne",
+          "precision": "Son programme de campagne (9 points) ne traite pas ce sujet et aucune déclaration écrite lisible n'a été trouvée (ses interviews sont surtout en vidéo).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "joel-cheve",
+          "precision": "Il refuse volontairement de prendre position sur les sujets précis : sa candidature porte seulement sur la « Remontée citoyenne » et la réforme des institutions.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "manolo-mlekuz",
+          "precision": "Son programme porte seulement sur une Assemblée constituante tirée au sort ; il dit vouloir changer la manière de décider, pas les décisions, et ne se prononce pas sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "serge-tinland",
+          "precision": "Il ne propose pas de réduire le déficit : il veut annuler la dette publique et ses intérêts et finance son programme par de nouvelles recettes et l'arrêt de certaines dépenses.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Présidentielle 2027 (programme et financement)",
+            "url": "https://www.sergetinland2027.fr/",
+            "date": "2026-10-12"
+          }
+        },
+        {
+          "candidat": "juan-branco",
+          "precision": "Son programme vise un excédent budgétaire et une « purge partielle » des dettes de l'État, sans dire s'il passe surtout par des économies ou par des recettes.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Les Ruches (mouvement de Juan Branco) — La Voie, programme pour 2027 (page sans date, consultée le 16/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "antoine-mikolajczak",
+          "option": "mixte",
+          "formulation": "Ramener le déficit à 3,9 % du PIB par des économies et de nouvelles recettes",
+          "statut": "position",
+          "source": {
+            "nom": "Équinoxe (site du parti) — Contre-budget 2027, avec une section signée d'Antoine Mikolajczak (page sans date, consultée le 16/12/2026)",
+            "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -1381,6 +1832,7 @@
         }
       ],
       "ordonnee": true,
+      "boussole": true,
       "reponses": [
         {
           "candidat": "jean-luc-melenchon",
@@ -1475,6 +1927,62 @@
             "url": "https://www.revolutionpermanente.fr/28h-expropriation-des-secteurs-strategiques-RP-presente-les-premieres-mesures-de-sa-candidature",
             "date": "2026-09-16"
           }
+        },
+        {
+          "candidat": "augustin-billetdoux",
+          "precision": "Aucun programme écrit trouvé : son site (billetdoux2027.fr) ne contient qu'une vidéo de déclaration, et la presse ne cite que son « capitalisme de service public ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "benoit-mathieu",
+          "precision": "Il dit ne présenter volontairement aucun programme socio-économique : son programme porte seulement sur l'écriture d'une nouvelle Constitution par des citoyens tirés au sort.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christian-collovati",
+          "option": "assouplir",
+          "formulation": "Mettre fin aux 35 heures et revenir aux 39 heures",
+          "statut": "position",
+          "source": {
+            "nom": "Le Peuple français 2027 (site de campagne de Christian Collovati) — Election présidentielle 2027",
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "francis-lalanne",
+          "precision": "Son programme de campagne (9 points) ne traite pas ce sujet et aucune déclaration écrite lisible n'a été trouvée (ses interviews sont surtout en vidéo).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "joel-cheve",
+          "precision": "Il refuse volontairement de prendre position sur les sujets précis : sa candidature porte seulement sur la « Remontée citoyenne » et la réforme des institutions.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "manolo-mlekuz",
+          "precision": "Son programme porte seulement sur une Assemblée constituante tirée au sort ; il dit vouloir changer la manière de décider, pas les décisions, et ne se prononce pas sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "serge-tinland",
+          "option": "baisser",
+          "formulation": "Passer des 35 heures à 32 heures",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Économie",
+            "url": "https://www.sergetinland2027.fr/economie/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "juan-branco",
+          "precision": "Son programme parle seulement d'aligner le temps de travail des fonctionnaires territoriaux sur le privé, pas de la durée légale.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "antoine-mikolajczak",
+          "statut": "sans_position"
         }
       ]
     },
@@ -1498,6 +2006,7 @@
         }
       ],
       "ordonnee": true,
+      "boussole": true,
       "reponses": [
         {
           "candidat": "jean-luc-melenchon",
@@ -1560,6 +2069,70 @@
               "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1607",
               "date": "2025-05-07"
             }
+          }
+        },
+        {
+          "candidat": "augustin-billetdoux",
+          "precision": "Aucun programme écrit trouvé : son site (billetdoux2027.fr) ne contient qu'une vidéo de déclaration, et la presse ne cite que son « capitalisme de service public ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "benoit-mathieu",
+          "precision": "Il dit ne présenter volontairement aucun programme socio-économique : son programme porte seulement sur l'écriture d'une nouvelle Constitution par des citoyens tirés au sort.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christian-collovati",
+          "option": "reguler",
+          "formulation": "Faire choisir aux jeunes médecins un poste parmi ceux proposés, dont les déserts médicaux",
+          "precision": "Sinon, ils devraient rembourser toute leur scolarité.",
+          "statut": "position",
+          "source": {
+            "nom": "Le Peuple français 2027 (site de campagne de Christian Collovati) — Election présidentielle 2027",
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "francis-lalanne",
+          "precision": "Son programme de campagne (9 points) ne traite pas ce sujet et aucune déclaration écrite lisible n'a été trouvée (ses interviews sont surtout en vidéo).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "joel-cheve",
+          "precision": "Il refuse volontairement de prendre position sur les sujets précis : sa candidature porte seulement sur la « Remontée citoyenne » et la réforme des institutions.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "manolo-mlekuz",
+          "precision": "Son programme porte seulement sur une Assemblée constituante tirée au sort ; il dit vouloir changer la manière de décider, pas les décisions, et ne se prononce pas sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "serge-tinland",
+          "precision": "Il veut « lutter contre la désertification médicale » et rendre la médecine générale plus attrayante, sans se prononcer sur une obligation d'installation.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "juan-branco",
+          "option": "reguler",
+          "formulation": "Réguler l'installation des médecins et les obliger à exercer en zones sous-dotées",
+          "statut": "position",
+          "source": {
+            "nom": "Les Ruches (mouvement de Juan Branco) — La Voie, programme pour 2027 (page sans date, consultée le 16/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "antoine-mikolajczak",
+          "option": "reguler",
+          "formulation": "Conditionner l'installation des médecins libéraux aux besoins de chaque territoire",
+          "statut": "position",
+          "source": {
+            "nom": "Équinoxe (site du parti) — Programme 2027 (page sans date, consultée le 16/12/2026)",
+            "url": "https://parti-equinoxe.fr/programme-2027/",
+            "date": "2026-12-16"
           }
         }
       ]
@@ -1654,6 +2227,7 @@
         }
       ],
       "ordonnee": true,
+      "boussole": true,
       "reponses": [
         {
           "candidat": "jean-luc-melenchon",
@@ -1749,6 +2323,229 @@
             "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
             "date": "2026-10-25"
           }
+        },
+        {
+          "candidat": "augustin-billetdoux",
+          "precision": "Aucun programme écrit trouvé : son site (billetdoux2027.fr) ne contient qu'une vidéo de déclaration, et la presse ne cite que son « capitalisme de service public ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "benoit-mathieu",
+          "precision": "Il dit ne présenter volontairement aucun programme socio-économique : son programme porte seulement sur l'écriture d'une nouvelle Constitution par des citoyens tirés au sort.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christian-collovati",
+          "option": "reformer",
+          "formulation": "Améliorer l'outil Parcoursup",
+          "precision": "Sans détailler comment.",
+          "statut": "position",
+          "source": {
+            "nom": "Le Peuple français 2027 (site de campagne de Christian Collovati) — Election présidentielle 2027",
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "francis-lalanne",
+          "precision": "Son programme de campagne (9 points) ne traite pas ce sujet et aucune déclaration écrite lisible n'a été trouvée (ses interviews sont surtout en vidéo).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "joel-cheve",
+          "precision": "Il refuse volontairement de prendre position sur les sujets précis : sa candidature porte seulement sur la « Remontée citoyenne » et la réforme des institutions.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "manolo-mlekuz",
+          "precision": "Il dit partager les revendications des lycéens sur Parcoursup, sans préciser s'il veut le supprimer ou le réformer.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "ICI Isère — « Il y a un vrai problème d'écoute » : à 20 ans il est candidat à la présidentielle et cherche des parrainages en Isère",
+            "url": "https://www.ici.fr/auvergne-rhone-alpes/isere-38/il-y-a-un-vrai-probleme-d-ecoute-a-20-ans-il-est-candidat-a-la-presidentielle-et-cherche-des-parrainages-en-isere-6140683",
+            "date": "2026-10-30"
+          }
+        },
+        {
+          "candidat": "serge-tinland",
+          "precision": "Son programme ne parle pas de Parcoursup.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "juan-branco",
+          "option": "supprimer",
+          "formulation": "Supprimer Parcoursup",
+          "statut": "position",
+          "source": {
+            "nom": "Les Ruches (mouvement de Juan Branco) — La Voie, programme pour 2027 (page sans date, consultée le 16/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "antoine-mikolajczak",
+          "statut": "sans_position"
+        }
+      ]
+    },
+    {
+      "id": "emplois-publics",
+      "axe": "services_publics",
+      "sujet": "Fonction publique",
+      "question": "Faut-il changer le nombre d'agents publics (fonctionnaires et contractuels) ?",
+      "options": [
+        {
+          "id": "augmenter",
+          "libelle": "L'augmenter"
+        },
+        {
+          "id": "stable",
+          "libelle": "Le garder à peu près stable, en redéployant les postes"
+        },
+        {
+          "id": "reduire",
+          "libelle": "Le réduire"
+        }
+      ],
+      "ordonnee": true,
+      "boussole": true,
+      "reponses": [
+        {
+          "candidat": "augustin-billetdoux",
+          "precision": "Aucun programme écrit trouvé : son site (billetdoux2027.fr) ne contient qu'une vidéo de déclaration, et la presse ne cite que son « capitalisme de service public ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "benoit-mathieu",
+          "precision": "Il dit ne présenter volontairement aucun programme socio-économique : son programme porte seulement sur l'écriture d'une nouvelle Constitution par des citoyens tirés au sort.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christian-collovati",
+          "option": "reduire",
+          "formulation": "Ne pas remplacer des fonctionnaires partant à la retraite",
+          "statut": "position",
+          "source": {
+            "nom": "Le Peuple français 2027 (site de campagne de Christian Collovati) — Election présidentielle 2027",
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "francis-lalanne",
+          "precision": "Son programme de campagne (9 points) ne traite pas ce sujet et aucune déclaration écrite lisible n'a été trouvée (ses interviews sont surtout en vidéo).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "joel-cheve",
+          "precision": "Il refuse volontairement de prendre position sur les sujets précis : sa candidature porte seulement sur la « Remontée citoyenne » et la réforme des institutions.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "manolo-mlekuz",
+          "precision": "Son programme porte seulement sur une Assemblée constituante tirée au sort ; il dit vouloir changer la manière de décider, pas les décisions, et ne se prononce pas sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "serge-tinland",
+          "option": "augmenter",
+          "formulation": "Créer 120 000 postes à l'hôpital public",
+          "precision": "Il veut aussi porter les effectifs de la DGCCRF de 3 000 à 10 000 et fortement augmenter le personnel de la justice.",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Santé",
+            "url": "https://www.sergetinland2027.fr/sante/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "juan-branco",
+          "precision": "Son programme crée et supprime des postes selon les secteurs (douaniers, encadrement hospitalier…), sans objectif global d'effectifs.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "antoine-mikolajczak",
+          "precision": "Son contre-budget revalorise l'hôpital et les enseignants du premier degré, sans objectif sur le nombre d'agents.",
+          "statut": "sans_position"
+        }
+      ]
+    },
+    {
+      "id": "audiovisuel-public",
+      "axe": "services_publics",
+      "sujet": "Audiovisuel public",
+      "question": "Que faire de l'audiovisuel public (France Télévisions, Radio France…) ?",
+      "options": [
+        {
+          "id": "renforcer",
+          "libelle": "Renforcer ses moyens"
+        },
+        {
+          "id": "garder",
+          "libelle": "Le garder, en le réorganisant ou en réduisant ses coûts"
+        },
+        {
+          "id": "privatiser",
+          "libelle": "Le privatiser en tout ou en partie"
+        }
+      ],
+      "ordonnee": true,
+      "boussole": true,
+      "reponses": [
+        {
+          "candidat": "augustin-billetdoux",
+          "precision": "Aucun programme écrit trouvé : son site (billetdoux2027.fr) ne contient qu'une vidéo de déclaration, et la presse ne cite que son « capitalisme de service public ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "benoit-mathieu",
+          "precision": "Il dit ne présenter volontairement aucun programme socio-économique : son programme porte seulement sur l'écriture d'une nouvelle Constitution par des citoyens tirés au sort.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christian-collovati",
+          "precision": "Son site de campagne ne traite pas ce sujet et aucune autre déclaration n'a été trouvée.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francis-lalanne",
+          "precision": "Son programme de campagne (9 points) ne traite pas ce sujet et aucune déclaration écrite lisible n'a été trouvée (ses interviews sont surtout en vidéo).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "joel-cheve",
+          "precision": "Il refuse volontairement de prendre position sur les sujets précis : sa candidature porte seulement sur la « Remontée citoyenne » et la réforme des institutions.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "manolo-mlekuz",
+          "precision": "Son programme porte seulement sur une Assemblée constituante tirée au sort ; il dit vouloir changer la manière de décider, pas les décisions, et ne se prononce pas sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "serge-tinland",
+          "precision": "Il veut supprimer la redevance et les subventions à « l'audiovisuel poubelle », sans dire s'il veut privatiser ou garder l'audiovisuel public.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Politique des libertés individuelles",
+            "url": "https://www.sergetinland2027.fr/politique-des-libertes-individuelles/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "juan-branco",
+          "option": "garder",
+          "formulation": "Réduire les financements de l'audiovisuel public et y internaliser la production",
+          "statut": "position",
+          "source": {
+            "nom": "Les Ruches (mouvement de Juan Branco) — La Voie, programme pour 2027 (page sans date, consultée le 16/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "antoine-mikolajczak",
+          "statut": "sans_position"
         }
       ]
     },
@@ -1768,6 +2565,7 @@
         }
       ],
       "ordonnee": true,
+      "boussole": true,
       "reponses": [
         {
           "candidat": "david-lisnard",
@@ -1891,6 +2689,56 @@
               "date": "2023-03-02"
             }
           }
+        },
+        {
+          "candidat": "augustin-billetdoux",
+          "precision": "Aucun programme écrit trouvé : son site (billetdoux2027.fr) ne contient qu'une vidéo de déclaration, et la presse ne cite que son « capitalisme de service public ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "benoit-mathieu",
+          "precision": "Il dit ne présenter volontairement aucun programme socio-économique : son programme porte seulement sur l'écriture d'une nouvelle Constitution par des citoyens tirés au sort.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christian-collovati",
+          "option": "oui",
+          "formulation": "Appliquer un barème de peines fixe pour chaque délit au lieu d'une peine maximale",
+          "precision": "Il veut aussi mettre fin à l'individualisation des peines.",
+          "statut": "position",
+          "source": {
+            "nom": "Le Peuple français 2027 (site de campagne de Christian Collovati) — Election présidentielle 2027",
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "francis-lalanne",
+          "precision": "Son programme de campagne (9 points) ne traite pas ce sujet et aucune déclaration écrite lisible n'a été trouvée (ses interviews sont surtout en vidéo).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "joel-cheve",
+          "precision": "Il refuse volontairement de prendre position sur les sujets précis : sa candidature porte seulement sur la « Remontée citoyenne » et la réforme des institutions.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "manolo-mlekuz",
+          "precision": "Son programme porte seulement sur une Assemblée constituante tirée au sort ; il dit vouloir changer la manière de décider, pas les décisions, et ne se prononce pas sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "serge-tinland",
+          "precision": "Son programme (page Justice) ne parle pas de peines planchers.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "juan-branco",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "antoine-mikolajczak",
+          "statut": "sans_position"
         }
       ]
     },
@@ -1914,6 +2762,7 @@
         }
       ],
       "ordonnee": true,
+      "boussole": true,
       "reponses": [
         {
           "candidat": "jean-luc-melenchon",
@@ -2006,6 +2855,57 @@
             "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans",
             "date": "2026-10-25"
           }
+        },
+        {
+          "candidat": "augustin-billetdoux",
+          "precision": "Aucun programme écrit trouvé : son site (billetdoux2027.fr) ne contient qu'une vidéo de déclaration, et la presse ne cite que son « capitalisme de service public ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "benoit-mathieu",
+          "precision": "Il dit ne présenter volontairement aucun programme socio-économique : son programme porte seulement sur l'écriture d'une nouvelle Constitution par des citoyens tirés au sort.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christian-collovati",
+          "precision": "Son site de campagne ne traite pas ce sujet et aucune autre déclaration n'a été trouvée.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francis-lalanne",
+          "precision": "Son programme de campagne (9 points) ne traite pas ce sujet et aucune déclaration écrite lisible n'a été trouvée (ses interviews sont surtout en vidéo).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "joel-cheve",
+          "precision": "Il refuse volontairement de prendre position sur les sujets précis : sa candidature porte seulement sur la « Remontée citoyenne » et la réforme des institutions.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "manolo-mlekuz",
+          "precision": "Son programme porte seulement sur une Assemblée constituante tirée au sort ; il dit vouloir changer la manière de décider, pas les décisions, et ne se prononce pas sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "serge-tinland",
+          "option": "alternatives",
+          "formulation": "Désengorger les prisons, voire les fermer à moyen terme",
+          "precision": "Avec un plan de rénovation des prisons et la lutte contre la récidive.",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Justice",
+            "url": "https://www.sergetinland2027.fr/justice/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "juan-branco",
+          "precision": "Son programme prévoit un plan pénitentiaire avec des cellules collectives, sans dire combien de places construire.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "antoine-mikolajczak",
+          "statut": "sans_position"
         }
       ]
     },
@@ -2025,6 +2925,7 @@
         }
       ],
       "ordonnee": true,
+      "boussole": true,
       "reponses": [
         {
           "candidat": "marine-le-pen",
@@ -2109,6 +3010,132 @@
               "date": "2026-07-07"
             }
           }
+        },
+        {
+          "candidat": "augustin-billetdoux",
+          "precision": "Aucun programme écrit trouvé : son site (billetdoux2027.fr) ne contient qu'une vidéo de déclaration, et la presse ne cite que son « capitalisme de service public ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "benoit-mathieu",
+          "precision": "Il dit ne présenter volontairement aucun programme socio-économique : son programme porte seulement sur l'écriture d'une nouvelle Constitution par des citoyens tirés au sort.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christian-collovati",
+          "precision": "Son site de campagne ne traite pas ce sujet et aucune autre déclaration n'a été trouvée.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francis-lalanne",
+          "precision": "Son programme de campagne (9 points) ne traite pas ce sujet et aucune déclaration écrite lisible n'a été trouvée (ses interviews sont surtout en vidéo).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "joel-cheve",
+          "precision": "Il refuse volontairement de prendre position sur les sujets précis : sa candidature porte seulement sur la « Remontée citoyenne » et la réforme des institutions.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "manolo-mlekuz",
+          "precision": "Son programme porte seulement sur une Assemblée constituante tirée au sort ; il dit vouloir changer la manière de décider, pas les décisions, et ne se prononce pas sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "serge-tinland",
+          "precision": "Son programme parle de sanctionner les abus de la police, pas de légitime défense.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "juan-branco",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "antoine-mikolajczak",
+          "statut": "sans_position"
+        }
+      ]
+    },
+    {
+      "id": "cannabis",
+      "axe": "securite",
+      "sujet": "Drogues",
+      "question": "Faut-il changer la loi sur le cannabis ?",
+      "options": [
+        {
+          "id": "legaliser",
+          "libelle": "Le légaliser, avec une vente encadrée"
+        },
+        {
+          "id": "depenaliser",
+          "libelle": "Dépénaliser la consommation, sans organiser la vente"
+        },
+        {
+          "id": "interdiction",
+          "libelle": "Garder l'interdiction actuelle"
+        },
+        {
+          "id": "durcir",
+          "libelle": "Garder l'interdiction et durcir les sanctions"
+        }
+      ],
+      "ordonnee": true,
+      "boussole": true,
+      "reponses": [
+        {
+          "candidat": "augustin-billetdoux",
+          "precision": "Aucun programme écrit trouvé : son site (billetdoux2027.fr) ne contient qu'une vidéo de déclaration, et la presse ne cite que son « capitalisme de service public ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "benoit-mathieu",
+          "precision": "Il dit ne présenter volontairement aucun programme socio-économique : son programme porte seulement sur l'écriture d'une nouvelle Constitution par des citoyens tirés au sort.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christian-collovati",
+          "precision": "Son site de campagne ne traite pas ce sujet et aucune autre déclaration n'a été trouvée.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francis-lalanne",
+          "precision": "Son programme de campagne (9 points) ne traite pas ce sujet et aucune déclaration écrite lisible n'a été trouvée (ses interviews sont surtout en vidéo).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "joel-cheve",
+          "precision": "Il refuse volontairement de prendre position sur les sujets précis : sa candidature porte seulement sur la « Remontée citoyenne » et la réforme des institutions.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "manolo-mlekuz",
+          "precision": "Son programme porte seulement sur une Assemblée constituante tirée au sort ; il dit vouloir changer la manière de décider, pas les décisions, et ne se prononce pas sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "serge-tinland",
+          "option": "legaliser",
+          "formulation": "Légaliser le cannabis avec un monopole public de vente",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Présidentielle 2027 (programme et financement)",
+            "url": "https://www.sergetinland2027.fr/",
+            "date": "2026-10-12"
+          }
+        },
+        {
+          "candidat": "juan-branco",
+          "precision": "Son programme prévoit un monopole d'État sur la distribution de toute drogue, mais présente ailleurs la dépénalisation comme une option à soumettre à référendum.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Les Ruches (mouvement de Juan Branco) — La Voie, programme pour 2027 (page sans date, consultée le 16/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "antoine-mikolajczak",
+          "statut": "sans_position"
         }
       ]
     },
@@ -2132,6 +3159,7 @@
         }
       ],
       "ordonnee": true,
+      "boussole": true,
       "reponses": [
         {
           "candidat": "jean-luc-melenchon",
@@ -2327,6 +3355,77 @@
             "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
             "date": "2026-09-30"
           }
+        },
+        {
+          "candidat": "augustin-billetdoux",
+          "precision": "Aucun programme écrit trouvé : son site (billetdoux2027.fr) ne contient qu'une vidéo de déclaration, et la presse ne cite que son « capitalisme de service public ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "benoit-mathieu",
+          "precision": "Il dit ne présenter volontairement aucun programme socio-économique : son programme porte seulement sur l'écriture d'une nouvelle Constitution par des citoyens tirés au sort.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christian-collovati",
+          "option": "maintenir",
+          "formulation": "Maintenir les centrales nucléaires au plus haut niveau d'exigence",
+          "precision": "Le site ne parle pas de construire de nouveaux réacteurs.",
+          "statut": "position",
+          "source": {
+            "nom": "Le Peuple français 2027 (site de campagne de Christian Collovati) — Election présidentielle 2027",
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "francis-lalanne",
+          "precision": "Son programme de campagne (9 points) ne traite pas ce sujet et aucune déclaration écrite lisible n'a été trouvée (ses interviews sont surtout en vidéo).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "joel-cheve",
+          "precision": "Il refuse volontairement de prendre position sur les sujets précis : sa candidature porte seulement sur la « Remontée citoyenne » et la réforme des institutions.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "manolo-mlekuz",
+          "precision": "Son programme porte seulement sur une Assemblée constituante tirée au sort ; il dit vouloir changer la manière de décider, pas les décisions, et ne se prononce pas sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "serge-tinland",
+          "option": "sortir",
+          "formulation": "Fermer toutes les centrales nucléaires à court et moyen terme",
+          "precision": "Il veut les remplacer par des centrales solaires thermiques.",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Environnement",
+            "url": "https://www.sergetinland2027.fr/environnement/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "juan-branco",
+          "option": "relancer",
+          "formulation": "Construire 14 réacteurs EPR 2",
+          "statut": "position",
+          "source": {
+            "nom": "Les Ruches (mouvement de Juan Branco) — La Voie, programme pour 2027 (page sans date, consultée le 16/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "antoine-mikolajczak",
+          "option": "relancer",
+          "formulation": "Financer la construction des réacteurs EPR2 par un prêt à EDF",
+          "statut": "position",
+          "source": {
+            "nom": "Équinoxe (site du parti) — Contre-budget 2027, avec une section signée d'Antoine Mikolajczak (page sans date, consultée le 16/12/2026)",
+            "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -2350,6 +3449,7 @@
         }
       ],
       "ordonnee": true,
+      "boussole": true,
       "reponses": [
         {
           "candidat": "marine-le-pen",
@@ -2466,6 +3566,69 @@
             "url": "https://lcp.fr/actualites/legislatives-2024-pouvoir-d-achat-immigration-ecole-jordan-bardella-devoile-le-programme",
             "date": "2024-06-24"
           }
+        },
+        {
+          "candidat": "augustin-billetdoux",
+          "precision": "Aucun programme écrit trouvé : son site (billetdoux2027.fr) ne contient qu'une vidéo de déclaration, et la presse ne cite que son « capitalisme de service public ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "benoit-mathieu",
+          "precision": "Il dit ne présenter volontairement aucun programme socio-économique : son programme porte seulement sur l'écriture d'une nouvelle Constitution par des citoyens tirés au sort.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christian-collovati",
+          "option": "arreter",
+          "formulation": "Supprimer les subventions aux éoliennes",
+          "precision": "Ligne de son budget (« Economies »), chiffre donné par le candidat.",
+          "statut": "position",
+          "source": {
+            "nom": "Le Peuple français 2027 (site de campagne de Christian Collovati) — Election présidentielle 2027",
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "francis-lalanne",
+          "precision": "Son programme de campagne (9 points) ne traite pas ce sujet et aucune déclaration écrite lisible n'a été trouvée (ses interviews sont surtout en vidéo).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "joel-cheve",
+          "precision": "Il refuse volontairement de prendre position sur les sujets précis : sa candidature porte seulement sur la « Remontée citoyenne » et la réforme des institutions.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "manolo-mlekuz",
+          "precision": "Son programme porte seulement sur une Assemblée constituante tirée au sort ; il dit vouloir changer la manière de décider, pas les décisions, et ne se prononce pas sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "serge-tinland",
+          "option": "arreter",
+          "formulation": "Arrêter les nouveaux parcs éoliens et démanteler ceux qui existent",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Environnement",
+            "url": "https://www.sergetinland2027.fr/environnement/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "juan-branco",
+          "precision": "Son programme parle des énergies alternatives (aides conditionnées à une fabrication locale) sans mesure sur l'éolien.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "antoine-mikolajczak",
+          "precision": "Son contre-budget consacre 0,5 milliard d'euros à l'éolien et au solaire, sans dire s'il veut accélérer l'éolien.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Équinoxe (site du parti) — Contre-budget 2027, avec une section signée d'Antoine Mikolajczak (page sans date, consultée le 16/12/2026)",
+            "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -2489,6 +3652,7 @@
         }
       ],
       "ordonnee": true,
+      "boussole": true,
       "reponses": [
         {
           "candidat": "raphael-glucksmann",
@@ -2536,6 +3700,137 @@
             "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
             "date": "2026-09-30"
           }
+        },
+        {
+          "candidat": "augustin-billetdoux",
+          "precision": "Aucun programme écrit trouvé : son site (billetdoux2027.fr) ne contient qu'une vidéo de déclaration, et la presse ne cite que son « capitalisme de service public ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "benoit-mathieu",
+          "precision": "Il dit ne présenter volontairement aucun programme socio-économique : son programme porte seulement sur l'écriture d'une nouvelle Constitution par des citoyens tirés au sort.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christian-collovati",
+          "precision": "Son site de campagne ne traite pas ce sujet et aucune autre déclaration n'a été trouvée.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francis-lalanne",
+          "precision": "Son programme de campagne (9 points) ne traite pas ce sujet et aucune déclaration écrite lisible n'a été trouvée (ses interviews sont surtout en vidéo).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "joel-cheve",
+          "precision": "Il refuse volontairement de prendre position sur les sujets précis : sa candidature porte seulement sur la « Remontée citoyenne » et la réforme des institutions.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "manolo-mlekuz",
+          "precision": "Son programme porte seulement sur une Assemblée constituante tirée au sort ; il dit vouloir changer la manière de décider, pas les décisions, et ne se prononce pas sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "serge-tinland",
+          "precision": "Il veut développer la voiture électrique puis à hydrogène, sans parler de l'échéance de 2035.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "juan-branco",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "antoine-mikolajczak",
+          "statut": "sans_position"
+        }
+      ]
+    },
+    {
+      "id": "pesticides",
+      "axe": "ecologie",
+      "sujet": "Agriculture et pesticides",
+      "question": "Quelles règles pour les pesticides agricoles ?",
+      "options": [
+        {
+          "id": "reduire",
+          "libelle": "Les restreindre davantage (interdictions, baisse de l'usage)"
+        },
+        {
+          "id": "garder",
+          "libelle": "Garder les règles actuelles"
+        },
+        {
+          "id": "assouplir",
+          "libelle": "Les assouplir, en réautorisant des produits permis ailleurs en Europe"
+        }
+      ],
+      "ordonnee": true,
+      "boussole": true,
+      "reponses": [
+        {
+          "candidat": "augustin-billetdoux",
+          "precision": "Aucun programme écrit trouvé : son site (billetdoux2027.fr) ne contient qu'une vidéo de déclaration, et la presse ne cite que son « capitalisme de service public ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "benoit-mathieu",
+          "precision": "Il dit ne présenter volontairement aucun programme socio-économique : son programme porte seulement sur l'écriture d'une nouvelle Constitution par des citoyens tirés au sort.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christian-collovati",
+          "option": "reduire",
+          "formulation": "Mettre fin aux insecticides néonicotinoïdes et contrôler les importations",
+          "statut": "position",
+          "source": {
+            "nom": "Le Peuple français 2027 (site de campagne de Christian Collovati) — Election présidentielle 2027",
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "francis-lalanne",
+          "precision": "Son programme de campagne (9 points) ne traite pas ce sujet et aucune déclaration écrite lisible n'a été trouvée (ses interviews sont surtout en vidéo).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "joel-cheve",
+          "precision": "Il refuse volontairement de prendre position sur les sujets précis : sa candidature porte seulement sur la « Remontée citoyenne » et la réforme des institutions.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "manolo-mlekuz",
+          "precision": "Son programme porte seulement sur une Assemblée constituante tirée au sort ; il dit vouloir changer la manière de décider, pas les décisions, et ne se prononce pas sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "serge-tinland",
+          "option": "reduire",
+          "formulation": "Réglementer très strictement les insecticides et interdire les néonicotinoïdes",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Environnement",
+            "url": "https://www.sergetinland2027.fr/environnement/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "juan-branco",
+          "precision": "Son programme prévoit d'indemniser les victimes des pesticides, sans mesure sur les règles d'usage.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "antoine-mikolajczak",
+          "option": "garder",
+          "formulation": "Faire respecter en France les avis de l'Anses et les interdictions européennes",
+          "precision": "Son programme ne prévoit pas de nouvelles interdictions.",
+          "statut": "position",
+          "source": {
+            "nom": "Équinoxe (site du parti) — Programme 2027 (page sans date, consultée le 16/12/2026)",
+            "url": "https://parti-equinoxe.fr/programme-2027/",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -2563,6 +3858,7 @@
         }
       ],
       "ordonnee": true,
+      "boussole": true,
       "reponses": [
         {
           "candidat": "jean-luc-melenchon",
@@ -2719,6 +4015,67 @@
               "date": "2026-03-10"
             }
           }
+        },
+        {
+          "candidat": "augustin-billetdoux",
+          "precision": "Aucun programme écrit trouvé : son site (billetdoux2027.fr) ne contient qu'une vidéo de déclaration, et la presse ne cite que son « capitalisme de service public ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "benoit-mathieu",
+          "precision": "Il dit ne présenter volontairement aucun programme socio-économique : son programme porte seulement sur l'écriture d'une nouvelle Constitution par des citoyens tirés au sort.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christian-collovati",
+          "option": "forte-baisse",
+          "formulation": "Ramener l'immigration près de zéro et mettre fin au regroupement familial",
+          "precision": "Rubrique « Immigration ». Il veut aussi mettre fin au droit d'asile et suspendre les visas hors UE pendant six mois.",
+          "statut": "position",
+          "source": {
+            "nom": "Le Peuple français 2027 (site de campagne de Christian Collovati) — Election présidentielle 2027",
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "francis-lalanne",
+          "precision": "Son programme de campagne (9 points) ne traite pas ce sujet et aucune déclaration écrite lisible n'a été trouvée (ses interviews sont surtout en vidéo).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "joel-cheve",
+          "precision": "Il refuse volontairement de prendre position sur les sujets précis : sa candidature porte seulement sur la « Remontée citoyenne » et la réforme des institutions.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "manolo-mlekuz",
+          "precision": "Son programme porte seulement sur une Assemblée constituante tirée au sort ; il dit vouloir changer la manière de décider, pas les décisions, et ne se prononce pas sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "serge-tinland",
+          "precision": "Il dit que la France doit rester « une terre d'accueil » mais veut favoriser le maintien ou le retour des migrants dans leur pays, sans fixer de niveau.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Politique d'immigration",
+            "url": "https://www.sergetinland2027.fr/politique-dimmigration/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "juan-branco",
+          "precision": "Son programme conditionne le regroupement familial, sans dire quel niveau d'immigration il vise.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Les Ruches (mouvement de Juan Branco) — La Voie, programme pour 2027 (page sans date, consultée le 16/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "antoine-mikolajczak",
+          "statut": "sans_position"
         }
       ]
     },
@@ -2742,6 +4099,7 @@
         }
       ],
       "ordonnee": true,
+      "boussole": true,
       "reponses": [
         {
           "candidat": "marine-le-pen",
@@ -2861,6 +4219,62 @@
             "url": "https://lcp.fr/actualites/legislatives-2024-pouvoir-d-achat-immigration-ecole-jordan-bardella-devoile-le-programme",
             "date": "2024-06-24"
           }
+        },
+        {
+          "candidat": "augustin-billetdoux",
+          "precision": "Aucun programme écrit trouvé : son site (billetdoux2027.fr) ne contient qu'une vidéo de déclaration, et la presse ne cite que son « capitalisme de service public ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "benoit-mathieu",
+          "precision": "Il dit ne présenter volontairement aucun programme socio-économique : son programme porte seulement sur l'écriture d'une nouvelle Constitution par des citoyens tirés au sort.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christian-collovati",
+          "option": "restreindre",
+          "formulation": "Ne plus rendre automatiquement français les enfants nés en France de parents étrangers",
+          "statut": "position",
+          "source": {
+            "nom": "Le Peuple français 2027 (site de campagne de Christian Collovati) — Election présidentielle 2027",
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "francis-lalanne",
+          "precision": "Son programme de campagne (9 points) ne traite pas ce sujet et aucune déclaration écrite lisible n'a été trouvée (ses interviews sont surtout en vidéo).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "joel-cheve",
+          "precision": "Il refuse volontairement de prendre position sur les sujets précis : sa candidature porte seulement sur la « Remontée citoyenne » et la réforme des institutions.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "manolo-mlekuz",
+          "precision": "Son programme porte seulement sur une Assemblée constituante tirée au sort ; il dit vouloir changer la manière de décider, pas les décisions, et ne se prononce pas sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "serge-tinland",
+          "option": "garder",
+          "formulation": "Donner de droit la nationalité à toute personne née en France",
+          "precision": "Inscrit dans son projet de Constitution de la « République citoyenne ».",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Constitution de la Ière République citoyenne",
+            "url": "https://www.sergetinland2027.fr/constitution-1ere-republique-citoyenne/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "juan-branco",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "antoine-mikolajczak",
+          "statut": "sans_position"
         }
       ]
     },
@@ -2884,6 +4298,7 @@
         }
       ],
       "ordonnee": true,
+      "boussole": true,
       "reponses": [
         {
           "candidat": "jean-luc-melenchon",
@@ -2944,6 +4359,56 @@
             "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
             "date": "2026-03-03"
           }
+        },
+        {
+          "candidat": "augustin-billetdoux",
+          "precision": "Aucun programme écrit trouvé : son site (billetdoux2027.fr) ne contient qu'une vidéo de déclaration, et la presse ne cite que son « capitalisme de service public ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "benoit-mathieu",
+          "precision": "Il dit ne présenter volontairement aucun programme socio-économique : son programme porte seulement sur l'écriture d'une nouvelle Constitution par des citoyens tirés au sort.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christian-collovati",
+          "option": "supprimer",
+          "formulation": "Supprimer l'aide médicale d'État",
+          "precision": "Ligne de son budget ; ailleurs, le même site parle de « Réduire l'AME ».",
+          "statut": "position",
+          "source": {
+            "nom": "Le Peuple français 2027 (site de campagne de Christian Collovati) — Election présidentielle 2027",
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "francis-lalanne",
+          "precision": "Son programme de campagne (9 points) ne traite pas ce sujet et aucune déclaration écrite lisible n'a été trouvée (ses interviews sont surtout en vidéo).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "joel-cheve",
+          "precision": "Il refuse volontairement de prendre position sur les sujets précis : sa candidature porte seulement sur la « Remontée citoyenne » et la réforme des institutions.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "manolo-mlekuz",
+          "precision": "Son programme porte seulement sur une Assemblée constituante tirée au sort ; il dit vouloir changer la manière de décider, pas les décisions, et ne se prononce pas sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "serge-tinland",
+          "precision": "Son programme ne parle pas de l'AME (il évoque seulement la fin des prestations contributives aux étrangers).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "juan-branco",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "antoine-mikolajczak",
+          "statut": "sans_position"
         }
       ]
     },
@@ -2967,6 +4432,7 @@
         }
       ],
       "ordonnee": true,
+      "boussole": true,
       "reponses": [
         {
           "candidat": "jean-luc-melenchon",
@@ -3085,6 +4551,80 @@
             "url": "https://www.franceinfo.fr/politique/jean-lassalle/",
             "date": "2026-12-14"
           }
+        },
+        {
+          "candidat": "augustin-billetdoux",
+          "precision": "Aucun programme écrit trouvé : son site (billetdoux2027.fr) ne contient qu'une vidéo de déclaration, et la presse ne cite que son « capitalisme de service public ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "benoit-mathieu",
+          "precision": "Il cite le RIC parmi les piliers d'une démocratie qu'il juge souhaitables, mais laisse le contenu de la future Constitution à 500 citoyens tirés au sort.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Benoit Mathieu 2027 (site de campagne) — Le candidat",
+            "url": "https://benoitmathieu2027.fr/le-candidat",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "christian-collovati",
+          "precision": "Son site de campagne ne traite pas ce sujet et aucune autre déclaration n'a été trouvée.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francis-lalanne",
+          "option": "oui",
+          "formulation": "Inscrire le RIC en toutes matières dans la Constitution",
+          "statut": "position",
+          "source": {
+            "nom": "Dieudo Lalanne 2027 (site de campagne de Francis Lalanne) — Le Projet 2027",
+            "url": "https://dieudolalanne2027.com/programme",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "joel-cheve",
+          "precision": "Il ne propose pas le RIC mais une « Remontée citoyenne » qu'il présente comme une alternative, sans se déclarer contre le RIC.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Joël Chevé (site de campagne) — Comprendre Joël Chevé (« Alors comparons ! »)",
+            "url": "https://joelcheve.fr/comparons/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "manolo-mlekuz",
+          "precision": "Il propose un référendum pour lancer puis adopter une nouvelle Constitution, mais ne dit rien d'un RIC permanent ; le contenu des institutions serait décidé par l'assemblée tirée au sort.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "serge-tinland",
+          "option": "oui",
+          "formulation": "Créer un référendum d'initiative populaire à 1 % des électeurs",
+          "precision": "Inscrit dans son projet de Constitution.",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Constitution de la Ière République citoyenne",
+            "url": "https://www.sergetinland2027.fr/constitution-1ere-republique-citoyenne/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "juan-branco",
+          "option": "oui",
+          "formulation": "Créer un référendum d'initiative citoyenne en toutes matières",
+          "statut": "position",
+          "source": {
+            "nom": "Les Ruches (mouvement de Juan Branco) — La Voie, programme pour 2027 (page sans date, consultée le 16/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "antoine-mikolajczak",
+          "precision": "Son programme parle de vote blanc et d'un Sénat tiré au sort, pas de référendum d'initiative citoyenne.",
+          "statut": "sans_position"
         }
       ]
     },
@@ -3108,6 +4648,7 @@
         }
       ],
       "ordonnee": true,
+      "boussole": true,
       "reponses": [
         {
           "candidat": "marine-le-pen",
@@ -3180,6 +4721,71 @@
             "url": "https://www.publicsenat.fr/actualites/politique/hostile-a-la-proportionnelle-bruno-retailleau-necarte-pas-une-demission-du-gouvernement",
             "date": "2025-06-02"
           }
+        },
+        {
+          "candidat": "augustin-billetdoux",
+          "precision": "Aucun programme écrit trouvé : son site (billetdoux2027.fr) ne contient qu'une vidéo de déclaration, et la presse ne cite que son « capitalisme de service public ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "benoit-mathieu",
+          "precision": "Il dit ne présenter volontairement aucun programme socio-économique : son programme porte seulement sur l'écriture d'une nouvelle Constitution par des citoyens tirés au sort.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christian-collovati",
+          "precision": "Son site de campagne ne traite pas ce sujet et aucune autre déclaration n'a été trouvée.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francis-lalanne",
+          "precision": "Son programme de campagne (9 points) ne traite pas ce sujet et aucune déclaration écrite lisible n'a été trouvée (ses interviews sont surtout en vidéo).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "joel-cheve",
+          "precision": "Il refuse volontairement de prendre position sur les sujets précis : sa candidature porte seulement sur la « Remontée citoyenne » et la réforme des institutions.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "manolo-mlekuz",
+          "precision": "Le mode d'élection serait fixé par la future Constitution écrite par des citoyens tirés au sort ; il ne se prononce pas lui-même.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "serge-tinland",
+          "option": "partielle",
+          "formulation": "Élire les députés à la proportionnelle avec une prime au premier parti",
+          "precision": "Une « proportionnelle ajustée » avec prime majoritaire, inscrite dans son projet de Constitution.",
+          "statut": "position",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Constitution de la Ière République citoyenne",
+            "url": "https://www.sergetinland2027.fr/constitution-1ere-republique-citoyenne/",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "juan-branco",
+          "option": "partielle",
+          "formulation": "Élire 200 députés à la proportionnelle et les autres au scrutin uninominal",
+          "precision": "Les autres députés seraient élus au scrutin uninominal à un tour.",
+          "statut": "position",
+          "source": {
+            "nom": "Les Ruches (mouvement de Juan Branco) — La Voie, programme pour 2027 (page sans date, consultée le 16/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "candidat": "antoine-mikolajczak",
+          "option": "partielle",
+          "formulation": "Élire les députés par un scrutin mixte, en partie à la proportionnelle",
+          "statut": "position",
+          "source": {
+            "nom": "Équinoxe (site du parti) — Programme 2027 (page sans date, consultée le 16/12/2026)",
+            "url": "https://parti-equinoxe.fr/programme-2027/",
+            "date": "2026-12-16"
+          }
         }
       ]
     },
@@ -3203,6 +4809,7 @@
         }
       ],
       "ordonnee": false,
+      "boussole": true,
       "reponses": [
         {
           "candidat": "marine-le-pen",
@@ -3309,6 +4916,49 @@
             "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8280",
             "date": "2026-07-15"
           }
+        },
+        {
+          "candidat": "augustin-billetdoux",
+          "precision": "Aucun programme écrit trouvé : son site (billetdoux2027.fr) ne contient qu'une vidéo de déclaration, et la presse ne cite que son « capitalisme de service public ».",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "benoit-mathieu",
+          "precision": "Il dit ne présenter volontairement aucun programme socio-économique : son programme porte seulement sur l'écriture d'une nouvelle Constitution par des citoyens tirés au sort.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "christian-collovati",
+          "precision": "Son site de campagne ne traite pas ce sujet et aucune autre déclaration n'a été trouvée.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "francis-lalanne",
+          "precision": "Son programme de campagne (9 points) ne traite pas ce sujet et aucune déclaration écrite lisible n'a été trouvée (ses interviews sont surtout en vidéo).",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "joel-cheve",
+          "precision": "Il refuse volontairement de prendre position sur les sujets précis : sa candidature porte seulement sur la « Remontée citoyenne » et la réforme des institutions.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "manolo-mlekuz",
+          "precision": "Son programme porte seulement sur une Assemblée constituante tirée au sort ; il dit vouloir changer la manière de décider, pas les décisions, et ne se prononce pas sur ce sujet.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "serge-tinland",
+          "precision": "Ni son programme ni son projet de Constitution ne parlent de la fin de vie.",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "juan-branco",
+          "statut": "sans_position"
+        },
+        {
+          "candidat": "antoine-mikolajczak",
+          "statut": "sans_position"
         }
       ]
     }

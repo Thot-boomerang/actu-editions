@@ -12,7 +12,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/marine-le-pen.jpg",
       "echelle": 8.8,
       "famille": "extreme_droite",
-      "methode_echelle": "experts"
+      "methode_echelle": "experts",
+      "nb_casseroles": 5
     },
     {
       "id": "jean-luc-melenchon",
@@ -24,7 +25,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/jean-luc-melenchon.jpg",
       "echelle": 0.8,
       "famille": "gauche",
-      "methode_echelle": "experts"
+      "methode_echelle": "experts",
+      "nb_casseroles": 5
     },
     {
       "id": "david-lisnard",
@@ -36,7 +38,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/david-lisnard.jpg",
       "echelle": 7.5,
       "famille": "droite",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 1
     },
     {
       "id": "raphael-glucksmann",
@@ -48,7 +51,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/raphael-glucksmann.jpg",
       "echelle": 3.5,
       "famille": "centre_gauche",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 1
     },
     {
       "id": "edouard-philippe",
@@ -60,7 +64,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/edouard-philippe.jpg",
       "echelle": 6.6,
       "famille": "centre_droit",
-      "methode_echelle": "experts"
+      "methode_echelle": "experts",
+      "nb_casseroles": 4
     },
     {
       "id": "bruno-retailleau",
@@ -72,7 +77,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/bruno-retailleau.jpg",
       "echelle": 7.7,
       "famille": "droite",
-      "methode_echelle": "experts"
+      "methode_echelle": "experts",
+      "nb_casseroles": 3
     },
     {
       "id": "eric-zemmour",
@@ -84,7 +90,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/eric-zemmour.jpg",
       "echelle": 9.7,
       "famille": "extreme_droite",
-      "methode_echelle": "experts"
+      "methode_echelle": "experts",
+      "nb_casseroles": 5
     },
     {
       "id": "gabriel-attal",
@@ -96,7 +103,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/gabriel-attal.jpg",
       "echelle": 6.3,
       "famille": "centre",
-      "methode_echelle": "experts"
+      "methode_echelle": "experts",
+      "nb_casseroles": 0
     },
     {
       "id": "dominique-de-villepin",
@@ -108,7 +116,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/dominique-de-villepin.jpg",
       "echelle": 5.0,
       "famille": "centre",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 4
     },
     {
       "id": "teddy-riner",
@@ -120,7 +129,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/teddy-riner.jpg",
       "echelle": 6.5,
       "famille": "centre",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 3
     },
     {
       "id": "nicolas-dupont-aignan",
@@ -132,7 +142,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/nicolas-dupont-aignan.jpg",
       "echelle": 8.5,
       "famille": "droite",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 1
     },
     {
       "id": "fabien-roussel",
@@ -144,7 +155,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/fabien-roussel.jpg",
       "echelle": 1.7,
       "famille": "gauche_radicale",
-      "methode_echelle": "experts"
+      "methode_echelle": "experts",
+      "nb_casseroles": 1
     },
     {
       "id": "natacha-polony",
@@ -156,7 +168,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/natacha-polony.jpg",
       "echelle": 5.0,
       "famille": "inclassable",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 1
     },
     {
       "id": "nathalie-arthaud",
@@ -168,7 +181,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/nathalie-arthaud.jpg",
       "echelle": 0.5,
       "famille": "extreme_gauche",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 0
     },
     {
       "id": "anasse-kazib",
@@ -180,7 +194,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/anasse-kazib.jpg",
       "echelle": 0.5,
       "famille": "extreme_gauche",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 1
     },
     {
       "id": "antoine-mikolajczak",
@@ -192,7 +207,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/antoine-mikolajczak.jpg",
       "echelle": 3.5,
       "famille": "gauche",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 0
     },
     {
       "id": "augustin-billetdoux",
@@ -203,7 +219,8 @@
       "statut": "declare",
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/augustin-billetdoux.jpg",
       "echelle": null,
-      "famille": "inclassable"
+      "famille": "inclassable",
+      "nb_casseroles": 0
     },
     {
       "id": "benjamin-lucas",
@@ -215,7 +232,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/benjamin-lucas.jpg",
       "echelle": 1.5,
       "famille": "gauche",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 0
     },
     {
       "id": "benoit-mathieu",
@@ -226,7 +244,8 @@
       "statut": "declare",
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/benoit-mathieu.jpg",
       "echelle": null,
-      "famille": "inclassable"
+      "famille": "inclassable",
+      "nb_casseroles": 0
     },
     {
       "id": "bernard-cazeneuve",
@@ -238,7 +257,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/bernard-cazeneuve.jpg",
       "echelle": 4.0,
       "famille": "centre_gauche",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 2
     },
     {
       "id": "bruno-le-maire",
@@ -250,7 +270,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/bruno-le-maire.jpg",
       "echelle": 7.0,
       "famille": "centre_droit",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 0
     },
     {
       "id": "christian-collovati",
@@ -261,7 +282,8 @@
       "statut": "declare",
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/christian-collovati.jpg",
       "echelle": null,
-      "famille": "inclassable"
+      "famille": "inclassable",
+      "nb_casseroles": 0
     },
     {
       "id": "christine-lagarde",
@@ -272,7 +294,8 @@
       "statut": "pressenti",
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/christine-lagarde.jpg",
       "echelle": null,
-      "famille": "inclassable"
+      "famille": "inclassable",
+      "nb_casseroles": 4
     },
     {
       "id": "clara-egger",
@@ -283,7 +306,8 @@
       "statut": "declare",
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/clara-egger.jpg",
       "echelle": null,
-      "famille": "inclassable"
+      "famille": "inclassable",
+      "nb_casseroles": 0
     },
     {
       "id": "clementine-autain",
@@ -295,7 +319,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/clementine-autain.jpg",
       "echelle": 1.0,
       "famille": "gauche",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 0
     },
     {
       "id": "delphine-batho",
@@ -307,7 +332,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/delphine-batho.jpg",
       "echelle": 3.0,
       "famille": "centre_gauche",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 1
     },
     {
       "id": "elisabeth-borne",
@@ -319,7 +345,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/elisabeth-borne.jpg",
       "echelle": 6.3,
       "famille": "centre",
-      "methode_echelle": "experts"
+      "methode_echelle": "experts",
+      "nb_casseroles": 2
     },
     {
       "id": "emmanuel-maurel",
@@ -331,7 +358,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/emmanuel-maurel.jpg",
       "echelle": 2.5,
       "famille": "gauche",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 0
     },
     {
       "id": "erwan-rohou",
@@ -343,7 +371,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/erwan-rohou.jpg",
       "echelle": 4.5,
       "famille": "centre",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 0
     },
     {
       "id": "florian-philippot",
@@ -355,7 +384,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/florian-philippot.jpg",
       "echelle": 8.8,
       "famille": "droite",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 3
     },
     {
       "id": "francis-lalanne",
@@ -367,7 +397,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/francis-lalanne.jpg",
       "echelle": 5.0,
       "famille": "inclassable",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 5
     },
     {
       "id": "francois-asselineau",
@@ -379,7 +410,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/francois-asselineau.jpg",
       "echelle": 5.0,
       "famille": "inclassable",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 1
     },
     {
       "id": "francois-hollande",
@@ -391,7 +423,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/francois-hollande.jpg",
       "echelle": 3.5,
       "famille": "centre_gauche",
-      "methode_echelle": "experts"
+      "methode_echelle": "experts",
+      "nb_casseroles": 1
     },
     {
       "id": "francois-ruffin",
@@ -403,7 +436,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/francois-ruffin.jpg",
       "echelle": 1.5,
       "famille": "gauche",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 0
     },
     {
       "id": "gilles-platret",
@@ -415,7 +449,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/gilles-platret.jpg",
       "echelle": 8.0,
       "famille": "droite",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 0
     },
     {
       "id": "jean-lassalle",
@@ -427,7 +462,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/jean-lassalle.jpg",
       "echelle": 5.0,
       "famille": "centre",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 3
     },
     {
       "id": "jean-francois-legendre",
@@ -439,7 +475,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/jean-francois-legendre.jpg",
       "echelle": 5.0,
       "famille": "centre",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 0
     },
     {
       "id": "jerome-guedj",
@@ -451,7 +488,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/jerome-guedj.jpg",
       "echelle": 3.5,
       "famille": "centre_gauche",
-      "methode_echelle": "experts"
+      "methode_echelle": "experts",
+      "nb_casseroles": 0
     },
     {
       "id": "joel-cheve",
@@ -462,7 +500,8 @@
       "statut": "declare",
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/joel-cheve.jpg",
       "echelle": null,
-      "famille": "inclassable"
+      "famille": "inclassable",
+      "nb_casseroles": 0
     },
     {
       "id": "jordan-bardella",
@@ -474,7 +513,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/jordan-bardella.jpg",
       "echelle": 8.8,
       "famille": "extreme_droite",
-      "methode_echelle": "experts"
+      "methode_echelle": "experts",
+      "nb_casseroles": 3
     },
     {
       "id": "juan-branco",
@@ -486,7 +526,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/juan-branco.jpg",
       "echelle": 1.7,
       "famille": "gauche_radicale",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 3
     },
     {
       "id": "karim-bouamrane",
@@ -498,7 +539,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/karim-bouamrane.jpg",
       "echelle": 3.5,
       "famille": "centre_gauche",
-      "methode_echelle": "experts"
+      "methode_echelle": "experts",
+      "nb_casseroles": 0
     },
     {
       "id": "lydie-massard",
@@ -510,7 +552,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/lydie-massard.jpg",
       "echelle": 3.0,
       "famille": "gauche",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 0
     },
     {
       "id": "manolo-mlekuz",
@@ -521,7 +564,8 @@
       "statut": "declare",
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/manolo-mlekuz.jpg",
       "echelle": null,
-      "famille": "inclassable"
+      "famille": "inclassable",
+      "nb_casseroles": 0
     },
     {
       "id": "marine-tondelier",
@@ -533,7 +577,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/marine-tondelier.jpg",
       "echelle": 2.3,
       "famille": "centre_gauche",
-      "methode_echelle": "experts"
+      "methode_echelle": "experts",
+      "nb_casseroles": 0
     },
     {
       "id": "matthieu-pigasse",
@@ -545,7 +590,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/matthieu-pigasse.jpg",
       "echelle": 2.0,
       "famille": "gauche_radicale",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 1
     },
     {
       "id": "mira-markovic",
@@ -556,7 +602,8 @@
       "statut": "declare",
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/mira-markovic.jpg",
       "echelle": null,
-      "famille": "inclassable"
+      "famille": "inclassable",
+      "nb_casseroles": 0
     },
     {
       "id": "olivier-becht",
@@ -568,7 +615,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/olivier-becht.jpg",
       "echelle": 6.5,
       "famille": "centre",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 0
     },
     {
       "id": "olivier-faure",
@@ -580,7 +628,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/olivier-faure.jpg",
       "echelle": 3.5,
       "famille": "centre_gauche",
-      "methode_echelle": "experts"
+      "methode_echelle": "experts",
+      "nb_casseroles": 0
     },
     {
       "id": "philippe-poutou",
@@ -592,7 +641,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/philippe-poutou.jpg",
       "echelle": 0.5,
       "famille": "extreme_gauche",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 0
     },
     {
       "id": "segolene-royal",
@@ -604,7 +654,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/segolene-royal.jpg",
       "echelle": 3.5,
       "famille": "centre_gauche",
-      "methode_echelle": "experts"
+      "methode_echelle": "experts",
+      "nb_casseroles": 0
     },
     {
       "id": "selma-labib",
@@ -616,7 +667,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/selma-labib.jpg",
       "echelle": 0.5,
       "famille": "extreme_gauche",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 0
     },
     {
       "id": "serge-tinland",
@@ -627,7 +679,8 @@
       "statut": "declare",
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/serge-tinland.jpg",
       "echelle": null,
-      "famille": "inclassable"
+      "famille": "inclassable",
+      "nb_casseroles": 0
     },
     {
       "id": "sylvain-durif",
@@ -638,7 +691,8 @@
       "statut": "declare",
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/sylvain-durif.jpg",
       "echelle": null,
-      "famille": "inclassable"
+      "famille": "inclassable",
+      "nb_casseroles": 0
     },
     {
       "id": "thierry-breton",
@@ -650,7 +704,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/thierry-breton.jpg",
       "echelle": 6.5,
       "famille": "centre",
-      "methode_echelle": "estimation"
+      "methode_echelle": "estimation",
+      "nb_casseroles": 1
     },
     {
       "id": "xavier-bertrand",
@@ -662,7 +717,8 @@
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/xavier-bertrand.jpg",
       "echelle": 7.7,
       "famille": "droite",
-      "methode_echelle": "experts"
+      "methode_echelle": "experts",
+      "nb_casseroles": 0
     }
   ]
 }
