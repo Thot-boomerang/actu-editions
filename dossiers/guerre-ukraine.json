@@ -95,6 +95,14 @@
     {
       "date": "2026-12-14",
       "evenement": "Ouverture du G20 à Miami : Poutine y participe par vidéo, Zelensky n'est pas invité."
+    },
+    {
+      "date": "2026-12-15",
+      "evenement": "Premier volet du plus grand échange de prisonniers depuis le début de la guerre : 500 prisonniers de chaque camp, à la frontière biélorusse (BBC). Frappes russes sur Kiev : au moins sept morts (franceinfo) ; la déclaration finale du G20 ne mentionne pas l'Ukraine."
+    },
+    {
+      "date": "2026-12-16",
+      "evenement": "Zelensky à Paris pour une réunion sur le projet d'intercepteur antibalistique « Freyja » avec une dizaine de pays ; second volet attendu de l'échange de prisonniers (plus de 3 000 personnes au total, selon la BBC)."
     }
   ],
   "enjeux": [
@@ -104,7 +112,7 @@
     },
     {
       "titre": "Les garanties de sécurité",
-      "texte": "Sans protection solide après un accord, Kiev craint une nouvelle attaque russe. Washington évoque une garantie inspirée de l'article 5 de l'OTAN ; les Européens veulent y être associés."
+      "texte": "Sans protection solide après un accord, Kiev craint une nouvelle attaque russe. Washington évoque une garantie inspirée de l'article 5 de l'OTAN ; les Européens veulent y être associés."
     },
     {
       "titre": "La protection des civils et de l'énergie",
@@ -115,7 +123,7 @@
       "texte": "L'UE finance l'essentiel de l'aide à l'Ukraine mais reste en marge des discussions entre Washington et Moscou. Sa capacité à peser est en jeu."
     },
     {
-      "titre": "Des trêves qui tiennent ?",
+      "titre": "Des trêves qui tiennent ?",
       "texte": "Les trêves des fêtes et l'échange de prisonniers seront un test de confiance. Lors de précédentes trêves, chaque camp a accusé l'autre de violations."
     }
   ],
@@ -177,7 +185,7 @@
       "date": "2026-12-11"
     },
     {
-      "nom": "franceinfo — Avant le G20, Zelensky appelle à « ne pas oublier » que la Russie est l'agresseur",
+      "nom": "franceinfo — Avant le G20, Zelensky appelle à « ne pas oublier » que la Russie est l'agresseur",
       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/avant-le-g20-volodymyr-zelensky-appelle-a-ne-pas-oublier-que-la-russie-est-l-agresseur-en-ukraine_8327706.html",
       "date": "2026-12-13"
     },
@@ -187,15 +195,20 @@
       "date": "2026-12-09"
     },
     {
-      "nom": "franceinfo — La France « regrette que la Russie continue de se dérober »",
+      "nom": "franceinfo — La France « regrette que la Russie continue de se dérober »",
       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/prete-a-la-reprise-des-negociations-de-paix-en-ukraine-la-france-regrette-que-la-russie-continue-de-se-derober-selon-emmanuel-macron_8324031.html",
       "date": "2026-12-10"
     },
     {
-      "nom": "franceinfo — Macron dit avoir insisté auprès de Trump sur le « soutien » à l'Ukraine",
+      "nom": "franceinfo — Macron dit avoir insisté auprès de Trump sur le « soutien » à l'Ukraine",
       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/emmanuel-macron-dit-avoir-insiste-aupres-de-donald-trump-sur-le-soutien-a-l-ukraine-en-amont-du-g20_8328315.html",
       "date": "2026-12-14"
+    },
+    {
+      "nom": "BBC — Russia and Ukraine begin largest prisoner exchange of the war",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+      "date": "2026-12-15"
     }
   ],
-  "mis_a_jour": "2026-12-14T13:00:00+01:00"
+  "mis_a_jour": "2026-12-16T11:30:00+01:00"
 }
