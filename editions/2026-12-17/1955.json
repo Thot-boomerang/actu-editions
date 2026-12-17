@@ -1,0 +1,571 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-1955",
+  "creneau": "1955",
+  "publie_le": "2026-12-17T19:35:00+01:00",
+  "titre_edition": "Le point du soir",
+  "notification": {
+    "titre": "Le Congrès défie Trump sur Epstein",
+    "texte": "La Chambre annule son veto par 415 voix contre 5. Le Sénat doit encore voter.",
+    "presidentielle": "Le mouvement L'Après, fondé par des exclus de LFI, appelle à voter pour lui à la présidentielle.",
+    "monde": "La Chambre annule son veto par 415 voix contre 5. Le Sénat doit encore voter."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-17-1955-1",
+      "rubrique": "monde",
+      "titre": "Le Congrès défie Trump sur Epstein",
+      "texte": "La Chambre annule son veto par 415 voix contre 5. Le Sénat doit encore voter.",
+      "article_id": "2026-12-17-trump-veto-epstein"
+    },
+    {
+      "id": "2026-12-17-1955-2",
+      "rubrique": "presidentielle",
+      "titre": "Les anciens Insoumis soutiennent Mélenchon",
+      "texte": "Le mouvement L'Après, fondé par des exclus de LFI, appelle à voter pour lui à la présidentielle.",
+      "article_id": "2026-12-17-l-apres-melenchon"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Le Congrès défie Trump sur Epstein",
+      "texte": "La Chambre a voté 415 voix contre 5 pour annuler le veto de Trump sur la loi de transparence. Le Sénat doit encore voter, son vote avait commencé jeudi.",
+      "article_id": "2026-12-17-trump-veto-epstein",
+      "date": "2026-12-17T17:27:00+01:00"
+    },
+    {
+      "titre": "Les anciens Insoumis soutiennent Mélenchon",
+      "texte": "L'Après, fondé par Corbière, Garrido et Autain, appelle à voter pour lui après une consultation (plus de 67 % des participants). LFI ne les a pas intégrés à son accord.",
+      "article_id": "2026-12-17-l-apres-melenchon",
+      "date": "2026-12-17T16:11:51+01:00"
+    },
+    {
+      "titre": "Hommage à Kolinka : la polémique sur le RN",
+      "texte": "Deux élus du RN étaient aux Invalides malgré la demande de la famille. Macron a dénoncé les « assassins de mémoire ».",
+      "article_id": "2026-12-14-kolinka-hommage-rn",
+      "date": "2026-12-17T18:30:02+01:00"
+    },
+    {
+      "titre": "TikTok : 1,91 milliard d'euros d'amende",
+      "texte": "La Commission européenne sanctionne la « conception addictive » de TikTok, qui fera appel. Un plan d'action est exigé avant mai 2027.",
+      "article_id": "2026-12-17-tiktok-amende-dsa",
+      "date": "2026-12-17T12:04:38+01:00"
+    },
+    {
+      "titre": "Bayrou relaxé en appel",
+      "texte": "François Bayrou est de nouveau relaxé dans l'affaire des assistants d'eurodéputés du MoDem. Le parquet avait requis deux ans avec sursis.",
+      "article_id": "2026-12-17-bayrou-relaxe-appel",
+      "date": "2026-12-17T13:52:05+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-14-le-pen-cassation-qpc",
+      "rubrique": "coulisses",
+      "importance": 1,
+      "titre": "Marine Le Pen : la Cour de cassation rejette ses QPC, son pourvoi sera examiné le 4 mars, décision attendue début avril",
+      "chapo": "La Cour de cassation n'a pas transmis au Conseil constitutionnel les 11 questions posées par la candidate du RN. Elle saura donc avant le premier tour si sa condamnation devient définitive.",
+      "resume": "Mercredi 16 décembre, la Cour de cassation a décidé de ne pas transmettre au Conseil constitutionnel les 11 questions prioritaires de constitutionnalité (QPC) déposées dans l'affaire des assistants d'eurodéputés du Front national. L'examen du pourvoi de Marine Le Pen aura lieu le **4 mars 2027**, selon le calendrier de la Cour, et la décision doit être rendue début avril, quelques jours avant le premier tour (franceinfo).\n\nMarine Le Pen espérait repousser son calendrier judiciaire après la présidentielle. Condamnée en appel en juillet pour détournement de fonds publics européens, elle a écopé de trois ans de prison dont un an ferme aménageable sous bracelet électronique, de 100 000 euros d'amende et de 45 mois d'inéligibilité (dont 15 ferme). Son pourvoi suspend la peine, ce qui lui permet de faire campagne.\n\nSi la Cour confirme la décision d'appel, la condamnation devient définitive ; si elle la casse, un nouveau procès pourrait avoir lieu. Selon franceinfo, Marine Le Pen a jusqu'au 4 mars pour décider de renoncer ou non à son pourvoi, quitte à faire campagne avec un bracelet électronique. Jeudi 17 décembre au matin, de retour de La Réunion, elle ne s'était pas encore exprimée sur la décision de la Cour.\n\nLe premier à réagir a été son rival Jean-Luc Mélenchon, candidat de La France insoumise : « Tout le monde sait ce qui me sépare de Madame Le Pen, mais pas au point d'accepter que, par exemple, l'élection soit prise en charge par la justice ».",
+      "pour_comprendre": "La **Cour de cassation** ne rejuge pas les faits : elle vérifie que le droit a été correctement appliqué. Si elle rejette le pourvoi, la condamnation devient définitive.\n\nUne **QPC** permet à un justiciable de contester la conformité à la Constitution d'une loi qui lui est appliquée. Le juge décide d'abord si la question est « nouvelle ou sérieuse » avant de la transmettre au Conseil constitutionnel. Ici, la Cour a refusé de les transmettre : le calendrier prévu le 4 mars est donc maintenu.\n\nL'**inéligibilité** interdit de se présenter à une élection. C'est le **Conseil constitutionnel** qui publie la liste officielle des candidats à la présidentielle, après vérification des parrainages.",
+      "citations": [
+        {
+          "texte": "Ça risque de peser d'une manière qui n'est pas juste sur le vote",
+          "auteur": "Jean-Luc Mélenchon, candidat de La France insoumise",
+          "source": {
+            "nom": "franceinfo — « Ça risque de peser d'une manière qui n'est pas juste sur le vote » : Jean-Luc Mélenchon réagit au revers judiciaire de Marine Le Pen",
+            "url": "https://www.franceinfo.fr/politique/marine-le-pen/ca-risque-de-peser-d-une-maniere-qui-n-est-pas-juste-sur-le-vote-jean-luc-melenchon-reagit-au-revers-judiciaire-de-marine-le-pen_8333160.html",
+            "date": "2026-12-17"
+          }
+        },
+        {
+          "texte": "Je serai candidate à la présidentielle",
+          "auteur": "Marine Le Pen, candidate du RN (déclaration faite avant la décision de la Cour)",
+          "source": {
+            "nom": "franceinfo — Marine Le Pen reste sous pression judiciaire à quelques mois de l'élection présidentielle",
+            "url": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-reste-sous-pression-judiciaire-a-quelques-mois-de-l-election-presidentielle_8333049.html",
+            "date": "2026-12-17"
+          }
+        }
+      ],
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Affaire des assistants d'eurodéputés du FN : le pourvoi en cassation de Marine Le Pen sera examiné le 4 mars",
+          "url": "https://www.franceinfo.fr/politique/marine-le-pen/affaire-des-assistants-d-eurodeputes-du-fn-le-pourvoi-en-cassation-de-marine-le-pen-sera-examine-le-4-mars_8332653.html",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "franceinfo — Marine Le Pen reste sous pression judiciaire à quelques mois de l'élection présidentielle",
+          "url": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-reste-sous-pression-judiciaire-a-quelques-mois-de-l-election-presidentielle_8333049.html",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "franceinfo — Jean-Luc Mélenchon réagit au revers judiciaire de Marine Le Pen",
+          "url": "https://www.franceinfo.fr/politique/marine-le-pen/ca-risque-de-peser-d-une-maniere-qui-n-est-pas-juste-sur-le-vote-jean-luc-melenchon-reagit-au-revers-judiciaire-de-marine-le-pen_8333160.html",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "RFI — France : la QPC de Marine Le Pen rejetée, audience au fond le 4 mars 2027",
+          "url": "https://www.rfi.fr/fr/france/20261216-france-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-audience-au-fond-le-4-mars",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "Le Monde — Affaire des assistants parlementaires du FN : les QPC déposées par Marine Le Pen et le RN écartées par la Cour de cassation",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html",
+          "date": "2026-12-16"
+        }
+      ],
+      "publie_le": "2026-12-16T21:34:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-14-kolinka-hommage-rn",
+      "rubrique": "campagne",
+      "importance": 1,
+      "titre": "Hommage national à Ginette Kolinka : deux élus RN présents aux Invalides, Macron s'en prend aux « assassins de mémoire »",
+      "chapo": "La cérémonie a eu lieu jeudi 17 décembre. La présence de deux élus du RN, malgré le refus de la famille, a fait polémique ; interrogé sur l'absence du petit-fils de la rescapée, Sébastien Chenu n'a pas répondu directement.",
+      "resume": "Jeudi 17 décembre, la France a rendu un hommage national à Ginette Kolinka, rescapée d'Auschwitz-Birkenau morte le 9 décembre, aux Invalides à Paris. Son cercueil a quitté la cour au son d'« Un autre monde », du groupe Téléphone, selon franceinfo.\n\nEmmanuel Macron a dénoncé les « assassins de mémoire » et rappelé des propos de Jean-Marie Le Pen sur les chambres à gaz, présentées comme « un point de détail de l'histoire », selon France 24 et franceinfo. Deux élus du Rassemblement national (RN) étaient présents, dont le député Sébastien Chenu, selon franceinfo et Le Monde. Le parti affirmait avoir été invité au titre du protocole républicain ; la famille avait demandé qu'il n'y soit pas.\n\nLa présence de ces élus fait polémique. Interrogé par franceinfo sur l'absence de Roman Kolinka, petit-fils de la rescapée, Sébastien Chenu « botte en touche », écrit la chaîne. Dans la nuit de mercredi à jeudi, des étudiants de l'Union des étudiants juifs de France avaient couvert le siège du RN d'affiches portant des phrases de Ginette Kolinka.",
+      "pour_comprendre": "Un **hommage national** est une cérémonie officielle organisée par l'État, ici aux Invalides à Paris. Ginette Kolinka était une rescapée de la Shoah, déportée au camp d'Auschwitz-Birkenau.\n\nLe **Rassemblement national** (RN, classé à l'extrême droite) a des députés à l'Assemblée nationale ; Sébastien Chenu préside son groupe. Les députés sont invités aux cérémonies officielles, ce qui explique la polémique.",
+      "citations": [],
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Hommage à Ginette Kolinka : le malaise des élus RN face à la presse",
+          "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-le-malaise-des-elus-rn-face-a-la-presse_8333979.html",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "Le Monde — Hommage national à Ginette Kolinka : des personnalités politiques, dont des élus RN, étaient présentes aux Invalides",
+          "url": "https://www.lemonde.fr/politique/video/2026/12/17/hommage-national-a-ginette-kolinka-les-personnalites-presentes-a-la-ceremonie_6822539_823448.html",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "franceinfo — « Le RN n'a pas sa place » : l'UEJF colle des affiches au siège du parti pour dénoncer sa présence à l'hommage national",
+          "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/reportage-le-rn-n-a-pas-sa-place-l-uejf-colle-des-affiches-au-siege-du-parti-pour-denoncer-sa-presence-a-l-hommage-national-rendu-a-ginette-kolinka_8332956.html",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "20 Minutes — EN DIRECT Présidentielle 2027 : Hollande laisse sa chance à Glucksmann… (hommage à Ginette Kolinka)",
+          "url": "https://www.20minutes.fr/politique/4270585-20261217-direct-presidentielle-2027-incertitude-candidature-pen-va-planer-moins-jusqu-4-mars",
+          "date": "2026-12-17"
+        }
+      ],
+      "publie_le": "2026-12-17T18:30:02+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-17-hollande-decisions-janvier",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "François Hollande, sans être candidat, annonce « des décisions à prendre » à la fin de janvier ; il dit ne pas vouloir entraver Raphaël Glucksmann",
+      "chapo": "L'ancien président poursuit ses déplacements sans déclarer de candidature. Il laisse à Raphaël Glucksmann le temps de prouver sa dynamique.",
+      "resume": "Mercredi 16 décembre à Sarcelles (Val-d'Oise), François Hollande a clos un forum pour des jeunes en recherche d'emploi, en allant de stand en stand, entouré de journalistes et de quelques jeunes dont certains avaient à peine six ans quand il a quitté l'Élysée. Interrogé sur une candidature, il a seulement glissé : « À la fin de janvier, il y aura des décisions à prendre ». Il avait évoqué février il y a quelques semaines (20 Minutes).\n\nRaphaël Glucksmann, eurodéputé et vainqueur de la primaire de la gauche sociale-démocrate, doit le convaincre qu'il est « dans une dynamique ». Il recueillait 13 % des intentions de vote au premier tour dans un sondage Elabe publié samedi 12 décembre, contre 8 % pour François Hollande testé à sa place dans une configuration comparable. Une enquête Ifop parue mercredi le crédite de 11,5 % à 15,5 % selon les configurations. Mercredi soir sur BFM, François Hollande a dit que si Raphaël Glucksmann « peut arriver au second tour, je ne vais pas moi-même entraver cette dynamique », mais que si personne n'opère le rassemblement au centre, « nous verrons bien ».\n\nL'ancien président s'écarte de la ligne du Parti socialiste : il propose de porter l'âge légal de départ à la retraite à 63 ans, quand le PS veut revenir à 62 ans, et de relever progressivement la TVA de 20 à 24 %. Une élue socialiste interrogée par l'AFP estime que sa présence sur le terrain « crée du brouillage ».",
+      "pour_comprendre": "François Hollande a été président de la République de 2012 à 2017 ; il est aujourd'hui député de Corrèze. Il figure parmi les personnalités « pressenties » à la présidentielle : il n'a pas déclaré de candidature.\n\nUn sondage est une photographie à un moment donné, pas une prévision : les scores varient selon l'institut et la liste de candidats testés (l'« hypothèse »).",
+      "citations": [
+        {
+          "texte": "À la fin de janvier, il y aura des décisions à prendre",
+          "auteur": "François Hollande, ancien président de la République",
+          "source": {
+            "nom": "20 Minutes — François Hollande poursuit sa vraie-fausse campagne",
+            "url": "https://www.20minutes.fr/politique/4270605-20261217-presidentielle-2027-decisions-prendre-francois-hollande-poursuit-vraie-fausse-campagne",
+            "date": "2026-12-17"
+          }
+        }
+      ],
+      "candidats": [
+        "francois-hollande",
+        "raphael-glucksmann"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — François Hollande poursuit sa vraie-fausse campagne",
+          "url": "https://www.20minutes.fr/politique/4270605-20261217-presidentielle-2027-decisions-prendre-francois-hollande-poursuit-vraie-fausse-campagne",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "20 Minutes — EN DIRECT Présidentielle 2027 : Hollande laisse sa chance à Glucksmann…",
+          "url": "https://www.20minutes.fr/politique/4270585-20261217-direct-presidentielle-2027-incertitude-candidature-pen-va-planer-moins-jusqu-4-mars",
+          "date": "2026-12-17"
+        }
+      ],
+      "publie_le": "2026-12-17T09:54:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-17-l-apres-melenchon",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Les anciens Insoumis de L'Après appellent à voter pour Jean-Luc Mélenchon",
+      "chapo": "Le mouvement fondé par Alexis Corbière, Raquel Garrido et Clémentine Autain, écartés de La France insoumise, a officialisé jeudi 17 décembre son soutien au candidat, après une consultation de ses adhérents.",
+      "resume": "Jeudi 17 décembre, L'Après a publié un communiqué appelant à voter pour Jean-Luc Mélenchon à la présidentielle, selon Le Figaro. Plus de 67 % des adhérents ayant participé à une consultation interne ont choisi cette option. Le mouvement promet « des moyens, du matériel » pour mettre cette décision en œuvre, « sans taire nos critiques ».\n\nL'Après a été fondé en juillet 2024 par des élus écartés ou partis de La France insoumise (LFI), dont Alexis Corbière, Raquel Garrido, Clémentine Autain, Danielle Simonnet et Hendrik Davi. Selon Le Figaro, ils ne figurent pas dans l'accord législatif conclu entre LFI et les Écologistes, qui attribue 95 circonscriptions aux Écologistes.\n\nLe journal rapporte qu'ils avaient demandé fin novembre à Manuel Bompard, coordinateur de LFI, une rencontre sur une coalition présidentielle, et que celui-ci avait décliné. Un cadre insoumis cité par Le Figaro, anonyme : « Il n'y a pas de raisons de les réintégrer ».",
+      "pour_comprendre": "La **France insoumise** (LFI) est le mouvement de Jean-Luc Mélenchon, candidat à la présidentielle. Plusieurs de ses anciens députés l'ont quitté ou en ont été écartés ; **L'Après** est le mouvement qu'ils ont fondé en 2024. Un appel à voter pour un candidat n'est pas une alliance : LFI n'a pas accepté de les accueillir.",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro — Autain, Corbière, Garrido… Les anciens Insoumis, « purgés » de LFI, se rangent quand même derrière Mélenchon",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/autain-corbiere-garrido-les-anciens-insoumis-purges-de-lfi-se-rangent-quand-meme-derriere-melenchon-20261217",
+          "date": "2026-12-17"
+        }
+      ],
+      "publie_le": "2026-12-17T16:11:51+01:00",
+      "citations": [],
+      "dossiers": [],
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-17-philippe-gironde",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Édouard Philippe en Gironde : des petites salles, un ton mesuré et le contraste avec David Lisnard",
+      "chapo": "Le candidat Horizons, à la peine dans les sondages, continue la campagne sur le terrain, sans grand meeting. Certains de ses cadres voudraient qu'il « se lâche » davantage.",
+      "resume": "Mercredi 16 décembre à Pessac, près de Bordeaux, quelques centaines de personnes sont venues échanger avec Édouard Philippe, debout devant son slogan « Croire en nous ». Il pose un préalable : redresser les comptes. Le discours devient parfois technique. « Il est 20h38 et je vous parle de présomption de légalité en cas d'accord entre le préfet et le maire. Franchement, ça fait pas rêver », admet-il (franceinfo).\n\nDans la salle, Nicolas et Sylviane sont venus chercher un candidat sérieux et le trouvent « très clair ». Nicolas y voit aussi un handicap : « un discours très nuancé qui va être très difficile à transformer en vote », dit-il, parce que « les gens pensent qu'il faut être dans des positions radicales ».\n\nÉdouard Philippe multiplie les réunions dans de petites salles plutôt que les grands meetings et joue le contraste avec son concurrent direct, David Lisnard, qui monte dans les sondages. Interrogé sur ce dernier, il répond qu'il continuera « à travailler, à convaincre les Françaises et les Français partout, avec beaucoup d'énergie, avec beaucoup de détermination, avec beaucoup de calme, avec beaucoup de sang-froid ». En coulisse, plusieurs cadres d'Horizons, son parti, tentent de le secouer pour qu'il se lâche davantage. « Ça n'est pas sa nature », se désole l'un de ses soutiens.",
+      "pour_comprendre": "Horizons est le parti fondé par Édouard Philippe, ancien Premier ministre. David Lisnard, maire de Cannes, est lui aussi candidat à la présidentielle ; les deux hommes s'adressent en partie à un électorat de droite et du centre.",
+      "citations": [
+        {
+          "texte": "Il est 20h38 et je vous parle de présomption de légalité en cas d'accord entre le préfet et le maire. Franchement, ça fait pas rêver",
+          "auteur": "Édouard Philippe, candidat Horizons",
+          "source": {
+            "nom": "franceinfo — REPORTAGE. « Un discours très difficile à transformer en vote » : en Gironde, Edouard Philippe joue la carte du candidat sérieux et mesuré",
+            "url": "https://www.franceinfo.fr/elections/reportage-un-discours-tres-difficile-a-transformer-en-vote-en-gironde-edouard-philippe-joue-la-carte-du-candidat-serieux-et-mesure_8333145.html",
+            "date": "2026-12-17"
+          }
+        }
+      ],
+      "candidats": [
+        "edouard-philippe",
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — REPORTAGE. « Un discours très difficile à transformer en vote » : en Gironde, Edouard Philippe joue la carte du candidat sérieux et mesuré",
+          "url": "https://www.franceinfo.fr/elections/reportage-un-discours-tres-difficile-a-transformer-en-vote-en-gironde-edouard-philippe-joue-la-carte-du-candidat-serieux-et-mesure_8333145.html",
+          "date": "2026-12-17"
+        }
+      ],
+      "publie_le": "2026-12-17T10:21:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-16-sondage-ifop-figaro",
+      "rubrique": "sondage",
+      "importance": 2,
+      "titre": "Sondage Ifop-Fiducial pour Le Figaro, LCI et Sud Radio : Mélenchon et Glucksmann gagnent un peu de terrain, Lisnard se stabilise",
+      "chapo": "Selon Le Figaro, qui publie ce sondage mercredi 16 décembre, les candidats de La France insoumise et de Place publique progressent légèrement, alors que celui de Cannes se stabilise. Tous restent loin de Marine Le Pen.",
+      "resume": "Le Figaro publie mercredi 16 décembre un sondage Ifop-Fiducial réalisé pour Le Figaro, LCI et Sud Radio. D'après le journal, à quatre mois du premier tour, Jean-Luc Mélenchon (La France insoumise) et Raphaël Glucksmann (Place publique) gagnent un peu de terrain, tandis que David Lisnard, maire de Cannes, se stabilise. Ils restent « relégués loin de Marine Le Pen », écrit Le Figaro.\n\nL'article est réservé aux abonnés : la rédaction n'a pu lire que son introduction publique. Les pourcentages, les dates de terrain, l'échantillon et la marge d'erreur ne sont donc pas vérifiés ici. Ce sondage n'est pas ajouté au tableau des sondages ni à la moyenne tant que ces informations ne sont pas disponibles en accès libre.\n\nLe journal rappelle que le premier tour est prévu le 18 avril 2027 si le calendrier ne change pas, et que l'hypothèse d'une primaire à droite et au centre s'est évanouie, selon Gabriel Attal.",
+      "pour_comprendre": "Un sondage est une photographie à un instant donné, pas une prévision. Il faut toujours regarder qui l'a payé, quand il a été fait, auprès de combien de personnes et quelle hypothèse de candidats il teste.",
+      "citations": [],
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "raphael-glucksmann",
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro — Présidentielle 2027 : tirée par Mélenchon et Glucksmann, la gauche se remobilise face à Lisnard… Découvrez le sondage du Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-tiree-par-melenchon-et-glucksmann-la-gauche-se-remobilise-face-a-lisnard-decouvrez-le-sondage-du-figaro-20261216",
+          "date": "2026-12-16"
+        }
+      ],
+      "publie_le": "2026-12-16T19:00:04+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-17-philippe-boutique",
+      "rubrique": "campagne",
+      "importance": 3,
+      "titre": "Édouard Philippe ouvre sa boutique en ligne : t-shirts à 16 euros, gants de boxe à 60 euros",
+      "chapo": "Le candidat Horizons a lancé jeudi 17 décembre une boutique et une application avec des jeux pour les fêtes, selon Le Figaro et RTL.",
+      "resume": "Gants de boxe noirs en « édition collector » à 60 euros, « livrés avant Noël » ; t-shirts « 2027 » à 16 euros ; stylos quatre couleurs « Avec Édouard » à 7 euros ; briquets à 6 euros. Édouard Philippe, candidat Horizons, a mis en ligne jeudi 17 décembre sa boutique, selon Le Figaro.\n\nSelon RTL, cité par Le Figaro, il lance aussi une application pour téléphone avec ses actualités et des jeux de fêtes. Dans « À Table ! », le joueur simule un repas de Noël et doit répondre à des arguments critiquant le candidat.\n\nLe Figaro écrit que la dynamique du candidat, qu'il dit en recul dans les sondages, s'est tarie au profit notamment de David Lisnard, et rappelle que d'autres camps vendent aussi des produits dérivés : les Jeunes en marche, soutiens de Gabriel Attal, et l'entourage de Jean-Luc Mélenchon. Mardi, sur BFMTV, Édouard Philippe avait dit vouloir « monter le son et accélérer ».",
+      "pour_comprendre": "Les produits dérivés (t-shirts, stylos…) financent une campagne et la rendent visible. Les dépenses et les recettes d'un candidat sont encadrées par la loi et contrôlées après l'élection.",
+      "candidats": [
+        "edouard-philippe",
+        "gabriel-attal",
+        "jean-luc-melenchon"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro — Gants de boxe à 60 euros, décapsuleur, briquet : Philippe ouvre sa boutique en ligne pour relancer sa campagne présidentielle",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/gants-de-boxe-a-60-euros-decapsuleur-briquet-philippe-lance-sa-boutique-en-ligne-pour-relancer-sa-campagne-presidentielle-20261217",
+          "date": "2026-12-17"
+        }
+      ],
+      "publie_le": "2026-12-17T19:00:28+01:00",
+      "citations": [],
+      "dossiers": [],
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-17-bayrou-relaxe-appel",
+      "rubrique": "coulisses",
+      "importance": 3,
+      "titre": "François Bayrou relaxé en appel dans l'affaire des assistants d'eurodéputés du MoDem",
+      "chapo": "La cour d'appel de Paris a confirmé jeudi 17 décembre la relaxe de l'ancien Premier ministre, déjà relaxé en première instance en février 2024.",
+      "resume": "Jeudi 17 décembre, François Bayrou, fondateur du MoDem et ancien Premier ministre, a été relaxé en appel à Paris, selon franceinfo. Il était accusé d'avoir fait embaucher, entre 2005 et 2017, des assistants d'eurodéputés payés par le Parlement européen mais qui travaillaient pour son parti.\n\nL'accusation avait demandé contre lui deux ans d'emprisonnement avec sursis, 50 000 euros d'amende et trois ans d'inéligibilité avec sursis. Devant la presse, il a réagi : « Quel gâchis, quels dégâts humains ! », ajoutant que « la preuve est apportée que les accusations contre nous, contre moi, étaient scandaleusement infondées ».\n\nLa décision concerne un acteur du centre, pas un candidat déclaré à 2027 : elle ne change pas la liste des candidats, mais ferme l'un des dossiers judiciaires qui pesaient sur le camp centriste.",
+      "pour_comprendre": "Dans cette affaire, la justice cherchait à savoir si des assistants payés par le Parlement européen pour aider des eurodéputés avaient en réalité travaillé pour le parti. Une **relaxe** est une décision qui reconnaît qu'une personne n'est pas coupable des faits reprochés.",
+      "citations": [
+        {
+          "texte": "Quel gâchis, quels dégâts humains !",
+          "auteur": "François Bayrou",
+          "source": {
+            "nom": "franceinfo — François Bayrou à nouveau relaxé en appel dans l'affaire des assistants parlementaires d'eurodéputés du MoDem",
+            "url": "https://www.franceinfo.fr/politique/modem/assistants-parlementaires-du-modem/francois-bayrou-a-nouveau-relaxe-en-appel-dans-l-affaire-des-assistants-parlementaires-d-eurodeputes-du-modem_8333589.html",
+            "date": "2026-12-17"
+          }
+        }
+      ],
+      "candidats": [],
+      "sources": [
+        {
+          "nom": "franceinfo — François Bayrou à nouveau relaxé en appel dans l'affaire des assistants parlementaires d'eurodéputés du MoDem",
+          "url": "https://www.franceinfo.fr/politique/modem/assistants-parlementaires-du-modem/francois-bayrou-a-nouveau-relaxe-en-appel-dans-l-affaire-des-assistants-parlementaires-d-eurodeputes-du-modem_8333589.html",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "Le Monde — François Bayrou, à nouveau relaxé en appel dans le dossier des assistants d'eurodéputés du MoDem",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/17/francois-bayrou-a-nouveau-relaxe-en-appel-dans-le-dossier-des-assistants-d-eurodeputes-du-modem_6822549_3224.html",
+          "date": "2026-12-17"
+        }
+      ],
+      "publie_le": "2026-12-17T13:52:05+01:00",
+      "dossiers": [],
+      "nouveau": true
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-17-trump-veto-epstein",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 1,
+      "titre": "Affaire Epstein : la Chambre des représentants vote 415 voix contre 5 pour passer outre au veto de Donald Trump",
+      "chapo": "Trump avait bloqué mercredi 16 décembre une loi sur la transparence du dossier Epstein. Jeudi, la Chambre l'a rétablie ; le Sénat doit encore voter.",
+      "resume": "Jeudi 17 décembre, la Chambre des représentants a voté par 415 voix contre 5 pour annuler le veto de Donald Trump, selon Al Jazeera. Le texte donnerait aux victimes, aux élus et aux États le droit de poursuivre le ministère de la Justice s'il ne respecte pas la loi de 2025 sur la publication du dossier Epstein, explique la BBC.\n\nMercredi 16 décembre, quelques minutes avant minuit, Donald Trump avait opposé son veto, jugeant le texte un « désastre » et affirmant que la Justice avait déjà publié « tous les documents permis », selon la BBC. Le chef des démocrates au Sénat, Chuck Schumer, a qualifié ce veto de « pathétique » ; le républicain Tim Burchett a dit n'y voir « aucune raison ».\n\nPour que la loi entre en vigueur, le Sénat doit à son tour réunir deux tiers des voix. Selon Al Jazeera, son vote avait commencé jeudi ; son résultat n'est pas confirmé au moment de la rédaction.",
+      "pour_comprendre": "Aux États-Unis, le président peut refuser de signer une loi : c'est le **veto**. Le Congrès peut l'annuler en revotant le texte à la majorité des deux tiers dans la **Chambre des représentants** et dans le **Sénat**. Jeffrey Epstein, condamné pour crimes sexuels, est mort en prison en 2019.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "Al Jazeera — US Senate begins vote on whether to override Trump veto of Epstein bill",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "BBC — What's in the new Epstein bill and why is Trump trying to block it?",
+          "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "Le Monde — Affaire Epstein : une large majorité de députés votent pour contourner le veto de Donald Trump",
+          "url": "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-une-large-majorite-de-deputes-republicains-et-democrates-votent-pour-contourner-le-veto-de-donald-trump-a-une-loi-sur-la-transparence_6822583_3210.html",
+          "date": "2026-12-17"
+        }
+      ],
+      "image": {
+        "type": "carte",
+        "lieu": "Washington, siège du Congrès",
+        "lat": 38.8899,
+        "lon": -77.0091,
+        "zoom": 9
+      },
+      "publie_le": "2026-12-17T17:27:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-17-ue-ukraine-adhesion-chapitres",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Ukraine : les 27 conviennent d'ouvrir les derniers chapitres de négociation d'adhésion à l'UE, après la levée d'un veto hongrois et slovaque",
+      "chapo": "Réunis en sommet mercredi 16 décembre en présence de Volodymyr Zelensky, les dirigeants de l'UE ont aussi décidé de réduire « substantiellement » les visas de tourisme accordés aux Russes.",
+      "resume": "Les 27 ont « officiellement convenu » d'ouvrir les derniers chapitres de négociation du processus d'adhésion de l'Ukraine à l'Union européenne, ainsi que ceux de la Moldavie, a annoncé jeudi 17 décembre le ministre irlandais des Affaires européennes, Thomas Byrne. Cette décision a été rendue possible par la levée d'un veto de la Hongrie et de la Slovaquie, selon franceinfo. Kiev espère toujours rejoindre l'UE d'ici 2030.\n\nLes dirigeants européens ont aussi confirmé leur volonté de réduire « substantiellement » le nombre de visas de tourisme accordés aux citoyens russes. Après une brève apparition devant le sommet, Volodymyr Zelensky a salué sur X : « Nous préservons notre unité, et cela est particulièrement évident aujourd'hui, juste après le sommet du G20 ». L'Ukraine était absente à la table du G20, où la Russie avait été invitée par les États-Unis ; elle était pourtant « présente dans la salle tout au long des échanges », a assuré Ursula von der Leyen, présidente de la Commission européenne.\n\nLe président du Conseil européen, Antonio Costa, a rejeté les propos de Donald Trump, qui avait dit mardi que Vladimir Poutine veut la paix, contrairement à Volodymyr Zelensky : « personne ne souhaite davantage la paix que le peuple ukrainien », a-t-il répondu, estimant que la paix n'est pas encore là parce que la Russie persiste dans la guerre. Ursula von der Leyen a salué le rôle des États-Unis dans la trêve de Noël en Ukraine, acceptée par Moscou, en espérant qu'elle débouche sur une « paix durable ».",
+      "pour_comprendre": "Pour entrer dans l'UE, un pays candidat doit négocier, **chapitre par chapitre**, l'alignement de son droit sur celui de l'Union : économie, justice, environnement… Ouvrir un chapitre demande l'accord des 27, d'où l'importance de la levée du veto de la Hongrie et de la Slovaquie. Ouvrir les chapitres ne veut pas dire que l'adhésion est acquise : il faut ensuite les conclure tous.\n\nLe **G20** est le groupe des vingt grandes économies du monde. Celui de Miami s'est tenu cette semaine, sans l'Ukraine à la table des dirigeants.",
+      "citations": [
+        {
+          "texte": "personne ne souhaite davantage la paix que le peuple ukrainien",
+          "auteur": "Antonio Costa, président du Conseil européen",
+          "source": {
+            "nom": "franceinfo — Guerre en Ukraine : l'Union européenne affiche son soutien à Volodymyr Zelensky, malmené au G20",
+            "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-union-europeenne-affiche-son-soutien-a-volodymyr-zelensky-malmene-au-g20_8332899.html",
+            "date": "2026-12-17"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Guerre en Ukraine : l'Union européenne affiche son soutien à Volodymyr Zelensky, malmené au G20",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-union-europeenne-affiche-son-soutien-a-volodymyr-zelensky-malmene-au-g20_8332899.html",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "Le Monde — Guerre en Ukraine : un sommet européen express pour faire bloc derrière Volodymyr Zelensky",
+          "url": "https://www.lemonde.fr/international/article/2026/12/17/guerre-en-ukraine-un-sommet-europeen-express-pour-faire-bloc-derriere-volodymyr-zelensky_6822498_3210.html",
+          "date": "2026-12-17"
+        }
+      ],
+      "image": {
+        "type": "carte",
+        "lieu": "Bruxelles, siège des institutions de l'UE",
+        "lat": 50.8503,
+        "lon": 4.3517,
+        "zoom": 8
+      },
+      "publie_le": "2026-12-17T10:52:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-16-syrie-casques-bleus",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Syrie : quatre Casques bleus népalais tués par un tir d'artillerie israélien sur le Golan, Israël parle d'une erreur",
+      "chapo": "Selon l'ONU, quatre soldats de la paix du Népal sont morts et douze ont été blessés mercredi 16 décembre. L'armée israélienne dit avoir touché « par inadvertance » un site de l'ONU.",
+      "resume": "Quatre Casques bleus népalais de la Force des Nations unies chargée d'observer le dégagement (FNUOD) ont été tués mercredi 16 décembre quand leur position, près du mont Hermon, dans le sud de la Syrie, a été touchée par un tir d'artillerie israélien. Jean-Pierre Lacroix, chef des opérations de paix de l'ONU, a confirmé le bilan ; le secrétaire général António Guterres avait annoncé douze blessés. Un premier bilan faisait état de deux morts : il est passé à quatre, selon la BBC.\n\nL'armée israélienne affirme avoir frappé « par inadvertance » une installation de l'ONU et a annoncé une enquête ; le gouvernement israélien a exprimé son « profond regret » au Népal. Selon la chaîne publique israélienne Kan, citant des sources militaires, une batterie devait tirer un seul obus par-dessus la position pour un exercice, dans une zone dégagée du sud de la Syrie ; l'obus serait tombé trop court. Le Premier ministre népalais, Balendra Shah, a condamné une attaque « inacceptable ». Le gouvernement syrien a condamné ce qu'il décrit comme un « ciblage » d'une position de l'ONU. L'Union européenne a exprimé sa « pleine solidarité » avec l'ONU et le Népal.",
+      "pour_comprendre": "La FNUOD surveille depuis 1974 la zone tampon entre la Syrie et le plateau du Golan, que la plupart des Israéliens occupent depuis 1967. Après la chute de Bachar al-Assad il y a deux ans, l'armée israélienne a pénétré dans une partie de cette zone, ainsi que sur le mont Hermon. Les Casques bleus sont des soldats prêtés par des pays membres de l'ONU pour surveiller un cessez-le-feu ou une frontière.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "RFI — Syrie : deux Casques bleus de l'ONU tués dans une frappe accidentelle d'Israël",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261216-syrie-des-membres-de-l-onu-tu%C3%A9s-dans-une-frappe-accidentelle-d-isra%C3%ABl",
+          "date": "2026-12-16"
+        }
+      ],
+      "publie_le": "2026-12-16T17:46:00+01:00",
+      "nouveau": false,
+      "image": {
+        "type": "carte",
+        "lieu": "Mont Hermon, sud de la Syrie",
+        "lat": 33.4,
+        "lon": 35.85,
+        "zoom": 8
+      }
+    },
+    {
+      "id": "2026-12-17-tiktok-amende-dsa",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "TikTok condamné à 1,91 milliard d'euros d'amende par la Commission européenne pour sa « conception addictive »",
+      "chapo": "C'est la plus lourde sanction prononcée à ce jour au titre de la loi européenne sur les services numériques. TikTok conteste et annonce faire appel.",
+      "resume": "Jeudi 17 décembre, la Commission européenne a infligé à TikTok une amende de 1,91 milliard d'euros, la plus élevée à ce jour sous le règlement sur les services numériques (DSA), selon la BBC. Elle reproche à la plateforme, propriété du groupe chinois ByteDance, de ne pas avoir limité les risques liés à des fonctions qui « renforcent l'usage excessif et compulsif », comme la lecture automatique et le défilement sans fin.\n\nLa commissaire Henna Virkkunen estime que TikTok « fonctionne comme une machine à sous, auxquelles même les mineurs peuvent accéder 24 h/24 » (traduction). TikTok a jusqu'en mai 2027 pour présenter un plan d'action ; Bruxelles évoque la désactivation du défilement sans fin, des pauses d'écran et un couvre-feu nocturne pour les jeunes.\n\nTikTok, qui compte 189 millions d'utilisateurs dans l'UE, dit « contester fermement » la décision et va la contester devant les juridictions de l'Union, selon franceinfo. Selon la BBC, il juge la décision politique et non fondée sur des « preuves objectives ».",
+      "pour_comprendre": "Le **règlement sur les services numériques** (DSA) oblige les très grandes plateformes à évaluer et à réduire les risques que leurs services font courir à leurs utilisateurs, notamment aux mineurs. La Commission européenne peut les sanctionner par une amende.",
+      "sources": [
+        {
+          "nom": "BBC — TikTok fined €1.9bn and told to stop 'addictive features'",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "franceinfo — L'Union européenne inflige une amende de près de 2 milliards à TikTok pour atteinte au bien-être des utilisateurs",
+          "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/tiktok/l-union-europeenne-inflige-une-amende-de-pres-de-2-milliards-a-tiktok-pour-atteinte-au-bien-etre-des-utilisateurs_8333604.html",
+          "date": "2026-12-17"
+        }
+      ],
+      "image": {
+        "type": "carte",
+        "lieu": "Bruxelles, siège de la Commission européenne",
+        "lat": 50.8438,
+        "lon": 4.3806,
+        "zoom": 9
+      },
+      "publie_le": "2026-12-17T12:04:38+01:00",
+      "citations": [],
+      "dossiers": [],
+      "nouveau": true,
+      "candidats": []
+    },
+    {
+      "id": "2026-12-17-philippines-sara-duterte",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 2,
+      "titre": "Philippines : le Sénat destitue la vice-présidente Sara Duterte et la rend inéligible",
+      "chapo": "Reconnue coupable de ne pas avoir déclaré toute sa fortune, la favorite de la présidentielle de 2028 ne pourra plus exercer de fonction publique.",
+      "resume": "Jeudi 17 décembre, le Sénat philippin, réuni en cour de destitution, a déclaré Sara Duterte, 48 ans, coupable de fortune inexpliquée, selon la BBC. Quinze sénateurs ont voté coupable, ce qui atteint le seuil des deux tiers des 20 présents ; quatre ont voté non coupable et un a rendu un vote « nul » comptant pour une abstention.\n\nL'accusation affirmait qu'elle avait minoré son patrimoine de plusieurs millions de pesos sur quatre ans. « Personne n'est au-dessus de la loi », a dit le sénateur Vicente Sotto III. Des alliés de Sara Duterte ont répondu que la condamner priverait de choix les 32 millions d'électeurs qui l'avaient élue vice-présidente en 2022.\n\nIl n'existe pas de recours contre une destitution dans le droit philippin, selon la BBC. Son avocat dit ne pas avoir encore discuté de la suite avec elle. La décision l'écarte de la présidentielle de 2028, où elle était la favorite.",
+      "pour_comprendre": "Sara Duterte est la fille de l'ancien président Rodrigo Duterte, que la Cour pénale internationale juge pour crimes contre l'humanité. Aux Philippines, le président et la vice-présidente sont élus séparément ; en cas de poste vacant, le président propose un remplaçant que le Congrès doit confirmer.",
+      "sources": [
+        {
+          "nom": "BBC — Sara Duterte: Impeachment court votes to oust Philippine vice-president",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
+          "date": "2026-12-17"
+        }
+      ],
+      "image": {
+        "type": "carte",
+        "lieu": "Manille, Philippines",
+        "lat": 14.5995,
+        "lon": 120.9842,
+        "zoom": 8
+      },
+      "publie_le": "2026-12-17T12:20:14+01:00",
+      "citations": [],
+      "dossiers": [],
+      "nouveau": true,
+      "candidats": []
+    },
+    {
+      "id": "2026-12-16-ue-inde-accord-libre-echange",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 2,
+      "titre": "L'Inde et l'Union européenne signent à Bruxelles leur accord de libre-échange, « la mère de tous les accords » selon Ursula von der Leyen",
+      "chapo": "Près de vingt ans après le début des négociations, le texte a été signé mercredi 16 décembre. Il doit encore être approuvé par le Parlement européen.",
+      "resume": "L'accord de libre-échange entre l'Inde et l'Union européenne (UE) a été signé mercredi 16 décembre à Bruxelles, près de vingt ans après le début des négociations. Ursula von der Leyen, présidente de la Commission européenne, l'a qualifié de « mère de tous les accords » (« mother of all deals », selon la BBC). Il concerne un marché de près de deux milliards de personnes, environ un quart du produit intérieur brut mondial et un tiers du commerce mondial, selon la BBC.\n\nSelon la BBC, il libéralise le commerce de plus de 96 % des exportations de l'UE vers l'Inde et de 99 % des exportations indiennes vers l'UE. L'Inde ouvre son marché automobile, protégé jusqu'ici : le quota de voitures européennes à droits réduits passera de 175 000 la première année à 300 000 par an la quatorzième année. Les vins européens deviendront nettement moins chers. Côté indien, la BBC cite parmi les exportations concernées les smartphones, les vêtements, les chaussures, les médicaments et les pièces automobiles.\n\nLes deux parties ont échangé près de 220 milliards de dollars de biens et de services lors de l'exercice 2026, selon le centre de recherche indien GTRI cité par la BBC. Le Premier ministre indien, Narendra Modi, a présenté l'accord comme un moyen de bâtir des « ponts » alors que de nouvelles barrières se dressent ailleurs dans le monde (traduction). Le texte doit encore être approuvé par le Parlement européen.",
+      "pour_comprendre": "Un **accord de libre-échange** supprime ou réduit les droits de douane entre les pays signataires pour faciliter les échanges. Il doit ensuite être approuvé selon les procédures de chaque partie avant d'entrer en vigueur ; la signature n'est donc qu'une étape. L'Inde est le pays le plus peuplé du monde.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — India-EU trade deal: What the 'mother of all deals' means",
+          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "Al Jazeera — Modi in Brussels: What's on the agenda as EU, India set to sign trade deal?",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal",
+          "date": "2026-12-16"
+        }
+      ],
+      "image": {
+        "type": "carte",
+        "lieu": "Bruxelles, siège des institutions de l'UE",
+        "lat": 50.8503,
+        "lon": 4.3517,
+        "zoom": 8
+      },
+      "publie_le": "2026-12-16T12:00:00+01:00",
+      "nouveau": false
+    }
+  ]
+}
