@@ -1,0 +1,521 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-1155",
+  "creneau": "1155",
+  "publie_le": "2026-12-17T11:35:00+01:00",
+  "titre_edition": "Le point de midi",
+  "notification": {
+    "titre": "Le Pen : audience en cassation le 4 mars",
+    "texte": "La justice refuse de suspendre son dossier. Elle saura début avril si sa condamnation devient définitive.",
+    "presidentielle": "La justice refuse de suspendre son dossier. Elle saura début avril si sa condamnation devient définitive.",
+    "monde": "Les 27 ouvrent les derniers dossiers de négociation, après la levée d'un veto hongrois et slovaque."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-17-1155-1",
+      "rubrique": "presidentielle",
+      "titre": "Le Pen : audience en cassation le 4 mars",
+      "texte": "La justice refuse de suspendre son dossier. Elle saura début avril si sa condamnation devient définitive.",
+      "article_id": "2026-12-14-le-pen-cassation-qpc"
+    },
+    {
+      "id": "2026-12-17-1155-2",
+      "rubrique": "monde",
+      "titre": "L'UE avance sur l'entrée de l'Ukraine",
+      "texte": "Les 27 ouvrent les derniers dossiers de négociation, après la levée d'un veto hongrois et slovaque.",
+      "article_id": "2026-12-17-ue-ukraine-adhesion-chapitres"
+    },
+    {
+      "id": "2026-12-17-1155-3",
+      "rubrique": "monde",
+      "titre": "L'UE et l'Inde signent un accord commercial",
+      "texte": "Il réduit les droits de douane entre les deux ensembles. Le Parlement européen doit encore l'approuver.",
+      "article_id": "2026-12-16-ue-inde-accord-libre-echange"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Le Pen : pourvoi examiné le 4 mars",
+      "texte": "La Cour de cassation n'a pas transmis ses 11 questions de constitutionnalité au Conseil constitutionnel. Son pourvoi sera examiné le 4 mars, avec une décision début avril, avant le premier tour.",
+      "article_id": "2026-12-14-le-pen-cassation-qpc",
+      "date": "2026-12-16T21:34:00+01:00"
+    },
+    {
+      "titre": "Hommage à Ginette Kolinka aux Invalides",
+      "texte": "La cérémonie nationale a lieu à 11 h 30. Le RN y est représenté malgré le refus de la famille ; des étudiants ont couvert son siège d'affiches dans la nuit.",
+      "article_id": "2026-12-14-kolinka-hommage-rn",
+      "date": "2026-12-17T07:28:00+01:00"
+    },
+    {
+      "titre": "Hollande : « des décisions à prendre » en janvier",
+      "texte": "L'ancien président, qui n'est pas candidat, dit qu'il y aura des décisions à la fin de janvier. Il ne veut pas entraver Raphaël Glucksmann s'il garde sa dynamique.",
+      "article_id": "2026-12-17-hollande-decisions-janvier",
+      "date": "2026-12-17T09:54:00+01:00"
+    },
+    {
+      "titre": "Ukraine : l'UE ouvre les derniers chapitres",
+      "texte": "Les 27 ont convenu d'ouvrir les derniers chapitres de négociation d'adhésion de l'Ukraine, après la levée d'un veto hongrois et slovaque. Kiev vise 2030.",
+      "article_id": "2026-12-17-ue-ukraine-adhesion-chapitres",
+      "date": "2026-12-17T10:52:00+01:00"
+    },
+    {
+      "titre": "L'Inde et l'UE signent leur accord commercial",
+      "texte": "Signé à Bruxelles mercredi 16 décembre, après presque vingt ans de négociations. Il doit encore être approuvé par le Parlement européen.",
+      "article_id": "2026-12-16-ue-inde-accord-libre-echange",
+      "date": "2026-12-16"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-14-le-pen-cassation-qpc",
+      "rubrique": "coulisses",
+      "importance": 1,
+      "titre": "Marine Le Pen : la Cour de cassation rejette ses QPC, son pourvoi sera examiné le 4 mars, décision attendue début avril",
+      "chapo": "La Cour de cassation n'a pas transmis au Conseil constitutionnel les 11 questions posées par la candidate du RN. Elle saura donc avant le premier tour si sa condamnation devient définitive.",
+      "resume": "Mercredi 16 décembre, la Cour de cassation a décidé de ne pas transmettre au Conseil constitutionnel les 11 questions prioritaires de constitutionnalité (QPC) déposées dans l'affaire des assistants d'eurodéputés du Front national. L'examen du pourvoi de Marine Le Pen aura lieu le **4 mars 2027**, selon le calendrier de la Cour, et la décision doit être rendue début avril, quelques jours avant le premier tour (franceinfo).\n\nMarine Le Pen espérait repousser son calendrier judiciaire après la présidentielle. Condamnée en appel en juillet pour détournement de fonds publics européens, elle a écopé de trois ans de prison dont un an ferme aménageable sous bracelet électronique, de 100 000 euros d'amende et de 45 mois d'inéligibilité (dont 15 ferme). Son pourvoi suspend la peine, ce qui lui permet de faire campagne.\n\nSi la Cour confirme la décision d'appel, la condamnation devient définitive ; si elle la casse, un nouveau procès pourrait avoir lieu. Selon franceinfo, Marine Le Pen a jusqu'au 4 mars pour décider de renoncer ou non à son pourvoi, quitte à faire campagne avec un bracelet électronique. Jeudi 17 décembre au matin, de retour de La Réunion, elle ne s'était pas encore exprimée sur la décision de la Cour.\n\nLe premier à réagir a été son rival Jean-Luc Mélenchon, candidat de La France insoumise : « Tout le monde sait ce qui me sépare de Madame Le Pen, mais pas au point d'accepter que, par exemple, l'élection soit prise en charge par la justice ».",
+      "pour_comprendre": "La **Cour de cassation** ne rejuge pas les faits : elle vérifie que le droit a été correctement appliqué. Si elle rejette le pourvoi, la condamnation devient définitive.\n\nUne **QPC** permet à un justiciable de contester la conformité à la Constitution d'une loi qui lui est appliquée. Le juge décide d'abord si la question est « nouvelle ou sérieuse » avant de la transmettre au Conseil constitutionnel. Ici, la Cour a refusé de les transmettre : le calendrier prévu le 4 mars est donc maintenu.\n\nL'**inéligibilité** interdit de se présenter à une élection. C'est le **Conseil constitutionnel** qui publie la liste officielle des candidats à la présidentielle, après vérification des parrainages.",
+      "citations": [
+        {
+          "texte": "Ça risque de peser d'une manière qui n'est pas juste sur le vote",
+          "auteur": "Jean-Luc Mélenchon, candidat de La France insoumise",
+          "source": {
+            "nom": "franceinfo — « Ça risque de peser d'une manière qui n'est pas juste sur le vote » : Jean-Luc Mélenchon réagit au revers judiciaire de Marine Le Pen",
+            "url": "https://www.franceinfo.fr/politique/marine-le-pen/ca-risque-de-peser-d-une-maniere-qui-n-est-pas-juste-sur-le-vote-jean-luc-melenchon-reagit-au-revers-judiciaire-de-marine-le-pen_8333160.html",
+            "date": "2026-12-17"
+          }
+        },
+        {
+          "texte": "Je serai candidate à la présidentielle",
+          "auteur": "Marine Le Pen, candidate du RN (déclaration faite avant la décision de la Cour)",
+          "source": {
+            "nom": "franceinfo — Marine Le Pen reste sous pression judiciaire à quelques mois de l'élection présidentielle",
+            "url": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-reste-sous-pression-judiciaire-a-quelques-mois-de-l-election-presidentielle_8333049.html",
+            "date": "2026-12-17"
+          }
+        }
+      ],
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Affaire des assistants d'eurodéputés du FN : le pourvoi en cassation de Marine Le Pen sera examiné le 4 mars",
+          "url": "https://www.franceinfo.fr/politique/marine-le-pen/affaire-des-assistants-d-eurodeputes-du-fn-le-pourvoi-en-cassation-de-marine-le-pen-sera-examine-le-4-mars_8332653.html",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "franceinfo — Marine Le Pen reste sous pression judiciaire à quelques mois de l'élection présidentielle",
+          "url": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-reste-sous-pression-judiciaire-a-quelques-mois-de-l-election-presidentielle_8333049.html",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "franceinfo — Jean-Luc Mélenchon réagit au revers judiciaire de Marine Le Pen",
+          "url": "https://www.franceinfo.fr/politique/marine-le-pen/ca-risque-de-peser-d-une-maniere-qui-n-est-pas-juste-sur-le-vote-jean-luc-melenchon-reagit-au-revers-judiciaire-de-marine-le-pen_8333160.html",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "RFI — France : la QPC de Marine Le Pen rejetée, audience au fond le 4 mars 2027",
+          "url": "https://www.rfi.fr/fr/france/20261216-france-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-audience-au-fond-le-4-mars",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "Le Monde — Affaire des assistants parlementaires du FN : les QPC déposées par Marine Le Pen et le RN écartées par la Cour de cassation",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html",
+          "date": "2026-12-16"
+        }
+      ],
+      "publie_le": "2026-12-16T21:34:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-14-kolinka-hommage-rn",
+      "rubrique": "campagne",
+      "importance": 1,
+      "titre": "Hommage à Ginette Kolinka aux Invalides ce jeudi à 11 h 30 : le RN est présent malgré le refus de la famille, des étudiants ont couvert son siège d'affiches",
+      "chapo": "Ginette Kolinka, rescapée d'Auschwitz-Birkenau, reçoit un hommage national. La famille assiste à la cérémonie, et le RN y est aussi, malgré sa demande.",
+      "resume": "Dans la nuit de mercredi à jeudi, une soixantaine d'affiches ont recouvert les murs du siège du Rassemblement national (RN), dans le 16e arrondissement de Paris. Sur chacune, une phrase de Ginette Kolinka, comme « La haine, c'est déjà un pied à Auschwitz ». Les auteurs, une quinzaine d'étudiants de l'Union des étudiants juifs de France (UEJF), ont aussi projeté sur les murs une interview de la rescapée, où elle disait qu'elle ne voterait jamais pour une personne qui « devrait se balader avec un bracelet (électronique) au pied » (franceinfo).\n\nL'hommage national a lieu jeudi 17 décembre à 11 h 30 aux Invalides, sous la présidence d'Emmanuel Macron. Ginette Kolinka est morte le 9 décembre. Le RN y est représenté : Sébastien Chenu et Edwige Diaz, présidents de ses groupes à l'Assemblée nationale et au Sénat, sont arrivés dans la cour d'honneur, selon 20 Minutes. Le parti dit être invité en vertu du protocole républicain, comme les autres groupes parlementaires.\n\nLa famille assiste à la cérémonie, selon Le Monde et l'Élysée. L'un des petits-fils, Roman, n'y sera pas, selon le titre du direct de Libération : il regrette qu'on aille contre la volonté de sa grand-mère.\n\nLes jours précédents, Emmanuel Macron avait appelé à « l'esprit de décence », et le grand rabbin de France, Haïm Korsia, avait demandé au RN de faire « un pas de retrait ». Marine Le Pen jugeait « normal » que des représentants de son parti soient présents.",
+      "pour_comprendre": "Un **hommage national** est une cérémonie officielle organisée par l'État, ici aux Invalides à Paris. Ginette Kolinka était une rescapée de la Shoah, déportée au camp d'Auschwitz-Birkenau.\n\nLe **Rassemblement national** (RN, classé à l'extrême droite) a des députés à l'Assemblée nationale ; Sébastien Chenu préside son groupe. Les députés sont invités aux cérémonies officielles, ce qui explique la polémique.",
+      "citations": [
+        {
+          "texte": "Nous serons présents parce que nous sommes invités",
+          "auteur": "Sébastien Chenu, président du groupe RN à l'Assemblée nationale",
+          "source": {
+            "nom": "LCP — Hommage national à Ginette Kolinka : malgré l'opposition de la famille, le RN annonce qu'il sera présent",
+            "url": "https://lcp.fr/actualites/hommage-national-a-ginette-kolinka-malgre-l-opposition-de-la-famille-le-rn-annonce-qu-il",
+            "date": "2026-12-15"
+          }
+        },
+        {
+          "texte": "Un hommage national ne peut se faire en excluant une partie de la nation",
+          "auteur": "Marine Le Pen, candidate du RN",
+          "source": {
+            "nom": "franceinfo — « Question de dignité », « exigence claire », « indécence crasse »… : à l'Assemblée nationale, la volonté du RN de se rendre à l'hommage ne passe pas",
+            "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/une-question-de-dignite-le-rn-maintient-sa-venue-a-l-hommage-a-ginette-kolinka-malgre-la-demande-de-sa-famille_8330322.html",
+            "date": "2026-12-15"
+          }
+        },
+        {
+          "texte": "C'est une question de dignité, c'est une question de respect.",
+          "auteur": "Stéphane Peu, président du groupe communiste à l'Assemblée nationale",
+          "source": {
+            "nom": "franceinfo — « Question de dignité », « exigence claire », « indécence crasse »… : à l'Assemblée nationale, la volonté du RN de se rendre à l'hommage ne passe pas",
+            "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/une-question-de-dignite-le-rn-maintient-sa-venue-a-l-hommage-a-ginette-kolinka-malgre-la-demande-de-sa-famille_8330322.html",
+            "date": "2026-12-15"
+          }
+        },
+        {
+          "texte": "à partir du moment où la famille met une exigence aussi claire, je suggère à mes collègues de ne pas venir, même si je comprends leur déception.",
+          "auteur": "Philippe Juvin, député de la droite",
+          "source": {
+            "nom": "franceinfo — « Question de dignité », « exigence claire », « indécence crasse »… : à l'Assemblée nationale, la volonté du RN de se rendre à l'hommage ne passe pas",
+            "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/une-question-de-dignite-le-rn-maintient-sa-venue-a-l-hommage-a-ginette-kolinka-malgre-la-demande-de-sa-famille_8330322.html",
+            "date": "2026-12-15"
+          }
+        },
+        {
+          "texte": "L'esprit de décence et la dignité devraient conduire chacun à réfléchir",
+          "auteur": "Emmanuel Macron, président de la République",
+          "source": {
+            "nom": "franceinfo — Hommage national à Ginette Kolinka : Emmanuel Macron appelle le RN à « l'esprit de décence »",
+            "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-l-esprit-de-decence_8331465.html",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "texte": "Honorer quelqu'un, c'est respecter sa volonté",
+          "auteur": "Haïm Korsia, grand rabbin de France",
+          "source": {
+            "nom": "Le Figaro (AFP) — Hommage à Ginette Kolinka : le grand rabbin de France invite le RN à faire « un pas de retrait »",
+            "url": "https://www.lefigaro.fr/actualite-france/hommage-a-ginette-kolinka-le-grand-rabbin-de-france-invite-le-rn-a-faire-un-pas-de-retrait-20261216",
+            "date": "2026-12-16"
+          }
+        }
+      ],
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — « Le RN n'a pas sa place » : l'UEJF colle des affiches au siège du parti pour dénoncer sa présence à l'hommage national",
+          "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/reportage-le-rn-n-a-pas-sa-place-l-uejf-colle-des-affiches-au-siege-du-parti-pour-denoncer-sa-presence-a-l-hommage-national-rendu-a-ginette-kolinka_8332956.html",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "20 Minutes — EN DIRECT Présidentielle 2027 : Hollande laisse sa chance à Glucksmann… (hommage à Ginette Kolinka)",
+          "url": "https://www.20minutes.fr/politique/4270585-20261217-direct-presidentielle-2027-incertitude-candidature-pen-va-planer-moins-jusqu-4-mars",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "France 24 — Hommage à Ginette Kolinka : l'un des petits-fils ne participera pas à la cérémonie",
+          "url": "https://www.france24.com/fr/france/20261217-emmanuel-macron-pr%C3%A9side-la-c%C3%A9r%C3%A9monie-d-hommage-%C3%A0-ginette-kolinka-en-pr%C3%A9sence-du-rn",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "Le Monde — Hommage national à Ginette Kolinka : sa famille assistera à la cérémonie malgré la présence du RN",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/16/hommage-national-a-ginette-kolinka-sa-famille-assistera-a-la-ceremonie-malgre-la-presence-du-rn_6822240_3224.html",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "franceinfo — « Honorer quelqu'un, c'est respecter sa volonté », estime Haïm Korsia",
+          "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/haim-korsia-grand-rabbin-de-france_8331843.html",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "franceinfo — Hommage national à Ginette Kolinka : Emmanuel Macron appelle le RN à « l'esprit de décence »",
+          "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-l-esprit-de-decence_8331465.html",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "Le Figaro (AFP) — Hommage à Ginette Kolinka : le grand rabbin de France invite le RN à faire « un pas de retrait »",
+          "url": "https://www.lefigaro.fr/actualite-france/hommage-a-ginette-kolinka-le-grand-rabbin-de-france-invite-le-rn-a-faire-un-pas-de-retrait-20261216",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "franceinfo — Hommage national à Ginette Kolinka : la présence du RN à la cérémonie embarrasse et divise",
+          "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-la-presence-du-rn-a-la-ceremonie-embarrasse-et-divise",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "LCP — Hommage national à Ginette Kolinka : malgré l'opposition de la famille, le RN annonce qu'il sera présent",
+          "url": "https://lcp.fr/actualites/hommage-national-a-ginette-kolinka-malgre-l-opposition-de-la-famille-le-rn-annonce-qu-il",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "franceinfo — Hommage à Ginette Kolinka : sa famille refuse la présence du RN",
+          "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-sa-famille-refuse-la-presence-du-rn_8330475.html",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "franceinfo — « Question de dignité », « exigence claire », « indécence crasse »… : à l'Assemblée nationale, la volonté du RN de se rendre à l'hommage ne passe pas",
+          "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/une-question-de-dignite-le-rn-maintient-sa-venue-a-l-hommage-a-ginette-kolinka-malgre-la-demande-de-sa-famille_8330322.html",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "20 Minutes — Hommage national à Ginette Kolinka : le RN justifie sa présence et répond à la famille",
+          "url": "https://www.20minutes.fr/politique/4270246-20261215-hommage-national-ginette-kolinka-rn-justifie-presence-repond-famille-veut-voir",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-17T07:28:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-17-hollande-decisions-janvier",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "François Hollande, sans être candidat, annonce « des décisions à prendre » à la fin de janvier ; il dit ne pas vouloir entraver Raphaël Glucksmann",
+      "chapo": "L'ancien président poursuit ses déplacements sans déclarer de candidature. Il laisse à Raphaël Glucksmann le temps de prouver sa dynamique.",
+      "resume": "Mercredi 16 décembre à Sarcelles (Val-d'Oise), François Hollande a clos un forum pour des jeunes en recherche d'emploi, en allant de stand en stand, entouré de journalistes et de quelques jeunes dont certains avaient à peine six ans quand il a quitté l'Élysée. Interrogé sur une candidature, il a seulement glissé : « À la fin de janvier, il y aura des décisions à prendre ». Il avait évoqué février il y a quelques semaines (20 Minutes).\n\nRaphaël Glucksmann, eurodéputé et vainqueur de la primaire de la gauche sociale-démocrate, doit le convaincre qu'il est « dans une dynamique ». Il recueillait 13 % des intentions de vote au premier tour dans un sondage Elabe publié samedi 12 décembre, contre 8 % pour François Hollande testé à sa place dans une configuration comparable. Une enquête Ifop parue mercredi le crédite de 11,5 % à 15,5 % selon les configurations. Mercredi soir sur BFM, François Hollande a dit que si Raphaël Glucksmann « peut arriver au second tour, je ne vais pas moi-même entraver cette dynamique », mais que si personne n'opère le rassemblement au centre, « nous verrons bien ».\n\nL'ancien président s'écarte de la ligne du Parti socialiste : il propose de porter l'âge légal de départ à la retraite à 63 ans, quand le PS veut revenir à 62 ans, et de relever progressivement la TVA de 20 à 24 %. Une élue socialiste interrogée par l'AFP estime que sa présence sur le terrain « crée du brouillage ».",
+      "pour_comprendre": "François Hollande a été président de la République de 2012 à 2017 ; il est aujourd'hui député de Corrèze. Il figure parmi les personnalités « pressenties » à la présidentielle : il n'a pas déclaré de candidature.\n\nUn sondage est une photographie à un moment donné, pas une prévision : les scores varient selon l'institut et la liste de candidats testés (l'« hypothèse »).",
+      "citations": [
+        {
+          "texte": "À la fin de janvier, il y aura des décisions à prendre",
+          "auteur": "François Hollande, ancien président de la République",
+          "source": {
+            "nom": "20 Minutes — François Hollande poursuit sa vraie-fausse campagne",
+            "url": "https://www.20minutes.fr/politique/4270605-20261217-presidentielle-2027-decisions-prendre-francois-hollande-poursuit-vraie-fausse-campagne",
+            "date": "2026-12-17"
+          }
+        }
+      ],
+      "candidats": [
+        "francois-hollande",
+        "raphael-glucksmann"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — François Hollande poursuit sa vraie-fausse campagne",
+          "url": "https://www.20minutes.fr/politique/4270605-20261217-presidentielle-2027-decisions-prendre-francois-hollande-poursuit-vraie-fausse-campagne",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "20 Minutes — EN DIRECT Présidentielle 2027 : Hollande laisse sa chance à Glucksmann…",
+          "url": "https://www.20minutes.fr/politique/4270585-20261217-direct-presidentielle-2027-incertitude-candidature-pen-va-planer-moins-jusqu-4-mars",
+          "date": "2026-12-17"
+        }
+      ],
+      "publie_le": "2026-12-17T09:54:00+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-17-philippe-gironde",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Édouard Philippe en Gironde : des petites salles, un ton mesuré et le contraste avec David Lisnard",
+      "chapo": "Le candidat Horizons, à la peine dans les sondages, continue la campagne sur le terrain, sans grand meeting. Certains de ses cadres voudraient qu'il « se lâche » davantage.",
+      "resume": "Mercredi 16 décembre à Pessac, près de Bordeaux, quelques centaines de personnes sont venues échanger avec Édouard Philippe, debout devant son slogan « Croire en nous ». Il pose un préalable : redresser les comptes. Le discours devient parfois technique. « Il est 20h38 et je vous parle de présomption de légalité en cas d'accord entre le préfet et le maire. Franchement, ça fait pas rêver », admet-il (franceinfo).\n\nDans la salle, Nicolas et Sylviane sont venus chercher un candidat sérieux et le trouvent « très clair ». Nicolas y voit aussi un handicap : « un discours très nuancé qui va être très difficile à transformer en vote », dit-il, parce que « les gens pensent qu'il faut être dans des positions radicales ».\n\nÉdouard Philippe multiplie les réunions dans de petites salles plutôt que les grands meetings et joue le contraste avec son concurrent direct, David Lisnard, qui monte dans les sondages. Interrogé sur ce dernier, il répond qu'il continuera « à travailler, à convaincre les Françaises et les Français partout, avec beaucoup d'énergie, avec beaucoup de détermination, avec beaucoup de calme, avec beaucoup de sang-froid ». En coulisse, plusieurs cadres d'Horizons, son parti, tentent de le secouer pour qu'il se lâche davantage. « Ça n'est pas sa nature », se désole l'un de ses soutiens.",
+      "pour_comprendre": "Horizons est le parti fondé par Édouard Philippe, ancien Premier ministre. David Lisnard, maire de Cannes, est lui aussi candidat à la présidentielle ; les deux hommes s'adressent en partie à un électorat de droite et du centre.",
+      "citations": [
+        {
+          "texte": "Il est 20h38 et je vous parle de présomption de légalité en cas d'accord entre le préfet et le maire. Franchement, ça fait pas rêver",
+          "auteur": "Édouard Philippe, candidat Horizons",
+          "source": {
+            "nom": "franceinfo — REPORTAGE. « Un discours très difficile à transformer en vote » : en Gironde, Edouard Philippe joue la carte du candidat sérieux et mesuré",
+            "url": "https://www.franceinfo.fr/elections/reportage-un-discours-tres-difficile-a-transformer-en-vote-en-gironde-edouard-philippe-joue-la-carte-du-candidat-serieux-et-mesure_8333145.html",
+            "date": "2026-12-17"
+          }
+        }
+      ],
+      "candidats": [
+        "edouard-philippe",
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — REPORTAGE. « Un discours très difficile à transformer en vote » : en Gironde, Edouard Philippe joue la carte du candidat sérieux et mesuré",
+          "url": "https://www.franceinfo.fr/elections/reportage-un-discours-tres-difficile-a-transformer-en-vote-en-gironde-edouard-philippe-joue-la-carte-du-candidat-serieux-et-mesure_8333145.html",
+          "date": "2026-12-17"
+        }
+      ],
+      "publie_le": "2026-12-17T10:21:00+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-16-sondage-ifop-figaro",
+      "rubrique": "sondage",
+      "importance": 2,
+      "titre": "Sondage Ifop-Fiducial pour Le Figaro, LCI et Sud Radio : Mélenchon et Glucksmann gagnent un peu de terrain, Lisnard se stabilise",
+      "chapo": "Selon Le Figaro, qui publie ce sondage mercredi 16 décembre, les candidats de La France insoumise et de Place publique progressent légèrement, alors que celui de Cannes se stabilise. Tous restent loin de Marine Le Pen.",
+      "resume": "Le Figaro publie mercredi 16 décembre un sondage Ifop-Fiducial réalisé pour Le Figaro, LCI et Sud Radio. D'après le journal, à quatre mois du premier tour, Jean-Luc Mélenchon (La France insoumise) et Raphaël Glucksmann (Place publique) gagnent un peu de terrain, tandis que David Lisnard, maire de Cannes, se stabilise. Ils restent « relégués loin de Marine Le Pen », écrit Le Figaro.\n\nL'article est réservé aux abonnés : la rédaction n'a pu lire que son introduction publique. Les pourcentages, les dates de terrain, l'échantillon et la marge d'erreur ne sont donc pas vérifiés ici. Ce sondage n'est pas ajouté au tableau des sondages ni à la moyenne tant que ces informations ne sont pas disponibles en accès libre.\n\nLe journal rappelle que le premier tour est prévu le 18 avril 2027 si le calendrier ne change pas, et que l'hypothèse d'une primaire à droite et au centre s'est évanouie, selon Gabriel Attal.",
+      "pour_comprendre": "Un sondage est une photographie à un instant donné, pas une prévision. Il faut toujours regarder qui l'a payé, quand il a été fait, auprès de combien de personnes et quelle hypothèse de candidats il teste.",
+      "citations": [],
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "raphael-glucksmann",
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro — Présidentielle 2027 : tirée par Mélenchon et Glucksmann, la gauche se remobilise face à Lisnard… Découvrez le sondage du Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-tiree-par-melenchon-et-glucksmann-la-gauche-se-remobilise-face-a-lisnard-decouvrez-le-sondage-du-figaro-20261216",
+          "date": "2026-12-16"
+        }
+      ],
+      "publie_le": "2026-12-16T19:00:04+01:00",
+      "nouveau": false
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-17-ue-ukraine-adhesion-chapitres",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Ukraine : les 27 conviennent d'ouvrir les derniers chapitres de négociation d'adhésion à l'UE, après la levée d'un veto hongrois et slovaque",
+      "chapo": "Réunis en sommet mercredi 16 décembre en présence de Volodymyr Zelensky, les dirigeants de l'UE ont aussi décidé de réduire « substantiellement » les visas de tourisme accordés aux Russes.",
+      "resume": "Les 27 ont « officiellement convenu » d'ouvrir les derniers chapitres de négociation du processus d'adhésion de l'Ukraine à l'Union européenne, ainsi que ceux de la Moldavie, a annoncé jeudi 17 décembre le ministre irlandais des Affaires européennes, Thomas Byrne. Cette décision a été rendue possible par la levée d'un veto de la Hongrie et de la Slovaquie, selon franceinfo. Kiev espère toujours rejoindre l'UE d'ici 2030.\n\nLes dirigeants européens ont aussi confirmé leur volonté de réduire « substantiellement » le nombre de visas de tourisme accordés aux citoyens russes. Après une brève apparition devant le sommet, Volodymyr Zelensky a salué sur X : « Nous préservons notre unité, et cela est particulièrement évident aujourd'hui, juste après le sommet du G20 ». L'Ukraine était absente à la table du G20, où la Russie avait été invitée par les États-Unis ; elle était pourtant « présente dans la salle tout au long des échanges », a assuré Ursula von der Leyen, présidente de la Commission européenne.\n\nLe président du Conseil européen, Antonio Costa, a rejeté les propos de Donald Trump, qui avait dit mardi que Vladimir Poutine veut la paix, contrairement à Volodymyr Zelensky : « personne ne souhaite davantage la paix que le peuple ukrainien », a-t-il répondu, estimant que la paix n'est pas encore là parce que la Russie persiste dans la guerre. Ursula von der Leyen a salué le rôle des États-Unis dans la trêve de Noël en Ukraine, acceptée par Moscou, en espérant qu'elle débouche sur une « paix durable ».",
+      "pour_comprendre": "Pour entrer dans l'UE, un pays candidat doit négocier, **chapitre par chapitre**, l'alignement de son droit sur celui de l'Union : économie, justice, environnement… Ouvrir un chapitre demande l'accord des 27, d'où l'importance de la levée du veto de la Hongrie et de la Slovaquie. Ouvrir les chapitres ne veut pas dire que l'adhésion est acquise : il faut ensuite les conclure tous.\n\nLe **G20** est le groupe des vingt grandes économies du monde. Celui de Miami s'est tenu cette semaine, sans l'Ukraine à la table des dirigeants.",
+      "citations": [
+        {
+          "texte": "personne ne souhaite davantage la paix que le peuple ukrainien",
+          "auteur": "Antonio Costa, président du Conseil européen",
+          "source": {
+            "nom": "franceinfo — Guerre en Ukraine : l'Union européenne affiche son soutien à Volodymyr Zelensky, malmené au G20",
+            "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-union-europeenne-affiche-son-soutien-a-volodymyr-zelensky-malmene-au-g20_8332899.html",
+            "date": "2026-12-17"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Guerre en Ukraine : l'Union européenne affiche son soutien à Volodymyr Zelensky, malmené au G20",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-union-europeenne-affiche-son-soutien-a-volodymyr-zelensky-malmene-au-g20_8332899.html",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "Le Monde — Guerre en Ukraine : un sommet européen express pour faire bloc derrière Volodymyr Zelensky",
+          "url": "https://www.lemonde.fr/international/article/2026/12/17/guerre-en-ukraine-un-sommet-europeen-express-pour-faire-bloc-derriere-volodymyr-zelensky_6822498_3210.html",
+          "date": "2026-12-17"
+        }
+      ],
+      "image": {
+        "type": "carte",
+        "lieu": "Bruxelles, siège des institutions de l'UE",
+        "lat": 50.8503,
+        "lon": 4.3517,
+        "zoom": 8
+      },
+      "publie_le": "2026-12-17T10:52:00+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-16-syrie-casques-bleus",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Syrie : quatre Casques bleus népalais tués par un tir d'artillerie israélien sur le Golan, Israël parle d'une erreur",
+      "chapo": "Selon l'ONU, quatre soldats de la paix du Népal sont morts et douze ont été blessés mercredi 16 décembre. L'armée israélienne dit avoir touché « par inadvertance » un site de l'ONU.",
+      "resume": "Quatre Casques bleus népalais de la Force des Nations unies chargée d'observer le dégagement (FNUOD) ont été tués mercredi 16 décembre quand leur position, près du mont Hermon, dans le sud de la Syrie, a été touchée par un tir d'artillerie israélien. Jean-Pierre Lacroix, chef des opérations de paix de l'ONU, a confirmé le bilan ; le secrétaire général António Guterres avait annoncé douze blessés. Un premier bilan faisait état de deux morts : il est passé à quatre, selon la BBC.\n\nL'armée israélienne affirme avoir frappé « par inadvertance » une installation de l'ONU et a annoncé une enquête ; le gouvernement israélien a exprimé son « profond regret » au Népal. Selon la chaîne publique israélienne Kan, citant des sources militaires, une batterie devait tirer un seul obus par-dessus la position pour un exercice, dans une zone dégagée du sud de la Syrie ; l'obus serait tombé trop court. Le Premier ministre népalais, Balendra Shah, a condamné une attaque « inacceptable ». Le gouvernement syrien a condamné ce qu'il décrit comme un « ciblage » d'une position de l'ONU. L'Union européenne a exprimé sa « pleine solidarité » avec l'ONU et le Népal.",
+      "pour_comprendre": "La FNUOD surveille depuis 1974 la zone tampon entre la Syrie et le plateau du Golan, que la plupart des Israéliens occupent depuis 1967. Après la chute de Bachar al-Assad il y a deux ans, l'armée israélienne a pénétré dans une partie de cette zone, ainsi que sur le mont Hermon. Les Casques bleus sont des soldats prêtés par des pays membres de l'ONU pour surveiller un cessez-le-feu ou une frontière.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "RFI — Syrie : deux Casques bleus de l'ONU tués dans une frappe accidentelle d'Israël",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261216-syrie-des-membres-de-l-onu-tu%C3%A9s-dans-une-frappe-accidentelle-d-isra%C3%ABl",
+          "date": "2026-12-16"
+        }
+      ],
+      "publie_le": "2026-12-16T17:46:00+01:00",
+      "nouveau": false,
+      "image": {
+        "type": "carte",
+        "lieu": "Mont Hermon, sud de la Syrie",
+        "lat": 33.4,
+        "lon": 35.85,
+        "zoom": 8
+      }
+    },
+    {
+      "id": "2026-12-16-ue-inde-accord-libre-echange",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 2,
+      "titre": "L'Inde et l'Union européenne signent à Bruxelles leur accord de libre-échange, « la mère de tous les accords » selon Ursula von der Leyen",
+      "chapo": "Près de vingt ans après le début des négociations, le texte a été signé mercredi 16 décembre. Il doit encore être approuvé par le Parlement européen.",
+      "resume": "L'accord de libre-échange entre l'Inde et l'Union européenne (UE) a été signé mercredi 16 décembre à Bruxelles, près de vingt ans après le début des négociations. Ursula von der Leyen, présidente de la Commission européenne, l'a qualifié de « mère de tous les accords » (« mother of all deals », selon la BBC). Il concerne un marché de près de deux milliards de personnes, environ un quart du produit intérieur brut mondial et un tiers du commerce mondial, selon la BBC.\n\nSelon la BBC, il libéralise le commerce de plus de 96 % des exportations de l'UE vers l'Inde et de 99 % des exportations indiennes vers l'UE. L'Inde ouvre son marché automobile, protégé jusqu'ici : le quota de voitures européennes à droits réduits passera de 175 000 la première année à 300 000 par an la quatorzième année. Les vins européens deviendront nettement moins chers. Côté indien, la BBC cite parmi les exportations concernées les smartphones, les vêtements, les chaussures, les médicaments et les pièces automobiles.\n\nLes deux parties ont échangé près de 220 milliards de dollars de biens et de services lors de l'exercice 2026, selon le centre de recherche indien GTRI cité par la BBC. Le Premier ministre indien, Narendra Modi, a présenté l'accord comme un moyen de bâtir des « ponts » alors que de nouvelles barrières se dressent ailleurs dans le monde (traduction). Le texte doit encore être approuvé par le Parlement européen.",
+      "pour_comprendre": "Un **accord de libre-échange** supprime ou réduit les droits de douane entre les pays signataires pour faciliter les échanges. Il doit ensuite être approuvé selon les procédures de chaque partie avant d'entrer en vigueur ; la signature n'est donc qu'une étape. L'Inde est le pays le plus peuplé du monde.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — India-EU trade deal: What the 'mother of all deals' means",
+          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "Al Jazeera — Modi in Brussels: What's on the agenda as EU, India set to sign trade deal?",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal",
+          "date": "2026-12-16"
+        }
+      ],
+      "image": {
+        "type": "carte",
+        "lieu": "Bruxelles, siège des institutions de l'UE",
+        "lat": 50.8503,
+        "lon": 4.3517,
+        "zoom": 8
+      },
+      "publie_le": "2026-12-16T12:00:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-17-trump-veto-epstein",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 3,
+      "titre": "États-Unis : Donald Trump met son veto à la loi qui obligeait la Justice à publier plus de documents sur l'affaire Epstein",
+      "chapo": "Le président a bloqué le texte quelques minutes avant la date limite. Des élus des deux chambres disent vouloir contourner son veto.",
+      "resume": "Mercredi 16 décembre, Donald Trump a mis son veto à une loi visant à contraindre le ministère américain de la Justice à plus de transparence dans l'affaire Epstein, selon franceinfo. Il en a informé les élus de la Chambre des représentants par une lettre, quelques minutes avant minuit, date limite au-delà de laquelle le texte serait entré en vigueur sans sa signature.\n\nLe Congrès avait adopté le texte à la quasi-unanimité début décembre. Il renforçait une loi de 2025 qui ordonnait la publication du dossier d'enquête sur Jeffrey Epstein, mort en prison en 2019 avant son procès. Donald Trump avait qualifié le texte de « perte de temps », affirmant que le Congrès avait « mieux à faire ».\n\nSelon le New York Times, cité par franceinfo, des élus de la Chambre et du Sénat ont promis de contourner le veto. Pour cela, le texte doit être de nouveau approuvé à la majorité des deux tiers dans chaque chambre. Selon le titre de Le Monde, la Chambre des représentants doit voter pour passer outre.",
+      "pour_comprendre": "Aux États-Unis, le président peut refuser de signer une loi votée par le Congrès : c'est le **veto**. Le Congrès peut l'annuler en revotant le texte à la majorité des deux tiers dans les deux chambres (Chambre des représentants et Sénat).",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Donald Trump met son veto à une loi contraignant le ministère de la Justice à publier des documents dans l'affaire Epstein",
+          "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/donald-trump-met-son-veto-a-une-loi-contraignant-le-ministere-de-la-justice-a-publier-des-documents-dans-l-affaire-epstein_8332989.html",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "Le Monde — Affaire Epstein : Donald Trump met son veto au dernier moment pour bloquer une loi pour la transparence",
+          "url": "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-met-son-veto-au-dernier-moment-pour-bloquer-une-loi-pour-la-transparence_6822250_3211.html",
+          "date": "2026-12-17"
+        }
+      ],
+      "image": {
+        "type": "carte",
+        "lieu": "Washington, siège du Congrès",
+        "lat": 38.8899,
+        "lon": -77.0091,
+        "zoom": 9
+      },
+      "publie_le": "2026-12-17T06:53:00+01:00",
+      "nouveau": true
+    }
+  ]
+}
