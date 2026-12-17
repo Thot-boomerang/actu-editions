@@ -1,0 +1,2260 @@
+{
+  "schema_version": 1,
+  "genere_le": "2026-12-18T00:24:08+01:00",
+  "fenetre_jours": 30,
+  "max_par_onglet": 10,
+  "articles": [
+    {
+      "id": "2026-12-17-philippe-boutique",
+      "rubrique": "campagne",
+      "importance": 3,
+      "titre": "Édouard Philippe ouvre sa boutique en ligne : t-shirts à 16 euros, gants de boxe à 60 euros",
+      "chapo": "Le candidat Horizons a lancé jeudi 17 décembre une boutique et une application avec des jeux pour les fêtes, selon Le Figaro et RTL.",
+      "resume": "Gants de boxe noirs en « édition collector » à 60 euros, « livrés avant Noël » ; t-shirts « 2027 » à 16 euros ; stylos quatre couleurs « Avec Édouard » à 7 euros ; briquets à 6 euros. Édouard Philippe, candidat Horizons, a mis en ligne jeudi 17 décembre sa boutique, selon Le Figaro.\n\nSelon RTL, cité par Le Figaro, il lance aussi une application pour téléphone avec ses actualités et des jeux de fêtes. Dans « À Table ! », le joueur simule un repas de Noël et doit répondre à des arguments critiquant le candidat.\n\nLe Figaro écrit que la dynamique du candidat, qu'il dit en recul dans les sondages, s'est tarie au profit notamment de David Lisnard, et rappelle que d'autres camps vendent aussi des produits dérivés : les Jeunes en marche, soutiens de Gabriel Attal, et l'entourage de Jean-Luc Mélenchon. Mardi, sur BFMTV, Édouard Philippe avait dit vouloir « monter le son et accélérer ».",
+      "pour_comprendre": "Les produits dérivés (t-shirts, stylos…) financent une campagne et la rendent visible. Les dépenses et les recettes d'un candidat sont encadrées par la loi et contrôlées après l'élection.",
+      "candidats": [
+        "edouard-philippe",
+        "gabriel-attal",
+        "jean-luc-melenchon"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro — Gants de boxe à 60 euros, décapsuleur, briquet : Philippe ouvre sa boutique en ligne pour relancer sa campagne présidentielle",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/gants-de-boxe-a-60-euros-decapsuleur-briquet-philippe-lance-sa-boutique-en-ligne-pour-relancer-sa-campagne-presidentielle-20261217",
+          "date": "2026-12-17"
+        }
+      ],
+      "publie_le": "2026-12-17T19:00:28+01:00",
+      "citations": [],
+      "dossiers": [],
+      "nouveau": true,
+      "edition_id": "2026-12-17-1955",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-14-kolinka-hommage-rn",
+      "rubrique": "campagne",
+      "importance": 1,
+      "titre": "Hommage national à Ginette Kolinka : deux élus RN présents aux Invalides, Macron s'en prend aux « assassins de mémoire »",
+      "chapo": "La cérémonie a eu lieu jeudi 17 décembre. La présence de deux élus du RN, malgré le refus de la famille, a fait polémique ; interrogé sur l'absence du petit-fils de la rescapée, Sébastien Chenu n'a pas répondu directement.",
+      "resume": "Jeudi 17 décembre, la France a rendu un hommage national à Ginette Kolinka, rescapée d'Auschwitz-Birkenau morte le 9 décembre, aux Invalides à Paris. Son cercueil a quitté la cour au son d'« Un autre monde », du groupe Téléphone, selon franceinfo.\n\nEmmanuel Macron a dénoncé les « assassins de mémoire » et rappelé des propos de Jean-Marie Le Pen sur les chambres à gaz, présentées comme « un point de détail de l'histoire », selon France 24 et franceinfo. Deux élus du Rassemblement national (RN) étaient présents, dont le député Sébastien Chenu, selon franceinfo et Le Monde. Le parti affirmait avoir été invité au titre du protocole républicain ; la famille avait demandé qu'il n'y soit pas.\n\nLa présence de ces élus fait polémique. Interrogé par franceinfo sur l'absence de Roman Kolinka, petit-fils de la rescapée, Sébastien Chenu « botte en touche », écrit la chaîne. Dans la nuit de mercredi à jeudi, des étudiants de l'Union des étudiants juifs de France avaient couvert le siège du RN d'affiches portant des phrases de Ginette Kolinka.",
+      "pour_comprendre": "Un **hommage national** est une cérémonie officielle organisée par l'État, ici aux Invalides à Paris. Ginette Kolinka était une rescapée de la Shoah, déportée au camp d'Auschwitz-Birkenau.\n\nLe **Rassemblement national** (RN, classé à l'extrême droite) a des députés à l'Assemblée nationale ; Sébastien Chenu préside son groupe. Les députés sont invités aux cérémonies officielles, ce qui explique la polémique.",
+      "citations": [],
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Hommage à Ginette Kolinka : le malaise des élus RN face à la presse",
+          "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-le-malaise-des-elus-rn-face-a-la-presse_8333979.html",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "Le Monde — Hommage national à Ginette Kolinka : des personnalités politiques, dont des élus RN, étaient présentes aux Invalides",
+          "url": "https://www.lemonde.fr/politique/video/2026/12/17/hommage-national-a-ginette-kolinka-les-personnalites-presentes-a-la-ceremonie_6822539_823448.html",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "franceinfo — « Le RN n'a pas sa place » : l'UEJF colle des affiches au siège du parti pour dénoncer sa présence à l'hommage national",
+          "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/reportage-le-rn-n-a-pas-sa-place-l-uejf-colle-des-affiches-au-siege-du-parti-pour-denoncer-sa-presence-a-l-hommage-national-rendu-a-ginette-kolinka_8332956.html",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "20 Minutes — EN DIRECT Présidentielle 2027 : Hollande laisse sa chance à Glucksmann… (hommage à Ginette Kolinka)",
+          "url": "https://www.20minutes.fr/politique/4270585-20261217-direct-presidentielle-2027-incertitude-candidature-pen-va-planer-moins-jusqu-4-mars",
+          "date": "2026-12-17"
+        }
+      ],
+      "publie_le": "2026-12-17T18:30:02+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-17-1955",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-17-trump-veto-epstein",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 1,
+      "titre": "Affaire Epstein : la Chambre des représentants vote 415 voix contre 5 pour passer outre au veto de Donald Trump",
+      "chapo": "Trump avait bloqué mercredi 16 décembre une loi sur la transparence du dossier Epstein. Jeudi, la Chambre l'a rétablie ; le Sénat doit encore voter.",
+      "resume": "Jeudi 17 décembre, la Chambre des représentants a voté par 415 voix contre 5 pour annuler le veto de Donald Trump, selon Al Jazeera. Le texte donnerait aux victimes, aux élus et aux États le droit de poursuivre le ministère de la Justice s'il ne respecte pas la loi de 2025 sur la publication du dossier Epstein, explique la BBC.\n\nMercredi 16 décembre, quelques minutes avant minuit, Donald Trump avait opposé son veto, jugeant le texte un « désastre » et affirmant que la Justice avait déjà publié « tous les documents permis », selon la BBC. Le chef des démocrates au Sénat, Chuck Schumer, a qualifié ce veto de « pathétique » ; le républicain Tim Burchett a dit n'y voir « aucune raison ».\n\nPour que la loi entre en vigueur, le Sénat doit à son tour réunir deux tiers des voix. Selon Al Jazeera, son vote avait commencé jeudi ; son résultat n'est pas confirmé au moment de la rédaction.",
+      "pour_comprendre": "Aux États-Unis, le président peut refuser de signer une loi : c'est le **veto**. Le Congrès peut l'annuler en revotant le texte à la majorité des deux tiers dans la **Chambre des représentants** et dans le **Sénat**. Jeffrey Epstein, condamné pour crimes sexuels, est mort en prison en 2019.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "Al Jazeera — US Senate begins vote on whether to override Trump veto of Epstein bill",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "BBC — What's in the new Epstein bill and why is Trump trying to block it?",
+          "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "Le Monde — Affaire Epstein : une large majorité de députés votent pour contourner le veto de Donald Trump",
+          "url": "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-une-large-majorite-de-deputes-republicains-et-democrates-votent-pour-contourner-le-veto-de-donald-trump-a-une-loi-sur-la-transparence_6822583_3210.html",
+          "date": "2026-12-17"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-17-trump-veto-epstein.jpg",
+        "legende": "Le Capitole, siège du Congrès américain, à Washington, en 2013",
+        "credit": "Photo : Martin Falbisoner / Wikimedia Commons",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg"
+      },
+      "publie_le": "2026-12-17T17:27:00+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-17-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-17-l-apres-melenchon",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Les anciens Insoumis de L'Après appellent à voter pour Jean-Luc Mélenchon",
+      "chapo": "Le mouvement fondé par Alexis Corbière, Raquel Garrido et Clémentine Autain, écartés de La France insoumise, a officialisé jeudi 17 décembre son soutien au candidat, après une consultation de ses adhérents.",
+      "resume": "Jeudi 17 décembre, L'Après a publié un communiqué appelant à voter pour Jean-Luc Mélenchon à la présidentielle, selon Le Figaro. Plus de 67 % des adhérents ayant participé à une consultation interne ont choisi cette option. Le mouvement promet « des moyens, du matériel » pour mettre cette décision en œuvre, « sans taire nos critiques ».\n\nL'Après a été fondé en juillet 2024 par des élus écartés ou partis de La France insoumise (LFI), dont Alexis Corbière, Raquel Garrido, Clémentine Autain, Danielle Simonnet et Hendrik Davi. Selon Le Figaro, ils ne figurent pas dans l'accord législatif conclu entre LFI et les Écologistes, qui attribue 95 circonscriptions aux Écologistes.\n\nLe journal rapporte qu'ils avaient demandé fin novembre à Manuel Bompard, coordinateur de LFI, une rencontre sur une coalition présidentielle, et que celui-ci avait décliné. Un cadre insoumis cité par Le Figaro, anonyme : « Il n'y a pas de raisons de les réintégrer ».",
+      "pour_comprendre": "La **France insoumise** (LFI) est le mouvement de Jean-Luc Mélenchon, candidat à la présidentielle. Plusieurs de ses anciens députés l'ont quitté ou en ont été écartés ; **L'Après** est le mouvement qu'ils ont fondé en 2024. Un appel à voter pour un candidat n'est pas une alliance : LFI n'a pas accepté de les accueillir.",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro — Autain, Corbière, Garrido… Les anciens Insoumis, « purgés » de LFI, se rangent quand même derrière Mélenchon",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/autain-corbiere-garrido-les-anciens-insoumis-purges-de-lfi-se-rangent-quand-meme-derriere-melenchon-20261217",
+          "date": "2026-12-17"
+        }
+      ],
+      "publie_le": "2026-12-17T16:11:51+01:00",
+      "citations": [],
+      "dossiers": [],
+      "nouveau": true,
+      "edition_id": "2026-12-17-1955",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-17-bayrou-relaxe-appel",
+      "rubrique": "coulisses",
+      "importance": 3,
+      "titre": "François Bayrou relaxé en appel dans l'affaire des assistants d'eurodéputés du MoDem",
+      "chapo": "La cour d'appel de Paris a confirmé jeudi 17 décembre la relaxe de l'ancien Premier ministre, déjà relaxé en première instance en février 2024.",
+      "resume": "Jeudi 17 décembre, François Bayrou, fondateur du MoDem et ancien Premier ministre, a été relaxé en appel à Paris, selon franceinfo. Il était accusé d'avoir fait embaucher, entre 2005 et 2017, des assistants d'eurodéputés payés par le Parlement européen mais qui travaillaient pour son parti.\n\nL'accusation avait demandé contre lui deux ans d'emprisonnement avec sursis, 50 000 euros d'amende et trois ans d'inéligibilité avec sursis. Devant la presse, il a réagi : « Quel gâchis, quels dégâts humains ! », ajoutant que « la preuve est apportée que les accusations contre nous, contre moi, étaient scandaleusement infondées ».\n\nLa décision concerne un acteur du centre, pas un candidat déclaré à 2027 : elle ne change pas la liste des candidats, mais ferme l'un des dossiers judiciaires qui pesaient sur le camp centriste.",
+      "pour_comprendre": "Dans cette affaire, la justice cherchait à savoir si des assistants payés par le Parlement européen pour aider des eurodéputés avaient en réalité travaillé pour le parti. Une **relaxe** est une décision qui reconnaît qu'une personne n'est pas coupable des faits reprochés.",
+      "citations": [
+        {
+          "texte": "Quel gâchis, quels dégâts humains !",
+          "auteur": "François Bayrou",
+          "source": {
+            "nom": "franceinfo — François Bayrou à nouveau relaxé en appel dans l'affaire des assistants parlementaires d'eurodéputés du MoDem",
+            "url": "https://www.franceinfo.fr/politique/modem/assistants-parlementaires-du-modem/francois-bayrou-a-nouveau-relaxe-en-appel-dans-l-affaire-des-assistants-parlementaires-d-eurodeputes-du-modem_8333589.html",
+            "date": "2026-12-17"
+          }
+        }
+      ],
+      "candidats": [],
+      "sources": [
+        {
+          "nom": "franceinfo — François Bayrou à nouveau relaxé en appel dans l'affaire des assistants parlementaires d'eurodéputés du MoDem",
+          "url": "https://www.franceinfo.fr/politique/modem/assistants-parlementaires-du-modem/francois-bayrou-a-nouveau-relaxe-en-appel-dans-l-affaire-des-assistants-parlementaires-d-eurodeputes-du-modem_8333589.html",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "Le Monde — François Bayrou, à nouveau relaxé en appel dans le dossier des assistants d'eurodéputés du MoDem",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/17/francois-bayrou-a-nouveau-relaxe-en-appel-dans-le-dossier-des-assistants-d-eurodeputes-du-modem_6822549_3224.html",
+          "date": "2026-12-17"
+        }
+      ],
+      "publie_le": "2026-12-17T13:52:05+01:00",
+      "dossiers": [],
+      "nouveau": true,
+      "edition_id": "2026-12-17-1955",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-17-philippines-sara-duterte",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 2,
+      "titre": "Philippines : le Sénat destitue la vice-présidente Sara Duterte et la rend inéligible",
+      "chapo": "Reconnue coupable de ne pas avoir déclaré toute sa fortune, la favorite de la présidentielle de 2028 ne pourra plus exercer de fonction publique.",
+      "resume": "Jeudi 17 décembre, le Sénat philippin, réuni en cour de destitution, a déclaré Sara Duterte, 48 ans, coupable de fortune inexpliquée, selon la BBC. Quinze sénateurs ont voté coupable, ce qui atteint le seuil des deux tiers des 20 présents ; quatre ont voté non coupable et un a rendu un vote « nul » comptant pour une abstention.\n\nL'accusation affirmait qu'elle avait minoré son patrimoine de plusieurs millions de pesos sur quatre ans. « Personne n'est au-dessus de la loi », a dit le sénateur Vicente Sotto III. Des alliés de Sara Duterte ont répondu que la condamner priverait de choix les 32 millions d'électeurs qui l'avaient élue vice-présidente en 2022.\n\nIl n'existe pas de recours contre une destitution dans le droit philippin, selon la BBC. Son avocat dit ne pas avoir encore discuté de la suite avec elle. La décision l'écarte de la présidentielle de 2028, où elle était la favorite.",
+      "pour_comprendre": "Sara Duterte est la fille de l'ancien président Rodrigo Duterte, que la Cour pénale internationale juge pour crimes contre l'humanité. Aux Philippines, le président et la vice-présidente sont élus séparément ; en cas de poste vacant, le président propose un remplaçant que le Congrès doit confirmer.",
+      "sources": [
+        {
+          "nom": "BBC — Sara Duterte: Impeachment court votes to oust Philippine vice-president",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
+          "date": "2026-12-17"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-17-philippines-sara-duterte.jpg",
+        "legende": "Sara Duterte prête serment comme vice-présidente des Philippines, à Davao, le 19 juin 2022",
+        "credit": "Photo : Presidential Communications (Government of the Philippines) / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Sara_Duterte_oath_taking_6.19.22.jpg"
+      },
+      "publie_le": "2026-12-17T12:20:14+01:00",
+      "citations": [],
+      "dossiers": [],
+      "nouveau": true,
+      "candidats": [],
+      "edition_id": "2026-12-17-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-17-tiktok-amende-dsa",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "TikTok condamné à 1,91 milliard d'euros d'amende par la Commission européenne pour sa « conception addictive »",
+      "chapo": "C'est la plus lourde sanction prononcée à ce jour au titre de la loi européenne sur les services numériques. TikTok conteste et annonce faire appel.",
+      "resume": "Jeudi 17 décembre, la Commission européenne a infligé à TikTok une amende de 1,91 milliard d'euros, la plus élevée à ce jour sous le règlement sur les services numériques (DSA), selon la BBC. Elle reproche à la plateforme, propriété du groupe chinois ByteDance, de ne pas avoir limité les risques liés à des fonctions qui « renforcent l'usage excessif et compulsif », comme la lecture automatique et le défilement sans fin.\n\nLa commissaire Henna Virkkunen estime que TikTok « fonctionne comme une machine à sous, auxquelles même les mineurs peuvent accéder 24 h/24 » (traduction). TikTok a jusqu'en mai 2027 pour présenter un plan d'action ; Bruxelles évoque la désactivation du défilement sans fin, des pauses d'écran et un couvre-feu nocturne pour les jeunes.\n\nTikTok, qui compte 189 millions d'utilisateurs dans l'UE, dit « contester fermement » la décision et va la contester devant les juridictions de l'Union, selon franceinfo. Selon la BBC, il juge la décision politique et non fondée sur des « preuves objectives ».",
+      "pour_comprendre": "Le **règlement sur les services numériques** (DSA) oblige les très grandes plateformes à évaluer et à réduire les risques que leurs services font courir à leurs utilisateurs, notamment aux mineurs. La Commission européenne peut les sanctionner par une amende.",
+      "sources": [
+        {
+          "nom": "BBC — TikTok fined €1.9bn and told to stop 'addictive features'",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "franceinfo — L'Union européenne inflige une amende de près de 2 milliards à TikTok pour atteinte au bien-être des utilisateurs",
+          "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/tiktok/l-union-europeenne-inflige-une-amende-de-pres-de-2-milliards-a-tiktok-pour-atteinte-au-bien-etre-des-utilisateurs_8333604.html",
+          "date": "2026-12-17"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-17-tiktok-amende-dsa.jpg",
+        "legende": "Le siège de TikTok à Culver City, en Californie, en 2024",
+        "credit": "Photo : Coolcaesar / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:TikTok_Headquarters.jpg"
+      },
+      "publie_le": "2026-12-17T12:04:38+01:00",
+      "citations": [],
+      "dossiers": [],
+      "nouveau": true,
+      "candidats": [],
+      "edition_id": "2026-12-17-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-17-ue-ukraine-adhesion-chapitres",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Ukraine : les 27 conviennent d'ouvrir les derniers chapitres de négociation d'adhésion à l'UE, après la levée d'un veto hongrois et slovaque",
+      "chapo": "Réunis en sommet mercredi 16 décembre en présence de Volodymyr Zelensky, les dirigeants de l'UE ont aussi décidé de réduire « substantiellement » les visas de tourisme accordés aux Russes.",
+      "resume": "Les 27 ont « officiellement convenu » d'ouvrir les derniers chapitres de négociation du processus d'adhésion de l'Ukraine à l'Union européenne, ainsi que ceux de la Moldavie, a annoncé jeudi 17 décembre le ministre irlandais des Affaires européennes, Thomas Byrne. Cette décision a été rendue possible par la levée d'un veto de la Hongrie et de la Slovaquie, selon franceinfo. Kiev espère toujours rejoindre l'UE d'ici 2030.\n\nLes dirigeants européens ont aussi confirmé leur volonté de réduire « substantiellement » le nombre de visas de tourisme accordés aux citoyens russes. Après une brève apparition devant le sommet, Volodymyr Zelensky a salué sur X : « Nous préservons notre unité, et cela est particulièrement évident aujourd'hui, juste après le sommet du G20 ». L'Ukraine était absente à la table du G20, où la Russie avait été invitée par les États-Unis ; elle était pourtant « présente dans la salle tout au long des échanges », a assuré Ursula von der Leyen, présidente de la Commission européenne.\n\nLe président du Conseil européen, Antonio Costa, a rejeté les propos de Donald Trump, qui avait dit mardi que Vladimir Poutine veut la paix, contrairement à Volodymyr Zelensky : « personne ne souhaite davantage la paix que le peuple ukrainien », a-t-il répondu, estimant que la paix n'est pas encore là parce que la Russie persiste dans la guerre. Ursula von der Leyen a salué le rôle des États-Unis dans la trêve de Noël en Ukraine, acceptée par Moscou, en espérant qu'elle débouche sur une « paix durable ».",
+      "pour_comprendre": "Pour entrer dans l'UE, un pays candidat doit négocier, **chapitre par chapitre**, l'alignement de son droit sur celui de l'Union : économie, justice, environnement… Ouvrir un chapitre demande l'accord des 27, d'où l'importance de la levée du veto de la Hongrie et de la Slovaquie. Ouvrir les chapitres ne veut pas dire que l'adhésion est acquise : il faut ensuite les conclure tous.\n\nLe **G20** est le groupe des vingt grandes économies du monde. Celui de Miami s'est tenu cette semaine, sans l'Ukraine à la table des dirigeants.",
+      "citations": [
+        {
+          "texte": "personne ne souhaite davantage la paix que le peuple ukrainien",
+          "auteur": "Antonio Costa, président du Conseil européen",
+          "source": {
+            "nom": "franceinfo — Guerre en Ukraine : l'Union européenne affiche son soutien à Volodymyr Zelensky, malmené au G20",
+            "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-union-europeenne-affiche-son-soutien-a-volodymyr-zelensky-malmene-au-g20_8332899.html",
+            "date": "2026-12-17"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Guerre en Ukraine : l'Union européenne affiche son soutien à Volodymyr Zelensky, malmené au G20",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-union-europeenne-affiche-son-soutien-a-volodymyr-zelensky-malmene-au-g20_8332899.html",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "Le Monde — Guerre en Ukraine : un sommet européen express pour faire bloc derrière Volodymyr Zelensky",
+          "url": "https://www.lemonde.fr/international/article/2026/12/17/guerre-en-ukraine-un-sommet-europeen-express-pour-faire-bloc-derriere-volodymyr-zelensky_6822498_3210.html",
+          "date": "2026-12-17"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-17-ue-ukraine-adhesion-chapitres.jpg",
+        "legende": "Ursula von der Leyen, Volodymyr Zelensky et António Costa à Bruxelles, le 17 décembre 2026",
+        "credit": "Photo : Xavier Lejeune, Commission européenne / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Trilateral_meeting_between_Volodymyr_Zelenskyy%2C_President_of_Ukraine%2C_Ant%C3%B3nio_Costa%2C_President_of_the_European_Council%2C_and_Ursula_von_der_Leyen%2C_President_of_the_EC_(P-071280-00-01).jpg"
+      },
+      "publie_le": "2026-12-17T10:52:00+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-17-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-17-philippe-gironde",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Édouard Philippe en Gironde : des petites salles, un ton mesuré et le contraste avec David Lisnard",
+      "chapo": "Le candidat Horizons, à la peine dans les sondages, continue la campagne sur le terrain, sans grand meeting. Certains de ses cadres voudraient qu'il « se lâche » davantage.",
+      "resume": "Mercredi 16 décembre à Pessac, près de Bordeaux, quelques centaines de personnes sont venues échanger avec Édouard Philippe, debout devant son slogan « Croire en nous ». Il pose un préalable : redresser les comptes. Le discours devient parfois technique. « Il est 20h38 et je vous parle de présomption de légalité en cas d'accord entre le préfet et le maire. Franchement, ça fait pas rêver », admet-il (franceinfo).\n\nDans la salle, Nicolas et Sylviane sont venus chercher un candidat sérieux et le trouvent « très clair ». Nicolas y voit aussi un handicap : « un discours très nuancé qui va être très difficile à transformer en vote », dit-il, parce que « les gens pensent qu'il faut être dans des positions radicales ».\n\nÉdouard Philippe multiplie les réunions dans de petites salles plutôt que les grands meetings et joue le contraste avec son concurrent direct, David Lisnard, qui monte dans les sondages. Interrogé sur ce dernier, il répond qu'il continuera « à travailler, à convaincre les Françaises et les Français partout, avec beaucoup d'énergie, avec beaucoup de détermination, avec beaucoup de calme, avec beaucoup de sang-froid ». En coulisse, plusieurs cadres d'Horizons, son parti, tentent de le secouer pour qu'il se lâche davantage. « Ça n'est pas sa nature », se désole l'un de ses soutiens.",
+      "pour_comprendre": "Horizons est le parti fondé par Édouard Philippe, ancien Premier ministre. David Lisnard, maire de Cannes, est lui aussi candidat à la présidentielle ; les deux hommes s'adressent en partie à un électorat de droite et du centre.",
+      "citations": [
+        {
+          "texte": "Il est 20h38 et je vous parle de présomption de légalité en cas d'accord entre le préfet et le maire. Franchement, ça fait pas rêver",
+          "auteur": "Édouard Philippe, candidat Horizons",
+          "source": {
+            "nom": "franceinfo — REPORTAGE. « Un discours très difficile à transformer en vote » : en Gironde, Edouard Philippe joue la carte du candidat sérieux et mesuré",
+            "url": "https://www.franceinfo.fr/elections/reportage-un-discours-tres-difficile-a-transformer-en-vote-en-gironde-edouard-philippe-joue-la-carte-du-candidat-serieux-et-mesure_8333145.html",
+            "date": "2026-12-17"
+          }
+        }
+      ],
+      "candidats": [
+        "edouard-philippe",
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — REPORTAGE. « Un discours très difficile à transformer en vote » : en Gironde, Edouard Philippe joue la carte du candidat sérieux et mesuré",
+          "url": "https://www.franceinfo.fr/elections/reportage-un-discours-tres-difficile-a-transformer-en-vote-en-gironde-edouard-philippe-joue-la-carte-du-candidat-serieux-et-mesure_8333145.html",
+          "date": "2026-12-17"
+        }
+      ],
+      "publie_le": "2026-12-17T10:21:00+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-17-1955",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-17-hollande-decisions-janvier",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "François Hollande, sans être candidat, annonce « des décisions à prendre » à la fin de janvier ; il dit ne pas vouloir entraver Raphaël Glucksmann",
+      "chapo": "L'ancien président poursuit ses déplacements sans déclarer de candidature. Il laisse à Raphaël Glucksmann le temps de prouver sa dynamique.",
+      "resume": "Mercredi 16 décembre à Sarcelles (Val-d'Oise), François Hollande a clos un forum pour des jeunes en recherche d'emploi, en allant de stand en stand, entouré de journalistes et de quelques jeunes dont certains avaient à peine six ans quand il a quitté l'Élysée. Interrogé sur une candidature, il a seulement glissé : « À la fin de janvier, il y aura des décisions à prendre ». Il avait évoqué février il y a quelques semaines (20 Minutes).\n\nRaphaël Glucksmann, eurodéputé et vainqueur de la primaire de la gauche sociale-démocrate, doit le convaincre qu'il est « dans une dynamique ». Il recueillait 13 % des intentions de vote au premier tour dans un sondage Elabe publié samedi 12 décembre, contre 8 % pour François Hollande testé à sa place dans une configuration comparable. Une enquête Ifop parue mercredi le crédite de 11,5 % à 15,5 % selon les configurations. Mercredi soir sur BFM, François Hollande a dit que si Raphaël Glucksmann « peut arriver au second tour, je ne vais pas moi-même entraver cette dynamique », mais que si personne n'opère le rassemblement au centre, « nous verrons bien ».\n\nL'ancien président s'écarte de la ligne du Parti socialiste : il propose de porter l'âge légal de départ à la retraite à 63 ans, quand le PS veut revenir à 62 ans, et de relever progressivement la TVA de 20 à 24 %. Une élue socialiste interrogée par l'AFP estime que sa présence sur le terrain « crée du brouillage ».",
+      "pour_comprendre": "François Hollande a été président de la République de 2012 à 2017 ; il est aujourd'hui député de Corrèze. Il figure parmi les personnalités « pressenties » à la présidentielle : il n'a pas déclaré de candidature.\n\nUn sondage est une photographie à un moment donné, pas une prévision : les scores varient selon l'institut et la liste de candidats testés (l'« hypothèse »).",
+      "citations": [
+        {
+          "texte": "À la fin de janvier, il y aura des décisions à prendre",
+          "auteur": "François Hollande, ancien président de la République",
+          "source": {
+            "nom": "20 Minutes — François Hollande poursuit sa vraie-fausse campagne",
+            "url": "https://www.20minutes.fr/politique/4270605-20261217-presidentielle-2027-decisions-prendre-francois-hollande-poursuit-vraie-fausse-campagne",
+            "date": "2026-12-17"
+          }
+        }
+      ],
+      "candidats": [
+        "francois-hollande",
+        "raphael-glucksmann"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — François Hollande poursuit sa vraie-fausse campagne",
+          "url": "https://www.20minutes.fr/politique/4270605-20261217-presidentielle-2027-decisions-prendre-francois-hollande-poursuit-vraie-fausse-campagne",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "20 Minutes — EN DIRECT Présidentielle 2027 : Hollande laisse sa chance à Glucksmann…",
+          "url": "https://www.20minutes.fr/politique/4270585-20261217-direct-presidentielle-2027-incertitude-candidature-pen-va-planer-moins-jusqu-4-mars",
+          "date": "2026-12-17"
+        }
+      ],
+      "publie_le": "2026-12-17T09:54:00+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-17-1955",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-14-le-pen-cassation-qpc",
+      "rubrique": "coulisses",
+      "importance": 1,
+      "titre": "Marine Le Pen : la Cour de cassation rejette ses QPC, son pourvoi sera examiné le 4 mars, décision attendue début avril",
+      "chapo": "La Cour de cassation n'a pas transmis au Conseil constitutionnel les 11 questions posées par la candidate du RN. Elle saura donc avant le premier tour si sa condamnation devient définitive.",
+      "resume": "Mercredi 16 décembre, la Cour de cassation a décidé de ne pas transmettre au Conseil constitutionnel les 11 questions prioritaires de constitutionnalité (QPC) déposées dans l'affaire des assistants d'eurodéputés du Front national. L'examen du pourvoi de Marine Le Pen aura lieu le **4 mars 2027**, selon le calendrier de la Cour, et la décision doit être rendue début avril, quelques jours avant le premier tour (franceinfo).\n\nMarine Le Pen espérait repousser son calendrier judiciaire après la présidentielle. Condamnée en appel en juillet pour détournement de fonds publics européens, elle a écopé de trois ans de prison dont un an ferme aménageable sous bracelet électronique, de 100 000 euros d'amende et de 45 mois d'inéligibilité (dont 15 ferme). Son pourvoi suspend la peine, ce qui lui permet de faire campagne.\n\nSi la Cour confirme la décision d'appel, la condamnation devient définitive ; si elle la casse, un nouveau procès pourrait avoir lieu. Selon franceinfo, Marine Le Pen a jusqu'au 4 mars pour décider de renoncer ou non à son pourvoi, quitte à faire campagne avec un bracelet électronique. Jeudi 17 décembre au matin, de retour de La Réunion, elle ne s'était pas encore exprimée sur la décision de la Cour.\n\nLe premier à réagir a été son rival Jean-Luc Mélenchon, candidat de La France insoumise : « Tout le monde sait ce qui me sépare de Madame Le Pen, mais pas au point d'accepter que, par exemple, l'élection soit prise en charge par la justice ».",
+      "pour_comprendre": "La **Cour de cassation** ne rejuge pas les faits : elle vérifie que le droit a été correctement appliqué. Si elle rejette le pourvoi, la condamnation devient définitive.\n\nUne **QPC** permet à un justiciable de contester la conformité à la Constitution d'une loi qui lui est appliquée. Le juge décide d'abord si la question est « nouvelle ou sérieuse » avant de la transmettre au Conseil constitutionnel. Ici, la Cour a refusé de les transmettre : le calendrier prévu le 4 mars est donc maintenu.\n\nL'**inéligibilité** interdit de se présenter à une élection. C'est le **Conseil constitutionnel** qui publie la liste officielle des candidats à la présidentielle, après vérification des parrainages.",
+      "citations": [
+        {
+          "texte": "Ça risque de peser d'une manière qui n'est pas juste sur le vote",
+          "auteur": "Jean-Luc Mélenchon, candidat de La France insoumise",
+          "source": {
+            "nom": "franceinfo — « Ça risque de peser d'une manière qui n'est pas juste sur le vote » : Jean-Luc Mélenchon réagit au revers judiciaire de Marine Le Pen",
+            "url": "https://www.franceinfo.fr/politique/marine-le-pen/ca-risque-de-peser-d-une-maniere-qui-n-est-pas-juste-sur-le-vote-jean-luc-melenchon-reagit-au-revers-judiciaire-de-marine-le-pen_8333160.html",
+            "date": "2026-12-17"
+          }
+        },
+        {
+          "texte": "Je serai candidate à la présidentielle",
+          "auteur": "Marine Le Pen, candidate du RN (déclaration faite avant la décision de la Cour)",
+          "source": {
+            "nom": "franceinfo — Marine Le Pen reste sous pression judiciaire à quelques mois de l'élection présidentielle",
+            "url": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-reste-sous-pression-judiciaire-a-quelques-mois-de-l-election-presidentielle_8333049.html",
+            "date": "2026-12-17"
+          }
+        }
+      ],
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Affaire des assistants d'eurodéputés du FN : le pourvoi en cassation de Marine Le Pen sera examiné le 4 mars",
+          "url": "https://www.franceinfo.fr/politique/marine-le-pen/affaire-des-assistants-d-eurodeputes-du-fn-le-pourvoi-en-cassation-de-marine-le-pen-sera-examine-le-4-mars_8332653.html",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "franceinfo — Marine Le Pen reste sous pression judiciaire à quelques mois de l'élection présidentielle",
+          "url": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-reste-sous-pression-judiciaire-a-quelques-mois-de-l-election-presidentielle_8333049.html",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "franceinfo — Jean-Luc Mélenchon réagit au revers judiciaire de Marine Le Pen",
+          "url": "https://www.franceinfo.fr/politique/marine-le-pen/ca-risque-de-peser-d-une-maniere-qui-n-est-pas-juste-sur-le-vote-jean-luc-melenchon-reagit-au-revers-judiciaire-de-marine-le-pen_8333160.html",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "RFI — France : la QPC de Marine Le Pen rejetée, audience au fond le 4 mars 2027",
+          "url": "https://www.rfi.fr/fr/france/20261216-france-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-audience-au-fond-le-4-mars",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "Le Monde — Affaire des assistants parlementaires du FN : les QPC déposées par Marine Le Pen et le RN écartées par la Cour de cassation",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html",
+          "date": "2026-12-16"
+        }
+      ],
+      "publie_le": "2026-12-16T21:34:00+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-17-1955",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-16-sondage-ifop-figaro",
+      "rubrique": "sondage",
+      "importance": 2,
+      "titre": "Sondage Ifop-Fiducial pour Le Figaro, LCI et Sud Radio : Mélenchon et Glucksmann gagnent un peu de terrain, Lisnard se stabilise",
+      "chapo": "Selon Le Figaro, qui publie ce sondage mercredi 16 décembre, les candidats de La France insoumise et de Place publique progressent légèrement, alors que celui de Cannes se stabilise. Tous restent loin de Marine Le Pen.",
+      "resume": "Le Figaro publie mercredi 16 décembre un sondage Ifop-Fiducial réalisé pour Le Figaro, LCI et Sud Radio. D'après le journal, à quatre mois du premier tour, Jean-Luc Mélenchon (La France insoumise) et Raphaël Glucksmann (Place publique) gagnent un peu de terrain, tandis que David Lisnard, maire de Cannes, se stabilise. Ils restent « relégués loin de Marine Le Pen », écrit Le Figaro.\n\nL'article est réservé aux abonnés : la rédaction n'a pu lire que son introduction publique. Les pourcentages, les dates de terrain, l'échantillon et la marge d'erreur ne sont donc pas vérifiés ici. Ce sondage n'est pas ajouté au tableau des sondages ni à la moyenne tant que ces informations ne sont pas disponibles en accès libre.\n\nLe journal rappelle que le premier tour est prévu le 18 avril 2027 si le calendrier ne change pas, et que l'hypothèse d'une primaire à droite et au centre s'est évanouie, selon Gabriel Attal.",
+      "pour_comprendre": "Un sondage est une photographie à un instant donné, pas une prévision. Il faut toujours regarder qui l'a payé, quand il a été fait, auprès de combien de personnes et quelle hypothèse de candidats il teste.",
+      "citations": [],
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "raphael-glucksmann",
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro — Présidentielle 2027 : tirée par Mélenchon et Glucksmann, la gauche se remobilise face à Lisnard… Découvrez le sondage du Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-tiree-par-melenchon-et-glucksmann-la-gauche-se-remobilise-face-a-lisnard-decouvrez-le-sondage-du-figaro-20261216",
+          "date": "2026-12-16"
+        }
+      ],
+      "publie_le": "2026-12-16T19:00:04+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-17-1955",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-16-cuba-prisonniers",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 3,
+      "titre": "Cuba annonce la libération de plus de 700 prisonniers avant Noël, dont des opposants selon la presse d'opposition",
+      "chapo": "Le ministère cubain des Affaires étrangères parle de 709 grâces présidentielles, troisième vague de l'année. Seuls quelques cas étaient confirmés mercredi 16 décembre, selon la BBC.",
+      "resume": "Le gouvernement cubain affirme que 709 personnes ont reçu une grâce présidentielle avant la fin de leur peine, à l'occasion des fêtes de Noël, dans le cadre d'un processus négocié avec les États-Unis et le Vatican, selon la BBC. Les médias d'opposition ne confirmaient qu'une poignée de libérations : au moins dix prisonniers politiques, selon le site 14ymedio, dont des participants aux manifestations de 2021.\n\nLe ministère ne donne pas de calendrier : les libérations se feront « progressivement ». Environ 50 prisonniers avaient été libérés en mars et plus de 2 000 en avril, selon la BBC. Human Rights Watch estime que Cuba détient des centaines de prisonniers politiques. Ce chiffre de 709 est une annonce officielle, pas encore vérifiée de manière indépendante.",
+      "pour_comprendre": "Cuba est dirigée par un parti unique, le Parti communiste. Les manifestations du 11 juillet 2021 sont les plus grandes depuis des décennies sur l'île. Les États-Unis font pression sur La Havane, notamment en bloquant des livraisons de pétrole.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o",
+          "date": "2026-12-16"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-16-cuba-prisonniers.jpg",
+        "legende": "La Havane et son Capitole, à Cuba, en 2009",
+        "credit": "Photo : Nigel Pacquette / Wikimedia Commons",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:El_Capitolio_Havana_Cuba.jpg"
+      },
+      "publie_le": "2026-12-16T18:45:00+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-16-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-16-syrie-casques-bleus",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Syrie : quatre Casques bleus népalais tués par un tir d'artillerie israélien sur le Golan, Israël parle d'une erreur",
+      "chapo": "Selon l'ONU, quatre soldats de la paix du Népal sont morts et douze ont été blessés mercredi 16 décembre. L'armée israélienne dit avoir touché « par inadvertance » un site de l'ONU.",
+      "resume": "Quatre Casques bleus népalais de la Force des Nations unies chargée d'observer le dégagement (FNUOD) ont été tués mercredi 16 décembre quand leur position, près du mont Hermon, dans le sud de la Syrie, a été touchée par un tir d'artillerie israélien. Jean-Pierre Lacroix, chef des opérations de paix de l'ONU, a confirmé le bilan ; le secrétaire général António Guterres avait annoncé douze blessés. Un premier bilan faisait état de deux morts : il est passé à quatre, selon la BBC.\n\nL'armée israélienne affirme avoir frappé « par inadvertance » une installation de l'ONU et a annoncé une enquête ; le gouvernement israélien a exprimé son « profond regret » au Népal. Selon la chaîne publique israélienne Kan, citant des sources militaires, une batterie devait tirer un seul obus par-dessus la position pour un exercice, dans une zone dégagée du sud de la Syrie ; l'obus serait tombé trop court. Le Premier ministre népalais, Balendra Shah, a condamné une attaque « inacceptable ». Le gouvernement syrien a condamné ce qu'il décrit comme un « ciblage » d'une position de l'ONU. L'Union européenne a exprimé sa « pleine solidarité » avec l'ONU et le Népal.",
+      "pour_comprendre": "La FNUOD surveille depuis 1974 la zone tampon entre la Syrie et le plateau du Golan, que la plupart des Israéliens occupent depuis 1967. Après la chute de Bachar al-Assad il y a deux ans, l'armée israélienne a pénétré dans une partie de cette zone, ainsi que sur le mont Hermon. Les Casques bleus sont des soldats prêtés par des pays membres de l'ONU pour surveiller un cessez-le-feu ou une frontière.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "RFI — Syrie : deux Casques bleus de l'ONU tués dans une frappe accidentelle d'Israël",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261216-syrie-des-membres-de-l-onu-tu%C3%A9s-dans-une-frappe-accidentelle-d-isra%C3%ABl",
+          "date": "2026-12-16"
+        }
+      ],
+      "publie_le": "2026-12-16T17:46:00+01:00",
+      "nouveau": false,
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-16-syrie-casques-bleus.jpg",
+        "legende": "Des Casques bleus népalais en patrouille en Ituri (RD Congo), en décembre 2021 (photo d'illustration)",
+        "credit": "Photo : MONUSCO Photos / Wikimedia Commons",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Gina%2C_Ituri_-_December_29%2C_2021%2C_Nepalese_Peacekeepers_launched_targeted_day_patrols_in_the_Gina_area_on_the_RN_27.jpg"
+      },
+      "edition_id": "2026-12-17-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-15-zelensky-paris-defense-antiaerienne",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Ukraine : Zelensky à l'Élysée, Macron annonce le test du premier intercepteur antibalistique Freyja début 2027",
+      "chapo": "Emmanuel Macron et Volodymyr Zelensky ont réuni mercredi 16 décembre à Paris la « coalition antibalistique ». Le président français vise un test de l'intercepteur Freyja début 2027, après des frappes russes qui ont fait au moins sept morts à Kiev mardi.",
+      "resume": "Des missiles russes ont tué au moins sept personnes à Kiev mardi 15 décembre, a indiqué le maire, Vitali Klitschko, qui fait aussi état de 12 blessés, de dégâts sur des infrastructures essentielles et de coupures de chauffage dans deux quartiers, selon franceinfo. Une autre personne est morte dans une frappe sur Dnipro, d'après le gouverneur régional. Al Jazeera donne un bilan plus large : au moins sept morts à Kiev, deux dans la région de Dnipropetrovsk et de Zaporijjia, deux dans celle de Kirovohrad, et au moins 20 blessés dont quatre enfants, selon des responsables. Volodymyr Zelensky a accusé la Russie d'essayer de faire en sorte que la paix ne se rapproche pas.\n\nLe président ukrainien est attendu mercredi 16 décembre à Paris pour une réunion avec une dizaine de pays sur un projet d'intercepteur de missiles balistiques, selon l'Élysée. Cette « coalition antibalistique » travaille sur le projet « Freyja », initié par Kiev, qui vise à mettre au point un système de défense antibalistique alternatif au Patriot américain mais plus abordable, selon franceinfo. La réunion est pilotée côté français par la ministre déléguée aux Armées, Alice Rufo, et côté ukrainien par Roustem Oumerov, et des entreprises y sont associées ; Emmanuel Macron et Volodymyr Zelensky doivent ensuite retrouver en visioconférence des dirigeants des pays associés, selon l'Élysée (annonce du mardi 15 décembre).\n\n**Mise à jour du mercredi 16 décembre au soir.** Selon Le Figaro, Emmanuel Macron a annoncé le test du premier intercepteur antibalistique ukraino-européen Freyja « début 2027 », avec l'objectif de valider le concept industriel et de lancer les premières capacités de production fin 2027, tout en admettant que ces jalons sont « extrêmement ambitieux ». Il a appelé les pays qui le peuvent à fournir des intercepteurs de missiles à l'Ukraine. Volodymyr Zelensky a accusé Vladimir Poutine de vouloir « briser » l'Ukraine cet hiver en visant les civils. La coalition, créée le 13 juillet à Paris, réunit plus d'une dizaine de pays.",
+      "pour_comprendre": "Un missile **balistique** suit une trajectoire très haute et très rapide, ce qui le rend difficile à intercepter ; le Patriot est le système américain utilisé par l'Ukraine pour s'en défendre. L'Ukraine demande depuis des mois davantage d'intercepteurs. Les frappes ont eu lieu pendant l'échange de prisonniers, qui n'annonce ni cessez-le-feu ni accord de paix.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro — « Coalition antibalistique », « accélérer le soutien à l'Ukraine » : ce qu'il faut retenir de la visite de Zelensky à l'Élysée",
+          "url": "https://www.lefigaro.fr/international/coalition-antibalistique-accelerer-le-soutien-a-l-ukraine-ce-qu-il-faut-retenir-de-la-visite-de-zelensky-a-l-elysee-20261216",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "franceinfo — DIRECT. Guerre en Ukraine : des frappes russes font sept morts à Kiev, quelques heures avant une visite de Volodymyr Zelensky à Paris",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "Al Jazeera — Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "franceinfo — Le président ukrainien, Volodymyr Zelensky, reçu à Paris mercredi pour une réunion sur la défense antiaérienne",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-president-ukrainien-volodymyr-zelensky-sera-a-paris-mercredi-pour-une-reunion-sur-la-defense-antiaerienne_8330286.html",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "Ouest-France — Ukraine : Volodymyr Zelensky assistera mercredi à Paris à une réunion sur un projet d'intercepteur de missiles",
+          "url": "https://www.ouest-france.fr/europe/ukraine/volodymyr-zelensky/ukraine-zelensky-assistera-mercredi-a-paris-a-une-reunion-sur-un-projet-dintercepteur-de-missiles-60eccb8c-f882-11f1-bc35-f5b0b2963f67",
+          "date": "2026-12-15"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-15-zelensky-paris-defense-antiaerienne.jpg",
+        "legende": "Emmanuel Macron accueille Volodymyr Zelensky à l'Élysée, en janvier 2026",
+        "credit": "Photo : Vinnytsia Oblast State Administration / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_and_Volodymyr_Zelenskyy_in_Paris_on_January_2026_(1767702506).jpg"
+      },
+      "publie_le": "2026-12-16T17:32:47+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-16-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-15-ukraine-echange-prisonniers",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "positif": true,
+      "titre": "Ukraine : plus de 2 000 prisonniers échangés en deux jours, le plus grand échange depuis le début de la guerre",
+      "chapo": "Selon la BBC, 2 004 prisonniers ont été échangés mardi 15 et mercredi 16 décembre en Biélorussie, en présence des émissaires américains Steve Witkoff et Jared Kushner.",
+      "resume": "Selon franceinfo, l'Ukraine et la Russie ont procédé mardi 15 décembre, à la frontière biélorusse, à la première journée du plus important échange de prisonniers depuis le début du conflit. Les 500 prisonniers de guerre de chaque camp ont été échangés ; au total, 1 700 hommes de part et d'autre doivent rentrer chez eux, selon la Maison-Blanche. Un nouvel échange doit avoir lieu mercredi 16 décembre, a annoncé la médiatrice russe pour les droits humains, Iana Lantratova.\n\nDes journalistes de l'AFP ont vu des familles attendre sous des tentes chauffées dans le nord de l'Ukraine, près de l'hôpital de Tchernihiv où les soldats les plus affaiblis doivent être pris en charge. Le précédent échange d'ampleur remontait à mai 2025 : 1 000 personnes de chaque camp, après des pourparlers à Istanbul.\n\nEnviron 10 000 Ukrainiens étaient déjà rentrés avant cet échange, selon franceinfo. Il resterait, selon certaines estimations, des milliers de prisonniers ukrainiens, dont des civils arrêtés dans les territoires occupés, difficiles à localiser. L'échange avait été annoncé vendredi 11 décembre avec les trêves de fin d'année.\n\n**Mise à jour du mercredi 16 décembre.** Selon la BBC, le premier volet de l'échange a eu lieu mardi en Biélorussie : 500 personnes de chaque côté, dont des blessés graves et des malades du côté ukrainien, d'après Volodymyr Zelensky. Il s'agit du 78e échange depuis 2022, selon l'Ukraine, et il avait été convenu lors des derniers pourparlers entre la Russie, l'Ukraine et les États-Unis à Abou Dhabi le mois dernier. D'après la BBC, le total attendu dépasse 3 000 personnes ; Al Jazeera parle de plus de 3 000 prisonniers échangés en deux jours. Un ancien prisonnier cité par la BBC a dit ressentir du bonheur « pour la première fois en cinq ans » (traduction). Dans le même temps, la Russie a frappé Kiev dans la nuit (voir l'article sur les frappes et la visite de Volodymyr Zelensky à Paris) : un échange de prisonniers n'annonce ni cessez-le-feu ni accord de paix.\n\n**Mise à jour du mercredi 16 décembre au soir.** Selon la BBC, 502 prisonniers de chaque camp ont été échangés mercredi, soit 2 004 en deux jours, le plus grand échange depuis le début de l'invasion en février 2022. Jared Kushner a dit que 3 404 personnes seraient échangées au total, un chiffre pas encore atteint ; l'agence russe Tass évoque 700 militaires supplémentaires d'ici la fin de l'année. Les émissaires américains ont aussi rencontré l'équipe de négociation ukrainienne à la frontière. Les chiffres définitifs restent à confirmer.",
+      "pour_comprendre": "Les échanges de prisonniers sont l'un des rares sujets sur lesquels Russes et Ukrainiens continuent de se parler pendant la guerre, par l'intermédiaire de services de renseignement et de médiateurs. Ils n'annoncent pas à eux seuls un cessez-le-feu ni un accord de paix : les combats et les frappes se poursuivent.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "BBC — Russia and Ukraine begin largest prisoner exchange of the war",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "Al Jazeera — Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "franceinfo — Le plus grand échange de prisonniers depuis le début de la guerre en Ukraine a commencé mardi, avec 500 militaires de chaque camp",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-plus-grand-echange-de-prisonnier-depuis-le-debut-de-la-guerre-en-ukraine-commence-a-partir-de-mardi_8330403.html",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "Le Monde — En direct, guerre en Ukraine : le plus important échange de prisonniers entre Moscou et Kiev depuis le début de la guerre en 2022 a débuté",
+          "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-le-plus-important-echange-de-prisonniers-entre-moscou-et-kiev-depuis-le-debut-de-la-guerre-en-2022-a-debute_6821338_3210.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-15-ukraine-echange-prisonniers.jpg",
+        "legende": "Retour en Ukraine de prisonniers libérés lors d'un échange, le 23 mai 2025 (photo d'illustration)",
+        "credit": "Photo : President Of Ukraine / Wikimedia Commons",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Exchange_of_prisoners_event_with_people_welcoming_them_home_in_Ukraine_on_23_May_2025_-_7.jpg"
+      },
+      "publie_le": "2026-12-16T13:36:02+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-16-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-16-ue-inde-accord-libre-echange",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 2,
+      "titre": "L'Inde et l'Union européenne signent à Bruxelles leur accord de libre-échange, « la mère de tous les accords » selon Ursula von der Leyen",
+      "chapo": "Près de vingt ans après le début des négociations, le texte a été signé mercredi 16 décembre. Il doit encore être approuvé par le Parlement européen.",
+      "resume": "L'accord de libre-échange entre l'Inde et l'Union européenne (UE) a été signé mercredi 16 décembre à Bruxelles, près de vingt ans après le début des négociations. Ursula von der Leyen, présidente de la Commission européenne, l'a qualifié de « mère de tous les accords » (« mother of all deals », selon la BBC). Il concerne un marché de près de deux milliards de personnes, environ un quart du produit intérieur brut mondial et un tiers du commerce mondial, selon la BBC.\n\nSelon la BBC, il libéralise le commerce de plus de 96 % des exportations de l'UE vers l'Inde et de 99 % des exportations indiennes vers l'UE. L'Inde ouvre son marché automobile, protégé jusqu'ici : le quota de voitures européennes à droits réduits passera de 175 000 la première année à 300 000 par an la quatorzième année. Les vins européens deviendront nettement moins chers. Côté indien, la BBC cite parmi les exportations concernées les smartphones, les vêtements, les chaussures, les médicaments et les pièces automobiles.\n\nLes deux parties ont échangé près de 220 milliards de dollars de biens et de services lors de l'exercice 2026, selon le centre de recherche indien GTRI cité par la BBC. Le Premier ministre indien, Narendra Modi, a présenté l'accord comme un moyen de bâtir des « ponts » alors que de nouvelles barrières se dressent ailleurs dans le monde (traduction). Le texte doit encore être approuvé par le Parlement européen.",
+      "pour_comprendre": "Un **accord de libre-échange** supprime ou réduit les droits de douane entre les pays signataires pour faciliter les échanges. Il doit ensuite être approuvé selon les procédures de chaque partie avant d'entrer en vigueur ; la signature n'est donc qu'une étape. L'Inde est le pays le plus peuplé du monde.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — India-EU trade deal: What the 'mother of all deals' means",
+          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "Al Jazeera — Modi in Brussels: What's on the agenda as EU, India set to sign trade deal?",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal",
+          "date": "2026-12-16"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-16-ue-inde-accord-libre-echange.jpg",
+        "legende": "Ursula von der Leyen et Narendra Modi au sommet du G20 de Miami, le 14 décembre 2026",
+        "credit": "Photo : Dati Bendo / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Participation_of_Ursula_von_der_Leyen%2C_in_the_G20_Summit%2C_in_USA_(P-071259-00-23).jpg"
+      },
+      "publie_le": "2026-12-16T12:00:00+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-17-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-16-autain-exclue-accord-lfi-ecologistes",
+      "rubrique": "coulisses",
+      "importance": 3,
+      "titre": "Clémentine Autain, écartée de l'accord entre LFI et Les Écologistes, appelle ses électeurs à la soutenir",
+      "chapo": "Dans une lettre à ses électeurs, la députée dénonce une mise à l'écart politique : une candidature LFI portant le logo des Écologistes se présentera face à elle aux prochaines législatives.",
+      "resume": "Selon 20 Minutes, Clémentine Autain, députée et fondatrice du mouvement L'Après, a adressé une lettre à ses électeurs après son exclusion de l'accord conclu le 1er décembre entre La France insoumise (LFI) et Les Écologistes. Elle écrit que les Écologistes ont accepté que des circonscriptions de députés sortants de L'Après (dont celles d'Alexis Corbière, Hendrik Davi, Danielle Simonnet et la sienne) soient réservées à LFI.\n\nElle estime que cette éviction est « pleinement politique » et demande un soutien « humain et politique », mais aussi financier. Elle rappelle avoir appelé à voter pour Jean-Luc Mélenchon à la présidentielle « parce qu'il porte le programme dont [elle se sent] le plus proche », malgré leurs désaccords, et critique Marine Tondelier. Le texte ne rapporte pas, à ce stade, de réponse de LFI ni des Écologistes.\n\nL'accord concerne les élections législatives et l'organisation de la gauche à l'approche de la présidentielle ; la députée s'était un temps déclarée candidate à la présidentielle avant de renoncer.",
+      "pour_comprendre": "**LFI** et **Les Écologistes** ont conclu un accord de coalition le 1er décembre. Les anciens Insoumis réunis dans **L'Après**, partis après des désaccords avec Jean-Luc Mélenchon, siègent dans le groupe des Écologistes à l'Assemblée nationale : l'accord leur oppose donc des candidats de l'alliance dans leurs circonscriptions.",
+      "citations": [
+        {
+          "texte": "La liberté a un prix. Et je n'ai pas transigé avec elle.",
+          "auteur": "Clémentine Autain, députée",
+          "source": {
+            "nom": "20 Minutes — Présidentielle 2027 : Clémentine Autain lâchée par les Écologistes après l'accord avec LFI",
+            "url": "https://www.20minutes.fr/politique/4270377-20261216-presidentielle-2027-clementine-autain-lachee-ecologistes-apres-accord-lfi",
+            "date": "2026-12-16"
+          }
+        }
+      ],
+      "candidats": [
+        "clementine-autain",
+        "jean-luc-melenchon",
+        "marine-tondelier"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Présidentielle 2027 : Clémentine Autain lâchée par les Écologistes après l'accord avec LFI",
+          "url": "https://www.20minutes.fr/politique/4270377-20261216-presidentielle-2027-clementine-autain-lachee-ecologistes-apres-accord-lfi",
+          "date": "2026-12-16"
+        }
+      ],
+      "publie_le": "2026-12-16T10:36:38+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-16-1955",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-16-pretti-agent-inculpe",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 3,
+      "titre": "États-Unis : un agent de la police aux frontières inculpé pour le meurtre d'Alex Pretti, tué en janvier à Minneapolis",
+      "chapo": "Les autorités du Minnesota ont inculpé mardi 15 décembre Jesus Ochoa, 44 ans, pour la mort de l'infirmier de 37 ans qui manifestait contre les opérations anti-migrants. Un deuxième agent n'est pas inculpé à ce stade.",
+      "resume": "Selon franceinfo, les autorités du Minnesota ont annoncé mardi 15 décembre avoir inculpé et émis un mandat d'arrêt contre Jesus Ochoa, 44 ans, agent de la police américaine aux frontières (CBP), résidant actuellement au Texas, pour le meurtre d'Alex Pretti. Cet infirmier de 37 ans avait été tué fin janvier à Minneapolis, alors qu'il manifestait contre les opérations anti-migrants menées par l'administration de Donald Trump. La procureure du comté de Hennepin, Mary Moriarty, a déclaré espérer qu'il se rendrait de lui-même, sinon il serait arrêté et extradé vers le Minnesota.\n\nLe deuxième agent fédéral impliqué n'a pas été inculpé ; la procureure n'exclut pas des poursuites ultérieures. Il n'est pas certain que l'affaire soit jugée : les agents fédéraux bénéficient d'une large immunité face aux poursuites des États, et ce sont traditionnellement les services du ministère américain de la Justice qui les poursuivent. L'inculpé est présumé innocent. Aucune poursuite n'a été engagée à ce stade dans l'enquête sur la mort de Renée Good, tuée quelques jours plus tôt par un autre agent fédéral alors qu'elle protestait aussi à Minneapolis ; sa famille a porté plainte contre l'administration Trump.",
+      "pour_comprendre": "Les agents de la police de l'immigration (ICE) et de la police aux frontières (CBP) mènent depuis des mois de vastes opérations contre l'immigration irrégulière aux États-Unis. Les morts de Renée Good et d'Alex Pretti ont provoqué une vague d'indignation. Le conflit juridique porte sur qui peut poursuivre un agent fédéral : l'État ou l'administration fédérale.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Un agent de la police aux frontières américaine inculpé pour le meurtre d'Alex Pretti, tué en janvier à Minneapolis",
+          "url": "https://www.franceinfo.fr/monde/usa/police-de-l-immigration-americaine/un-agent-de-la-police-aux-frontieres-americaine-inculpe-pour-le-meurtre-du-manifestant-anti-ice-alex-pretti-tue-en-janvier-a-minneapolis_8331315.html",
+          "date": "2026-12-16"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-16-pretti-agent-inculpe.jpg",
+        "legende": "Le centre de Minneapolis, au bord du Mississippi, en août 2026",
+        "credit": "Photo : Guywelch2000 / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Downtown_Minneapolis_skyline_across_the_Mississippi_River.jpg"
+      },
+      "publie_le": "2026-12-16T07:56:19+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-16-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-16-attal-jusqu-au-bout",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Gabriel Attal veut aller « jusqu'au bout » de sa candidature malgré des sondages en baisse",
+      "chapo": "Le candidat de Renaissance dit ne plus se sentir lié par un accord avec Édouard Philippe, après l'échec de son idée de primaire. Son équipe prépare une opération de terrain pour les fêtes de fin d'année.",
+      "resume": "Selon franceinfo, Gabriel Attal, ancien Premier ministre et candidat de Renaissance, veut maintenir sa candidature alors que son idée d'une primaire de la droite et du centre n'a jamais vu le jour. Au Figaro, lundi 14 décembre, il a déclaré : « Face au refus des autres, je garde donc ma liberté totale et je continue ma campagne avec un objectif : gagner cette élection ». Édouard Philippe, ancien Premier ministre, avait toujours refusé cette primaire.\n\nSon équipe prépare pour les fêtes une opération de communication nommée en interne « dinde de Noël XXL » : courriers aux Français, distribution de programmes, outil d'intelligence artificielle destiné aux sympathisants pour répondre aux proches en désaccord, et dîner de Noël avec des électeurs d'autres candidats, ainsi que des contenus pour les réseaux sociaux.\n\nSur les sondages, franceinfo cite Mathieu Gallard, directeur d'études chez Ipsos : Gabriel Attal aurait perdu « la moitié de son électorat » entre début septembre et début décembre, passant de 7 % à 3 % dans l'hypothèse où d'autres personnalités de son espace politique sont candidates. L'article ne précise ni le commanditaire ni les dates de terrain : ces chiffres sont à prendre comme un ordre de grandeur, et un sondage est une photographie, pas une prévision.",
+      "pour_comprendre": "Une **primaire** est un vote interne à un camp pour désigner un seul candidat et éviter de diviser ses voix. Gabriel Attal en proposait une entre lui et Édouard Philippe, deux figures issues de la majorité présidentielle d'Emmanuel Macron ; elle n'a pas eu lieu.",
+      "citations": [
+        {
+          "texte": "Face au refus des autres, je garde donc ma liberté totale et je continue ma campagne avec un objectif : gagner cette élection",
+          "auteur": "Gabriel Attal, candidat de Renaissance (propos au Figaro, rapportés par franceinfo)",
+          "source": {
+            "nom": "franceinfo — « Il a perdu la main » : pourquoi Gabriel Attal entend aller « jusqu'au bout » malgré une campagne présidentielle plombée",
+            "url": "https://www.franceinfo.fr/elections/il-a-perdu-la-main-pourquoi-gabriel-attal-entend-aller-jusqu-au-bout-malgre-une-campagne-presidentielle-plombee_8330211.html",
+            "date": "2026-12-16"
+          }
+        }
+      ],
+      "candidats": [
+        "gabriel-attal",
+        "edouard-philippe"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — « Il a perdu la main » : pourquoi Gabriel Attal entend aller « jusqu'au bout » malgré une campagne présidentielle plombée",
+          "url": "https://www.franceinfo.fr/elections/il-a-perdu-la-main-pourquoi-gabriel-attal-entend-aller-jusqu-au-bout-malgre-une-campagne-presidentielle-plombee_8330211.html",
+          "date": "2026-12-16"
+        }
+      ],
+      "publie_le": "2026-12-16T06:01:42+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-16-1955",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-16-retailleau-lisnard-ralliement",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Retailleau refuse de répondre sur un éventuel ralliement à Lisnard et poursuit sa campagne",
+      "chapo": "Interrogé mardi 15 décembre sur la dynamique de David Lisnard à droite, le candidat des Républicains a dit continuer sa campagne. Dans son camp, on évoque une décision « fin janvier-début février ».",
+      "resume": "Mardi 15 décembre, Bruno Retailleau, candidat des Républicains (LR), a présenté un plan de 3 milliards d'euros consacré à la protection de l'enfance. Interrogé par la presse sur David Lisnard et sur un éventuel retrait, il a répondu : « Je n'y répondrai pas », avant d'ajouter qu'il continuait sa campagne. Plusieurs réunions publiques sont prévues cette semaine à Valence, La Ciotat, Nîmes et Sète, selon 20 Minutes.\n\nSelon 20 Minutes, la candidature de David Lisnard, maire de Cannes et fondateur de Nouvelle Énergie, bouscule celle du sénateur de Vendée, devancé dans les sondages. Un porte-parole de Bruno Retailleau, Pierre-Henri Dumont, assure que les deux hommes « ne seront pas candidat[s] l'un contre l'autre » et que le camp LR « avisera fin janvier-début février » ; le vice-président du mouvement, Julien Aubert, juge qu'il est « encore trop tôt ». Un cadre LR cité sous couvert d'anonymat évoque en revanche une résignation interne, tandis qu'un soutien de David Lisnard, le député LR Éric Pauget, affirme que la suite est écrite.\n\nL'article précise que la campagne de Bruno Retailleau, au budget de 11 millions d'euros, est entièrement financée par le parti, et que la primaire de la droite et du centre est « définitivement enterrée ». Aucune des deux équipes n'a annoncé de ralliement à ce stade.",
+      "pour_comprendre": "**Bruno Retailleau** préside Les Républicains (LR, droite) et est sénateur de Vendée. **David Lisnard**, maire de Cannes, a quitté LR ; il préside l'Association des maires de France (dont il se met « en réserve » à partir du 15 janvier) et le mouvement Nouvelle Énergie. Tous deux visent le même électorat de droite : si les deux se présentent, leurs voix se partagent, d'où les discussions sur un éventuel retrait de l'un des deux.",
+      "citations": [
+        {
+          "texte": "Je n'y répondrai pas",
+          "auteur": "Bruno Retailleau, candidat des Républicains",
+          "source": {
+            "nom": "20 Minutes — Présidentielle 2027 : « Il cherche la porte de sortie… » Bruno Retailleau va-t-il bientôt rallier David Lisnard ?",
+            "url": "https://www.20minutes.fr/politique/4270186-20261216-presidentielle-2027-cherche-porte-sortie-bruno-retailleau-va-bientot-rallier-david-lisnard",
+            "date": "2026-12-16"
+          }
+        },
+        {
+          "texte": "on avisera fin janvier-début février",
+          "auteur": "Pierre-Henri Dumont, porte-parole de Bruno Retailleau",
+          "source": {
+            "nom": "20 Minutes — Présidentielle 2027 : « Il cherche la porte de sortie… » Bruno Retailleau va-t-il bientôt rallier David Lisnard ?",
+            "url": "https://www.20minutes.fr/politique/4270186-20261216-presidentielle-2027-cherche-porte-sortie-bruno-retailleau-va-bientot-rallier-david-lisnard",
+            "date": "2026-12-16"
+          }
+        }
+      ],
+      "candidats": [
+        "bruno-retailleau",
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Présidentielle 2027 : « Il cherche la porte de sortie… » Bruno Retailleau va-t-il bientôt rallier David Lisnard ?",
+          "url": "https://www.20minutes.fr/politique/4270186-20261216-presidentielle-2027-cherche-porte-sortie-bruno-retailleau-va-bientot-rallier-david-lisnard",
+          "date": "2026-12-16"
+        }
+      ],
+      "publie_le": "2026-12-16T05:32:36+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-16-1955",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-14-g20-miami",
+      "rubrique": "monde",
+      "region": "Monde",
+      "importance": 2,
+      "titre": "G20 de Miami : Trump clôt le sommet en disant que Poutine veut un accord mais pas Zelensky ; la déclaration finale ne mentionne pas l'Ukraine",
+      "chapo": "Le sommet s'est achevé mardi 15 décembre sur de fortes divisions entre Washington et ses alliés sur la guerre en Ukraine et sur l'intelligence artificielle. La présidence du G20 passe au Royaume-Uni.",
+      "resume": "Le sommet du **G20**, organisé par Donald Trump en Floride, s'est terminé mardi 15 décembre. Lors de sa conférence de presse finale, le président américain a dit croire que Vladimir Poutine « veut conclure un accord » et ne pas penser que Volodymyr Zelensky le veuille, tout en admettant qu'il peut se tromper, selon la BBC et franceinfo. Il a défendu sa relation avec le président russe comme « positive ».\n\nLa déclaration finale du sommet ne mentionne pas la guerre en Ukraine, ce que « regrette » Emmanuel Macron, qui a rappelé que la Russie a commencé la guerre, selon la BBC. Lundi, Vladimir Poutine, intervenu par vidéo, avait demandé la levée des sanctions et dit que la guerre n'était « pas une invasion » ; le Premier ministre britannique Andy Burnham lui avait répondu que lui seul pouvait y mettre fin par un cessez-le-feu durable. Le Brésil a refusé de signer la déclaration, selon Courrier international. L'Ukraine n'était pas représentée.\n\nLe sommet a aussi montré une division sur la régulation de l'intelligence artificielle (IA) : Donald Trump a rejeté « catégoriquement » toute régulation mondiale de l'IA, selon franceinfo. La présidence du G20 passe au Royaume-Uni, qui organisera le prochain sommet à Manchester en novembre 2027.",
+      "pour_comprendre": "Le **G20** réunit les 19 plus grandes économies du monde et l'Union européenne. Cette année, les États-Unis en assurent la présidence et en fixent les invités. La Russie est visée par des sanctions européennes depuis son invasion de l'Ukraine en 2022 ; ses relations avec les Européens sont donc très tendues.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine",
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "franceinfo — DIRECT. Guerre en Ukraine : des frappes russes font sept morts à Kiev, quelques heures avant une visite de Volodymyr Zelensky à Paris",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "Courrier international — Au G20 de Miami, une déclaration finale muette sur l'Ukraine, que le Brésil refuse de signer",
+          "url": "https://www.courrierinternational.com/article/diplomatie-au-g20-de-miami-une-declaration-finale-que-le-bresil-refuse-de-signer-et-qui-passe-l-ukraine-sous-silence_295815",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "franceinfo — « Il y a différents points de vue » : au sommet du G20, l'invitation de Vladimir Poutine cristallise les tensions avec les Européens",
+          "url": "https://www.franceinfo.fr/monde/g20/il-y-a-differents-points-de-vue-au-sommet-du-g20-l-invitation-de-vladimir-poutine-par-donald-trump-cristallise-les-tensions-avec-les-europeens_8329773.html",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "franceinfo — Entre appels à la régulation et concurrence internationale, l'intelligence artificielle est au centre des discussions lors du sommet du G20",
+          "url": "https://www.franceinfo.fr/monde/g20/entre-appels-a-la-regulation-et-concurrence-internationale-l-intelligence-artificielle-est-au-centre-des-discussions-lors-du-sommet-du-g20_8330256.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-14-g20-miami.jpg",
+        "legende": "Photo de famille des dirigeants du G20 à Miami, le 14 décembre 2026",
+        "credit": "Photo : Dati Bendo / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Participation_of_Ursula_von_der_Leyen%2C_in_the_G20_Summit%2C_in_USA_(P-071259-00-07).jpg"
+      },
+      "publie_le": "2026-12-16T03:32:11+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-16-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-15-ue-ia-licenciements",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 3,
+      "titre": "Union européenne : Bruxelles veut interdire de licencier ou de sanctionner un salarié sur décision d'une IA",
+      "chapo": "Un projet présenté mardi 15 décembre par la Commission européenne encadre le « management algorithmique » et consacre le droit à la déconnexion.",
+      "resume": "La Commission européenne a présenté mardi 15 décembre un texte qui interdirait expressément aux employeurs de laisser des algorithmes décider de licencier ou de sanctionner un salarié : ces décisions devraient rester humaines. Les salariés pourraient aussi exiger que toute décision majeure prise avec l'aide d'algorithmes soit justifiée « sans délai ». Le texte veut bannir l'usage d'outils d'IA pour surveiller les « données cérébrales » des employés, avec des exceptions pour la sécurité (vérifier qu'un pilote ou un opérateur d'équipement dangereux ne s'endort pas), et consacrer le droit à la déconnexion.\n\nLe projet doit encore être adopté par les États membres et le Parlement européen. Certains élus le jugent insuffisant : l'eurodéputée socialiste belge Estelle Ceulemans y voit une « gifle aux travailleurs et à leurs représentants », en raison du nombre d'exceptions.",
+      "pour_comprendre": "Le **management algorithmique** désigne l'usage de logiciels et d'IA pour répartir le travail, évaluer ou surveiller des salariés. Pour devenir loi, un texte proposé par la **Commission européenne** doit être adopté à la fois par les États membres et par le Parlement européen.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — L'Union européenne veut interdire aux employeurs de se reposer sur l'IA pour licencier ou sanctionner des salariés",
+          "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-union-europeenne-veut-interdire-aux-employeurs-de-se-reposer-sur-l-ia-pour-licencier-ou-sanctionner-des-salaries_8330487.html",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "Le Monde — L'UE veut interdire les licenciements par l'IA et consacrer le droit à la déconnexion, des élus de gauche restent sur leur faim",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/15/l-ue-veut-interdire-les-licenciements-par-l-ia-et-consacrer-le-droit-a-la-deconnexion-des-elus-de-gauche-restent-sur-leur-faim_6821886_3234.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-15-ue-ia-licenciements.jpg",
+        "legende": "Le Berlaymont, siège de la Commission européenne, à Bruxelles, en 2020",
+        "credit": "Photo : Trougnouf (Benoit Brummer) / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg"
+      },
+      "publie_le": "2026-12-15T17:27:46+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-15-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-15-kallas-israel-reset",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Israël : Kaja Kallas, en visite, parle d'une occasion de « repartir sur de nouvelles bases » entre l'UE et le gouvernement Eisenkot",
+      "chapo": "La cheffe de la diplomatie européenne est le premier dignitaire étranger reçu depuis le changement de gouvernement. Le ministre israélien des Affaires étrangères reconnaît des critiques légitimes sur les violences de colons en Cisjordanie.",
+      "resume": "Mardi 15 décembre, Kaja Kallas, haute représentante de l'Union européenne pour les affaires étrangères, a déclaré à Jérusalem que le gouvernement israélien formé la semaine dernière « veut du changement » par rapport à la politique du précédent, et que c'était l'occasion de placer les relations entre l'UE et Israël sur de nouvelles bases, selon Al Jazeera. Elle se félicite des priorités annoncées par le nouveau Premier ministre, Gadi Eisenkot : mise en œuvre du plan de paix pour Gaza, lutte contre les violences de colons et rétablissement de liens diplomatiques avec certains États membres.\n\nLe ministre des Affaires étrangères, Yaïr Lapid, a répondu que l'UE « partage nos valeurs fondamentales ». Sur les violences de colons en Cisjordanie, il a dit : « Vous avez raison », reconnaissant que le gouvernement sortant n'en avait pas fait assez. Il a en revanche contesté l'accusation de génocide à Gaza et celle d'apartheid. Il n'a pas répondu, selon Al Jazeera, à d'autres demandes de Kaja Kallas : restitution des recettes fiscales palestiniennes, stabilité du Liban et de la Syrie. L'Union européenne veut aussi travailler à faire entrer plus d'aide à Gaza. Kaja Kallas a rencontré ensuite à Ramallah le Premier ministre palestinien Mohammad Mustafa et le vice-président Hussein al-Sheikh.",
+      "pour_comprendre": "Gadi Eisenkot a remplacé Benjamin Netanyahou à la tête du gouvernement israélien jeudi 10 décembre. Le précédent gouvernement avait suspendu en juin ses contacts avec Kaja Kallas, après des propos qu'on lui attribuait comparant le traitement des Palestiniens à l'apartheid sud-africain. L'**Union européenne** est le premier partenaire commercial d'Israël et lie les deux parties par un accord de coopération. Plusieurs pays occidentaux avaient pris des sanctions après les violences de colons en Cisjordanie.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "Al Jazeera — EU and Israel to reset ties as Kallas says new government 'wants change'",
+          "url": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "Le Monde — Kaja Kallas, en visite en Israël, demande que les Palestiniens « voient la différence sur le terrain »",
+          "url": "https://www.lemonde.fr/international/article/2026/12/15/le-nouveau-gouvernement-d-israel-promet-d-agir-contre-les-violences-des-colons-en-cisjordanie-occupee-un-phenomene-qui-nous-fait-honte-kaja-kallas-attend-des-actes_6821834_3211.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-15-kallas-israel-reset.jpg",
+        "legende": "Kaja Kallas, cheffe de la diplomatie de l'UE, à Bruxelles, le 4 novembre 2026",
+        "credit": "Photo : Claudio Centonze / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Press_conference_by_Kaja_Kallas%2C_and_Marta_Kos%2C_European_Commissioner_for_Enlargement%2C_on_the_Enlargement_package_(P-070875-00-03).jpg"
+      },
+      "publie_le": "2026-12-15T17:12:40+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-15-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-15-arnault-plaintes-diffamation",
+      "rubrique": "coulisses",
+      "importance": 2,
+      "titre": "Mort de Quentin Deranque : le député LFI Raphaël Arnault porte plainte en diffamation contre Jordan Bardella et Marion Maréchal",
+      "chapo": "Le député insoumis, qui n'est à ce jour poursuivi dans aucune procédure sur la mort du militant identitaire, reproche aux deux responsables d'extrême droite des accusations qu'il juge calomnieuses.",
+      "resume": "Selon l'AFP, reprise par Le Figaro, Raphaël Arnault, député La France insoumise du Vaucluse et cofondateur de la Jeune Garde, a déposé vendredi 11 décembre deux plaintes avec constitution de partie civile pour diffamation contre Jordan Bardella, président du RN, et Marion Maréchal. Elles ont été remises au doyen des juges d'instruction du tribunal judiciaire de Paris, précise son avocate, Me Chirinne Ardakani.\n\nElle reproche à Jordan Bardella d'avoir désigné, le 7 décembre au journal de 20 heures de France 2, le député comme « le chef d'une milice qui organise des assassinats politiques ». Marion Maréchal aurait affirmé le lendemain sur LCI qu'il « savait » et « s'est félicité de cette agression », et appelé à ce qu'il soit « harcelé médiatiquement ». Les réponses des deux responsables ne figurent pas dans les articles consultés.\n\nQuentin Deranque, militant identitaire, a été lynché le 12 février près de Sciences Po Lyon et est mort le 14 février. Selon Le Figaro, Raphaël Arnault n'était pas présent mais avait été informé par des messages dans des boucles Signal de collaborateurs impliqués ; il a déclaré le 8 décembre n'être « responsable de rien ». Entendu librement le 29 octobre par la sous-direction antiterroriste, il ne fait à ce jour l'objet d'aucune poursuite. Deux de ses anciens collaborateurs, anciens cadres de la Jeune Garde (dissoute le 12 juin 2025), ont été mis en examen pour meurtre ou complicité et écroués.",
+      "pour_comprendre": "Une plainte **avec constitution de partie civile** permet à une personne qui s'estime victime de saisir directement un juge d'instruction pour qu'il enquête. Elle ne prouve pas que les faits sont établis : c'est au juge de décider de la suite. Les personnes visées sont présumées innocentes. La **diffamation** est une accusation qui porte atteinte à l'honneur d'une personne.",
+      "citations": [
+        {
+          "texte": "Ces accusations sont d'une extrême gravité et relèvent de la pure calomnie.",
+          "auteur": "Me Chirinne Ardakani, avocate de Raphaël Arnault",
+          "source": {
+            "nom": "Le Figaro (AFP) — Mort de Quentin Deranque : le député LFI Raphaël Arnault dépose plainte en diffamation contre Jordan Bardella et Marion Maréchal",
+            "url": "https://www.lefigaro.fr/faits-divers/mort-de-quentin-deranque-le-depute-lfi-raphael-arnault-depose-plainte-en-diffamation-contre-jordan-bardella-et-marion-marechal-20261215",
+            "date": "2026-12-15"
+          }
+        }
+      ],
+      "candidats": [
+        "jordan-bardella"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (AFP) — Mort de Quentin Deranque : le député LFI Raphaël Arnault dépose plainte en diffamation contre Jordan Bardella et Marion Maréchal",
+          "url": "https://www.lefigaro.fr/faits-divers/mort-de-quentin-deranque-le-depute-lfi-raphael-arnault-depose-plainte-en-diffamation-contre-jordan-bardella-et-marion-marechal-20261215",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "Le Monde — Raphaël Arnault dépose deux plaintes en diffamation contre Jordan Bardella et Marion Maréchal",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/15/raphael-arnault-depose-deux-plaintes-en-diffamation-contre-jordan-bardella-et-marion-marechal-apres-leurs-accusations-autour-de-la-mort-de-quentin-deranque_6821867_823448.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-15T16:50:22+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-15-1955",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-15-lisnard-reserve-amf",
+      "rubrique": "campagne",
+      "importance": 3,
+      "titre": "David Lisnard se met « en réserve » de l'Association des maires de France à partir du 15 janvier",
+      "chapo": "Candidat à la présidentielle, le maire de Cannes cesse de s'exprimer au nom de l'association des maires jusqu'à l'élection. Quatre élus assureront l'intérim, selon Le Figaro.",
+      "resume": "David Lisnard, maire de Cannes et candidat « Nouvelle Énergie » à la présidentielle, a acté mardi 15 décembre en bureau politique sa mise en réserve de l'Association des maires de France (AMF), qu'il préside. Elle débutera le **15 janvier 2027** et durera jusqu'à l'élection présidentielle. Il avait été réélu à la tête de l'association le 25 novembre.\n\nSelon Le Figaro, une collégialité paritaire de quatre élus a été désignée pour assurer l'intérim. David Lisnard a déclaré vouloir « préserver la neutralité de l'AMF » ; il compare sa situation à celle de son prédécesseur François Baroin en 2016. L'expression et la représentation publiques de l'association seront assurées par le premier vice-président, Jean-François Débat.",
+      "pour_comprendre": "L'**Association des maires de France** (AMF) représente les maires auprès de l'État et du Parlement. Son président s'exprime souvent au nom de tous les maires, de toutes tendances. Se mettre « en réserve » signifie rester président mais ne plus parler ni représenter l'association en public, pour qu'elle ne soit pas mêlée à sa campagne.",
+      "citations": [
+        {
+          "texte": "Soucieux de préserver la neutralité de l'AMF, et comme je l'avais annoncé avant ma réélection à la présidence de l'association, j'ai décidé d'observer une stricte réserve dans l'expression et la représentation publiques de l'association, à compter du 15 janvier et jusqu'à l'élection présidentielle.",
+          "auteur": "David Lisnard, président de l'AMF et candidat à la présidentielle",
+          "source": {
+            "nom": "Le Figaro — David Lisnard officialise sa mise en réserve de l'AMF à compter du 15 janvier",
+            "url": "https://www.lefigaro.fr/politique/david-lisnard-officialise-sa-mise-en-reserve-de-l-amf-a-compter-du-15-janvier-20261215",
+            "date": "2026-12-15"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro — David Lisnard officialise sa mise en réserve de l'AMF à compter du 15 janvier",
+          "url": "https://www.lefigaro.fr/politique/david-lisnard-officialise-sa-mise-en-reserve-de-l-amf-a-compter-du-15-janvier-20261215",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "Le Monde — Présidentielle 2027 : David Lisnard se met « en réserve » de l'Association des maires de France",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/15/presidentielle-2027-david-lisnard-se-met-en-reserve-de-l-association-des-maires-de-france_6821880_823448.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-15T16:19:27+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-15-1955",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-13-ecologistes-ralliement-melenchon",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Écologistes : après le ralliement à Mélenchon, Tondelier lui demande des mots « forts, justes et sincères » sur l'antisémitisme",
+      "chapo": "Marine Tondelier demande des « mots forts, justes et sincères » sur l'antisémitisme à Jean-Luc Mélenchon. Mardi 15 décembre, La France insoumise rejette toute « injonction » ; Mélenchon répond : « L'erreur est humaine ».",
+      "resume": "Les adhérents des Écologistes ont approuvé à **67 % des suffrages exprimés** l'accord de coalition avec La France insoumise (LFI), contre 33 % d'opposés, avec une **participation de 75 %**. Le vote électronique était ouvert du jeudi 10 décembre à 9 h au dimanche 13 décembre à 9 h. La secrétaire nationale Marine Tondelier a annoncé le résultat en conférence de presse à Paris ; elle renonce à se présenter et le parti soutiendra Jean-Luc Mélenchon.\n\nL'accord prévoit que les Écologistes entrent au gouvernement en cas de victoire de Jean-Luc Mélenchon, avec un Premier ministre issu de LFI, et leur attribue **95 circonscriptions** pour les législatives suivantes. Marine Tondelier a évoqué 60 à 70 départs dans le parti, compensés selon elle par 700 nouvelles adhésions depuis le 18 novembre. L'annonce a été retardée par une trentaine de manifestants du collectif « Nous vivrons », qui accusent Jean-Luc Mélenchon d'antisémitisme.\n\nLe vote intervient quatre jours après une enquête de Mediapart (9 décembre) recensant au moins six publications antisémites ou complotistes relayées entre juin et septembre sur les deux comptes Facebook de Jean-Luc Mélenchon. L'enquête n'établit pas qu'il en est l'auteur. LFI parle d'« erreurs » de ses modérateurs et Jean-Luc Mélenchon a dénoncé sur X une « campagne d'accusation d'antisémitisme ».\n\n**Réactions.** LFI salue un « choix historique ». L'eurodéputée LFI Manon Aubry y voit une « dynamique de rassemblement ». Le sénateur Yannick Jadot, ancien candidat écologiste qui soutient Raphaël Glucksmann, parle d'un « naufrage total ». Prisca Thevenot, porte-parole de Gabriel Attal, évoque une « capitulation ».\n\n**Mise à jour du lundi 14 décembre.** L'ancien maire de Bordeaux Pierre Hurmic, adhérent depuis 1998, a annoncé dimanche son départ du parti, selon 20 Minutes, qui cite Sud Ouest et actu Bordeaux. Il estime que « l'écologie n'est pas soluble dans le caporalisme ». Marine Tondelier assure que le parti a enregistré 68 départs depuis le 18 novembre, contre 700 adhésions, et répète qu'« une coalition, ce n'est pas une fusion ». Yannick Jadot et le député Jérémie Iordanoff avaient quitté le parti dès le 19 novembre pour fonder Écologistes et Démocrates, qui soutient Raphaël Glucksmann.\n\n**Position de Marine Tondelier.** Dans un entretien à l'AFP, la secrétaire nationale des Écologistes, qui vient de retirer sa propre candidature, appelle Jean-Luc Mélenchon à avoir des « mots forts, justes et sincères » sur l'antisémitisme : « C'est obligatoire », mais « il faut que ça vienne du cœur, des tripes ». Elle dit ne pas croire que Jean-Luc Mélenchon et La France insoumise soient « foncièrement antisémites » et précise : « Je n'agis pas par ultimatum avec un candidat que je viens de rejoindre. » Elle ajoute que c'est « une ligne rouge personnelle et politique ». Elle appuie ces propos sur l'enquête de Mediapart, publiée avant le vote, sur des messages à connotation antisémite ou conspirationniste partagés sur les comptes Facebook de Jean-Luc Mélenchon.\n\n**Pierre Hurmic.** Selon Le Figaro, l'ancien maire de Bordeaux justifie son départ par des divergences idéologiques avec La France insoumise et par une stratégie électorale qu'il juge vouée à l'échec : « Il incarne le bruit et la fureur, ce n'est pas mon solfège. »\n\n**Mise à jour du lundi soir : 70 élus rejoignent le parti de Yannick Jadot.** Selon Public Sénat, une tribune publiée par Libération annonce le départ de près de 70 élus, dont aucun parlementaire et au moins une vingtaine d'élus locaux, vers Écologistes et Démocrates, le parti créé par Yannick Jadot. Ils écrivent ne pas se reconnaître « dans cette candidature de gauche qui a choisi la voie du populisme et de la défaite ». Le sénateur écologiste Thomas Dossus, qui est resté au parti et avait participé aux négociations, dénonce « une mise en scène politique du micro parti satellite de Raphaël Glucksmann » ; Yannick Jadot, désormais soutien de Raphaël Glucksmann, parle d'un accord « pour garder des circonscriptions ». Marine Tondelier répond : « On s'engueulera plus tard », car « c'est lui ou Marine Le Pen ».\n\n**Mise à jour du mardi 15 décembre.** Selon 20 Minutes, la demande de Marine Tondelier passe mal chez les Insoumis. Interrogé lundi en Martinique, Jean-Luc Mélenchon s'est contenté de répondre : « L'erreur est humaine. » Mardi, la députée insoumise Clémence Guetté a déclaré : « Nous n'avons à recevoir d'injonction de personne sur la question de l'antisémitisme », jugeant LFI « extrêmement claire » sur le sujet. Elle a néanmoins salué l'arrivée de la cheffe des Écologistes dans la campagne, qui va selon elle « mettre de la force » dans le mouvement. LFI et Les Écologistes devaient tenir mardi soir à Lille leur premier meeting commun, en présence de Clémence Guetté ; Jean-Luc Mélenchon, toujours aux Antilles, n'y participait pas. LFI assure que la lutte contre l'antisémitisme figure dans son programme : Clémence Guetté défend un organe de lutte contre les complotismes et l'antisémitisme en ligne, Manon Aubry un plan antiraciste doté d'un milliard d'euros.",
+      "pour_comprendre": "**Les Écologistes** (ex-EELV) présentaient jusqu'ici leur propre candidat à la présidentielle. C'est la première fois qu'ils soutiennent un candidat de La France insoumise.\n\nLa gauche part divisée en 2027 : d'un côté **Jean-Luc Mélenchon** (LFI), désormais soutenu par les Écologistes ; de l'autre **Raphaël Glucksmann**, soutenu par le Parti socialiste et Place publique. Les deux camps s'opposent notamment sur l'Europe et sur la ligne vis-à-vis de LFI.\n\nUn accord sur les **circonscriptions** fixe à l'avance où chaque parti présentera un candidat commun aux législatives qui suivent la présidentielle. C'est souvent la contrepartie d'un ralliement.",
+      "citations": [
+        {
+          "texte": "La politique, ça n'est pas seulement une affaire de savoir avec qui on se bat, mais pour qui on se bat",
+          "auteur": "Marine Tondelier, secrétaire nationale des Écologistes",
+          "source": {
+            "nom": "Public Sénat — 67 % des adhérents écologistes approuvent la coalition avec LFI",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "texte": "Un naufrage total !",
+          "auteur": "Yannick Jadot, sénateur écologiste, soutien de Raphaël Glucksmann",
+          "source": {
+            "nom": "Public Sénat — 67 % des adhérents écologistes approuvent la coalition avec LFI",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "texte": "Ça accentue la dynamique de rassemblement, puisque ce n'est pas la première formation politique à nous soutenir",
+          "auteur": "Manon Aubry, eurodéputée LFI, sur RMC",
+          "source": {
+            "nom": "franceinfo — Direct présidentielle 2027 du 14 décembre",
+            "url": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "texte": "Hier encore, les écologistes dénonçaient les dérives de LFI. Aujourd'hui, ils s'y rallient.",
+          "auteur": "Prisca Thevenot, porte-parole de Gabriel Attal, sur X",
+          "source": {
+            "nom": "franceinfo — Direct présidentielle 2027 du 14 décembre",
+            "url": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "texte": "Il n'y a plus le droit à l'erreur",
+          "auteur": "Marine Tondelier, secrétaire nationale des Écologistes",
+          "source": {
+            "nom": "LCP — Antisémitisme : Marine Tondelier appelle Jean-Luc Mélenchon à avoir « des mots forts, justes et sincères »",
+            "url": "https://lcp.fr/actualites/antisemitisme-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-justes",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "texte": "Il incarne le bruit et la fureur, ce n'est pas mon solfège",
+          "auteur": "Pierre Hurmic, ancien maire de Bordeaux",
+          "source": {
+            "nom": "Le Figaro — « Mélenchon incarne le bruit et la fureur » : Pierre Hurmic quitte son parti",
+            "url": "https://www.lefigaro.fr/bordeaux/melenchon-incarne-le-bruit-et-la-fureur-l-ex-maire-ecologiste-de-bordeaux-pierre-hurmic-quitte-son-parti-rallie-a-lfi-20261214",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "texte": "Nous ne nous reconnaissons pas dans cette candidature de gauche qui a choisi la voie du populisme et de la défaite",
+          "auteur": "Tribune de 70 élus quittant Les Écologistes, publiée par Libération",
+          "source": {
+            "nom": "Public Sénat — 70 élus quittent EELV pour rejoindre Yannick Jadot",
+            "url": "https://www.publicsenat.fr/actualites/politique/70-elus-quittent-eelv-pour-rejoindre-yannick-jadot-une-mise-en-scene-politique-du-micro-parti-satellite-de-glucksmann-selon-le-senateur-thomas-dossus",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "texte": "Nous n'avons à recevoir d'injonction de personne sur la question de l'antisémitisme",
+          "auteur": "Clémence Guetté, députée La France insoumise",
+          "source": {
+            "nom": "20 Minutes — Présidentielle 2027 : LFI prend plutôt mal le rappel de Marine Tondelier sur l'antisémitisme",
+            "url": "https://www.20minutes.fr/politique/4270217-20261215-presidentielle-2027-lfi-prend-plutot-mal-rappel-tondelier-antisemitisme",
+            "date": "2026-12-15"
+          }
+        },
+        {
+          "texte": "L'erreur est humaine.",
+          "auteur": "Jean-Luc Mélenchon, candidat de La France insoumise",
+          "source": {
+            "nom": "20 Minutes — Présidentielle 2027 : LFI prend plutôt mal le rappel de Marine Tondelier sur l'antisémitisme",
+            "url": "https://www.20minutes.fr/politique/4270217-20261215-presidentielle-2027-lfi-prend-plutot-mal-rappel-tondelier-antisemitisme",
+            "date": "2026-12-15"
+          }
+        }
+      ],
+      "candidats": [
+        "jean-luc-melenchon",
+        "marine-tondelier",
+        "raphael-glucksmann",
+        "gabriel-attal"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo (AFP) — Les militants des Écologistes approuvent à 67 % le ralliement à Mélenchon",
+          "url": "https://www.franceinfo.fr/elections/les-militants-des-ecologistes-approuvent-a-67-le-ralliement-a-jean-luc-melenchon-pour-la-presidentielle_8327481.html",
+          "date": "2026-12-13"
+        },
+        {
+          "nom": "Public Sénat — 67 % des adhérents écologistes approuvent la coalition avec LFI",
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+          "date": "2026-12-13"
+        },
+        {
+          "nom": "franceinfo — Ce que l'on sait des messages antisémites relayés sur les comptes Facebook de Mélenchon",
+          "url": "https://www.franceinfo.fr/politique/melenchon/ce-que-l-on-sait-des-messages-antisemites-relayes-sur-les-comptes-facebook-de-jean-luc-melenchon_8323215.html",
+          "date": "2026-12-10"
+        },
+        {
+          "nom": "franceinfo — Direct présidentielle 2027 du 14 décembre",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "20 Minutes — L'ex-maire de Bordeaux Pierre Hurmic claque la porte des Écologistes",
+          "url": "https://www.20minutes.fr/politique/4269957-20261214-presidentielle-2027-ex-maire-bordeaux-pierre-hurmic-claque-porte-ecologistes",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "LCP — Antisémitisme : Marine Tondelier appelle Jean-Luc Mélenchon à avoir « des mots forts, justes et sincères »",
+          "url": "https://lcp.fr/actualites/antisemitisme-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-justes",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "Le Figaro — « Mélenchon incarne le bruit et la fureur » : Pierre Hurmic quitte son parti",
+          "url": "https://www.lefigaro.fr/bordeaux/melenchon-incarne-le-bruit-et-la-fureur-l-ex-maire-ecologiste-de-bordeaux-pierre-hurmic-quitte-son-parti-rallie-a-lfi-20261214",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "Public Sénat — 70 élus quittent EELV pour rejoindre Yannick Jadot",
+          "url": "https://www.publicsenat.fr/actualites/politique/70-elus-quittent-eelv-pour-rejoindre-yannick-jadot-une-mise-en-scene-politique-du-micro-parti-satellite-de-glucksmann-selon-le-senateur-thomas-dossus",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "20 Minutes — Présidentielle 2027 : LFI prend plutôt mal le rappel de Marine Tondelier sur l'antisémitisme",
+          "url": "https://www.20minutes.fr/politique/4270217-20261215-presidentielle-2027-lfi-prend-plutot-mal-rappel-tondelier-antisemitisme",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-15T14:26:30+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-15-1955",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-15-saxe-anhalt-remigration",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Allemagne : en Saxe-Anhalt, le nouveau dirigeant d'extrême droite Ulrich Siegmund annonce un service chargé de la « remigration »",
+      "chapo": "Une semaine après son élection à la tête du land, le chef de file de l'AfD a présenté son programme des cent premiers jours : politique migratoire durcie, gel de subventions à certaines ONG, enquête sur la gestion du Covid-19.",
+      "resume": "Ulrich Siegmund, 36 ans, ministre-président de la Saxe-Anhalt (Allemagne) et dirigeant du parti d'extrême droite Alternative pour l'Allemagne (AfD), a annoncé mardi 15 décembre, lors de son premier discours de politique générale, la création immédiate d'un service chargé de la « remigration ». Selon franceinfo, cette cellule doit « identifier les facteurs qui incitent à une migration illégale et incontrôlée » et « inciter » des personnes qui commettent des infractions ou veulent profiter du système social à quitter volontairement le pays.\n\nSon programme prévoit aussi une obligation de travail pour les demandeurs d'asile, des mesures pour accélérer le départ des personnes sous obligation de quitter le territoire, un gel des subventions aux « ONG d'extrême gauche » et aux fondations liées aux partis, et une commission d'enquête sur l'action de l'État pendant la pandémie. Jeudi, il avait annoncé la résiliation des contrats passés avec l'audiovisuel public.\n\nSon discours a été interrompu, notamment par une députée écologiste qui a lancé « 1933 ». Il a répondu : « Vous n'avez rien compris. » Il s'était d'abord montré conciliant en invitant les chefs de groupe à « un café et une tranche de gâteau ».",
+      "pour_comprendre": "La **Saxe-Anhalt** est un des seize États régionaux (« länder ») de l'Allemagne, situé dans l'ex-RDA. L'AfD y gouverne désormais ; selon franceinfo, le parti domine les sondages nationaux et voit la région comme un laboratoire. La **« remigration »** désigne, dans les milieux identitaires, une politique d'expulsion massive de personnes étrangères ou d'origine étrangère. Une région n'a pas la compétence de modifier seule le droit national d'asile.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — À peine arrivé au pouvoir en Saxe-Anhalt, le nouveau dirigeant d'extrême droite Ulrich Siegmund annonce la création d'un service chargé de la « remigration »",
+          "url": "https://www.franceinfo.fr/monde/europe/allemagne/a-peine-arrive-au-pouvoir-le-nouveau-dirigeant-d-extreme-droite-en-saxe-anhalt-annonce-la-creation-d-un-service-charge-de-la-remigration_8330295.html",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "Le Monde — « 1933 ! » : le discours d'Ulrich Siegmund interrompu en Allemagne",
+          "url": "https://www.lemonde.fr/international/video/2026/12/15/1933-le-discours-d-ulrich-siegmund-interrompu-en-allemagne_6821893_3210.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-15-saxe-anhalt-remigration.jpg",
+        "legende": "Ulrich Siegmund en meeting de campagne à Zeitz (Saxe-Anhalt), en août 2026",
+        "credit": "Photo : Dirk Bindmann / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Zeitz_AfD_Ulrich_Siegmund.jpg"
+      },
+      "publie_le": "2026-12-15T14:23:47+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-15-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-15-lisnard-pays-reel",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Lisnard : l'expression « pays réel » de son meeting de Lyon relance la polémique sur sa proximité avec l'extrême droite",
+      "chapo": "Dimanche 13 décembre à Lyon, le candidat a opposé le « pays réel » au « pays légal ». Des historiens rappellent l'usage qu'en faisait Charles Maurras ; l'intéressé revendique la référence à Victor Hugo.",
+      "resume": "Lors de son meeting de Lyon, dimanche 13 décembre, David Lisnard a déclaré vouloir « faire gagner la belle France du pays réel, autre expression que nous devons à Victor Hugo qui l'opposait au pays légal ». Selon 20 Minutes, Victor Hugo employait ces mots pour critiquer le vote réservé aux plus riches sous la monarchie de Juillet. Charles Maurras, penseur nationaliste et antisémite de l'Action française, les a ensuite repris pour attaquer la République, ce qui en a fait une formule prisée de l'extrême droite.\n\nL'historien Gilles Richard (université Rennes-2), cité par 20 Minutes, estime que rien ne dit que David Lisnard ait voulu « faire du Maurras » : l'expression est aujourd'hui, selon lui, une formule populiste courante, déjà employée par des responsables de différents bords. Selon 20 Minutes, le candidat avait défendu la formule dans le sens de Victor Hugo dans un message du 3 mai ; ses détracteurs y voient un « dog whistle », un message codé destiné à un public précis.\n\nLe même article relève, dans ce meeting, un hommage appuyé à Quentin Deranque, militant d'extrême droite radicale tué lors d'une rixe en février, et un clin d'œil au Canon français, organisateur de banquets financés par Pierre-Édouard Stérin. Il rappelle aussi que David Lisnard a nommé cette semaine porte-parole de campagne Étienne Blanc, ancien sénateur LR du Rhône ; 20 Minutes lui prête la défense de la thèse du « grand remplacement » et un refus, en 2021, de condamner des propos d'Éric Zemmour sur le maréchal Pétain. Selon le titre d'un article de Libération, le candidat défend son porte-parole.",
+      "pour_comprendre": "David Lisnard, maire de Cannes, est candidat à la présidentielle sous l'étiquette « Nouvelle Énergie » et il est issu de la droite. Les chiffres de sondage le placent parmi les premiers, mais il est régulièrement interrogé sur ses frontières avec l'extrême droite, qu'il récuse. **Le « pays réel »** s'opposait chez Hugo au « pays légal » des seuls électeurs autorisés ; chez Maurras, c'est le peuple « authentique » opposé à la République. Un **« dog whistle »** (sifflet à chien) est un message dont le sens n'est perçu que par un public averti.",
+      "citations": [
+        {
+          "texte": "Nous sommes là pour faire gagner la belle France du pays réel, autre expression que nous devons à Victor Hugo qui l'opposait au pays légal.",
+          "auteur": "David Lisnard, meeting de Lyon du 13 décembre",
+          "source": {
+            "nom": "20 Minutes — « Pays réel » contre « pays légal », quand Lisnard reprend l'image favorite de l'extrême droite",
+            "url": "https://www.20minutes.fr/politique/4270027-20261215-presidentielle-2027-pays-reel-contre-pays-legal-quand-lisnard-reprend-image-favorite-extreme-droite",
+            "date": "2026-12-15"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — « Pays réel » contre « pays légal », quand Lisnard reprend l'image favorite de l'extrême droite",
+          "url": "https://www.20minutes.fr/politique/4270027-20261215-presidentielle-2027-pays-reel-contre-pays-legal-quand-lisnard-reprend-image-favorite-extreme-droite",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "Libération — David Lisnard défend son porte-parole, qui avait relativisé la responsabilité de Vichy dans la déportation des Juifs",
+          "url": "https://www.liberation.fr/politique/david-lisnard-defend-son-porte-parole-qui-avait-relativise-la-responsabilite-de-vichy-dans-la-deportation-des-juifs-20261215_EW63RECMONGERJUA5Q2CBGBIG4/",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-15T14:23:33+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-15-1955",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-15-venezuela-grace",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 2,
+      "titre": "Venezuela : la présidente par intérim gracie 1 200 personnes, en majorité poursuivies pour motifs politiques",
+      "chapo": "Delcy Rodriguez a annoncé lundi 14 décembre un décret de grâce. Des militaires en font partie selon un responsable du gouvernement ; la liste n'est pas publique.",
+      "resume": "Delcy Rodriguez, présidente par intérim du Venezuela, a annoncé lundi 14 décembre la grâce de **1 200 personnes** poursuivies ou condamnées pour des actes de « violence et de déstabilisation politique ». Environ 300 sont privées de liberté ; les autres sont en liberté surveillée ou purgent leur peine sous une autre forme que la prison.\n\nElle a qualifié cette mesure de « plus grande grâce de l'histoire ». La liste des personnes graciées n'a pas été publiée, mais un haut responsable du gouvernement a indiqué que des militaires en font partie. Le secrétaire d'État américain Marco Rubio, qui demandait la libération de prisonniers politiques, a salué sur X une « étape importante vers une paix durable et la réconciliation ».",
+      "pour_comprendre": "Delcy Rodriguez gouverne le Venezuela sous la pression des États-Unis depuis leur opération de capture de Nicolás Maduro, le 3 janvier 2026. Une grâce est une décision de l'exécutif qui efface ou réduit une peine, sans passer par un nouveau jugement.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — La présidente par intérim du Venezuela gracie 1 200 personnes, en majorité poursuivies pour motifs politiques",
+          "url": "https://www.franceinfo.fr/monde/venezuela/la-presidente-par-interim-du-venezuela-gracie-1-200-personnes-en-majorite-poursuivies-pour-motifs-politiques_8329695.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-15-venezuela-grace.jpg",
+        "legende": "Delcy Rodríguez à la COP31, à Antalya (Turquie), le 12 novembre 2026",
+        "credit": "Photo : Xuthoria / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:COP31_-_Delcy_Rodr%C3%ADguez_01.jpg"
+      },
+      "publie_le": "2026-12-15T11:01:59+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-15-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-15-coree-nord-nucleaire",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 3,
+      "titre": "La Corée du Nord annonce vouloir « accélérer » son programme nucléaire",
+      "chapo": "Pyongyang dit réviser sa posture de défense nucléaire face à ce qu'elle présente comme des menaces des États-Unis, de la Corée du Sud et du Japon.",
+      "resume": "Mardi 15 décembre, un haut responsable du Parti des travailleurs, Kim Jong-sik, a annoncé une révision de la stratégie de défense nucléaire du pays, selon l'agence officielle KCNA citée par franceinfo. Cette annonce suit la visite de Kim Jong-un, lundi, sur une base d'armes nucléaires, où il a fixé des « objectifs ambitieux » pour les années à venir.\n\nPyongyang affirme que les pressions de Washington et de Séoul en faveur de sa dénucléarisation ont donné « une impulsion supplémentaire » à ces activités. La semaine précédente, la Corée du Nord avait déclaré son programme « irréversible ». Donald Trump estimait en août qu'elle possédait 57 armes nucléaires ; Séoul l'évalue entre 80 et 120.",
+      "pour_comprendre": null,
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — La Corée du Nord veut « accélérer » son programme d'armement nucléaire",
+          "url": "https://www.franceinfo.fr/monde/coree-du-nord/la-coree-du-nord-veut-accelerer-son-programme-d-armement-nucleaire_8329725.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-15-coree-nord-nucleaire.jpg",
+        "legende": "Pyongyang, capitale de la Corée du Nord, en 2014",
+        "credit": "Photo : David Clayton Ellsworth / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Pyongyang_Buildings_Apartments_view_from_Juche_Tower.jpg"
+      },
+      "publie_le": "2026-12-15T08:12:47+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-15-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-15-philippe-ehpad-primaire",
+      "rubrique": "discours",
+      "importance": 3,
+      "titre": "Édouard Philippe explique son refus de la primaire et ses désaccords avec David Lisnard",
+      "chapo": "Dans l'émission « À l'EHPAD ! » de Public Sénat, l'ancien Premier ministre dit qu'il n'a « pas changé d'avis » sur la primaire et distingue ses positions de celles de David Lisnard.",
+      "resume": "Interrogé par des résidents de maisons de retraite dans l'émission « À l'EHPAD ! » (Public Sénat, Ouest-France), Édouard Philippe, candidat Horizons et maire du Havre, explique qu'il juge la primaire de la droite et du centre « une mauvaise idée ». Selon lui, ceux qui la réclament disent qu'en cas de victoire ils veulent éliminer les autres, et qu'en cas de défaite ils ne veulent pas travailler avec eux.\n\nSur David Lisnard, maire de Cannes, qu'il connaît depuis environ 25 ans, il dit : « Il y a beaucoup de points sur lesquels on est d'accord. » Il cite un désaccord : il n'est pas d'accord pour « casser la Sécurité sociale », c'est-à-dire la mettre en concurrence ou la privatiser, et se dit « assez contre l'ambiguïté vis-à-vis de l'extrême droite ». Il estime qu'on pourrait travailler ensemble, ce que, selon lui, David Lisnard ne pense pas.",
+      "pour_comprendre": "Une **primaire** est un vote interne à un camp pour désigner un candidat commun. Gabriel Attal a déclaré lundi 14 décembre que celle de la droite et du centre « n'aura pas lieu ». David Lisnard est le candidat de Nouvelle Énergie.",
+      "citations": [
+        {
+          "texte": "Il y a beaucoup de points sur lesquels on est d’accord.",
+          "auteur": "Édouard Philippe",
+          "source": {
+            "nom": "Public Sénat — « À l'EHPAD ! » : Édouard Philippe face aux questions des résidents",
+            "url": "https://www.publicsenat.fr/actualites/politique/a-lehpad-pourquoi-refusez-vous-de-participer-a-une-primaire-edouard-philippe-face-aux-questions-des-residents",
+            "date": "2026-12-15"
+          }
+        }
+      ],
+      "candidats": [
+        "edouard-philippe",
+        "david-lisnard",
+        "gabriel-attal"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Public Sénat — « À l'EHPAD ! » : Édouard Philippe face aux questions des résidents",
+          "url": "https://www.publicsenat.fr/actualites/politique/a-lehpad-pourquoi-refusez-vous-de-participer-a-une-primaire-edouard-philippe-face-aux-questions-des-residents",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-15T07:00:00+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-15-1155",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-15-israel-eisenkot-gaza",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Israël : le nouveau Premier ministre Eisenkot promet de détruire le Hamas en dix-huit mois, Kaja Kallas attendue mardi",
+      "chapo": "Gadi Eisenkot a fixé cet objectif lundi 14 décembre à l'ouverture de son premier Conseil des ministres. Son gouvernement reconnaît toutefois la « souffrance » des habitants de Gaza.",
+      "resume": "Le nouveau Premier ministre israélien, **Gadi Eisenkot**, a promis lundi 14 décembre de détruire le Hamas « d'ici un an et demi ». Le politiste Denis Charbit, cité par franceinfo, note qu'il a ajouté « ou son désarmement » et adopte une approche plus pragmatique que son prédécesseur, Benyamin Nétanyahou.\n\nLe ministre des Affaires étrangères, Yaïr Lapid, a jugé que la souffrance des Gazaouis est « une tragédie humaine » qui « ne contribue en rien à la sécurité d'Israël », tout en excluant la création d'un État palestinien « dans les prochaines années ». Le ministre de la Défense, Avigdor Liberman, a annoncé le rétablissement des détentions administratives pour les colons violents en Cisjordanie. Le gouvernement dit aussi vouloir consolider la colonisation. La cheffe de la diplomatie de l'Union européenne, Kaja Kallas, est attendue mardi 15 décembre en Israël.\n\nLundi 14 décembre, l'armée israélienne a par ailleurs annoncé avoir frappé des sites souterrains du Hezbollah au Liban, dont un site de production de missiles dans la Bekaa. Selon franceinfo, la campagne israélienne a fait plus de 4 300 morts au Liban depuis mars ; un accord-cadre signé en juin prévoit le désarmement du Hezbollah et le retrait israélien, mais le mouvement refuse de rendre les armes.",
+      "pour_comprendre": "Le gouvernement Eisenkot, le 38e d'Israël, repose sur une coalition encore minoritaire, selon franceinfo. Un déploiement pilote d'une force internationale à Gaza, autorisé fin novembre sous pression américaine, pourrait être effectif en janvier. Selon l'ONU, plus de 1,4 million de personnes sont déplacées dans l'enclave.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — « Destruction du Hamas » et recherche de « rationalité » : la stratégie pour Gaza du nouveau Premier ministre d'Israël",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/destruction-du-hamas-et-recherche-de-rationalite-la-strategie-pour-gaza-du-nouveau-premier-ministre-d-israel-gadi-eisenkot_8328558.html",
+          "date": "2026-12-15"
+        },
+        {
+          "nom": "franceinfo — Israël mène des frappes au Liban, et dit avoir visé des infrastructures du Hezbollah",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/israel-dit-avoir-vise-des-infrastructures-du-hezbollah-au-liban_8329701.html",
+          "date": "2026-12-14"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-15-israel-eisenkot-gaza.jpg",
+        "legende": "Gadi Eisenkot en juin 2026",
+        "credit": "Photo : Yahav Trudler (Yahav Studio) / Wikimedia Commons",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2.jpg"
+      },
+      "publie_le": "2026-12-15T06:03:00+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-15-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-15-odoxa-barometre-popularite",
+      "rubrique": "sondage",
+      "importance": 2,
+      "titre": "Baromètre Odoxa : Lisnard à 29 % de cote d'adhésion, Philippe recule, Riner chute",
+      "chapo": "Ce n'est pas un sondage d'intentions de vote : le baromètre Odoxa mesure la cote d'adhésion des personnalités. Marine Le Pen est première avec 35 %, David Lisnard troisième avec 29 %.",
+      "resume": "Le baromètre Odoxa-Mascaret, réalisé pour Public Sénat, la presse régionale et Le Nouvel Obs, a été mené par internet les **9 et 10 décembre 2026** auprès de **1 005 personnes** de 18 ans et plus (méthode des quotas). Il mesure la **cote d'adhésion** de chaque personnalité, et non les intentions de vote.\n\nMarine Le Pen est première avec 35 % (stable), Jordan Bardella deuxième avec 32 % (− 2 points), David Lisnard troisième avec 29 %. Bruno Retailleau est quatrième avec 25 % (+ 3 points), à égalité avec Marion Maréchal. François Hollande obtient 24 %, Édouard Philippe 22 % (− 1 point), Raphaël Glucksmann 22 %, Teddy Riner 20 % et Jean-Luc Mélenchon 18 % (− 1 point).\n\nSelon Odoxa, la cote de Lisnard est passée de 14 % en septembre à 29 %, tandis que celle d'Édouard Philippe a perdu cinq points sur la même période. Teddy Riner, à 27 % en novembre, perd 7 points ; 42 % des personnes interrogées expriment à son sujet un rejet. Côté exécutif, 20 % jugent qu'Emmanuel Macron est un bon président (+ 4 points) et 31 % que Sébastien Lecornu est un bon Premier ministre (+ 4 points). L'enquête a été réalisée avant l'émission de David Lisnard sur France 2 et son meeting à Lyon.",
+      "pour_comprendre": "Une **cote d'adhésion** indique la part des personnes interrogées qui ont une bonne opinion d'une personnalité. Ce n'est ni une intention de vote, ni une prévision de résultat : une personnalité peut être appréciée sans que l'on vote pour elle. Cette mesure n'entre donc pas dans la moyenne des sondages d'intentions de vote de l'app. Un sondage est une photographie à un instant donné, avec une marge d'erreur ; la notice est consultable auprès de la Commission des sondages.",
+      "citations": [],
+      "candidats": [
+        "marine-le-pen",
+        "david-lisnard",
+        "edouard-philippe",
+        "bruno-retailleau",
+        "raphael-glucksmann",
+        "jean-luc-melenchon",
+        "teddy-riner",
+        "jordan-bardella",
+        "francois-hollande"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Public Sénat — Sondage : la cote de popularité de David Lisnard continue de progresser, Édouard Philippe fait le chemin inverse",
+          "url": "https://www.publicsenat.fr/actualites/politique/sondage-la-cote-de-popularite-de-david-lisnard-continue-de-progresser-edouard-philippe-fait-le-chemin-inverse",
+          "date": "2026-12-15"
+        }
+      ],
+      "publie_le": "2026-12-15T05:00:00+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-15-1155",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-14-bresil-deces-raoni",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 3,
+      "titre": "Brésil : mort du chef indigène Raoni, défenseur emblématique de l'Amazonie",
+      "chapo": "Le cacique kayapo Raoni Metuktire est mort lundi 14 décembre à 94 ans, a annoncé le ministre brésilien des Peuples indigènes.",
+      "resume": "Selon Le Figaro (AFP), le ministre brésilien chargé des peuples indigènes a annoncé la mort de Raoni Metuktire sur Instagram. Chef du peuple kayapo, il s'était fait connaître dans les années 1970 en militant contre la construction d'une route transamazonienne sous la dictature militaire (1964-1985).\n\nSon Institut avait révélé en septembre qu'il souffrait d'un cancer de l'appareil digestif et recevait des soins palliatifs à domicile ; il avait ensuite été hospitalisé dans le Mato Grosso pour une infection pulmonaire. Il avait participé en avril au Campement Terre Libre, la plus grande mobilisation indigène du Brésil, qui réunit chaque année à Brasilia des milliers de personnes.",
+      "pour_comprendre": "Raoni a effectué sa première tournée internationale en 1989, après avoir reçu le chanteur britannique Sting en Amazonie, ce qui a contribué à sa renommée mondiale. Il est resté une figure de la défense de la forêt amazonienne, menacée selon l'AFP par le changement climatique, la pollution des rivières et la déforestation.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (AFP) — Brésil : décès du chef indigène Raoni, défenseur emblématique de l'Amazonie",
+          "url": "https://www.lefigaro.fr/international/bresil-deces-du-chef-indigene-raoni-defenseur-emblematique-de-l-amazonie-20261214",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "France 24 — Le chef Raoni, fervent défenseur de l'Amazonie au Brésil, est décédé",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261214-raoni-l-embl%C3%A9matique-chef-indig%C3%A8ne-br%C3%A9silien-est-d%C3%A9c%C3%A9d%C3%A9",
+          "date": "2026-12-14"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-14-bresil-deces-raoni.jpg",
+        "legende": "Raoni Metuktire à Paris, le 4 mai 2010",
+        "credit": "Photo : Nicolas Richoffer / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Raoni_Metuktire_2010.jpg"
+      },
+      "publie_le": "2026-12-14T19:25:45+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-14-2000",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-14-israel-commission-enquete-7-octobre",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Israël : le gouvernement Eisenkot approuve une commission d'enquête d'État sur le 7-Octobre",
+      "chapo": "Le gouvernement israélien a approuvé à l'unanimité, lundi 14 décembre, la création de la commission d'enquête sur l'attaque du Hamas du 7 octobre 2023. Ses travaux examineront aussi les choix de Benyamin Nétanyahou.",
+      "resume": "Le Conseil des ministres présidé par Gadi Eisenkot a approuvé à l'unanimité la création d'une **commission d'enquête d'État** sur les massacres du 7 octobre 2023, selon Le Figaro. Des familles de victimes et d'otages avaient été conviées à la réunion. « Nous ne pouvons pas effacer les échecs du passé et nous ne pouvons pas effacer la douleur de la guerre, mais nous pouvons assumer la responsabilité de notre passé et de notre avenir », a déclaré le chef du gouvernement.\n\nLe périmètre est large : les enquêteurs remonteront au **26 août 2014** et iront jusqu'au **26 janvier 2026**, date du retour de la dépouille du dernier otage. Selon Le Figaro, la commission examinera donc aussi la conduite de la guerre, les décisions sur les otages, l'évacuation des habitants et la réhabilitation des localités touchées, ainsi que les choix de Benyamin Nétanyahou et de plusieurs ministres du nouveau cabinet. Le quotidien rappelle que l'attaque du Hamas a fait environ 1 200 morts et 251 enlevés.\n\nNous n'avons pu lire que la partie en accès libre de l'article du Figaro ; la composition de la commission et son calendrier ne sont pas précisés ici.",
+      "pour_comprendre": "Gadi Eisenkot, ancien chef d'état-major, a été investi Premier ministre le 10 décembre (58 voix contre 50), mettant fin à l'ère Nétanyahou. Une commission d'enquête d'État est, en Israël, un organe indépendant chargé d'établir les responsabilités d'un échec majeur ; les familles de victimes la réclamaient depuis l'attaque du 7 octobre 2023.",
+      "citations": [
+        {
+          "texte": "Nous ne pouvons pas effacer les échecs du passé et nous ne pouvons pas effacer la douleur de la guerre, mais nous pouvons assumer la responsabilité de notre passé et de notre avenir",
+          "auteur": "Gadi Eisenkot, Premier ministre israélien",
+          "source": {
+            "nom": "Le Figaro — En Israël, Gadi Eisenkot approuve une commission d'enquête sur les massacres du 7 Octobre",
+            "url": "https://www.lefigaro.fr/international/en-israel-gadi-eisenkot-approuve-une-commission-d-enquete-sur-les-massacres-du-7-octobre-20261214",
+            "date": "2026-12-14"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro — En Israël, Gadi Eisenkot approuve une commission d'enquête sur les massacres du 7 Octobre",
+          "url": "https://www.lefigaro.fr/international/en-israel-gadi-eisenkot-approuve-une-commission-d-enquete-sur-les-massacres-du-7-octobre-20261214",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "France 24 — Israël : Eisenkot approuve une commission d'enquête indépendante sur le 7 Octobre",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-isra%C3%ABl-eisenkot-approuve-une-comission-d-enqu%C3%AAte-ind%C3%A9pendante-sur-le-7-octobre",
+          "date": "2026-12-14"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-14-israel-commission-enquete-7-octobre.jpg",
+        "legende": "Gadi Eisenkot en 2023",
+        "credit": "Photo : Elad Malka / Wikimedia Commons",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_1.jpg"
+      },
+      "publie_le": "2026-12-14T19:00:00+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-14-2000",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-14-bayrou-centre-candidats",
+      "rubrique": "coulisses",
+      "importance": 2,
+      "titre": "François Bayrou espère « de nouveaux candidats » au centre en janvier",
+      "chapo": "Le président du MoDem, invité de RTL lundi 14 décembre, estime que son camp est encore « en préparation » et exclut de se présenter lui-même.",
+      "resume": "« Dans la proposition qui m'est faite, je ne trouve pas de candidat (…). Je pense qu'il y aura des candidats nouveaux, il y aura une prise de conscience au mois de janvier », a déclaré François Bayrou. Il n'a donné aucun nom. Selon lui, l'élection « se gagne à l'arrivée de la course » et non au départ.\n\nL'ancien Premier ministre a aussi pris ses distances avec la « proposition ultralibérale » de David Lisnard, jugeant que la Sécurité sociale, l'Éducation nationale et les retraites ne peuvent pas être confiées au privé.",
+      "pour_comprendre": "Le centre et la droite macroniste n'ont pas de candidat unique pour 2027. Plusieurs personnalités sont déjà déclarées ou pressenties dans ce camp, dont Édouard Philippe (Horizons) et Gabriel Attal (Renaissance). François Bayrou, ancien Premier ministre, dirige le MoDem, parti allié de la majorité présidentielle.",
+      "citations": [
+        {
+          "texte": "Je pense qu'il y aura des candidats nouveaux, il y aura une prise de conscience au mois de janvier",
+          "auteur": "François Bayrou, président du MoDem, sur RTL",
+          "source": {
+            "nom": "LCP — Présidentielle 2027 : François Bayrou espère de « nouveaux candidats » au centre en janvier",
+            "url": "https://lcp.fr/actualites/presidentielle-2027-francois-bayrou-espere-de-nouveaux-candidats-au-centre-en-janvier",
+            "date": "2026-12-14"
+          }
+        }
+      ],
+      "candidats": [
+        "edouard-philippe",
+        "gabriel-attal",
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "LCP (AFP) — Présidentielle 2027 : François Bayrou espère de « nouveaux candidats » au centre en janvier",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-francois-bayrou-espere-de-nouveaux-candidats-au-centre-en-janvier",
+          "date": "2026-12-14"
+        }
+      ],
+      "publie_le": "2026-12-14T16:18:09+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-14-1700",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-14-budget-secu-49-3",
+      "rubrique": "coulisses",
+      "importance": 1,
+      "titre": "Budget : quatre motions de censure rejetées, Lecornu enchaîne de nouveaux 49.3",
+      "chapo": "Les députés ont rejeté lundi 14 décembre quatre motions de censure de la gauche, sans le soutien du Rassemblement national. Le Premier ministre a engagé de nouveau sa responsabilité (49.3) pour achever les deux textes budgétaires.",
+      "resume": "La motion déposée par les députés insoumis, écologistes et communistes a recueilli **130 voix**, celle des députés socialistes **172 voix**, selon LCP. Il en fallait **288** pour renverser le gouvernement : la deuxième partie du projet de loi de financement de la Sécurité sociale (PLFSS) est donc considérée comme adoptée. Le Rassemblement national (RN) avait annoncé qu'il ne voterait pas la censure : sa députée Joëlle Mélin a invoqué l'abandon par le gouvernement de la désindexation partielle des retraites sur l'inflation.\n\nÀ la tribune, l'écologiste Marie Pochon a reproché au gouvernement de n'avoir fait aucun compromis, car il n'en avait « pas besoin » puisqu'il avait, selon elle, le soutien de l'extrême droite. La socialiste Dieynaba Diop a accusé l'exécutif de « céder aux revendications du Rassemblement national ».\n\nLe Premier ministre **Sébastien Lecornu** a dénoncé le « traditionnel bal des faux-culs de la classe politique française » et mis en cause « l'ombre portée de la campagne présidentielle » sur l'hémicycle. Il a visé le « cynisme sans borne » de La France insoumise, ainsi que l'accord électoral entre LFI et les Écologistes, validé ce week-end par les adhérents de ces derniers : « parce que la soupe est bonne et qu'il faut bien sauver quelques circonscriptions ». Il a reproché aux socialistes d'« abîmer le Front républicain » et salué « le courage » de François Hollande et de Raphaël Glucksmann, opposés selon lui à une censure. La cheffe de file des députés LFI, Mathilde Panot, avait appelé les jeunes à faire un « travail de conviction » auprès de leurs grands-parents pour qu'ils votent Jean-Luc Mélenchon.\n\nÀ l'issue du vote, Sébastien Lecornu a annoncé un **nouveau 49.3** sur la troisième partie du texte, afin qu'il achève son parcours à l'Assemblée nationale. Il s'est dit satisfait que la perspective d'une crise financière soit, selon lui, écartée.\n\n**Suite du calendrier.** Selon 20 Minutes, le gouvernement espère une adoption définitive des budgets le vendredi 18 décembre, après un aller-retour au Sénat et de derniers 49.3 mercredi à l'Assemblée. Les groupes de gauche déposeront de nouvelles motions de censure, examinées mercredi matin, qui ne pourront pas être adoptées sans les voix du Rassemblement national.",
+      "pour_comprendre": "Le **49.3** est un article de la Constitution qui permet au gouvernement de faire adopter un texte sans vote des députés. En contrepartie, les députés peuvent déposer une **motion de censure** : si elle est votée par la majorité absolue de l'Assemblée (288 voix), le gouvernement tombe et le texte est abandonné.\n\nLe **budget de la Sécurité sociale** (PLFSS) est voté en trois parties. Le gouvernement de Sébastien Lecornu n'a pas de majorité propre : son sort dépend de l'attitude des oppositions.\n\nLe débat est lu à travers la présidentielle de 2027 : la gauche est divisée entre une motion portée par La France insoumise et ses alliés, et une motion distincte des socialistes, dont le candidat est Raphaël Glucksmann.",
+      "citations": [
+        {
+          "texte": "traditionnel bal des faux-culs de la classe politique française",
+          "auteur": "Sébastien Lecornu, Premier ministre",
+          "source": {
+            "nom": "LCP — Budget de la Sécu : les deux motions de censure de gauche repoussées, un nouveau 49.3 déclenché par le gouvernement",
+            "url": "https://lcp.fr/actualites/budget-de-la-secu-les-deux-motions-de-censure-de-gauche-repoussees-un-nouveau-493",
+            "date": "2026-12-14"
+          }
+        }
+      ],
+      "candidats": [
+        "jean-luc-melenchon",
+        "raphael-glucksmann"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "LCP — Budget de la Sécu : les deux motions de censure de gauche repoussées, un nouveau 49.3 déclenché par le gouvernement",
+          "url": "https://lcp.fr/actualites/budget-de-la-secu-les-deux-motions-de-censure-de-gauche-repoussees-un-nouveau-493",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "Le Figaro (AFP) — « J'ai bien peur qu'on assiste au traditionnel bal des faux-culs » : Lecornu fustige la classe politique",
+          "url": "https://www.lefigaro.fr/politique/j-ai-bien-peur-qu-on-assiste-au-traditionnel-bal-des-faux-culs-sebastien-lecornu-cible-lfi-et-la-strategie-des-oppositions-sur-le-vote-du-budget-20261214",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "20 Minutes (AFP) — Lecornu résiste à quatre motions de censure, les 49.3 s'enchaînent",
+          "url": "https://www.20minutes.fr/politique/assemblee_nationale/4270003-20261214-budget-2027-gouvernement-lecornu-resiste-quatre-motions-censure-supplementaires-49-3-enchainent-aussi",
+          "date": "2026-12-14"
+        }
+      ],
+      "publie_le": "2026-12-14T16:10:27+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-14-2000",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-14-serbie-explosion-baric",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Serbie : l'explosion d'une usine d'explosifs à Barič fait au moins 14 morts et près de 2 000 blessés",
+      "chapo": "Deux jours après la déflagration près de Belgrade, une enquête criminelle est ouverte ; l'origine du drame, sabotage ou erreur humaine, n'est pas connue.",
+      "resume": "Selon le dernier bilan cité lundi 14 décembre par franceinfo, l'explosion survenue samedi 12 décembre dans une usine d'explosifs de Barič, près de Belgrade, a fait **au moins 14 morts et près de 2 000 blessés**. La petite ville de 6 000 habitants qui entourait l'usine est en ruines ; des milliers de personnes ont été évacuées.\n\nLes secours continuent de fouiller les décombres. La solidarité s'organise (nourriture, eau, médicaments), mais de nombreux habitants n'ont plus de logement. Une enquête criminelle a été ouverte ; les causes restent inconnues.",
+      "pour_comprendre": "Barič est une commune proche de Belgrade, la capitale serbe. L'usine concernée fabriquait des explosifs ; la presse la décrit aussi comme une usine d'armement. Les chiffres du bilan peuvent encore évoluer.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — « J'ai encore très peur » : deux jours après l'explosion meurtrière, la détresse des sinistrés de Barič",
+          "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/j-ai-encore-tres-peur-deux-jours-apres-l-explosion-meurtriere-de-l-usine-la-detresse-des-sinistres-de-baric-en-serbie_8328909.html",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "20 Minutes — Explosion en Serbie : enquête, victimes, point deux jours après la catastrophe",
+          "url": "https://www.20minutes.fr/monde/4269966-20261214-explosion-serbie-enquete-victimes-point-deux-jours-apres-catastrophe",
+          "date": "2026-12-14"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-14-serbie-explosion-baric.jpg",
+        "legende": "Repas préparés par World Central Kitchen pour les sinistrés de l'explosion en Serbie, le 14 décembre 2026",
+        "credit": "Photo : wckitchen / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Factory_Explosion_in_Serbia_-_55708621945.jpg"
+      },
+      "publie_le": "2026-12-14T15:51:14+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-14-2000",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-14-chine-seisme-gansu",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 3,
+      "titre": "Chine : un séisme de magnitude 5,8 fait plus de 60 morts dans le Gansu",
+      "chapo": "Le séisme a frappé lundi 14 décembre à 5 h 13 (heure locale) cette région rurale du nord-ouest du pays ; 920 secouristes ont été dépêchés.",
+      "resume": "Selon franceinfo, le séisme a fait **plus de 60 morts et une centaine de blessés**. Des centaines de maisons ont été détruites et des dizaines de villageois seraient encore coincés sous les décombres. Le président Xi Jinping a ordonné la mobilisation de l'armée et des pompiers. Le bilan est provisoire.",
+      "pour_comprendre": null,
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Un violent séisme fait plus de 60 morts en Chine",
+          "url": "https://www.franceinfo.fr/monde/chine/un-violent-seisme-fait-plus-de-60-morts-en-chine_8328867.html",
+          "date": "2026-12-14"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-14-chine-seisme-gansu.jpg",
+        "legende": "Un village du comté de Linxia, dans le Gansu (Chine), en 2009 (photo d'illustration)",
+        "credit": "Photo : Vmenkov / Wikimedia Commons",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:5913-Linxia-County-Xihe-township-village-temple.jpg"
+      },
+      "publie_le": "2026-12-14T15:14:51+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-14-1700",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-14-ukraine-treves-prisonniers",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Ukraine : la Russie confirme trois trêves pour les fêtes, 3 404 prisonniers doivent être échangés",
+      "chapo": "Le ministère russe de la Défense a confirmé lundi 14 décembre trois cessez-le-feu : du 24 au 26 décembre, du 31 décembre au 2 janvier et du 6 au 8 janvier.",
+      "resume": "Selon le ministère russe de la Défense, les tirs d'artillerie, les frappes de missiles, les frappes aériennes, les armes de précision à longue portée et les drones seront « totalement suspendus sur l'ensemble du territoire ukrainien » pendant ces trois périodes (Noël, jour de l'An, Noël orthodoxe). Vendredi, Washington et Moscou avaient annoncé que Vladimir Poutine acceptait des cessez-le-feu de courte durée et un **échange de 3 404 prisonniers**, 1 702 de chaque côté, négocié à Abou Dhabi. Selon Iouri Ouchakov, conseiller de Poutine, les prisonniers doivent rentrer les **15 et 16 décembre**.\n\nVolodymyr Zelensky avait indiqué que les dates des trêves étaient en discussion ; avant le G20, auquel il n'est pas invité, il a demandé aux alliés de ne pas oublier « qui est véritablement l'agresseur » et de lui fournir des missiles antibalistiques. Vladimir Poutine est intervenu lundi par visioconférence au G20 de Miami, où Donald Trump a salué ces trêves.\n\nLes frappes russes se sont intensifiées avec le froid : à Zaporijjia, des attaques contre un bus et un taxi collectif le 11 décembre ont fait 27 morts, selon le dernier bilan donné par Zelensky. Selon l'ONU, les pertes civiles ont augmenté de 76 % en un an (juin-novembre 2026). La France réunit le 16 décembre à Paris une « coalition antibalistique ».",
+      "pour_comprendre": "La Russie a envahi l'Ukraine le 24 février 2022. Donald Trump tente de négocier la paix, mais les deux camps restent en désaccord sur le territoire : Moscou exige toute la région de Donetsk, Kiev refuse. Les trêves courtes et les échanges de prisonniers sont des gestes limités : lors de précédentes trêves, chaque camp a accusé l'autre de violations.",
+      "citations": [
+        {
+          "texte": "Pour mettre durablement fin à cette guerre, nous ne devons pas oublier qui est véritablement l'agresseur.",
+          "auteur": "Volodymyr Zelensky",
+          "source": {
+            "nom": "franceinfo",
+            "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/avant-le-g20-volodymyr-zelensky-appelle-a-ne-pas-oublier-que-la-russie-est-l-agresseur-en-ukraine_8327706.html",
+            "date": "2026-12-13"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Guerre en Ukraine : l'armée russe confirme trois périodes de cessez-le-feu pendant les fêtes",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-armee-russe-confirme-trois-periodes-de-cessez-le-feu-pendant-les-fetes-de-fin-d-annee_8328846.html",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "AP (PBS NewsHour) — Trump says Putin agreed to 2 holiday ceasefires",
+          "url": "https://pbs.org/newshour/world/putin-says-trump-informed-him-of-the-decision-to-free-russian-journalist-arrested-in-the-u-s-earlier-this-month",
+          "date": "2026-12-11"
+        },
+        {
+          "nom": "franceinfo — Avant le G20, Zelensky appelle à « ne pas oublier » que la Russie est l'agresseur",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/avant-le-g20-volodymyr-zelensky-appelle-a-ne-pas-oublier-que-la-russie-est-l-agresseur-en-ukraine_8327706.html",
+          "date": "2026-12-13"
+        },
+        {
+          "nom": "ONU Info — En Ukraine, les pertes civiles au plus haut depuis les premiers mois de l'invasion",
+          "url": "https://news.un.org/fr/story/2026/12/1159987",
+          "date": "2026-12-09"
+        },
+        {
+          "nom": "franceinfo — La France « regrette que la Russie continue de se dérober »",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/prete-a-la-reprise-des-negociations-de-paix-en-ukraine-la-france-regrette-que-la-russie-continue-de-se-derober-selon-emmanuel-macron_8324031.html",
+          "date": "2026-12-10"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-14-ukraine-treves-prisonniers.jpg",
+        "legende": "Le sapin de Noël de la place Sainte-Sophie, à Kiev, le 6 décembre 2024 (photo d'illustration)",
+        "credit": "Photo : Mairie de Kiev / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Christmas_trees_in_Kyiv_2024_(3).jpg"
+      },
+      "publie_le": "2026-12-14T15:00:15+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-14-2000",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-14-lisnard-programme",
+      "rubrique": "programme",
+      "importance": 2,
+      "titre": "David Lisnard : ce que l'on sait de ses mesures, avant la présentation officielle de son programme",
+      "chapo": "Le candidat de Nouvelle Énergie n'a pas encore présenté de programme officiel, mais a listé de nombreuses mesures lors de son meeting de Lyon le dimanche 13 décembre. LCP les récapitule.",
+      "resume": "**État et finances publiques.** David Lisnard, maire de Cannes et président de Nouvelle Énergie, annonce un plan de réduction des dépenses de 80 milliards d'euros en 2028 et 450 000 postes d'agents publics en moins à la fin du quinquennat. Il propose aussi d'inscrire le principe de subsidiarité dans la Constitution et d'élargir le référendum à l'immigration, à l'organisation territoriale et à la justice pénale des mineurs.\n\n**Travail, retraites, santé.** Il veut baisser de trois points la CSG des actifs, sortir du « carcan rigide » des 35 heures et instaurer un contrat de travail unique. Pour les retraites, il propose un étage de capitalisation « obligatoire et individuel » à côté d'un socle de répartition. En santé, il prévoit de supprimer les agences régionales de santé et de mettre fin à la « double gestion » entre Sécurité sociale et complémentaires.\n\n**Sécurité, immigration, école.** Il annonce 20 000 places de prison supplémentaires, le rétablissement des peines planchers et l'abaissement de la majorité pénale à 16 ans. Sur l'immigration : une immigration « choisie par quota », la fin du droit du sol automatique et la déchéance de nationalité « pour les délinquants récemment binationaux ». Sur l'école : la liberté de choisir son établissement et un « chèque éducation ».\n\n**Réactions.** Le président du MoDem François Bayrou dit ne pas se retrouver dans cette « proposition ultralibérale » et estime que les « différences » sont « très importantes ». La présidente de l'Assemblée nationale Yaël Braun-Pivet (Renaissance) juge qu'il lui serait « impossible de voter » pour lui : « ce ne sont pas mes valeurs ».",
+      "pour_comprendre": "David Lisnard est maire de Cannes et préside l'Association des maires de France. Il est candidat à la présidentielle de 2027 pour son parti, Nouvelle Énergie, et progresse dans les sondages. Les mesures citées ici sont celles qu'il a annoncées publiquement, telles que les récapitule LCP ; son programme complet n'est pas encore publié.",
+      "citations": [
+        {
+          "texte": "ce ne sont pas mes valeurs",
+          "auteur": "Yaël Braun-Pivet, présidente de l'Assemblée nationale",
+          "source": {
+            "nom": "LCP — Présidentielle 2027 : François Bayrou espère de « nouveaux candidats » au centre en janvier",
+            "url": "https://lcp.fr/actualites/presidentielle-2027-francois-bayrou-espere-de-nouveaux-candidats-au-centre-en-janvier",
+            "date": "2026-12-14"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard",
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "LCP — Présidentielle 2027 : retraites, immigration, santé… Que propose David Lisnard ?",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "LCP — Présidentielle 2027 : François Bayrou espère de « nouveaux candidats » au centre en janvier",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-francois-bayrou-espere-de-nouveaux-candidats-au-centre-en-janvier",
+          "date": "2026-12-14"
+        }
+      ],
+      "publie_le": "2026-12-14T14:53:25+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-14-2000",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-14-ue-sanctions-iran-cyber",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 3,
+      "titre": "L'UE sanctionne quatre cibles iraniennes après les cyberattaques contre des réfrigérateurs",
+      "chapo": "L'Union européenne a imposé lundi 14 décembre des sanctions à trois personnes et une entité iraniennes, après une vague de cyberattaques visant des systèmes de réfrigération de la grande distribution, surtout en France.",
+      "resume": "Les sanctions visent l'unité cyber **Shahid Kaveh**, rattachée selon Paris au corps des Gardiens de la révolution, son dirigeant Reza Lashgarian et deux autres hauts responsables, Reza Salarvand et Mahdi Lashgarian. Elles consistent en une interdiction de voyager dans l'UE, un gel des avoirs et une interdiction de toute transaction financière avec les personnes et l'entité visées.\n\nLes attaques ont eu lieu en octobre et ont touché, selon l'AFP, plus de 700 sites de réfrigération en France. Des incidents similaires ont ensuite été signalés début novembre dans au moins onze autres pays européens, dont la Belgique, qui a aussi évoqué une possible implication de l'Iran. Paris a attribué ces attaques à l'Iran très vite ; Téhéran conteste et dénonce des « accusations infondées ».\n\nLe ministre français des Affaires étrangères, Jean-Noël Barrot, s'est félicité de ces sanctions, décidées moins de deux mois après les faits. Il avait présenté en novembre à ses homologues européens les « preuves » rassemblées par la France.",
+      "pour_comprendre": "Les **Gardiens de la révolution** (CGRI) sont l'armée idéologique de la République islamique d'Iran, distincte de l'armée régulière. Les sanctions européennes individuelles (gel d'avoirs, interdiction de visa) sont un outil courant de l'UE ; elles exigent l'unanimité des 27 États membres. Elles s'ajoutent au contexte de la guerre entre les États-Unis, Israël et l'Iran, ouverte le 28 février 2026.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-iran"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (AFP) — L'Union européenne a annoncé imposer des sanctions à l'Iran après des cyberattaques visant des réfrigérateurs en France",
+          "url": "https://www.lefigaro.fr/international/l-union-europeenne-a-annonce-imposer-des-sanctions-a-l-iran-apres-des-cyberattaques-visant-des-refrigerateurs-en-france-20261214",
+          "date": "2026-12-14"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-14-ue-sanctions-iran-cyber.jpg",
+        "legende": "Le bâtiment Europa, siège du Conseil de l'UE, à Bruxelles, en 2016",
+        "credit": "Photo : Samynandpartners / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Europa_building_February_2016.jpg"
+      },
+      "publie_le": "2026-12-14T13:33:11+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-14-1700",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-14-macron-paquet-constitutionnel",
+      "rubrique": "coulisses",
+      "importance": 3,
+      "titre": "Macron réfléchirait à un « paquet constitutionnel », selon Yaël Braun-Pivet",
+      "chapo": "La présidente de l'Assemblée nationale dit avoir compris que le chef de l'État souhaiterait réunir règle d'or budgétaire, indépendance du parquet et autonomie de la Corse dans une même révision.",
+      "resume": "Invitée de l'émission « Franc jeu » (France 2 et France Inter), Yaël Braun-Pivet a déclaré : « J'ai cru comprendre qu'il souhaitait plutôt qu'il y ait un pack constitutionnel, et donc que ce soit le parquet, la règle d'or, et la Corse. » Elle indique qu'une consultation de toutes les forces politiques est en cours et qu'elle a dîné mercredi avec Emmanuel Macron et le président du Sénat Gérard Larcher sur ces sujets.\n\nJusqu'ici, Emmanuel Macron n'avait évoqué que la règle d'or budgétaire. Une révision par le Congrès (députés et sénateurs réunis) exige une majorité des trois cinquièmes.",
+      "pour_comprendre": "Le Congrès réunit les deux assemblées à Versailles pour adopter une révision de la Constitution. La « règle d'or » vise à inscrire dans la Constitution un objectif d'équilibre des comptes publics.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Selon Yaël Braun-Pivet, Emmanuel Macron réfléchirait à une réforme constitutionnelle",
+          "url": "https://www.franceinfo.fr/politique/selon-yael-braun-pivet-emmanuel-macron-reflechirait-a-une-reforme-constitutionnelle-incluant-la-regle-d-or-le-statut-de-l-autonomie-de-la-corse-et-la-nomination-des-procureurs_8328672.html",
+          "date": "2026-12-14"
+        }
+      ],
+      "publie_le": "2026-12-14T12:32:14+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-14-1700",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-14-israel-enquete-7-octobre",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Israël : le gouvernement Eisenkot lance une commission d'enquête sur le 7-Octobre",
+      "chapo": "Quatre jours après avoir remplacé Benyamin Nétanyahou, Gadi Eisenkot fait approuver une enquête indépendante que son prédécesseur refusait. Son ministre des Affaires étrangères, Yaïr Lapid, change de ton sur les colons mais exclut un État palestinien à court terme.",
+      "resume": "Le gouvernement israélien a approuvé une **commission d'enquête d'État**, indépendante, sur les failles de sécurité qui ont précédé l'attaque du Hamas du 7 octobre 2023. Le Premier ministre **Gadi Eisenkot** en avait informé dimanche le président de la Cour suprême, Yitzhak Amit. Benyamin Nétanyahou refusait une telle commission et lui préférait une enquête menée par le gouvernement. Elle devrait examiner des années de décisions, dont les avertissements que Nétanyahou aurait ignorés et l'entrée de fonds au profit de Gaza. Le Likoud dénonce une commission partiale et politique, dont les conclusions seraient connues d'avance.\n\nDimanche, le nouveau ministre des Affaires étrangères **Yaïr Lapid** a qualifié de « terroristes » les colons qui attaquent des Palestiniens en Cisjordanie et annoncé le retour de la détention administrative contre eux. Il a jugé qu'un **État palestinien** ne verrait pas le jour dans les années à venir, rejeté l'accusation de génocide à Gaza, tout en reconnaissant une tragédie humaine qui ne sert pas la sécurité d'Israël. Il veut renvoyer un ambassadeur en Espagne et rouvrir l'ambassade à Dublin.\n\nÀ Gaza, les frappes israéliennes continuent : au moins 18 Palestiniens ont été tués dans les 48 heures qui ont suivi l'investiture du nouveau gouvernement, selon Al Jazeera.",
+      "pour_comprendre": "Gadi Eisenkot, ancien chef d'état-major de l'armée, a été investi le 10 décembre par la Knesset (58 voix contre 50), après les législatives du 27 octobre. Son gouvernement est minoritaire et rassemble des partis allant de la gauche à la droite nationaliste. Il succède à Benyamin Nétanyahou, au pouvoir de 2009 à 2021 puis de fin 2022 à 2026. À Gaza, un cessez-le-feu est en vigueur depuis octobre 2025, mais Israël contrôle environ 65 % du territoire selon l'ONU.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Israeli cabinet approves state inquiry into October 7 attack failures",
+          "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "Al Jazeera — Israel FM Lapid says violent West Bank settlers are 'terrorists'",
+          "url": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are",
+          "date": "2026-12-13"
+        },
+        {
+          "nom": "Al Jazeera — Eisenkot takes over as strikes hit Gaza's shrinking 'kill zone'",
+          "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill",
+          "date": "2026-12-13"
+        },
+        {
+          "nom": "franceinfo — Comment Gadi Eisenkot a réussi à former un gouvernement",
+          "url": "https://www.franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html",
+          "date": "2026-12-10"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-14-israel-enquete-7-octobre.jpg",
+        "legende": "La Cour suprême d'Israël, à Jérusalem, en 2009",
+        "credit": "Photo : israeltourism / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Israel_Supreme_Court.jpg"
+      },
+      "publie_le": "2026-12-14T12:05:00+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-14-1230",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-14-iran-koweit",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "L'Iran frappe une base au Koweït, Trump n'exclut pas une offensive",
+      "chapo": "Les Gardiens de la révolution iraniens ont visé lundi la base aérienne d'Ali Al Salem, au Koweït. La veille, Donald Trump avait dit que les États-Unis pourraient passer à l'offensive contre l'Iran.",
+      "resume": "Les **Gardiens de la révolution** (CGRI) affirment avoir frappé ce lundi 14 décembre la base aérienne d'**Ali Al Salem**, au Koweït. Ils disent avoir détruit un centre de guidage de drones américains servant, selon eux, la « contrebande de pétrole », en représailles à une tentative de frappe israélo-américaine contre une tour de télécommunications sur l'île iranienne d'Hengam. Aucun bilan humain n'était connu à la mi-journée. Le Koweït dénonce des attaques répétées et criminelles, qui constituent selon lui une escalade dangereuse.\n\nDimanche, **Donald Trump** a dit qu'il mettrait probablement son veto à toute loi de défense limitant les opérations contre l'Iran, ajoutant que les États-Unis pourraient passer à l'offensive pour en finir. Le ministre iranien des Affaires étrangères, **Abbas Araghchi**, se dit ouvert au dialogue, mais affirme que l'Iran ne peut pas être soumis aux sanctions ni au blocus.\n\nDans le **détroit d'Ormuz**, la marine iranienne affirme que trois pétroliers ont pris feu lundi après avoir heurté des mines ; le commandement militaire américain (CENTCOM) avait contesté des affirmations similaires dimanche. En Iran, la pénurie d'énergie s'aggrave : écoles et universités sont fermées dans au moins 16 provinces sur 31 et l'électricité est rationnée.",
+      "pour_comprendre": "Les États-Unis et Israël sont en guerre contre l'Iran depuis le **28 février 2026**. Depuis avril, Washington impose un **blocus des ports iraniens**, et l'Iran bloque de fait le détroit d'Ormuz, passage clé du pétrole mondial. Un accord provisoire signé en juin a expiré en août sans accord final : la situation est décrite comme « ni guerre ni paix ». Le Koweït, voisin de l'Iran, accueille des forces américaines ; la même base avait déjà été touchée en avril.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-iran",
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Why has Iran struck Kuwait's airbase again?",
+          "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "franceinfo — Face aux pénuries d'énergie, l'Iran rationne l'électricité et ferme ses écoles",
+          "url": "https://www.franceinfo.fr/monde/iran/face-aux-penuries-d-energie-l-iran-rationne-l-electricite-et-ferme-temporairement-ses-etablissements-scolaires_8323638.html",
+          "date": "2026-12-10"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-14-iran-koweit.jpg",
+        "legende": "Un avion américain KC-130J sur la base aérienne d'Ali Al Salem, au Koweït, en 2011",
+        "credit": "Photo : Staff Sgt. James R. Richardson / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:USMC-110403-M-EF299-216.jpg"
+      },
+      "publie_le": "2026-12-14T11:38:00+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-14-2000",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-13-meetings-lisnard-melenchon",
+      "rubrique": "discours",
+      "importance": 2,
+      "titre": "Lisnard près de Lyon, Mélenchon en Martinique : un dimanche de meetings et d'attaques croisées",
+      "chapo": "David Lisnard a tenu dimanche 13 décembre son premier grand meeting à Chassieu, près de Lyon. Le même jour, Jean-Luc Mélenchon, en meeting au Robert (Martinique), a consacré une large part de son discours à l'attaquer.",
+      "resume": "**David Lisnard à Chassieu (Eurexpo).** Le maire de Cannes, candidat de Nouvelle Énergie, a réuni près de 15 000 personnes selon les organisateurs (chiffre non vérifié de façon indépendante). Il dit vouloir faire « voler en éclats » le scénario d'un second tour Le Pen-Mélenchon. Parmi ses annonces : sortie du cadre des 35 heures, contrat de travail unique, baisse de la CSG des actifs, étage de retraite par capitalisation obligatoire au-dessus du système par répartition, fin du droit du sol automatique, réduction du regroupement familial via un « test d'assimilation », expulsion systématique des délinquants et criminels étrangers, extension de la déchéance de nationalité, et référendum sur l'immigration ou la justice pénale des mineurs. Il a qualifié Philippe, Attal et Retailleau de « derniers tenants du système » et critiqué le RN comme l'extrême gauche.\n\n**Jean-Luc Mélenchon au Robert.** Devant plus de 3 000 personnes selon LFI, le candidat insoumis a parlé plus d'une heure en ciblant David Lisnard, qu'il qualifie d'ultralibéral et accuse de vouloir démanteler la Sécurité sociale et privatiser l'école. Il lui a attribué la note de « 0/20 » et l'a rapproché de Marine Le Pen. Ce meeting ouvre une tournée d'une semaine aux Antilles, avec un autre meeting prévu le 17 décembre en Guadeloupe.\n\n**Autres réactions.** Au centre, François Bayrou (RTL) a pris ses distances avec un candidat « ultra-libéral », et Bruno Le Maire a jugé « provocation inutile » l'idée de privatiser la Sécurité sociale. Dans l'entourage de Lisnard, le porte-parole Thomas Elexhauser rejette l'idée d'une « bulle » sondagière ; côté LFI, un cadre dément toute panique face à sa progression.",
+      "pour_comprendre": "**David Lisnard**, maire de Cannes, a fondé le parti Nouvelle Énergie. Il défend une ligne libérale en économie et ferme sur l'immigration. Sa forte progression dans les sondages de novembre-décembre en fait un concurrent direct de Jean-Luc Mélenchon pour la deuxième place.\n\n**Droit du sol** : aujourd'hui, un enfant né en France de parents étrangers peut devenir français à sa majorité sous conditions de résidence. **Retraite par capitalisation** : chacun épargne pour sa propre retraite, alors que dans la **répartition** actuelle les cotisations des actifs paient les pensions des retraités.\n\n**Jean-Luc Mélenchon** (LFI) est candidat pour la quatrième fois à la présidentielle.",
+      "citations": [
+        {
+          "texte": "Je n'ai qu'une idéologie, le réalisme",
+          "auteur": "David Lisnard, en meeting à Chassieu",
+          "source": {
+            "nom": "LCP — À Lyon, David Lisnard fait le plein",
+            "url": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "texte": "Nous mettrons fin au droit du sol automatique.",
+          "auteur": "David Lisnard, en meeting à Chassieu",
+          "source": {
+            "nom": "franceinfo (AFP) — En meeting, David Lisnard durcit le ton",
+            "url": "https://www.franceinfo.fr/elections/immigration-fonctionnaires-retraite-en-meeting-david-lisnard-durcit-le-ton_8328036.html",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "texte": "Cet homme a décidé de tout détruire autour de lui",
+          "auteur": "Jean-Luc Mélenchon, en meeting au Robert (Martinique)",
+          "source": {
+            "nom": "franceinfo — En meeting en Martinique, Mélenchon cible David Lisnard",
+            "url": "https://www.franceinfo.fr/politique/melenchon/cet-homme-a-decide-de-tout-detruire-autour-de-lui-en-meeting-en-martinique-jean-luc-melenchon-cible-david-lisnard_8328309.html",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "texte": "Je l'accuse de vouloir saccager la Sécurité sociale",
+          "auteur": "Jean-Luc Mélenchon, en meeting au Robert (Martinique)",
+          "source": {
+            "nom": "franceinfo — Direct présidentielle 2027 du 14 décembre",
+            "url": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html",
+            "date": "2026-12-14"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard",
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "LCP — À Lyon, David Lisnard fait le plein",
+          "url": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel",
+          "date": "2026-12-13"
+        },
+        {
+          "nom": "franceinfo (AFP) — En meeting, David Lisnard durcit le ton",
+          "url": "https://www.franceinfo.fr/elections/immigration-fonctionnaires-retraite-en-meeting-david-lisnard-durcit-le-ton_8328036.html",
+          "date": "2026-12-13"
+        },
+        {
+          "nom": "franceinfo — En meeting en Martinique, Mélenchon cible David Lisnard",
+          "url": "https://www.franceinfo.fr/politique/melenchon/cet-homme-a-decide-de-tout-detruire-autour-de-lui-en-meeting-en-martinique-jean-luc-melenchon-cible-david-lisnard_8328309.html",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "franceinfo — Direct présidentielle 2027 du 14 décembre",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html",
+          "date": "2026-12-14"
+        },
+        {
+          "nom": "La France insoumise — Meeting au Robert le 13 décembre",
+          "url": "https://lafranceinsoumise.fr/2026/12/08/meeting-de-melenchon-ce-dimanche-13-decembre-a-17h-au-robert-en-martinique/",
+          "date": "2026-12-08"
+        }
+      ],
+      "publie_le": "2026-12-14T08:30:00+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-14-1230",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-13-primaire-droite-centre-impasse",
+      "rubrique": "coulisses",
+      "importance": 2,
+      "titre": "Droite et centre : la primaire « moins probable » chaque jour, selon David Lisnard",
+      "chapo": "Le candidat de Nouvelle Énergie juge que la primaire de la droite et du centre s'éloigne et en impute la responsabilité au refus d'Édouard Philippe. Trois des quatre candidats ont en revanche accepté un débat le 12 janvier.",
+      "resume": "Dans un entretien aux journaux du groupe Ebra (dont Le Progrès), publié dimanche 13 décembre, David Lisnard estime que la primaire de la droite et du centre devient « moins probable » à « chaque jour qui passe ». Il dit continuer à proposer une primaire ouverte et attribue l'échec possible au « refus d'Édouard Philippe ».\n\nLe candidat d'Horizons rejette depuis le début le principe d'une primaire, réclamée par Gabriel Attal (Renaissance), Bruno Retailleau (LR) et David Lisnard. Le dîner organisé le 30 novembre au Sénat par Gérard Larcher n'a débouché sur aucun accord. Édouard Philippe, favorable à des débats, propose d'attendre février, mois où « chacun prendra ses responsabilités » ; un porte-parole de Bruno Retailleau a dénoncé sa « logique kamikaze ». Le 3 décembre à Ajaccio, Édouard Philippe avait écarté tout retrait.\n\nÀ la mi-novembre, les équipes d'Attal, Retailleau et Lisnard avaient esquissé une primaire ouverte à deux tours, par vote électronique, en janvier (17 et 24 ou 24 et 31 janvier), sans accord sur la participation éventuelle d'Éric Zemmour. Faute de primaire, 187 parlementaires de la droite et du centre ont appelé les quatre candidats à débattre le **12 janvier** : Philippe, Attal et Retailleau ont accepté ; Lisnard refuse les débats qui ne sont pas suivis d'un vote.",
+      "pour_comprendre": "Une **primaire** est un vote organisé avant la présidentielle pour désigner un candidat unique parmi plusieurs prétendants d'un même camp. Une primaire **ouverte** permet à tout électeur qui le souhaite d'y participer, souvent contre une petite somme et la signature d'une charte. La droite l'avait fait en 2016.\n\nL'enjeu : avec quatre candidats (Philippe, Attal, Retailleau, Lisnard), la droite et le centre risquent de disperser leurs voix et de ne qualifier personne pour le second tour.",
+      "citations": [
+        {
+          "texte": "Je continue de proposer une primaire ouverte",
+          "auteur": "David Lisnard, dans les journaux du groupe Ebra",
+          "source": {
+            "nom": "franceinfo (AFP) — « Chaque jour qui passe » rend la primaire « moins probable », estime Lisnard",
+            "url": "https://franceinfo.fr/elections/chaque-jour-qui-passe-rend-la-primaire-de-la-droite-et-du-centre-moins-probable-estime-david-lisnard_8327472.html",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "texte": "Je considère que la campagne est aujourd'hui pleinement lancée et je vais pleinement la jouer.",
+          "auteur": "Édouard Philippe, à Ajaccio, sur ICI RCFM",
+          "source": {
+            "nom": "franceinfo — Édouard Philippe écarte l'hypothèse d'un retrait",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/edouard-philippe-ecarte-l-hypothese-d-un-retrait-de-la-presidentielle-2027_8313318.html",
+            "date": "2026-12-03"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard",
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo (AFP) — « Chaque jour qui passe » rend la primaire « moins probable », estime Lisnard",
+          "url": "https://franceinfo.fr/elections/chaque-jour-qui-passe-rend-la-primaire-de-la-droite-et-du-centre-moins-probable-estime-david-lisnard_8327472.html",
+          "date": "2026-12-13"
+        },
+        {
+          "nom": "Public Sénat — Primaire de la droite : « les divergences demeurent »",
+          "url": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "Public Sénat — Les équipes d'Attal, Retailleau et Lisnard s'alignent sur un vote en janvier",
+          "url": "https://www.publicsenat.fr/actualites/politique/primaire-les-equipes-dattal-retailleau-et-lisnard-salignent-sur-un-vote-en-janvier-moins-sur-le-cas-deric-zemmour",
+          "date": "2026-11-17"
+        },
+        {
+          "nom": "franceinfo — Édouard Philippe écarte l'hypothèse d'un retrait",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/edouard-philippe-ecarte-l-hypothese-d-un-retrait-de-la-presidentielle-2027_8313318.html",
+          "date": "2026-12-03"
+        }
+      ],
+      "publie_le": "2026-12-13T11:04:00+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-14-1230",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-14-cuba-pression",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 3,
+      "titre": "Cuba : Washington accentue la pression, La Havane dénonce des « fables »",
+      "chapo": "Selon le New York Times, l'administration Trump a proposé l'exil en Turquie à plusieurs dirigeants cubains. Le gouvernement cubain dément et accuse les États-Unis d'agression.",
+      "resume": "D'après le *New York Times*, cité par Al Jazeera, Washington a proposé un **exil en Turquie** à trois à six hauts responsables cubains, dont le président **Miguel Díaz-Canel**, l'ancien président **Raúl Castro** et son petit-fils Raúl Guillermo Rodríguez Castro, présenté comme un intermédiaire avec Washington. Une offre semblable aurait été faite à Nicolás Maduro avant sa capture par les États-Unis en janvier. La Turquie n'a pas confirmé.\n\nLe vice-ministre cubain des Affaires étrangères, **Carlos Fernández de Cossío**, parle de « fables » et prévient que toute action militaire américaine contre Cuba serait un crime international. Le directeur de la CIA, **John Ratcliffe**, a raconté s'être rendu à La Havane en mai pour avertir les dirigeants cubains de ne pas subir le sort de Maduro. Donald Trump a dit samedi ne pas envisager d'action militaire contre l'île pour le moment, sans l'exclure.\n\nLa pression est aussi économique : depuis janvier, un décret de Trump permet de surtaxer les pays qui fournissent du pétrole à Cuba. Privée en plus du pétrole vénézuélien, l'île subit pénuries de carburant et coupures d'électricité.",
+      "pour_comprendre": "Cuba est dirigée par un régime communiste depuis la révolution de 1959 et subit un embargo américain depuis 1962. L'île dépendait du pétrole du Venezuela, allié de La Havane, jusqu'à ce que les États-Unis capturent le président vénézuélien Nicolás Maduro lors d'une opération militaire à Caracas, le 3 janvier 2026.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela",
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Why is Trump ramping up pressure on Cuba, and where does Turkiye fit?",
+          "url": "https://www.aljazeera.com/news/2026/12/12/why-is-trump-ramping-up-pressure-on-cuba-and-where-does-turkiye-fit",
+          "date": "2026-12-12"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-14-cuba-pression.jpg",
+        "legende": "L'ambassade des États-Unis à La Havane, le 22 mars 2016",
+        "credit": "Photo : U.S. Department of State from United States / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:U.S._Flag_Flaps_Outside_U.S._Embassy_in_Havana%2C_Cuba_(25998479275).jpg"
+      },
+      "publie_le": "2026-12-12T21:08:00+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-14-1230",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-12-sondage-elabe-decembre",
+      "rubrique": "sondage",
+      "importance": 2,
+      "titre": "Sondage Elabe : Le Pen en tête, Lisnard et Mélenchon se disputent la deuxième place",
+      "chapo": "Dans l'enquête Elabe pour BFMTV et La Tribune Dimanche publiée le 12 décembre, Marine Le Pen recueille 30 à 38,5 % selon les hypothèses. David Lisnard progresse et devient le seul candidat testé qui la devance au second tour (50,5 %).",
+      "resume": "**Fiche technique.** Institut Elabe, pour BFMTV et La Tribune Dimanche. Terrain les 10 et 11 décembre 2026, en ligne. 1 506 personnes interrogées, dont 1 420 inscrits (notice déposée à la Commission des sondages). Plusieurs hypothèses de candidatures ont été testées.\n\n**Premier tour.** Marine Le Pen (RN) obtient de 30 à 33 % selon les hypothèses, et 38,5 % si Édouard Philippe est le seul candidat du centre et de la droite. Jean-Luc Mélenchon (LFI) est à 17-19 % (20 % dans l'hypothèse sans Raphaël Glucksmann, où François Hollande est testé à sa place). David Lisnard va de 14,5 % (tous les candidats de droite et du centre présents) à 21 % (candidat unique de ce camp). Raphaël Glucksmann est à 11,5-17 %, Édouard Philippe à 6,5-10,5 %. Quand les quatre candidats de la droite et du centre sont testés ensemble : Lisnard 14,5 %, Philippe 6,5 %, Gabriel Attal 3 %, Bruno Retailleau 2,5 %. Par rapport au sondage Elabe du mois précédent, dans une configuration proche, Lisnard gagne 6,5 points ; Philippe en perd 3, Retailleau 1,5, Attal 1 et Le Pen 1.\n\n**Second tour.** Le Pen 56 % / Philippe 44 % ; Le Pen 56 % / Glucksmann 44 % ; Le Pen 67,5 % / Mélenchon 32,5 % ; Lisnard 50,5 % / Le Pen 49,5 % (duel testé pour la première fois, écart dans la marge d'erreur).\n\n**Des choix encore fragiles.** 42 % des personnes exprimant une intention de vote disent pouvoir changer d'avis. Cette part est de 15 % chez les électeurs de Marine Le Pen, 25 % chez ceux de Jean-Luc Mélenchon, 55 % chez ceux de Raphaël Glucksmann, 58 % chez ceux de David Lisnard et 63 % chez ceux d'Édouard Philippe.",
+      "pour_comprendre": "Un sondage d'intentions de vote est une **photographie à un instant donné**, pas une prédiction. À quatre mois du premier tour (prévu le 18 avril 2027), la liste des candidats n'est pas fixée : les instituts testent donc plusieurs **hypothèses** (avec ou sans tel candidat), ce qui explique les fourchettes.\n\nChaque résultat a une **marge d'erreur** de quelques points : un écart de 50,5 contre 49,5 au second tour ne permet pas de désigner un gagnant. Les **duels de second tour** simulent l'affrontement des deux candidats arrivés en tête au premier tour.",
+      "citations": [],
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "david-lisnard",
+        "raphael-glucksmann",
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Elabe — Les Français et l'élection présidentielle 2027 (décembre)",
+          "url": "https://elabe.fr/presidentielle-2027-decembre/",
+          "date": "2026-12-12"
+        },
+        {
+          "nom": "Commission des sondages — notice Elabe pour BFMTV et La Tribune Dimanche",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
+          "date": "2026-12-12"
+        }
+      ],
+      "publie_le": "2026-12-12T20:00:00+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-14-2000",
+      "partie": "presidentielle"
+    }
+  ],
+  "onglets": {
+    "presidentielle": [
+      "2026-12-17-philippe-boutique",
+      "2026-12-14-kolinka-hommage-rn",
+      "2026-12-17-l-apres-melenchon",
+      "2026-12-17-bayrou-relaxe-appel",
+      "2026-12-17-philippe-gironde",
+      "2026-12-17-hollande-decisions-janvier",
+      "2026-12-14-le-pen-cassation-qpc",
+      "2026-12-16-sondage-ifop-figaro",
+      "2026-12-16-autain-exclue-accord-lfi-ecologistes",
+      "2026-12-16-attal-jusqu-au-bout"
+    ],
+    "presidentielle/campagne": [
+      "2026-12-17-philippe-boutique",
+      "2026-12-14-kolinka-hommage-rn",
+      "2026-12-17-l-apres-melenchon",
+      "2026-12-17-philippe-gironde",
+      "2026-12-17-hollande-decisions-janvier",
+      "2026-12-16-attal-jusqu-au-bout",
+      "2026-12-16-retailleau-lisnard-ralliement",
+      "2026-12-15-lisnard-reserve-amf",
+      "2026-12-13-ecologistes-ralliement-melenchon",
+      "2026-12-15-lisnard-pays-reel"
+    ],
+    "monde": [
+      "2026-12-17-trump-veto-epstein",
+      "2026-12-17-philippines-sara-duterte",
+      "2026-12-17-tiktok-amende-dsa",
+      "2026-12-17-ue-ukraine-adhesion-chapitres",
+      "2026-12-16-cuba-prisonniers",
+      "2026-12-16-syrie-casques-bleus",
+      "2026-12-15-zelensky-paris-defense-antiaerienne",
+      "2026-12-15-ukraine-echange-prisonniers",
+      "2026-12-16-ue-inde-accord-libre-echange",
+      "2026-12-16-pretti-agent-inculpe"
+    ],
+    "monde/Amériques": [
+      "2026-12-17-trump-veto-epstein",
+      "2026-12-16-cuba-prisonniers",
+      "2026-12-16-pretti-agent-inculpe",
+      "2026-12-15-venezuela-grace",
+      "2026-12-14-bresil-deces-raoni",
+      "2026-12-14-cuba-pression"
+    ],
+    "presidentielle/coulisses": [
+      "2026-12-17-bayrou-relaxe-appel",
+      "2026-12-14-le-pen-cassation-qpc",
+      "2026-12-16-autain-exclue-accord-lfi-ecologistes",
+      "2026-12-15-arnault-plaintes-diffamation",
+      "2026-12-14-bayrou-centre-candidats",
+      "2026-12-14-budget-secu-49-3",
+      "2026-12-14-macron-paquet-constitutionnel",
+      "2026-12-13-primaire-droite-centre-impasse"
+    ],
+    "monde/Asie": [
+      "2026-12-17-philippines-sara-duterte",
+      "2026-12-16-ue-inde-accord-libre-echange",
+      "2026-12-15-coree-nord-nucleaire",
+      "2026-12-14-chine-seisme-gansu"
+    ],
+    "monde/Europe": [
+      "2026-12-17-tiktok-amende-dsa",
+      "2026-12-17-ue-ukraine-adhesion-chapitres",
+      "2026-12-15-zelensky-paris-defense-antiaerienne",
+      "2026-12-15-ukraine-echange-prisonniers",
+      "2026-12-15-ue-ia-licenciements",
+      "2026-12-15-saxe-anhalt-remigration",
+      "2026-12-14-serbie-explosion-baric",
+      "2026-12-14-ukraine-treves-prisonniers",
+      "2026-12-14-ue-sanctions-iran-cyber"
+    ],
+    "presidentielle/sondage": [
+      "2026-12-16-sondage-ifop-figaro",
+      "2026-12-15-odoxa-barometre-popularite",
+      "2026-12-12-sondage-elabe-decembre"
+    ],
+    "monde/Moyen-Orient": [
+      "2026-12-16-syrie-casques-bleus",
+      "2026-12-15-kallas-israel-reset",
+      "2026-12-15-israel-eisenkot-gaza",
+      "2026-12-14-israel-commission-enquete-7-octobre",
+      "2026-12-14-israel-enquete-7-octobre",
+      "2026-12-14-iran-koweit"
+    ],
+    "positif": [
+      "2026-12-15-ukraine-echange-prisonniers"
+    ],
+    "monde/Monde": [
+      "2026-12-14-g20-miami"
+    ],
+    "presidentielle/discours": [
+      "2026-12-15-philippe-ehpad-primaire",
+      "2026-12-13-meetings-lisnard-melenchon"
+    ],
+    "presidentielle/programme": [
+      "2026-12-14-lisnard-programme"
+    ]
+  }
+}

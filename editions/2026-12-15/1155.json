@@ -245,6 +245,14 @@
           "date": "2026-12-15"
         }
       ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-14-g20-miami.jpg",
+        "legende": "Photo de famille des dirigeants du G20 à Miami, le 14 décembre 2026",
+        "credit": "Photo : Dati Bendo / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Participation_of_Ursula_von_der_Leyen%2C_in_the_G20_Summit%2C_in_USA_(P-071259-00-07).jpg"
+      },
       "publie_le": "2026-12-15T07:19:00+01:00",
       "nouveau": false
     },
@@ -274,6 +282,14 @@
           "date": "2026-12-14"
         }
       ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-15-israel-eisenkot-gaza.jpg",
+        "legende": "Gadi Eisenkot en juin 2026",
+        "credit": "Photo : Yahav Trudler (Yahav Studio) / Wikimedia Commons",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2.jpg"
+      },
       "publie_le": "2026-12-15T06:03:00+01:00",
       "nouveau": true
     },
@@ -298,6 +314,14 @@
           "date": "2026-12-15"
         }
       ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-15-venezuela-grace.jpg",
+        "legende": "Delcy Rodríguez à la COP31, à Antalya (Turquie), le 12 novembre 2026",
+        "credit": "Photo : Xuthoria / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:COP31_-_Delcy_Rodr%C3%ADguez_01.jpg"
+      },
       "publie_le": "2026-12-15T11:01:59+01:00",
       "nouveau": true
     },
@@ -320,6 +344,14 @@
           "date": "2026-12-15"
         }
       ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-15-coree-nord-nucleaire.jpg",
+        "legende": "Pyongyang, capitale de la Corée du Nord, en 2014",
+        "credit": "Photo : David Clayton Ellsworth / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Pyongyang_Buildings_Apartments_view_from_Juche_Tower.jpg"
+      },
       "publie_le": "2026-12-15T08:12:47+01:00",
       "nouveau": true
     }

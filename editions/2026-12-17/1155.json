@@ -400,11 +400,12 @@
         }
       ],
       "image": {
-        "type": "carte",
-        "lieu": "Bruxelles, siège des institutions de l'UE",
-        "lat": 50.8503,
-        "lon": 4.3517,
-        "zoom": 8
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-17-ue-ukraine-adhesion-chapitres.jpg",
+        "legende": "Ursula von der Leyen, Volodymyr Zelensky et António Costa à Bruxelles, le 17 décembre 2026",
+        "credit": "Photo : Xavier Lejeune, Commission européenne / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Trilateral_meeting_between_Volodymyr_Zelenskyy%2C_President_of_Ukraine%2C_Ant%C3%B3nio_Costa%2C_President_of_the_European_Council%2C_and_Ursula_von_der_Leyen%2C_President_of_the_EC_(P-071280-00-01).jpg"
       },
       "publie_le": "2026-12-17T10:52:00+01:00",
       "nouveau": true
@@ -438,11 +439,12 @@
       "publie_le": "2026-12-16T17:46:00+01:00",
       "nouveau": false,
       "image": {
-        "type": "carte",
-        "lieu": "Mont Hermon, sud de la Syrie",
-        "lat": 33.4,
-        "lon": 35.85,
-        "zoom": 8
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-16-syrie-casques-bleus.jpg",
+        "legende": "Des Casques bleus népalais en patrouille en Ituri (RD Congo), en décembre 2021 (photo d'illustration)",
+        "credit": "Photo : MONUSCO Photos / Wikimedia Commons",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Gina%2C_Ituri_-_December_29%2C_2021%2C_Nepalese_Peacekeepers_launched_targeted_day_patrols_in_the_Gina_area_on_the_RN_27.jpg"
       }
     },
     {
@@ -472,11 +474,12 @@
         }
       ],
       "image": {
-        "type": "carte",
-        "lieu": "Bruxelles, siège des institutions de l'UE",
-        "lat": 50.8503,
-        "lon": 4.3517,
-        "zoom": 8
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-16-ue-inde-accord-libre-echange.jpg",
+        "legende": "Ursula von der Leyen et Narendra Modi au sommet du G20 de Miami, le 14 décembre 2026",
+        "credit": "Photo : Dati Bendo / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Participation_of_Ursula_von_der_Leyen%2C_in_the_G20_Summit%2C_in_USA_(P-071259-00-23).jpg"
       },
       "publie_le": "2026-12-16T12:00:00+01:00",
       "nouveau": false
@@ -508,11 +511,12 @@
         }
       ],
       "image": {
-        "type": "carte",
-        "lieu": "Washington, siège du Congrès",
-        "lat": 38.8899,
-        "lon": -77.0091,
-        "zoom": 9
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-17-trump-veto-epstein.jpg",
+        "legende": "Le Capitole, siège du Congrès américain, à Washington, en 2013",
+        "credit": "Photo : Martin Falbisoner / Wikimedia Commons",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg"
       },
       "publie_le": "2026-12-17T06:53:00+01:00",
       "nouveau": true
