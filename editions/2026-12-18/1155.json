@@ -1,0 +1,469 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-18-1155",
+  "creneau": "1155",
+  "publie_le": "2026-12-18T11:40:00+01:00",
+  "titre_edition": "Le point de midi",
+  "notification": {
+    "titre": "Le RN jugé dangereux par 48 % des Français",
+    "texte": "Sondage Verian pour Le Monde : sept points de plus qu'en janvier. Ce n'est pas une intention de vote.",
+    "presidentielle": "Sondage Verian pour Le Monde : sept points de plus qu'en janvier. Ce n'est pas une intention de vote.",
+    "monde": "Le Sénat l'a jugée coupable de richesse inexpliquée. Elle ne pourra plus exercer de fonction publique."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-18-1155-1",
+      "rubrique": "presidentielle",
+      "titre": "Le RN jugé dangereux par 48 % des Français",
+      "texte": "Sondage Verian pour Le Monde : sept points de plus qu'en janvier. Ce n'est pas une intention de vote.",
+      "article_id": "2026-12-18-verian-rn-danger"
+    },
+    {
+      "id": "2026-12-18-1155-2",
+      "rubrique": "monde",
+      "titre": "La vice-présidente philippine destituée",
+      "texte": "Le Sénat l'a jugée coupable de richesse inexpliquée. Elle ne pourra plus exercer de fonction publique.",
+      "article_id": "2026-12-18-duterte-destituee"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Dates du vote et audience de Le Pen",
+      "texte": "Le vote (18 avril, 2 mai) pourrait être avancé d'une semaine. L'audience de Marine Le Pen en cassation est fixée au 4 mars 2027 ; le RN et LFI s'en inquiètent.",
+      "article_id": "2026-12-18-dates-scrutin-cassation",
+      "date": "2026-12-18T09:52:36+01:00"
+    },
+    {
+      "titre": "Budget 2027 : dernières censures",
+      "texte": "Les députés examinent à 16 heures quatre motions de censure. Elles ne devraient pas passer ; le budget serait ensuite adopté, pour application au 1er janvier.",
+      "article_id": "2026-12-18-budget-adoption-finale",
+      "date": "2026-12-18T07:05:02+01:00"
+    },
+    {
+      "titre": "Philippines : Sara Duterte destituée",
+      "texte": "Le Sénat a jugé la vice-présidente coupable de richesse inexpliquée (15 voix sur 20, 14 requises). Elle est inéligible à vie et dit accepter le verdict.",
+      "article_id": "2026-12-18-duterte-destituee",
+      "date": "2026-12-18T08:05:36+01:00"
+    },
+    {
+      "titre": "Le pont de Crimée de nouveau attaqué",
+      "texte": "Selon le chef de la Crimée installé par Moscou, Kiev a visé le pont. Circulation suspendue, pas de blessé annoncé. Kiev n'a pas réagi.",
+      "article_id": "2026-12-18-pont-crimee-attaque",
+      "date": "2026-12-18T09:07:00+01:00"
+    },
+    {
+      "titre": "Cisjordanie : 3 028 logements validés",
+      "texte": "Une commission israélienne a approuvé 3 028 logements dans des colonies. La France y voit un « signal préoccupant » et attend un changement de cap.",
+      "article_id": "2026-12-18-colonies-3000-logements",
+      "date": "2026-12-17"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-18-dates-scrutin-cassation",
+      "rubrique": "campagne",
+      "importance": 1,
+      "titre": "Présidentielle : les dates du scrutin et l'audience de Marine Le Pen en cassation, un calendrier qui inquiète à droite comme à gauche",
+      "chapo": "Le ministère de l'Intérieur envisage d'avancer le vote d'une semaine, et la Cour de cassation examinera le pourvoi de Marine Le Pen le 4 mars 2027. Le RN et La France insoumise s'en inquiètent chacun à sa manière.",
+      "resume": "« Quand est-ce qu'on vote ? On ne sait pas. » Jeudi 17 décembre, en meeting en Guadeloupe, Jean-Luc Mélenchon s'est alarmé de la date de l'élection. Les dates actuelles, dimanche 18 avril pour le premier tour et dimanche 2 mai pour le second, pourraient être avancées d'une semaine, après une réunion entre le ministère de l'Intérieur et les forces politiques. La France insoumise s'y oppose, surtout pour des raisons logistiques, selon 20 Minutes. Le candidat insoumis juge aussi que le calendrier de la décision de la Cour de cassation sur Marine Le Pen menace l'élection de « chaos ».\n\nCôté Rassemblement national, le député Thomas Ménagé, porte-parole du groupe à l'Assemblée, a dénoncé vendredi 18 décembre sur France Inter « une ingérence sur la vie démocratique » : l'audience de Marine Le Pen et de plusieurs élus du RN devant la Cour de cassation est fixée au 4 mars 2027, et il regrette qu'une décision tombe « quelques jours » avant le premier tour. Il dit que la candidate doit choisir entre retirer son pourvoi et le maintenir, avec le risque, selon lui, d'un retour au jugement de première instance. Il se dit confiant : « Marine Le Pen sera sur la ligne de départ ».\n\nSur LCI, son collègue Sébastien Chenu a écarté tout « sujet éthique » : « Marine Le Pen sera candidate devant les Français. »",
+      "pour_comprendre": "Marine Le Pen a été condamnée en appel le 7 juillet 2026 dans l'affaire des assistants d'eurodéputés du FN ; elle a formé un pourvoi, c'est-à-dire qu'elle demande à la **Cour de cassation**, la plus haute juridiction judiciaire, de vérifier que la loi a bien été appliquée. La condamnation n'est donc pas définitive et elle reste présumée innocente. Les dates du premier et du second tour (18 avril et 2 mai 2027) sont à ce jour celles qui sont prévues ; aucun décret ne les a encore fixées.",
+      "citations": [
+        {
+          "texte": "Quand est-ce qu’on vote ? On ne sait pas",
+          "auteur": "Jean-Luc Mélenchon",
+          "source": {
+            "nom": "20 Minutes — EN DIRECT Présidentielle 2027 : 48 % des Français jugent le RN dangereux pour la démocratie",
+            "url": "https://www.20minutes.fr/politique/4270852-20261218-direct-presidentielle-2027-melenchon-estime-tenue-election-menacee-chaos",
+            "date": "2026-12-18"
+          }
+        },
+        {
+          "texte": "une ingérence sur la vie démocratique",
+          "auteur": "Thomas Ménagé",
+          "source": {
+            "nom": "franceinfo — Audience de Le Pen devant la Cour de cassation : « C'est une ingérence sur la vie démocratique », dénonce le député RN Thomas Ménagé",
+            "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/audience-de-le-pen-devant-la-cour-de-cassation-c-est-une-ingerence-sur-la-vie-democratique-denonce-le-depute-rn-thomas-menage_8334741.html",
+            "date": "2026-12-18"
+          }
+        },
+        {
+          "texte": "Marine Le Pen sera candidate devant les Français",
+          "auteur": "Sébastien Chenu",
+          "source": {
+            "nom": "20 Minutes — EN DIRECT Présidentielle 2027 : 48 % des Français jugent le RN dangereux pour la démocratie",
+            "url": "https://www.20minutes.fr/politique/4270852-20261218-direct-presidentielle-2027-melenchon-estime-tenue-election-menacee-chaos",
+            "date": "2026-12-18"
+          }
+        }
+      ],
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Audience de Le Pen devant la Cour de cassation : « C'est une ingérence sur la vie démocratique », dénonce le député RN Thomas Ménagé",
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/audience-de-le-pen-devant-la-cour-de-cassation-c-est-une-ingerence-sur-la-vie-democratique-denonce-le-depute-rn-thomas-menage_8334741.html",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "20 Minutes — EN DIRECT Présidentielle 2027 : 48 % des Français jugent le RN dangereux pour la démocratie",
+          "url": "https://www.20minutes.fr/politique/4270852-20261218-direct-presidentielle-2027-melenchon-estime-tenue-election-menacee-chaos",
+          "date": "2026-12-18"
+        }
+      ],
+      "publie_le": "2026-12-18T09:52:36+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-18-verian-rn-danger",
+      "rubrique": "sondage",
+      "importance": 2,
+      "titre": "Sondage Verian pour Le Monde : 48 % des Français jugent le RN dangereux pour la démocratie",
+      "chapo": "Pour la première fois depuis fin 2022, ceux qui trouvent le RN dangereux sont plus nombreux que ceux qui pensent le contraire. Ce n'est pas un sondage d'intentions de vote.",
+      "resume": "Dans son baromètre annuel réalisé par l'institut Verian pour *Le Monde*, 48 % des Français jugent le Rassemblement national dangereux pour la démocratie, soit sept points de plus qu'en début d'année. Ils sont 39 % à penser le contraire, cinq points de moins. C'est la première fois depuis fin 2022 que les premiers dépassent les seconds, selon les résultats repris par 20 Minutes.\n\nL'adhésion aux idées du parti d'extrême droite, qui avait atteint un record de 42 % en janvier, recule à 39 %. Le RN est jugé antisémite par 46 % des personnes interrogées (huit points de plus qu'en janvier) et xénophobe par 48 % (quatre points de plus). Après la révélation d'écrits antisémites qu'il nie, l'image de Jordan Bardella recule de 4 à 7 points sur tous les traits testés.\n\nParmi les dix personnalités testées, Jean-Luc Mélenchon reste le plus souvent jugé dangereux pour la démocratie (67 %), devant Éric Zemmour (65 %), Emmanuel Macron (55 %), Marine Le Pen (53 %) et Jordan Bardella (51 %).\n\nLes sources lues ne donnent ni l'échantillon ni les dates de terrain de ce baromètre.",
+      "pour_comprendre": "Ce baromètre mesure une **opinion** (« ce parti est-il dangereux pour la démocratie ? »), pas une intention de vote : il ne dit pas pour qui les Français voteraient, et il n'entre pas dans la moyenne des sondages de l'application. Un sondage est une photographie à un moment donné, pas une prévision.",
+      "citations": [],
+      "candidats": [
+        "marine-le-pen",
+        "jordan-bardella",
+        "jean-luc-melenchon",
+        "eric-zemmour"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — EN DIRECT Présidentielle 2027 : 48 % des Français jugent le RN dangereux pour la démocratie (résultats du baromètre Verian pour Le Monde)",
+          "url": "https://www.20minutes.fr/politique/4270852-20261218-direct-presidentielle-2027-melenchon-estime-tenue-election-menacee-chaos",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Le Monde — Présidentielle 2027 : l'image du RN marque le pas dans l'opinion (titre)",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-avec-une-credibilite-en-baisse-l-image-du-rn-marque-le-pas-dans-l-opinion-a-l-approche-des-scrutins-electoraux_6822774_823448.html",
+          "date": "2026-12-18"
+        }
+      ],
+      "publie_le": "2026-12-18T06:55:00+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-18-melenchon-guadeloupe",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "En Guadeloupe, Jean-Luc Mélenchon dessine un duel « entre eux et nous »",
+      "chapo": "Au terme d'une semaine aux Antilles, le candidat insoumis a réuni, dit-il, 3 000 personnes dans un gymnase de Capesterre-Belle-Eau et visé Marine Le Pen.",
+      "resume": "Un gymnase bondé face à la mer, à Capesterre-Belle-Eau, dans le sud-ouest de la Guadeloupe. Jeudi 17 décembre, pour clore sa semaine aux Antilles, Jean-Luc Mélenchon assure avoir réuni environ 3 000 sympathisants. Il a présenté l'élection de 2027 comme un choix entre deux visions de la société : « Chacun pour soi ou tous ensemble ? »\n\nIl a répété que « à la fin ça se jouera entre eux et nous », LFI contre l'extrême droite, et visé Marine Le Pen, qui s'est selon lui convertie à l'ultralibéralisme. Il a aussi critiqué le choix du RN de ne pas voter la censure du budget 2027 : le parti de Marine Le Pen, a-t-il prédit, dira bientôt à la télévision qu'il s'est sacrifié pour la continuité de l'État, alors que le budget baisse selon lui les crédits du logement social et les dotations des collectivités d'outre-mer.\n\nPlusieurs sondages le placent au second tour face à Marine Le Pen. « Dans quatre mois, dit-il, nous pourrions avoir la responsabilité de gouverner la France. »",
+      "pour_comprendre": "Jean-Luc Mélenchon, fondateur de La France insoumise (gauche radicale), est candidat à la présidentielle. Selon franceinfo, la Guadeloupe lui est « bien davantage acquise » que le reste du pays.",
+      "citations": [],
+      "candidats": [
+        "jean-luc-melenchon",
+        "marine-le-pen"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — « À la fin ça se jouera entre eux et nous » : Jean-Luc Mélenchon cible le RN lors de son dernier meeting en Guadeloupe",
+          "url": "https://www.franceinfo.fr/politique/melenchon/reportage-a-la-fin-ca-se-jouera-entre-eux-et-nous-jean-luc-melenchon-cible-le-rn-lors-de-son-dernier-meeting-en-guadeloupe_8334507.html",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "20 Minutes — EN DIRECT Présidentielle 2027 (Mélenchon, Guadeloupe)",
+          "url": "https://www.20minutes.fr/politique/4270852-20261218-direct-presidentielle-2027-melenchon-estime-tenue-election-menacee-chaos",
+          "date": "2026-12-18"
+        }
+      ],
+      "publie_le": "2026-12-18T07:03:04+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-18-budget-adoption-finale",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Budget 2027 : dernières motions de censure vendredi, adoption définitive attendue",
+      "chapo": "Après sept recours au 49.3 en moins de deux semaines, le Premier ministre Sébastien Lecornu devrait faire adopter les budgets de l'État et de la Sécurité sociale sans être renversé.",
+      "resume": "Mercredi 16 décembre, Sébastien Lecornu a utilisé une dernière fois le 49.3 pour faire adopter, sans vote, le budget de l'État et celui de la Sécurité sociale pour 2027. Vendredi 18 décembre à partir de 16 heures, l'Assemblée nationale examine quatre dernières motions de censure déposées par la gauche : deux contre chaque texte, portées par La France insoumise, les communistes et les écologistes d'un côté, par les socialistes de l'autre. Faute des voix du RN, elles ne devraient pas aboutir, selon LCP.\n\nLe budget doit ensuite passer devant le Conseil constitutionnel avant d'être promulgué, pour s'appliquer au 1er janvier. Pour la première fois depuis la dissolution de juin 2024, la France devrait éviter une loi spéciale pour entamer l'année. Ce sont, écrit LCP, des budgets « de transition » avant la présidentielle, que le prochain président pourra revoir.\n\nLa non-censure du RN a pesé dans cette séquence, et elle est critiquée à gauche : Jean-Luc Mélenchon l'a dénoncée jeudi lors d'un meeting.",
+      "pour_comprendre": "Le **49.3** est un article de la Constitution qui permet au gouvernement de faire adopter un texte sans vote des députés. Les députés peuvent alors déposer une **motion de censure** : si la majorité d'entre eux la vote, le gouvernement tombe. Aucune des quatorze motions déposées depuis octobre n'a réuni assez de voix.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "LCP — Budget 2027 : adoption définitive en vue, quatre motions de censure pour une journée décisive à l'Assemblée nationale",
+          "url": "https://lcp.fr/actualites/budget-2027-adoption-definitive-en-vue-quatre-motions-de-censure-pour-une-journee",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "20 Minutes — EN DIRECT Présidentielle 2027 et débats sur le budget",
+          "url": "https://www.20minutes.fr/politique/4270852-20261218-direct-presidentielle-2027-melenchon-estime-tenue-election-menacee-chaos",
+          "date": "2026-12-18"
+        }
+      ],
+      "publie_le": "2026-12-18T07:05:02+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-18-glucksmann-president-democrate",
+      "rubrique": "discours",
+      "importance": 3,
+      "titre": "Raphaël Glucksmann : « un président démocrate », pas « chef de la majorité »",
+      "chapo": "Dans un long entretien au Grand Continent, le candidat social-démocrate dit vouloir limiter les pouvoirs du chef de l'État. Jeudi, à Florange, il promettait de lutter contre la désindustrialisation.",
+      "resume": "Invité à dire quel président il serait, Raphaël Glucksmann répond que le chef de l'État « est chef de l'État » et « n'est pas chef de la majorité », une confusion qu'il reproche aux dernières présidences. Selon lui, la fonction n'est pas celle d'un simple arbitre : le président doit fixer un cap pour réduire les dépendances de la France, énergétiques, industrielles, militaires ou technologiques.\n\nIl se décrit en « président démocrate », ni « normal », ni « jupitérien », et défend une pratique du pouvoir qui s'autolimite et rejette « le phénomène de cour ». Cela suppose aussi, dit-il, des changements institutionnels.\n\nJeudi 17 décembre, sur le site d'ArcelorMittal à Florange (Moselle), le candidat avait promis de se battre pour enrayer la désindustrialisation du pays, rapporte 20 Minutes.",
+      "pour_comprendre": "Le Grand Continent publie un entretien avec chacun des six principaux candidats, mené par un constitutionnaliste de l'université Paris-Panthéon-Assas ; ceux de Marine Le Pen, Édouard Philippe et Bruno Retailleau ont déjà paru. Raphaël Glucksmann a remporté la primaire de la gauche sociale-démocrate le 11 octobre.",
+      "citations": [
+        {
+          "texte": "Le président est chef de l’État. Il n’est pas chef de la majorité.",
+          "auteur": "Raphaël Glucksmann",
+          "source": {
+            "nom": "Le Grand Continent — Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
+            "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+            "date": "2026-12-18"
+          }
+        },
+        {
+          "texte": "Un président démocrate, ce n’est pas un « président normal »",
+          "auteur": "Raphaël Glucksmann",
+          "source": {
+            "nom": "Le Grand Continent — Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
+            "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+            "date": "2026-12-18"
+          }
+        }
+      ],
+      "candidats": [
+        "raphael-glucksmann"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Grand Continent — Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
+          "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "20 Minutes — EN DIRECT Présidentielle 2027 (Florange)",
+          "url": "https://www.20minutes.fr/politique/4270852-20261218-direct-presidentielle-2027-melenchon-estime-tenue-election-menacee-chaos",
+          "date": "2026-12-18"
+        }
+      ],
+      "publie_le": "2026-12-18T07:55:49+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-18-hamza-stage-elysee",
+      "rubrique": "coulisses",
+      "importance": 3,
+      "titre": "Un collégien demande un stage à l'Élysée : la droite et l'extrême droite critiquent Emmanuel Macron",
+      "chapo": "Hamza, 14 ans, connu pour ses vidéos au pistolet à eau, dit avoir obtenu un rendez-vous. L'Élysée confirme l'avoir contacté ; plusieurs responsables politiques réagissent.",
+      "resume": "Hamza, collégien de 14 ans surnommé « La Douane », s'était fait connaître l'été dernier en arrosant des passants au pistolet à eau pendant les canicules, au bord du canal Saint-Martin à Paris. Jeudi 17 décembre, il a affirmé avoir obtenu un rendez-vous à l'Élysée pour un stage de trois semaines dans les cuisines. Il dit avoir abordé Emmanuel et Brigitte Macron sur les Champs-Élysées et présenté ses condoléances à la Première dame, dont le frère est mort fin novembre. L'entourage du président a confirmé à l'AFP qu'il avait été contacté pour « évoquer sa situation ».\n\nLa demande a fait réagir. Jordan Bardella a écrit qu'Emmanuel Macron « n'aura épargné à la fonction présidentielle aucun abaissement et à la France aucune humiliation ». Marion Maréchal a estimé que « des milliers de petits Français sages et travailleurs mériteraient un stage à l'Elysée ». Éric Ciotti accuse la présidence de « promouvoir la délinquance », alors qu'Hamza n'a fait l'objet d'aucune condamnation. David Lisnard a appelé à « en finir avec la France mièvre et faible au sommet de l'Etat ». François Bayrou, lui, a dit qu'il aurait « pris Hamza en stage ».",
+      "pour_comprendre": null,
+      "citations": [
+        {
+          "texte": "Emmanuel Macron n'aura épargné à la fonction présidentielle aucun abaissement et à la France aucune humiliation",
+          "auteur": "Jordan Bardella",
+          "source": {
+            "nom": "franceinfo — David Lisnard, Jordan Bardella et Eric Ciotti critiquent Emmanuel Macron après que l'Elysée a contacté Hamza « La Douane » pour sa demande de stage",
+            "url": "https://www.franceinfo.fr/politique/emmanuel-macron/david-lisnard-jordan-bardella-et-eric-ciotti-critiquent-emmanuel-macron-apres-que-l-elysee-a-contacte-hamza-la-douane-pour-sa-demande-de-stage_8334675.html",
+            "date": "2026-12-18"
+          }
+        },
+        {
+          "texte": "en finir avec la France mièvre et faible au sommet de l'Etat",
+          "auteur": "David Lisnard",
+          "source": {
+            "nom": "franceinfo — David Lisnard, Jordan Bardella et Eric Ciotti critiquent Emmanuel Macron après que l'Elysée a contacté Hamza « La Douane » pour sa demande de stage",
+            "url": "https://www.franceinfo.fr/politique/emmanuel-macron/david-lisnard-jordan-bardella-et-eric-ciotti-critiquent-emmanuel-macron-apres-que-l-elysee-a-contacte-hamza-la-douane-pour-sa-demande-de-stage_8334675.html",
+            "date": "2026-12-18"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard",
+        "jordan-bardella"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — David Lisnard, Jordan Bardella et Eric Ciotti critiquent Emmanuel Macron après que l'Elysée a contacté Hamza « La Douane » pour sa demande de stage",
+          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/david-lisnard-jordan-bardella-et-eric-ciotti-critiquent-emmanuel-macron-apres-que-l-elysee-a-contacte-hamza-la-douane-pour-sa-demande-de-stage_8334675.html",
+          "date": "2026-12-18"
+        }
+      ],
+      "publie_le": "2026-12-18T09:37:17+01:00",
+      "nouveau": true
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-18-duterte-destituee",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 1,
+      "titre": "Philippines : la vice-présidente Sara Duterte destituée et rendue inéligible à vie",
+      "chapo": "Le Sénat l'a jugée coupable d'enrichissement inexpliqué. Favorite pour la présidentielle de 2028, elle dit « accepter » le verdict.",
+      "resume": "Jeudi 17 décembre, la cour de destitution du Sénat philippin a déclaré Sara Duterte coupable d'avoir amassé une fortune inexpliquée. Sur les 20 sénateurs présents, qui ont voté un à un en expliquant leur choix, 15 ont voté pour la condamnation, soit plus que les 14 voix nécessaires. La vice-présidente perd son poste et ne pourra plus jamais exercer de fonction publique, selon la BBC.\n\nVendredi 18 décembre, depuis sa ville de Davao, elle a dit avoir « accepté » la décision, ne pas avoir appelé à protester, et ne pas encore savoir ce qu'elle fera. Elle se dit désormais « une citoyenne privée ». Elle n'a pas regardé la séance, a-t-elle assuré.\n\nÀ 48 ans, elle était vue comme l'une des favorites pour succéder en 2028 au président Ferdinand Marcos Jr, son ancien allié devenu adversaire. Son père, l'ancien président Rodrigo Duterte, est détenu par la Cour pénale internationale, à La Haye, où il doit être jugé pour crimes contre l'humanité après sa « guerre contre la drogue ». Selon la BBC, la famille doit maintenant trouver un autre candidat : deux de ses frères exercent des mandats.",
+      "pour_comprendre": "Aux Philippines, le vice-président est élu séparément du président. La Chambre des représentants vote la mise en accusation, puis le Sénat, réuni en cour, juge : il faut les deux tiers des voix des sénateurs en séance pour condamner. Le président Marcos et Sara Duterte, alliés en 2022, sont devenus rivaux.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "BBC — Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+          "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Al Jazeera — Philippines' ousted VP Sara Duterte calls impeachment 'no surprise'",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no",
+          "date": "2026-12-18"
+        }
+      ],
+      "image": {
+        "type": "carte",
+        "lieu": "Davao, Philippines",
+        "lat": 7.19,
+        "lon": 125.46,
+        "zoom": 7
+      },
+      "publie_le": "2026-12-18T08:05:36+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-18-pont-crimee-attaque",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Ukraine : le pont de Crimée de nouveau attaqué, la circulation suspendue",
+      "chapo": "Un mois après la destruction de sa partie routière, le pont qui relie la Russie à la Crimée occupée a été visé par un drone ukrainien, selon Moscou.",
+      "resume": "Le chef de la Crimée installé par la Russie, Sergueï Aksionov, a annoncé vendredi 18 décembre une attaque contre le pont de Crimée. Les secours sont sur place ; le ministère russe des Transports parle d'une circulation « temporairement » suspendue et d'aucun blessé, et d'une reprise attendue dans quelques heures. L'ampleur des dégâts n'est pas connue, et Kiev n'a pas commenté, selon la BBC.\n\nLe 17 novembre, après plusieurs jours d'attaques, la partie routière de cet ouvrage de 19 kilomètres s'était effondrée. Vladimir Poutine avait promis des représailles ; son porte-parole Dmitri Peskov avait assuré que le pont serait « reconstruit, et il sera encore mieux qu'avant ». Le pont est une voie essentielle pour acheminer troupes, carburant et armes entre la Crimée et le sud de l'Ukraine.\n\nCette attaque survient une semaine avant l'entrée en vigueur d'un cessez-le-feu temporaire entre la Russie et l'Ukraine, prévu pour Noël et le Nouvel An, rappelle la BBC.",
+      "pour_comprendre": "La Crimée, péninsule ukrainienne, a été annexée par la Russie en 2014, ce que la plupart des pays ne reconnaissent pas. Le pont de Kertch, inauguré par Vladimir Poutine en 2018, la relie au territoire russe.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "France 24 — Ukraine en direct : Kiev a de nouveau attaqué le pont de Crimée, la circulation suspendue (titre)",
+          "url": "https://www.france24.com/fr/europe/20261218-guerre-ukraine-en-direct-kiev-attaque-pont-crimee-circulation-suspendue-declare-moscou-russie",
+          "date": "2026-12-18"
+        }
+      ],
+      "image": {
+        "type": "carte",
+        "lieu": "Pont de Crimée, détroit de Kertch",
+        "lat": 45.31,
+        "lon": 36.51,
+        "zoom": 8
+      },
+      "publie_le": "2026-12-18T09:07:00+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-18-colonies-3000-logements",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Cisjordanie : Israël valide plus de 3 000 logements dans des colonies, Paris parle d'un « signal préoccupant »",
+      "chapo": "Le feu vert à 3 028 logements, dont certains dans trois colonies récentes, tombe quelques jours après l'arrivée au pouvoir du Premier ministre Gadi Eisenkot.",
+      "resume": "Mercredi 16 décembre, une commission israélienne chargée de planifier les colonies a approuvé la poursuite des procédures pour 3 028 logements en Cisjordanie occupée, dont des logements dans trois nouvelles colonies établies dans le nord du territoire.\n\nJeudi 17 décembre, le porte-parole du ministère français des Affaires étrangères, Pascal Confavreux, y a vu un « signal préoccupant ». La France a « engagé des échanges » avec le nouveau gouvernement israélien, mais « nous jugerons sur les actes », a-t-il dit : « Nous attendons un changement de cap. »\n\nLe nouveau Premier ministre, Gadi Eisenkot, a promis de lutter contre les violences des colons envers les Palestiniens, mais n'a pas remis en cause le principe des colonies, que le droit international juge illégales. La France fait partie des douze pays qui ont annoncé en septembre vouloir restreindre ou interdire le commerce des biens venus des colonies ; ses modalités sont encore en discussion.",
+      "pour_comprendre": "La **Cisjordanie**, territoire palestinien occupé par Israël depuis 1967, compte plusieurs centaines de milliers de colons israéliens. Une **colonie** est une localité construite par Israël en territoire occupé ; elle est considérée comme illégale au regard du droit international, ce que conteste Israël.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Le gouvernement israélien valide la construction de 3 000 logements dans des colonies de Cisjordanie occupée, la France y voit un « signal préoccupant »",
+          "url": "https://www.franceinfo.fr/monde/israel/le-gouvernement-israelien-valide-la-construction-de-3-000-logements-dans-des-colonies-de-cisjordanie-occupee-la-france-y-voit-un-signal-preoccupant_8334825.html",
+          "date": "2026-12-18"
+        }
+      ],
+      "image": {
+        "type": "carte",
+        "lieu": "Nord de la Cisjordanie",
+        "lat": 32.3,
+        "lon": 35.2,
+        "zoom": 8
+      },
+      "publie_le": "2026-12-18T11:04:26+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-18-gaza-police-egypte",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Gaza : l'Égypte formera la nouvelle police, annonce le « Conseil de paix » de Donald Trump",
+      "chapo": "Un protocole d'accord a été signé jeudi. Selon l'émissaire américain Jared Kushner, près de 300 000 Palestiniens se sont portés candidats.",
+      "resume": "Le « Conseil de paix » de Donald Trump et le Comité national pour l'administration de Gaza ont signé jeudi 17 décembre un protocole d'accord avec l'Égypte pour former les recrues de la nouvelle police civile de Gaza. La formation sera donnée par des entités liées au ministère égyptien de l'Intérieur, avec l'accent sur la police de proximité et la formation de policières.\n\nSelon Jared Kushner, près de 300 000 Palestiniens ont postulé, ce qu'il juge « un signe encourageant ». Pour Nickolay Mladenov, haut représentant du Conseil pour Gaza, une police « professionnelle et responsable » doit permettre aux Palestiniens de se sentir en sécurité et aux Israéliens de savoir que Gaza ne sera plus une menace. Fin novembre, Israël avait annoncé un premier « déploiement pilote » de la Force internationale de stabilisation prévue par le plan de paix.\n\nDans le même temps, 1,4 million de Palestiniens vivent sous des tentes à Gaza, où le froid et la pluie font monter les infections respiratoires, constatent les médecins de l'hôpital de campagne d'Al-Mawasi, selon franceinfo.",
+      "pour_comprendre": "Le **Conseil de paix** est l'organisme prévu par le plan en 20 points de Donald Trump pour l'après-guerre à Gaza. Le plan prévoit notamment la création d'une force de police palestinienne et d'une force internationale de stabilisation.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — L'Egypte va former la nouvelle police de Gaza, annonce le « Conseil de paix » de Donald Trump",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/l-egypte-va-former-la-nouvelle-police-de-gaza-annonce-le-conseil-de-paix_8334411.html",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "franceinfo — Dossier Israël (maladies respiratoires à Gaza, hôpital d'Al-Mawasi)",
+          "url": "https://www.franceinfo.fr/monde/israel/",
+          "date": "2026-12-18"
+        }
+      ],
+      "image": {
+        "type": "carte",
+        "lieu": "Bande de Gaza",
+        "lat": 31.45,
+        "lon": 34.4,
+        "zoom": 9
+      },
+      "publie_le": "2026-12-18T10:15:55+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-18-inde-mine-charbon",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 3,
+      "titre": "Inde : au moins 42 morts dans l'explosion d'une mine de charbon au Bengale-Occidental",
+      "chapo": "Cinq jours après l'accident, les secours cherchent encore des mineurs sous terre, dans un air chargé de gaz toxiques.",
+      "resume": "Dimanche 13 décembre, une explosion a frappé la mine de Chinakuri n° 3, près d'Asansol, dans l'État du Bengale-Occidental (est de l'Inde). Selon le gouvernement, le bilan atteint 42 morts après la découverte de six nouveaux corps vendredi 18 décembre. Jusqu'à 60 personnes se trouvaient piégées sous terre, selon Al Jazeera.\n\nLes sauveteurs affrontent des gaz toxiques et des gravats. Le taux de monoxyde de carbone dépasse de plus de 40 fois la limite autorisée dans plusieurs galeries, et le contrôle des gaz est terminé à environ 60 %, selon la police régionale citée par Reuters. Certaines victimes devront être identifiées par test ADN. Des familles campent près de la mine depuis cinq jours.\n\nSudipta Paul, secrétaire d'un syndicat de travailleurs, accuse l'exploitant d'avoir ignoré les alertes de sécurité. Le gouvernement de l'État a annoncé des indemnisations. Al Jazeera ne précise pas la cause de l'explosion ; France 24 parle d'un coup de grisou.",
+      "pour_comprendre": "Le **grisou** est un gaz explosif, le méthane, qui s'accumule dans les galeries de mine. La mine appartient à Eastern Coalfields, filiale de l'entreprise publique Coal India, et est exploitée avec une société privée. Ce serait l'accident minier le plus meurtrier en Inde depuis 1995, selon Al Jazeera.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Death toll from India coal mine explosion rises to 42",
+          "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "France 24 — En Inde, au moins 42 mineurs sont morts dans un coup de grisou (titre)",
+          "url": "https://www.france24.com/fr/asie-pacifique/20261218-inde-au-moins-42-mineurs-meurent-dans-coup-de-grisou-mine-charbon-explosion-recherches-secours",
+          "date": "2026-12-18"
+        }
+      ],
+      "image": {
+        "type": "carte",
+        "lieu": "Mine de Chinakuri, près d'Asansol (Bengale-Occidental)",
+        "lat": 23.68,
+        "lon": 86.98,
+        "zoom": 8
+      },
+      "publie_le": "2026-12-18T07:40:00+01:00",
+      "nouveau": true
+    }
+  ]
+}

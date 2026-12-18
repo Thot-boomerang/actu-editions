@@ -103,6 +103,10 @@
     {
       "date": "2026-12-16",
       "evenement": "Zelensky à Paris pour une réunion sur le projet d'intercepteur antibalistique « Freyja » avec une dizaine de pays ; second volet attendu de l'échange de prisonniers (plus de 3 000 personnes au total, selon la BBC)."
+    },
+    {
+      "date": "2026-12-18",
+      "evenement": "Nouvelle attaque contre le pont de Crimée, selon le chef de la région installé par Moscou : circulation suspendue, aucun blessé annoncé, ampleur des dégâts inconnue (BBC). Un cessez-le-feu temporaire de Noël et du Nouvel An doit entrer en vigueur une semaine plus tard."
     }
   ],
   "enjeux": [
@@ -210,5 +214,5 @@
       "date": "2026-12-15"
     }
   ],
-  "mis_a_jour": "2026-12-16T11:30:00+01:00"
+  "mis_a_jour": "2026-12-18T11:40:00+01:00"
 }

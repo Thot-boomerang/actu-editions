@@ -91,6 +91,10 @@
     {
       "date": "2026-12-14",
       "evenement": "Le gouvernement approuve une commission d'enquête d'État sur les failles du 7-Octobre."
+    },
+    {
+      "date": "2026-12-17",
+      "evenement": "Le « Conseil de paix » signe avec l'Égypte un protocole pour former la nouvelle police de Gaza ; la veille, une commission israélienne a approuvé 3 028 logements dans des colonies de Cisjordanie, ce que la France juge « préoccupant » (franceinfo)."
     }
   ],
   "enjeux": [
@@ -198,5 +202,5 @@
       "date": "2026-12-11"
     }
   ],
-  "mis_a_jour": "2026-12-14T13:00:00+01:00"
+  "mis_a_jour": "2026-12-18T11:40:00+01:00"
 }
