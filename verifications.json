@@ -118,6 +118,211 @@
           "date": "2026-11-17"
         }
       ]
+    },
+    {
+      "id": "2026-12-17-rumeur-satan-2-burkina",
+      "genre": "rumeur",
+      "rubrique": "monde",
+      "date": "2026-12-17",
+      "candidat": null,
+      "affirmation": "Des images virales affirment que le Burkina Faso aurait reçu de la Russie le missile nucléaire intercontinental Sarmat, surnommé « Satan 2 », montré au défilé du 11 décembre.",
+      "circule_sur": "sur TikTok et Facebook depuis le 12 décembre, surtout par des comptes favorables à la junte",
+      "vue_le": "2026-12-12",
+      "verdict": "faux",
+      "en_bref": "L'engin filmé à Ouagadougou est un système antiaérien chinois HQ-16. La photo du « Satan 2 » a été fabriquée par IA.",
+      "explication": "Le 11 décembre 2026, le Burkina Faso a fêté les 66 ans de son indépendance avec un défilé de 15 000 soldats à Ouagadougou. Dès le lendemain, une image attribuée à la télévision publique RTB a prétendu montrer un missile russe « Satan 2 », une arme nucléaire capable de frapper à plus de 5 500 km.\n\n**France 24** n'a trouvé cette image ni dans les archives ni dans les émissions de la RTB, et l'outil de détection SynthID y a repéré la marque d'une image créée par intelligence artificielle. Les vraies vidéos du défilé montrent un **HQ-16**, un système de défense antiaérienne fabriqué en Chine et livré récemment. Un chercheur du SIPRI, un institut suédois spécialiste des armements, juge « impensable » que la Russie livre un tel missile.",
+      "sources": [
+        {
+          "nom": "France 24, Info ou intox — Burkina Faso : Ibrahim Traoré a-t-il vraiment reçu des missiles Satan 2 de la Russie ?",
+          "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261217-burkina-faso-ibrahim-traor%C3%A9-a-t-il-vraiment-re%C3%A7u-des-missiles-satan-2-de-la-russie",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "France 24, Les Observateurs — La Russie a-t-elle vraiment livré le missile « Satan 2 » au Burkina Faso ?",
+          "url": "https://www.france24.com/fr/afrique/20261216-russie-a-elle-vraiment-livr%C3%A9-missile-satan-2-burkina-faso-ibrahim-traor%C3%A9",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-rumeur-trump-macron-g20",
+      "genre": "rumeur",
+      "rubrique": "monde",
+      "date": "2026-12-16",
+      "candidat": null,
+      "affirmation": "Une vidéo affirme qu'au sommet du G20, Donald Trump aurait déclaré n'avoir « absolument aucun respect » pour Emmanuel Macron.",
+      "circule_sur": "sur X depuis le 15 décembre, plus de 5 millions de vues selon Demagog",
+      "vue_le": "2026-12-15",
+      "verdict": "faux",
+      "en_bref": "Trump a dit ne pas respecter « quelques » dirigeants, sans nommer personne. La phrase sur Macron a été ajoutée par IA.",
+      "explication": "Le sommet du G20 s'est tenu à Miami, aux États-Unis, les 14 et 15 décembre 2026. Lors d'un dîner, Donald Trump a dit que la plupart des dirigeants présents étaient des gens formidables, mais qu'il y en avait quelques-uns qu'il ne respectait pas du tout. **Il n'a cité aucun nom.**\n\nLa vidéo reprend les images de ce dîner, mais la voix a été modifiée pour ajouter le nom d'Emmanuel Macron. **France 24** note que la voix prononce « Macone » et que l'intonation est robotique ; un outil de détection donne à l'audio 4 % de chances d'être authentique. Le vérificateur polonais **Demagog** arrive à la même conclusion. D'autres messages prêtent aussi à Trump un soutien à Marine Le Pen pour 2027 : la transcription officielle du dîner ne contient pas ces phrases.",
+      "sources": [
+        {
+          "nom": "France 24, Info ou intox — G20 : Donald Trump a-t-il insulté Emmanuel Macron et humilié Andy Burnham ?",
+          "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261216-g20-donald-trump-a-t-il-insult%C3%A9-emmanuel-macron-et-humili%C3%A9-andy-burnham",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "Demagog (vérificateur polonais) — Wysyp nagrań AI po G20. Trump i Rubio nie krytykowali ani Zełenskiego, ani Macrona",
+          "url": "https://demagog.org.pl/fake_news/wysyp-nagran-ai-po-g20-trump-i-rubio-nie-krytykowali-ani-zelenskiego-ani-macrona/",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-rumeur-glucksmann-fausse-video-public",
+      "genre": "rumeur",
+      "rubrique": "presidentielle",
+      "date": "2026-12-09",
+      "candidat": "raphael-glucksmann",
+      "affirmation": "Une vidéo présentée comme un reportage du magazine Public affirme que Raphaël Glucksmann aurait déclaré que « les femmes n'ont pas leur place en politique ».",
+      "circule_sur": "sur X depuis octobre 2026, 22,8 millions de vues selon France 24",
+      "vue_le": "2026-12-09",
+      "verdict": "faux",
+      "en_bref": "Glucksmann n'a jamais dit cela. Public n'a jamais publié ce reportage : la vidéo est un trucage fabriqué par IA.",
+      "explication": "**NewsGuard**, une entreprise qui traque les fausses informations, a étudié cette vidéo. Le directeur numérique de Public lui a confirmé que c'était un faux : le magazine n'a jamais publié ce reportage. La vidéo a les défauts typiques des trucages par intelligence artificielle : des dents qui disparaissent, une oreille qui change de forme d'une image à l'autre, une voix peu naturelle.\n\nSelon NewsGuard, elle vient de **Storm-1516**, une opération de désinformation russe. Son rapport du 9 décembre 2026 compte 230 fausses informations en cinq mois visant trois candidats favorables au soutien à l'Ukraine : Raphaël Glucksmann, Gabriel Attal et Édouard Philippe. D'après **France 24**, cette vidéo est la plus vue de toutes : 22,8 millions de vues sur X.",
+      "sources": [
+        {
+          "nom": "NewsGuard — La Russie cible les candidats pro-Ukraine à l'élection présidentielle française avec 230 fausses informations",
+          "url": "https://www.newsguardtech.com/fr/special-reports/russie-cible-candidats-pro-ukraine-presidentielle-francaise-infox",
+          "date": "2026-12-09"
+        },
+        {
+          "nom": "France 24 — Présidentielle 2027 : la Russie multiplie les infox pour discréditer les candidats pro-Ukraine",
+          "url": "https://www.france24.com/fr/france/20261209-pr%C3%A9sidentielle-2027-france-la-russie-multiplie-les-infox-pour-discr%C3%A9diter-les-candidats-pro-ukraine-d%C3%A9sinformation",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-rumeur-attal-faux-extrait-livre",
+      "genre": "rumeur",
+      "rubrique": "presidentielle",
+      "date": "2026-12-09",
+      "candidat": "gabriel-attal",
+      "affirmation": "Une vidéo affirme que, dans le livre « Le Crépuscule des princes », Édouard Philippe dirait que Gabriel Attal serait dépendant à la cocaïne.",
+      "circule_sur": "sur les réseaux sociaux, dans une fausse vidéo aux couleurs de l'éditeur du livre",
+      "vue_le": "2026-11-02",
+      "verdict": "faux",
+      "en_bref": "Le livre ne contient pas ces propos, confirme l'un de ses auteurs. Aucune source sérieuse ne parle d'une telle dépendance.",
+      "explication": "« Le Crépuscule des princes » est un livre d'enquête paru en septembre 2026. Une vidéo qui imite son éditeur, les Éditions du Rocher, prétend en citer un passage où Édouard Philippe accuserait Gabriel Attal d'être dépendant à la cocaïne.\n\n**NewsGuard** a vérifié le livre : ce passage n'existe pas. L'un des auteurs, journaliste à l'AFP, lui a écrit le 2 novembre 2026 que le livre ne contenait rien de tel. Aucune source fiable ne fait état d'une telle dépendance, et Édouard Philippe n'a jamais porté cette accusation.\n\nSelon NewsGuard et **franceinfo**, cette fausse vidéo vient de **Storm-1516**, une opération de désinformation russe qui vise les candidats favorables au soutien à l'Ukraine.",
+      "sources": [
+        {
+          "nom": "NewsGuard — La Russie cible les candidats pro-Ukraine à l'élection présidentielle française avec 230 fausses informations",
+          "url": "https://www.newsguardtech.com/fr/special-reports/russie-cible-candidats-pro-ukraine-presidentielle-francaise-infox",
+          "date": "2026-12-09"
+        },
+        {
+          "nom": "franceinfo — Des candidats à la présidentielle ciblés par une campagne de désinformation russe sur leur soutien à l'Ukraine, selon une étude",
+          "url": "https://www.franceinfo.fr/elections/des-candidats-a-la-presidentielle-cibles-par-une-campagne-de-desinformation-russe-sur-leur-soutien-a-l-ukraine-selon-une-etude_8320119.html",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-rumeur-faux-appel-macron-burnham",
+      "genre": "rumeur",
+      "rubrique": "monde",
+      "date": "2026-12-04",
+      "candidat": null,
+      "affirmation": "Un document présenté comme la transcription d'un appel entre Emmanuel Macron et le Premier ministre britannique Andy Burnham affirme qu'ils voudraient prendre Kaliningrad et la Crimée à la Russie.",
+      "circule_sur": "sur un blog le 30 novembre, puis sur Telegram et dans les médias d'État russes",
+      "vue_le": "2026-11-30",
+      "verdict": "faux",
+      "en_bref": "Paris et Londres parlent d'un faux. Aucun appel ne figure à l'agenda du 16 octobre, et le texte japonais est plein d'erreurs.",
+      "explication": "Ce texte en japonais prétend rapporter un appel du 16 octobre 2026 : Emmanuel Macron voudrait que la guerre en Ukraine dure au moins jusqu'en 2029, et Andy Burnham que la Russie perde la Crimée et Kaliningrad, un territoire russe entre la Pologne et la Lituanie. Apparu sur un blog anonyme, il a été repris par des chaînes Telegram et des médias d'État russes ; le Kremlin a dit le croire authentique.\n\nC'est un faux. **France 24** relève qu'un échange entre un Français et un Britannique n'aurait pas été écrit en japonais, que le prénom de Burnham est mal transcrit et que le texte est plein de fautes. Ce jour-là, Emmanuel Macron était au Conseil européen et son agenda ne signale aucun appel. L'Élysée a dénoncé auprès de l'**AFP** un faux grossier, et Downing Street un faux. Selon des sources citées par **Meduza**, un média russe indépendant, l'idée viendrait de consultants liés au Kremlin.",
+      "sources": [
+        {
+          "nom": "France 24, Info ou intox — Enlever Kaliningrad à la Russie ? Attention à ce faux verbatim d'un appel Macron-Burnham",
+          "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261204-enlever-kaliningrad-%C3%A0-la-russie-attention-%C3%A0-ce-faux-verbatim-d-un-appel-macron-burnham",
+          "date": "2026-12-04"
+        },
+        {
+          "nom": "AFP, repris par Khaleej Times — France summons Russia envoy over Macron-Burnham 'fake' transcript",
+          "url": "https://www.khaleejtimes.com/world/europe/france-summons-russia-envoy-over-macron-burnham-fake-transcript-fm-2",
+          "date": "2026-12-04"
+        },
+        {
+          "nom": "Meduza — Meduza traces a fake Macron-Burnham transcript about blockading Kaliningrad to Kremlin-linked consultants",
+          "url": "https://meduza.io/en/feature/2026/12/03/meduza-traces-a-fake-macron-burnham-transcript-about-blockading-kaliningrad-to-kremlin-linked-consultants-a-source-says-it-was-meant-to-sideline-europe-in-ukraine-peace-talks",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-rumeur-lisnard-bots-grogneur",
+      "genre": "rumeur",
+      "rubrique": "presidentielle",
+      "date": "2026-12-02",
+      "candidat": "david-lisnard",
+      "affirmation": "Des comptes affirment que la popularité de David Lisnard sur les réseaux viendrait de faux comptes automatiques (bots), et que l'ours « Grogneur » serait une opération de son équipe.",
+      "circule_sur": "sur X, après l'apparition de l'ours Grogneur à la mi-novembre",
+      "vue_le": "2026-12-02",
+      "verdict": "plutot_faux",
+      "en_bref": "France 24 n'a trouvé aucun signe d'un réseau de faux comptes, et aucun lien entre Grogneur et l'équipe de Lisnard n'est établi.",
+      "explication": "Grogneur est un ours en peluche animé par intelligence artificielle, apparu à la mi-novembre 2026. Il se moque de presque tous les candidats, sauf David Lisnard, le maire de Cannes. Certains y ont vu une opération de son équipe, et l'ont aussi accusé de gonfler sa popularité avec des « bots », des comptes qui publient automatiquement.\n\nLes **Observateurs de France 24** ont analysé plus de 100 000 messages publiés sur X : aucune anomalie typique d'un réseau de bots, mais de vrais militants très actifs. Sur l'ours, « rien ne permet d'affirmer un quelconque lien » avec le candidat. Son créateur, interrogé par **France 2**, dit n'avoir jamais rencontré David Lisnard et que l'équipe n'intervient pas dans ses vidéos ; il reconnaît que l'ours a fait la promotion du candidat.",
+      "sources": [
+        {
+          "nom": "France 24, Info ou intox — Bots et ours libéral « Grogneur » : David Lisnard manipule-t-il les réseaux sociaux ?",
+          "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261202-bots-et-ours-lib%C3%A9ral-grogneur-david-lisnard-manipule-t-il-les-r%C3%A9seaux-sociaux",
+          "date": "2026-12-02"
+        },
+        {
+          "nom": "franceinfo, L'Œil du 20 heures — Présidentielle 2027 : qui se cache derrière Grogneur, l'ours en peluche généré par IA fan de David Lisnard ?",
+          "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/presidentielle-2027-qui-se-cache-derriere-grogneur-l-ours-en-peluche-genere-par-ia-fan-de-david-lisnard-sur-les-reseaux-sociaux_8322327.html",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-13-rumeur-black-out-17-novembre",
+      "genre": "rumeur",
+      "rubrique": "monde",
+      "date": "2026-11-13",
+      "candidat": null,
+      "affirmation": "Des vidéos annoncent qu'un « black-out mondial » couperait Internet, l'électricité et les communications le 17 novembre 2026, peut-être pendant trois mois.",
+      "circule_sur": "sur TikTok, Facebook, X et Instagram depuis fin septembre",
+      "vue_le": "2026-10-31",
+      "verdict": "faux",
+      "en_bref": "Aucune coupure n'était annoncée. Le 17 novembre, les États-Unis testaient leur système d'alerte, comme tous les trois ans.",
+      "explication": "Des vidéos très vues (plus de 15 millions de vues pour l'une d'elles, sur Facebook) conseillaient de retirer de l'argent et de faire des réserves avant un « black-out » le 17 novembre. Certaines citaient même un épisode des Simpson.\n\nL'enquête de **franceinfo** montre d'où vient cette peur. Le 26 septembre, les autorités américaines ont annoncé pour le 17 novembre un **test national de leur système d'alerte**, organisé tous les trois ans et qui ne demande rien au public. Le 3 novembre, l'Union européenne a aussi conseillé à chacun de préparer un kit de survie pour 72 heures en cas de crise. Ces faits réels ont été déformés et mêlés à des théories du complot ; **France 24** parle d'une rumeur fondée sur l'exagération de faits vrais.",
+      "sources": [
+        {
+          "nom": "franceinfo — Comment l'infox sur un black-out mondial le 17 novembre s'est propagée",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/enquete-informations-detournees-crainte-d-une-cyberattaque-theories-du-complot-comment-l-infox-sur-un-black-out-mondial-le-17-novembre-s-est-propagee_8279762.html",
+          "date": "2026-11-13"
+        },
+        {
+          "nom": "France 24, Info ou intox — 17 novembre : comment une rumeur a propagé l'idée d'une panne en France",
+          "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261116-17-novembre-comment-une-rumeur-a-propag%C3%A9-l-id%C3%A9e-d-une-panne-en-france",
+          "date": "2026-11-16"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-11-rumeur-inondations-gaza-ia",
+      "genre": "rumeur",
+      "rubrique": "monde",
+      "date": "2026-11-11",
+      "candidat": null,
+      "affirmation": "Des publications affirment que les inondations à Gaza seraient inventées, en s'appuyant sur des vidéos qui se révèlent générées par intelligence artificielle.",
+      "circule_sur": "sur X et d'autres réseaux, après les pluies du 7 novembre",
+      "vue_le": "2026-11-11",
+      "verdict": "faux",
+      "en_bref": "Des pluies diluviennes ont bien inondé des camps de tentes à Gaza le 7 novembre. Seules certaines vidéos virales sont fausses.",
+      "explication": "Le samedi 7 novembre 2026, des pluies diluviennes ont frappé la bande de Gaza, où beaucoup d'habitants vivent sous des tentes depuis la guerre qui a commencé le 7 octobre 2023. Des images d'abris inondés ont circulé.\n\nParmi elles, une vidéo vue plusieurs centaines de milliers de fois a été **générée par intelligence artificielle** ; elle avait déjà servi en décembre 2025. Des internautes s'en sont servis pour dire que les médias « se font avoir » et que les inondations n'auraient pas eu lieu. **franceinfo** et **France 24** montrent que de fausses vidéos se sont mêlées aux vraies, mais que les inondations sont bien réelles. Une fausse image ne prouve pas qu'un événement n'a pas eu lieu.",
+      "sources": [
+        {
+          "nom": "franceinfo, Vrai ou faux — Pluies et inondations à Gaza : de fausses images générées par IA trompent les internautes et décrédibilisent les vraies images",
+          "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-pluies-et-inondations-a-gaza-de-fausses-images-generees-par-ia-trompent-les-internautes-et-decredibilisent-les-vraies-images_8256613.html",
+          "date": "2026-11-11"
+        },
+        {
+          "nom": "France 24, Info ou intox — Inondations à Gaza : comment de fausses vidéos ont été instrumentalisées",
+          "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261111-inondations-%C3%A0-gaza-comment-de-fausses-vid%C3%A9os-ont-%C3%A9t%C3%A9-instrumentalis%C3%A9es",
+          "date": "2026-11-11"
+        }
+      ]
     }
   ]
 }
