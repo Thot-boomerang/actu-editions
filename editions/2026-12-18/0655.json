@@ -1,0 +1,420 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-18-0655",
+  "creneau": "0655",
+  "publie_le": "2026-12-18T06:45:00+01:00",
+  "titre_edition": "Le point du matin",
+  "notification": {
+    "titre": "Epstein : le Congrès passe outre au veto",
+    "texte": "Le Sénat a suivi la Chambre : la loi entre en vigueur malgré Trump. La Justice peut être poursuivie.",
+    "presidentielle": "Une avance pour les 18-25 ans qui étudient ou se lancent. Sans moyens, ils n'ont pas à la rendre.",
+    "monde": "Le Sénat a suivi la Chambre : la loi entre en vigueur malgré Trump. La Justice peut être poursuivie."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-18-0655-1",
+      "rubrique": "monde",
+      "titre": "Epstein : le Congrès passe outre au veto",
+      "texte": "Le Sénat a suivi la Chambre : la loi entre en vigueur malgré Trump. La Justice peut être poursuivie.",
+      "article_id": "2026-12-17-trump-veto-epstein"
+    },
+    {
+      "id": "2026-12-18-0655-2",
+      "rubrique": "presidentielle",
+      "titre": "Villepin propose 400 € par mois aux jeunes",
+      "texte": "Une avance pour les 18-25 ans qui étudient ou se lancent. Sans moyens, ils n'ont pas à la rendre.",
+      "article_id": "2026-12-18-villepin-brevet-presidentiel"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Le Congrès annule le veto de Trump",
+      "texte": "La Chambre (415 voix contre 5) puis le Sénat (98 contre 1) ont annulé le veto sur la loi de transparence du dossier Epstein. La loi est en vigueur.",
+      "article_id": "2026-12-17-trump-veto-epstein",
+      "date": "2026-12-17T22:03:15+01:00"
+    },
+    {
+      "titre": "Villepin : 400 € par mois pour les jeunes",
+      "texte": "Sur LCP, Dominique de Villepin reconnaît « une grosse erreur » sur le CPE et propose une avance de 400 euros par mois aux 18-25 ans.",
+      "article_id": "2026-12-18-villepin-brevet-presidentiel",
+      "date": "2026-12-17T19:51:50+01:00"
+    },
+    {
+      "titre": "Lisnard veut supprimer les ARS",
+      "texte": "David Lisnard propose de supprimer les Agences régionales de santé et de confier leurs missions aux préfets et aux élus locaux.",
+      "article_id": "2026-12-18-lisnard-ars",
+      "date": "2026-12-18T05:49:28+01:00"
+    },
+    {
+      "titre": "Sydney : un défaut dans un permis d'arme",
+      "texte": "Selon la commission royale, la police a été trop peu rigoureuse en délivrant un permis à l'un des auteurs de l'attentat de Bondi. 16 morts.",
+      "article_id": "2026-12-18-sydney-rapport-bondi",
+      "date": "2026-12-18T04:16:00+01:00"
+    },
+    {
+      "titre": "Polony : 320 parrainages annoncés",
+      "texte": "Natacha Polony dit avoir 320 parrainages sur les 500 nécessaires. Elle défend un projet gaulliste et veut remplacer le bac.",
+      "article_id": "2026-12-18-polony-parrainages",
+      "date": "2026-12-17T22:22:12+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-17-bayrou-relaxe-appel",
+      "rubrique": "coulisses",
+      "importance": 3,
+      "titre": "François Bayrou relaxé en appel dans l'affaire des assistants d'eurodéputés du MoDem",
+      "chapo": "La cour d'appel de Paris a confirmé jeudi 17 décembre la relaxe de l'ancien Premier ministre, déjà relaxé en première instance en février 2024.",
+      "resume": "Jeudi 17 décembre, François Bayrou, fondateur du MoDem et ancien Premier ministre, a été relaxé en appel à Paris, selon franceinfo. Il était accusé d'avoir fait embaucher, entre 2005 et 2017, des assistants d'eurodéputés payés par le Parlement européen mais qui travaillaient pour son parti.\n\nL'accusation avait demandé contre lui deux ans d'emprisonnement avec sursis, 50 000 euros d'amende et trois ans d'inéligibilité avec sursis. Devant la presse, il a réagi : « Quel gâchis, quels dégâts humains ! », ajoutant que « la preuve est apportée que les accusations contre nous, contre moi, étaient scandaleusement infondées ».\n\nLa décision concerne un acteur du centre, pas un candidat déclaré à 2027 : elle ne change pas la liste des candidats, mais ferme l'un des dossiers judiciaires qui pesaient sur le camp centriste.",
+      "pour_comprendre": "Dans cette affaire, la justice cherchait à savoir si des assistants payés par le Parlement européen pour aider des eurodéputés avaient en réalité travaillé pour le parti. Une **relaxe** est une décision qui reconnaît qu'une personne n'est pas coupable des faits reprochés.",
+      "citations": [
+        {
+          "texte": "Quel gâchis, quels dégâts humains !",
+          "auteur": "François Bayrou",
+          "source": {
+            "nom": "franceinfo — François Bayrou à nouveau relaxé en appel dans l'affaire des assistants parlementaires d'eurodéputés du MoDem",
+            "url": "https://www.franceinfo.fr/politique/modem/assistants-parlementaires-du-modem/francois-bayrou-a-nouveau-relaxe-en-appel-dans-l-affaire-des-assistants-parlementaires-d-eurodeputes-du-modem_8333589.html",
+            "date": "2026-12-17"
+          }
+        }
+      ],
+      "candidats": [],
+      "sources": [
+        {
+          "nom": "franceinfo — François Bayrou à nouveau relaxé en appel dans l'affaire des assistants parlementaires d'eurodéputés du MoDem",
+          "url": "https://www.franceinfo.fr/politique/modem/assistants-parlementaires-du-modem/francois-bayrou-a-nouveau-relaxe-en-appel-dans-l-affaire-des-assistants-parlementaires-d-eurodeputes-du-modem_8333589.html",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "Le Monde — François Bayrou, à nouveau relaxé en appel dans le dossier des assistants d'eurodéputés du MoDem",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/17/francois-bayrou-a-nouveau-relaxe-en-appel-dans-le-dossier-des-assistants-d-eurodeputes-du-modem_6822549_3224.html",
+          "date": "2026-12-17"
+        }
+      ],
+      "publie_le": "2026-12-17T13:52:05+01:00",
+      "dossiers": [],
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-17-l-apres-melenchon",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Les anciens Insoumis de L'Après appellent à voter pour Jean-Luc Mélenchon",
+      "chapo": "Le mouvement fondé par Alexis Corbière, Raquel Garrido et Clémentine Autain, écartés de La France insoumise, a officialisé jeudi 17 décembre son soutien au candidat, après une consultation de ses adhérents.",
+      "resume": "Jeudi 17 décembre, L'Après a publié un communiqué appelant à voter pour Jean-Luc Mélenchon à la présidentielle, selon Le Figaro. Plus de 67 % des adhérents ayant participé à une consultation interne ont choisi cette option. Le mouvement promet « des moyens, du matériel » pour mettre cette décision en œuvre, « sans taire nos critiques ».\n\nL'Après a été fondé en juillet 2024 par des élus écartés ou partis de La France insoumise (LFI), dont Alexis Corbière, Raquel Garrido, Clémentine Autain, Danielle Simonnet et Hendrik Davi. Selon Le Figaro, ils ne figurent pas dans l'accord législatif conclu entre LFI et les Écologistes, qui attribue 95 circonscriptions aux Écologistes.\n\nLe journal rapporte qu'ils avaient demandé fin novembre à Manuel Bompard, coordinateur de LFI, une rencontre sur une coalition présidentielle, et que celui-ci avait décliné. Un cadre insoumis cité par Le Figaro, anonyme : « Il n'y a pas de raisons de les réintégrer ».",
+      "pour_comprendre": "La **France insoumise** (LFI) est le mouvement de Jean-Luc Mélenchon, candidat à la présidentielle. Plusieurs de ses anciens députés l'ont quitté ou en ont été écartés ; **L'Après** est le mouvement qu'ils ont fondé en 2024. Un appel à voter pour un candidat n'est pas une alliance : LFI n'a pas accepté de les accueillir.",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro — Autain, Corbière, Garrido… Les anciens Insoumis, « purgés » de LFI, se rangent quand même derrière Mélenchon",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/autain-corbiere-garrido-les-anciens-insoumis-purges-de-lfi-se-rangent-quand-meme-derriere-melenchon-20261217",
+          "date": "2026-12-17"
+        }
+      ],
+      "publie_le": "2026-12-17T16:11:51+01:00",
+      "citations": [],
+      "dossiers": [],
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-18-villepin-brevet-presidentiel",
+      "rubrique": "programme",
+      "importance": 2,
+      "titre": "Dominique de Villepin, interrogé par un lycéen de 15 ans : « J'ai fait une grosse erreur »",
+      "chapo": "Face à Noa, lycéen à Bordeaux, dans l'émission « Brevet présidentiel » de LCP, le candidat revient sur le CPE et les autoroutes, puis détaille ses propositions pour les 18-25 ans.",
+      "resume": "Noa a 15 ans, il est lycéen à Bordeaux, et il pose les questions. Jeudi 17 décembre, Dominique de Villepin, ancien Premier ministre et candidat à la présidentielle, est son invité dans le « Brevet présidentiel » de LCP. Noa y a déjà reçu Édouard Philippe et Marine Le Pen.\n\nPremier sujet : le contrat première embauche (CPE), contesté dans la rue en 2006 puis abandonné. « Oui, je me suis trompé. J'ai fait une grosse erreur », reconnaît-il, en disant qu'il n'avait pas assez consulté. Autre regret, sur les autoroutes : il veut désormais les « reprendre en régie directe », alors qu'il avait lui-même ouvert les concessions.\n\nPour les jeunes, il se dit favorable au droit de vote à 16 ans. Il propose une « avance » de 400 euros par mois, pendant un à deux ans, aux 18-25 ans qui font des études, un projet professionnel ou créent une entreprise ; ceux qui ne pourront pas la rembourser n'auront pas à le faire, sans que les critères soient précisés. Il veut aussi un « fonds de souveraineté et de solidarité » qui donnerait « quelques dizaines de milliers d'euros » à chaque enfant.",
+      "pour_comprendre": "Le **CPE** était un contrat de travail créé en 2006 pour les moins de 26 ans, qui facilitait le licenciement pendant les deux premières années. Il a été retiré après de grandes manifestations. Les **concessions d'autoroutes** sont les contrats qui ont confié l'exploitation des autoroutes à des sociétés privées.",
+      "citations": [
+        {
+          "texte": "Oui, je me suis trompé. J'ai fait une grosse erreur",
+          "auteur": "Dominique de Villepin",
+          "source": {
+            "nom": "LCP — « Brevet présidentiel »",
+            "url": "https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses",
+            "date": "2026-12-17"
+          }
+        }
+      ],
+      "candidats": [
+        "dominique-de-villepin"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "LCP — « J'ai fait une grosse bêtise » : Dominique de Villepin reconnaît ses erreurs et dévoile ses propositions pour les jeunes",
+          "url": "https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses",
+          "date": "2026-12-17"
+        }
+      ],
+      "publie_le": "2026-12-17T19:51:50+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-18-polony-parrainages",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Natacha Polony dit avoir 320 parrainages sur les 500 nécessaires",
+      "chapo": "Invitée de franceinfo jeudi 17 décembre, la candidate défend un « projet gaulliste » et veut remplacer le bac par des certifications par matière.",
+      "resume": "Natacha Polony, journaliste et essayiste, était l'invitée de la chaîne franceinfo jeudi 17 décembre, interrogée en plateau et par des téléspectateurs. Elle affirme avoir réuni à ce stade « 320 parrainages » sur les 500 nécessaires pour se présenter.\n\nElle résume son projet ainsi : « la justice sociale et l'ordre républicain » et, au-dessus, « l'indépendance de la nation par la production ». Elle le dit gaulliste, et estime que ce courant « n'est absolument plus représenté dans l'espace politique ».\n\nElle a aussi expliqué pourquoi elle veut supprimer le baccalauréat : elle propose de le remplacer par des certifications par matière.",
+      "pour_comprendre": "Pour se présenter à la présidentielle, un candidat doit réunir **500 parrainages** : des signatures d'élus (maires, parlementaires…). Ce chiffre est ici une déclaration de la candidate, pas un décompte officiel.",
+      "citations": [
+        {
+          "texte": "Je défends un projet qui porte la justice sociale et l'ordre républicain, et au-dessus de ça, l'indépendance de la nation par la production : c'est un projet gaulliste",
+          "auteur": "Natacha Polony",
+          "source": {
+            "nom": "franceinfo — interview de Natacha Polony",
+            "url": "https://www.franceinfo.fr/politique/natacha-polony/natacha-polony-defend-un-projet-gaulliste-et-l-independance-de-la-nation-par-la-production-declare-t-elle-dans-une-interview-sur-franceinfo_8334180.html",
+            "date": "2026-12-17"
+          }
+        }
+      ],
+      "candidats": [
+        "natacha-polony"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Natacha Polony défend un « projet gaulliste » et « l'indépendance de la nation par la production »",
+          "url": "https://www.franceinfo.fr/politique/natacha-polony/natacha-polony-defend-un-projet-gaulliste-et-l-independance-de-la-nation-par-la-production-declare-t-elle-dans-une-interview-sur-franceinfo_8334180.html",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "franceinfo — Pourquoi Natacha Polony veut remplacer le bac par des certifications",
+          "url": "https://www.franceinfo.fr/politique/natacha-polony/pourquoi-natacha-polony-veut-remplacer-le-bac-par-des-certifications_8334207.html",
+          "date": "2026-12-17"
+        }
+      ],
+      "publie_le": "2026-12-17T22:22:12+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-18-lisnard-ars",
+      "rubrique": "programme",
+      "importance": 2,
+      "titre": "David Lisnard veut supprimer les Agences régionales de santé : ce qu'elles font, et ce qu'on leur reproche",
+      "chapo": "Le candidat de Nouvelle Énergie l'a annoncé dimanche 13 décembre près de Lyon. L'idée n'est pas nouvelle : le RN l'avait déjà portée.",
+      "resume": "« Nous supprimerons les Agences régionales de santé, dont l'utilité n'a jamais été prouvée », a déclaré David Lisnard dimanche 13 décembre lors d'un meeting près de Lyon. Il veut « libérer l'hôpital public de la bureaucratie » en confiant leurs missions aux préfets et aux élus locaux.\n\nLes ARS, créées en 2010, appliquent la politique de santé dans les régions : hôpitaux, secteur médico-social, prévention, vaccination, gestion des crises sanitaires, contrôle de l'eau et de l'air. Selon franceinfo, on leur reproche surtout leur éloignement du terrain, le peu de place laissé aux élus locaux et un manque de lisibilité, d'après un rapport du Sénat de mai.\n\nDes spécialistes cités par franceinfo nuancent : le sociologue Pierre-André Juven rappelle que les ARS relaient les moyens et les consignes du ministère de la Santé ; supprimer les agences, dit-il en substance, déplacerait le problème. Le RN proposait déjà leur suppression en 2022 et 2024. En novembre 2025, le Premier ministre Sébastien Lecornu avait évoqué un transfert aux préfets et aux départements ; onze anciens ministres de la Santé s'y étaient opposés.",
+      "pour_comprendre": "Une **Agence régionale de santé** est une administration de l'État qui organise la santé dans une région (hôpitaux, médecins, prévention). Il y en a 18. Les **préfets** représentent l'État dans chaque département.",
+      "citations": [
+        {
+          "texte": "Nous supprimerons les Agences régionales de santé, dont l'utilité n'a jamais été prouvée",
+          "auteur": "David Lisnard",
+          "source": {
+            "nom": "franceinfo — À quoi servent les ARS ?",
+            "url": "https://www.franceinfo.fr/politique/david-lisnard/a-quoi-servent-les-agences-regionales-de-sante-que-david-lisnard-veut-supprimer_8331870.html",
+            "date": "2026-12-18"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — À quoi servent les Agences régionales de santé, que David Lisnard veut supprimer ?",
+          "url": "https://www.franceinfo.fr/politique/david-lisnard/a-quoi-servent-les-agences-regionales-de-sante-que-david-lisnard-veut-supprimer_8331870.html",
+          "date": "2026-12-18"
+        }
+      ],
+      "publie_le": "2026-12-18T05:49:28+01:00",
+      "nouveau": true
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-17-trump-veto-epstein",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 1,
+      "titre": "Affaire Epstein : le Congrès annule le veto de Donald Trump, la loi entre en vigueur",
+      "chapo": "Après la Chambre, le Sénat a lui aussi passé outre au veto du président jeudi 17 décembre. Le ministère de la Justice peut désormais être poursuivi s'il garde des documents.",
+      "resume": "Jeudi 17 décembre, le Congrès américain a annulé le veto de Donald Trump sur la loi de transparence du dossier Epstein, selon la BBC. La Chambre des représentants a voté 415 voix contre 5 (les cinq opposants sont républicains) ; au Sénat, 98 sénateurs ont voté pour et un seul, le républicain Tommy Tuberville, contre. C'est le premier veto annulé du second mandat de Donald Trump, et la loi est entrée en vigueur aussitôt.\n\nLe texte permet aux victimes, aux élus du Congrès et aux États de poursuivre le ministère de la Justice pour des documents qu'ils jugent retenus ou caviardés illégalement. Donald Trump avait opposé son veto mercredi 16 décembre, en disant que la loi risquait de dévoiler l'identité de victimes et d'exposer des responsables à des poursuites.\n\nDonald Trump a jugé le vote « pas surprenant ». Le ministre de la Justice, Todd Blanche, a dit que le ministère devrait contester certaines parties de la loi devant les tribunaux. Peu après l'adoption, trois survivantes ont déposé une plainte pour demander plus de protection de leur vie privée avant toute nouvelle publication, et une autre victime a poursuivi le ministère pour obtenir des documents jamais publiés, selon la BBC.",
+      "pour_comprendre": "Aux États-Unis, le président peut refuser de signer une loi : c'est le **veto**. Le Congrès peut l'annuler en revotant le texte à la majorité des deux tiers dans la **Chambre des représentants** et dans le **Sénat**. Jeffrey Epstein, condamné pour crimes sexuels, est mort en prison en 2019.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — Epstein files bill becomes law after Congress overrides Trump veto",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "France 24 — Loi Epstein : le Sénat parvient à son tour à passer outre le veto de Trump",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261217-loi-de-transparence-epstein-le-congr%C3%A8s-am%C3%A9ricain-parvient-%C3%A0-outrepasser-le-veto-de-trump",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "BBC — What's in the new Epstein bill and why is Trump trying to block it?",
+          "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro",
+          "date": "2026-12-17"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-17-trump-veto-epstein.jpg",
+        "legende": "Le Capitole, siège du Congrès américain, à Washington, en 2013",
+        "credit": "Photo : Martin Falbisoner / Wikimedia Commons",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg"
+      },
+      "publie_le": "2026-12-17T22:03:15+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-18-sydney-rapport-bondi",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 2,
+      "titre": "Attentat de Sydney : l'enquête pointe un défaut dans l'octroi d'un permis de port d'armes",
+      "chapo": "Un an après l'attaque contre une fête de Hanouka sur la plage de Bondi, une commission royale conclut que la police a été trop peu rigoureuse pour l'un des tireurs.",
+      "resume": "Le 14 décembre 2025, Naveed Akram et son père Sajid ont tiré pendant une dizaine de minutes sur la plage de Bondi, à Sydney, où se tenait une célébration de Hanouka, la fête juive des lumières. Seize personnes sont mortes, dont une fillette de 10 ans et deux survivants de la Shoah, selon France 24. Le père a été abattu ; le fils attend son procès en prison.\n\nLa commission royale, présidée par la magistrate Virginia Bell, a rendu son rapport public vendredi 18 décembre. Elle estime que les armes ont été acquises légalement, mais que la police de Nouvelle-Galles du Sud n'a pas été assez rigoureuse en délivrant un permis de port d'armes à l'un des auteurs. Les services de renseignement sont mis hors de cause : selon Virginia Bell, il n'y avait « aucun motif raisonnable » de penser que l'attentat aurait pu être évité.\n\nLe rapport juge la menace antisémite durable et demande des mesures de sécurité rigoureuses pour les institutions juives. Le Premier ministre, Anthony Albanese, s'est engagé à appliquer les recommandations « immédiatement ».",
+      "pour_comprendre": "Une **commission royale** est, en Australie, la plus haute forme d'enquête publique sur un événement grave : elle est indépendante du gouvernement. **Hanouka** est une fête juive de huit jours, célébrée en décembre.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "France 24 — Attentat de Sydney : l'enquête pointe un raté de la police et appelle à mieux protéger les juifs",
+          "url": "https://www.france24.com/fr/asie-pacifique/20261218-australie-attentat-sydney-bondi-beach-enquete-pointe-rate-de-police-appelle-mieux-proteger-juifs-antisemitisme",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Le Monde — Attentat antisémite de Sydney : un raté dans le port d'armes octroyé à l'un des auteurs, selon l'enquête (titre et chapô)",
+          "url": "https://www.lemonde.fr/international/article/2026/12/18/attentat-antisemite-de-sydney-un-rate-dans-le-port-d-armes-octroye-a-l-un-des-auteurs-selon-l-enquete_6822690_3210.html",
+          "date": "2026-12-18"
+        }
+      ],
+      "image": {
+        "type": "carte",
+        "lieu": "Plage de Bondi, Sydney (Australie)",
+        "lat": -33.891,
+        "lon": 151.274,
+        "zoom": 9
+      },
+      "publie_le": "2026-12-18T04:16:00+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-18-vox-perquisition",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Espagne : le parquet européen perquisitionne le siège de Vox, en pleine négociation pour entrer au gouvernement",
+      "chapo": "L'enquête vise des soupçons de fraude au budget de l'Union européenne. Vox dit être « pleinement disposé » à fournir les informations demandées.",
+      "resume": "Jeudi 17 décembre, le parquet européen a ordonné une perquisition au siège de Vox, à Madrid. Il enquête sur des soupçons de « fraude au détriment du budget général de l'Union européenne », de détournement de fonds publics et de faux. Il a aussi demandé la levée de l'immunité de l'eurodéputé Jorge Buxadé, figure de Vox au Parlement européen.\n\nLa perquisition a eu lieu le jour où Vox, troisième aux législatives derrière le Parti populaire (PP) et le Parti socialiste du Premier ministre sortant Pedro Sánchez, participait à une première réunion sur la passation de pouvoirs. Le parti négocie avec le PP pour former un gouvernement de coalition.\n\nVox se dit « pleinement disposé » à fournir toutes les informations et affiche « une sérénité absolue », tout en jugeant l'ampleur du dispositif surprenante. Il dénonce « une nouvelle tentative de persécution de Sánchez ». Aucune mise en cause formelle n'est annoncée à ce stade.",
+      "pour_comprendre": "Le **parquet européen**, installé à Luxembourg, enquête sur les fraudes qui touchent l'argent de l'Union européenne. Une perquisition n'est pas une condamnation : l'enquête ne fait que commencer.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Le parquet européen perquisitionne le siège du parti d'extrême droite Vox",
+          "url": "https://www.franceinfo.fr/monde/espagne/le-parquet-europeen-ordonne-une-perquisition-au-siege-du-parti-d-extreme-droite-vox-en-pleines-negociations-pour-entrer-au-gouvernement-espagnol_8332881.html",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "BBC — Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry (titre)",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo",
+          "date": "2026-12-17"
+        }
+      ],
+      "image": {
+        "type": "carte",
+        "lieu": "Madrid (Espagne)",
+        "lat": 40.4168,
+        "lon": -3.7038,
+        "zoom": 8
+      },
+      "publie_le": "2026-12-17T12:00:27+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-17-ue-ukraine-adhesion-chapitres",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Ukraine : les 27 conviennent d'ouvrir les derniers chapitres de négociation d'adhésion à l'UE, après la levée d'un veto hongrois et slovaque",
+      "chapo": "Réunis en sommet mercredi 16 décembre en présence de Volodymyr Zelensky, les dirigeants de l'UE ont aussi décidé de réduire « substantiellement » les visas de tourisme accordés aux Russes.",
+      "resume": "Les 27 ont « officiellement convenu » d'ouvrir les derniers chapitres de négociation du processus d'adhésion de l'Ukraine à l'Union européenne, ainsi que ceux de la Moldavie, a annoncé jeudi 17 décembre le ministre irlandais des Affaires européennes, Thomas Byrne. Cette décision a été rendue possible par la levée d'un veto de la Hongrie et de la Slovaquie, selon franceinfo. Kiev espère toujours rejoindre l'UE d'ici 2030.\n\nLes dirigeants européens ont aussi confirmé leur volonté de réduire « substantiellement » le nombre de visas de tourisme accordés aux citoyens russes. Après une brève apparition devant le sommet, Volodymyr Zelensky a salué sur X : « Nous préservons notre unité, et cela est particulièrement évident aujourd'hui, juste après le sommet du G20 ». L'Ukraine était absente à la table du G20, où la Russie avait été invitée par les États-Unis ; elle était pourtant « présente dans la salle tout au long des échanges », a assuré Ursula von der Leyen, présidente de la Commission européenne.\n\nLe président du Conseil européen, Antonio Costa, a rejeté les propos de Donald Trump, qui avait dit mardi que Vladimir Poutine veut la paix, contrairement à Volodymyr Zelensky : « personne ne souhaite davantage la paix que le peuple ukrainien », a-t-il répondu, estimant que la paix n'est pas encore là parce que la Russie persiste dans la guerre. Ursula von der Leyen a salué le rôle des États-Unis dans la trêve de Noël en Ukraine, acceptée par Moscou, en espérant qu'elle débouche sur une « paix durable ».",
+      "pour_comprendre": "Pour entrer dans l'UE, un pays candidat doit négocier, **chapitre par chapitre**, l'alignement de son droit sur celui de l'Union : économie, justice, environnement… Ouvrir un chapitre demande l'accord des 27, d'où l'importance de la levée du veto de la Hongrie et de la Slovaquie. Ouvrir les chapitres ne veut pas dire que l'adhésion est acquise : il faut ensuite les conclure tous.\n\nLe **G20** est le groupe des vingt grandes économies du monde. Celui de Miami s'est tenu cette semaine, sans l'Ukraine à la table des dirigeants.",
+      "citations": [
+        {
+          "texte": "personne ne souhaite davantage la paix que le peuple ukrainien",
+          "auteur": "Antonio Costa, président du Conseil européen",
+          "source": {
+            "nom": "franceinfo — Guerre en Ukraine : l'Union européenne affiche son soutien à Volodymyr Zelensky, malmené au G20",
+            "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-union-europeenne-affiche-son-soutien-a-volodymyr-zelensky-malmene-au-g20_8332899.html",
+            "date": "2026-12-17"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Guerre en Ukraine : l'Union européenne affiche son soutien à Volodymyr Zelensky, malmené au G20",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-union-europeenne-affiche-son-soutien-a-volodymyr-zelensky-malmene-au-g20_8332899.html",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "Le Monde — Guerre en Ukraine : un sommet européen express pour faire bloc derrière Volodymyr Zelensky",
+          "url": "https://www.lemonde.fr/international/article/2026/12/17/guerre-en-ukraine-un-sommet-europeen-express-pour-faire-bloc-derriere-volodymyr-zelensky_6822498_3210.html",
+          "date": "2026-12-17"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-17-ue-ukraine-adhesion-chapitres.jpg",
+        "legende": "Ursula von der Leyen, Volodymyr Zelensky et António Costa à Bruxelles, le 17 décembre 2026",
+        "credit": "Photo : Xavier Lejeune, Commission européenne / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Trilateral_meeting_between_Volodymyr_Zelenskyy%2C_President_of_Ukraine%2C_Ant%C3%B3nio_Costa%2C_President_of_the_European_Council%2C_and_Ursula_von_der_Leyen%2C_President_of_the_EC_(P-071280-00-01).jpg"
+      },
+      "publie_le": "2026-12-17T10:52:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-17-tiktok-amende-dsa",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "TikTok condamné à 1,91 milliard d'euros d'amende par la Commission européenne pour sa « conception addictive »",
+      "chapo": "C'est la plus lourde sanction prononcée à ce jour au titre de la loi européenne sur les services numériques. TikTok conteste et annonce faire appel.",
+      "resume": "Jeudi 17 décembre, la Commission européenne a infligé à TikTok une amende de 1,91 milliard d'euros, la plus élevée à ce jour sous le règlement sur les services numériques (DSA), selon la BBC. Elle reproche à la plateforme, propriété du groupe chinois ByteDance, de ne pas avoir limité les risques liés à des fonctions qui « renforcent l'usage excessif et compulsif », comme la lecture automatique et le défilement sans fin.\n\nLa commissaire Henna Virkkunen estime que TikTok « fonctionne comme une machine à sous, auxquelles même les mineurs peuvent accéder 24 h/24 » (traduction). TikTok a jusqu'en mai 2027 pour présenter un plan d'action ; Bruxelles évoque la désactivation du défilement sans fin, des pauses d'écran et un couvre-feu nocturne pour les jeunes.\n\nTikTok, qui compte 189 millions d'utilisateurs dans l'UE, dit « contester fermement » la décision et va la contester devant les juridictions de l'Union, selon franceinfo. Selon la BBC, il juge la décision politique et non fondée sur des « preuves objectives ».",
+      "pour_comprendre": "Le **règlement sur les services numériques** (DSA) oblige les très grandes plateformes à évaluer et à réduire les risques que leurs services font courir à leurs utilisateurs, notamment aux mineurs. La Commission européenne peut les sanctionner par une amende.",
+      "sources": [
+        {
+          "nom": "BBC — TikTok fined €1.9bn and told to stop 'addictive features'",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "franceinfo — L'Union européenne inflige une amende de près de 2 milliards à TikTok pour atteinte au bien-être des utilisateurs",
+          "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/tiktok/l-union-europeenne-inflige-une-amende-de-pres-de-2-milliards-a-tiktok-pour-atteinte-au-bien-etre-des-utilisateurs_8333604.html",
+          "date": "2026-12-17"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-17-tiktok-amende-dsa.jpg",
+        "legende": "Le siège de TikTok à Culver City, en Californie, en 2024",
+        "credit": "Photo : Coolcaesar / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:TikTok_Headquarters.jpg"
+      },
+      "publie_le": "2026-12-17T12:04:38+01:00",
+      "citations": [],
+      "dossiers": [],
+      "nouveau": false,
+      "candidats": []
+    }
+  ]
+}
