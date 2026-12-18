@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-18-1955",
+  "creneau": "1955",
+  "publie_le": "2026-12-18T19:40:00+01:00",
+  "titre_edition": "Le point du soir",
+  "notification": {
+    "titre": "Cazeneuve soutient Raphaël Glucksmann",
+    "texte": "L'ancien Premier ministre aide le candidat PS-Place publique et appelle à un large rassemblement.",
+    "presidentielle": "L'ancien Premier ministre aide le candidat PS-Place publique et appelle à un large rassemblement.",
+    "monde": "L'UE lui reproche des fonctions addictives, surtout pour les mineurs. TikTok va faire appel."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-18-1955-1",
+      "rubrique": "presidentielle",
+      "titre": "Cazeneuve soutient Raphaël Glucksmann",
+      "texte": "L'ancien Premier ministre aide le candidat PS-Place publique et appelle à un large rassemblement.",
+      "article_id": "2026-12-18-cazeneuve-glucksmann"
+    },
+    {
+      "id": "2026-12-18-1955-2",
+      "rubrique": "monde",
+      "titre": "TikTok sanctionné de 1,91 milliard d'euros",
+      "texte": "L'UE lui reproche des fonctions addictives, surtout pour les mineurs. TikTok va faire appel.",
+      "article_id": "2026-12-18-tiktok-amende-ue"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Cazeneuve rejoint Glucksmann",
+      "texte": "L'ancien Premier ministre soutient le candidat PS-Place publique et appelle à « un large rassemblement ». Raphaël Glucksmann espère d'autres ralliements, dont celui de François Hollande.",
+      "article_id": "2026-12-18-cazeneuve-glucksmann",
+      "date": "2026-12-18T14:07:54+01:00"
+    },
+    {
+      "titre": "Epstein : le Congrès passe outre au veto",
+      "texte": "415 voix contre 5 à la Chambre, 98 contre 1 au Sénat : la loi est adoptée sans la signature de Donald Trump. Elle ouvre la voie à des recours contre le ministère de la Justice.",
+      "article_id": "2026-12-18-epstein-veto-annule",
+      "date": "2026-12-17T23:00:00+01:00"
+    },
+    {
+      "titre": "TikTok : 1,91 milliard d'euros d'amende",
+      "texte": "Bruxelles sanctionne les fonctions addictives de la plateforme (défilement infini, lecture automatique). TikTok va faire appel. Plan d'action exigé d'ici fin mai 2027.",
+      "article_id": "2026-12-18-tiktok-amende-ue",
+      "date": "2026-12-18T17:00:00+01:00"
+    },
+    {
+      "titre": "Le Pen maintient son pourvoi",
+      "texte": "Marine Le Pen ne voit « aucune raison pour l'instant » de le retirer. Audience en cassation le 4 mars, décision attendue début avril, avant le premier tour.",
+      "article_id": "2026-12-18-le-pen-pourvoi-maintenu",
+      "date": "2026-12-18T16:57:57+01:00"
+    },
+    {
+      "titre": "Lampedusa : 15 migrants morts",
+      "texte": "Huit femmes et sept enfants sont morts quand leur canot parti de Libye a heurté des rochers. 32 personnes ont été secourues, deux sont portées disparues.",
+      "article_id": "2026-12-18-lampedusa-naufrage",
+      "date": "2026-12-18T16:06:22+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-18-cazeneuve-glucksmann",
+      "rubrique": "campagne",
+      "importance": 1,
+      "titre": "Bernard Cazeneuve apporte son soutien à Raphaël Glucksmann",
+      "chapo": "L'ancien Premier ministre, un temps cité parmi les prétendants à l'Élysée, aide le candidat issu de la primaire socialiste. Il appelle à « un large rassemblement ».",
+      "resume": "« Je suis là pour aider, pour vous aider. » Vendredi 18 décembre, à Paris, Bernard Cazeneuve s'est tenu à côté de Raphaël Glucksmann pour une conférence de presse commune. L'ancien Premier ministre socialiste, qui avait quitté le Parti socialiste en 2022 après l'accord de la Nupes avec La France insoumise, a dit soutenir un candidat « sur la bonne orientation », celle qu'il « préconise depuis des années ».\n\nIl a justifié son choix par le risque d'une « confrontation des dégagismes » et appelé à « un large rassemblement ». Il a précisé qu'il apporterait son « aide » selon des modalités que le candidat fixera.\n\nRaphaël Glucksmann, eurodéputé, candidat du Parti socialiste et de Place publique, a promis de rassembler « à gauche et avec des personnalités centristes évidemment ». Il a espéré que ce soutien en entraînera d'autres, en citant François Hollande, qui n'a pas dit s'il serait candidat.",
+      "pour_comprendre": "Raphaël Glucksmann est le candidat social-démocrate issu de la primaire du Parti socialiste. Bernard Cazeneuve, Premier ministre de 2016 à 2017 sous François Hollande, a quitté le PS en 2022 et a fondé le mouvement La Convention. Le « dégagisme » désigne la volonté de chasser les dirigeants en place : Bernard Cazeneuve y voit un risque de duel entre deux camps qui rejettent le système.",
+      "citations": [
+        {
+          "texte": "Mon but n'est pas d'être premier à gauche, mais de gagner l'élection présidentielle",
+          "auteur": "Raphaël Glucksmann",
+          "source": {
+            "nom": "franceinfo — Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann pour la présidentielle",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html",
+            "date": "2026-12-18"
+          }
+        }
+      ],
+      "candidats": [
+        "raphael-glucksmann",
+        "bernard-cazeneuve",
+        "francois-hollande"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann pour la présidentielle",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "LCP — Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de",
+          "date": "2026-12-18"
+        }
+      ],
+      "publie_le": "2026-12-18T14:07:54+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-18-le-pen-pourvoi-maintenu",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Marine Le Pen ne voit « aucune raison pour l'instant » de retirer son pourvoi en cassation",
+      "chapo": "La candidate du RN veut que ses avocats demandent à la Cour de cassation quelles seraient les conséquences d'une cassation de sa condamnation. L'audience reste fixée au 4 mars.",
+      "resume": "Dans le Bas-Rhin, vendredi 18 décembre, Marine Le Pen a répondu à la question que tout le monde lui pose : retirera-t-elle son pourvoi ? Elle ne voit « aucune raison pour l'instant d'envisager de retirer » son pourvoi, selon franceinfo, et juge qu'il a « de grandes chances d'entraîner la cassation de l'arrêt de la cour d'appel ».\n\nElle a annoncé que ses avocats solliciteraient la Cour de cassation pour avoir « un avis précis » sur les conséquences d'une cassation. Sa requête doit être examinée le 4 mars ; la décision est attendue début avril, quelques jours avant le premier tour.\n\nSi le pourvoi est retiré ou rejeté, la condamnation devient définitive et le juge d'application des peines a quatre mois pour la placer sous bracelet électronique, rappelle franceinfo. Si la Cour casse l'arrêt et ordonne un nouveau procès, le jugement de première instance, qui prévoyait cinq ans d'inéligibilité, retrouverait ses droits d'ici là, selon une source proche de la Cour citée par 20 Minutes.",
+      "pour_comprendre": "Marine Le Pen a été condamnée en appel dans l'affaire des assistants d'eurodéputés du FN (devenu RN) à un an de port de bracelet électronique, selon franceinfo. Un pourvoi en cassation ne rejuge pas les faits : la Cour de cassation, plus haute juridiction judiciaire, vérifie que la loi a été bien appliquée. Tant que la décision n'est pas définitive, Marine Le Pen est présumée innocente.",
+      "citations": [],
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Marine Le Pen ne voit « aucune raison pour l'instant » de retirer son pourvoi en cassation",
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-ne-voit-aucune-raison-pour-l-instant-de-retirer-son-pourvoi-en-cassation_8335329.html",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "20 Minutes — Affaire des assistants du RN : Le Pen ne voit « aucune raison pour l'instant » de retirer son pourvoi en cassation",
+          "url": "https://www.20minutes.fr/politique/4270997-20261218-affaire-assistants-rn-pen-voit-aucune-raison-instant-retirer-pourvoi-cassation",
+          "date": "2026-12-18"
+        }
+      ],
+      "publie_le": "2026-12-18T16:57:57+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-18-procuration-date-limite",
+      "rubrique": "campagne",
+      "importance": 3,
+      "titre": "Procuration : une date limite pour faire sa demande, dès la présidentielle de 2027",
+      "chapo": "Un décret publié le 9 décembre oblige à demander une procuration au plus tard le vendredi précédant chaque tour, à minuit.",
+      "resume": "Jusqu'ici, les électeurs étaient invités à faire leur démarche « le plus tôt possible », sans limite fixée. Un décret paru au Journal officiel le 9 décembre change cela : la demande doit être faite « au plus tard le vendredi précédant chaque tour de scrutin à minuit », en ligne comme en commissariat ou en gendarmerie, selon LCP.\n\nLa règle vaut pour les élections dont le premier tour a lieu après le 1er avril 2027. Avec les dates actuellement prévues (18 avril et 2 mai), la limite serait le vendredi 16 avril pour le premier tour et le vendredi 30 avril pour le second, calcule LCP. Ces dates ne sont pas définitives : le gouvernement a annoncé de « nouvelles consultations » avec les candidats et les partis.\n\nSelon le gouvernement, cité par 20 Minutes, cette date butoir répond aux contraintes des communes, qui devaient traiter les procurations jusqu'au jour du scrutin.",
+      "pour_comprendre": "Voter par procuration, c'est charger une personne de confiance de voter à sa place. Le décret s'applique à toutes les élections au suffrage universel direct (présidentielle, législatives, municipales, régionales, européennes).",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "LCP — Présidentielle 2027 : le dépôt d'une procuration désormais soumis à une date limite",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-le-depot-d-une-procuration-desormais-soumis-a-une-date-limite-447100",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "20 Minutes — Présidentielle 2027 : vous ne pourrez plus déposer votre demande de procuration au dernier moment",
+          "url": "https://www.20minutes.fr/politique/4270940-20261218-presidentielle-2027-pourrez-plus-deposer-demande-procuration-dernier-moment",
+          "date": "2026-12-18"
+        }
+      ],
+      "publie_le": "2026-12-18T08:43:53+01:00",
+      "nouveau": true
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-18-epstein-veto-annule",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 1,
+      "titre": "États-Unis : le Congrès passe outre au veto de Donald Trump sur la loi sur les dossiers Epstein",
+      "chapo": "La Chambre (415 voix contre 5) puis le Sénat (98 contre 1) ont adopté la loi malgré le veto du président. Elle devient loi sans sa signature.",
+      "resume": "Jeudi 17 décembre, les deux chambres du Congrès ont voté à plus des deux tiers pour annuler le veto de Donald Trump : 415 voix contre 5 à la Chambre des représentants, 98 contre 1 au Sénat, où le républicain Tommy Tuberville a été le seul à voter non, selon Al Jazeera. Les cinq opposants de la Chambre sont tous républicains.\n\nLe texte ne force pas la publication immédiate de nouveaux documents. Il permet aux parlementaires, aux victimes de Jeffrey Epstein et aux procureurs généraux des États de poursuivre le ministère de la Justice s'ils estiment qu'il a mal géré les dossiers, et donne sept jours au ministère pour répondre aux parlementaires qui demandent l'accès à des documents déjà publiés, selon Al Jazeera.\n\nDonald Trump a jugé le résultat « pas surprenant » et dit avoir « une obligation de protéger la Constitution ». Le ministre de la Justice Todd Blanche a laissé entendre que le différend pourrait aller devant les tribunaux.",
+      "pour_comprendre": "Jeffrey Epstein, financier et délinquant sexuel, est mort en 2019. Une première loi, signée par Donald Trump il y a un an, a conduit à la publication d'environ 3,5 millions de pages ; le ministère de la Justice dit avoir identifié six millions de pages de preuves, selon Al Jazeera. Pour annuler un veto présidentiel aux États-Unis, il faut les deux tiers des voix dans chaque chambre.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Congress overrides Trump's Epstein files veto: What happens next?",
+          "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next",
+          "date": "2026-12-17"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-18-epstein-veto-annule.jpg",
+        "legende": "Le Capitole des États-Unis, à Washington, en 2013 (photo d'illustration)",
+        "credit": "Photo : Martin Falbisoner / Wikimedia Commons",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG"
+      },
+      "publie_le": "2026-12-17T23:00:00+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-18-tiktok-amende-ue",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "L'Union européenne inflige à TikTok une amende de 1,91 milliard d'euros",
+      "chapo": "Bruxelles reproche à la plateforme de négliger les effets de sa conception addictive, surtout sur les mineurs. TikTok va faire appel.",
+      "resume": "C'est la plus lourde sanction prononcée à ce jour au titre du règlement européen sur les services numériques (DSA) : 1,91 milliard d'euros, selon Ouest-France ; « près de 2 milliards » pour franceinfo, qui date la décision de jeudi 17 décembre.\n\nLa Commission européenne estime que TikTok néglige l'effet de ses fonctions sur la santé physique et mentale des utilisateurs, en particulier des mineurs : défilement infini, lecture automatique, vidéos courtes, fil très personnalisé. Selon Ouest-France, la plateforme doit présenter d'ici fin mai 2027 un plan d'action corrigeant ces manquements, sous peine de nouvelles pénalités.\n\nTikTok dit qu'elle « contestera cette décision devant les juridictions de l'Union européenne », selon franceinfo. L'entreprise affirme avoir mené des évaluations de risques rigoureuses et proposé des mesures de bonne foi, selon Ouest-France.",
+      "pour_comprendre": "Le DSA (Digital Services Act) oblige les grandes plateformes à limiter les risques que leurs services font courir aux utilisateurs. La Commission européenne peut les sanctionner elle-même.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — L'UE inflige une amende de près de 2 milliards d'euros à TikTok",
+          "url": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-ue-inflige-une-amende-de-pres-de-2-milliards-d-euros-a-tiktok_8335131.html",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Ouest-France — TikTok écope de 1,91 milliard d'euros d'amende de l'UE pour ses mécaniques addictives",
+          "url": "https://android-mt.ouest-france.fr/news/tiktok-ecope-de-191-milliard-deuros-damende-de-lue-pour-ses-mecaniques-addictives/236100/",
+          "date": "2026-12-18"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-18-tiktok-amende-ue.jpg",
+        "legende": "Un siège de TikTok à Culver City (Californie), en 2024 (photo d'illustration)",
+        "credit": "Photo : Coolcaesar / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:TikTok_Headquarters.jpg"
+      },
+      "publie_le": "2026-12-18T17:00:00+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-18-lampedusa-naufrage",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Lampedusa : au moins 15 migrants, dont huit femmes et sept enfants, morts dans un naufrage",
+      "chapo": "Leur canot parti de Libye a heurté des rochers dans la nuit de jeudi à vendredi. 32 personnes ont été secourues, deux sont portées disparues.",
+      "resume": "Le canot pneumatique, parti de Zouara, en Libye, transportait 49 personnes. Il a heurté des rochers près de Cala Maluk, au sud de l'île italienne, vers 1 heure du matin vendredi 18 décembre. Les garde-côtes italiens ont secouru 32 personnes ; huit femmes et sept enfants sont morts, deux personnes manquent, selon Al Jazeera. Quatre rescapés ont reçu des soins.\n\nLes rescapés viennent d'Éthiopie, du Ghana, du Nigeria, du Soudan et de Somalie. L'un d'eux est tombé à l'eau pendant la traversée, selon leurs récits. Les circonstances exactes restent à établir. « C'est horrible de voir des enfants morts », a dit le maire de la commune, rapporte franceinfo.\n\nLe drame a eu lieu le jour de la Journée internationale des migrants. Selon l'Organisation internationale pour les migrations, plus de 1 200 personnes sont mortes ou ont disparu cette année sur la route de Méditerranée centrale.",
+      "pour_comprendre": "Lampedusa est plus proche de l'Afrique du Nord que du reste de l'Italie. La traversée depuis la Libye est l'une des plus dangereuses au monde. Le gouvernement de Giorgia Meloni a fait de la réduction de l'immigration irrégulière une priorité.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Boat sinks off Italy's Lampedusa killing at least 15 migrants",
+          "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "franceinfo — Huit femmes et sept enfants meurent dans un naufrage à Lampedusa après être partis de Libye",
+          "url": "https://www.franceinfo.fr/monde/europe/migrants/huit-femmes-et-sept-enfants-meurent-dans-un-naufrage-a-lampedusa-apres-etre-partis-de-libye_8335209.html",
+          "date": "2026-12-18"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-18-lampedusa-naufrage.jpg",
+        "legende": "L'île de Lampedusa, en Italie, en 2002 (photo d'illustration)",
+        "credit": "Photo : Luca Siragusa / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Lampedusa_island.jpg"
+      },
+      "publie_le": "2026-12-18T16:06:22+01:00",
+      "nouveau": true
+    }
+  ]
+}

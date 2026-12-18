@@ -1,9 +1,155 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-18T12:42:00+01:00",
+  "genere_le": "2026-12-18T19:38:25+01:00",
   "fenetre_jours": 30,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2026-12-18-tiktok-amende-ue",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "L'Union européenne inflige à TikTok une amende de 1,91 milliard d'euros",
+      "chapo": "Bruxelles reproche à la plateforme de négliger les effets de sa conception addictive, surtout sur les mineurs. TikTok va faire appel.",
+      "resume": "C'est la plus lourde sanction prononcée à ce jour au titre du règlement européen sur les services numériques (DSA) : 1,91 milliard d'euros, selon Ouest-France ; « près de 2 milliards » pour franceinfo, qui date la décision de jeudi 17 décembre.\n\nLa Commission européenne estime que TikTok néglige l'effet de ses fonctions sur la santé physique et mentale des utilisateurs, en particulier des mineurs : défilement infini, lecture automatique, vidéos courtes, fil très personnalisé. Selon Ouest-France, la plateforme doit présenter d'ici fin mai 2027 un plan d'action corrigeant ces manquements, sous peine de nouvelles pénalités.\n\nTikTok dit qu'elle « contestera cette décision devant les juridictions de l'Union européenne », selon franceinfo. L'entreprise affirme avoir mené des évaluations de risques rigoureuses et proposé des mesures de bonne foi, selon Ouest-France.",
+      "pour_comprendre": "Le DSA (Digital Services Act) oblige les grandes plateformes à limiter les risques que leurs services font courir aux utilisateurs. La Commission européenne peut les sanctionner elle-même.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — L'UE inflige une amende de près de 2 milliards d'euros à TikTok",
+          "url": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-ue-inflige-une-amende-de-pres-de-2-milliards-d-euros-a-tiktok_8335131.html",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Ouest-France — TikTok écope de 1,91 milliard d'euros d'amende de l'UE pour ses mécaniques addictives",
+          "url": "https://android-mt.ouest-france.fr/news/tiktok-ecope-de-191-milliard-deuros-damende-de-lue-pour-ses-mecaniques-addictives/236100/",
+          "date": "2026-12-18"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-18-tiktok-amende-ue.jpg",
+        "legende": "Un siège de TikTok à Culver City (Californie), en 2024 (photo d'illustration)",
+        "credit": "Photo : Coolcaesar / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:TikTok_Headquarters.jpg"
+      },
+      "publie_le": "2026-12-18T17:00:00+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-18-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-18-le-pen-pourvoi-maintenu",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Marine Le Pen ne voit « aucune raison pour l'instant » de retirer son pourvoi en cassation",
+      "chapo": "La candidate du RN veut que ses avocats demandent à la Cour de cassation quelles seraient les conséquences d'une cassation de sa condamnation. L'audience reste fixée au 4 mars.",
+      "resume": "Dans le Bas-Rhin, vendredi 18 décembre, Marine Le Pen a répondu à la question que tout le monde lui pose : retirera-t-elle son pourvoi ? Elle ne voit « aucune raison pour l'instant d'envisager de retirer » son pourvoi, selon franceinfo, et juge qu'il a « de grandes chances d'entraîner la cassation de l'arrêt de la cour d'appel ».\n\nElle a annoncé que ses avocats solliciteraient la Cour de cassation pour avoir « un avis précis » sur les conséquences d'une cassation. Sa requête doit être examinée le 4 mars ; la décision est attendue début avril, quelques jours avant le premier tour.\n\nSi le pourvoi est retiré ou rejeté, la condamnation devient définitive et le juge d'application des peines a quatre mois pour la placer sous bracelet électronique, rappelle franceinfo. Si la Cour casse l'arrêt et ordonne un nouveau procès, le jugement de première instance, qui prévoyait cinq ans d'inéligibilité, retrouverait ses droits d'ici là, selon une source proche de la Cour citée par 20 Minutes.",
+      "pour_comprendre": "Marine Le Pen a été condamnée en appel dans l'affaire des assistants d'eurodéputés du FN (devenu RN) à un an de port de bracelet électronique, selon franceinfo. Un pourvoi en cassation ne rejuge pas les faits : la Cour de cassation, plus haute juridiction judiciaire, vérifie que la loi a été bien appliquée. Tant que la décision n'est pas définitive, Marine Le Pen est présumée innocente.",
+      "citations": [],
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Marine Le Pen ne voit « aucune raison pour l'instant » de retirer son pourvoi en cassation",
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-ne-voit-aucune-raison-pour-l-instant-de-retirer-son-pourvoi-en-cassation_8335329.html",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "20 Minutes — Affaire des assistants du RN : Le Pen ne voit « aucune raison pour l'instant » de retirer son pourvoi en cassation",
+          "url": "https://www.20minutes.fr/politique/4270997-20261218-affaire-assistants-rn-pen-voit-aucune-raison-instant-retirer-pourvoi-cassation",
+          "date": "2026-12-18"
+        }
+      ],
+      "publie_le": "2026-12-18T16:57:57+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-18-1955",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-18-lampedusa-naufrage",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Lampedusa : au moins 15 migrants, dont huit femmes et sept enfants, morts dans un naufrage",
+      "chapo": "Leur canot parti de Libye a heurté des rochers dans la nuit de jeudi à vendredi. 32 personnes ont été secourues, deux sont portées disparues.",
+      "resume": "Le canot pneumatique, parti de Zouara, en Libye, transportait 49 personnes. Il a heurté des rochers près de Cala Maluk, au sud de l'île italienne, vers 1 heure du matin vendredi 18 décembre. Les garde-côtes italiens ont secouru 32 personnes ; huit femmes et sept enfants sont morts, deux personnes manquent, selon Al Jazeera. Quatre rescapés ont reçu des soins.\n\nLes rescapés viennent d'Éthiopie, du Ghana, du Nigeria, du Soudan et de Somalie. L'un d'eux est tombé à l'eau pendant la traversée, selon leurs récits. Les circonstances exactes restent à établir. « C'est horrible de voir des enfants morts », a dit le maire de la commune, rapporte franceinfo.\n\nLe drame a eu lieu le jour de la Journée internationale des migrants. Selon l'Organisation internationale pour les migrations, plus de 1 200 personnes sont mortes ou ont disparu cette année sur la route de Méditerranée centrale.",
+      "pour_comprendre": "Lampedusa est plus proche de l'Afrique du Nord que du reste de l'Italie. La traversée depuis la Libye est l'une des plus dangereuses au monde. Le gouvernement de Giorgia Meloni a fait de la réduction de l'immigration irrégulière une priorité.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Boat sinks off Italy's Lampedusa killing at least 15 migrants",
+          "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "franceinfo — Huit femmes et sept enfants meurent dans un naufrage à Lampedusa après être partis de Libye",
+          "url": "https://www.franceinfo.fr/monde/europe/migrants/huit-femmes-et-sept-enfants-meurent-dans-un-naufrage-a-lampedusa-apres-etre-partis-de-libye_8335209.html",
+          "date": "2026-12-18"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-18-lampedusa-naufrage.jpg",
+        "legende": "L'île de Lampedusa, en Italie, en 2002 (photo d'illustration)",
+        "credit": "Photo : Luca Siragusa / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Lampedusa_island.jpg"
+      },
+      "publie_le": "2026-12-18T16:06:22+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-18-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-18-cazeneuve-glucksmann",
+      "rubrique": "campagne",
+      "importance": 1,
+      "titre": "Bernard Cazeneuve apporte son soutien à Raphaël Glucksmann",
+      "chapo": "L'ancien Premier ministre, un temps cité parmi les prétendants à l'Élysée, aide le candidat issu de la primaire socialiste. Il appelle à « un large rassemblement ».",
+      "resume": "« Je suis là pour aider, pour vous aider. » Vendredi 18 décembre, à Paris, Bernard Cazeneuve s'est tenu à côté de Raphaël Glucksmann pour une conférence de presse commune. L'ancien Premier ministre socialiste, qui avait quitté le Parti socialiste en 2022 après l'accord de la Nupes avec La France insoumise, a dit soutenir un candidat « sur la bonne orientation », celle qu'il « préconise depuis des années ».\n\nIl a justifié son choix par le risque d'une « confrontation des dégagismes » et appelé à « un large rassemblement ». Il a précisé qu'il apporterait son « aide » selon des modalités que le candidat fixera.\n\nRaphaël Glucksmann, eurodéputé, candidat du Parti socialiste et de Place publique, a promis de rassembler « à gauche et avec des personnalités centristes évidemment ». Il a espéré que ce soutien en entraînera d'autres, en citant François Hollande, qui n'a pas dit s'il serait candidat.",
+      "pour_comprendre": "Raphaël Glucksmann est le candidat social-démocrate issu de la primaire du Parti socialiste. Bernard Cazeneuve, Premier ministre de 2016 à 2017 sous François Hollande, a quitté le PS en 2022 et a fondé le mouvement La Convention. Le « dégagisme » désigne la volonté de chasser les dirigeants en place : Bernard Cazeneuve y voit un risque de duel entre deux camps qui rejettent le système.",
+      "citations": [
+        {
+          "texte": "Mon but n'est pas d'être premier à gauche, mais de gagner l'élection présidentielle",
+          "auteur": "Raphaël Glucksmann",
+          "source": {
+            "nom": "franceinfo — Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann pour la présidentielle",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html",
+            "date": "2026-12-18"
+          }
+        }
+      ],
+      "candidats": [
+        "raphael-glucksmann",
+        "bernard-cazeneuve",
+        "francois-hollande"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann pour la présidentielle",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "LCP — Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de",
+          "date": "2026-12-18"
+        }
+      ],
+      "publie_le": "2026-12-18T14:07:54+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-18-1955",
+      "partie": "presidentielle"
+    },
     {
       "id": "2026-12-18-colonies-3000-logements",
       "rubrique": "monde",
@@ -34,7 +180,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:Ma%27ale_Adumim_IMG_4652.jpg"
       },
       "publie_le": "2026-12-18T11:04:26+01:00",
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-18-1155",
       "partie": "monde"
     },
@@ -73,7 +219,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:Deir_al-Balah.jpg"
       },
       "publie_le": "2026-12-18T10:15:55+01:00",
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-18-1155",
       "partie": "monde"
     },
@@ -132,7 +278,7 @@
         }
       ],
       "publie_le": "2026-12-18T09:52:36+01:00",
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-18-1155",
       "partie": "presidentielle"
     },
@@ -177,7 +323,7 @@
         }
       ],
       "publie_le": "2026-12-18T09:37:17+01:00",
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-18-1155",
       "partie": "presidentielle"
     },
@@ -216,9 +362,37 @@
         "page": "https://commons.wikimedia.org/wiki/File:Kerch._Crimean_Bridge_P5030811_2350.jpg"
       },
       "publie_le": "2026-12-18T09:07:00+01:00",
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-18-1155",
       "partie": "monde"
+    },
+    {
+      "id": "2026-12-18-procuration-date-limite",
+      "rubrique": "campagne",
+      "importance": 3,
+      "titre": "Procuration : une date limite pour faire sa demande, dès la présidentielle de 2027",
+      "chapo": "Un décret publié le 9 décembre oblige à demander une procuration au plus tard le vendredi précédant chaque tour, à minuit.",
+      "resume": "Jusqu'ici, les électeurs étaient invités à faire leur démarche « le plus tôt possible », sans limite fixée. Un décret paru au Journal officiel le 9 décembre change cela : la demande doit être faite « au plus tard le vendredi précédant chaque tour de scrutin à minuit », en ligne comme en commissariat ou en gendarmerie, selon LCP.\n\nLa règle vaut pour les élections dont le premier tour a lieu après le 1er avril 2027. Avec les dates actuellement prévues (18 avril et 2 mai), la limite serait le vendredi 16 avril pour le premier tour et le vendredi 30 avril pour le second, calcule LCP. Ces dates ne sont pas définitives : le gouvernement a annoncé de « nouvelles consultations » avec les candidats et les partis.\n\nSelon le gouvernement, cité par 20 Minutes, cette date butoir répond aux contraintes des communes, qui devaient traiter les procurations jusqu'au jour du scrutin.",
+      "pour_comprendre": "Voter par procuration, c'est charger une personne de confiance de voter à sa place. Le décret s'applique à toutes les élections au suffrage universel direct (présidentielle, législatives, municipales, régionales, européennes).",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "LCP — Présidentielle 2027 : le dépôt d'une procuration désormais soumis à une date limite",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-le-depot-d-une-procuration-desormais-soumis-a-une-date-limite-447100",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "20 Minutes — Présidentielle 2027 : vous ne pourrez plus déposer votre demande de procuration au dernier moment",
+          "url": "https://www.20minutes.fr/politique/4270940-20261218-presidentielle-2027-pourrez-plus-deposer-demande-procuration-dernier-moment",
+          "date": "2026-12-18"
+        }
+      ],
+      "publie_le": "2026-12-18T08:43:53+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-18-1955",
+      "partie": "presidentielle"
     },
     {
       "id": "2026-12-18-duterte-destituee",
@@ -253,7 +427,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:VPSDPortrait_(cropped)_(3).jpg"
       },
       "publie_le": "2026-12-18T08:05:36+01:00",
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-18-1155",
       "partie": "monde"
     },
@@ -302,7 +476,7 @@
         }
       ],
       "publie_le": "2026-12-18T07:55:49+01:00",
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-18-1155",
       "partie": "presidentielle"
     },
@@ -339,7 +513,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:Coal_Mine.jpg"
       },
       "publie_le": "2026-12-18T07:40:00+01:00",
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-18-1155",
       "partie": "monde"
     },
@@ -367,7 +541,7 @@
         }
       ],
       "publie_le": "2026-12-18T07:05:02+01:00",
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-18-1155",
       "partie": "presidentielle"
     },
@@ -398,7 +572,7 @@
         }
       ],
       "publie_le": "2026-12-18T07:03:04+01:00",
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-18-1155",
       "partie": "presidentielle"
     },
@@ -431,7 +605,7 @@
         }
       ],
       "publie_le": "2026-12-18T06:55:00+01:00",
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-18-1155",
       "partie": "presidentielle"
     },
@@ -505,6 +679,40 @@
       "publie_le": "2026-12-18T04:16:00+01:00",
       "nouveau": false,
       "edition_id": "2026-12-18-0655",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-18-epstein-veto-annule",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 1,
+      "titre": "États-Unis : le Congrès passe outre au veto de Donald Trump sur la loi sur les dossiers Epstein",
+      "chapo": "La Chambre (415 voix contre 5) puis le Sénat (98 contre 1) ont adopté la loi malgré le veto du président. Elle devient loi sans sa signature.",
+      "resume": "Jeudi 17 décembre, les deux chambres du Congrès ont voté à plus des deux tiers pour annuler le veto de Donald Trump : 415 voix contre 5 à la Chambre des représentants, 98 contre 1 au Sénat, où le républicain Tommy Tuberville a été le seul à voter non, selon Al Jazeera. Les cinq opposants de la Chambre sont tous républicains.\n\nLe texte ne force pas la publication immédiate de nouveaux documents. Il permet aux parlementaires, aux victimes de Jeffrey Epstein et aux procureurs généraux des États de poursuivre le ministère de la Justice s'ils estiment qu'il a mal géré les dossiers, et donne sept jours au ministère pour répondre aux parlementaires qui demandent l'accès à des documents déjà publiés, selon Al Jazeera.\n\nDonald Trump a jugé le résultat « pas surprenant » et dit avoir « une obligation de protéger la Constitution ». Le ministre de la Justice Todd Blanche a laissé entendre que le différend pourrait aller devant les tribunaux.",
+      "pour_comprendre": "Jeffrey Epstein, financier et délinquant sexuel, est mort en 2019. Une première loi, signée par Donald Trump il y a un an, a conduit à la publication d'environ 3,5 millions de pages ; le ministère de la Justice dit avoir identifié six millions de pages de preuves, selon Al Jazeera. Pour annuler un veto présidentiel aux États-Unis, il faut les deux tiers des voix dans chaque chambre.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Congress overrides Trump's Epstein files veto: What happens next?",
+          "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next",
+          "date": "2026-12-17"
+        }
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-18-epstein-veto-annule.jpg",
+        "legende": "Le Capitole des États-Unis, à Washington, en 2013 (photo d'illustration)",
+        "credit": "Photo : Martin Falbisoner / Wikimedia Commons",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG"
+      },
+      "publie_le": "2026-12-17T23:00:00+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-18-1955",
       "partie": "monde"
     },
     {
@@ -912,83 +1120,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-17-philippe-gironde",
-      "rubrique": "campagne",
-      "importance": 2,
-      "titre": "Édouard Philippe en Gironde : des petites salles, un ton mesuré et le contraste avec David Lisnard",
-      "chapo": "Le candidat Horizons, à la peine dans les sondages, continue la campagne sur le terrain, sans grand meeting. Certains de ses cadres voudraient qu'il « se lâche » davantage.",
-      "resume": "Mercredi 16 décembre à Pessac, près de Bordeaux, quelques centaines de personnes sont venues échanger avec Édouard Philippe, debout devant son slogan « Croire en nous ». Il pose un préalable : redresser les comptes. Le discours devient parfois technique. « Il est 20h38 et je vous parle de présomption de légalité en cas d'accord entre le préfet et le maire. Franchement, ça fait pas rêver », admet-il (franceinfo).\n\nDans la salle, Nicolas et Sylviane sont venus chercher un candidat sérieux et le trouvent « très clair ». Nicolas y voit aussi un handicap : « un discours très nuancé qui va être très difficile à transformer en vote », dit-il, parce que « les gens pensent qu'il faut être dans des positions radicales ».\n\nÉdouard Philippe multiplie les réunions dans de petites salles plutôt que les grands meetings et joue le contraste avec son concurrent direct, David Lisnard, qui monte dans les sondages. Interrogé sur ce dernier, il répond qu'il continuera « à travailler, à convaincre les Françaises et les Français partout, avec beaucoup d'énergie, avec beaucoup de détermination, avec beaucoup de calme, avec beaucoup de sang-froid ». En coulisse, plusieurs cadres d'Horizons, son parti, tentent de le secouer pour qu'il se lâche davantage. « Ça n'est pas sa nature », se désole l'un de ses soutiens.",
-      "pour_comprendre": "Horizons est le parti fondé par Édouard Philippe, ancien Premier ministre. David Lisnard, maire de Cannes, est lui aussi candidat à la présidentielle ; les deux hommes s'adressent en partie à un électorat de droite et du centre.",
-      "citations": [
-        {
-          "texte": "Il est 20h38 et je vous parle de présomption de légalité en cas d'accord entre le préfet et le maire. Franchement, ça fait pas rêver",
-          "auteur": "Édouard Philippe, candidat Horizons",
-          "source": {
-            "nom": "franceinfo — REPORTAGE. « Un discours très difficile à transformer en vote » : en Gironde, Edouard Philippe joue la carte du candidat sérieux et mesuré",
-            "url": "https://www.franceinfo.fr/elections/reportage-un-discours-tres-difficile-a-transformer-en-vote-en-gironde-edouard-philippe-joue-la-carte-du-candidat-serieux-et-mesure_8333145.html",
-            "date": "2026-12-17"
-          }
-        }
-      ],
-      "candidats": [
-        "edouard-philippe",
-        "david-lisnard"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — REPORTAGE. « Un discours très difficile à transformer en vote » : en Gironde, Edouard Philippe joue la carte du candidat sérieux et mesuré",
-          "url": "https://www.franceinfo.fr/elections/reportage-un-discours-tres-difficile-a-transformer-en-vote-en-gironde-edouard-philippe-joue-la-carte-du-candidat-serieux-et-mesure_8333145.html",
-          "date": "2026-12-17"
-        }
-      ],
-      "publie_le": "2026-12-17T10:21:00+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-17-1955",
-      "partie": "presidentielle"
-    },
-    {
-      "id": "2026-12-17-hollande-decisions-janvier",
-      "rubrique": "campagne",
-      "importance": 2,
-      "titre": "François Hollande, sans être candidat, annonce « des décisions à prendre » à la fin de janvier ; il dit ne pas vouloir entraver Raphaël Glucksmann",
-      "chapo": "L'ancien président poursuit ses déplacements sans déclarer de candidature. Il laisse à Raphaël Glucksmann le temps de prouver sa dynamique.",
-      "resume": "Mercredi 16 décembre à Sarcelles (Val-d'Oise), François Hollande a clos un forum pour des jeunes en recherche d'emploi, en allant de stand en stand, entouré de journalistes et de quelques jeunes dont certains avaient à peine six ans quand il a quitté l'Élysée. Interrogé sur une candidature, il a seulement glissé : « À la fin de janvier, il y aura des décisions à prendre ». Il avait évoqué février il y a quelques semaines (20 Minutes).\n\nRaphaël Glucksmann, eurodéputé et vainqueur de la primaire de la gauche sociale-démocrate, doit le convaincre qu'il est « dans une dynamique ». Il recueillait 13 % des intentions de vote au premier tour dans un sondage Elabe publié samedi 12 décembre, contre 8 % pour François Hollande testé à sa place dans une configuration comparable. Une enquête Ifop parue mercredi le crédite de 11,5 % à 15,5 % selon les configurations. Mercredi soir sur BFM, François Hollande a dit que si Raphaël Glucksmann « peut arriver au second tour, je ne vais pas moi-même entraver cette dynamique », mais que si personne n'opère le rassemblement au centre, « nous verrons bien ».\n\nL'ancien président s'écarte de la ligne du Parti socialiste : il propose de porter l'âge légal de départ à la retraite à 63 ans, quand le PS veut revenir à 62 ans, et de relever progressivement la TVA de 20 à 24 %. Une élue socialiste interrogée par l'AFP estime que sa présence sur le terrain « crée du brouillage ».",
-      "pour_comprendre": "François Hollande a été président de la République de 2012 à 2017 ; il est aujourd'hui député de Corrèze. Il figure parmi les personnalités « pressenties » à la présidentielle : il n'a pas déclaré de candidature.\n\nUn sondage est une photographie à un moment donné, pas une prévision : les scores varient selon l'institut et la liste de candidats testés (l'« hypothèse »).",
-      "citations": [
-        {
-          "texte": "À la fin de janvier, il y aura des décisions à prendre",
-          "auteur": "François Hollande, ancien président de la République",
-          "source": {
-            "nom": "20 Minutes — François Hollande poursuit sa vraie-fausse campagne",
-            "url": "https://www.20minutes.fr/politique/4270605-20261217-presidentielle-2027-decisions-prendre-francois-hollande-poursuit-vraie-fausse-campagne",
-            "date": "2026-12-17"
-          }
-        }
-      ],
-      "candidats": [
-        "francois-hollande",
-        "raphael-glucksmann"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "20 Minutes — François Hollande poursuit sa vraie-fausse campagne",
-          "url": "https://www.20minutes.fr/politique/4270605-20261217-presidentielle-2027-decisions-prendre-francois-hollande-poursuit-vraie-fausse-campagne",
-          "date": "2026-12-17"
-        },
-        {
-          "nom": "20 Minutes — EN DIRECT Présidentielle 2027 : Hollande laisse sa chance à Glucksmann…",
-          "url": "https://www.20minutes.fr/politique/4270585-20261217-direct-presidentielle-2027-incertitude-candidature-pen-va-planer-moins-jusqu-4-mars",
-          "date": "2026-12-17"
-        }
-      ],
-      "publie_le": "2026-12-17T09:54:00+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-17-1955",
-      "partie": "presidentielle"
-    },
-    {
       "id": "2026-12-14-le-pen-cassation-qpc",
       "rubrique": "coulisses",
       "importance": 1,
@@ -1372,42 +1503,6 @@
       "nouveau": false,
       "edition_id": "2026-12-16-1155",
       "partie": "monde"
-    },
-    {
-      "id": "2026-12-16-attal-jusqu-au-bout",
-      "rubrique": "campagne",
-      "importance": 2,
-      "titre": "Gabriel Attal veut aller « jusqu'au bout » de sa candidature malgré des sondages en baisse",
-      "chapo": "Le candidat de Renaissance dit ne plus se sentir lié par un accord avec Édouard Philippe, après l'échec de son idée de primaire. Son équipe prépare une opération de terrain pour les fêtes de fin d'année.",
-      "resume": "Selon franceinfo, Gabriel Attal, ancien Premier ministre et candidat de Renaissance, veut maintenir sa candidature alors que son idée d'une primaire de la droite et du centre n'a jamais vu le jour. Au Figaro, lundi 14 décembre, il a déclaré : « Face au refus des autres, je garde donc ma liberté totale et je continue ma campagne avec un objectif : gagner cette élection ». Édouard Philippe, ancien Premier ministre, avait toujours refusé cette primaire.\n\nSon équipe prépare pour les fêtes une opération de communication nommée en interne « dinde de Noël XXL » : courriers aux Français, distribution de programmes, outil d'intelligence artificielle destiné aux sympathisants pour répondre aux proches en désaccord, et dîner de Noël avec des électeurs d'autres candidats, ainsi que des contenus pour les réseaux sociaux.\n\nSur les sondages, franceinfo cite Mathieu Gallard, directeur d'études chez Ipsos : Gabriel Attal aurait perdu « la moitié de son électorat » entre début septembre et début décembre, passant de 7 % à 3 % dans l'hypothèse où d'autres personnalités de son espace politique sont candidates. L'article ne précise ni le commanditaire ni les dates de terrain : ces chiffres sont à prendre comme un ordre de grandeur, et un sondage est une photographie, pas une prévision.",
-      "pour_comprendre": "Une **primaire** est un vote interne à un camp pour désigner un seul candidat et éviter de diviser ses voix. Gabriel Attal en proposait une entre lui et Édouard Philippe, deux figures issues de la majorité présidentielle d'Emmanuel Macron ; elle n'a pas eu lieu.",
-      "citations": [
-        {
-          "texte": "Face au refus des autres, je garde donc ma liberté totale et je continue ma campagne avec un objectif : gagner cette élection",
-          "auteur": "Gabriel Attal, candidat de Renaissance (propos au Figaro, rapportés par franceinfo)",
-          "source": {
-            "nom": "franceinfo — « Il a perdu la main » : pourquoi Gabriel Attal entend aller « jusqu'au bout » malgré une campagne présidentielle plombée",
-            "url": "https://www.franceinfo.fr/elections/il-a-perdu-la-main-pourquoi-gabriel-attal-entend-aller-jusqu-au-bout-malgre-une-campagne-presidentielle-plombee_8330211.html",
-            "date": "2026-12-16"
-          }
-        }
-      ],
-      "candidats": [
-        "gabriel-attal",
-        "edouard-philippe"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — « Il a perdu la main » : pourquoi Gabriel Attal entend aller « jusqu'au bout » malgré une campagne présidentielle plombée",
-          "url": "https://www.franceinfo.fr/elections/il-a-perdu-la-main-pourquoi-gabriel-attal-entend-aller-jusqu-au-bout-malgre-une-campagne-presidentielle-plombee_8330211.html",
-          "date": "2026-12-16"
-        }
-      ],
-      "publie_le": "2026-12-16T06:01:42+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-16-1955",
-      "partie": "presidentielle"
     },
     {
       "id": "2026-12-14-g20-miami",
@@ -1962,43 +2057,6 @@
       "partie": "presidentielle"
     },
     {
-      "id": "2026-12-14-serbie-explosion-baric",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 2,
-      "titre": "Serbie : l'explosion d'une usine d'explosifs à Barič fait au moins 14 morts et près de 2 000 blessés",
-      "chapo": "Deux jours après la déflagration près de Belgrade, une enquête criminelle est ouverte ; l'origine du drame, sabotage ou erreur humaine, n'est pas connue.",
-      "resume": "Selon le dernier bilan cité lundi 14 décembre par franceinfo, l'explosion survenue samedi 12 décembre dans une usine d'explosifs de Barič, près de Belgrade, a fait **au moins 14 morts et près de 2 000 blessés**. La petite ville de 6 000 habitants qui entourait l'usine est en ruines ; des milliers de personnes ont été évacuées.\n\nLes secours continuent de fouiller les décombres. La solidarité s'organise (nourriture, eau, médicaments), mais de nombreux habitants n'ont plus de logement. Une enquête criminelle a été ouverte ; les causes restent inconnues.",
-      "pour_comprendre": "Barič est une commune proche de Belgrade, la capitale serbe. L'usine concernée fabriquait des explosifs ; la presse la décrit aussi comme une usine d'armement. Les chiffres du bilan peuvent encore évoluer.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — « J'ai encore très peur » : deux jours après l'explosion meurtrière, la détresse des sinistrés de Barič",
-          "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/j-ai-encore-tres-peur-deux-jours-apres-l-explosion-meurtriere-de-l-usine-la-detresse-des-sinistres-de-baric-en-serbie_8328909.html",
-          "date": "2026-12-14"
-        },
-        {
-          "nom": "20 Minutes — Explosion en Serbie : enquête, victimes, point deux jours après la catastrophe",
-          "url": "https://www.20minutes.fr/monde/4269966-20261214-explosion-serbie-enquete-victimes-point-deux-jours-apres-catastrophe",
-          "date": "2026-12-14"
-        }
-      ],
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-14-serbie-explosion-baric.jpg",
-        "legende": "Repas préparés par World Central Kitchen pour les sinistrés de l'explosion en Serbie, le 14 décembre 2026",
-        "credit": "Photo : wckitchen / Wikimedia Commons",
-        "licence": "CC BY 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Factory_Explosion_in_Serbia_-_55708621945.jpg"
-      },
-      "publie_le": "2026-12-14T15:51:14+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-14-2000",
-      "partie": "monde"
-    },
-    {
       "id": "2026-12-14-chine-seisme-gansu",
       "rubrique": "monde",
       "region": "Asie",
@@ -2028,70 +2086,6 @@
       "publie_le": "2026-12-14T15:14:51+01:00",
       "nouveau": false,
       "edition_id": "2026-12-14-1700",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-14-ukraine-treves-prisonniers",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 1,
-      "titre": "Ukraine : la Russie confirme trois trêves pour les fêtes, 3 404 prisonniers doivent être échangés",
-      "chapo": "Le ministère russe de la Défense a confirmé lundi 14 décembre trois cessez-le-feu : du 24 au 26 décembre, du 31 décembre au 2 janvier et du 6 au 8 janvier.",
-      "resume": "Selon le ministère russe de la Défense, les tirs d'artillerie, les frappes de missiles, les frappes aériennes, les armes de précision à longue portée et les drones seront « totalement suspendus sur l'ensemble du territoire ukrainien » pendant ces trois périodes (Noël, jour de l'An, Noël orthodoxe). Vendredi, Washington et Moscou avaient annoncé que Vladimir Poutine acceptait des cessez-le-feu de courte durée et un **échange de 3 404 prisonniers**, 1 702 de chaque côté, négocié à Abou Dhabi. Selon Iouri Ouchakov, conseiller de Poutine, les prisonniers doivent rentrer les **15 et 16 décembre**.\n\nVolodymyr Zelensky avait indiqué que les dates des trêves étaient en discussion ; avant le G20, auquel il n'est pas invité, il a demandé aux alliés de ne pas oublier « qui est véritablement l'agresseur » et de lui fournir des missiles antibalistiques. Vladimir Poutine est intervenu lundi par visioconférence au G20 de Miami, où Donald Trump a salué ces trêves.\n\nLes frappes russes se sont intensifiées avec le froid : à Zaporijjia, des attaques contre un bus et un taxi collectif le 11 décembre ont fait 27 morts, selon le dernier bilan donné par Zelensky. Selon l'ONU, les pertes civiles ont augmenté de 76 % en un an (juin-novembre 2026). La France réunit le 16 décembre à Paris une « coalition antibalistique ».",
-      "pour_comprendre": "La Russie a envahi l'Ukraine le 24 février 2022. Donald Trump tente de négocier la paix, mais les deux camps restent en désaccord sur le territoire : Moscou exige toute la région de Donetsk, Kiev refuse. Les trêves courtes et les échanges de prisonniers sont des gestes limités : lors de précédentes trêves, chaque camp a accusé l'autre de violations.",
-      "citations": [
-        {
-          "texte": "Pour mettre durablement fin à cette guerre, nous ne devons pas oublier qui est véritablement l'agresseur.",
-          "auteur": "Volodymyr Zelensky",
-          "source": {
-            "nom": "franceinfo",
-            "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/avant-le-g20-volodymyr-zelensky-appelle-a-ne-pas-oublier-que-la-russie-est-l-agresseur-en-ukraine_8327706.html",
-            "date": "2026-12-13"
-          }
-        }
-      ],
-      "candidats": [],
-      "dossiers": [
-        "guerre-ukraine"
-      ],
-      "sources": [
-        {
-          "nom": "franceinfo — Guerre en Ukraine : l'armée russe confirme trois périodes de cessez-le-feu pendant les fêtes",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-armee-russe-confirme-trois-periodes-de-cessez-le-feu-pendant-les-fetes-de-fin-d-annee_8328846.html",
-          "date": "2026-12-14"
-        },
-        {
-          "nom": "AP (PBS NewsHour) — Trump says Putin agreed to 2 holiday ceasefires",
-          "url": "https://pbs.org/newshour/world/putin-says-trump-informed-him-of-the-decision-to-free-russian-journalist-arrested-in-the-u-s-earlier-this-month",
-          "date": "2026-12-11"
-        },
-        {
-          "nom": "franceinfo — Avant le G20, Zelensky appelle à « ne pas oublier » que la Russie est l'agresseur",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/avant-le-g20-volodymyr-zelensky-appelle-a-ne-pas-oublier-que-la-russie-est-l-agresseur-en-ukraine_8327706.html",
-          "date": "2026-12-13"
-        },
-        {
-          "nom": "ONU Info — En Ukraine, les pertes civiles au plus haut depuis les premiers mois de l'invasion",
-          "url": "https://news.un.org/fr/story/2026/12/1159987",
-          "date": "2026-12-09"
-        },
-        {
-          "nom": "franceinfo — La France « regrette que la Russie continue de se dérober »",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/prete-a-la-reprise-des-negociations-de-paix-en-ukraine-la-france-regrette-que-la-russie-continue-de-se-derober-selon-emmanuel-macron_8324031.html",
-          "date": "2026-12-10"
-        }
-      ],
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-14-ukraine-treves-prisonniers.jpg",
-        "legende": "Le sapin de Noël de la place Sainte-Sophie, à Kiev, le 6 décembre 2024 (photo d'illustration)",
-        "credit": "Photo : Mairie de Kiev / Wikimedia Commons",
-        "licence": "CC BY 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Christmas_trees_in_Kyiv_2024_(3).jpg"
-      },
-      "publie_le": "2026-12-14T15:00:15+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-14-2000",
       "partie": "monde"
     },
     {
@@ -2466,16 +2460,52 @@
   ],
   "onglets": {
     "monde": [
+      "2026-12-18-tiktok-amende-ue",
+      "2026-12-18-lampedusa-naufrage",
       "2026-12-18-colonies-3000-logements",
       "2026-12-18-gaza-police-egypte",
       "2026-12-18-pont-crimee-attaque",
       "2026-12-18-duterte-destituee",
       "2026-12-18-inde-mine-charbon",
       "2026-12-18-sydney-rapport-bondi",
-      "2026-12-17-trump-veto-epstein",
-      "2026-12-17-philippines-sara-duterte",
+      "2026-12-18-epstein-veto-annule",
+      "2026-12-17-trump-veto-epstein"
+    ],
+    "monde/Europe": [
+      "2026-12-18-tiktok-amende-ue",
+      "2026-12-18-lampedusa-naufrage",
+      "2026-12-18-pont-crimee-attaque",
       "2026-12-17-tiktok-amende-dsa",
-      "2026-12-18-vox-perquisition"
+      "2026-12-18-vox-perquisition",
+      "2026-12-17-ue-ukraine-adhesion-chapitres",
+      "2026-12-15-zelensky-paris-defense-antiaerienne",
+      "2026-12-15-ukraine-echange-prisonniers",
+      "2026-12-15-ue-ia-licenciements",
+      "2026-12-15-saxe-anhalt-remigration"
+    ],
+    "presidentielle": [
+      "2026-12-18-le-pen-pourvoi-maintenu",
+      "2026-12-18-cazeneuve-glucksmann",
+      "2026-12-18-dates-scrutin-cassation",
+      "2026-12-18-hamza-stage-elysee",
+      "2026-12-18-procuration-date-limite",
+      "2026-12-18-glucksmann-president-democrate",
+      "2026-12-18-budget-adoption-finale",
+      "2026-12-18-melenchon-guadeloupe",
+      "2026-12-18-verian-rn-danger",
+      "2026-12-18-lisnard-ars"
+    ],
+    "presidentielle/campagne": [
+      "2026-12-18-le-pen-pourvoi-maintenu",
+      "2026-12-18-cazeneuve-glucksmann",
+      "2026-12-18-dates-scrutin-cassation",
+      "2026-12-18-procuration-date-limite",
+      "2026-12-18-budget-adoption-finale",
+      "2026-12-18-melenchon-guadeloupe",
+      "2026-12-18-polony-parrainages",
+      "2026-12-17-philippe-boutique",
+      "2026-12-14-kolinka-hommage-rn",
+      "2026-12-17-l-apres-melenchon"
     ],
     "monde/Moyen-Orient": [
       "2026-12-18-colonies-3000-logements",
@@ -2487,30 +2517,6 @@
       "2026-12-14-israel-enquete-7-octobre",
       "2026-12-14-iran-koweit"
     ],
-    "presidentielle": [
-      "2026-12-18-dates-scrutin-cassation",
-      "2026-12-18-hamza-stage-elysee",
-      "2026-12-18-glucksmann-president-democrate",
-      "2026-12-18-budget-adoption-finale",
-      "2026-12-18-melenchon-guadeloupe",
-      "2026-12-18-verian-rn-danger",
-      "2026-12-18-lisnard-ars",
-      "2026-12-18-polony-parrainages",
-      "2026-12-18-villepin-brevet-presidentiel",
-      "2026-12-17-philippe-boutique"
-    ],
-    "presidentielle/campagne": [
-      "2026-12-18-dates-scrutin-cassation",
-      "2026-12-18-budget-adoption-finale",
-      "2026-12-18-melenchon-guadeloupe",
-      "2026-12-18-polony-parrainages",
-      "2026-12-17-philippe-boutique",
-      "2026-12-14-kolinka-hommage-rn",
-      "2026-12-17-l-apres-melenchon",
-      "2026-12-17-philippe-gironde",
-      "2026-12-17-hollande-decisions-janvier",
-      "2026-12-16-attal-jusqu-au-bout"
-    ],
     "presidentielle/coulisses": [
       "2026-12-18-hamza-stage-elysee",
       "2026-12-17-bayrou-relaxe-appel",
@@ -2521,18 +2527,6 @@
       "2026-12-14-budget-secu-49-3",
       "2026-12-14-macron-paquet-constitutionnel",
       "2026-12-13-primaire-droite-centre-impasse"
-    ],
-    "monde/Europe": [
-      "2026-12-18-pont-crimee-attaque",
-      "2026-12-17-tiktok-amende-dsa",
-      "2026-12-18-vox-perquisition",
-      "2026-12-17-ue-ukraine-adhesion-chapitres",
-      "2026-12-15-zelensky-paris-defense-antiaerienne",
-      "2026-12-15-ukraine-echange-prisonniers",
-      "2026-12-15-ue-ia-licenciements",
-      "2026-12-15-saxe-anhalt-remigration",
-      "2026-12-14-serbie-explosion-baric",
-      "2026-12-14-ukraine-treves-prisonniers"
     ],
     "monde/Asie": [
       "2026-12-18-duterte-destituee",
@@ -2560,6 +2554,7 @@
       "2026-12-14-lisnard-programme"
     ],
     "monde/Amériques": [
+      "2026-12-18-epstein-veto-annule",
       "2026-12-17-trump-veto-epstein",
       "2026-12-16-cuba-prisonniers",
       "2026-12-16-pretti-agent-inculpe",
