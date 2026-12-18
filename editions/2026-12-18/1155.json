@@ -319,11 +319,12 @@
         }
       ],
       "image": {
-        "type": "carte",
-        "lieu": "Davao, Philippines",
-        "lat": 7.19,
-        "lon": 125.46,
-        "zoom": 7
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-18-duterte-destituee.jpg",
+        "legende": "Sara Duterte, vice-présidente des Philippines, dans son portrait officiel de 2022",
+        "credit": "Photo : Philippine Department of Foreign Affairs / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:VPSDPortrait_(cropped)_(3).jpg"
       },
       "publie_le": "2026-12-18T08:05:36+01:00",
       "nouveau": true
@@ -355,11 +356,12 @@
         }
       ],
       "image": {
-        "type": "carte",
-        "lieu": "Pont de Crimée, détroit de Kertch",
-        "lat": 45.31,
-        "lon": 36.51,
-        "zoom": 8
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-18-pont-crimee-attaque.jpg",
+        "legende": "Le pont de Crimée vu de Kertch, en 2021 (photo d'illustration)",
+        "credit": "Photo : Alexxx1979 / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Kerch._Crimean_Bridge_P5030811_2350.jpg"
       },
       "publie_le": "2026-12-18T09:07:00+01:00",
       "nouveau": true
@@ -386,11 +388,12 @@
         }
       ],
       "image": {
-        "type": "carte",
-        "lieu": "Nord de la Cisjordanie",
-        "lat": 32.3,
-        "lon": 35.2,
-        "zoom": 8
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-18-colonies-3000-logements.jpg",
+        "legende": "La colonie de Maalé Adoumim, en Cisjordanie, en 2020 (photo d'illustration)",
+        "credit": "Photo : שמעון אבי מסתמה / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ma%27ale_Adumim_IMG_4652.jpg"
       },
       "publie_le": "2026-12-18T11:04:26+01:00",
       "nouveau": true
@@ -422,11 +425,12 @@
         }
       ],
       "image": {
-        "type": "carte",
-        "lieu": "Bande de Gaza",
-        "lat": 31.45,
-        "lon": 34.4,
-        "zoom": 9
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-18-gaza-police-egypte.jpg",
+        "legende": "Deir el-Balah, dans la bande de Gaza, en 2008 (photo d'illustration)",
+        "credit": "Photo : شنكوتي / Wikimedia Commons",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Deir_al-Balah.jpg"
       },
       "publie_le": "2026-12-18T10:15:55+01:00",
       "nouveau": true
@@ -456,11 +460,12 @@
         }
       ],
       "image": {
-        "type": "carte",
-        "lieu": "Mine de Chinakuri, près d'Asansol (Bengale-Occidental)",
-        "lat": 23.68,
-        "lon": 86.98,
-        "zoom": 8
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-18-inde-mine-charbon.jpg",
+        "legende": "Une mine de charbon à ciel ouvert à Jharia, dans l'est de l'Inde, en 2014 (photo d'illustration)",
+        "credit": "Photo : TripodStories- AB / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Coal_Mine.jpg"
       },
       "publie_le": "2026-12-18T07:40:00+01:00",
       "nouveau": true

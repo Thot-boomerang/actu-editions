@@ -291,11 +291,12 @@
         }
       ],
       "image": {
-        "type": "carte",
-        "lieu": "Plage de Bondi, Sydney (Australie)",
-        "lat": -33.891,
-        "lon": 151.274,
-        "zoom": 9
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-18-sydney-rapport-bondi.jpg",
+        "legende": "La plage de Bondi, à Sydney, en 2019 (photo d'illustration)",
+        "credit": "Photo : Dietmar Rabich / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Sydney_(AU)%2C_Bondi_Beach_--_2019_--_2354.jpg"
       },
       "publie_le": "2026-12-18T04:16:00+01:00",
       "nouveau": true
@@ -325,11 +326,12 @@
         }
       ],
       "image": {
-        "type": "carte",
-        "lieu": "Madrid (Espagne)",
-        "lat": 40.4168,
-        "lon": -3.7038,
-        "zoom": 8
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-18-vox-perquisition.jpg",
+        "legende": "Le siège national de Vox, rue Bambú à Madrid, en janvier 2026",
+        "credit": "Photo : MaGrc / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Sede_nacional_de_Vox%2C_en_Madrid_2.jpg"
       },
       "publie_le": "2026-12-17T12:00:27+01:00",
       "nouveau": true
