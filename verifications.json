@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "mis_a_jour": "2026-12-18T10:09:11+01:00",
+  "verifications": [
+    {
+      "id": "2026-12-18-philippe-deficit-3-pourcent",
+      "date": "2026-12-18",
+      "candidat": "edouard-philippe",
+      "citation": "On a respecté cette règle deux fois au cours des vingt dernières années. Il se trouve que j'étais Premier ministre, c'était en 2018 et en 2019 donc je m'en souviens",
+      "dite_le": "2026-12-09",
+      "contexte": "sur BFM TV, à propos de la règle européenne des 3 % de déficit",
+      "source_citation": {
+        "nom": "franceinfo — Vrai ou faux : Édouard Philippe est-il le seul Premier ministre à avoir maintenu le déficit à 3 % du PIB ou moins en 20 ans ?",
+        "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-est-il-vrai-qu-edouard-philippe-est-le-seul-premier-ministre-a-avoir-maintenu-le-deficit-a-3-du-pib-ou-moins-en-20-ans_8300544.html",
+        "date": "2026-12-10"
+      },
+      "verdict": "faux",
+      "en_bref": "Selon l'Insee, le déficit a respecté la limite de 3 % quatre fois en vingt ans : en 2006, 2007, 2018 et 2019.",
+      "explication": "L'Union européenne demande que le **déficit public** (ce que l'État, la Sécurité sociale et les collectivités dépensent en plus de ce qu'ils reçoivent) ne dépasse pas 3 % du PIB, la richesse produite en un an.\n\nSelon l'**Insee** (série publiée le 28 août 2026), le déficit était de 2,3 % du PIB en 2018 et de 2,4 % en 2019, quand Édouard Philippe était Premier ministre. Mais il était aussi de 2,7 % en 2006 et de 3 % en 2007, sous Dominique de Villepin puis François Fillon. De 2006 à 2025, la règle a donc été respectée quatre fois, pas deux.\n\nLa cellule « Vrai ou faux » de **franceinfo** arrive à la même conclusion. Elle cite aussi la Cour des comptes : la baisse de 2018-2019 venait surtout d'une forte croissance et de la baisse des intérêts de la dette.",
+      "sources": [
+        {
+          "nom": "franceinfo — Vrai ou faux : Édouard Philippe est-il le seul Premier ministre à avoir maintenu le déficit à 3 % du PIB ou moins en 20 ans ?",
+          "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-est-il-vrai-qu-edouard-philippe-est-le-seul-premier-ministre-a-avoir-maintenu-le-deficit-a-3-du-pib-ou-moins-en-20-ans_8300544.html",
+          "date": "2026-12-10"
+        },
+        {
+          "nom": "Insee — Dépenses et recettes publiques, données annuelles de 1960 à 2025",
+          "url": "https://www.insee.fr/fr/statistiques/2381414",
+          "date": "2026-08-28"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-melenchon-sans-domicile",
+      "date": "2026-12-18",
+      "candidat": "jean-luc-melenchon",
+      "citation": "350.000 personnes n’ont pas de toit",
+      "dite_le": "2026-12-05",
+      "contexte": "en meeting au Havre",
+      "source_citation": {
+        "nom": "TF1info, Les Vérificateurs — 350 000 personnes concernées et 2 000 décès par an : les chiffres du sans-abrisme de Jean-Luc Mélenchon passés au crible",
+        "url": "https://www.tf1info.fr/politique/elections/presidentielle/verif-presidentielle-2027-350-000-personnes-concernees-et-2000-deces-par-an-les-chiffres-du-sans-abrisme-de-jean-luc-melenchon-passes-au-crible-2480192.html",
+        "date": "2026-12-06"
+      },
+      "verdict": "plutot_vrai",
+      "en_bref": "L'Insee compte 343 000 personnes sans domicile au printemps 2025. Mais la plupart sont hébergées : environ 39 000 sont sans abri.",
+      "explication": "Le 10 décembre 2026, l'**Insee** a publié un nouveau décompte : au printemps 2025, **343 000 personnes** étaient sans domicile en France métropolitaine. Le chiffre de Jean-Luc Mélenchon, 350 000, en est proche ; c'est aussi l'estimation reprise par le gouvernement, selon **TF1info**.\n\nMais « sans domicile » ne veut pas dire « sans toit ». Dans les villes de 5 000 habitants ou plus, selon l'Insee, 38 % de ces personnes sont en centre d'hébergement, 30 % dans un centre pour demandeurs d'asile et 20 % à l'hôtel. **12 %, soit 39 200 personnes**, sont sans abri : elles ont dormi dans la rue ou dans un lieu qui n'est pas fait pour habiter.\n\nLe chiffre est donc juste pour les personnes qui n'ont pas de logement à elles, pas pour celles qui dorment dehors.",
+      "sources": [
+        {
+          "nom": "Insee Première n° 2141 — En centre d'hébergement, à l'hôtel ou sans abri : 343 000 personnes sans domicile au printemps 2025",
+          "url": "https://www.insee.fr/fr/statistiques/9182850",
+          "date": "2026-12-10"
+        },
+        {
+          "nom": "TF1info, Les Vérificateurs — 350 000 personnes concernées et 2 000 décès par an : les chiffres du sans-abrisme de Jean-Luc Mélenchon passés au crible",
+          "url": "https://www.tf1info.fr/politique/elections/presidentielle/verif-presidentielle-2027-350-000-personnes-concernees-et-2000-deces-par-an-les-chiffres-du-sans-abrisme-de-jean-luc-melenchon-passes-au-crible-2480192.html",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-le-pen-associations",
+      "date": "2026-12-18",
+      "candidat": "marine-le-pen",
+      "citation": "Il y a 53 milliards d’euros d’aides aux associations.",
+      "dite_le": "2026-11-16",
+      "contexte": "lors du débat de TF1 et LCI avec les Restos du Cœur",
+      "source_citation": {
+        "nom": "TF1info, Les Vérificateurs — Débat sur TF1/LCI avec les Restos du Cœur : nous avons vérifié les propos des candidats au sujet de la précarité",
+        "url": "https://www.tf1info.fr/politique/elections/presidentielle/verif-debat-sur-tf1-lci-en-association-avec-les-restos-du-coeur-salaries-au-smic-impots-aides-aux-associations-nous-avons-verifie-les-inexactitudes-des-candidats-au-sujet-de-la-precarite-2476393.html",
+        "date": "2026-11-17"
+      },
+      "verdict": "vrai",
+      "en_bref": "Un rapport officiel publié en 2025 chiffre à 53 milliards d'euros l'argent public versé aux associations en 2023.",
+      "explication": "En 2025, l'**Inspection générale des finances** (IGF) et l'Inspection générale de l'éducation, du sport et de la recherche ont publié une revue de l'argent public versé aux associations. Elles le chiffrent à **53 milliards d'euros en 2023** : subventions de l'État et des collectivités, et réductions d'impôts accordées pour les dons. Selon **TF1info**, ce montant a augmenté de 44 % depuis 2019.\n\nLe chiffre est donc exact. Selon le rapport, cité par TF1info, cet argent sert principalement à mettre en œuvre des politiques publiques confiées à des associations. Pendant le débat, Marine Le Pen n'a pas cité d'exemple d'association qui toucherait des subventions sans en avoir besoin, relève TF1info.",
+      "sources": [
+        {
+          "nom": "TF1info, Les Vérificateurs — Débat sur TF1/LCI avec les Restos du Cœur : nous avons vérifié les propos des candidats au sujet de la précarité",
+          "url": "https://www.tf1info.fr/politique/elections/presidentielle/verif-debat-sur-tf1-lci-en-association-avec-les-restos-du-coeur-salaries-au-smic-impots-aides-aux-associations-nous-avons-verifie-les-inexactitudes-des-candidats-au-sujet-de-la-precarite-2476393.html",
+          "date": "2026-11-17"
+        },
+        {
+          "nom": "IGÉSR et IGF — Revue des dépenses publiques en direction des associations (rapport conjoint n° 24-25 129B, mai 2025)",
+          "url": "https://www.education.gouv.fr/igesr/revue-des-depenses-publiques-en-direction-des-associations-465642",
+          "date": "2025-07-16"
+        },
+        {
+          "nom": "Public Sénat — Les associations seront-elles sacrifiées par le serrage de vis budgétaire ?",
+          "url": "https://www.publicsenat.fr/actualites/politique/les-associations-seront-elles-sacrifiees-par-le-serrage-de-vis-budgetaire",
+          "date": "2025-07-18"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-glucksmann-aides-entreprises",
+      "date": "2026-12-18",
+      "candidat": "raphael-glucksmann",
+      "citation": "200 milliards d’euros d’aides aux entreprises",
+      "dite_le": "2026-11-16",
+      "contexte": "lors du débat de TF1 et LCI avec les Restos du Cœur",
+      "source_citation": {
+        "nom": "TF1info, Les Vérificateurs — Débat sur TF1/LCI avec les Restos du Cœur : nous avons vérifié les propos des candidats au sujet de la précarité",
+        "url": "https://www.tf1info.fr/politique/elections/presidentielle/verif-debat-sur-tf1-lci-en-association-avec-les-restos-du-coeur-salaries-au-smic-impots-aides-aux-associations-nous-avons-verifie-les-inexactitudes-des-candidats-au-sujet-de-la-precarite-2476393.html",
+        "date": "2026-11-17"
+      },
+      "verdict": "plutot_vrai",
+      "en_bref": "Le Sénat compte au moins 211 milliards d'euros d'aides en 2023, avec une définition large ; d'autres calculs officiels donnent bien moins.",
+      "explication": "Il n'existe pas de définition unique des aides aux entreprises : tout dépend de ce qu'on compte.\n\nEn juillet 2025, une **commission d'enquête du Sénat** a estimé que, au sens large, elles atteignaient « au moins 211 milliards d'euros en 2023 » : subventions de l'État, aides de la banque publique Bpifrance, réductions d'impôts et baisses de cotisations sociales. Avec une définition plus étroite, le Haut-Commissariat à la stratégie et au plan arrive à 111,9 milliards d'euros, et le gouvernement retient 59,8 milliards, selon **TF1info**.\n\nLe chiffre de Raphaël Glucksmann correspond donc à l'estimation la plus large, celle du Sénat, mais pas aux autres calculs officiels.",
+      "sources": [
+        {
+          "nom": "Sénat — Rapport n° 808 (2024-2025) de la commission d'enquête sur les aides publiques aux entreprises",
+          "url": "https://www.senat.fr/rap/r24-808-1/r24-808-18.html",
+          "date": "2025-07-01"
+        },
+        {
+          "nom": "TF1info, Les Vérificateurs — Débat sur TF1/LCI avec les Restos du Cœur : nous avons vérifié les propos des candidats au sujet de la précarité",
+          "url": "https://www.tf1info.fr/politique/elections/presidentielle/verif-debat-sur-tf1-lci-en-association-avec-les-restos-du-coeur-salaries-au-smic-impots-aides-aux-associations-nous-avons-verifie-les-inexactitudes-des-candidats-au-sujet-de-la-precarite-2476393.html",
+          "date": "2026-11-17"
+        }
+      ]
+    }
+  ]
+}

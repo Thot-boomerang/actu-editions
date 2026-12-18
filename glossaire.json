@@ -1,0 +1,1537 @@
+{
+  "schema_version": 1,
+  "mis_a_jour": "2026-12-18T10:09:11+01:00",
+  "termes": [
+    {
+      "id": "49-3",
+      "terme": "49.3",
+      "variantes": [
+        "49-3",
+        "article 49.3",
+        "article 49-3",
+        "article 49, alinéa 3"
+      ],
+      "definition": "Article de la Constitution qui permet au gouvernement de faire adopter un texte sans vote des députés. En échange, les députés peuvent déposer une motion de censure : si elle obtient la majorité, le gouvernement tombe et le texte est rejeté.",
+      "exemple": "En mars 2023, la réforme des retraites a été adoptée grâce au 49.3, sans vote final des députés.",
+      "theme": "institutions",
+      "sources": [
+        {
+          "nom": "Assemblée nationale — Fiche de synthèse n°64 : La mise en cause de la responsabilité du Gouvernement",
+          "url": "https://www.assemblee-nationale.fr/dyn/synthese/fonctionnement-assemblee-nationale/evaluation-politiques-publiques-controle-gouvernement/la-mise-en-cause-de-la-responsabilite-du-gouvernement",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Conseil constitutionnel — Décision n° 2023-849 DC du 14 avril 2023 (réforme des retraites)",
+          "url": "https://www.conseil-constitutionnel.fr/decision/2023/2023849DC.htm",
+          "date": "2023-04-14"
+        }
+      ]
+    },
+    {
+      "id": "motion-de-censure",
+      "terme": "motion de censure",
+      "variantes": [
+        "motions de censure",
+        "censurer le gouvernement",
+        "renverser le gouvernement"
+      ],
+      "definition": "Vote par lequel les députés peuvent renverser le gouvernement. Elle doit être signée par au moins un dixième des députés et adoptée à la majorité absolue, soit 289 voix sur 577. Le Premier ministre doit alors démissionner.",
+      "exemple": "Le 4 décembre 2024, une motion de censure a renversé le gouvernement de Michel Barnier, une première depuis 1962.",
+      "theme": "institutions",
+      "sources": [
+        {
+          "nom": "Assemblée nationale — Fiche de synthèse n°64 : La mise en cause de la responsabilité du Gouvernement",
+          "url": "https://www.assemblee-nationale.fr/dyn/synthese/fonctionnement-assemblee-nationale/evaluation-politiques-publiques-controle-gouvernement/la-mise-en-cause-de-la-responsabilite-du-gouvernement",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "LCP — Le gouvernement de Michel Barnier censuré au terme d'une journée historique à l'Assemblée nationale",
+          "url": "https://lcp.fr/actualites/le-gouvernement-de-michel-barnier-censure-au-terme-d-une-journee-historique-a-l",
+          "date": "2024-12-04"
+        }
+      ]
+    },
+    {
+      "id": "conseil-constitutionnel",
+      "terme": "Conseil constitutionnel",
+      "variantes": [
+        "les Sages",
+        "Sages de la rue de Montpensier"
+      ],
+      "definition": "Institution de neuf membres nommés pour neuf ans, qui vérifie que les lois respectent la Constitution. Il veille aussi au bon déroulement de la présidentielle : il publie la liste des candidats et proclame les résultats.",
+      "exemple": "Le 14 avril 2023, il a validé l'essentiel de la réforme des retraites, dont le recul de l'âge de départ à 64 ans.",
+      "theme": "institutions",
+      "sources": [
+        {
+          "nom": "Conseil constitutionnel — Présentation générale",
+          "url": "https://www.conseil-constitutionnel.fr/le-conseil-constitutionnel/presentation-generale",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Conseil constitutionnel — Décision n° 2023-849 DC du 14 avril 2023 (réforme des retraites)",
+          "url": "https://www.conseil-constitutionnel.fr/decision/2023/2023849DC.htm",
+          "date": "2023-04-14"
+        }
+      ]
+    },
+    {
+      "id": "assemblee-nationale",
+      "terme": "Assemblée nationale",
+      "variantes": [
+        "Palais-Bourbon",
+        "Palais Bourbon",
+        "député",
+        "députés",
+        "députée",
+        "députées"
+      ],
+      "definition": "Chambre du Parlement où siègent 577 députés, élus pour cinq ans par tous les électeurs. Elle vote les lois et le budget avec le Sénat ; en cas de désaccord, le gouvernement peut lui donner le dernier mot. Elle seule peut renverser le gouvernement.",
+      "exemple": null,
+      "theme": "institutions",
+      "sources": [
+        {
+          "nom": "Assemblée nationale — Fiche de synthèse n°1 : L'Assemblée nationale et le Sénat, caractères généraux du Parlement",
+          "url": "https://www.assemblee-nationale.fr/dyn/synthese/assemblee-nationale-generalites/l-assemblee-nationale-et-le-senat-caracteres-generaux-du-parlement",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Assemblée nationale — Fiche de synthèse n° 3 : L'élection des députés",
+          "url": "https://www.assemblee-nationale.fr/dyn/synthese/deputes-groupes-parlementaires/l-election-des-deputes",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "senat",
+      "terme": "Sénat",
+      "variantes": [
+        "Palais du Luxembourg",
+        "sénateur",
+        "sénateurs",
+        "sénatrice",
+        "sénatrices"
+      ],
+      "definition": "Seconde chambre du Parlement : 348 sénateurs élus pour six ans, non par tous les citoyens mais par des élus locaux (maires, conseillers municipaux…). Il vote les lois avec l'Assemblée nationale, mais ne peut pas renverser le gouvernement.",
+      "exemple": null,
+      "theme": "institutions",
+      "sources": [
+        {
+          "nom": "Sénat — Le rôle du Sénat (senat.fr/role.html)",
+          "url": "https://www.senat.fr/role.html",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "premier-ministre",
+      "terme": "Premier ministre",
+      "variantes": [
+        "Première ministre",
+        "Matignon",
+        "chef du gouvernement",
+        "cheffe du gouvernement"
+      ],
+      "definition": "Chef du gouvernement, nommé par le président de la République. Il dirige l'action des ministres et doit avoir le soutien des députés, qui peuvent le renverser. Il travaille à l'hôtel de Matignon, à Paris.",
+      "exemple": null,
+      "theme": "institutions",
+      "sources": [
+        {
+          "nom": "Conseil constitutionnel — Texte intégral de la Constitution du 4 octobre 1958 en vigueur (art. 8, 20, 21) + Larousse encyclopédie — gouvernement (https://www.larousse.fr/encyclopedie/divers/gouvernement/56115)",
+          "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "dissolution",
+      "terme": "dissolution",
+      "variantes": [
+        "dissolutions",
+        "dissoudre l'Assemblée",
+        "dissolution de l'Assemblée"
+      ],
+      "definition": "Décision du président de la République de mettre fin avant l'heure au mandat des députés. De nouvelles élections législatives ont lieu dans les 20 à 40 jours. Il faut ensuite attendre un an avant une nouvelle dissolution.",
+      "exemple": "Emmanuel Macron a dissous l'Assemblée le 9 juin 2024, au soir des élections européennes.",
+      "theme": "institutions",
+      "sources": [
+        {
+          "nom": "Conseil constitutionnel — Texte intégral de la Constitution du 4 octobre 1958 en vigueur (art. 12) + Assemblée nationale — Dissolution de l'Assemblée nationale, en application de l'article 12 (https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/dissolution-de-l-assemblee-nationale-en-application-de-l-article-12-de-la-constitution)",
+          "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Assemblée nationale — Dissolution de l'Assemblée nationale en application de l'article 12 de la Constitution",
+          "url": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/dissolution-de-l-assemblee-nationale-en-application-de-l-article-12-de-la-constitution",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Élysée — Adresse aux Français du 9 juin 2024",
+          "url": "https://www.elysee.fr/emmanuel-macron/2024/06/09/adresse-aux-francais-4",
+          "date": "2024-06-09"
+        }
+      ]
+    },
+    {
+      "id": "cohabitation",
+      "terme": "cohabitation",
+      "variantes": [
+        "en cohabitation"
+      ],
+      "definition": "Situation où le président de la République et la majorité des députés ne sont pas du même camp. Le président doit alors nommer un Premier ministre de l'autre bord, qui dirige la politique du pays.",
+      "exemple": "En 1997, après une dissolution, le président Jacques Chirac (droite) a dû gouverner avec Lionel Jospin (gauche) : c'était la troisième cohabitation.",
+      "theme": "institutions",
+      "sources": [
+        {
+          "nom": "Larousse dictionnaire — cohabitation",
+          "url": "https://www.larousse.fr/dictionnaires/francais/cohabitation/17010",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Larousse encyclopédie — Ve République",
+          "url": "https://www.larousse.fr/encyclopedie/divers/V_e_R%C3%A9publique/140715",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "quinquennat",
+      "terme": "quinquennat",
+      "variantes": [
+        "quinquennats",
+        "mandat de cinq ans"
+      ],
+      "definition": "Mandat de cinq ans du président de la République, choisi par référendum en 2000 (avant, il durait sept ans : le septennat). La Constitution interdit de faire plus de deux mandats de suite.",
+      "exemple": "Élu en 2017 et réélu en 2022, Emmanuel Macron ne peut pas se représenter en 2027.",
+      "theme": "institutions",
+      "sources": [
+        {
+          "nom": "Conseil constitutionnel — Loi constitutionnelle n° 2000-964 du 2 octobre 2000",
+          "url": "https://www.conseil-constitutionnel.fr/les-revisions-constitutionnelles/loi-constitutionnelle-n-2000-964-du-2-octobre-2000",
+          "date": "2000-10-02"
+        },
+        {
+          "nom": "Conseil constitutionnel — Texte intégral de la Constitution du 4 octobre 1958 en vigueur",
+          "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "referendum",
+      "terme": "référendum",
+      "variantes": [
+        "référendums",
+        "referendum",
+        "référendum d'initiative citoyenne",
+        "RIC"
+      ],
+      "definition": "Vote où les citoyens répondent directement par oui ou par non à une question, au lieu de laisser décider les élus. Le référendum d'initiative citoyenne (RIC), réclamé par certains, permettrait aux citoyens de le lancer eux-mêmes : il n'existe pas en France.",
+      "exemple": "Le 29 mai 2005, les Français ont rejeté par référendum le projet de Constitution européenne : 15,4 millions de non contre 12,8 millions de oui.",
+      "theme": "institutions",
+      "sources": [
+        {
+          "nom": "Conseil constitutionnel — Référendum d'initiative partagée (RIP) : mode d'emploi (RIC : Sénat — Proposition de loi constitutionnelle n°256 « Instaurer un vrai référendum d'initiative citoyenne », déposée le 2019-01-21 : https://www.senat.fr/leg/ppl18-256.html)",
+          "url": "https://www.conseil-constitutionnel.fr/referendum-d-initiative-partagee/referendum-d-initiative-partagee-rip-mode-d-emploi",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Sénat — Proposition de loi constitutionnelle visant à instaurer le référendum d'initiative citoyenne",
+          "url": "https://www.senat.fr/leg/ppl18-256.html",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Conseil constitutionnel — Décision n° 2005-38 REF du 1er juin 2005 (résultats du référendum du 29 mai 2005)",
+          "url": "https://www.conseil-constitutionnel.fr/decision/2005/200538REF.htm",
+          "date": "2005-06-01"
+        }
+      ]
+    },
+    {
+      "id": "proportionnelle",
+      "terme": "proportionnelle",
+      "variantes": [
+        "scrutin proportionnel",
+        "représentation proportionnelle",
+        "à la proportionnelle"
+      ],
+      "definition": "Façon d'élire où chaque parti obtient un nombre de sièges proportionnel à ses voix : 20 % des voix donnent environ 20 % des sièges. Les députés sont élus autrement, au scrutin majoritaire, un par circonscription.",
+      "exemple": "Aux élections législatives du 16 mars 1986, les députés ont été élus à la proportionnelle, sur des listes par département.",
+      "theme": "institutions",
+      "sources": [
+        {
+          "nom": "Larousse encyclopédie — proportionnelle",
+          "url": "https://www.larousse.fr/encyclopedie/divers/proportionnelle/83631",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "decret",
+      "terme": "décret",
+      "variantes": [
+        "décrets"
+      ],
+      "definition": "Décision écrite du président de la République ou du Premier ministre, prise sans vote du Parlement et publiée au Journal officiel. Les dates de la présidentielle sont fixées par un décret.",
+      "exemple": null,
+      "theme": "institutions",
+      "sources": [
+        {
+          "nom": "Larousse dictionnaire — décret",
+          "url": "https://www.larousse.fr/dictionnaires/francais/d%c3%a9cret/22448",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "projet-de-loi",
+      "terme": "projet de loi",
+      "variantes": [
+        "projets de loi",
+        "proposition de loi",
+        "propositions de loi"
+      ],
+      "definition": "Texte qui propose une nouvelle loi. On parle de projet de loi quand il vient du gouvernement, et de proposition de loi quand il vient de députés ou de sénateurs. Il devient une loi une fois voté par le Parlement.",
+      "exemple": null,
+      "theme": "institutions",
+      "sources": [
+        {
+          "nom": "Assemblée nationale — Fiche de synthèse n°48 : L'initiative parlementaire",
+          "url": "https://www.assemblee-nationale.fr/dyn/synthese/fonctionnement-assemblee-nationale/travail-legislatif/l-initiative-parlementaire",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Assemblée nationale — Fiche de synthèse n° 47 : L'initiative gouvernementale",
+          "url": "https://www.assemblee-nationale.fr/dyn/synthese/fonctionnement-assemblee-nationale/travail-legislatif/l-initiative-gouvernementale",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "amendement",
+      "terme": "amendement",
+      "variantes": [
+        "amendements"
+      ],
+      "definition": "Proposition de modification d'un texte de loi, déposée par un député, un sénateur ou le gouvernement pendant son examen. Chaque amendement est discuté, puis adopté ou rejeté par un vote.",
+      "exemple": null,
+      "theme": "institutions",
+      "sources": [
+        {
+          "nom": "Assemblée nationale — Fiche de synthèse n°51 : L'exercice du droit d'amendement",
+          "url": "https://www.assemblee-nationale.fr/dyn/synthese/fonctionnement-assemblee-nationale/travail-legislatif/l-exercice-du-droit-d-amendement",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "parrainages",
+      "terme": "parrainages",
+      "variantes": [
+        "parrainage",
+        "500 signatures",
+        "500 parrainages"
+      ],
+      "definition": "Pour se présenter à la présidentielle, il faut la signature d'au moins 500 élus (maires, parlementaires, conseillers départementaux ou régionaux…) venant d'au moins 30 départements ou collectivités d'outre-mer. Le nom des parrains est rendu public.",
+      "exemple": "En 2022, 12 candidats ont réuni leurs 500 parrainages.",
+      "theme": "election",
+      "sources": [
+        {
+          "nom": "Conseil constitutionnel (site Présidentielle 2022) — Qui peut être candidat à l'élection présidentielle ?",
+          "url": "https://presidentielle2022.conseil-constitutionnel.fr/les-candidats/etre-candidat/etre-candidat-e-a-lelection-presidentielle.html",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Conseil constitutionnel — Élection présidentielle : Laurent Fabius rend publique la liste des candidats",
+          "url": "https://www.conseil-constitutionnel.fr/actualites/election-presidentielle-laurent-fabius-rend-publique-la-liste-des-candidats",
+          "date": "2022-03-07"
+        }
+      ]
+    },
+    {
+      "id": "primaire",
+      "terme": "primaire",
+      "variantes": [
+        "primaires",
+        "primaire ouverte",
+        "élection primaire"
+      ],
+      "definition": "Vote organisé par un parti ou un camp, avant la présidentielle, pour choisir un seul candidat parmi plusieurs. Une primaire est « ouverte » quand tous les électeurs peuvent y participer, souvent en payant une petite somme et en signant une charte.",
+      "exemple": null,
+      "theme": "election",
+      "sources": [
+        {
+          "nom": "Conseil constitutionnel (site Présidentielle 2022) — Le Conseil constitutionnel contrôle-t-il les primaires des partis politiques ?",
+          "url": "https://presidentielle2022.conseil-constitutionnel.fr/l-election/la-campagne/conseil-constitutionnel-controle-t-primaires-partis-politiques.html",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Larousse dictionnaire — primaire",
+          "url": "https://www.larousse.fr/dictionnaires/francais/primaire/63909",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "second-tour",
+      "terme": "second tour",
+      "variantes": [
+        "deuxième tour",
+        "premier tour",
+        "1er tour"
+      ],
+      "definition": "La présidentielle se joue en deux tours. Si personne n'obtient plus de la moitié des voix au premier tour, les deux candidats arrivés en tête s'affrontent au second tour, deux semaines plus tard.",
+      "exemple": "Le 24 avril 2022, Emmanuel Macron a battu Marine Le Pen au second tour, avec 58,55 % des voix.",
+      "theme": "election",
+      "sources": [
+        {
+          "nom": "Conseil constitutionnel — Texte intégral de la Constitution du 4 octobre 1958 en vigueur (art. 7)",
+          "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Conseil constitutionnel — Résultats officiels du second tour de l'élection présidentielle 2022",
+          "url": "https://presidentielle2022.conseil-constitutionnel.fr/les-communiques/resultats-du-second-tour.html",
+          "date": "2022-04-27"
+        }
+      ]
+    },
+    {
+      "id": "campagne-officielle",
+      "terme": "campagne officielle",
+      "variantes": [
+        "campagne électorale officielle"
+      ],
+      "definition": "Les deux dernières semaines avant le premier tour. L'État paie alors les affiches et les programmes envoyés à chaque électeur, et la télévision et la radio doivent donner exactement le même temps de parole à chaque candidat.",
+      "exemple": "En 2022, la campagne officielle s'est ouverte le lundi 28 mars, pour un premier tour le 10 avril.",
+      "theme": "election",
+      "sources": [
+        {
+          "nom": "Conseil constitutionnel (site Présidentielle 2022) — Quel est le calendrier exact de la campagne ?",
+          "url": "https://presidentielle2022.conseil-constitutionnel.fr/l-election/la-campagne/calendrier-exact-de-campagne.html",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "silence-electoral",
+      "terme": "silence électoral",
+      "variantes": [
+        "réserve électorale",
+        "période de réserve"
+      ],
+      "definition": "La veille du vote à minuit et jusqu'à la fermeture des bureaux, les candidats n'ont plus le droit de faire campagne et les médias ne peuvent publier ni sondage ni résultat. Le but : laisser chacun réfléchir sans pression.",
+      "exemple": null,
+      "theme": "election",
+      "sources": [
+        {
+          "nom": "Conseil constitutionnel (site Présidentielle 2022) — Quelles sont les règles concernant la veille et le jour du vote ?",
+          "url": "https://presidentielle2022.conseil-constitutionnel.fr/l-election/la-campagne/quelles-sont-les-regles-concernant-la-veille-et-le-jour-du-vote.html",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Arcom — Présidentielle 2027 : les créateurs de contenus sont-ils aussi concernés ?",
+          "url": "https://www.arcom.fr/espace-professionnel/presidentielle-2027-les-createurs-de-contenus-sont-ils-aussi-concernes",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "sondage",
+      "terme": "sondage",
+      "variantes": [
+        "sondages",
+        "sondage d'opinion",
+        "enquête d'opinion",
+        "Commission des sondages"
+      ],
+      "definition": "Enquête qui interroge un petit groupe de personnes (souvent 1 000 à 2 000), choisies pour ressembler à toute la population, afin d'estimer ce que pensent tous les Français. C'est une photographie à un moment donné, pas une prédiction.",
+      "exemple": null,
+      "theme": "election",
+      "sources": [
+        {
+          "nom": "Commission des sondages — Compétences (Qu'est-ce qu'un sondage d'opinion ?)",
+          "url": "https://www.commission-des-sondages.fr/competences/competences.htm",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "intentions-de-vote",
+      "terme": "intentions de vote",
+      "variantes": [
+        "intention de vote"
+      ],
+      "definition": "Question d'un sondage qui demande pour qui on voterait si l'élection avait lieu le dimanche suivant. Le résultat montre un rapport de force à une date précise : beaucoup d'électeurs changent d'avis avant le vote.",
+      "exemple": null,
+      "theme": "election",
+      "sources": [
+        {
+          "nom": "Commission des sondages — Notice Ifop « Les intentions de vote à l'élection présidentielle » (Ifop-Fiducial pour LCI, Le Figaro et Sud Radio)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+          "date": "2026-12-01"
+        },
+        {
+          "nom": "Commission des sondages — Compétences (Qu'est-ce qu'un sondage d'opinion ?)",
+          "url": "https://www.commission-des-sondages.fr/competences/competences.htm",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "marge-d-erreur",
+      "terme": "marge d'erreur",
+      "variantes": [
+        "marges d'erreur",
+        "marge d'incertitude",
+        "marges d'incertitude"
+      ],
+      "definition": "Écart possible entre le résultat d'un sondage et la réalité, parce qu'on n'interroge qu'une partie de la population. Pour 1 000 personnes interrogées, un score de 10 % veut dire en réalité entre 8,2 % et 11,8 %.",
+      "exemple": null,
+      "theme": "election",
+      "sources": [
+        {
+          "nom": "Commission des sondages — Obligations (art. 2 et 11 de la loi du 19 juillet 1977)",
+          "url": "https://www.commission-des-sondages.fr/oblig/obligations.htm",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Commission des sondages — Notice Ifop « Les intentions de vote à l'élection présidentielle » (Ifop-Fiducial pour LCI, Le Figaro et Sud Radio)",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "barometre",
+      "terme": "baromètre",
+      "variantes": [
+        "baromètres",
+        "cote de popularité",
+        "cote d'adhésion",
+        "cote de confiance"
+      ],
+      "definition": "Sondage répété, souvent chaque mois, avec les mêmes questions, pour suivre l'image des responsables politiques (leur « cote »). Il ne mesure pas les intentions de vote : on peut apprécier quelqu'un sans voter pour lui.",
+      "exemple": null,
+      "theme": "election",
+      "sources": [
+        {
+          "nom": "Larousse dictionnaire — baromètre (sens 2)",
+          "url": "https://www.larousse.fr/dictionnaires/francais/barom%c3%a8tre/8060",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "vote-blanc",
+      "terme": "vote blanc",
+      "variantes": [
+        "votes blancs",
+        "bulletin blanc",
+        "bulletins blancs"
+      ],
+      "definition": "Voter blanc, c'est aller voter mais mettre dans l'urne une enveloppe vide ou un bulletin sans nom. Les votes blancs sont comptés à part, mais ils n'entrent pas dans les « suffrages exprimés » qui servent à calculer les scores.",
+      "exemple": null,
+      "theme": "election",
+      "sources": [
+        {
+          "nom": "Conseil constitutionnel (site Présidentielle 2022) — Comment le vote blanc est-il comptabilisé ?",
+          "url": "https://presidentielle2022.conseil-constitutionnel.fr/le-vote/etre-electeur-et-voter/vote-blanc-comptabilise.html",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Service-Public — Élections politiques : déroulement du scrutin",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34852/5_3",
+          "date": "2025-10-13"
+        }
+      ]
+    },
+    {
+      "id": "abstention",
+      "terme": "abstention",
+      "variantes": [
+        "abstentions",
+        "abstentionniste",
+        "abstentionnistes"
+      ],
+      "definition": "Fait de ne pas aller voter quand on est inscrit sur les listes électorales. Le taux d'abstention est la part des inscrits qui n'ont pas voté. À l'Assemblée, s'abstenir veut dire ne voter ni pour ni contre un texte.",
+      "exemple": "Au second tour de la présidentielle, le 24 avril 2022, l'abstention a atteint 28 %.",
+      "theme": "election",
+      "sources": [
+        {
+          "nom": "Larousse dictionnaire — abstention",
+          "url": "https://www.larousse.fr/dictionnaires/francais/abstention/291",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Conseil constitutionnel — Résultats officiels du second tour de l'élection présidentielle 2022",
+          "url": "https://presidentielle2022.conseil-constitutionnel.fr/les-communiques/resultats-du-second-tour.html",
+          "date": "2022-04-27"
+        }
+      ]
+    },
+    {
+      "id": "elections-legislatives",
+      "terme": "élections législatives",
+      "variantes": [
+        "législatives",
+        "élection législative",
+        "législatives anticipées"
+      ],
+      "definition": "Élections qui désignent les 577 députés de l'Assemblée nationale, en principe tous les cinq ans, quelques semaines après la présidentielle. Elles décident quelle majorité pourra soutenir ou renverser le gouvernement.",
+      "exemple": "Après la dissolution, des législatives anticipées ont eu lieu les 30 juin et 7 juillet 2024.",
+      "theme": "election",
+      "sources": [
+        {
+          "nom": "Assemblée nationale — Fiche de synthèse n°3 : L'élection des députés",
+          "url": "https://www.assemblee-nationale.fr/dyn/synthese/deputes-groupes-parlementaires/l-election-des-deputes",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Élysée — Adresse aux Français du 9 juin 2024",
+          "url": "https://www.elysee.fr/emmanuel-macron/2024/06/09/adresse-aux-francais-4",
+          "date": "2024-06-09"
+        }
+      ]
+    },
+    {
+      "id": "loi-de-finances",
+      "terme": "loi de finances",
+      "variantes": [
+        "lois de finances",
+        "projet de loi de finances",
+        "PLF",
+        "budget de l'État"
+      ],
+      "definition": "Loi votée chaque année par le Parlement qui fixe le budget de l'État : ce qu'il prévoit de dépenser et les impôts qu'il prélève. Le gouvernement la présente à l'automne ; elle doit en principe être adoptée avant le 1er janvier.",
+      "exemple": "Faute de budget voté à temps pour 2025, une « loi spéciale » a été promulguée le 20 décembre 2024, en attendant la loi de finances.",
+      "theme": "economie",
+      "sources": [
+        {
+          "nom": "Assemblée nationale — Fiche de synthèse n°53 : L'examen parlementaire des lois de finances",
+          "url": "https://www.assemblee-nationale.fr/dyn/synthese/fonctionnement-assemblee-nationale/travail-legislatif/l-examen-parlementaire-des-lois-de-finances",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Sénat — Loi spéciale prévue par l'article 45 de la LOLF (loi n° 2024-1188 du 20 décembre 2024)",
+          "url": "https://www.senat.fr/dossier-legislatif/pjl24-207.html",
+          "date": "2024-12-20"
+        }
+      ]
+    },
+    {
+      "id": "deficit-public",
+      "terme": "déficit public",
+      "variantes": [
+        "déficits publics",
+        "déficit",
+        "déficits"
+      ],
+      "definition": "Quand l'État, la Sécurité sociale et les collectivités dépensent plus qu'ils ne reçoivent en un an, la différence est le déficit public. Il faut alors emprunter, ce qui fait grossir la dette. On le compare à la richesse produite (PIB).",
+      "exemple": "En 2025, le déficit public de la France a atteint 152,5 milliards d'euros, soit 5,1 % du PIB, selon l'Insee.",
+      "theme": "economie",
+      "sources": [
+        {
+          "nom": "Insee — Définition : Déficit public (comptabilité nationale)",
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1750",
+          "date": "2021-01-27"
+        },
+        {
+          "nom": "Insee Première n° 2106 — Le compte des administrations publiques en 2025",
+          "url": "https://www.insee.fr/fr/statistiques/8997691",
+          "date": "2026-05-29"
+        }
+      ]
+    },
+    {
+      "id": "dette-publique",
+      "terme": "dette publique",
+      "variantes": [
+        "dettes publiques",
+        "dette",
+        "dette de l'État",
+        "dette de la France"
+      ],
+      "definition": "Total de l'argent emprunté, année après année, par l'État, la Sécurité sociale et les collectivités locales, et pas encore remboursé. Chaque année, il faut aussi payer des intérêts à ceux qui ont prêté.",
+      "exemple": "Fin 2025, la dette publique de la France atteignait 3 460,5 milliards d'euros, soit 115,7 % du PIB, selon l'Insee.",
+      "theme": "economie",
+      "sources": [
+        {
+          "nom": "Insee — Définition : Dette au sens de Maastricht (comptabilité nationale)",
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1091",
+          "date": "2021-09-09"
+        },
+        {
+          "nom": "Insee Première n° 2106 — Le compte des administrations publiques en 2025",
+          "url": "https://www.insee.fr/fr/statistiques/8997691",
+          "date": "2026-05-29"
+        }
+      ]
+    },
+    {
+      "id": "pib",
+      "terme": "PIB",
+      "variantes": [
+        "produit intérieur brut"
+      ],
+      "definition": "Produit intérieur brut : la valeur de toutes les richesses (objets et services) produites dans un pays en un an. Quand le PIB augmente, on parle de croissance ; quand il baisse, de récession.",
+      "exemple": null,
+      "theme": "economie",
+      "sources": [
+        {
+          "nom": "Insee — Définition : Produit intérieur brut aux prix du marché (PIB)",
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1365",
+          "date": "2021-08-20"
+        }
+      ]
+    },
+    {
+      "id": "inflation",
+      "terme": "inflation",
+      "variantes": [
+        "taux d'inflation",
+        "hausse des prix"
+      ],
+      "definition": "Hausse générale et durable des prix. Avec de l'inflation, un même billet de 10 euros permet d'acheter moins de choses qu'avant. En France, c'est l'Insee, l'institut public de la statistique, qui la mesure chaque mois.",
+      "exemple": "En 2022, après le début de la guerre en Ukraine, les prix ont augmenté de 5,2 % en moyenne en France, selon l'Insee.",
+      "theme": "economie",
+      "sources": [
+        {
+          "nom": "Insee — Définition : Inflation",
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1473",
+          "date": "2021-02-09"
+        },
+        {
+          "nom": "Insee — En moyenne en 2022, nette accélération des prix à la consommation",
+          "url": "https://www.insee.fr/fr/statistiques/6688595",
+          "date": "2023-01-13"
+        }
+      ]
+    },
+    {
+      "id": "smic",
+      "terme": "Smic",
+      "variantes": [
+        "salaire minimum",
+        "salaire minimum interprofessionnel de croissance"
+      ],
+      "definition": "Salaire minimum interprofessionnel de croissance : le plus petit salaire horaire qu'un employeur a le droit de verser en France. Il augmente au moins une fois par an, en fonction des prix.",
+      "exemple": null,
+      "theme": "economie",
+      "sources": [
+        {
+          "nom": "Insee — Définition : Salaire minimum de croissance (Smic)",
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1006",
+          "date": "2024-03-08"
+        }
+      ]
+    },
+    {
+      "id": "cotisations-sociales",
+      "terme": "cotisations sociales",
+      "variantes": [
+        "cotisations",
+        "charges sociales",
+        "cotisations patronales",
+        "cotisations salariales"
+      ],
+      "definition": "Sommes prélevées sur les salaires, payées en partie par le salarié et en partie par l'employeur. Elles financent la Sécurité sociale : retraites, assurance maladie, allocations familiales, et aussi l'assurance chômage.",
+      "exemple": null,
+      "theme": "economie",
+      "sources": [
+        {
+          "nom": "Insee — Définition : Cotisations sociales effectives",
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1996",
+          "date": "2021-08-19"
+        }
+      ]
+    },
+    {
+      "id": "tva",
+      "terme": "TVA",
+      "variantes": [
+        "taxe sur la valeur ajoutée"
+      ],
+      "definition": "Taxe sur la valeur ajoutée : un impôt compris dans le prix de presque tout ce qu'on achète. Son taux normal est de 20 % ; il est plus bas pour certains produits, par exemple 5,5 % pour la plupart des aliments.",
+      "exemple": null,
+      "theme": "economie",
+      "sources": [
+        {
+          "nom": "Insee — Définition : Taxe sur la valeur ajoutée (TVA)",
+          "url": "https://www.insee.fr/fr/metadonnees/definition/c1777",
+          "date": "2019-11-14"
+        }
+      ]
+    },
+    {
+      "id": "isf",
+      "terme": "ISF",
+      "variantes": [
+        "impôt sur la fortune",
+        "impôt de solidarité sur la fortune",
+        "IFI",
+        "impôt sur la fortune immobilière"
+      ],
+      "definition": "Impôt de solidarité sur la fortune : un impôt payé chaque année par les ménages les plus riches sur l'ensemble de leurs biens. Il a été remplacé en 2018 par l'IFI, l'impôt sur la fortune immobilière, qui ne porte que sur les logements et terrains.",
+      "exemple": null,
+      "theme": "economie",
+      "sources": [
+        {
+          "nom": "impots.gouv.fr (BOFiP) — PAT - Création de l'impôt sur la fortune immobilière (IFI) (loi de finances pour 2018, art. 31)",
+          "url": "https://bofip.impots.gouv.fr/bofip/11415-PGP.html/identifiant=ACTU-2018-00087",
+          "date": "2018-06-08"
+        },
+        {
+          "nom": "Service-Public — Impôt sur la fortune immobilière (IFI)",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F138",
+          "date": "2026-03-06"
+        }
+      ]
+    },
+    {
+      "id": "securite-sociale",
+      "terme": "Sécurité sociale",
+      "variantes": [
+        "Sécu",
+        "assurance maladie"
+      ],
+      "definition": "Système créé en 1945 qui protège toutes les personnes qui vivent en France face aux risques de la vie : maladie, accidents du travail, vieillesse (retraites), charges de famille.",
+      "exemple": null,
+      "theme": "economie",
+      "sources": [
+        {
+          "nom": "Sécurité sociale (securite-sociale.fr, Direction de la Sécurité sociale) — 3 minutes pour comprendre la Sécu",
+          "url": "https://www.securite-sociale.fr/la-secu-cest-quoi/3-minutes-pour-comprendre",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "retraite-par-repartition",
+      "terme": "retraite par répartition",
+      "variantes": [
+        "système par répartition",
+        "par répartition",
+        "retraite par capitalisation",
+        "capitalisation"
+      ],
+      "definition": "Système où l'argent prélevé sur les salaires de ceux qui travaillent sert directement à payer les pensions des retraités du moment. C'est la base du système français. Dans la retraite par capitalisation, chacun épargne pour sa propre retraite.",
+      "exemple": null,
+      "theme": "economie",
+      "sources": [
+        {
+          "nom": "Sécurité sociale (securite-sociale.fr) — Retraite",
+          "url": "https://www.securite-sociale.fr/la-secu-et-vous/retraite",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "droits-de-douane",
+      "terme": "droits de douane",
+      "variantes": [
+        "droit de douane",
+        "tarifs douaniers",
+        "barrières douanières",
+        "taxes douanières"
+      ],
+      "definition": "Taxes payées sur des produits venus de l'étranger, quand ils entrent dans un pays. Elles rendent ces produits plus chers, pour protéger les entreprises du pays ou pour faire pression sur un autre État.",
+      "exemple": null,
+      "theme": "economie",
+      "sources": [
+        {
+          "nom": "Douane (douane.gouv.fr) — Lexique : Droit(s) de douane",
+          "url": "https://www.douane.gouv.fr/lexique/droits-de-douane",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "libre-echange",
+      "terme": "libre-échange",
+      "variantes": [
+        "libre échange",
+        "accord de libre-échange",
+        "accords de libre-échange",
+        "traité de libre-échange"
+      ],
+      "definition": "Commerce entre pays sans droits de douane ni autres obstacles, ou avec des obstacles réduits. Un accord de libre-échange fixe ces règles entre deux pays ou groupes de pays : il aide les exportateurs mais met en concurrence certains producteurs.",
+      "exemple": null,
+      "theme": "economie",
+      "sources": [
+        {
+          "nom": "Parlement européen — Accords de libre-échange de l'UE : principaux accords et processus de négociation",
+          "url": "https://www.europarl.europa.eu/topics/fr/article/20161014STO47381/accords-de-libre-echange-de-l-ue-principaux-accords-et-processus-de-negociation",
+          "date": "2016-10-19"
+        }
+      ]
+    },
+    {
+      "id": "otan",
+      "terme": "OTAN",
+      "variantes": [
+        "Organisation du traité de l'Atlantique Nord",
+        "Alliance atlantique"
+      ],
+      "definition": "Organisation du traité de l'Atlantique Nord : une alliance militaire créée en 1949, qui réunit 32 pays d'Europe et d'Amérique du Nord, dont la France et les États-Unis. Si l'un d'eux est attaqué, les autres s'engagent à l'aider.",
+      "exemple": "La Suède est devenue membre de l'OTAN le 7 mars 2024.",
+      "theme": "international",
+      "sources": [
+        {
+          "nom": "OTAN (nato.int, version française) — Pays membres de l'OTAN",
+          "url": "https://www.nato.int/cps/fr/natohq/topics_52044.htm",
+          "date": "2024-03-11"
+        },
+        {
+          "nom": "OTAN — Relations avec la Suède",
+          "url": "https://www.nato.int/cps/fr/natolive/topics_52535.htm",
+          "date": "2024-04-02"
+        }
+      ]
+    },
+    {
+      "id": "onu",
+      "terme": "ONU",
+      "variantes": [
+        "Nations unies",
+        "Organisation des Nations unies"
+      ],
+      "definition": "Organisation des Nations unies : créée en 1945, après la Seconde Guerre mondiale, elle réunit 193 pays. Son but est de maintenir la paix, de défendre les droits humains et d'aider au développement. Son siège est à New York.",
+      "exemple": null,
+      "theme": "international",
+      "sources": [
+        {
+          "nom": "Nations Unies (un.org/fr) — À propos de l'ONU",
+          "url": "https://www.un.org/fr/about-us",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "conseil-de-securite",
+      "terme": "Conseil de sécurité",
+      "variantes": [
+        "Conseil de sécurité de l'ONU",
+        "Conseil de sécurité des Nations unies"
+      ],
+      "definition": "Organe de l'ONU chargé de la paix dans le monde. Il compte 15 pays : 5 membres permanents (États-Unis, Chine, Russie, Royaume-Uni, France) et 10 élus pour deux ans. Ses décisions, appelées résolutions, s'imposent aux pays membres.",
+      "exemple": null,
+      "theme": "international",
+      "sources": [
+        {
+          "nom": "Nations Unies — Conseil de sécurité (page d'accueil en français)",
+          "url": "https://main.un.org/securitycouncil/fr",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "droit-de-veto",
+      "terme": "droit de veto",
+      "variantes": [
+        "droits de veto",
+        "veto",
+        "véto"
+      ],
+      "definition": "Pouvoir de bloquer à lui seul une décision. À l'ONU, chacun des cinq membres permanents du Conseil de sécurité peut ainsi empêcher l'adoption d'une résolution.",
+      "exemple": "Le 25 février 2022, la Russie a mis son veto à une résolution qui condamnait son invasion de l'Ukraine.",
+      "theme": "international",
+      "sources": [
+        {
+          "nom": "Nations Unies, bibliothèque Dag Hammarskjöld — Composition du Conseil de sécurité",
+          "url": "https://research.un.org/fr/unmembers/scmembers",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "ONU Info — Conseil de sécurité : projet de résolution déplorant « l'agression » contre l'Ukraine rejeté en raison du veto russe",
+          "url": "https://news.un.org/fr/story/2022/02/1115192",
+          "date": "2022-02-25"
+        }
+      ]
+    },
+    {
+      "id": "casques-bleus",
+      "terme": "Casques bleus",
+      "variantes": [
+        "Casque bleu",
+        "soldats de la paix",
+        "soldat de la paix",
+        "maintien de la paix"
+      ],
+      "definition": "Soldats et policiers envoyés par des pays membres de l'ONU pour surveiller un cessez-le-feu ou protéger des civils dans une zone de conflit. Ils doivent leur nom à leur casque bleu, la couleur de l'ONU, et doivent rester neutres.",
+      "exemple": "Au Liban, une force de Casques bleus de l'ONU, la Finul, est présente depuis mars 1978.",
+      "theme": "international",
+      "sources": [
+        {
+          "nom": "Maintien de la paix des Nations Unies — Qu'est-ce que le maintien de la paix",
+          "url": "https://peacekeeping.un.org/fr/what-is-peacekeeping",
+          "date": "2026-03-28"
+        },
+        {
+          "nom": "ONU, maintien de la paix — Fiche d'information de la FINUL",
+          "url": "https://peacekeeping.un.org/fr/mission/finul",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "union-europeenne",
+      "terme": "Union européenne",
+      "variantes": [
+        "UE",
+        "Vingt-Sept",
+        "les 27"
+      ],
+      "definition": "Union de 27 pays d'Europe, dont la France, qui décident ensemble dans certains domaines : commerce, agriculture, environnement, monnaie (l'euro, pour la plupart d'entre eux)… Ses lois s'appliquent dans tous les pays membres.",
+      "exemple": null,
+      "theme": "international",
+      "sources": [
+        {
+          "nom": "Union européenne (european-union.europa.eu) — Pays de l'UE",
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries_fr",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Union européenne — Objectifs et valeurs",
+          "url": "https://european-union.europa.eu/principles-countries-history/principles-and-values/aims-and-values_fr",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "commission-europeenne",
+      "terme": "Commission européenne",
+      "variantes": [
+        "exécutif européen",
+        "Commission de Bruxelles"
+      ],
+      "definition": "Sorte de gouvernement de l'Union européenne, installé à Bruxelles. Ses 27 commissaires, un par pays, proposent les lois européennes, vérifient qu'elles sont appliquées. Sa présidente est Ursula von der Leyen.",
+      "exemple": null,
+      "theme": "international",
+      "sources": [
+        {
+          "nom": "Union européenne — Commission européenne (fiche institution)",
+          "url": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-commission_fr",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "parlement-europeen",
+      "terme": "Parlement européen",
+      "variantes": [
+        "eurodéputé",
+        "eurodéputés",
+        "eurodéputée",
+        "député européen",
+        "députés européens"
+      ],
+      "definition": "Assemblée élue tous les cinq ans par les citoyens des 27 pays de l'Union européenne. Ses 720 eurodéputés votent les lois européennes et le budget de l'Union. Il siège à Strasbourg et à Bruxelles.",
+      "exemple": "Les dernières élections européennes ont eu lieu du 6 au 9 juin 2024, selon les pays.",
+      "theme": "international",
+      "sources": [
+        {
+          "nom": "Union européenne — Parlement européen (fiche institution)",
+          "url": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-parliament_fr",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "sanctions",
+      "terme": "sanctions internationales",
+      "variantes": [
+        "sanctions",
+        "sanctions économiques",
+        "mesures restrictives"
+      ],
+      "definition": "Mesures prises contre un pays, une entreprise ou une personne pour les pousser à changer de comportement, sans faire la guerre : interdiction de commercer avec eux, gel de leur argent à l'étranger, interdiction de voyager.",
+      "exemple": null,
+      "theme": "international",
+      "sources": [
+        {
+          "nom": "Ministère de l'Europe et des Affaires étrangères (diplomatie.gouv.fr) — Autorités sanctions",
+          "url": "https://www.diplomatie.gouv.fr/fr/autorites-sanctions",
+          "date": "2026-07-16"
+        }
+      ]
+    },
+    {
+      "id": "cessez-le-feu",
+      "terme": "cessez-le-feu",
+      "variantes": [
+        "cessez le feu",
+        "trêve",
+        "trêves"
+      ],
+      "definition": "Accord entre des camps en guerre pour arrêter les combats, au moins pour un temps. Une trêve est en général plus courte, par exemple pour une fête. Ni l'un ni l'autre n'est un accord de paix, qui règle le conflit sur le fond.",
+      "exemple": null,
+      "theme": "international",
+      "sources": [
+        {
+          "nom": "Larousse dictionnaire — cessez-le-feu",
+          "url": "https://www.larousse.fr/dictionnaires/francais/cessez-le-feu/14344",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "espace-schengen",
+      "terme": "espace Schengen",
+      "variantes": [
+        "Schengen",
+        "zone Schengen",
+        "accords de Schengen"
+      ],
+      "definition": "Groupe de 29 pays d'Europe entre lesquels on voyage sans contrôle aux frontières. Un pays peut rétablir des contrôles pour un temps en cas de menace.",
+      "exemple": null,
+      "theme": "international",
+      "sources": [
+        {
+          "nom": "Commission européenne, Migration et affaires intérieures — Schengen area (en anglais)",
+          "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en",
+          "date": "2025-05-27"
+        }
+      ]
+    },
+    {
+      "id": "mercosur",
+      "terme": "Mercosur",
+      "variantes": [
+        "accord UE-Mercosur",
+        "Marché commun du Sud"
+      ],
+      "definition": "Marché commun du Sud : une union commerciale de pays d'Amérique du Sud, dont le Brésil et l'Argentine. Un accord commercial avec l'Union européenne doit faciliter les échanges ; des agriculteurs européens en craignent la concurrence.",
+      "exemple": null,
+      "theme": "international",
+      "sources": [
+        {
+          "nom": "Parlement européen — « Mercosur : les clauses de sauvegarde protégeant l'agriculture de l'UE votées »",
+          "url": "https://www.europarl.europa.eu/news/fr/press-room/20260205IPR33618/",
+          "date": "2026-02-10"
+        },
+        {
+          "nom": "Larousse encyclopédie — Mercosur",
+          "url": "https://www.larousse.fr/encyclopedie/divers/Mercosur/132796",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "dissuasion-nucleaire",
+      "terme": "dissuasion nucléaire",
+      "variantes": [
+        "dissuasion",
+        "force de dissuasion",
+        "force de frappe"
+      ],
+      "definition": "Idée selon laquelle posséder l'arme nucléaire empêche un ennemi d'attaquer, car il risquerait des destructions immenses. En France, seul le président de la République peut décider de l'utiliser.",
+      "exemple": null,
+      "theme": "international",
+      "sources": [
+        {
+          "nom": "Larousse encyclopédie — dissuasion",
+          "url": "https://www.larousse.fr/encyclopedie/divers/dissuasion/44015",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "g20",
+      "terme": "G20",
+      "variantes": [
+        "groupe des Vingt",
+        "sommet du G20"
+      ],
+      "definition": "Groupe de 19 pays parmi les plus riches et les plus peuplés du monde, plus l'Union européenne et l'Union africaine. Leurs dirigeants se réunissent chaque année pour parler d'économie et de grandes crises. Ses décisions ne sont pas obligatoires.",
+      "exemple": "En septembre 2023, à New Delhi, l'Union africaine est devenue membre permanent du G20.",
+      "theme": "international",
+      "sources": [
+        {
+          "nom": "Larousse encyclopédie — Groupe des 20 (G20)",
+          "url": "https://www.larousse.fr/encyclopedie/divers/Groupe_des_20/184549",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Élysée — Déclaration des chefs d'État et de gouvernement du G20 à New Delhi",
+          "url": "https://www.elysee.fr/emmanuel-macron/2023/09/10/declaration-des-chefs-detat-et-de-gouvernement-du-g20-a-new-delhi",
+          "date": "2023-09-10"
+        }
+      ]
+    },
+    {
+      "id": "mise-en-examen",
+      "terme": "mise en examen",
+      "variantes": [
+        "mis en examen",
+        "mises en examen",
+        "juge d'instruction",
+        "juges d'instruction"
+      ],
+      "definition": "Décision d'un juge d'instruction quand il existe des indices graves ou concordants qu'une personne a commis une infraction. Ce n'est pas une condamnation : la personne reste présumée innocente et sera peut-être jugée, peut-être pas.",
+      "exemple": null,
+      "theme": "justice",
+      "sources": [
+        {
+          "nom": "Service-Public — Information judiciaire (instruction)",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1456",
+          "date": "2026-10-08"
+        }
+      ]
+    },
+    {
+      "id": "presomption-d-innocence",
+      "terme": "présomption d'innocence",
+      "variantes": [
+        "présumé innocent",
+        "présumée innocente",
+        "présumés innocents"
+      ],
+      "definition": "Principe selon lequel toute personne soupçonnée ou poursuivie est considérée comme innocente tant qu'un tribunal ne l'a pas définitivement déclarée coupable. Il figure dans la Déclaration des droits de l'homme et du citoyen de 1789.",
+      "exemple": null,
+      "theme": "justice",
+      "sources": [
+        {
+          "nom": "Conseil constitutionnel — Déclaration des droits de l'homme et du citoyen de 1789 (article 9)",
+          "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "ineligibilite",
+      "terme": "inéligibilité",
+      "variantes": [
+        "inéligible",
+        "inéligibles",
+        "peine d'inéligibilité",
+        "peines d'inéligibilité"
+      ],
+      "definition": "Peine qui interdit à une personne condamnée de se présenter à une élection pendant un certain temps. Un juge peut la prononcer pour un crime ou certains délits.",
+      "exemple": null,
+      "theme": "justice",
+      "sources": [
+        {
+          "nom": "Conseil constitutionnel — Décision n° 2025-1129 QPC du 28 mars 2025, communiqué de presse",
+          "url": "https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2025-1129-qpc-du-28-mars-2025-communique-de-presse",
+          "date": "2025-03-28"
+        },
+        {
+          "nom": "Service-Public — Qu'est-ce qu'une peine complémentaire ?",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1406",
+          "date": "2026-04-27"
+        }
+      ]
+    },
+    {
+      "id": "execution-provisoire",
+      "terme": "exécution provisoire",
+      "variantes": [
+        "exécution immédiate"
+      ],
+      "definition": "Décision d'un tribunal d'appliquer une peine tout de suite, sans attendre le résultat d'un éventuel appel. Normalement, faire appel suspend la peine jusqu'au nouveau jugement.",
+      "exemple": null,
+      "theme": "justice",
+      "sources": [
+        {
+          "nom": "Conseil constitutionnel — Décision n° 2025-1175 QPC du 5 décembre 2025",
+          "url": "https://www.conseil-constitutionnel.fr/decision/2025/20251175QPC.htm",
+          "date": "2025-12-05"
+        }
+      ]
+    },
+    {
+      "id": "cour-d-appel",
+      "terme": "cour d'appel",
+      "variantes": [
+        "cours d'appel",
+        "en appel",
+        "faire appel",
+        "fait appel",
+        "procès en appel"
+      ],
+      "definition": "Quand une personne condamnée, ou le procureur, n'est pas d'accord avec un premier jugement, elle peut faire appel : l'affaire est alors rejugée par une cour d'appel, avec d'autres juges. Sa décision peut être différente de la première.",
+      "exemple": null,
+      "theme": "justice",
+      "sources": [
+        {
+          "nom": "Service-Public — Juridictions de recours de l'ordre judiciaire : cour d'appel et Cour de cassation",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2224",
+          "date": "2025-12-10"
+        },
+        {
+          "nom": "Service-Public — Faire appel d'une décision de justice",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1384",
+          "date": "2026-10-01"
+        }
+      ]
+    },
+    {
+      "id": "cour-de-cassation",
+      "terme": "Cour de cassation",
+      "variantes": [
+        "cassation",
+        "pourvoi en cassation",
+        "pourvoi"
+      ],
+      "definition": "Plus haute juridiction de la justice française pour les affaires civiles et pénales. Elle ne rejuge pas les faits : elle vérifie que les juges ont bien appliqué la loi. Sinon, elle annule la décision et l'affaire est en général rejugée.",
+      "exemple": null,
+      "theme": "justice",
+      "sources": [
+        {
+          "nom": "Service-Public — Juridictions de recours de l'ordre judiciaire : cour d'appel et Cour de cassation",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2224",
+          "date": "2025-12-10"
+        },
+        {
+          "nom": "Service-Public — Pourvoi en cassation",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1382",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "qpc",
+      "terme": "QPC",
+      "variantes": [
+        "question prioritaire de constitutionnalité",
+        "questions prioritaires de constitutionnalité"
+      ],
+      "definition": "Question prioritaire de constitutionnalité : pendant un procès, une personne peut soutenir qu'une loi qu'on lui applique est contraire aux droits garantis par la Constitution. Si la question est jugée sérieuse, le Conseil constitutionnel tranche.",
+      "exemple": "Du 1er mars 2010 au 1er novembre 2026, le Conseil constitutionnel a jugé 1 260 QPC.",
+      "theme": "justice",
+      "sources": [
+        {
+          "nom": "Service-Public — Qu'est-ce qu'une question prioritaire de constitutionnalité (QPC) ?",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21088",
+          "date": "2026-11-27"
+        },
+        {
+          "nom": "Conseil constitutionnel — La QPC (chiffres au 1er novembre 2026)",
+          "url": "https://www.conseil-constitutionnel.fr/decisions/la-qpc",
+          "date": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "id": "relaxe",
+      "terme": "relaxe",
+      "variantes": [
+        "relaxé",
+        "relaxée",
+        "relaxés",
+        "relaxées"
+      ],
+      "definition": "Décision d'un tribunal correctionnel qui déclare une personne non coupable des faits qu'on lui reprochait. Elle n'a donc aucune peine. Le procureur peut toutefois faire appel.",
+      "exemple": null,
+      "theme": "justice",
+      "sources": [
+        {
+          "nom": "Larousse dictionnaire — relaxe",
+          "url": "https://www.larousse.fr/dictionnaires/francais/relaxe/67863",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Service-Public — Déroulement d'un procès devant le tribunal correctionnel",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1485",
+          "date": "2026-10-23"
+        }
+      ]
+    },
+    {
+      "id": "parquet",
+      "terme": "parquet",
+      "variantes": [
+        "procureur",
+        "procureure",
+        "procureurs",
+        "ministère public",
+        "parquet national financier",
+        "PNF"
+      ],
+      "definition": "Ensemble des magistrats, appelés procureurs, qui défendent l'intérêt de la société devant la justice. Ils décident des enquêtes et des poursuites et demandent une peine au tribunal. Ils ne jugent pas : ce sont les juges qui décident.",
+      "exemple": null,
+      "theme": "justice",
+      "sources": [
+        {
+          "nom": "Service-Public — Magistrats et autres professionnels de la justice",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2176",
+          "date": "2024-12-12"
+        }
+      ]
+    },
+    {
+      "id": "detournement-de-fonds-publics",
+      "terme": "détournement de fonds publics",
+      "variantes": [
+        "détournements de fonds publics",
+        "détournement d'argent public"
+      ],
+      "definition": "Délit qui consiste, pour une personne qui gère de l'argent public (un élu, un fonctionnaire…), à l'utiliser pour autre chose que ce à quoi il est destiné.",
+      "exemple": null,
+      "theme": "justice",
+      "sources": [
+        {
+          "nom": "Agence française anticorruption (agence-francaise-anticorruption.gouv.fr) — Lexique",
+          "url": "https://www.agence-francaise-anticorruption.gouv.fr/lexique",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "sursis",
+      "terme": "prison avec sursis",
+      "variantes": [
+        "avec sursis",
+        "sursis",
+        "peine avec sursis",
+        "emprisonnement avec sursis"
+      ],
+      "definition": "Peine de prison que la personne condamnée n'effectue pas, sauf si elle commet une nouvelle infraction dans les années qui suivent : le tribunal peut alors décider de la lui faire effectuer. La condamnation est inscrite au casier judiciaire.",
+      "exemple": null,
+      "theme": "justice",
+      "sources": [
+        {
+          "nom": "Service-Public — Sursis",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1531",
+          "date": "2025-10-31"
+        }
+      ]
+    },
+    {
+      "id": "arcom",
+      "terme": "Arcom",
+      "variantes": [
+        "Autorité de régulation de la communication audiovisuelle et numérique",
+        "CSA",
+        "Conseil supérieur de l'audiovisuel"
+      ],
+      "definition": "Autorité de régulation de la communication audiovisuelle et numérique : un organisme public indépendant qui surveille la télévision, la radio et certaines plateformes en ligne. Elle contrôle le temps de parole des candidats. Elle est née de la fusion du CSA et de la Hadopi.",
+      "exemple": null,
+      "theme": "medias",
+      "sources": [
+        {
+          "nom": "Arcom — Découvrir l'Arcom, missions et rôle de l'institution",
+          "url": "https://www.arcom.fr/nous-connaitre/decouvrir-linstitution",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "temps-de-parole",
+      "terme": "temps de parole",
+      "variantes": [
+        "temps d'antenne",
+        "égalité du temps de parole",
+        "équité du temps de parole"
+      ],
+      "definition": "Durée pendant laquelle un candidat et ses soutiens s'expriment à la télévision et à la radio. Avant la présidentielle, l'Arcom impose d'abord l'équité (selon le poids de chacun), puis l'égalité stricte entre tous pendant la campagne officielle.",
+      "exemple": null,
+      "theme": "medias",
+      "sources": [
+        {
+          "nom": "Arcom — Élection présidentielle 2027 (temps de parole)",
+          "url": "https://www.arcom.fr/temps-parole/election/presidentielle/2027",
+          "date": "2026-11-19"
+        },
+        {
+          "nom": "Arcom — Recommandation du 4 novembre 2026 aux services de communication audiovisuelle en vue de l'élection du président de la République",
+          "url": "https://www.arcom.fr/se-documenter/espace-juridique/decisions/recommandation-du-4-novembre-2026-de-larcom-aux-services-de-communication-audiovisuelle-en-vue-de-lelection-du-president-de-la-republique",
+          "date": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "desinformation",
+      "terme": "désinformation",
+      "variantes": [
+        "fausses informations",
+        "fausse information",
+        "fake news",
+        "infox"
+      ],
+      "definition": "Diffusion volontaire de fausses informations pour tromper le public, par exemple pour influencer une élection. Pour s'en protéger : vérifier la source et la date, et chercher si d'autres médias sérieux disent la même chose.",
+      "exemple": null,
+      "theme": "medias",
+      "sources": [
+        {
+          "nom": "CLEMI — FAQ de l'EMI : Quels sont les différents types de fausses informations ?",
+          "url": "https://www.clemi.fr/Retourauxsources/faq-de-lemi-quels-sont-les-differents-types-de-fausses-informations",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "verification-des-faits",
+      "terme": "vérification des faits",
+      "variantes": [
+        "fact-checking",
+        "fact-check",
+        "fact-checkeurs"
+      ],
+      "definition": "Travail de journalistes qui contrôlent si une déclaration, un chiffre ou une image sont exacts, en les comparant à des données officielles et à d'autres sources. Des rubriques comme « Vrai ou faux » de franceinfo ou « Les Vérificateurs » de TF1info en publient régulièrement.",
+      "exemple": null,
+      "theme": "medias",
+      "sources": [
+        {
+          "nom": "Ministère de la Culture — L'esprit critique en questions (5/6) : soixante termes français pour lutter contre la désinformation",
+          "url": "https://www.culture.gouv.fr/actualites/l-esprit-critique-en-questions-5-6-soixante-termes-francais-pour-lutter-contre-la-desinformation",
+          "date": "2024-04-26"
+        },
+        {
+          "nom": "franceinfo — Vrai ou faux : Édouard Philippe est-il le seul Premier ministre à avoir maintenu le déficit à 3 % du PIB ou moins en 20 ans ?",
+          "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-est-il-vrai-qu-edouard-philippe-est-le-seul-premier-ministre-a-avoir-maintenu-le-deficit-a-3-du-pib-ou-moins-en-20-ans_8300544.html",
+          "date": "2026-12-10"
+        },
+        {
+          "nom": "TF1info, Les Vérificateurs — 350 000 personnes concernées et 2 000 décès par an : les chiffres du sans-abrisme de Jean-Luc Mélenchon passés au crible",
+          "url": "https://www.tf1info.fr/politique/elections/presidentielle/verif-presidentielle-2027-350-000-personnes-concernees-et-2000-deces-par-an-les-chiffres-du-sans-abrisme-de-jean-luc-melenchon-passes-au-crible-2480192.html",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "dsa",
+      "terme": "DSA",
+      "variantes": [
+        "règlement sur les services numériques",
+        "Digital Services Act",
+        "législation sur les services numériques"
+      ],
+      "definition": "Règlement européen sur les services numériques (Digital Services Act en anglais). Il oblige les grandes plateformes en ligne à retirer vite les contenus illégaux et à limiter les risques pour leurs utilisateurs, sous peine de lourdes amendes.",
+      "exemple": null,
+      "theme": "medias",
+      "sources": [
+        {
+          "nom": "Arcom — 5 informations à retenir sur le Règlement sur les services numériques (RSN) ou Digital Services Act (DSA)",
+          "url": "https://www.arcom.fr/actualites/5-informations-retenir-sur-le-reglement-sur-les-services-numeriques-rsn-ou-digital-services-act-dsa",
+          "date": "2024-02-16"
+        }
+      ]
+    },
+    {
+      "id": "hypertrucage",
+      "terme": "hypertrucage",
+      "variantes": [
+        "hypertrucages",
+        "deepfake",
+        "deepfakes",
+        "vidéo truquée"
+      ],
+      "definition": "Fausse vidéo, fausse image ou faux enregistrement de voix fabriqué avec l'intelligence artificielle, si réaliste qu'on croit qu'une personne a vraiment dit ou fait quelque chose. En anglais : deepfake.",
+      "exemple": null,
+      "theme": "medias",
+      "sources": [
+        {
+          "nom": "CNIL — Hypertrucage (deepfake) : comment se protéger et signaler les contenus illicites ?",
+          "url": "https://www.cnil.fr/fr/hypertrucage-deepfake",
+          "date": "2026-02-03"
+        },
+        {
+          "nom": "Larousse dictionnaire — deepfake",
+          "url": "https://www.larousse.fr/dictionnaires/francais/deepfake/192473",
+          "date": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

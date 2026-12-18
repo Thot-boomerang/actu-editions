@@ -1,0 +1,727 @@
+{
+  "schema_version": 1,
+  "mis_a_jour": "2026-12-18T10:09:11+01:00",
+  "premier_tour": {
+    "date": "2027-04-18",
+    "statut": "prevu",
+    "sources": [
+      {
+        "nom": "Service-Public.fr — Élection présidentielle de 2027 (mis à jour le 10 décembre 2026)",
+        "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=fr",
+        "date": "2026-12-10"
+      },
+      {
+        "nom": "franceinfo — La majorité des candidats ont plaidé pour un changement des dates de scrutin face au ministre de l'Intérieur",
+        "url": "https://www.franceinfo.fr/elections/la-majorite-des-candidats-a-l-election-presidentielle-ont-plaide-pour-un-changement-des-dates-de-scrutin-face-au-ministre-de-l-interieur_8331420.html",
+        "date": "2026-12-16"
+      }
+    ]
+  },
+  "second_tour": {
+    "date": "2027-05-02",
+    "statut": "prevu",
+    "sources": [
+      {
+        "nom": "Service-Public.fr — Élection présidentielle de 2027 (mis à jour le 10 décembre 2026)",
+        "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=fr",
+        "date": "2026-12-10"
+      },
+      {
+        "nom": "franceinfo — La majorité des candidats ont plaidé pour un changement des dates de scrutin face au ministre de l'Intérieur",
+        "url": "https://www.franceinfo.fr/elections/la-majorite-des-candidats-a-l-election-presidentielle-ont-plaide-pour-un-changement-des-dates-de-scrutin-face-au-ministre-de-l-interieur_8331420.html",
+        "date": "2026-12-16"
+      }
+    ]
+  },
+  "evenements": [
+    {
+      "id": "2026-08-27-debat-medef",
+      "date": "2026-08-27",
+      "heure": null,
+      "precision": "jour",
+      "titre": "Premier débat de la campagne, devant le patronat (Medef)",
+      "type": "debat",
+      "texte": "Sept candidats ou futurs candidats débattent pendant plus de deux heures, à l'université d'été du Medef, l'organisation des patrons : dette publique, retraites, coût du travail.",
+      "candidats": [
+        "bruno-retailleau",
+        "edouard-philippe",
+        "raphael-glucksmann",
+        "jean-luc-melenchon",
+        "marine-le-pen",
+        "gabriel-attal",
+        "marine-tondelier"
+      ],
+      "sources": [
+        {
+          "nom": "Public Sénat — Dette, retraites, fiscalité… que retenir du premier débat des candidats à l'élection présidentielle ?",
+          "url": "https://www.publicsenat.fr/actualites/politique/dette-retraites-fiscalite-que-retenir-du-premier-debat-des-candidats-a-lelection-presidentielle",
+          "date": "2026-08-27"
+        },
+        {
+          "nom": "LCP — Présidentielle 2027 : ce qu'il faut retenir du débat entre les candidats devant le Medef",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qu-il-faut-retenir-du-premier-debat-entre-les-candidats-440670",
+          "date": "2026-08-27"
+        }
+      ]
+    },
+    {
+      "id": "2026-09-06-roussel-candidat",
+      "date": "2026-09-06",
+      "heure": null,
+      "precision": "jour",
+      "titre": "Fabien Roussel annonce sa candidature pour le Parti communiste",
+      "type": "campagne",
+      "texte": "Le secrétaire national du Parti communiste français (PCF) annonce sur TF1 qu'il sera candidat. Le PCF aura donc son propre candidat au premier tour.",
+      "candidats": [
+        "fabien-roussel"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Le communiste Fabien Roussel officialise sa candidature à l'élection présidentielle de 2027",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/le-communiste-fabien-roussel-officialise-sa-candidature-a-l-election-presidentielle-de-2027-pour-defendre-un-projet-de-rupture_8179856.html",
+          "date": "2026-09-06"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-11-primaire-gauche",
+      "date": "2026-10-11",
+      "heure": "18:00",
+      "precision": "jour",
+      "titre": "Primaire de la gauche sociale-démocrate : Raphaël Glucksmann l'emporte",
+      "type": "parti",
+      "texte": "Après un vote en ligne, Raphaël Glucksmann gagne dès le premier tour avec 66,17 % des voix. Il devient le candidat du Parti socialiste, de Place publique et de leurs alliés.",
+      "candidats": [
+        "raphael-glucksmann"
+      ],
+      "sources": [
+        {
+          "nom": "LCP — Primaire socialiste : vainqueur dès le 1er tour, Raphaël Glucksmann sera le candidat de la gauche sociale-démocrate",
+          "url": "https://lcp.fr/actualites/primaire-socialiste-vainqueur-des-le-1er-tour-raphael-glucksmann-sera-le-candidat-de-la",
+          "date": "2026-10-11"
+        },
+        {
+          "nom": "Public Sénat — Primaire de la gauche : Raphaël Glucksmann remporte le scrutin dès le premier tour",
+          "url": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-gauche-raphael-glucksmann-plie-le-match-et-remporte-le-scrutin-des-le-premier-tour-avec-66",
+          "date": "2026-10-11"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-14-polony-candidate",
+      "date": "2026-10-14",
+      "heure": null,
+      "precision": "jour",
+      "titre": "Natacha Polony annonce sa candidature",
+      "type": "campagne",
+      "texte": "La journaliste et essayiste annonce sur France Inter qu'elle se présente. Comme tous les candidats, elle doit réunir 500 parrainages d'élus.",
+      "candidats": [
+        "natacha-polony"
+      ],
+      "sources": [
+        {
+          "nom": "LCP — Natacha Polony annonce sa candidature à l'élection présidentielle",
+          "url": "https://lcp.fr/actualites/natacha-polony-annonce-sa-candidature-a-l-election-presidentielle-443808",
+          "date": "2026-10-14"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-24-congres-rn",
+      "date": "2026-10-24",
+      "heure": null,
+      "precision": "jour",
+      "titre": "Congrès du RN à Orléans : Jordan Bardella réélu président du parti",
+      "type": "parti",
+      "texte": "Seul candidat, Jordan Bardella est réélu président du Rassemblement national avec 98,98 % des voix. Marine Le Pen reste la candidate du parti à la présidentielle.",
+      "candidats": [
+        "jordan-bardella"
+      ],
+      "sources": [
+        {
+          "nom": "France 24 — Jordan Bardella réélu président du RN avec 98,98 % des voix",
+          "url": "https://www.france24.com/fr/france/20261024-jordan-bardella-r%C3%A9%C3%A9lu-pr%C3%A9sident-du-rn-avec-98-98-des-voix",
+          "date": "2026-10-24"
+        },
+        {
+          "nom": "LCP — Jordan Bardella à Matignon : Marine Le Pen réaffirme son choix, les militants du RN applaudissent",
+          "url": "https://lcp.fr/actualites/jordan-bardella-a-matignon-marine-le-pen-reaffirme-son-choix-les-militants-du-rn",
+          "date": "2026-10-25"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-25-meeting-rn-orleans",
+      "date": "2026-10-25",
+      "heure": null,
+      "precision": "jour",
+      "titre": "Premier grand meeting de campagne du RN, à Orléans",
+      "type": "campagne",
+      "texte": "Au lendemain du congrès, Marine Le Pen et Jordan Bardella tiennent le premier grand meeting du Rassemblement national pour la présidentielle.",
+      "candidats": [
+        "marine-le-pen",
+        "jordan-bardella"
+      ],
+      "sources": [
+        {
+          "nom": "LCP — Jordan Bardella à Matignon : Marine Le Pen réaffirme son choix, les militants du RN applaudissent",
+          "url": "https://lcp.fr/actualites/jordan-bardella-a-matignon-marine-le-pen-reaffirme-son-choix-les-militants-du-rn",
+          "date": "2026-10-25"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-07-programme-lfi",
+      "date": "2026-11-07",
+      "heure": null,
+      "precision": "jour",
+      "titre": "La France insoumise présente son programme au Bourget",
+      "type": "campagne",
+      "texte": "Lors d'un grand meeting, LFI dévoile la nouvelle édition de son programme, « L'Avenir en commun », que défendra Jean-Luc Mélenchon.",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "sources": [
+        {
+          "nom": "Public Sénat — « Il est l'heure de tout changer » : au Bourget, LFI met en scène sa « nouvelle France »",
+          "url": "https://www.publicsenat.fr/actualites/politique/il-est-lheure-de-tout-changer-au-bourget-lfi-met-en-scene-sa-nouvelle-france",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-09-riner-candidat",
+      "date": "2026-11-09",
+      "heure": null,
+      "precision": "jour",
+      "titre": "Teddy Riner annonce sa candidature",
+      "type": "campagne",
+      "texte": "Le judoka, quintuple champion olympique, annonce qu'il est candidat. Comme tous les candidats, il doit réunir 500 parrainages d'élus.",
+      "candidats": [
+        "teddy-riner"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — « La résignation n'est pas une option » : Teddy Riner annonce sa candidature à l'élection présidentielle 2027",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/la-resignation-n-est-pas-une-option-teddy-riner-annonce-sa-candidature-a-l-election-presidentielle-2027_8274359.html",
+          "date": "2026-11-09"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-10-zemmour-candidat",
+      "date": "2026-11-10",
+      "heure": null,
+      "precision": "jour",
+      "titre": "Éric Zemmour officialise sa candidature",
+      "type": "campagne",
+      "texte": "Le président de Reconquête confirme au journal télévisé de TF1 qu'il est candidat à la présidentielle.",
+      "candidats": [
+        "eric-zemmour"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Éric Zemmour, leader du parti d'extrême droite Reconquête, officialise sa candidature à l'élection présidentielle de 2027",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/eric-zemmour-leader-du-parti-d-extreme-droite-reconquete-officialise-sa-candidature-a-la-presidentielle_8276858.html",
+          "date": "2026-11-10"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-16-debat-tf1-lci",
+      "date": "2026-11-16",
+      "heure": null,
+      "precision": "jour",
+      "titre": "Deuxième grand débat, sur TF1 et LCI, avec les Restos du Cœur",
+      "type": "debat",
+      "texte": "Cinq candidats répondent à des bénévoles et à des personnes aidées par l'association, sur la solidarité, le pouvoir d'achat et la précarité.",
+      "candidats": [
+        "gabriel-attal",
+        "bruno-retailleau",
+        "jean-luc-melenchon",
+        "raphael-glucksmann",
+        "marine-le-pen"
+      ],
+      "sources": [
+        {
+          "nom": "TF1info — Débat sur TF1/LCI avec les Restos du Cœur : nous avons vérifié les propos des candidats",
+          "url": "https://www.tf1info.fr/politique/elections/presidentielle/verif-debat-sur-tf1-lci-en-association-avec-les-restos-du-coeur-salaries-au-smic-impots-aides-aux-associations-nous-avons-verifie-les-inexactitudes-des-candidats-au-sujet-de-la-precarite-2476393.html",
+          "date": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-18-programme-philippe-1",
+      "date": "2026-11-18",
+      "heure": null,
+      "precision": "jour",
+      "titre": "Édouard Philippe présente la première partie de son programme",
+      "type": "campagne",
+      "texte": "Le candidat d'Horizons présente à Paris le « volume 1 » de son programme présidentiel. Une deuxième partie est annoncée pour janvier.",
+      "candidats": [
+        "edouard-philippe"
+      ],
+      "sources": [
+        {
+          "nom": "LCP — Présidentielle 2027 : Édouard Philippe promet des réformes « radicales » pour relancer sa campagne",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa",
+          "date": "2026-11-18"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-20-villepin-candidat",
+      "date": "2026-11-20",
+      "heure": null,
+      "precision": "jour",
+      "titre": "Dominique de Villepin déclare sa candidature",
+      "type": "campagne",
+      "texte": "L'ancien Premier ministre annonce sa candidature lors d'une conférence de presse à Paris. Il doit encore réunir ses 500 parrainages.",
+      "candidats": [
+        "dominique-de-villepin"
+      ],
+      "sources": [
+        {
+          "nom": "LCP — Présidentielle 2027 : Dominique de Villepin officiellement candidat à l'Élysée",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-21-meeting-zemmour-toulon",
+      "date": "2026-11-21",
+      "heure": null,
+      "precision": "jour",
+      "titre": "Éric Zemmour lance sa campagne par un meeting à Toulon",
+      "type": "campagne",
+      "texte": "Onze jours après sa déclaration de candidature, le président de Reconquête tient son premier meeting de campagne, dans le Var.",
+      "candidats": [
+        "eric-zemmour"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Éric Zemmour lors de son premier meeting de campagne présidentielle",
+          "url": "https://www.franceinfo.fr/elections/je-serai-le-candidat-de-la-liberte-de-pensee-de-parler-de-dire-ce-que-vous-voyez-clame-eric-zemmour-lors-de-son-premier-meeting-de-campagne-presidentielle_8294024.html",
+          "date": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-meeting-glucksmann-paris",
+      "date": "2026-12-06",
+      "heure": null,
+      "precision": "jour",
+      "titre": "Premier grand meeting de Raphaël Glucksmann, à Paris",
+      "type": "campagne",
+      "texte": "Deux mois après sa victoire à la primaire, le candidat du PS et de Place publique tient son premier grand meeting de campagne.",
+      "candidats": [
+        "raphael-glucksmann"
+      ],
+      "sources": [
+        {
+          "nom": "Public Sénat — « Jupiter c'est fini, place au collectif » : Raphaël Glucksmann réussit son premier grand meeting de campagne",
+          "url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-meeting-roussel-avion",
+      "date": "2026-12-06",
+      "heure": null,
+      "precision": "jour",
+      "titre": "Premier grand meeting de Fabien Roussel, à Avion (Pas-de-Calais)",
+      "type": "campagne",
+      "texte": "Le candidat communiste tient son premier grand meeting de campagne et appelle à une gauche qui « sache rassembler ».",
+      "candidats": [
+        "fabien-roussel"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — « Il nous faut une gauche qui sache rassembler », plaide Fabien Roussel pour son premier grand meeting de campagne",
+          "url": "https://www.franceinfo.fr/elections/il-nous-faut-une-gauche-qui-sache-rassembler-plaide-le-communiste-fabien-roussel-pour-son-premier-grand-meeting-de-campagne_8317218.html",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-decret-parrainages",
+      "date": "2026-12-09",
+      "heure": null,
+      "precision": "jour",
+      "titre": "Un décret permet d'envoyer les parrainages par internet",
+      "type": "officiel",
+      "texte": "Le Conseil des ministres adopte un décret : à partir du 1er janvier 2027, les élus pourront envoyer leur parrainage au Conseil constitutionnel par internet. Il ne fixe pas encore les dates du vote.",
+      "candidats": [],
+      "sources": [
+        {
+          "nom": "Élysée — Compte rendu du Conseil des ministres du 9 décembre 2026",
+          "url": "https://www.elysee.fr/emmanuel-macron/2026/12/09/compte-rendu-du-conseil-des-ministres-du-9-decembre-2026",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-meeting-lisnard-lyon",
+      "date": "2026-12-13",
+      "heure": null,
+      "precision": "jour",
+      "titre": "Premier grand meeting de David Lisnard, près de Lyon",
+      "type": "campagne",
+      "texte": "Le candidat de Nouvelle Énergie réunit ses soutiens au parc des expositions Eurexpo, à Chassieu. Il y annonce plusieurs mesures, sans présenter encore de programme complet.",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "sources": [
+        {
+          "nom": "Public Sénat — Présidentielle 2027 : devant 15 000 personnes réunies à Lyon, David Lisnard se pose en candidat du bon sens",
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-devant-15-000-personnes-reunies-a-lyon-david-lisnard-denonce-la-violence-et-le-neoracisme-de-lextreme-gauche-et-se-pose-en-candidat-du-bon-sens",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-ecologistes-melenchon",
+      "date": "2026-12-13",
+      "heure": "10:00",
+      "precision": "jour",
+      "titre": "Les adhérents écologistes approuvent à 67 % le soutien à Mélenchon",
+      "type": "parti",
+      "texte": "Après un vote en ligne, Les Écologistes approuvent l'accord avec La France insoumise. Marine Tondelier ne sera pas candidate et son parti soutiendra Jean-Luc Mélenchon.",
+      "candidats": [
+        "marine-tondelier",
+        "jean-luc-melenchon"
+      ],
+      "sources": [
+        {
+          "nom": "Public Sénat — Présidentielle : 67 % des adhérents écologistes approuvent la coalition avec LFI et Jean-Luc Mélenchon",
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+          "date": "2026-12-13"
+        },
+        {
+          "nom": "franceinfo — Les militants des Écologistes approuvent à 67 % le ralliement à Jean-Luc Mélenchon",
+          "url": "https://www.franceinfo.fr/elections/les-militants-des-ecologistes-approuvent-a-67-le-ralliement-a-jean-luc-melenchon-pour-la-presidentielle_8327481.html",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-pas-de-primaire-droite",
+      "date": "2026-12-14",
+      "heure": null,
+      "precision": "jour",
+      "titre": "Gabriel Attal constate que la primaire de la droite et du centre n'aura pas lieu",
+      "type": "parti",
+      "texte": "Dans un entretien au Figaro, Gabriel Attal, candidat de Renaissance, prend acte qu'il n'y aura pas de primaire entre les candidats de la droite et du centre. Il reste candidat.",
+      "candidats": [
+        "gabriel-attal",
+        "edouard-philippe",
+        "bruno-retailleau",
+        "david-lisnard"
+      ],
+      "sources": [
+        {
+          "nom": "LCP — Présidentielle : Gabriel Attal prend acte que la primaire n'aura pas lieu et maintient sa candidature",
+          "url": "https://lcp.fr/actualites/presidentielle-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-consultation-dates",
+      "date": "2026-12-15",
+      "heure": null,
+      "precision": "jour",
+      "titre": "Le ministre de l'Intérieur consulte les partis sur les dates du vote",
+      "type": "officiel",
+      "texte": "Laurent Nuñez reçoit les partis. Une très large majorité veut avancer le vote aux 11 et 25 avril, à cause du 1er-Mai. Seuls les communistes et les insoumis s'accommodent du 18 avril et du 2 mai.",
+      "candidats": [],
+      "sources": [
+        {
+          "nom": "franceinfo — La majorité des candidats ont plaidé pour un changement des dates de scrutin face au ministre de l'Intérieur",
+          "url": "https://www.franceinfo.fr/elections/la-majorite-des-candidats-a-l-election-presidentielle-ont-plaide-pour-un-changement-des-dates-de-scrutin-face-au-ministre-de-l-interieur_8331420.html",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "franceinfo — Vers de nouvelles dates pour la présidentielle ? Pourquoi les partis reçus par Laurent Nuñez sont divisés",
+          "url": "https://www.franceinfo.fr/elections/vers-de-nouvelles-dates-pour-la-presidentielle-on-vous-explique-pourquoi-les-partis-recus-ce-mardi-par-laurent-nunez-sont-divises-sur-le-calendrier_8328471.html",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-l-apres-melenchon",
+      "date": "2026-12-17",
+      "heure": null,
+      "precision": "jour",
+      "titre": "L'Après, mouvement d'anciens insoumis, appelle à voter Mélenchon",
+      "type": "parti",
+      "texte": "Après une consultation de ses adhérents, le mouvement fondé notamment par Clémentine Autain appelle à voter pour Jean-Luc Mélenchon, « sans taire » ses critiques.",
+      "candidats": [
+        "clementine-autain",
+        "jean-luc-melenchon"
+      ],
+      "sources": [
+        {
+          "nom": "France 24 (AFP) — Les anciens Insoumis de l'Après appellent à voter Mélenchon pour la présidentielle",
+          "url": "https://www.france24.com/fr/info-en-continu/20261217-les-anciens-insoumis-de-l-apr%C3%A8s-appellent-%C3%A0-voter-m%C3%A9lenchon-pour-la-pr%C3%A9sidentielle",
+          "date": "2026-12-17"
+        },
+        {
+          "nom": "Le Figaro — Autain, Corbière, Garrido… Les anciens Insoumis, « purgés » de LFI, se rangent quand même derrière Mélenchon",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/autain-corbiere-garrido-les-anciens-insoumis-purges-de-lfi-se-rangent-quand-meme-derriere-melenchon-20261217",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-parrainages-internet",
+      "date": "2027-01-01",
+      "heure": null,
+      "precision": "jour",
+      "titre": "Les élus peuvent envoyer leur parrainage par internet",
+      "type": "officiel",
+      "texte": "À partir de ce jour, les maires et les autres élus peuvent transmettre leur parrainage au Conseil constitutionnel par internet, en plus du courrier. Il en faut 500 pour être candidat.",
+      "candidats": [],
+      "sources": [
+        {
+          "nom": "Élysée — Compte rendu du Conseil des ministres du 9 décembre 2026",
+          "url": "https://www.elysee.fr/emmanuel-macron/2026/12/09/compte-rendu-du-conseil-des-ministres-du-9-decembre-2026",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-programme-philippe-2",
+      "date": "2027-01-01",
+      "heure": null,
+      "precision": "mois",
+      "titre": "Édouard Philippe annonce la deuxième partie de son programme",
+      "type": "campagne",
+      "texte": "Après le « volume 1 » de novembre, le candidat d'Horizons donne rendez-vous en janvier pour une seconde partie, consacrée notamment à la culture, au sport et à la santé.",
+      "candidats": [
+        "edouard-philippe"
+      ],
+      "sources": [
+        {
+          "nom": "Public Sénat — Édouard Philippe présente son projet",
+          "url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+          "date": "2026-11-18"
+        },
+        {
+          "nom": "LCP — Présidentielle 2027 : Édouard Philippe promet des réformes « radicales » pour relancer sa campagne",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa",
+          "date": "2026-11-18"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-choix-dates-scrutin",
+      "date": "2027-01-01",
+      "heure": null,
+      "precision": "a_confirmer",
+      "titre": "Le gouvernement doit trancher les dates du vote (janvier)",
+      "type": "officiel",
+      "texte": "Le gouvernement doit dire si le vote reste aux 18 avril et 2 mai ou s'il est avancé aux 11 et 25 avril. Les dates ne seront officielles qu'avec le décret qui convoque les électeurs.",
+      "candidats": [],
+      "sources": [
+        {
+          "nom": "franceinfo — La majorité des candidats ont plaidé pour un changement des dates de scrutin face au ministre de l'Intérieur",
+          "url": "https://www.franceinfo.fr/elections/la-majorite-des-candidats-a-l-election-presidentielle-ont-plaide-pour-un-changement-des-dates-de-scrutin-face-au-ministre-de-l-interieur_8331420.html",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "franceinfo — Vers de nouvelles dates pour la présidentielle ? Pourquoi les partis reçus par Laurent Nuñez sont divisés",
+          "url": "https://www.franceinfo.fr/elections/vers-de-nouvelles-dates-pour-la-presidentielle-on-vous-explique-pourquoi-les-partis-recus-ce-mardi-par-laurent-nunez-sont-divises-sur-le-calendrier_8328471.html",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-decision-hollande",
+      "date": "2027-01-01",
+      "heure": null,
+      "precision": "a_confirmer",
+      "titre": "François Hollande doit dire fin janvier s'il est candidat",
+      "type": "campagne",
+      "texte": "L'ancien président, qui n'est pas candidat à ce jour, a plusieurs fois repoussé sa décision. Il dit maintenant qu'il tranchera à la fin du mois de janvier.",
+      "candidats": [
+        "francois-hollande"
+      ],
+      "sources": [
+        {
+          "nom": "Public Sénat — « Il n'a pas besoin que Glucksmann trébuche » : François Hollande lorgne sur le centre pour revenir dans le jeu",
+          "url": "https://www.publicsenat.fr/actualites/politique/il-na-pas-besoin-que-glucksmann-trebuche-francois-hollande-lorgne-sur-le-centre-pour-revenir-dans-le-jeu",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-04-arcom-equite",
+      "date": "2027-01-04",
+      "heure": null,
+      "precision": "jour",
+      "titre": "Temps de parole : les médias doivent appliquer l'équité",
+      "type": "officiel",
+      "texte": "Selon les règles de l'Arcom, télévisions et radios donnent aux candidats un temps de parole proportionnel à leur poids : résultats passés, sondages, dynamique de campagne.",
+      "candidats": [],
+      "sources": [
+        {
+          "nom": "Arcom — Élection présidentielle 2027 : temps de parole",
+          "url": "https://www.arcom.fr/temps-parole/election/presidentielle/2027",
+          "date": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-12-debat-droite-centre",
+      "date": "2027-01-12",
+      "heure": null,
+      "precision": "a_confirmer",
+      "titre": "Débat proposé entre les candidats de la droite et du centre",
+      "type": "debat",
+      "texte": "187 parlementaires appellent les candidats de la droite et du centre à débattre le 12 janvier. Édouard Philippe, Gabriel Attal et Bruno Retailleau ont accepté, David Lisnard non. Lieu et chaîne pas connus.",
+      "candidats": [
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau",
+        "david-lisnard"
+      ],
+      "sources": [
+        {
+          "nom": "Public Sénat — Primaire de la droite et du centre : Gabriel Attal dénonce une « situation bloquée »",
+          "url": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-et-du-centre-gabriel-attal-denonce-une-situation-bloquee",
+          "date": "2026-12-07"
+        },
+        {
+          "nom": "franceinfo — « Débattons, on a du commun », répond Édouard Philippe à la proposition d'un débat des candidats de la droite et du centre",
+          "url": "https://www.franceinfo.fr/elections/debattons-on-a-du-commun-repond-edouard-philippe-a-la-proposition-d-un-debat-des-candidats-de-la-droite-et-du-centre_8317164.html",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "2027-03-12-fin-parrainages",
+      "date": "2027-03-12",
+      "heure": "18:00",
+      "precision": "a_confirmer",
+      "titre": "Date limite d'envoi des 500 parrainages",
+      "type": "officiel",
+      "texte": "Les parrainages des élus doivent arriver au Conseil constitutionnel avant cette heure : sans 500 signatures, pas de candidature. Cette date vaut pour un premier tour le 18 avril ; elle serait avancée si le vote l'est.",
+      "candidats": [],
+      "sources": [
+        {
+          "nom": "Public Sénat — Présidentielle 2027 : quel est le dernier décompte des candidats déjà sur la ligne de départ ?",
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart",
+          "date": "2026-09-18"
+        },
+        {
+          "nom": "LCP — Présidentielle 2027 : où en sont les candidats dans leur récolte des 500 parrainages ?",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-ou-en-sont-les-candidats-dans-leur-recolte-des-500-parrainages",
+          "date": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "id": "2027-03-16-arcom-equite-renforcee",
+      "date": "2027-03-16",
+      "heure": null,
+      "precision": "a_confirmer",
+      "titre": "Temps de parole : début de l'équité renforcée",
+      "type": "officiel",
+      "texte": "Les règles de l'Arcom se durcissent : temps de parole toujours proportionnel, mais à des heures d'écoute comparables pour chaque candidat. Date fixée pour un premier tour le 18 avril.",
+      "candidats": [],
+      "sources": [
+        {
+          "nom": "Arcom — Élection présidentielle 2027 : temps de parole",
+          "url": "https://www.arcom.fr/temps-parole/election/presidentielle/2027",
+          "date": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "2027-04-05-arcom-egalite",
+      "date": "2027-04-05",
+      "heure": null,
+      "precision": "a_confirmer",
+      "titre": "Temps de parole : égalité stricte entre les candidats",
+      "type": "officiel",
+      "texte": "Jusqu'au 16 avril, tous les candidats ont droit au même temps de parole à la télévision et à la radio, selon les règles de l'Arcom. Date fixée pour un premier tour le 18 avril.",
+      "candidats": [],
+      "sources": [
+        {
+          "nom": "Arcom — Élection présidentielle 2027 : temps de parole",
+          "url": "https://www.arcom.fr/temps-parole/election/presidentielle/2027",
+          "date": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "2027-04-18-premier-tour",
+      "date": "2027-04-18",
+      "heure": null,
+      "precision": "a_confirmer",
+      "titre": "Premier tour de l'élection présidentielle (date prévue)",
+      "type": "officiel",
+      "texte": "Le gouvernement a annoncé le premier tour pour le dimanche 18 avril. Ce n'est pas encore officiel : il pourrait être avancé au 11 avril. Le décret qui convoque les électeurs fixera la date.",
+      "candidats": [],
+      "sources": [
+        {
+          "nom": "Service-Public.fr — Élection présidentielle de 2027 (mis à jour le 10 décembre 2026)",
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=fr",
+          "date": "2026-12-10"
+        },
+        {
+          "nom": "franceinfo — La majorité des candidats ont plaidé pour un changement des dates de scrutin face au ministre de l'Intérieur",
+          "url": "https://www.franceinfo.fr/elections/la-majorite-des-candidats-a-l-election-presidentielle-ont-plaide-pour-un-changement-des-dates-de-scrutin-face-au-ministre-de-l-interieur_8331420.html",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "2027-05-02-second-tour",
+      "date": "2027-05-02",
+      "heure": null,
+      "precision": "a_confirmer",
+      "titre": "Second tour de l'élection présidentielle (date prévue)",
+      "type": "officiel",
+      "texte": "Le second tour est annoncé pour le dimanche 2 mai, deux semaines après le premier. Il pourrait être avancé au 25 avril. La date deviendra officielle avec le décret de convocation.",
+      "candidats": [],
+      "sources": [
+        {
+          "nom": "Service-Public.fr — Élection présidentielle de 2027 (mis à jour le 10 décembre 2026)",
+          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=fr",
+          "date": "2026-12-10"
+        },
+        {
+          "nom": "franceinfo — La majorité des candidats ont plaidé pour un changement des dates de scrutin face au ministre de l'Intérieur",
+          "url": "https://www.franceinfo.fr/elections/la-majorite-des-candidats-a-l-election-presidentielle-ont-plaide-pour-un-changement-des-dates-de-scrutin-face-au-ministre-de-l-interieur_8331420.html",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "2027-05-14-fin-mandat-macron",
+      "date": "2027-05-14",
+      "heure": null,
+      "precision": "jour",
+      "titre": "Fin du mandat d'Emmanuel Macron",
+      "type": "officiel",
+      "texte": "Le quinquennat commencé le 14 mai 2022 se termine ce jour-là, quelle que soit la date du vote. Emmanuel Macron, qui a fait deux mandats de suite, ne peut pas se représenter.",
+      "candidats": [],
+      "sources": [
+        {
+          "nom": "LCP — Pourquoi la présidentielle 2027 se jouera entre le 11 avril et le 2 mai",
+          "url": "https://lcp.fr/actualites/pourquoi-la-presidentielle-2027-se-jouera-entre-le-11-avril-et-le-2-mai-434190",
+          "date": "2026-03-26"
+        },
+        {
+          "nom": "franceinfo — Vers de nouvelles dates pour la présidentielle ? Pourquoi les partis reçus par Laurent Nuñez sont divisés",
+          "url": "https://www.franceinfo.fr/elections/vers-de-nouvelles-dates-pour-la-presidentielle-on-vous-explique-pourquoi-les-partis-recus-ce-mardi-par-laurent-nunez-sont-divises-sur-le-calendrier_8328471.html",
+          "date": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}
