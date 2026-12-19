@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "mis_a_jour": "2026-12-19T08:45:00+01:00",
+  "profils": [
+    {
+      "id": "social-ecologiste-europeen",
+      "nom": "Social-écologiste pro-européen",
+      "description": "Tu veux que l'État corrige les inégalités et tu fais de l'écologie une priorité. Tu défends les libertés de chacun et tu vois l'Europe comme une solution.",
+      "prototype": {
+        "economie": -0.6,
+        "societe": -0.6,
+        "europe": -0.6,
+        "ecologie": -0.6
+      },
+      "familles_proches": [
+        "gauche",
+        "centre_gauche"
+      ]
+    },
+    {
+      "id": "social-democrate-europeen",
+      "nom": "Social-démocrate pro-européen",
+      "description": "Tu veux que l'État corrige les inégalités et tu défends les libertés de chacun. Tu vois l'Europe comme une solution, et l'écologie vient pour toi après l'emploi et le pouvoir d'achat.",
+      "prototype": {
+        "economie": -0.6,
+        "societe": -0.6,
+        "europe": -0.6,
+        "ecologie": 0.6
+      },
+      "familles_proches": [
+        "centre_gauche",
+        "gauche"
+      ]
+    },
+    {
+      "id": "ecologiste-social-souverainiste",
+      "nom": "Écologiste social et souverainiste",
+      "description": "Tu veux que l'État corrige les inégalités et tu fais de l'écologie une priorité. Tu défends les libertés de chacun, mais tu veux que la France décide davantage seule.",
+      "prototype": {
+        "economie": -0.6,
+        "societe": -0.6,
+        "europe": 0.6,
+        "ecologie": -0.6
+      },
+      "familles_proches": [
+        "gauche_radicale",
+        "extreme_gauche"
+      ]
+    },
+    {
+      "id": "social-souverainiste-progressiste",
+      "nom": "Social-souverainiste progressiste",
+      "description": "Tu veux que l'État corrige les inégalités et que la France décide davantage seule. Tu défends les libertés de chacun, et l'écologie vient pour toi après l'emploi et le pouvoir d'achat.",
+      "prototype": {
+        "economie": -0.6,
+        "societe": -0.6,
+        "europe": 0.6,
+        "ecologie": 0.6
+      },
+      "familles_proches": [
+        "gauche_radicale",
+        "extreme_gauche"
+      ]
+    },
+    {
+      "id": "ecologiste-social-ordre",
+      "nom": "Écologiste social, attaché à l'ordre",
+      "description": "Tu veux que l'État corrige les inégalités et tu fais de l'écologie une priorité. Tu tiens à l'ordre et à l'autorité, et tu vois l'Europe comme une solution.",
+      "prototype": {
+        "economie": -0.6,
+        "societe": 0.6,
+        "europe": -0.6,
+        "ecologie": -0.6
+      },
+      "familles_proches": [
+        "centre_gauche",
+        "gauche"
+      ]
+    },
+    {
+      "id": "republicain-social-europeen",
+      "nom": "Républicain social pro-européen",
+      "description": "Tu veux que l'État corrige les inégalités et tu tiens à l'ordre et à l'autorité. Tu vois l'Europe comme une solution, et l'écologie vient après l'emploi et le pouvoir d'achat.",
+      "prototype": {
+        "economie": -0.6,
+        "societe": 0.6,
+        "europe": -0.6,
+        "ecologie": 0.6
+      },
+      "familles_proches": [
+        "centre_gauche",
+        "centre"
+      ]
+    },
+    {
+      "id": "souverainiste-social-ecologiste",
+      "nom": "Souverainiste social et écologiste",
+      "description": "Tu veux que l'État protège et corrige les inégalités, et que la France décide davantage seule. Tu tiens à l'ordre et aux traditions, et tu fais de l'écologie une priorité.",
+      "prototype": {
+        "economie": -0.6,
+        "societe": 0.6,
+        "europe": 0.6,
+        "ecologie": -0.6
+      },
+      "familles_proches": [
+        "droite_radicale",
+        "gauche_radicale"
+      ]
+    },
+    {
+      "id": "souverainiste-social",
+      "nom": "Souverainiste social",
+      "description": "Tu veux que l'État protège et que la France décide davantage seule. Tu tiens à l'ordre, à l'autorité et aux traditions, et l'écologie vient après l'emploi et le pouvoir d'achat.",
+      "prototype": {
+        "economie": -0.6,
+        "societe": 0.6,
+        "europe": 0.6,
+        "ecologie": 0.6
+      },
+      "familles_proches": [
+        "extreme_droite",
+        "droite_radicale"
+      ]
+    },
+    {
+      "id": "liberal-ecologiste-europeen",
+      "nom": "Libéral écologiste pro-européen",
+      "description": "Tu fais confiance au marché, avec moins d'impôts et de dépenses publiques, et tu fais de l'écologie une priorité. Tu défends les libertés de chacun et tu vois l'Europe comme une solution.",
+      "prototype": {
+        "economie": 0.6,
+        "societe": -0.6,
+        "europe": -0.6,
+        "ecologie": -0.6
+      },
+      "familles_proches": [
+        "centre",
+        "centre_gauche"
+      ]
+    },
+    {
+      "id": "liberal-europeen",
+      "nom": "Libéral pro-européen",
+      "description": "Tu fais confiance au marché, avec moins d'impôts et de dépenses publiques, et tu défends les libertés de chacun. Tu vois l'Europe comme une solution ; l'écologie vient après l'emploi.",
+      "prototype": {
+        "economie": 0.6,
+        "societe": -0.6,
+        "europe": -0.6,
+        "ecologie": 0.6
+      },
+      "familles_proches": [
+        "centre_droit",
+        "centre"
+      ]
+    },
+    {
+      "id": "liberal-souverainiste-ecologiste",
+      "nom": "Libéral souverainiste et écologiste",
+      "description": "Tu fais confiance au marché et tu défends les libertés de chacun. Tu veux que la France décide davantage seule, et tu fais de l'écologie une priorité.",
+      "prototype": {
+        "economie": 0.6,
+        "societe": -0.6,
+        "europe": 0.6,
+        "ecologie": -0.6
+      },
+      "familles_proches": [
+        "centre_droit",
+        "droite"
+      ]
+    },
+    {
+      "id": "liberal-souverainiste",
+      "nom": "Libéral souverainiste",
+      "description": "Tu fais confiance au marché et tu défends les libertés de chacun. Tu veux que la France décide davantage seule, et l'écologie vient après l'emploi et le pouvoir d'achat.",
+      "prototype": {
+        "economie": 0.6,
+        "societe": -0.6,
+        "europe": 0.6,
+        "ecologie": 0.6
+      },
+      "familles_proches": [
+        "droite",
+        "droite_radicale"
+      ]
+    },
+    {
+      "id": "ecologiste-conservateur-europeen",
+      "nom": "Écologiste conservateur pro-européen",
+      "description": "Tu fais confiance au marché et tu tiens à l'ordre et aux traditions. Tu fais de l'écologie une priorité et tu vois l'Europe comme une solution.",
+      "prototype": {
+        "economie": 0.6,
+        "societe": 0.6,
+        "europe": -0.6,
+        "ecologie": -0.6
+      },
+      "familles_proches": [
+        "centre_droit",
+        "droite"
+      ]
+    },
+    {
+      "id": "liberal-conservateur-europeen",
+      "nom": "Libéral-conservateur pro-européen",
+      "description": "Tu fais confiance au marché et tu tiens à l'ordre, à l'autorité et aux traditions. Tu vois l'Europe comme une solution, et l'écologie vient après l'emploi et le pouvoir d'achat.",
+      "prototype": {
+        "economie": 0.6,
+        "societe": 0.6,
+        "europe": -0.6,
+        "ecologie": 0.6
+      },
+      "familles_proches": [
+        "droite",
+        "centre_droit"
+      ]
+    },
+    {
+      "id": "conservateur-souverainiste-ecologiste",
+      "nom": "Écologiste conservateur et souverainiste",
+      "description": "Tu fais confiance au marché et tu tiens à l'ordre et aux traditions. Tu veux que la France décide davantage seule, et tu fais de l'écologie une priorité.",
+      "prototype": {
+        "economie": 0.6,
+        "societe": 0.6,
+        "europe": 0.6,
+        "ecologie": -0.6
+      },
+      "familles_proches": [
+        "droite",
+        "droite_radicale"
+      ]
+    },
+    {
+      "id": "liberal-conservateur-souverainiste",
+      "nom": "Libéral-conservateur souverainiste",
+      "description": "Tu fais confiance au marché et tu tiens à l'ordre, à l'autorité et aux traditions. Tu veux que la France décide davantage seule, et l'écologie vient après l'emploi et le pouvoir d'achat.",
+      "prototype": {
+        "economie": 0.6,
+        "societe": 0.6,
+        "europe": 0.6,
+        "ecologie": 0.6
+      },
+      "familles_proches": [
+        "droite_radicale",
+        "extreme_droite",
+        "droite"
+      ]
+    },
+    {
+      "id": "modere-a-la-carte",
+      "nom": "Modéré, à la carte",
+      "description": "Tes réponses ne penchent nettement d'aucun côté : tu choisis sujet par sujet. Plusieurs familles politiques partagent une partie de tes idées.",
+      "prototype": {
+        "economie": 0,
+        "societe": 0,
+        "europe": 0,
+        "ecologie": 0
+      },
+      "familles_proches": [
+        "centre"
+      ]
+    }
+  ]
+}
