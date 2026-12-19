@@ -948,6 +948,16 @@
   "controverses_verifiees": true,
   "soutiens": [
     {
+      "nom": "Bernard Cazeneuve",
+      "qualite": "Ancien Premier ministre (2016-2017), fondateur de La Convention",
+      "date": "2026-12-18",
+      "source": {
+        "nom": "franceinfo — Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann pour la présidentielle",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html",
+        "date": "2026-12-18"
+      }
+    },
+    {
       "nom": "Parti socialiste (Olivier Faure)",
       "qualite": "Coorganisateur de la primaire ; son premier secrétaire, battu à la primaire, a déclaré « Nous avons un candidat »",
       "date": "2026-10-11",
@@ -1147,6 +1157,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-19T08:45:00+01:00",
+  "mis_a_jour": "2026-12-19T09:35:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « 1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg » (https://commons.wikimedia.org/wiki/File:1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg)"
 }

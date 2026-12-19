@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-16T09:14:57+01:00",
+  "mis_a_jour": "2026-12-19T09:35:00+01:00",
   "banque": {
     "chemin": "quiz/banque.json",
-    "nb_questions": 58,
-    "mis_a_jour": "2026-12-16T09:14:57+01:00"
+    "nb_questions": 57,
+    "mis_a_jour": "2026-12-19T09:35:00+01:00"
   },
   "semaines": []
 }

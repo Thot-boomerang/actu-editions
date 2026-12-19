@@ -4,12 +4,12 @@
   "nom_court": "Cazeneuve",
   "parti": "La Convention",
   "couleur": "#8E2936",
-  "statut": "pressenti",
+  "statut": "retire",
   "declare_le": null,
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/bernard-cazeneuve.jpg",
   "parrainages": null,
-  "en_bref": "Bernard Cazeneuve a été ministre de l'Intérieur, puis Premier ministre de François Hollande de 2016 à 2017. Il a quitté le PS (Parti socialiste) en 2022 et fondé son propre mouvement, La Convention. Il veut rétablir le septennat (un mandat présidentiel de 7 ans) et remettre en état l'école, la santé et la justice. Il dit vouloir devenir président, mais n'a pas officialisé sa candidature. Il a refusé la primaire socialiste.",
-  "bio": "Bernard Cazeneuve est né le 2 juin 1963 à Senlis, dans l'Oise. Diplômé de Sciences Po Bordeaux et de droit public, il est juriste et avocat.\n\nMembre du PS (Parti socialiste) à partir de 1987, il fait carrière dans la Manche. Il est maire d'Octeville, puis de Cherbourg-Octeville de 2001 à 2012, et député de la Manche à plusieurs reprises à partir de 1997. Sous la présidence de François Hollande, il est ministre chargé des Affaires européennes en 2012, puis du Budget en 2013. Il devient ministre de l'Intérieur en avril 2014, puis Premier ministre de décembre 2016 à mai 2017. En 2022, il quitte le PS pour protester contre son alliance avec La France insoumise (LFI). Il lance ensuite son propre mouvement, La Convention, en février 2023.\n\nEn avril 2026, il annonce que son programme est « totalement prêt » et que son mouvement a créé une association pour financer une campagne. Le 15 juillet 2026, il publie une « Lettre aux Français » de 86 pages, qui présente son projet : remettre en état les services publics, défendre la souveraineté de la France et créer une « règle d'or sociale ». « Si je peux être utile, je le serai », écrit-il. Fin juillet, il affirme : « Mon objectif, c'est de devenir président de la République pour porter les idées auxquelles je crois. » Il refuse la primaire socialiste : « Ce n'est pas à une primaire qu'on nous invite mais, je le redoute, à une dernière. »\n\nRaphaël Glucksmann a remporté cette primaire le 11 octobre 2026 et l'a invité à le rejoindre. Bernard Cazeneuve a répondu qu'« il importe désormais de rassembler largement autour d'un projet qui emporte la conviction des Français ». À la mi-décembre 2026, il n'a pas fait de déclaration officielle de candidature.",
+  "en_bref": "Bernard Cazeneuve a été Premier ministre de François Hollande de 2016 à 2017. Il a quitté le PS (Parti socialiste) en 2022 et fondé son propre mouvement, La Convention. Il disait vouloir devenir président, sans avoir officialisé sa candidature. Le 18 décembre 2026, il a annoncé son soutien à Raphaël Glucksmann, candidat du PS et de Place publique, et appelé à « un large rassemblement ».",
+  "bio": "Bernard Cazeneuve est né le 2 juin 1963 à Senlis, dans l'Oise. Diplômé de Sciences Po Bordeaux et de droit public, il est juriste et avocat.\n\nMembre du PS (Parti socialiste) à partir de 1987, il fait carrière dans la Manche. Il est maire d'Octeville, puis de Cherbourg-Octeville de 2001 à 2012, et député de la Manche à plusieurs reprises à partir de 1997. Sous la présidence de François Hollande, il est ministre chargé des Affaires européennes en 2012, puis du Budget en 2013. Il devient ministre de l'Intérieur en avril 2014, puis Premier ministre de décembre 2016 à mai 2017. En 2022, il quitte le PS pour protester contre son alliance avec La France insoumise (LFI). Il lance ensuite son propre mouvement, La Convention, en février 2023.\n\nEn avril 2026, il annonce que son programme est « totalement prêt » et que son mouvement a créé une association pour financer une campagne. Le 15 juillet 2026, il publie une « Lettre aux Français » de 86 pages, qui présente son projet : remettre en état les services publics, défendre la souveraineté de la France et créer une « règle d'or sociale ». « Si je peux être utile, je le serai », écrit-il. Fin juillet, il affirme : « Mon objectif, c'est de devenir président de la République pour porter les idées auxquelles je crois. » Il refuse la primaire socialiste : « Ce n'est pas à une primaire qu'on nous invite mais, je le redoute, à une dernière. »\n\nRaphaël Glucksmann a remporté cette primaire le 11 octobre 2026 et l'a invité à le rejoindre. Bernard Cazeneuve a répondu qu'« il importe désormais de rassembler largement autour d'un projet qui emporte la conviction des Français ». Sans s'être déclaré candidat, il annonce le 18 décembre 2026 son soutien à Raphaël Glucksmann, lors d'une conférence de presse commune : « Je suis là pour aider, pour vous aider. » Il appelle à « un large rassemblement ».",
   "parcours": [
     {
       "debut": "1995-06",
@@ -232,6 +232,11 @@
       "nom": "Wikipédia — Bernard Cazeneuve (dates de naissance, d'études et de mandats)",
       "url": "https://fr.wikipedia.org/wiki/Bernard_Cazeneuve",
       "date": "2026-12-15"
+    },
+    {
+      "nom": "franceinfo — Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann pour la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html",
+      "date": "2026-12-18"
     }
   ],
   "positionnement": {
@@ -277,6 +282,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-15T08:54:42+01:00",
+  "mis_a_jour": "2026-12-19T09:35:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « Bernard_Cazeneuve,_(42399145362)_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:Bernard_Cazeneuve%2C_%2842399145362%29_%28cropped%29.jpg)"
 }

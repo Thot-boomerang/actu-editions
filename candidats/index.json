@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-14T23:25:00+01:00",
+  "mis_a_jour": "2026-12-19T09:35:00+01:00",
   "candidats": [
     {
       "id": "marine-le-pen",
@@ -253,7 +253,7 @@
       "nom_court": "Cazeneuve",
       "parti": "La Convention",
       "couleur": "#8E2936",
-      "statut": "pressenti",
+      "statut": "retire",
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/bernard-cazeneuve.jpg",
       "echelle": 4.0,
       "famille": "centre_gauche",

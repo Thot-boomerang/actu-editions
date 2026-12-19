@@ -8,7 +8,7 @@
   "declare_le": "2026-05-22",
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/gabriel-attal.jpg",
   "parrainages": null,
-  "en_bref": "Gabriel Attal a été Premier ministre de janvier à septembre 2024. Il est député des Hauts-de-Seine et dirige Renaissance, le parti d'Emmanuel Macron. Candidat depuis le 22 mai 2026, il veut supprimer l'âge légal de départ à la retraite, supprimer la CSG (un prélèvement sur les salaires) et bâtir des « États-Unis d'Europe ». Il souhaite une primaire de la droite et du centre pour qu'il n'y ait qu'un seul candidat.",
+  "en_bref": "Gabriel Attal a été Premier ministre de janvier à septembre 2024. Il est député des Hauts-de-Seine et dirige Renaissance, le parti d'Emmanuel Macron. Candidat depuis le 22 mai 2026, il veut supprimer l'âge légal de départ à la retraite, supprimer la CSG (un prélèvement sur les salaires) et bâtir des « États-Unis d'Europe ». Faute d'accord sur une primaire de la droite et du centre, il a dit le 14 décembre 2026 qu'il continuait sa campagne.",
   "bio": "Né le 16 mars 1989 à Clamart (Hauts-de-Seine), Gabriel Attal entre en 2012 au cabinet de la ministre de la Santé pendant ses études de droit et de sciences politiques. Il est élu conseiller municipal de Vanves en 2014, puis réélu en 2020 et en 2026.\n\nMembre d'En Marche dès la campagne de 2017, il est élu député de la 10e circonscription des Hauts-de-Seine en juin 2017. Il entre au gouvernement en octobre 2018 comme secrétaire d'État chargé de la Jeunesse, devient porte-parole du gouvernement en juillet 2020, ministre délégué chargé des Comptes publics en mai 2022, puis ministre de l'Éducation nationale en juillet 2023.\n\nNommé Premier ministre en janvier 2024, il quitte Matignon en septembre 2024, après la dissolution de l'Assemblée qu'il présente comme le moment de sa « rupture politique » avec Emmanuel Macron. Réélu député en 2024, il préside depuis le groupe Ensemble pour la République à l'Assemblée et dirige le parti Renaissance comme secrétaire général.\n\nCandidat depuis le 22 mai 2026, il a présenté 74 engagements dans un livret de 70 pages. En décembre 2026, deux députés de son groupe, Guillaume Kasbarian et Nicolas Metzdorf, ont annoncé soutenir David Lisnard.",
   "parcours": [
     {
@@ -1387,12 +1387,12 @@
   "positions": [
     {
       "sujet": "Primaire de la droite et du centre",
-      "position": "Favorable à une primaire pour désigner un candidat unique, il dit qu'il retirerait sa candidature si David Lisnard était désigné ; il s'est donné « jusqu'à Noël » pour trouver un mode de départage et proposera sinon une réunion en janvier aux candidats qui ne veulent « ni du RN, ni de LFI ».",
-      "evolution": null,
+      "position": "Il a défendu une primaire pour désigner un candidat unique, qu'Édouard Philippe a toujours refusée. Faute d'accord, il a annoncé le 14 décembre 2026 : « Face au refus des autres, je garde donc ma liberté totale et je continue ma campagne avec un objectif : gagner cette élection ».",
+      "evolution": "Le 2 décembre 2026, il s'était donné « jusqu'à Noël » pour trouver un mode de départage, et disait qu'il retirerait sa candidature si David Lisnard était désigné.",
       "source": {
-        "nom": "LCP — « Jusqu'à Noël pour décider » : Attal et la primaire",
-        "url": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne",
-        "date": "2026-12-02"
+        "nom": "franceinfo — « Il a perdu la main » : pourquoi Gabriel Attal entend aller « jusqu'au bout » malgré une campagne présidentielle plombée",
+        "url": "https://www.franceinfo.fr/elections/il-a-perdu-la-main-pourquoi-gabriel-attal-entend-aller-jusqu-au-bout-malgre-une-campagne-presidentielle-plombee_8330211.html",
+        "date": "2026-12-16"
       }
     },
     {
@@ -1580,6 +1580,11 @@
       "nom": "LCP — Gabriel Attal veut une « grande primaire des démocrates »",
       "url": "https://lcp.fr/actualites/presidentielle-2027-gabriel-attal-veut-une-grande-primaire-des-democrates-pour-eviter-un",
       "date": "2026-10-28"
+    },
+    {
+      "nom": "franceinfo — « Il a perdu la main » : pourquoi Gabriel Attal entend aller « jusqu'au bout » malgré une campagne présidentielle plombée",
+      "url": "https://www.franceinfo.fr/elections/il-a-perdu-la-main-pourquoi-gabriel-attal-entend-aller-jusqu-au-bout-malgre-une-campagne-presidentielle-plombee_8330211.html",
+      "date": "2026-12-16"
     }
   ],
   "representation": {
@@ -1657,6 +1662,6 @@
     "methode_etiquette": "publiee",
     "note": "Fourchette « centre à droite » : famille centre droit, au milieu de la fourchette et au niveau de la note d'experts (6,3)."
   },
-  "mis_a_jour": "2026-12-15T08:39:51+01:00",
+  "mis_a_jour": "2026-12-19T09:35:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « Gabriel_Attal_2025_(close_crop).jpg » (https://commons.wikimedia.org/wiki/File:Gabriel_Attal_2025_%28close_crop%29.jpg)"
 }

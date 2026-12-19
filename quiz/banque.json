@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-16T09:14:57+01:00",
+  "mis_a_jour": "2026-12-19T09:35:00+01:00",
   "questions": [
     {
       "id": "qp-retraite-60-62-premier-emploi",
@@ -1101,13 +1101,13 @@
       "sujet": "Institutions",
       "question": "Qui veut qu'une assemblée de 200 citoyens tirés au sort écrive une nouvelle Constitution, soumise ensuite à référendum ?",
       "choix": [
-        "bernard-cazeneuve",
+        "gabriel-attal",
         "bruno-retailleau",
         "benoit-mathieu",
         "manolo-mlekuz"
       ],
       "reponse": "manolo-mlekuz",
-      "explication": "Manolo Mlekuz veut une assemblée de 200 citoyens tirés au sort pour écrire une nouvelle Constitution. Benoît Mathieu propose 500 citoyens, Bruno Retailleau modifier la Constitution actuelle par référendum, Bernard Cazeneuve revenir au mandat de 7 ans.",
+      "explication": "Manolo Mlekuz veut une assemblée de 200 citoyens tirés au sort pour écrire une nouvelle Constitution. Benoît Mathieu propose 500 citoyens, Bruno Retailleau modifier la Constitution actuelle par référendum, Gabriel Attal une journée référendaire par an.",
       "difficulte": "difficile",
       "candidat_lien": {
         "candidat": "manolo-mlekuz",
@@ -1120,35 +1120,7 @@
           "date": "2026-10-30"
         }
       ],
-      "mis_a_jour": "2026-12-16"
-    },
-    {
-      "id": "qp-retour-septennat",
-      "type": "qui_propose",
-      "axe": "autres",
-      "sujet": "Institutions",
-      "question": "Qui veut revenir à un mandat présidentiel de 7 ans, le septennat ?",
-      "choix": [
-        "manolo-mlekuz",
-        "bernard-cazeneuve",
-        "benoit-mathieu",
-        "anasse-kazib"
-      ],
-      "reponse": "bernard-cazeneuve",
-      "explication": "Bernard Cazeneuve veut revenir au septennat, renforcer le Premier ministre et limiter le 49.3. Benoît Mathieu propose une présidence de 18 mois, Anasse Kazib la fin de la fonction de président, Manolo Mlekuz partir après l'adoption d'une nouvelle Constitution.",
-      "difficulte": "moyen",
-      "candidat_lien": {
-        "candidat": "bernard-cazeneuve",
-        "axe": "autres"
-      },
-      "sources": [
-        {
-          "nom": "franceinfo — « Si je peux être utile, je le serai » : Bernard Cazeneuve s'adresse aux Français et fait un pas de plus vers une candidature",
-          "url": "https://www.franceinfo.fr/elections/presidentielle/si-je-peux-etre-utile-je-le-serai-bernard-cazeneuve-s-adresse-aux-francais-mais-maintient-le-suspense-sur-une-candidature-a-la-presidentielle-2027_8110241.html",
-          "date": "2026-07-16"
-        }
-      ],
-      "mis_a_jour": "2026-12-16"
+      "mis_a_jour": "2026-12-19"
     },
     {
       "id": "qp-un-elu-par-departement",
@@ -1270,12 +1242,12 @@
       "question": "Qui veut que la France quitte complètement l'OTAN, l'alliance militaire avec les États-Unis ?",
       "choix": [
         "marine-le-pen",
-        "bernard-cazeneuve",
+        "edouard-philippe",
         "florian-philippot",
         "bruno-retailleau"
       ],
       "reponse": "florian-philippot",
-      "explication": "Florian Philippot veut sortir complètement de l'OTAN. Marine Le Pen veut seulement quitter son commandement militaire intégré, Bruno Retailleau et Bernard Cazeneuve veulent y rester.",
+      "explication": "Florian Philippot veut sortir complètement de l'OTAN. Marine Le Pen veut seulement quitter son commandement militaire intégré, Bruno Retailleau et Édouard Philippe veulent y rester.",
       "difficulte": "moyen",
       "candidat_lien": {
         "candidat": "florian-philippot",
@@ -1288,7 +1260,7 @@
           "date": "2026-09-30"
         }
       ],
-      "mis_a_jour": "2026-12-16"
+      "mis_a_jour": "2026-12-19"
     },
     {
       "id": "qp-arreter-aides-pays-en-guerre",
