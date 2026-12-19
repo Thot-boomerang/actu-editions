@@ -15,7 +15,7 @@
         "edouard-philippe"
       ],
       "reponse": "marine-le-pen",
-      "explication": "Marine Le Pen propose 60 ans pour un premier emploi stable avant 20 ans, jusqu'à 62 ans à partir de 23 ans. Fabien Roussel vise 60 ans pour tous, Édouard Philippe 65 ans, Dominique de Villepin une retraite par points où chacun choisit son âge.",
+      "explication": "Marine Le Pen propose 60 ans pour un premier emploi stable avant 20 ans, jusqu'à 62 ans à partir de 23 ans. Fabien Roussel veut abroger la réforme des 64 ans pour revenir à 60 ans, Édouard Philippe passer à 65 ans, et Dominique de Villepin créer une retraite par points, soumise à référendum en 2028.",
       "difficulte": "moyen",
       "candidat_lien": {
         "candidat": "marine-le-pen",
@@ -28,7 +28,7 @@
           "date": "2026-11-17"
         }
       ],
-      "mis_a_jour": "2026-12-16"
+      "mis_a_jour": "2026-12-19"
     },
     {
       "id": "qp-ue-contribution-5-milliards",
@@ -56,7 +56,7 @@
           "date": "2026-10-14"
         }
       ],
-      "mis_a_jour": "2026-12-16"
+      "mis_a_jour": "2026-12-19"
     },
     {
       "id": "qp-proportionnelle-prime-majoritaire",
@@ -71,7 +71,7 @@
         "bruno-retailleau"
       ],
       "reponse": "marine-le-pen",
-      "explication": "Marine Le Pen propose la proportionnelle avec une « prime » au parti arrivé en tête. Jean-Luc Mélenchon veut la proportionnelle pour tous les sièges, Édouard Philippe et Bruno Retailleau veulent garder l'élection actuelle, circonscription par circonscription.",
+      "explication": "Marine Le Pen propose la proportionnelle avec une « prime » au parti arrivé en tête. Jean-Luc Mélenchon veut la proportionnelle pour tous les sièges. Bruno Retailleau veut garder l'élection actuelle, par circonscription, comme Édouard Philippe, sauf retour du cumul des mandats locaux.",
       "difficulte": "moyen",
       "candidat_lien": {
         "candidat": "marine-le-pen",
@@ -84,7 +84,7 @@
           "date": "2026-10-25"
         }
       ],
-      "mis_a_jour": "2026-12-16"
+      "mis_a_jour": "2026-12-19"
     },
     {
       "id": "qp-sortie-nucleaire-2060",
@@ -99,7 +99,7 @@
         "dominique-de-villepin"
       ],
       "reponse": "jean-luc-melenchon",
-      "explication": "Jean-Luc Mélenchon veut sortir progressivement du nucléaire et atteindre 100 % d'énergies renouvelables au plus tard en 2060. Édouard Philippe, Fabien Roussel et Dominique de Villepin veulent au contraire construire de nouveaux réacteurs.",
+      "explication": "Jean-Luc Mélenchon veut fermer les centrales peu à peu, sans nouveaux réacteurs, pour 100 % d'énergies renouvelables au plus tard en 2060. Fabien Roussel et Édouard Philippe veulent au contraire construire de nouveaux réacteurs, et Dominique de Villepin poursuivre les 6 réacteurs déjà prévus.",
       "difficulte": "facile",
       "candidat_lien": {
         "candidat": "jean-luc-melenchon",
@@ -112,14 +112,14 @@
           "date": "2026-11-06"
         }
       ],
-      "mis_a_jour": "2026-12-16"
+      "mis_a_jour": "2026-12-19"
     },
     {
       "id": "qp-abroger-legitime-defense-police",
       "type": "qui_propose",
       "axe": "securite",
       "sujet": "Police",
-      "question": "Qui veut supprimer la loi qui présume qu'un policier ou un gendarme qui se sert de son arme agit en légitime défense ?",
+      "question": "Qui refuse une « présomption de légitime défense » pour les policiers et gendarmes qui se servent de leur arme ?",
       "choix": [
         "eric-zemmour",
         "nicolas-dupont-aignan",
@@ -127,7 +127,7 @@
         "marine-le-pen"
       ],
       "reponse": "jean-luc-melenchon",
-      "explication": "Jean-Luc Mélenchon veut abroger la loi qui instaure cette présomption de légitime défense pour les forces de l'ordre. Marine Le Pen, Éric Zemmour et Nicolas Dupont-Aignan défendent au contraire cette présomption.",
+      "explication": "Jean-Luc Mélenchon refuse la proposition de loi qui crée cette présomption, adoptée en première lecture par l'Assemblée nationale le 7 juillet 2026 : son programme la qualifie de « permis de tuer XXL ». Marine Le Pen, Éric Zemmour et Nicolas Dupont-Aignan veulent au contraire l'instaurer.",
       "difficulte": "moyen",
       "candidat_lien": {
         "candidat": "jean-luc-melenchon",
@@ -138,9 +138,14 @@
           "nom": "Mélenchon 2027 — L'Avenir en commun, « Libertés publiques et sûreté »",
           "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
           "date": "2026-11-06"
+        },
+        {
+          "nom": "Datan — Scrutin n° 7987 (17e législature) : présomption de légitime défense des forces de l'ordre, première lecture",
+          "url": "https://datan.fr/votes/legislature-17/vote_7987",
+          "date": "2026-07-07"
         }
       ],
-      "mis_a_jour": "2026-12-16"
+      "mis_a_jour": "2026-12-19"
     },
     {
       "id": "qp-ame-dans-la-secu",
