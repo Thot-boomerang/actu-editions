@@ -720,5 +720,29 @@
       "methode_echelle": "experts",
       "nb_casseroles": 0
     }
+  ],
+  "candidatures_liees": [
+    {
+      "id": "rn-2027",
+      "candidats": [
+        "marine-le-pen",
+        "jordan-bardella"
+      ],
+      "titulaire": "marine-le-pen",
+      "libelle": "Le Pen ou Bardella (RN)",
+      "explication": "Un seul des deux sera candidat. Marine Le Pen l'est aujourd'hui ; Jordan Bardella la remplacerait si la Cour de cassation la rendait inéligible. Son pourvoi pourrait être examiné le 4 mars 2027.",
+      "sources": [
+        {
+          "nom": "franceinfo — Jordan Bardella se positionne comme plan B si Marine Le Pen ne peut pas se présenter",
+          "url": "https://www.franceinfo.fr/politique/jordan-bardella/presidentielle-2027-jordan-bardella-se-positionne-comme-plan-b-si-marine-le-pen-ne-peut-pas-se-presenter_7215402.html",
+          "date": "2025-04-28"
+        },
+        {
+          "nom": "franceinfo — Si l'examen du pourvoi de Marine Le Pen se tient le 4 mars 2027, que peut-il se passer ?",
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/si-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-se-tient-le-4-mars-2027-que-peut-il-se-passer-pour-la-candidate-du-rn-a-la-presidentielle_8325306.html",
+          "date": "2026-12-11"
+        }
+      ]
+    }
   ]
 }
