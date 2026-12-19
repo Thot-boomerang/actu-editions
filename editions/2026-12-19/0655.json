@@ -1,0 +1,350 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-0655",
+  "creneau": "0655",
+  "publie_le": "2026-12-19T06:40:00+01:00",
+  "titre_edition": "Le point du matin",
+  "notification": {
+    "titre": "Le budget 2027 est définitivement adopté",
+    "texte": "Les députés n'ont pas fait tomber le gouvernement. Le Conseil constitutionnel doit encore examiner les textes.",
+    "presidentielle": "Les députés n'ont pas fait tomber le gouvernement. Le Conseil constitutionnel doit encore examiner les textes.",
+    "monde": "Son mandat finit le 31 décembre. Un intérimaire doit être choisi, faute d'accord entre grandes puissances."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-19-0655-1",
+      "rubrique": "presidentielle",
+      "titre": "Le budget 2027 est définitivement adopté",
+      "texte": "Les députés n'ont pas fait tomber le gouvernement. Le Conseil constitutionnel doit encore examiner les textes.",
+      "article_id": "2026-12-18-budget-adoption-finale"
+    },
+    {
+      "id": "2026-12-19-0655-2",
+      "rubrique": "monde",
+      "titre": "L'ONU sans successeur à Antonio Guterres",
+      "texte": "Son mandat finit le 31 décembre. Un intérimaire doit être choisi, faute d'accord entre grandes puissances.",
+      "article_id": "2026-12-19-onu-secretaire-general"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Budget 2027 : adoption définitive",
+      "texte": "Les quatre dernières motions de censure ont été rejetées (moins de 150 voix, 288 requises). Les textes prévoient 58 milliards d'euros d'économies. Le Conseil constitutionnel doit encore les examiner.",
+      "article_id": "2026-12-18-budget-adoption-finale",
+      "date": "2026-12-18T21:20:25+01:00"
+    },
+    {
+      "titre": "ONU : pas de successeur à Guterres",
+      "texte": "Son mandat s'achève le 31 décembre. Le Conseil de sécurité n'a pas réussi à désigner un successeur ; un dirigeant par intérim doit être choisi, avec une réunion prévue lundi 21 décembre.",
+      "article_id": "2026-12-19-onu-secretaire-general",
+      "date": "2026-12-19T04:28:00+01:00"
+    },
+    {
+      "titre": "Finul : retrait étalé sur 2027",
+      "texte": "L'ONU autorise les Casques bleus au Liban à poursuivre quatre missions jusqu'à leur départ, fin 2027. 13 voix pour, la Russie et la Chine se sont abstenues.",
+      "article_id": "2026-12-19-finul-mandat-2027",
+      "date": "2026-12-18T19:08:00+01:00"
+    },
+    {
+      "titre": "Braun-Pivet veut un candidat du centre",
+      "texte": "La présidente de l'Assemblée nationale plaide pour un candidat unique du centre, exclut toute alliance avec le RN et défend 25 propositions pour changer la façon de gouverner.",
+      "article_id": "2026-12-18-braun-pivet-candidat-centre",
+      "date": "2026-12-18T15:15:10+01:00"
+    },
+    {
+      "titre": "Armes américaines pour Israël",
+      "texte": "Washington autorise près de 7 milliards de dollars de ventes d'armes à Israël, selon le New York Times et une sénatrice démocrate qui demande de faire marche arrière.",
+      "article_id": "2026-12-19-armes-israel-7-milliards",
+      "date": "2026-12-19T04:25:17+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-18-budget-adoption-finale",
+      "rubrique": "campagne",
+      "importance": 1,
+      "titre": "Budget 2027 : les quatre dernières motions de censure rejetées, les textes sont adoptés",
+      "chapo": "Vendredi 18 décembre, l'Assemblée a écarté les dernières motions de censure de la gauche. Le RN n'a pas voté la censure : les budgets de l'État et de la Sécurité sociale pour 2027 sont définitivement adoptés.",
+      "resume": "Dans un hémicycle clairsemé, Sébastien Lecornu a gagné son pari. Vendredi 18 décembre au soir, les quatre dernières motions de censure ont été rejetées, sans qu'aucune dépasse 150 voix, alors qu'il en fallait 288 pour faire tomber le gouvernement, selon LCP. Le budget de l'État et celui de la Sécurité sociale sont donc définitivement adoptés ; le Conseil constitutionnel doit encore les examiner avant leur promulgation.\n\nLe gouvernement a eu recours sept fois au 49.3, et la gauche a déposé quatorze motions de censure. Le Rassemblement national, dont les députés étaient décisifs, avait fait savoir qu'il ne voterait pas la censure, ce que plusieurs élus de gauche lui ont reproché à la tribune. « Vous êtes la courroie de transmission du lepénisme », a lancé Hadrien Clouet (La France insoumise) au gouvernement. « Votre discours était une honte », a répondu le Premier ministre. Sébastien Lecornu a aussi regretté qu'aucun compromis n'ait été possible entre les camps, qu'il attribue à « l'ombre portée » de l'élection présidentielle et des législatives qui suivront probablement.\n\nLes textes comportent 58 milliards d'euros d'économies pour ramener le déficit public à 5 % du PIB en 2027, selon LCP et franceinfo. Côté ménages, franceinfo relève notamment : l'abattement fiscal de 10 % des retraités, plafonné à 1 000 euros par foyer au lieu de 4 439 ; le gel des aides au logement (APL) et de la prime d'activité, qu'un décret pourrait rétablir ; la hausse de 6,2 % à 9,2 % de la CSG sur les allocations-chômage. Toutes les pensions de retraite restent indexées sur l'inflation. En réponse au mouvement des lycéens et des étudiants, près de 1 000 enseignants seront recrutés en 2027 et 30 000 places créées dans l'enseignement supérieur dès la rentrée 2027.\n\nSébastien Lecornu a annoncé qu'il saisirait lui-même le Conseil constitutionnel sur une mesure très contestée, y compris dans son camp : l'impôt, avec effet rétroactif sur 2026, sur les indemnités de rupture conventionnelle ou de licenciement au-delà de 48 060 euros.",
+      "pour_comprendre": "Le **49.3** est un article de la Constitution qui permet au gouvernement de faire adopter un texte sans vote des députés. Les députés peuvent alors déposer une **motion de censure** : si la majorité absolue d'entre eux (288 sur 575) la vote, le gouvernement tombe. Depuis la dissolution de 2024, c'est la première fois que les deux budgets sont adoptés à temps, sans loi spéciale ni ordonnance, selon LCP. Ce sont des budgets « de transition » avant la présidentielle : le prochain président pourra les revoir.",
+      "citations": [
+        {
+          "texte": "Vous êtes la courroie de transmission du lepénisme",
+          "auteur": "Hadrien Clouet, député La France insoumise",
+          "source": {
+            "nom": "LCP — Budgets de l'État et de la Sécu : les deux textes définitivement adoptés",
+            "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-les-deux-textes-definitivement-adoptes-apres-le-rejet-d",
+            "date": "2026-12-18"
+          }
+        },
+        {
+          "texte": "Votre discours était une honte",
+          "auteur": "Sébastien Lecornu, Premier ministre",
+          "source": {
+            "nom": "LCP — Budgets de l'État et de la Sécu : les deux textes définitivement adoptés",
+            "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-les-deux-textes-definitivement-adoptes-apres-le-rejet-d",
+            "date": "2026-12-18"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "LCP — Budgets de l'État et de la Sécu : les deux textes définitivement adoptés après le rejet d'ultimes motions de censure à l'Assemblée",
+          "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-les-deux-textes-definitivement-adoptes-apres-le-rejet-d",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "franceinfo — Voici les principales mesures qui vous concernent dans le budget 2027 adopté vendredi",
+          "url": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html",
+          "date": "2026-12-18"
+        }
+      ],
+      "publie_le": "2026-12-18T21:20:25+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-18-braun-pivet-candidat-centre",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Yaël Braun-Pivet veut « un vrai candidat du centre » et exclut toute alliance avec le RN",
+      "chapo": "La présidente de l'Assemblée nationale dit vouloir convaincre le centre de présenter un candidat unique. Elle défend aussi 25 propositions pour changer la façon de gouverner.",
+      "resume": "Devant l'Association des journalistes parlementaires, vendredi 18 décembre, la présidente de l'Assemblée nationale a dit qu'elle allait « se battre pour qu'il y ait un vrai candidat du centre ». Yaël Braun-Pivet, députée Ensemble pour la République des Yvelines, a expliqué que sa préoccupation n'était pas d'être elle-même candidate, mais de convaincre qu'un « changement de méthode » de gouvernance est indispensable. Elle souhaite que sa famille politique s'accorde sur un projet commun et sur un candidat unique.\n\nElle a cité les noms de Gabriel Attal et d'Édouard Philippe. Dimanche 13 décembre, sur France Inter, elle avait exclu de soutenir David Lisnard : « Je ne me reconnais pas dans les propositions qu'il fait, dans les valeurs qu'il porte ». Elle s'est aussi définie comme une « farouche opposante » au Rassemblement national et a prévenu : « Le centre ne peut être un allié du Rassemblement national. »\n\nSon « big bang démocratique » réunit 25 propositions, dont la suppression du 49.3, la proportionnelle intégrale aux élections législatives et un vote de confiance obligatoire pour le gouvernement, qui devrait ainsi bâtir une coalition avant d'exercer le pouvoir. Elle voudrait aussi que la dissolution qui suivra vraisemblablement la présidentielle ne soit prononcée qu'après l'instauration de la proportionnelle.",
+      "pour_comprendre": "Aujourd'hui, aux élections législatives, chaque circonscription élit un député. Avec la **proportionnelle**, les sièges seraient répartis entre les partis selon la part des voix obtenues. Le **49.3** permet au gouvernement de faire adopter un texte sans vote des députés. La **dissolution** est la décision du président de la République de mettre fin au mandat des députés et d'organiser de nouvelles élections législatives. Yaël Braun-Pivet préside l'Assemblée nationale ; elle ne s'est pas déclarée candidate à la présidentielle.",
+      "citations": [
+        {
+          "texte": "Je ne me reconnais pas dans les propositions qu'il fait, dans les valeurs qu'il porte",
+          "auteur": "Yaël Braun-Pivet, à propos de David Lisnard (France Inter, 13 décembre)",
+          "source": {
+            "nom": "LCP — Yaël Braun-Pivet veut « un vrai candidat du centre »",
+            "url": "https://lcp.fr/actualites/presidentielle-2027-yael-braun-pivet-veut-un-vrai-candidat-du-centre-et-exclut-toute",
+            "date": "2026-12-18"
+          }
+        },
+        {
+          "texte": "Le centre ne peut être un allié du Rassemblement national.",
+          "auteur": "Yaël Braun-Pivet",
+          "source": {
+            "nom": "LCP — Yaël Braun-Pivet veut « un vrai candidat du centre »",
+            "url": "https://lcp.fr/actualites/presidentielle-2027-yael-braun-pivet-veut-un-vrai-candidat-du-centre-et-exclut-toute",
+            "date": "2026-12-18"
+          }
+        }
+      ],
+      "candidats": [
+        "gabriel-attal",
+        "edouard-philippe",
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "LCP — Présidentielle 2027 : Yaël Braun-Pivet veut « un vrai candidat du centre » et exclut toute idée d'alliance avec le Rassemblement national",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-yael-braun-pivet-veut-un-vrai-candidat-du-centre-et-exclut-toute",
+          "date": "2026-12-18"
+        }
+      ],
+      "publie_le": "2026-12-18T15:15:10+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-18-candidats-repas-noel",
+      "rubrique": "campagne",
+      "importance": 3,
+      "titre": "Jeux, cartes postales, application : les candidats veulent s'inviter aux repas de Noël",
+      "chapo": "Quatre mois avant l'élection, les équipes de Gabriel Attal, Édouard Philippe, Raphaël Glucksmann et Jean-Luc Mélenchon ont préparé des outils pour que l'on parle d'eux en famille pendant les fêtes.",
+      "resume": "« Ton parrain Hubert, 55 ans, notaire à Angers » est l'un des onze personnages du jeu « A table », lancé cette semaine dans l'application mobile d'Édouard Philippe. Le joueur répond à leurs affirmations avec des arguments tirés du programme du candidat d'Horizons. Les personnages sont « volontairement caricaturaux », explique son équipe de campagne, citée par LCP. L'application propose aussi une boutique avec tee-shirt, tote bag et carnet.\n\nL'équipe de Gabriel Attal prépare une opération « dinde de Noël XXL » : des épisodes de 5 à 7 minutes sur ses réseaux sociaux, chaque jour entre Noël et le Nouvel An, où le candidat Renaissance partage un repas avec des électeurs de sensibilités différentes ; une carte postale envoyée dans trois millions de boîtes aux lettres, sans son nom ; une intelligence artificielle baptisée Joël, censée aider à répondre aux discussions de table ; et un jeu vidéo, « Noël du futur », lancé lundi.\n\nSelon Le Figaro, cité par LCP, Raphaël Glucksmann s'apprête à dévoiler un « carnet de Noël » avec jeux, questionnaires et bingo, ainsi qu'une boutique à petit budget. Jean-Luc Mélenchon a son « jeu des 7 familles pour les fêtes », avec des profils de proches et des arguments pour répondre aux idées reçues ; l'une des familles est celle des « dégoûtés ». LCP rappelle que La France insoumise avait mis le sujet sur la table avec des propos controversés de la députée Mathilde Panot, qui appelait les enfants à convaincre leurs parents et leurs grands-parents de voter pour Jean-Luc Mélenchon.",
+      "pour_comprendre": "À l'approche des fêtes, les familles se retrouvent et parlent souvent d'actualité. Les équipes de campagne cherchent à profiter de ce moment pour faire connaître leur candidat et son programme. Les outils décrits ici sont publiés par les candidats eux-mêmes : ce sont des documents de campagne, pas des informations neutres.",
+      "citations": [],
+      "candidats": [
+        "gabriel-attal",
+        "edouard-philippe",
+        "raphael-glucksmann",
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "LCP — Attal, Philippe, Glucksmann, Mélenchon : comment ils veulent faire parler d'eux aux repas de Noël",
+          "url": "https://lcp.fr/actualites/attal-philippe-glucksmann-melenchon-comment-ils-veulent-faire-parler-d-eux-aux-repas-de",
+          "date": "2026-12-18"
+        }
+      ],
+      "publie_le": "2026-12-18T18:01:31+01:00",
+      "nouveau": true
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-19-onu-secretaire-general",
+      "rubrique": "monde",
+      "region": "Monde",
+      "importance": 1,
+      "titre": "ONU : le Conseil de sécurité n'a pas réussi à choisir le successeur d'Antonio Guterres",
+      "chapo": "Le mandat du secrétaire général s'achève le 31 décembre. Faute d'accord entre les cinq membres permanents du Conseil de sécurité, un dirigeant par intérim doit être désigné.",
+      "resume": "Le Conseil de sécurité n'a pas réussi à désigner un successeur à Antonio Guterres, dont le mandat de dix ans prend fin le 31 décembre, rapporte Al Jazeera, avec les agences Reuters et AP. Il a échoué à onze reprises depuis juillet : aucun des sept candidats n'a obtenu l'accord des cinq membres permanents (Royaume-Uni, Chine, France, Russie, États-Unis), qui disposent chacun d'un droit de veto. C'est le premier blocage de ce type depuis 1961.\n\nLa Costaricienne Rebeca Grynspan, qui dirige l'agence de l'ONU pour le commerce, arrive en tête de presque tous les sondages informels ; les États-Unis et la Russie pourraient toutefois s'opposer à sa candidature. L'Émiratie Lana Nusseibeh a terminé deuxième au dernier sondage, mercredi 16 décembre.\n\nLe Conseil doit se réunir lundi 21 décembre pour formaliser le choix d'un intérimaire, après des consultations des capitales ce week-end ; l'Assemblée générale, qui réunit les 193 États membres, décidera en dernier ressort. Des diplomates, cités sous couvert d'anonymat, évoquent Catherine Pollard, haute fonctionnaire guyanienne, pour un mandat initial de deux mois, prolongeable. L'intérimaire gérerait l'administration de l'organisation sans nommer de responsables ni prendre d'initiatives diplomatiques.",
+      "pour_comprendre": "Le secrétaire général est le plus haut responsable de l'**ONU** : il dirige son administration et peut jouer un rôle de médiateur entre les pays. Il est nommé par l'Assemblée générale sur recommandation du **Conseil de sécurité**, où chacun des cinq membres permanents peut bloquer un candidat par son **droit de veto**. La Charte de l'ONU ne prévoit pas de procédure en cas de poste vacant. En 1961, après la mort de Dag Hammarskjöld, l'Assemblée générale avait nommé U Thant d'abord intérimaire, puis secrétaire général. Selon Al Jazeera, l'ONU est aujourd'hui écartée des efforts de paix en Iran et en Ukraine et subit de fortes baisses de budget de la part de grands donateurs, dont les États-Unis.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-19-onu-secretaire-general.jpg",
+        "legende": "Le siège des Nations unies, à New York, en 2023",
+        "credit": "Photo : Jakub Hałun / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg"
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera — UN to appoint caretaker leader after failing to pick new secretary-general",
+          "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general",
+          "date": "2026-12-19"
+        }
+      ],
+      "publie_le": "2026-12-19T04:28:00+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-19-finul-mandat-2027",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Liban : l'ONU autorise la Finul à poursuivre quatre missions jusqu'à son retrait, fin 2027",
+      "chapo": "Le Conseil de sécurité a adopté, à l'initiative de la France, une résolution qui prolonge une partie du travail des Casques bleus au Liban pendant leur retrait progressif.",
+      "resume": "Vendredi 18 décembre, le Conseil de sécurité de l'ONU a adopté une résolution sur la Finul, la force de Casques bleus déployée dans le sud du Liban depuis 1978 : 13 voix pour, la Russie et la Chine se sont abstenues, selon France 24. Son mandat devait expirer le 31 décembre. Le texte, présenté par la France, lui permet de poursuivre certaines missions jusqu'à sa liquidation, fixée à fin 2027. La force compte environ 7 500 membres venus de près de 50 pays. Son retrait progressif commence après le 31 décembre et se déroule tout au long de 2027.\n\nQuatre missions sont maintenues : aider l'armée libanaise au déminage, soutenir la marine libanaise, informer le Conseil de sécurité des événements majeurs au sud du fleuve Litani, et maintenir le contact entre les armées libanaise et israélienne pour sécuriser les déplacements de la Finul. Le Conseil a jusqu'au 31 mars 2027 pour décider du soutien multilatéral futur au Liban.\n\nLa France a salué une bonne nouvelle pour le Liban ; Jean-Noël Barrot parle d'un retrait progressif et ordonné. Le Premier ministre libanais, Nawaf Salam, juge que la résolution, bien qu'insuffisante sur certains points, répond à plusieurs revendications essentielles. Le président Joseph Aoun demande une force multinationale pour aider l'armée à se déployer dans les zones que la Finul quittera. Israël occupe une bande frontalière dans le sud du Liban et a indiqué qu'il y resterait tant que ses questions de sécurité ne seraient pas résolues.",
+      "pour_comprendre": "La **Finul** (Force intérimaire des Nations unies au Liban) surveille la frontière entre le Liban et Israël. Selon France 24, la pression des États-Unis avait conduit le Conseil de sécurité à voter, l'an dernier, la fin de son mandat. Un accord-cadre conclu en juin sous égide américaine prévoit un retrait israélien progressif du sud du Liban, à condition que le Hezbollah soit désarmé ; sa mise en œuvre est au point mort.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-19-finul-mandat-2027.jpg",
+        "legende": "Des Casques bleus de la Finul lors d'une cérémonie au Liban, en 2013 (photo d'illustration)",
+        "credit": "Photo : Irish Defence Forces from Ireland / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:UNIFIL_(8878875794).jpg"
+      },
+      "sources": [
+        {
+          "nom": "France 24 — Liban : la Finul autorisée à poursuivre certaines de ses missions en 2027",
+          "url": "https://www.france24.com/fr/moyen-orient/20261218-liban-finul-autoris%C3%A9e-poursuivre-certaines-missions-2027-onu-r%C3%A9solution-france",
+          "date": "2026-12-18"
+        }
+      ],
+      "publie_le": "2026-12-18T19:08:00+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-19-armes-israel-7-milliards",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Les États-Unis autorisent près de 7 milliards de dollars de ventes d'armes à Israël",
+      "chapo": "Le département d'État a confirmé treize ventes d'armes à quatre pays, dont Israël. Une sénatrice démocrate demande de faire marche arrière.",
+      "resume": "Vendredi 18 décembre, le gouvernement américain a autorisé la vente d'armes à Israël pour près de sept milliards de dollars, selon le New York Times et la sénatrice démocrate Jeanne Shaheen, citée par l'AFP. Le département d'État a confirmé dans un communiqué treize ventes à quatre pays pour 7,7 milliards de dollars au total, en citant Israël sans préciser le montant de chaque vente.\n\nD'après le New York Times, ces ventes incluent plusieurs dizaines de milliers de bombes et des missiles. Le département d'État décrit l'une d'elles comme un soutien essentiel à la reconstitution des stocks militaires d'Israël, après des années de défense contre le Hamas, le Hezbollah et d'autres menaces soutenues par l'Iran. L'armée israélienne continue de frapper presque quotidiennement la bande de Gaza, rappelle l'AFP.\n\nJeanne Shaheen estime que l'exécutif a « attendu » la toute fin de la session parlementaire pour annoncer ces ventes, ce qui complique une opposition des élus. Tout en saluant les signes que le nouveau gouvernement israélien adoptera une approche différente à l'égard de Gaza, de la Cisjordanie et de la sécurité régionale, elle juge la livraison de dizaines de milliers de kilos de bombes offensives « prématurée » et demande de faire immédiatement marche arrière (propos rapportés en français par l'AFP).",
+      "pour_comprendre": "Les ventes d'armes américaines à l'étranger sont autorisées par le département d'État. Des élus du Congrès peuvent s'y opposer, mais le temps leur manque quand l'annonce intervient en fin de session. Israël a un nouveau Premier ministre depuis le 10 décembre, Gadi Eisenkot, qui a succédé à Benyamin Nétanyahou.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban",
+        "etats-unis-trump"
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-19-armes-israel-7-milliards.jpg",
+        "legende": "Un chasseur F-15I de l'armée de l'air israélienne, en 2004 (photo d'illustration)",
+        "credit": "Photo : Tech. Sgt. Kevin Gruenwald / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:F-15I_Ra%27am_refule.jpg"
+      },
+      "sources": [
+        {
+          "nom": "Le Figaro (AFP) — Les États-Unis autorisent près de 7 milliards de dollars de vente d'armes à Israël",
+          "url": "https://www.lefigaro.fr/conjoncture/les-etats-unis-autorisent-pres-de-7-milliards-de-dollars-de-vente-d-armes-a-israel-20261219",
+          "date": "2026-12-19"
+        }
+      ],
+      "publie_le": "2026-12-19T04:25:17+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-19-refugies-somaliens-expulsion",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 3,
+      "titre": "États-Unis : Washington ouvre la voie à l'expulsion de milliers de réfugiés somaliens",
+      "chapo": "Le secrétaire d'État Marco Rubio a jugé que les réfugiés somaliens sans carte verte ont de graves conséquences pour la politique étrangère américaine. La Maison-Blanche en vise plus de 4 400.",
+      "resume": "Vendredi 18 décembre, les autorités américaines ont annoncé ouvrir la voie à l'expulsion des réfugiés somaliens qui n'ont pas obtenu le statut de résident permanent (la carte verte). La décision repose sur un jugement du secrétaire d'État, Marco Rubio, pris au titre de la loi sur l'immigration et la nationalité. Elle permet au département de la Sécurité intérieure d'engager des procédures d'expulsion.\n\nLe département d'État n'a pas donné de nombre ; la Maison-Blanche évoque des procédures visant plus de 4 400 ressortissants somaliens, selon Al Jazeera. Plus de 150 000 Somaliens ont été admis comme réfugiés depuis 1991, indique le département d'État, dont environ 4 400 ne remplissent pas les conditions pour obtenir la carte verte.\n\nDans un communiqué, un responsable du département d'État, Dylan Johnson, invoque une « menace terroriste » venue du territoire somalien et reproche à ces réfugiés un recours disproportionné aux prestations sociales fédérales. Donald Trump multiplie depuis son retour au pouvoir, en janvier 2025, les attaques contre les Somaliens vivant aux États-Unis, rappelle l'AFP. La communauté somalienne du Minnesota, la plus importante du pays, compte environ 80 000 personnes.",
+      "pour_comprendre": "Un réfugié admis aux États-Unis peut demander la carte verte, qui donne le droit de vivre et de travailler durablement dans le pays, après un an de présence. Sans elle, il garde un statut plus fragile.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "etats-unis-trump"
+      ],
+      "image": {
+        "type": "carte",
+        "lieu": "Minnesota, États-Unis",
+        "lat": 45.5,
+        "lon": -94.5,
+        "zoom": 5
+      },
+      "sources": [
+        {
+          "nom": "Le Figaro (AFP) — États-Unis : l'administration Trump ouvre la voie à l'expulsion de milliers de réfugiés somaliens",
+          "url": "https://www.lefigaro.fr/international/etats-unis-l-administration-trump-ouvre-la-voie-a-l-expulsion-de-milliers-de-refugies-somaliens-20261219",
+          "date": "2026-12-19"
+        },
+        {
+          "nom": "Al Jazeera — Rubio clears way to deport Somali refugees without permanent residence",
+          "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence",
+          "date": "2026-12-19"
+        }
+      ],
+      "publie_le": "2026-12-19T02:34:30+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-19-equateur-perou-intemperies",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 3,
+      "titre": "Équateur et Pérou : au moins 32 morts et 23 disparus dans des crues et des glissements de terrain",
+      "chapo": "Les pluies liées au phénomène El Niño ont frappé la côte équatorienne et les Andes péruviennes. Les secours poursuivent leurs recherches.",
+      "resume": "Dans la localité côtière de San Vicente, dans l'ouest de l'Équateur, de fortes pluies ont provoqué des crues et des glissements de terrain. « Nous avons retrouvé au cours de la journée les corps sans vie de neuf personnes et nous avons encore 12 disparus », a déclaré vendredi 18 décembre le chef des pompiers de la localité, Abad Leones, cité par l'AFP. Deux enfants figurent parmi les victimes. À Manta, grand port du pays, deux personnes sont aussi mortes, selon le secrétariat national des risques. L'eau est montée à trois mètres : c'est la « première fois de l'histoire que l'eau entre ici », a dit un habitant sinistré, Fernando Núñez.\n\nAu Pérou, une coulée de boue a fait au moins 21 morts et 11 disparus, selon le gouvernement. Elle a submergé mercredi soir des maisons situées à 3 600 mètres d'altitude, dans le district d'Ascensión (province de Huancavelica). Les recherches pourraient durer encore deux ou trois jours, a indiqué le vice-ministre de la Défense, Edwin Zegarra.\n\nDepuis le 29 août, l'Équateur a recensé 74 morts, 83 blessés et 17 disparus à cause de catastrophes naturelles liées à El Niño. Le pays a déclaré l'état d'urgence le 14 décembre.",
+      "pour_comprendre": "**El Niño** est un phénomène climatique qui réchauffe les eaux du Pacifique et modifie les pluies dans de nombreuses régions du monde. Sur la côte ouest de l'Amérique du Sud, il peut provoquer de fortes pluies et des inondations ; ailleurs, il peut aggraver des sécheresses.",
+      "citations": [
+        {
+          "texte": "première fois de l'histoire que l'eau entre ici",
+          "auteur": "Fernando Núñez, habitant sinistré de San Vicente",
+          "source": {
+            "nom": "Le Figaro (AFP) — Des intempéries meurtrières font au moins 32 morts et 23 disparus",
+            "url": "https://www.lefigaro.fr/international/des-intemperies-meurtrieres-font-au-moins-30-morts-et-23-disparus-en-equateur-et-au-perou-20261219",
+            "date": "2026-12-19"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "image": {
+        "type": "carte",
+        "lieu": "Équateur et Pérou",
+        "lat": -4.5,
+        "lon": -78.0,
+        "zoom": 4
+      },
+      "sources": [
+        {
+          "nom": "Le Figaro (AFP) — Des intempéries meurtrières font au moins 32 morts et 23 disparus en Équateur et au Pérou",
+          "url": "https://www.lefigaro.fr/international/des-intemperies-meurtrieres-font-au-moins-30-morts-et-23-disparus-en-equateur-et-au-perou-20261219",
+          "date": "2026-12-19"
+        }
+      ],
+      "publie_le": "2026-12-19T04:38:40+01:00",
+      "nouveau": true
+    }
+  ]
+}
