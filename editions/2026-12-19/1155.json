@@ -1,0 +1,459 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-1155",
+  "creneau": "1155",
+  "publie_le": "2026-12-19T11:40:00+01:00",
+  "titre_edition": "Le point de midi",
+  "notification": {
+    "titre": "Marine Le Pen réunit 2 000 personnes à Colmar",
+    "texte": "Son parti a organisé un banquet de Noël vendredi soir. C'était son dernier grand rendez-vous avant les fêtes.",
+    "presidentielle": "Son parti a organisé un banquet de Noël vendredi soir. C'était son dernier grand rendez-vous avant les fêtes.",
+    "monde": "Il a tué le patron d'une assurance santé américaine en 2024. Le parquet demandait la prison à vie."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-19-1155-1",
+      "rubrique": "presidentielle",
+      "titre": "Marine Le Pen réunit 2 000 personnes à Colmar",
+      "texte": "Son parti a organisé un banquet de Noël vendredi soir. C'était son dernier grand rendez-vous avant les fêtes.",
+      "article_id": "2026-12-19-le-pen-banquet-colmar"
+    },
+    {
+      "id": "2026-12-19-1155-2",
+      "rubrique": "monde",
+      "titre": "Luigi Mangione condamné à 35 ans de prison",
+      "texte": "Il a tué le patron d'une assurance santé américaine en 2024. Le parquet demandait la prison à vie.",
+      "article_id": "2026-12-19-mangione-35-ans"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Le Pen réunit 2 000 personnes à Colmar",
+      "texte": "Vendredi 18 décembre, la candidate du RN a tenu un banquet de Noël inspiré du Canon français, pour le dernier grand rendez-vous de sa campagne avant la trêve des fêtes.",
+      "article_id": "2026-12-19-le-pen-banquet-colmar",
+      "date": "2026-12-18"
+    },
+    {
+      "titre": "Mangione condamné à 35 ans de prison",
+      "texte": "La justice fédérale américaine a condamné Luigi Mangione pour le meurtre du patron d'UnitedHealthcare. Le parquet demandait la perpétuité, la défense 25 ans au plus.",
+      "article_id": "2026-12-19-mangione-35-ans",
+      "date": "2026-12-18"
+    },
+    {
+      "titre": "Lisnard attaqué par le camp Attal",
+      "texte": "Agnès Pannier-Runacher, co-responsable du programme de Gabriel Attal, juge David Lisnard « extrêmement ambigu ». Le maire de Cannes progresse dans un scénario testé par OpinionWay.",
+      "article_id": "2026-12-19-lisnard-ambigu-attal",
+      "date": "2026-12-19T07:40:00+01:00"
+    },
+    {
+      "titre": "ONU : pas de successeur à Guterres",
+      "texte": "Son mandat s'achève le 31 décembre. Le Conseil de sécurité n'a pas réussi à désigner un successeur ; un dirigeant par intérim doit être choisi, avec une réunion prévue lundi 21 décembre.",
+      "article_id": "2026-12-19-onu-secretaire-general",
+      "date": "2026-12-19T04:28:00+01:00"
+    },
+    {
+      "titre": "Budget 2027 : adoption définitive",
+      "texte": "Les dernières motions de censure ont été rejetées vendredi 18 décembre. Le Conseil constitutionnel doit encore examiner les textes.",
+      "article_id": "2026-12-18-budget-adoption-finale",
+      "date": "2026-12-18T21:20:25+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-19-le-pen-banquet-colmar",
+      "rubrique": "campagne",
+      "importance": 1,
+      "titre": "À Colmar, Marine Le Pen réunit près de 2 000 personnes autour d'un banquet de Noël",
+      "chapo": "Pour le dernier grand rendez-vous de sa campagne avant la trêve de Noël, la candidate du RN a repris le format des banquets du Canon français, récemment au cœur d'une polémique.",
+      "resume": "Ils sont nombreux à monter sur les bancs, drapeau français à la main, quand Marine Le Pen ouvre le bal, rapporte franceinfo. Vendredi 18 décembre, à Colmar (Haut-Rhin), son parti avait réuni près de 2 000 participants autour de longues tablées. Au menu, une choucroute arrosée de vin et de bière, pour 20 euros.\n\nLa candidate du Rassemblement national a visé les opposants aux banquets du Canon français, accusés de véhiculer des idées d'extrême droite. La France insoumise avait tenté d'interdire l'un d'eux à Colmar, et d'autres rassemblements ont été marqués par des échauffourées avec des opposants. « Nous sommes en train de participer à une activité particulièrement subversive », a ironisé Marine Le Pen. Elle a ensuite jugé que ce rendez-vous était devenu « un acte de résistance à LFI, et un pied de nez, joyeux et pacifique, à ces fatwas imbéciles contre la fête et l'amitié ».\n\nUn participant, Gaëtan, qui porte sur son béret le nom du Canon français, se dit satisfait de voir la candidate s'en inspirer : « C'est l'ambiance, c'est la gastronomie, ce sont les traditions. » Une participante qui n'a jamais voté RN dit se retrouver dans le discours : « Les gens qui sont patriotes sont traités de fachos. » Selon franceinfo, la candidate doit désormais se faire discrète pendant les fêtes.",
+      "pour_comprendre": "Le **Canon français** organise des banquets présentés comme une célébration des traditions françaises ; ses détracteurs, dont La France insoumise (LFI), l'accusent de porter des idées d'extrême droite. Le **Rassemblement national** (RN) est le parti de Marine Le Pen, qui se présente à la présidentielle de 2027.",
+      "citations": [
+        {
+          "texte": "Dites-vous que c'est devenu en quelque sorte un acte de résistance à LFI, et un pied de nez, joyeux et pacifique, à ces fatwas imbéciles contre la fête et l'amitié.",
+          "auteur": "Marine Le Pen, à Colmar",
+          "source": {
+            "nom": "franceinfo — banquet de Noël à Colmar",
+            "url": "https://www.franceinfo.fr/politique/marine-le-pen/un-acte-de-resistance-a-lfi-a-colmar-marine-le-pen-organise-un-banquet-de-noel-aux-airs-de-canon-francais_8336232.html",
+            "date": "2026-12-19"
+          }
+        }
+      ],
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — « Un acte de résistance à LFI » : à Colmar, Marine Le Pen organise un banquet de Noël aux airs de Canon français",
+          "url": "https://www.franceinfo.fr/politique/marine-le-pen/un-acte-de-resistance-a-lfi-a-colmar-marine-le-pen-organise-un-banquet-de-noel-aux-airs-de-canon-francais_8336232.html",
+          "date": "2026-12-19"
+        },
+        {
+          "nom": "20 Minutes — Présidentielle 2027 : Marine Le Pen s'attaque à LFI et dénonce des « fatwas » contre les banquets (direct)",
+          "url": "https://www.20minutes.fr/politique/4271071-20261219-direct-presidentielle-2027-budgets-etat-secu-adoptes-repit-lecornu",
+          "date": "2026-12-19"
+        }
+      ],
+      "publie_le": "2026-12-19T08:39:55+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-19-lisnard-ambigu-attal",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Lisnard « extrêmement ambigu » selon la co-responsable du programme d'Attal, alors que sa percée se confirme",
+      "chapo": "Invitée de franceinfo samedi 19 décembre, Agnès Pannier-Runacher a attaqué le positionnement du maire de Cannes, que plusieurs médias décrivent en progression chez les électeurs de droite.",
+      "resume": "Agnès Pannier-Runacher, co-responsable du programme de Gabriel Attal, était l'invitée politique de franceinfo samedi 19 décembre à 7 h 40. Interrogée sur David Lisnard, elle a vivement critiqué ses propositions et dénoncé un positionnement qu'elle juge « extrêmement ambigu », selon franceinfo. Elle a aussi dit que le budget 2027, adopté vendredi, « n'apportera pas de réponse à la question du pouvoir d'achat » et que son camp veut baisser les charges sociales.\n\nDavid Lisnard, maire de Cannes depuis douze ans et fondateur du parti Nouvelle Énergie, a quitté Les Républicains en mars. Son programme prévoit de baisser les impôts, de supprimer 450 000 postes dans le secteur public et de permettre de choisir une assurance maladie privée. Il veut aussi mettre fin à l'acquisition automatique de la nationalité française par la naissance en France, selon Al Jazeera.\n\nDans un scénario de premier tour testé par OpinionWay, il serait passé de 10 % en novembre à 16 % en décembre, à la troisième place, deux points derrière Jean-Luc Mélenchon, d'après Al Jazeera, qui ne détaille pas ici le commanditaire ni l'échantillon. Un sondage est une photographie, pas un pronostic. Pour le politologue Bruno Cautrès, cité par la chaîne, la question est de savoir s'il maintiendra ce niveau quand son programme sera examiné de plus près.",
+      "pour_comprendre": "Gabriel Attal, ancien Premier ministre, est candidat à la présidentielle de 2027. **Nouvelle Énergie** est le parti de David Lisnard. Un sondage d'intentions de vote est une photographie à un instant donné ; ce score n'entre pas dans la moyenne du site tant que la notice du sondage n'a pas été lue.",
+      "citations": [],
+      "candidats": [
+        "david-lisnard",
+        "gabriel-attal",
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — « David Lisnard est un candidat extrêmement ambigu », lance Agnès Pannier-Runacher",
+          "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/david-lisnard-est-un-candidat-extremement-ambigu-lance-agnes-pannier-runacher-co-responsable-du-programme-de-gabriel-attal_8307888.html",
+          "date": "2026-12-19"
+        },
+        {
+          "nom": "Al Jazeera — Who is David Lisnard, the Cannes mayor shaking up French presidential race?",
+          "url": "https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race",
+          "date": "2026-12-19"
+        }
+      ],
+      "publie_le": "2026-12-19T09:33:55+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-18-budget-adoption-finale",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Budget 2027 : les quatre dernières motions de censure rejetées, les textes sont adoptés",
+      "chapo": "Vendredi 18 décembre, l'Assemblée a écarté les dernières motions de censure de la gauche. Le RN n'a pas voté la censure : les budgets de l'État et de la Sécurité sociale pour 2027 sont définitivement adoptés.",
+      "resume": "Dans un hémicycle clairsemé, Sébastien Lecornu a gagné son pari. Vendredi 18 décembre au soir, les quatre dernières motions de censure ont été rejetées, sans qu'aucune dépasse 150 voix, alors qu'il en fallait 288 pour faire tomber le gouvernement, selon LCP. Le budget de l'État et celui de la Sécurité sociale sont donc définitivement adoptés ; le Conseil constitutionnel doit encore les examiner avant leur promulgation.\n\nLe gouvernement a eu recours sept fois au 49.3, et la gauche a déposé quatorze motions de censure. Le Rassemblement national, dont les députés étaient décisifs, avait fait savoir qu'il ne voterait pas la censure, ce que plusieurs élus de gauche lui ont reproché à la tribune. « Vous êtes la courroie de transmission du lepénisme », a lancé Hadrien Clouet (La France insoumise) au gouvernement. « Votre discours était une honte », a répondu le Premier ministre. Sébastien Lecornu a aussi regretté qu'aucun compromis n'ait été possible entre les camps, qu'il attribue à « l'ombre portée » de l'élection présidentielle et des législatives qui suivront probablement.\n\nLes textes comportent 58 milliards d'euros d'économies pour ramener le déficit public à 5 % du PIB en 2027, selon LCP et franceinfo. Côté ménages, franceinfo relève notamment : l'abattement fiscal de 10 % des retraités, plafonné à 1 000 euros par foyer au lieu de 4 439 ; le gel des aides au logement (APL) et de la prime d'activité, qu'un décret pourrait rétablir ; la hausse de 6,2 % à 9,2 % de la CSG sur les allocations-chômage. Toutes les pensions de retraite restent indexées sur l'inflation. En réponse au mouvement des lycéens et des étudiants, près de 1 000 enseignants seront recrutés en 2027 et 30 000 places créées dans l'enseignement supérieur dès la rentrée 2027.\n\nSébastien Lecornu a annoncé qu'il saisirait lui-même le Conseil constitutionnel sur une mesure très contestée, y compris dans son camp : l'impôt, avec effet rétroactif sur 2026, sur les indemnités de rupture conventionnelle ou de licenciement au-delà de 48 060 euros.",
+      "pour_comprendre": "Le **49.3** est un article de la Constitution qui permet au gouvernement de faire adopter un texte sans vote des députés. Les députés peuvent alors déposer une **motion de censure** : si la majorité absolue d'entre eux (288 sur 575) la vote, le gouvernement tombe. Depuis la dissolution de 2024, c'est la première fois que les deux budgets sont adoptés à temps, sans loi spéciale ni ordonnance, selon LCP. Ce sont des budgets « de transition » avant la présidentielle : le prochain président pourra les revoir.",
+      "citations": [
+        {
+          "texte": "Vous êtes la courroie de transmission du lepénisme",
+          "auteur": "Hadrien Clouet, député La France insoumise",
+          "source": {
+            "nom": "LCP — Budgets de l'État et de la Sécu : les deux textes définitivement adoptés",
+            "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-les-deux-textes-definitivement-adoptes-apres-le-rejet-d",
+            "date": "2026-12-18"
+          }
+        },
+        {
+          "texte": "Votre discours était une honte",
+          "auteur": "Sébastien Lecornu, Premier ministre",
+          "source": {
+            "nom": "LCP — Budgets de l'État et de la Sécu : les deux textes définitivement adoptés",
+            "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-les-deux-textes-definitivement-adoptes-apres-le-rejet-d",
+            "date": "2026-12-18"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "LCP — Budgets de l'État et de la Sécu : les deux textes définitivement adoptés après le rejet d'ultimes motions de censure à l'Assemblée",
+          "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-les-deux-textes-definitivement-adoptes-apres-le-rejet-d",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "franceinfo — Voici les principales mesures qui vous concernent dans le budget 2027 adopté vendredi",
+          "url": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html",
+          "date": "2026-12-18"
+        }
+      ],
+      "publie_le": "2026-12-18T21:20:25+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-19-melenchon-medef-confidence",
+      "rubrique": "coulisses",
+      "importance": 3,
+      "titre": "« Ma fille vote pour vous » : le patron du Medef regrette une confidence faite à Jean-Luc Mélenchon",
+      "chapo": "Après un dîner avec des chefs d'entreprise, le candidat insoumis a raconté à des journalistes un échange privé avec Patrick Martin, qui dit ne plus vouloir lui faire de confidence.",
+      "resume": "Lors d'un dîner avec une dizaine de grands patrons, Jean-Luc Mélenchon a échangé avec Patrick Martin, président du Medef, la principale organisation patronale. En déplacement aux Antilles, le candidat a ensuite raconté à des journalistes : « Patrick Martin m'a dit : \"ma fille vote pour vous\". » D'après Le Figaro, il avait ajouté qu'elle avait « une bonne tête dure ».\n\nInterrogé à la télévision, Patrick Martin a confirmé : « Je m'entends très bien avec l'une de mes filles qui a pu voter LFI. » Il s'est dit convaincu qu'elle changerait d'avis si le pays devait passer par une présidence et un gouvernement LFI, qui plongerait selon lui le pays « dans le chaos ». Il avait déjà jugé le programme de Jean-Luc Mélenchon « suicidaire pour le pays », tout en trouvant « normal » que « tout le monde se parle ».\n\nIl dit désormais ne plus vouloir « faire de confidence » au candidat : ces échanges ne sont pas « nécessairement » destinés à être rendus publics.",
+      "pour_comprendre": "Le **Medef** est la principale organisation d'employeurs en France. Jean-Luc Mélenchon, fondateur de La France insoumise (LFI), est candidat à la présidentielle de 2027 ; il a rencontré des patrons dans le cadre de sa campagne.",
+      "citations": [
+        {
+          "texte": "Quand je parle à Jean-Luc Mélenchon, ce n'est pas nécessairement pour que ce soit mis sur la place publique",
+          "auteur": "Patrick Martin, président du Medef",
+          "source": {
+            "nom": "Le Figaro — « Ma fille vote pour vous »",
+            "url": "https://www.lefigaro.fr/flash-actu/ma-fille-vote-pour-vous-le-patron-du-medef-regrette-de-s-etre-confie-a-jean-luc-melenchon-20261219",
+            "date": "2026-12-19"
+          }
+        }
+      ],
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro — « Ma fille vote pour vous » : le patron du Medef regrette de s'être confié à Jean-Luc Mélenchon",
+          "url": "https://www.lefigaro.fr/flash-actu/ma-fille-vote-pour-vous-le-patron-du-medef-regrette-de-s-etre-confie-a-jean-luc-melenchon-20261219",
+          "date": "2026-12-19"
+        }
+      ],
+      "publie_le": "2026-12-19T11:18:49+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-18-braun-pivet-candidat-centre",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Yaël Braun-Pivet veut « un vrai candidat du centre » et exclut toute alliance avec le RN",
+      "chapo": "La présidente de l'Assemblée nationale dit vouloir convaincre le centre de présenter un candidat unique. Elle défend aussi 25 propositions pour changer la façon de gouverner.",
+      "resume": "Devant l'Association des journalistes parlementaires, vendredi 18 décembre, la présidente de l'Assemblée nationale a dit qu'elle allait « se battre pour qu'il y ait un vrai candidat du centre ». Yaël Braun-Pivet, députée Ensemble pour la République des Yvelines, a expliqué que sa préoccupation n'était pas d'être elle-même candidate, mais de convaincre qu'un « changement de méthode » de gouvernance est indispensable. Elle souhaite que sa famille politique s'accorde sur un projet commun et sur un candidat unique.\n\nElle a cité les noms de Gabriel Attal et d'Édouard Philippe. Dimanche 13 décembre, sur France Inter, elle avait exclu de soutenir David Lisnard : « Je ne me reconnais pas dans les propositions qu'il fait, dans les valeurs qu'il porte ». Elle s'est aussi définie comme une « farouche opposante » au Rassemblement national et a prévenu : « Le centre ne peut être un allié du Rassemblement national. »\n\nSon « big bang démocratique » réunit 25 propositions, dont la suppression du 49.3, la proportionnelle intégrale aux élections législatives et un vote de confiance obligatoire pour le gouvernement, qui devrait ainsi bâtir une coalition avant d'exercer le pouvoir. Elle voudrait aussi que la dissolution qui suivra vraisemblablement la présidentielle ne soit prononcée qu'après l'instauration de la proportionnelle.",
+      "pour_comprendre": "Aujourd'hui, aux élections législatives, chaque circonscription élit un député. Avec la **proportionnelle**, les sièges seraient répartis entre les partis selon la part des voix obtenues. Le **49.3** permet au gouvernement de faire adopter un texte sans vote des députés. La **dissolution** est la décision du président de la République de mettre fin au mandat des députés et d'organiser de nouvelles élections législatives. Yaël Braun-Pivet préside l'Assemblée nationale ; elle ne s'est pas déclarée candidate à la présidentielle.",
+      "citations": [
+        {
+          "texte": "Je ne me reconnais pas dans les propositions qu'il fait, dans les valeurs qu'il porte",
+          "auteur": "Yaël Braun-Pivet, à propos de David Lisnard (France Inter, 13 décembre)",
+          "source": {
+            "nom": "LCP — Yaël Braun-Pivet veut « un vrai candidat du centre »",
+            "url": "https://lcp.fr/actualites/presidentielle-2027-yael-braun-pivet-veut-un-vrai-candidat-du-centre-et-exclut-toute",
+            "date": "2026-12-18"
+          }
+        },
+        {
+          "texte": "Le centre ne peut être un allié du Rassemblement national.",
+          "auteur": "Yaël Braun-Pivet",
+          "source": {
+            "nom": "LCP — Yaël Braun-Pivet veut « un vrai candidat du centre »",
+            "url": "https://lcp.fr/actualites/presidentielle-2027-yael-braun-pivet-veut-un-vrai-candidat-du-centre-et-exclut-toute",
+            "date": "2026-12-18"
+          }
+        }
+      ],
+      "candidats": [
+        "gabriel-attal",
+        "edouard-philippe",
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "LCP — Présidentielle 2027 : Yaël Braun-Pivet veut « un vrai candidat du centre » et exclut toute idée d'alliance avec le Rassemblement national",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-yael-braun-pivet-veut-un-vrai-candidat-du-centre-et-exclut-toute",
+          "date": "2026-12-18"
+        }
+      ],
+      "publie_le": "2026-12-18T15:15:10+01:00",
+      "nouveau": false
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-19-onu-secretaire-general",
+      "rubrique": "monde",
+      "region": "Monde",
+      "importance": 1,
+      "titre": "ONU : le Conseil de sécurité n'a pas réussi à choisir le successeur d'Antonio Guterres",
+      "chapo": "Le mandat du secrétaire général s'achève le 31 décembre. Faute d'accord entre les cinq membres permanents du Conseil de sécurité, un dirigeant par intérim doit être désigné.",
+      "resume": "Le Conseil de sécurité n'a pas réussi à désigner un successeur à Antonio Guterres, dont le mandat de dix ans prend fin le 31 décembre, rapporte Al Jazeera, avec les agences Reuters et AP. Il a échoué à onze reprises depuis juillet : aucun des sept candidats n'a obtenu l'accord des cinq membres permanents (Royaume-Uni, Chine, France, Russie, États-Unis), qui disposent chacun d'un droit de veto. C'est le premier blocage de ce type depuis 1961.\n\nLa Costaricienne Rebeca Grynspan, qui dirige l'agence de l'ONU pour le commerce, arrive en tête de presque tous les sondages informels ; les États-Unis et la Russie pourraient toutefois s'opposer à sa candidature. L'Émiratie Lana Nusseibeh a terminé deuxième au dernier sondage, mercredi 16 décembre.\n\nLe Conseil doit se réunir lundi 21 décembre pour formaliser le choix d'un intérimaire, après des consultations des capitales ce week-end ; l'Assemblée générale, qui réunit les 193 États membres, décidera en dernier ressort. Des diplomates, cités sous couvert d'anonymat, évoquent Catherine Pollard, haute fonctionnaire guyanienne, pour un mandat initial de deux mois, prolongeable. L'intérimaire gérerait l'administration de l'organisation sans nommer de responsables ni prendre d'initiatives diplomatiques.",
+      "pour_comprendre": "Le secrétaire général est le plus haut responsable de l'**ONU** : il dirige son administration et peut jouer un rôle de médiateur entre les pays. Il est nommé par l'Assemblée générale sur recommandation du **Conseil de sécurité**, où chacun des cinq membres permanents peut bloquer un candidat par son **droit de veto**. La Charte de l'ONU ne prévoit pas de procédure en cas de poste vacant. En 1961, après la mort de Dag Hammarskjöld, l'Assemblée générale avait nommé U Thant d'abord intérimaire, puis secrétaire général. Selon Al Jazeera, l'ONU est aujourd'hui écartée des efforts de paix en Iran et en Ukraine et subit de fortes baisses de budget de la part de grands donateurs, dont les États-Unis.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-19-onu-secretaire-general.jpg",
+        "legende": "Le siège des Nations unies, à New York, en 2023",
+        "credit": "Photo : Jakub Hałun / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg"
+      },
+      "sources": [
+        {
+          "nom": "Al Jazeera — UN to appoint caretaker leader after failing to pick new secretary-general",
+          "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general",
+          "date": "2026-12-19"
+        }
+      ],
+      "publie_le": "2026-12-19T04:28:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-19-mangione-35-ans",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 2,
+      "titre": "États-Unis : Luigi Mangione condamné à 35 ans de prison pour le meurtre du patron d'UnitedHealthcare",
+      "chapo": "La justice fédérale a prononcé la peine vendredi 18 décembre. Le parquet réclamait la prison à perpétuité, la défense une peine de 25 ans au plus.",
+      "resume": "Luigi Mangione a été condamné à 35 ans et cinq mois de prison par la justice fédérale américaine, selon France 24. Il lui était reproché d'avoir « traqué puis tué » Brian Thompson, patron de l'assureur santé UnitedHealthcare, abattu en décembre 2024 à Manhattan.\n\nLe parquet demandait la prison à perpétuité. La défense plaidait pour une peine ne dépassant pas 25 ans. La peine prononcée se situe entre les deux.\n\nLes sources consultées ne rapportent pas ici de réaction des parties ni le détail des chefs retenus.",
+      "pour_comprendre": "Brian Thompson dirigeait UnitedHealthcare, l'une des plus grandes compagnies d'assurance santé des États-Unis. Son meurtre, le 4 décembre 2024 à New York, avait fait le tour du monde. La justice fédérale américaine juge les infractions relevant de la loi fédérale, distincte de celle de chaque État.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "image": {
+        "type": "carte",
+        "lieu": "Manhattan, New York",
+        "lat": 40.7128,
+        "lon": -74.006,
+        "zoom": 10
+      },
+      "sources": [
+        {
+          "nom": "France 24 — Meurtre d'un patron d'assurance américain : Luigi Mangione condamné à plus de 35 ans de prison",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-meurtre-d-un-patron-d-assurance-am%C3%A9ricain-luigi-mangione-condamn%C3%A9-%C3%A0-plus-de-35-ans-de-prison",
+          "date": "2026-12-19"
+        },
+        {
+          "nom": "RFI — États-Unis : Luigi Mangione condamné à 35 ans de prison pour le meurtre du patron d'UnitedHealthcare",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-luigi-mangione-condamn%C3%A9-%C3%A0-35-ans-de-prison-pour-le-meurtre-du-patron-d-unitedhealthcare",
+          "date": "2026-12-19"
+        }
+      ],
+      "publie_le": "2026-12-19T10:01:00+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-19-finul-mandat-2027",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Liban : l'ONU autorise la Finul à poursuivre quatre missions jusqu'à son retrait, fin 2027",
+      "chapo": "Le Conseil de sécurité a adopté, à l'initiative de la France, une résolution qui prolonge une partie du travail des Casques bleus au Liban pendant leur retrait progressif.",
+      "resume": "Vendredi 18 décembre, le Conseil de sécurité de l'ONU a adopté une résolution sur la Finul, la force de Casques bleus déployée dans le sud du Liban depuis 1978 : 13 voix pour, la Russie et la Chine se sont abstenues, selon France 24. Son mandat devait expirer le 31 décembre. Le texte, présenté par la France, lui permet de poursuivre certaines missions jusqu'à sa liquidation, fixée à fin 2027. La force compte environ 7 500 membres venus de près de 50 pays. Son retrait progressif commence après le 31 décembre et se déroule tout au long de 2027.\n\nQuatre missions sont maintenues : aider l'armée libanaise au déminage, soutenir la marine libanaise, informer le Conseil de sécurité des événements majeurs au sud du fleuve Litani, et maintenir le contact entre les armées libanaise et israélienne pour sécuriser les déplacements de la Finul. Le Conseil a jusqu'au 31 mars 2027 pour décider du soutien multilatéral futur au Liban.\n\nLa France a salué une bonne nouvelle pour le Liban ; Jean-Noël Barrot parle d'un retrait progressif et ordonné. Le Premier ministre libanais, Nawaf Salam, juge que la résolution, bien qu'insuffisante sur certains points, répond à plusieurs revendications essentielles. Le président Joseph Aoun demande une force multinationale pour aider l'armée à se déployer dans les zones que la Finul quittera. Israël occupe une bande frontalière dans le sud du Liban et a indiqué qu'il y resterait tant que ses questions de sécurité ne seraient pas résolues.",
+      "pour_comprendre": "La **Finul** (Force intérimaire des Nations unies au Liban) surveille la frontière entre le Liban et Israël. Selon France 24, la pression des États-Unis avait conduit le Conseil de sécurité à voter, l'an dernier, la fin de son mandat. Un accord-cadre conclu en juin sous égide américaine prévoit un retrait israélien progressif du sud du Liban, à condition que le Hezbollah soit désarmé ; sa mise en œuvre est au point mort.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-19-finul-mandat-2027.jpg",
+        "legende": "Des Casques bleus de la Finul lors d'une cérémonie au Liban, en 2013 (photo d'illustration)",
+        "credit": "Photo : Irish Defence Forces from Ireland / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:UNIFIL_(8878875794).jpg"
+      },
+      "sources": [
+        {
+          "nom": "France 24 — Liban : la Finul autorisée à poursuivre certaines de ses missions en 2027",
+          "url": "https://www.france24.com/fr/moyen-orient/20261218-liban-finul-autoris%C3%A9e-poursuivre-certaines-missions-2027-onu-r%C3%A9solution-france",
+          "date": "2026-12-18"
+        }
+      ],
+      "publie_le": "2026-12-18T19:08:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-19-armes-israel-7-milliards",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Les États-Unis autorisent près de 7 milliards de dollars de ventes d'armes à Israël",
+      "chapo": "Le département d'État a confirmé treize ventes d'armes à quatre pays, dont Israël. Une sénatrice démocrate demande de faire marche arrière.",
+      "resume": "Vendredi 18 décembre, le gouvernement américain a autorisé la vente d'armes à Israël pour près de sept milliards de dollars, selon le New York Times et la sénatrice démocrate Jeanne Shaheen, citée par l'AFP. Le département d'État a confirmé dans un communiqué treize ventes à quatre pays pour 7,7 milliards de dollars au total, en citant Israël sans préciser le montant de chaque vente.\n\nD'après le New York Times, ces ventes incluent plusieurs dizaines de milliers de bombes et des missiles. Le département d'État décrit l'une d'elles comme un soutien essentiel à la reconstitution des stocks militaires d'Israël, après des années de défense contre le Hamas, le Hezbollah et d'autres menaces soutenues par l'Iran. L'armée israélienne continue de frapper presque quotidiennement la bande de Gaza, rappelle l'AFP.\n\nJeanne Shaheen estime que l'exécutif a « attendu » la toute fin de la session parlementaire pour annoncer ces ventes, ce qui complique une opposition des élus. Tout en saluant les signes que le nouveau gouvernement israélien adoptera une approche différente à l'égard de Gaza, de la Cisjordanie et de la sécurité régionale, elle juge la livraison de dizaines de milliers de kilos de bombes offensives « prématurée » et demande de faire immédiatement marche arrière (propos rapportés en français par l'AFP).",
+      "pour_comprendre": "Les ventes d'armes américaines à l'étranger sont autorisées par le département d'État. Des élus du Congrès peuvent s'y opposer, mais le temps leur manque quand l'annonce intervient en fin de session. Israël a un nouveau Premier ministre depuis le 10 décembre, Gadi Eisenkot, qui a succédé à Benyamin Nétanyahou.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban",
+        "etats-unis-trump"
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-19-armes-israel-7-milliards.jpg",
+        "legende": "Un chasseur F-15I de l'armée de l'air israélienne, en 2004 (photo d'illustration)",
+        "credit": "Photo : Tech. Sgt. Kevin Gruenwald / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:F-15I_Ra%27am_refule.jpg"
+      },
+      "sources": [
+        {
+          "nom": "Le Figaro (AFP) — Les États-Unis autorisent près de 7 milliards de dollars de vente d'armes à Israël",
+          "url": "https://www.lefigaro.fr/conjoncture/les-etats-unis-autorisent-pres-de-7-milliards-de-dollars-de-vente-d-armes-a-israel-20261219",
+          "date": "2026-12-19"
+        }
+      ],
+      "publie_le": "2026-12-19T04:25:17+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-19-refugies-somaliens-expulsion",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 3,
+      "titre": "États-Unis : Washington ouvre la voie à l'expulsion de milliers de réfugiés somaliens",
+      "chapo": "Le secrétaire d'État Marco Rubio a jugé que les réfugiés somaliens sans carte verte ont de graves conséquences pour la politique étrangère américaine. La Maison-Blanche en vise plus de 4 400.",
+      "resume": "Vendredi 18 décembre, les autorités américaines ont annoncé ouvrir la voie à l'expulsion des réfugiés somaliens qui n'ont pas obtenu le statut de résident permanent (la carte verte). La décision repose sur un jugement du secrétaire d'État, Marco Rubio, pris au titre de la loi sur l'immigration et la nationalité. Elle permet au département de la Sécurité intérieure d'engager des procédures d'expulsion.\n\nLe département d'État n'a pas donné de nombre ; la Maison-Blanche évoque des procédures visant plus de 4 400 ressortissants somaliens, selon Al Jazeera. Plus de 150 000 Somaliens ont été admis comme réfugiés depuis 1991, indique le département d'État, dont environ 4 400 ne remplissent pas les conditions pour obtenir la carte verte.\n\nDans un communiqué, un responsable du département d'État, Dylan Johnson, invoque une « menace terroriste » venue du territoire somalien et reproche à ces réfugiés un recours disproportionné aux prestations sociales fédérales. Donald Trump multiplie depuis son retour au pouvoir, en janvier 2025, les attaques contre les Somaliens vivant aux États-Unis, rappelle l'AFP. La communauté somalienne du Minnesota, la plus importante du pays, compte environ 80 000 personnes.",
+      "pour_comprendre": "Un réfugié admis aux États-Unis peut demander la carte verte, qui donne le droit de vivre et de travailler durablement dans le pays, après un an de présence. Sans elle, il garde un statut plus fragile.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "etats-unis-trump"
+      ],
+      "image": {
+        "type": "carte",
+        "lieu": "Minnesota, États-Unis",
+        "lat": 45.5,
+        "lon": -94.5,
+        "zoom": 5
+      },
+      "sources": [
+        {
+          "nom": "Le Figaro (AFP) — États-Unis : l'administration Trump ouvre la voie à l'expulsion de milliers de réfugiés somaliens",
+          "url": "https://www.lefigaro.fr/international/etats-unis-l-administration-trump-ouvre-la-voie-a-l-expulsion-de-milliers-de-refugies-somaliens-20261219",
+          "date": "2026-12-19"
+        },
+        {
+          "nom": "Al Jazeera — Rubio clears way to deport Somali refugees without permanent residence",
+          "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence",
+          "date": "2026-12-19"
+        }
+      ],
+      "publie_le": "2026-12-19T02:34:30+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-19-equateur-perou-intemperies",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 3,
+      "titre": "Équateur et Pérou : au moins 32 morts et 23 disparus dans des crues et des glissements de terrain",
+      "chapo": "Les pluies liées au phénomène El Niño ont frappé la côte équatorienne et les Andes péruviennes. Les secours poursuivent leurs recherches.",
+      "resume": "Dans la localité côtière de San Vicente, dans l'ouest de l'Équateur, de fortes pluies ont provoqué des crues et des glissements de terrain. « Nous avons retrouvé au cours de la journée les corps sans vie de neuf personnes et nous avons encore 12 disparus », a déclaré vendredi 18 décembre le chef des pompiers de la localité, Abad Leones, cité par l'AFP. Deux enfants figurent parmi les victimes. À Manta, grand port du pays, deux personnes sont aussi mortes, selon le secrétariat national des risques. L'eau est montée à trois mètres : c'est la « première fois de l'histoire que l'eau entre ici », a dit un habitant sinistré, Fernando Núñez.\n\nAu Pérou, une coulée de boue a fait au moins 21 morts et 11 disparus, selon le gouvernement. Elle a submergé mercredi soir des maisons situées à 3 600 mètres d'altitude, dans le district d'Ascensión (province de Huancavelica). Les recherches pourraient durer encore deux ou trois jours, a indiqué le vice-ministre de la Défense, Edwin Zegarra.\n\nDepuis le 29 août, l'Équateur a recensé 74 morts, 83 blessés et 17 disparus à cause de catastrophes naturelles liées à El Niño. Le pays a déclaré l'état d'urgence le 14 décembre.",
+      "pour_comprendre": "**El Niño** est un phénomène climatique qui réchauffe les eaux du Pacifique et modifie les pluies dans de nombreuses régions du monde. Sur la côte ouest de l'Amérique du Sud, il peut provoquer de fortes pluies et des inondations ; ailleurs, il peut aggraver des sécheresses.",
+      "citations": [
+        {
+          "texte": "première fois de l'histoire que l'eau entre ici",
+          "auteur": "Fernando Núñez, habitant sinistré de San Vicente",
+          "source": {
+            "nom": "Le Figaro (AFP) — Des intempéries meurtrières font au moins 32 morts et 23 disparus",
+            "url": "https://www.lefigaro.fr/international/des-intemperies-meurtrieres-font-au-moins-30-morts-et-23-disparus-en-equateur-et-au-perou-20261219",
+            "date": "2026-12-19"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "image": {
+        "type": "carte",
+        "lieu": "Équateur et Pérou",
+        "lat": -4.5,
+        "lon": -78.0,
+        "zoom": 4
+      },
+      "sources": [
+        {
+          "nom": "Le Figaro (AFP) — Des intempéries meurtrières font au moins 32 morts et 23 disparus en Équateur et au Pérou",
+          "url": "https://www.lefigaro.fr/international/des-intemperies-meurtrieres-font-au-moins-30-morts-et-23-disparus-en-equateur-et-au-perou-20261219",
+          "date": "2026-12-19"
+        }
+      ],
+      "publie_le": "2026-12-19T04:38:40+01:00",
+      "nouveau": false
+    }
+  ]
+}

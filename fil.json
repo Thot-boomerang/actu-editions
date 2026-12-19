@@ -1,9 +1,152 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-19T10:47:35+01:00",
+  "genere_le": "2026-12-19T11:30:52+01:00",
   "fenetre_jours": 30,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2026-12-19-melenchon-medef-confidence",
+      "rubrique": "coulisses",
+      "importance": 3,
+      "titre": "« Ma fille vote pour vous » : le patron du Medef regrette une confidence faite à Jean-Luc Mélenchon",
+      "chapo": "Après un dîner avec des chefs d'entreprise, le candidat insoumis a raconté à des journalistes un échange privé avec Patrick Martin, qui dit ne plus vouloir lui faire de confidence.",
+      "resume": "Lors d'un dîner avec une dizaine de grands patrons, Jean-Luc Mélenchon a échangé avec Patrick Martin, président du Medef, la principale organisation patronale. En déplacement aux Antilles, le candidat a ensuite raconté à des journalistes : « Patrick Martin m'a dit : \"ma fille vote pour vous\". » D'après Le Figaro, il avait ajouté qu'elle avait « une bonne tête dure ».\n\nInterrogé à la télévision, Patrick Martin a confirmé : « Je m'entends très bien avec l'une de mes filles qui a pu voter LFI. » Il s'est dit convaincu qu'elle changerait d'avis si le pays devait passer par une présidence et un gouvernement LFI, qui plongerait selon lui le pays « dans le chaos ». Il avait déjà jugé le programme de Jean-Luc Mélenchon « suicidaire pour le pays », tout en trouvant « normal » que « tout le monde se parle ».\n\nIl dit désormais ne plus vouloir « faire de confidence » au candidat : ces échanges ne sont pas « nécessairement » destinés à être rendus publics.",
+      "pour_comprendre": "Le **Medef** est la principale organisation d'employeurs en France. Jean-Luc Mélenchon, fondateur de La France insoumise (LFI), est candidat à la présidentielle de 2027 ; il a rencontré des patrons dans le cadre de sa campagne.",
+      "citations": [
+        {
+          "texte": "Quand je parle à Jean-Luc Mélenchon, ce n'est pas nécessairement pour que ce soit mis sur la place publique",
+          "auteur": "Patrick Martin, président du Medef",
+          "source": {
+            "nom": "Le Figaro — « Ma fille vote pour vous »",
+            "url": "https://www.lefigaro.fr/flash-actu/ma-fille-vote-pour-vous-le-patron-du-medef-regrette-de-s-etre-confie-a-jean-luc-melenchon-20261219",
+            "date": "2026-12-19"
+          }
+        }
+      ],
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro — « Ma fille vote pour vous » : le patron du Medef regrette de s'être confié à Jean-Luc Mélenchon",
+          "url": "https://www.lefigaro.fr/flash-actu/ma-fille-vote-pour-vous-le-patron-du-medef-regrette-de-s-etre-confie-a-jean-luc-melenchon-20261219",
+          "date": "2026-12-19"
+        }
+      ],
+      "publie_le": "2026-12-19T11:18:49+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-19-1155",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-19-mangione-35-ans",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 2,
+      "titre": "États-Unis : Luigi Mangione condamné à 35 ans de prison pour le meurtre du patron d'UnitedHealthcare",
+      "chapo": "La justice fédérale a prononcé la peine vendredi 18 décembre. Le parquet réclamait la prison à perpétuité, la défense une peine de 25 ans au plus.",
+      "resume": "Luigi Mangione a été condamné à 35 ans et cinq mois de prison par la justice fédérale américaine, selon France 24. Il lui était reproché d'avoir « traqué puis tué » Brian Thompson, patron de l'assureur santé UnitedHealthcare, abattu en décembre 2024 à Manhattan.\n\nLe parquet demandait la prison à perpétuité. La défense plaidait pour une peine ne dépassant pas 25 ans. La peine prononcée se situe entre les deux.\n\nLes sources consultées ne rapportent pas ici de réaction des parties ni le détail des chefs retenus.",
+      "pour_comprendre": "Brian Thompson dirigeait UnitedHealthcare, l'une des plus grandes compagnies d'assurance santé des États-Unis. Son meurtre, le 4 décembre 2024 à New York, avait fait le tour du monde. La justice fédérale américaine juge les infractions relevant de la loi fédérale, distincte de celle de chaque État.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "image": {
+        "type": "carte",
+        "lieu": "Manhattan, New York",
+        "lat": 40.7128,
+        "lon": -74.006,
+        "zoom": 10
+      },
+      "sources": [
+        {
+          "nom": "France 24 — Meurtre d'un patron d'assurance américain : Luigi Mangione condamné à plus de 35 ans de prison",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-meurtre-d-un-patron-d-assurance-am%C3%A9ricain-luigi-mangione-condamn%C3%A9-%C3%A0-plus-de-35-ans-de-prison",
+          "date": "2026-12-19"
+        },
+        {
+          "nom": "RFI — États-Unis : Luigi Mangione condamné à 35 ans de prison pour le meurtre du patron d'UnitedHealthcare",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-luigi-mangione-condamn%C3%A9-%C3%A0-35-ans-de-prison-pour-le-meurtre-du-patron-d-unitedhealthcare",
+          "date": "2026-12-19"
+        }
+      ],
+      "publie_le": "2026-12-19T10:01:00+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-19-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-19-lisnard-ambigu-attal",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Lisnard « extrêmement ambigu » selon la co-responsable du programme d'Attal, alors que sa percée se confirme",
+      "chapo": "Invitée de franceinfo samedi 19 décembre, Agnès Pannier-Runacher a attaqué le positionnement du maire de Cannes, que plusieurs médias décrivent en progression chez les électeurs de droite.",
+      "resume": "Agnès Pannier-Runacher, co-responsable du programme de Gabriel Attal, était l'invitée politique de franceinfo samedi 19 décembre à 7 h 40. Interrogée sur David Lisnard, elle a vivement critiqué ses propositions et dénoncé un positionnement qu'elle juge « extrêmement ambigu », selon franceinfo. Elle a aussi dit que le budget 2027, adopté vendredi, « n'apportera pas de réponse à la question du pouvoir d'achat » et que son camp veut baisser les charges sociales.\n\nDavid Lisnard, maire de Cannes depuis douze ans et fondateur du parti Nouvelle Énergie, a quitté Les Républicains en mars. Son programme prévoit de baisser les impôts, de supprimer 450 000 postes dans le secteur public et de permettre de choisir une assurance maladie privée. Il veut aussi mettre fin à l'acquisition automatique de la nationalité française par la naissance en France, selon Al Jazeera.\n\nDans un scénario de premier tour testé par OpinionWay, il serait passé de 10 % en novembre à 16 % en décembre, à la troisième place, deux points derrière Jean-Luc Mélenchon, d'après Al Jazeera, qui ne détaille pas ici le commanditaire ni l'échantillon. Un sondage est une photographie, pas un pronostic. Pour le politologue Bruno Cautrès, cité par la chaîne, la question est de savoir s'il maintiendra ce niveau quand son programme sera examiné de plus près.",
+      "pour_comprendre": "Gabriel Attal, ancien Premier ministre, est candidat à la présidentielle de 2027. **Nouvelle Énergie** est le parti de David Lisnard. Un sondage d'intentions de vote est une photographie à un instant donné ; ce score n'entre pas dans la moyenne du site tant que la notice du sondage n'a pas été lue.",
+      "citations": [],
+      "candidats": [
+        "david-lisnard",
+        "gabriel-attal",
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — « David Lisnard est un candidat extrêmement ambigu », lance Agnès Pannier-Runacher",
+          "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/david-lisnard-est-un-candidat-extremement-ambigu-lance-agnes-pannier-runacher-co-responsable-du-programme-de-gabriel-attal_8307888.html",
+          "date": "2026-12-19"
+        },
+        {
+          "nom": "Al Jazeera — Who is David Lisnard, the Cannes mayor shaking up French presidential race?",
+          "url": "https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race",
+          "date": "2026-12-19"
+        }
+      ],
+      "publie_le": "2026-12-19T09:33:55+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-19-1155",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-19-le-pen-banquet-colmar",
+      "rubrique": "campagne",
+      "importance": 1,
+      "titre": "À Colmar, Marine Le Pen réunit près de 2 000 personnes autour d'un banquet de Noël",
+      "chapo": "Pour le dernier grand rendez-vous de sa campagne avant la trêve de Noël, la candidate du RN a repris le format des banquets du Canon français, récemment au cœur d'une polémique.",
+      "resume": "Ils sont nombreux à monter sur les bancs, drapeau français à la main, quand Marine Le Pen ouvre le bal, rapporte franceinfo. Vendredi 18 décembre, à Colmar (Haut-Rhin), son parti avait réuni près de 2 000 participants autour de longues tablées. Au menu, une choucroute arrosée de vin et de bière, pour 20 euros.\n\nLa candidate du Rassemblement national a visé les opposants aux banquets du Canon français, accusés de véhiculer des idées d'extrême droite. La France insoumise avait tenté d'interdire l'un d'eux à Colmar, et d'autres rassemblements ont été marqués par des échauffourées avec des opposants. « Nous sommes en train de participer à une activité particulièrement subversive », a ironisé Marine Le Pen. Elle a ensuite jugé que ce rendez-vous était devenu « un acte de résistance à LFI, et un pied de nez, joyeux et pacifique, à ces fatwas imbéciles contre la fête et l'amitié ».\n\nUn participant, Gaëtan, qui porte sur son béret le nom du Canon français, se dit satisfait de voir la candidate s'en inspirer : « C'est l'ambiance, c'est la gastronomie, ce sont les traditions. » Une participante qui n'a jamais voté RN dit se retrouver dans le discours : « Les gens qui sont patriotes sont traités de fachos. » Selon franceinfo, la candidate doit désormais se faire discrète pendant les fêtes.",
+      "pour_comprendre": "Le **Canon français** organise des banquets présentés comme une célébration des traditions françaises ; ses détracteurs, dont La France insoumise (LFI), l'accusent de porter des idées d'extrême droite. Le **Rassemblement national** (RN) est le parti de Marine Le Pen, qui se présente à la présidentielle de 2027.",
+      "citations": [
+        {
+          "texte": "Dites-vous que c'est devenu en quelque sorte un acte de résistance à LFI, et un pied de nez, joyeux et pacifique, à ces fatwas imbéciles contre la fête et l'amitié.",
+          "auteur": "Marine Le Pen, à Colmar",
+          "source": {
+            "nom": "franceinfo — banquet de Noël à Colmar",
+            "url": "https://www.franceinfo.fr/politique/marine-le-pen/un-acte-de-resistance-a-lfi-a-colmar-marine-le-pen-organise-un-banquet-de-noel-aux-airs-de-canon-francais_8336232.html",
+            "date": "2026-12-19"
+          }
+        }
+      ],
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — « Un acte de résistance à LFI » : à Colmar, Marine Le Pen organise un banquet de Noël aux airs de Canon français",
+          "url": "https://www.franceinfo.fr/politique/marine-le-pen/un-acte-de-resistance-a-lfi-a-colmar-marine-le-pen-organise-un-banquet-de-noel-aux-airs-de-canon-francais_8336232.html",
+          "date": "2026-12-19"
+        },
+        {
+          "nom": "20 Minutes — Présidentielle 2027 : Marine Le Pen s'attaque à LFI et dénonce des « fatwas » contre les banquets (direct)",
+          "url": "https://www.20minutes.fr/politique/4271071-20261219-direct-presidentielle-2027-budgets-etat-secu-adoptes-repit-lecornu",
+          "date": "2026-12-19"
+        }
+      ],
+      "publie_le": "2026-12-19T08:39:55+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-19-1155",
+      "partie": "presidentielle"
+    },
     {
       "id": "2026-12-19-equateur-perou-intemperies",
       "rubrique": "monde",
@@ -41,8 +184,8 @@
         }
       ],
       "publie_le": "2026-12-19T04:38:40+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-19-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-19-1155",
       "partie": "monde"
     },
     {
@@ -73,8 +216,8 @@
         }
       ],
       "publie_le": "2026-12-19T04:28:00+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-19-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-19-1155",
       "partie": "monde"
     },
     {
@@ -108,8 +251,8 @@
         }
       ],
       "publie_le": "2026-12-19T04:25:17+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-19-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-19-1155",
       "partie": "monde"
     },
     {
@@ -146,14 +289,14 @@
         }
       ],
       "publie_le": "2026-12-19T02:34:30+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-19-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-19-1155",
       "partie": "monde"
     },
     {
       "id": "2026-12-18-budget-adoption-finale",
       "rubrique": "campagne",
-      "importance": 1,
+      "importance": 2,
       "titre": "Budget 2027 : les quatre dernières motions de censure rejetées, les textes sont adoptés",
       "chapo": "Vendredi 18 décembre, l'Assemblée a écarté les dernières motions de censure de la gauche. Le RN n'a pas voté la censure : les budgets de l'État et de la Sécurité sociale pour 2027 sont définitivement adoptés.",
       "resume": "Dans un hémicycle clairsemé, Sébastien Lecornu a gagné son pari. Vendredi 18 décembre au soir, les quatre dernières motions de censure ont été rejetées, sans qu'aucune dépasse 150 voix, alors qu'il en fallait 288 pour faire tomber le gouvernement, selon LCP. Le budget de l'État et celui de la Sécurité sociale sont donc définitivement adoptés ; le Conseil constitutionnel doit encore les examiner avant leur promulgation.\n\nLe gouvernement a eu recours sept fois au 49.3, et la gauche a déposé quatorze motions de censure. Le Rassemblement national, dont les députés étaient décisifs, avait fait savoir qu'il ne voterait pas la censure, ce que plusieurs élus de gauche lui ont reproché à la tribune. « Vous êtes la courroie de transmission du lepénisme », a lancé Hadrien Clouet (La France insoumise) au gouvernement. « Votre discours était une honte », a répondu le Premier ministre. Sébastien Lecornu a aussi regretté qu'aucun compromis n'ait été possible entre les camps, qu'il attribue à « l'ombre portée » de l'élection présidentielle et des législatives qui suivront probablement.\n\nLes textes comportent 58 milliards d'euros d'économies pour ramener le déficit public à 5 % du PIB en 2027, selon LCP et franceinfo. Côté ménages, franceinfo relève notamment : l'abattement fiscal de 10 % des retraités, plafonné à 1 000 euros par foyer au lieu de 4 439 ; le gel des aides au logement (APL) et de la prime d'activité, qu'un décret pourrait rétablir ; la hausse de 6,2 % à 9,2 % de la CSG sur les allocations-chômage. Toutes les pensions de retraite restent indexées sur l'inflation. En réponse au mouvement des lycéens et des étudiants, près de 1 000 enseignants seront recrutés en 2027 et 30 000 places créées dans l'enseignement supérieur dès la rentrée 2027.\n\nSébastien Lecornu a annoncé qu'il saisirait lui-même le Conseil constitutionnel sur une mesure très contestée, y compris dans son camp : l'impôt, avec effet rétroactif sur 2026, sur les indemnités de rupture conventionnelle ou de licenciement au-delà de 48 060 euros.",
@@ -193,8 +336,8 @@
         }
       ],
       "publie_le": "2026-12-18T21:20:25+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-19-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-19-1155",
       "partie": "presidentielle"
     },
     {
@@ -227,8 +370,8 @@
         }
       ],
       "publie_le": "2026-12-18T19:08:00+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-19-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-19-1155",
       "partie": "monde"
     },
     {
@@ -255,7 +398,7 @@
         }
       ],
       "publie_le": "2026-12-18T18:01:31+01:00",
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-19-0655",
       "partie": "presidentielle"
     },
@@ -405,8 +548,8 @@
         }
       ],
       "publie_le": "2026-12-18T15:15:10+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-19-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-19-1155",
       "partie": "presidentielle"
     },
     {
@@ -989,46 +1132,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-18-polony-parrainages",
-      "rubrique": "campagne",
-      "importance": 2,
-      "titre": "Natacha Polony dit avoir 320 parrainages sur les 500 nécessaires",
-      "chapo": "Invitée de franceinfo jeudi 17 décembre, la candidate défend un « projet gaulliste » et veut remplacer le bac par des certifications par matière.",
-      "resume": "Natacha Polony, journaliste et essayiste, était l'invitée de la chaîne franceinfo jeudi 17 décembre, interrogée en plateau et par des téléspectateurs. Elle affirme avoir réuni à ce stade « 320 parrainages » sur les 500 nécessaires pour se présenter.\n\nElle résume son projet ainsi : « la justice sociale et l'ordre républicain » et, au-dessus, « l'indépendance de la nation par la production ». Elle le dit gaulliste, et estime que ce courant « n'est absolument plus représenté dans l'espace politique ».\n\nElle a aussi expliqué pourquoi elle veut supprimer le baccalauréat : elle propose de le remplacer par des certifications par matière.",
-      "pour_comprendre": "Pour se présenter à la présidentielle, un candidat doit réunir **500 parrainages** : des signatures d'élus (maires, parlementaires…). Ce chiffre est ici une déclaration de la candidate, pas un décompte officiel.",
-      "citations": [
-        {
-          "texte": "Je défends un projet qui porte la justice sociale et l'ordre républicain, et au-dessus de ça, l'indépendance de la nation par la production : c'est un projet gaulliste",
-          "auteur": "Natacha Polony",
-          "source": {
-            "nom": "franceinfo — interview de Natacha Polony",
-            "url": "https://www.franceinfo.fr/politique/natacha-polony/natacha-polony-defend-un-projet-gaulliste-et-l-independance-de-la-nation-par-la-production-declare-t-elle-dans-une-interview-sur-franceinfo_8334180.html",
-            "date": "2026-12-17"
-          }
-        }
-      ],
-      "candidats": [
-        "natacha-polony"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — Natacha Polony défend un « projet gaulliste » et « l'indépendance de la nation par la production »",
-          "url": "https://www.franceinfo.fr/politique/natacha-polony/natacha-polony-defend-un-projet-gaulliste-et-l-independance-de-la-nation-par-la-production-declare-t-elle-dans-une-interview-sur-franceinfo_8334180.html",
-          "date": "2026-12-17"
-        },
-        {
-          "nom": "franceinfo — Pourquoi Natacha Polony veut remplacer le bac par des certifications",
-          "url": "https://www.franceinfo.fr/politique/natacha-polony/pourquoi-natacha-polony-veut-remplacer-le-bac-par-des-certifications_8334207.html",
-          "date": "2026-12-17"
-        }
-      ],
-      "publie_le": "2026-12-17T22:22:12+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-18-0655",
-      "partie": "presidentielle"
-    },
-    {
       "id": "2026-12-17-trump-veto-epstein",
       "rubrique": "monde",
       "region": "Amériques",
@@ -1105,33 +1208,6 @@
       "publie_le": "2026-12-17T19:51:50+01:00",
       "nouveau": false,
       "edition_id": "2026-12-18-0655",
-      "partie": "presidentielle"
-    },
-    {
-      "id": "2026-12-17-philippe-boutique",
-      "rubrique": "campagne",
-      "importance": 3,
-      "titre": "Édouard Philippe ouvre sa boutique en ligne : t-shirts à 16 euros, gants de boxe à 60 euros",
-      "chapo": "Le candidat Horizons a lancé jeudi 17 décembre une boutique et une application avec des jeux pour les fêtes, selon Le Figaro et RTL.",
-      "resume": "Gants de boxe noirs en « édition collector » à 60 euros, « livrés avant Noël » ; t-shirts « 2027 » à 16 euros ; stylos quatre couleurs « Avec Édouard » à 7 euros ; briquets à 6 euros. Édouard Philippe, candidat Horizons, a mis en ligne jeudi 17 décembre sa boutique, selon Le Figaro.\n\nSelon RTL, cité par Le Figaro, il lance aussi une application pour téléphone avec ses actualités et des jeux de fêtes. Dans « À Table ! », le joueur simule un repas de Noël et doit répondre à des arguments critiquant le candidat.\n\nLe Figaro écrit que la dynamique du candidat, qu'il dit en recul dans les sondages, s'est tarie au profit notamment de David Lisnard, et rappelle que d'autres camps vendent aussi des produits dérivés : les Jeunes en marche, soutiens de Gabriel Attal, et l'entourage de Jean-Luc Mélenchon. Mardi, sur BFMTV, Édouard Philippe avait dit vouloir « monter le son et accélérer ».",
-      "pour_comprendre": "Les produits dérivés (t-shirts, stylos…) financent une campagne et la rendent visible. Les dépenses et les recettes d'un candidat sont encadrées par la loi et contrôlées après l'élection.",
-      "candidats": [
-        "edouard-philippe",
-        "gabriel-attal",
-        "jean-luc-melenchon"
-      ],
-      "sources": [
-        {
-          "nom": "Le Figaro — Gants de boxe à 60 euros, décapsuleur, briquet : Philippe ouvre sa boutique en ligne pour relancer sa campagne présidentielle",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/gants-de-boxe-a-60-euros-decapsuleur-briquet-philippe-lance-sa-boutique-en-ligne-pour-relancer-sa-campagne-presidentielle-20261217",
-          "date": "2026-12-17"
-        }
-      ],
-      "publie_le": "2026-12-17T19:00:28+01:00",
-      "citations": [],
-      "dossiers": [],
-      "nouveau": false,
-      "edition_id": "2026-12-17-1955",
       "partie": "presidentielle"
     },
     {
@@ -2667,7 +2743,32 @@
     }
   ],
   "onglets": {
+    "presidentielle": [
+      "2026-12-19-melenchon-medef-confidence",
+      "2026-12-19-lisnard-ambigu-attal",
+      "2026-12-19-le-pen-banquet-colmar",
+      "2026-12-18-budget-adoption-finale",
+      "2026-12-18-candidats-repas-noel",
+      "2026-12-18-le-pen-pourvoi-maintenu",
+      "2026-12-18-braun-pivet-candidat-centre",
+      "2026-12-18-cazeneuve-glucksmann",
+      "2026-12-18-dates-scrutin-cassation",
+      "2026-12-18-hamza-stage-elysee"
+    ],
+    "presidentielle/coulisses": [
+      "2026-12-19-melenchon-medef-confidence",
+      "2026-12-18-hamza-stage-elysee",
+      "2026-12-17-bayrou-relaxe-appel",
+      "2026-12-14-le-pen-cassation-qpc",
+      "2026-12-16-autain-exclue-accord-lfi-ecologistes",
+      "2026-12-15-arnault-plaintes-diffamation",
+      "2026-12-14-bayrou-centre-candidats",
+      "2026-12-14-budget-secu-49-3",
+      "2026-12-14-macron-paquet-constitutionnel",
+      "2026-12-13-primaire-droite-centre-impasse"
+    ],
     "monde": [
+      "2026-12-19-mangione-35-ans",
       "2026-12-19-equateur-perou-intemperies",
       "2026-12-19-onu-secretaire-general",
       "2026-12-19-armes-israel-7-milliards",
@@ -2676,10 +2777,10 @@
       "2026-12-18-tiktok-amende-ue",
       "2026-12-18-lampedusa-naufrage",
       "2026-12-18-colonies-3000-logements",
-      "2026-12-18-gaza-police-egypte",
-      "2026-12-18-pont-crimee-attaque"
+      "2026-12-18-gaza-police-egypte"
     ],
     "monde/Amériques": [
+      "2026-12-19-mangione-35-ans",
       "2026-12-19-equateur-perou-intemperies",
       "2026-12-19-refugies-somaliens-expulsion",
       "2026-12-18-epstein-veto-annule",
@@ -2689,6 +2790,18 @@
       "2026-12-15-venezuela-grace",
       "2026-12-14-bresil-deces-raoni",
       "2026-12-14-cuba-pression"
+    ],
+    "presidentielle/campagne": [
+      "2026-12-19-lisnard-ambigu-attal",
+      "2026-12-19-le-pen-banquet-colmar",
+      "2026-12-18-budget-adoption-finale",
+      "2026-12-18-candidats-repas-noel",
+      "2026-12-18-le-pen-pourvoi-maintenu",
+      "2026-12-18-braun-pivet-candidat-centre",
+      "2026-12-18-cazeneuve-glucksmann",
+      "2026-12-18-dates-scrutin-cassation",
+      "2026-12-18-procuration-date-limite",
+      "2026-12-18-melenchon-guadeloupe"
     ],
     "monde/Monde": [
       "2026-12-19-onu-secretaire-general",
@@ -2706,30 +2819,6 @@
       "2026-12-14-israel-enquete-7-octobre",
       "2026-12-14-iran-koweit"
     ],
-    "presidentielle": [
-      "2026-12-18-budget-adoption-finale",
-      "2026-12-18-candidats-repas-noel",
-      "2026-12-18-le-pen-pourvoi-maintenu",
-      "2026-12-18-braun-pivet-candidat-centre",
-      "2026-12-18-cazeneuve-glucksmann",
-      "2026-12-18-dates-scrutin-cassation",
-      "2026-12-18-hamza-stage-elysee",
-      "2026-12-18-procuration-date-limite",
-      "2026-12-18-glucksmann-president-democrate",
-      "2026-12-18-melenchon-guadeloupe"
-    ],
-    "presidentielle/campagne": [
-      "2026-12-18-budget-adoption-finale",
-      "2026-12-18-candidats-repas-noel",
-      "2026-12-18-le-pen-pourvoi-maintenu",
-      "2026-12-18-braun-pivet-candidat-centre",
-      "2026-12-18-cazeneuve-glucksmann",
-      "2026-12-18-dates-scrutin-cassation",
-      "2026-12-18-procuration-date-limite",
-      "2026-12-18-melenchon-guadeloupe",
-      "2026-12-18-polony-parrainages",
-      "2026-12-17-philippe-boutique"
-    ],
     "monde/Europe": [
       "2026-12-18-tiktok-amende-ue",
       "2026-12-18-lampedusa-naufrage",
@@ -2741,17 +2830,6 @@
       "2026-12-15-ukraine-echange-prisonniers",
       "2026-12-15-ue-ia-licenciements",
       "2026-12-15-saxe-anhalt-remigration"
-    ],
-    "presidentielle/coulisses": [
-      "2026-12-18-hamza-stage-elysee",
-      "2026-12-17-bayrou-relaxe-appel",
-      "2026-12-14-le-pen-cassation-qpc",
-      "2026-12-16-autain-exclue-accord-lfi-ecologistes",
-      "2026-12-15-arnault-plaintes-diffamation",
-      "2026-12-14-bayrou-centre-candidats",
-      "2026-12-14-budget-secu-49-3",
-      "2026-12-14-macron-paquet-constitutionnel",
-      "2026-12-13-primaire-droite-centre-impasse"
     ],
     "monde/Asie": [
       "2026-12-18-duterte-destituee",
