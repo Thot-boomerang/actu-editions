@@ -144,6 +144,30 @@
           },
           "votes_verifies": true,
           "votes_lies": []
+        },
+        {
+          "titre": "Baisser de 40 centimes par litre les taxes sur les carburants",
+          "detail": "Son site de campagne combienjegagne.fr détaille une baisse d'un tiers de l'accise (ex-TICPE) et la suppression des certificats d'économie d'énergie : 42 centimes sur l'essence, 39 sur le gazole. Page de priorités non datée, lue le 19/12/2026.",
+          "en_clair": "Les taxes sur l'essence et le gazole baisseraient d'environ 40 centimes par litre.",
+          "source": {
+            "nom": "Site d'Éric Zemmour — Nos priorités pour les Français",
+            "url": "https://www.ericzemmour.fr/priorites",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Supprimer l'impôt sur la fortune",
+          "detail": "Annoncé avec la fin des droits de succession, dans la priorité « Dépenser moins pour taxer moins ».",
+          "en_clair": "L'impôt qui reste sur les plus grosses fortunes immobilières (l'IFI) serait supprimé, comme les droits payés sur un héritage.",
+          "source": {
+            "nom": "Site d'Éric Zemmour — Nos priorités pour les Français",
+            "url": "https://www.ericzemmour.fr/priorites",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
         }
       ]
     },
@@ -322,6 +346,18 @@
           },
           "votes_verifies": true,
           "votes_lies": []
+        },
+        {
+          "titre": "Fin de l'excuse de minorité et loi anti-casseurs",
+          "detail": "Avec le prélèvement des amendes sur les salaires et les aides sociales, et 100 000 places de prison construites en 24 mois.",
+          "en_clair": "Un mineur ne bénéficierait plus d'une peine réduite à cause de son âge (« excuse de minorité »). Une loi punirait plus sévèrement les casseurs. 100 000 places de prison seraient construites en deux ans.",
+          "source": {
+            "nom": "Site d'Éric Zemmour — Nos priorités pour les Français",
+            "url": "https://www.ericzemmour.fr/priorites",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
         }
       ]
     },
@@ -481,6 +517,18 @@
               }
             }
           ]
+        },
+        {
+          "titre": "Réserver aux Français les allocations familiales et le logement social",
+          "detail": "Dans la priorité « Préférence nationale », avec les aides sociales non contributives et la suppression de l'AME.",
+          "en_clair": "Les allocations familiales et les logements sociaux seraient réservés aux Français.",
+          "source": {
+            "nom": "Site d'Éric Zemmour — Nos priorités pour les Français",
+            "url": "https://www.ericzemmour.fr/priorites",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
         }
       ]
     },
@@ -555,6 +603,18 @@
               }
             }
           ]
+        },
+        {
+          "titre": "Baisser les taxes sur l'électricité",
+          "detail": "Mesure intégrée au simulateur de pouvoir d'achat de son site, sans montant détaillé.",
+          "en_clair": "Les taxes sur l'électricité baisseraient, pour faire baisser les factures.",
+          "source": {
+            "nom": "Site d'Éric Zemmour — Simulateur de pouvoir d'achat",
+            "url": "https://www.ericzemmour.fr/simulateur",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
         }
       ]
     },
@@ -614,6 +674,18 @@
             "phrase": "Il n'a jamais siégé au Parlement, et on n'a trouvé aucun vote de son parti sur ce sujet."
           },
           "votes_verifies": true,
+          "votes_lies": []
+        },
+        {
+          "titre": "Des examens exigeants à chaque cycle",
+          "detail": "Avec la fin du collège unique et le recentrage sur les savoirs fondamentaux.",
+          "en_clair": "Un examen exigeant marquerait la fin de chaque étape de la scolarité, et le collège ne serait plus le même pour tous.",
+          "source": {
+            "nom": "Site d'Éric Zemmour — Nos priorités pour les Français",
+            "url": "https://www.ericzemmour.fr/priorites",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
           "votes_lies": []
         }
       ]
@@ -1152,6 +1224,6 @@
     },
     "methode_etiquette": "publiee"
   },
-  "mis_a_jour": "2026-12-15T08:39:47+01:00",
+  "mis_a_jour": "2026-12-19T08:45:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « Portrait_d'Éric_Zemmour,_avril_2022.jpg » (https://commons.wikimedia.org/wiki/File:Portrait_d%27%C3%89ric_Zemmour%2C_avril_2022.jpg)"
 }

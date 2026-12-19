@@ -170,6 +170,18 @@
               }
             }
           ]
+        },
+        {
+          "titre": "Hausse des salaires de 85 à 150 euros",
+          "detail": "Augmentation de 85 à 150 euros par mois pour les salariés gagnant moins de 4 000 euros net, chaque mesure devant être financée « avec une trajectoire budgétaire sérieuse ».",
+          "en_clair": "Les salariés qui gagnent moins de 4 000 euros net par mois toucheraient 85 à 150 euros de plus par mois.",
+          "source": {
+            "nom": "Public Sénat — « Jupiter c'est fini, place au collectif » : Raphaël Glucksmann réussit son premier grand meeting de campagne",
+            "url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
+            "date": "2026-12-06"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
         }
       ]
     },
@@ -393,6 +405,48 @@
             "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Institutions et démocratie",
+      "axe": "autres",
+      "propositions": [
+        {
+          "titre": "Supprimer le 49.3 et instaurer une censure constructive",
+          "detail": "Après l'instauration de la proportionnelle, supprimer l'article 49.3 ; investiture du Premier ministre par un vote de confiance et motion de censure constructive exigeant une majorité de rechange.",
+          "en_clair": "Une fois la proportionnelle instaurée, le gouvernement ne pourrait plus faire passer une loi sans vote (49.3). Pour le renverser, les députés devraient s'accorder sur un autre Premier ministre.",
+          "source": {
+            "nom": "Acteurs publics — Raphaël Glucksmann veut que le maire ne soit plus l'obligé du préfet",
+            "url": "https://acteurspublics.fr/articles/raphael-glucksmann-veut-que-le-maire-ne-soit-plus-loblige-du-prefet/",
+            "date": "2026-12-10"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Initiative citoyenne de référendum et vote à 16 ans",
+          "detail": "Droit d'initiative citoyenne pour déclencher des référendums locaux ou nationaux, droit de vote abaissé à 16 ans, convention citoyenne préparant une assemblée constituante, suppression des articles 16 et 40 de la Constitution.",
+          "en_clair": "Des citoyens pourraient provoquer un référendum, local ou national. Les jeunes voteraient dès 16 ans.",
+          "source": {
+            "nom": "Acteurs publics — Raphaël Glucksmann veut que le maire ne soit plus l'obligé du préfet",
+            "url": "https://acteurspublics.fr/articles/raphael-glucksmann-veut-que-le-maire-ne-soit-plus-loblige-du-prefet/",
+            "date": "2026-12-10"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Nouvelle loi de décentralisation",
+          "detail": "Un État « déconcentré, décentralisé, simplifié » où  « le maire ne sera plus l'obligé du préfet », loi pluriannuelle des finances locales et pouvoir fiscal accru des collectivités ; point d'indice des fonctionnaires indexé sur l'inflation.",
+          "en_clair": "Les communes, départements et régions auraient plus de pouvoirs et pourraient lever davantage leurs propres impôts. Le maire ne dépendrait plus du préfet, représentant de l'État.",
+          "source": {
+            "nom": "Acteurs publics — Raphaël Glucksmann veut que le maire ne soit plus l'obligé du préfet",
+            "url": "https://acteurspublics.fr/articles/raphael-glucksmann-veut-que-le-maire-ne-soit-plus-loblige-du-prefet/",
+            "date": "2026-12-10"
+          },
+          "votes_verifies": false,
           "votes_lies": []
         }
       ]
@@ -1093,6 +1147,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-15T08:39:38+01:00",
+  "mis_a_jour": "2026-12-19T08:45:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « 1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg » (https://commons.wikimedia.org/wiki/File:1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg)"
 }

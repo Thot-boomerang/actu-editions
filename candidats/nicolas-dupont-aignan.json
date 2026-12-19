@@ -52,6 +52,146 @@
       "fonction": "Maire de Yerres (Essonne), élu au premier tour des municipales"
     }
   ],
+  "programme": [
+    {
+      "theme": "Économie et pouvoir d'achat",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "TVA à zéro sur 50 produits de première nécessité",
+          "detail": "Mesure chiffrée à 3,5 milliards d'euros dans son plan de financement.",
+          "en_clair": "50 produits de première nécessité n'auraient plus de TVA, la taxe comprise dans le prix, et coûteraient donc moins cher.",
+          "source": {
+            "nom": "Debout la France — Projet : Économie et finances (livret du 15/12/2026)",
+            "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+            "date": "2026-12-15"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Supprimer les droits de succession sur la résidence principale",
+          "detail": "Ainsi que sur les 100 premiers hectares agricoles transmis, avec des plafonds de donation doublés.",
+          "en_clair": "On ne paierait plus d'impôt en héritant de la maison principale de ses parents, ni sur les 100 premiers hectares d'une ferme transmise.",
+          "source": {
+            "nom": "Debout la France — Projet : Économie et finances (livret du 15/12/2026)",
+            "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+            "date": "2026-12-15"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Travail et retraites",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "Un capital de 10 000 euros placé pour chaque nouveau-né",
+          "detail": "Géré par un fonds public de capitalisation jusqu'à la retraite, en complément de la répartition.",
+          "en_clair": "L'État placerait 10 000 euros pour chaque bébé, dans un fonds public, jusqu'à sa retraite. Ce serait un complément aux retraites actuelles.",
+          "source": {
+            "nom": "Debout la France — Projet : Économie et finances (livret du 15/12/2026)",
+            "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+            "date": "2026-12-15"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Sécurité et justice",
+      "axe": "securite",
+      "propositions": [
+        {
+          "titre": "Abaisser la majorité pénale à 16 ans",
+          "detail": "Avec l'abrogation de la loi de 2019 qui évite la prison aux peines de moins d'un an et un référendum sur la peine de mort pour les meurtres d'enfants.",
+          "en_clair": "Un jeune de 16 ans serait jugé comme un adulte. Les peines de prison de moins d'un an seraient faites en prison.",
+          "source": {
+            "nom": "Debout la France — Projet : Justice (livret du 10/12/2026)",
+            "url": "https://www.debout-la-france.fr/projet/justice/",
+            "date": "2026-12-10"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Écologie et énergie",
+      "axe": "ecologie",
+      "propositions": [
+        {
+          "titre": "Supprimer les zones à faibles émissions et l'objectif ZAN",
+          "detail": "Les ZFE dans le livret Économie (15/12/2026), le ZAN dans le livret Logement (10/12/2026).",
+          "en_clair": "Les zones où les vieilles voitures ne peuvent plus entrer en ville (ZFE) seraient supprimées, comme l'objectif de ne plus bétonner les terres naturelles (ZAN).",
+          "source": {
+            "nom": "Debout la France — Projet : Logement (livret du 10/12/2026)",
+            "url": "https://www.debout-la-france.fr/projet/logement/",
+            "date": "2026-12-10"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Santé",
+      "axe": "services_publics",
+      "propositions": [
+        {
+          "titre": "Supprimer les agences régionales de santé",
+          "detail": "Missions réparties entre le ministère de la Santé et les préfectures, avec des directions départementales recréées.",
+          "en_clair": "Les agences régionales de santé (ARS) seraient supprimées. Leur rôle passerait au ministère de la Santé et aux préfectures.",
+          "source": {
+            "nom": "Debout la France — Projet : Santé",
+            "url": "https://www.debout-la-france.fr/projet/sante/",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Institutions et démocratie",
+      "axe": "autres",
+      "propositions": [
+        {
+          "titre": "Revenir au septennat avec un référendum révocatoire à mi-mandat",
+          "detail": "Avec un RIC dès un million de soutiens, 500 députés et 300 sénateurs.",
+          "en_clair": "Le président serait élu pour sept ans, au lieu de cinq. À mi-mandat, un référendum permettrait aux électeurs de le démettre.",
+          "source": {
+            "nom": "Debout la France — Projet : Refonder et moraliser notre démocratie (livret du 10/12/2026)",
+            "url": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
+            "date": "2026-12-10"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "International et défense",
+      "axe": "international",
+      "propositions": [
+        {
+          "titre": "Service national obligatoire de trois mois à 18 ans",
+          "detail": "Remplaçable par un service militaire d'un an pour les volontaires ; garde nationale de 100 000 réservistes ; budget de défense à 2,5 % du PIB (2,3 % dans le plan de financement).",
+          "en_clair": "Tous les jeunes feraient à 18 ans un service national de trois mois, ou un service militaire d'un an s'ils le veulent.",
+          "source": {
+            "nom": "Debout la France — Projet : Défense nationale (livret du 10/12/2026)",
+            "url": "https://www.debout-la-france.fr/projet/defense/",
+            "date": "2026-12-10"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    }
+  ],
   "positions": [
     {
       "sujet": "Union européenne",
@@ -187,6 +327,32 @@
       "date": "2026-12-15"
     }
   ],
+  "axes": [
+    {
+      "axe": "international",
+      "resume": "Un service national obligatoire de trois mois à 18 ans."
+    },
+    {
+      "axe": "economie_emploi",
+      "resume": "TVA à zéro sur 50 produits de première nécessité, pas de droits de succession sur la résidence principale, et 10 000 euros placés pour chaque nouveau-né jusqu'à sa retraite."
+    },
+    {
+      "axe": "services_publics",
+      "resume": "Supprimer les agences régionales de santé."
+    },
+    {
+      "axe": "securite",
+      "resume": "Majorité pénale à 16 ans et peines de moins d'un an faites en prison."
+    },
+    {
+      "axe": "ecologie",
+      "resume": "Supprimer les zones à faibles émissions et l'objectif « zéro artificialisation nette »."
+    },
+    {
+      "axe": "autres",
+      "resume": "Un septennat avec un référendum révocatoire à mi-mandat."
+    }
+  ],
   "positionnement": {
     "echelle": 8.5,
     "methode_echelle": "estimation",
@@ -230,6 +396,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-15T08:41:22+01:00",
+  "mis_a_jour": "2026-12-19T08:45:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « Nicolas_Dupont-Aignan,_homme_politique_français.jpg » (https://commons.wikimedia.org/wiki/File:Nicolas_Dupont-Aignan%2C_homme_politique_fran%C3%A7ais.jpg)"
 }

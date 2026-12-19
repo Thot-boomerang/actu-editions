@@ -27,6 +27,86 @@
       "fonction": "Candidat d'Équinoxe à l'élection présidentielle de 2027"
     }
   ],
+  "programme": [
+    {
+      "theme": "Économie et pouvoir d'achat",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "Des prix minimum d'importation et des traités de libre-échange renégociés",
+          "detail": "Des clauses de sauvegarde sanitaires, sociales et environnementales conditionnent l'accès au marché européen ; au cas par cas, les traités de libre-échange sont suspendus ou renégociés, et des droits de douane calés sur les coûts de production européens fixent des prix minimum d'importation.",
+          "en_clair": "Les produits importés devraient respecter des règles sanitaires, sociales et environnementales. Des taxes fixeraient pour eux un prix minimum, et certains accords de libre-échange seraient renégociés.",
+          "source": {
+            "nom": "Équinoxe (site du parti) — Programme 2027 : Reprendre la main sur notre production",
+            "url": "https://parti-equinoxe.fr/programme-2027/reprendre-la-main-sur-notre-production/",
+            "date": "2026-11-05"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Travail et retraites",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "Passer à un compte individuel de retraite (compte notionnel)",
+          "detail": "À partir de 2029, chaque euro cotisé est inscrit sur un compte individuel revalorisé comme la masse salariale ; le système reste par répartition. Départ possible dès 63 ans ; âge de référence 64 ans, puis 65 ans en 2050 et 66 ans vers 2070 ; environ 6 % de pension en plus par année de report ; plus de décote ni de durée requise.",
+          "en_clair": "Chaque euro cotisé serait noté sur un compte de retraite personnel. On pourrait partir dès 63 ans, et la pension augmenterait d'environ 6 % par année de travail en plus.",
+          "source": {
+            "nom": "Équinoxe (site du parti) — Chaque génération compte : notre réforme des retraites",
+            "url": "https://parti-equinoxe.fr/reforme-retraites/",
+            "date": "2026-12-18"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Financer la solidarité des retraites par l'impôt",
+          "detail": "Les droits de solidarité deviennent des versements votés sur le compte : cotisation de 20 % sur les allocations chômage et indemnités, forfait d'environ 25 000 € par enfant, réversion unique garantissant au conjoint survivant les deux tiers des pensions du couple, retraite minimale garantie à l'âge de référence.",
+          "en_clair": "Les droits accordés par solidarité (périodes de chômage, enfants, conjoint décédé) seraient payés par l'impôt et ajoutés au compte de retraite de chacun.",
+          "source": {
+            "nom": "Équinoxe (site du parti) — Chaque génération compte : notre réforme des retraites",
+            "url": "https://parti-equinoxe.fr/reforme-retraites/",
+            "date": "2026-12-18"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Créer un fonds de réserve capitalisé pour les retraites",
+          "detail": "Un fonds détenu collectivement, alimenté d'environ 27 milliards d'euros par an pendant quarante ans, qui paiera la différence à partir de 2065. Les pensions actuelles baissent progressivement jusqu'à 10 % en moyenne en 2032, les petites pensions étant exonérées et recevant un complément jusqu'à 200 € par mois.",
+          "en_clair": "Un fonds commun placerait environ 27 milliards d'euros par an pendant 40 ans pour payer une partie des retraites futures. Les pensions actuelles baisseraient d'environ 10 % en moyenne d'ici 2032, sauf les petites.",
+          "source": {
+            "nom": "Équinoxe (site du parti) — Chaque génération compte : notre réforme des retraites",
+            "url": "https://parti-equinoxe.fr/reforme-retraites/",
+            "date": "2026-12-18"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Institutions et démocratie",
+      "axe": "autres",
+      "propositions": [
+        {
+          "titre": "Un président élu pour un mandat unique de sept ans",
+          "detail": "Le président, élu au jugement majoritaire pour un seul mandat de sept ans, se concentre sur la représentation ; le gouvernement doit obtenir la confiance de l'Assemblée, avec une motion de censure constructive.",
+          "en_clair": "Le président serait élu une seule fois, pour sept ans, et aurait surtout un rôle de représentation. Le gouvernement devrait avoir la confiance des députés.",
+          "source": {
+            "nom": "Équinoxe (site du parti) — Programme 2027 : Opération Montesquieu, partage du pouvoir",
+            "url": "https://parti-equinoxe.fr/programme-2027/operation-montesquieu-partage-du-pouvoir/",
+            "date": "2026-11-05"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    }
+  ],
   "positions": [
     {
       "sujet": "Institutions",
@@ -119,6 +199,16 @@
       "date": "2026-12-15"
     }
   ],
+  "axes": [
+    {
+      "axe": "economie_emploi",
+      "resume": "Un compte de retraite individuel avec départ possible dès 63 ans, la solidarité payée par l'impôt, un fonds de réserve placé, et des prix minimum pour les produits importés."
+    },
+    {
+      "axe": "autres",
+      "resume": "Un président élu pour un mandat unique de sept ans, avec un gouvernement qui doit avoir la confiance des députés."
+    }
+  ],
   "positionnement": {
     "echelle": 3.5,
     "methode_echelle": "estimation",
@@ -157,6 +247,6 @@
     ],
     "note": "Équinoxe : parti non noté par la Chapel Hill Expert Survey 2024 et sans classement publié (pas de page Wikipédia)."
   },
-  "mis_a_jour": "2026-12-15T08:51:44+01:00",
+  "mis_a_jour": "2026-12-19T08:45:00+01:00",
   "photo_source": "Site du parti Équinoxe — page « Qui est Antoine Mikolajczak ? », image légendée « Parti Équinoxe - Antoine Mikolajczak dans Le Parisien » (https://parti-equinoxe.fr/qui-est-antoine-mikolajczak/), consultée le 16/12/2026"
 }

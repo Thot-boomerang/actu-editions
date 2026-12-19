@@ -613,6 +613,30 @@
               }
             }
           ]
+        },
+        {
+          "titre": "Fin des aides sociales aux migrants arrivants",
+          "detail": "Son gouvernement mettrait fin aux aides sociales accordées aux migrants qui arrivent sur le territoire (discours de Mayotte).",
+          "en_clair": "Les étrangers qui arrivent en France ne recevraient plus d'aides sociales (allocations, aides au logement) à leur arrivée.",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Discours de Marine Le Pen à Bouéni (Mayotte)",
+            "url": "https://marinelepen.com/actualites/discours-de-marine-a",
+            "date": "2026-12-13"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Une frégate entre Mayotte et Anjouan",
+          "detail": "Déployer une frégate de la Marine nationale entre Mtsamboro et Anjouan contre l'immigration clandestine.",
+          "en_clair": "Un navire de guerre de la Marine nationale surveillerait la mer entre Mayotte et l'île d'Anjouan (Comores), d'où partent de nombreux bateaux d'immigration irrégulière.",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Discours de Marine Le Pen à Bouéni (Mayotte)",
+            "url": "https://marinelepen.com/actualites/discours-de-marine-a",
+            "date": "2026-12-13"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
         }
       ]
     },
@@ -703,6 +727,18 @@
               }
             }
           ]
+        },
+        {
+          "titre": "Dotation d'État pour l'eau dans les outre-mer",
+          "detail": "Une dotation d'État pour l'eau gérée directement par les préfets, avec l'objectif que l'eau potable coule partout à Mayotte en 18 mois.",
+          "en_clair": "L'État donnerait directement de l'argent aux préfets pour l'eau potable outre-mer, avec l'objectif que l'eau coule au robinet partout à Mayotte en 18 mois.",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Discours de Marine Le Pen à Bouéni (Mayotte)",
+            "url": "https://marinelepen.com/actualites/discours-de-marine-a",
+            "date": "2026-12-13"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
         }
       ]
     },
@@ -743,6 +779,18 @@
               }
             }
           ]
+        },
+        {
+          "titre": "Second pôle hospitalier à Mayotte",
+          "detail": "Créer un second pôle hospitalier, moderniser le CHM et attirer médecins et infirmiers par des mesures d'attractivité.",
+          "en_clair": "Mayotte aurait un deuxième hôpital, l'hôpital actuel serait modernisé, et des aides attireraient médecins et infirmiers.",
+          "source": {
+            "nom": "Site de campagne de Marine Le Pen — Discours de Marine Le Pen à Bouéni (Mayotte)",
+            "url": "https://marinelepen.com/actualites/discours-de-marine-a",
+            "date": "2026-12-13"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
         }
       ]
     },
@@ -780,6 +828,30 @@
             "phrase": "On n'a trouvé aucun vote sur ce sujet, ni d'elle ni de son parti."
           },
           "votes_verifies": true,
+          "votes_lies": []
+        },
+        {
+          "titre": "Référendum d'initiative populaire à deux millions de signatures",
+          "detail": "Référendum déclenché par deux millions de signatures, limité au domaine législatif ; la Constitution ne serait révisée que par l'article 11, la voie du Congrès étant supprimée.",
+          "en_clair": "Deux millions d'électeurs pourraient, par leurs signatures, provoquer un référendum sur une loi. La Constitution ne serait plus modifiée par le Parlement réuni en Congrès, seulement par référendum.",
+          "source": {
+            "nom": "Le Grand Continent — Comment Marine Le Pen veut présider la France. Entretien exclusif",
+            "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+            "date": "2026-12-09"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Priorité nationale dans la Constitution",
+          "detail": "Inscrire la priorité nationale et l'interdiction du communautarisme dans la Constitution ; supprimer la motion de rejet préalable.",
+          "en_clair": "La Constitution dirait que les Français passent en priorité pour l'emploi, le logement et les aides (« priorité nationale »).",
+          "source": {
+            "nom": "Le Grand Continent — Comment Marine Le Pen veut présider la France. Entretien exclusif",
+            "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+            "date": "2026-12-09"
+          },
+          "votes_verifies": false,
           "votes_lies": []
         }
       ]
@@ -1461,6 +1533,6 @@
     },
     "methode_etiquette": "publiee"
   },
-  "mis_a_jour": "2026-12-15T08:39:13+01:00",
+  "mis_a_jour": "2026-12-19T08:45:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « Marine_Le_Pen_2025_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_2025_%28cropped%29.jpg)"
 }

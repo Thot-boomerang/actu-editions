@@ -138,6 +138,18 @@
               }
             }
           ]
+        },
+        {
+          "titre": "Deux mois de facture d'électricité rendus",
+          "detail": "Rendre l'équivalent de deux mois de facture en arrêtant de subventionner les renouvelables et en supprimant les certificats d'économie d'énergie sur l'électricité ; réévaluer le barème kilométrique.",
+          "en_clair": "En arrêtant d'aider les énergies renouvelables, l'État rendrait aux ménages l'équivalent de deux mois de facture d'électricité.",
+          "source": {
+            "nom": "Les Républicains — « Les pressions ne marchent pas avec moi, rien ne m'arrêtera » (entretien au JDD)",
+            "url": "https://republicains.fr/actualites/2026/09/12/les-pressions-ne-marchent-pas-avec-moi-rien-ne-marretera/",
+            "date": "2026-09-12"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
         }
       ]
     },
@@ -388,6 +400,18 @@
               }
             }
           ]
+        },
+        {
+          "titre": "Courtes peines exécutées et fin du juge de l'application des peines",
+          "detail": "Supprimer le juge de l'application des peines, faire exécuter des peines courtes (deux semaines à un mois), 40 000 places de prison et un peu moins de 2 milliards d'euros pour recruter des magistrats.",
+          "en_clair": "Les peines de prison très courtes (deux semaines à un mois) seraient faites en prison. Le juge qui adapte aujourd'hui les peines (bracelet, semi-liberté) serait supprimé. 40 000 places de prison seraient construites.",
+          "source": {
+            "nom": "franceinfo — Présidentielle 2027 : Bruno Retailleau veut « économiser 300 000 postes » dans la fonction publique grâce à l'intelligence artificielle",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html",
+            "date": "2026-11-12"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
         }
       ]
     },
@@ -477,6 +501,18 @@
             "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
+          "votes_lies": []
+        },
+        {
+          "titre": "Voile interdit dans le sport, les sorties scolaires et l'université",
+          "detail": "Interdire le voile dans les compétitions sportives, lors des sorties scolaires et à l'université publique.",
+          "en_clair": "Le voile serait interdit dans les compétitions sportives, pendant les sorties scolaires et à l'université publique.",
+          "source": {
+            "nom": "Les Républicains — « Les pressions ne marchent pas avec moi, rien ne m'arrêtera » (entretien au JDD)",
+            "url": "https://republicains.fr/actualites/2026/09/12/les-pressions-ne-marchent-pas-avec-moi-rien-ne-marretera/",
+            "date": "2026-09-12"
+          },
+          "votes_verifies": false,
           "votes_lies": []
         }
       ]
@@ -624,6 +660,24 @@
       ]
     },
     {
+      "theme": "Santé",
+      "axe": "services_publics",
+      "propositions": [
+        {
+          "titre": "Un médecin à la tête de l'hôpital",
+          "detail": "« Débureaucratiser l'hôpital » avec un médecin patron assisté d'un administrateur ; faciliter le retour au travail des médecins retraités ; confier la prévention aux mutuelles avec un bonus.",
+          "en_clair": "Chaque hôpital serait dirigé par un médecin, aidé d'un administrateur. Les médecins retraités pourraient plus facilement reprendre le travail.",
+          "source": {
+            "nom": "franceinfo — Présidentielle 2027 : Bruno Retailleau veut « économiser 300 000 postes » dans la fonction publique grâce à l'intelligence artificielle",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html",
+            "date": "2026-11-12"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
       "theme": "Éducation",
       "axe": "services_publics",
       "propositions": [
@@ -676,6 +730,18 @@
               }
             }
           ]
+        },
+        {
+          "titre": "Examen d'entrée en 6e et préapprentissage dès 14 ans",
+          "detail": "Opposé au collège unique, il propose un examen d'entrée en 6e, un préapprentissage dès 14 ans et 135 euros de plus par mois pour les professeurs en début de carrière.",
+          "en_clair": "Un examen serait nécessaire pour entrer en 6e. Les élèves pourraient commencer à apprendre un métier en entreprise dès 14 ans. Les jeunes professeurs gagneraient 135 euros de plus par mois.",
+          "source": {
+            "nom": "franceinfo — Présidentielle 2027 : Bruno Retailleau veut « économiser 300 000 postes » dans la fonction publique grâce à l'intelligence artificielle",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html",
+            "date": "2026-11-12"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
         }
       ]
     },
@@ -731,6 +797,18 @@
             "phrase": "On n'a trouvé aucun vote sur ce sujet, ni de lui ni de son parti."
           },
           "votes_verifies": true,
+          "votes_lies": []
+        },
+        {
+          "titre": "Statut de fonctionnaire réservé aux métiers régaliens",
+          "detail": "Le statut serait gardé pour les métiers aux devoirs particuliers (préfets, magistrats, diplomates, policiers, gendarmes) ; un « contrat d'engagement » avec droits à la formation et à la carrière s'appliquerait aux autres recrutements ; 400 000 postes non renouvelés, sans licenciement.",
+          "en_clair": "Seuls les agents des missions de l'État comme la police, la justice ou la diplomatie garderaient le statut de fonctionnaire. Les autres seraient recrutés par contrat. 400 000 postes ne seraient pas remplacés, sans licenciement.",
+          "source": {
+            "nom": "Acteurs publics — Bruno Retailleau : « Je veux supprimer 400 000 postes dans la fonction publique, sans aucun licenciement » (chapô public)",
+            "url": "https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/",
+            "date": "2026-12-16"
+          },
+          "votes_verifies": false,
           "votes_lies": []
         }
       ]
@@ -1281,6 +1359,6 @@
     },
     "methode_etiquette": "publiee"
   },
-  "mis_a_jour": "2026-12-15T08:39:44+01:00",
+  "mis_a_jour": "2026-12-19T08:45:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « Bruno_Retailleau_-_Ministre_de_l'Intérieur_français_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:Bruno_Retailleau_-_Ministre_de_l%27Int%C3%A9rieur_fran%C3%A7ais_%28cropped%29.jpg)"
 }

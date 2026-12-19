@@ -583,6 +583,30 @@
           },
           "votes_verifies": true,
           "votes_lies": []
+        },
+        {
+          "titre": "Fin des pesticides les plus dangereux",
+          "detail": "Sortir des pesticides les plus dangereux, à commencer par l'acétamipride et le flupyradifurone, et aller vers une alimentation bio (accord LFI-Écologistes).",
+          "en_clair": "Les pesticides jugés les plus dangereux seraient interdits, en commençant par l'acétamipride, un insecticide de la famille des néonicotinoïdes.",
+          "source": {
+            "nom": "Mélenchon 2027 — Les accords de coalition (protocole LFI-Les Écologistes)",
+            "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+            "date": "2026-12-01"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Abandon du Lyon-Turin et du canal Seine-Nord",
+          "detail": "Moratoire sur les grands projets jugés inutiles, notamment autoroutiers, et abandon du canal Seine-Nord et du Lyon-Turin (accord LFI-Écologistes).",
+          "en_clair": "Deux grands chantiers seraient abandonnés : la ligne ferroviaire Lyon-Turin et le canal Seine-Nord Europe. D'autres grands projets, comme des autoroutes, seraient gelés.",
+          "source": {
+            "nom": "Mélenchon 2027 — Les accords de coalition (protocole LFI-Les Écologistes)",
+            "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+            "date": "2026-12-01"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
         }
       ]
     },
@@ -803,6 +827,18 @@
               }
             }
           ]
+        },
+        {
+          "titre": "Droit de vote à 16 ans",
+          "detail": "Ouvrir le droit de vote à 16 ans, avec RIC, proportionnelle et fin des votes bloqués (accord LFI-Écologistes).",
+          "en_clair": "Les jeunes pourraient voter dès 16 ans, au lieu de 18 ans aujourd'hui.",
+          "source": {
+            "nom": "Mélenchon 2027 — Les accords de coalition (protocole LFI-Les Écologistes)",
+            "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+            "date": "2026-12-01"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
         }
       ]
     },
@@ -1500,6 +1536,6 @@
     "methode_etiquette": "publiee",
     "note": "Fourchette « gauche à gauche radicale » : famille gauche radicale, la plus proche de la note d'experts (0,8)."
   },
-  "mis_a_jour": "2026-12-15T08:39:31+01:00",
+  "mis_a_jour": "2026-12-19T08:45:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « Jean_Luc_Mélenchon_en_mai_2026-_55261894422_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:Jean_Luc_M%C3%A9lenchon_en_mai_2026-_55261894422_%28cropped%29.jpg)"
 }

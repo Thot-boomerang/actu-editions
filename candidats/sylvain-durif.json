@@ -24,14 +24,58 @@
     },
     {
       "sujet": "Paix",
-      "position": "Lors de la réunion publique de Montauban, le 18 novembre 2026, il a appelé à « la paix, la paix, la paix ». Il n'a pas détaillé de mesure précise.",
+      "position": "Son programme prévoit un « pacte de paix universel » et le démantèlement des armées du monde. Il veut la « paix avec la Russie » et refuse d'envoyer de jeunes Français en Ukraine.",
       "evolution": null,
       "source": {
-        "nom": "Radio Totem — « Du jamais vu même du temps des Romains » : Francis Lalanne tient un meeting sous surveillance policière à Montauban",
-        "url": "https://www.radiototem.net/du-jamais-vu-meme-du-temps-des-romains-francis-lalanne-tient-un-meeting-sous-surveillance-policiere-a-montauban",
-        "date": "2026-11-19"
+        "nom": "Sylvain Pierre Durif (site officiel) — Programme 2027 (page sans date, consultée le 19/12/2026)",
+        "url": "https://www.sylvaindurif.com/programme",
+        "date": "2026-12-19"
       },
       "axe": "international"
+    },
+    {
+      "sujet": "Union européenne et OTAN",
+      "position": "Son programme prévoit que la France quitte l'Union européenne et l'OTAN, l'alliance militaire avec les États-Unis.",
+      "evolution": null,
+      "source": {
+        "nom": "Sylvain Pierre Durif (site officiel) — Programme 2027 (page sans date, consultée le 19/12/2026)",
+        "url": "https://www.sylvaindurif.com/programme",
+        "date": "2026-12-19"
+      },
+      "axe": "international"
+    },
+    {
+      "sujet": "Impôts",
+      "position": "Il veut supprimer des taxes comme la TVA, comprise dans le prix de ce qu'on achète, et la CSG, prélevée sur les revenus. Son programme parle aussi de « zéro impôt », sans plus de détail.",
+      "evolution": null,
+      "source": {
+        "nom": "Sylvain Pierre Durif (site officiel) — Programme 2027 (page sans date, consultée le 19/12/2026)",
+        "url": "https://www.sylvaindurif.com/programme",
+        "date": "2026-12-19"
+      },
+      "axe": "economie_emploi"
+    },
+    {
+      "sujet": "Prisons",
+      "position": "Il veut remplacer peu à peu les prisons par des « centres de régénération », sans les fermer « du jour au lendemain ».",
+      "evolution": null,
+      "source": {
+        "nom": "Sylvain Pierre Durif (site officiel) — Programme 2027 (page sans date, consultée le 19/12/2026)",
+        "url": "https://www.sylvaindurif.com/programme",
+        "date": "2026-12-19"
+      },
+      "axe": "securite"
+    },
+    {
+      "sujet": "Immigration",
+      "position": "Il veut une immigration choisie, sur le modèle du Canada, qui sélectionne les étrangers qu'il accueille : « ni remigration ni immigration subie ».",
+      "evolution": null,
+      "source": {
+        "nom": "Sylvain Pierre Durif (site officiel) — Programme 2027 (page sans date, consultée le 19/12/2026)",
+        "url": "https://www.sylvaindurif.com/programme",
+        "date": "2026-12-19"
+      },
+      "axe": "autres"
     }
   ],
   "controverses": [],
@@ -66,6 +110,6 @@
     "etiquette": "Non classé",
     "note": "Une seule source sur ses positions : pas d'estimation possible."
   },
-  "mis_a_jour": "2026-12-15T08:50:23+01:00",
+  "mis_a_jour": "2026-12-19T08:45:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « Sylvain_Durif,_sur_une_aire_d'autoroute,_en_2013.png » (https://commons.wikimedia.org/wiki/File:Sylvain_Durif%2C_sur_une_aire_d%27autoroute%2C_en_2013.png)"
 }

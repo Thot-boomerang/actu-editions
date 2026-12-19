@@ -27,6 +27,236 @@
       "fonction": "Maire de Saint-Amand-les-Eaux (Nord), réélu en mars 2026"
     }
   ],
+  "programme": [
+    {
+      "theme": "Économie et pouvoir d'achat",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "Nationaliser TotalEnergies",
+          "detail": "Avec EDF et Engie, également nationalisée, pour former un pôle public de l'énergie qui contrôle les prix des carburants et du gaz.",
+          "en_clair": "L'État achèterait l'entreprise pétrolière TotalEnergies et reprendrait le contrôle d'Engie, pour former avec EDF un groupe public de l'énergie qui fixerait les prix.",
+          "source": {
+            "nom": "Site de campagne de Fabien Roussel — Nos propositions",
+            "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Plafonner le prix des carburants à 1,60 € le litre",
+          "detail": "Pour le gazole et le sans-plomb, face à la flambée des prix liée à la guerre au Moyen-Orient.",
+          "en_clair": "Le litre d'essence ou de gazole ne pourrait pas coûter plus de 1,60 euro.",
+          "source": {
+            "nom": "Site de campagne de Fabien Roussel — Nos propositions",
+            "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Doubler la production industrielle",
+          "detail": "Fonds public de 500 milliards d'euros sur cinq ans, interdiction de délocaliser pour les entreprises aidées, nationalisation des banques et industries stratégiques.",
+          "en_clair": "Un fonds public de 500 milliards d'euros sur cinq ans relancerait les usines. Une entreprise aidée par l'État ne pourrait pas partir à l'étranger.",
+          "source": {
+            "nom": "Site de campagne de Fabien Roussel — Nos propositions",
+            "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Deux millions de logements en cinq ans",
+          "detail": "Dont 200 000 logements sociaux par an, une « loi SRU 2 », un million de logements vacants remis sur le marché et l'encadrement des locations type Airbnb.",
+          "en_clair": "Deux millions de logements seraient construits en cinq ans, dont 200 000 logements sociaux par an. Les logements vides seraient remis à la location.",
+          "source": {
+            "nom": "Site de campagne de Fabien Roussel — Nos propositions",
+            "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Encadrer les loyers dans les zones tendues",
+          "detail": "Annoncé au Grand Oral de la FNAIM.",
+          "en_clair": "Dans les villes où se loger coûte cher, les loyers ne pourraient pas dépasser un plafond.",
+          "source": {
+            "nom": "Site de campagne de Fabien Roussel — Actualités : au Grand Oral de la FNAIM, deux millions de logements en cinq ans",
+            "url": "https://www.fabienroussel2027.fr/posts",
+            "date": "2026-12-08"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Travail et retraites",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "Égalité salariale femmes-hommes en un an",
+          "detail": "Contraindre les entreprises à payer les femmes autant que les hommes ; l'État doit montrer l'exemple.",
+          "en_clair": "Les entreprises auraient un an pour payer les femmes autant que les hommes pour le même travail.",
+          "source": {
+            "nom": "Site de campagne de Fabien Roussel — Nos propositions",
+            "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Sécurité et justice",
+      "axe": "securite",
+      "propositions": [
+        {
+          "titre": "Rétablir la police de proximité",
+          "detail": "Supprimée en 2003, il la juge indispensable à la sécurité des habitants.",
+          "en_clair": "Des policiers seraient de nouveau affectés à un quartier, pour connaître ses habitants, comme avant 2003.",
+          "source": {
+            "nom": "Site de campagne de Fabien Roussel — Nos propositions",
+            "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Écologie et énergie",
+      "axe": "ecologie",
+      "propositions": [
+        {
+          "titre": "Baisser de 30 % les prix du gaz et de l'électricité",
+          "detail": "En sortant du marché européen de l'électricité pour fixer les prix selon les coûts français, et en baissant la TVA sur l'énergie.",
+          "en_clair": "La France sortirait du marché européen de l'électricité pour fixer ses prix selon ce que coûte sa production. La TVA sur l'énergie baisserait. Objectif : des prix 30 % plus bas.",
+          "source": {
+            "nom": "Site de campagne de Fabien Roussel — Nos propositions",
+            "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Doubler la production d'électricité décarbonée d'ici 2050",
+          "detail": "Autant par les renouvelables que par le nucléaire, avec 20 EPR2 et 12 petits réacteurs d'ici 2050.",
+          "en_clair": "La France produirait deux fois plus d'électricité sans CO2 d'ici 2050, avec des éoliennes, du solaire et de nouveaux réacteurs nucléaires.",
+          "source": {
+            "nom": "Site de campagne de Fabien Roussel — Nos propositions",
+            "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Un million de voitures électriques produites en France",
+          "detail": "À moins de 10 000 € ou 100 € par mois ; aides publiques réservées aux véhicules produits en France.",
+          "en_clair": "Un million de voitures électriques seraient fabriquées en France, à moins de 10 000 euros. Les aides publiques iraient seulement aux voitures produites en France.",
+          "source": {
+            "nom": "Site de campagne de Fabien Roussel — Nos propositions",
+            "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Santé",
+      "axe": "services_publics",
+      "propositions": [
+        {
+          "titre": "100 000 emplois à l'hôpital public et soins remboursés à 100 %",
+          "detail": "Plan de développement de l'hôpital public et Sécurité sociale prenant en charge 100 % des soins prescrits.",
+          "en_clair": "L'hôpital public embaucherait 100 000 personnes et la Sécurité sociale rembourserait entièrement les soins prescrits.",
+          "source": {
+            "nom": "Site de campagne de Fabien Roussel — Nos propositions",
+            "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Éducation",
+      "axe": "services_publics",
+      "propositions": [
+        {
+          "titre": "300 000 places en plus dans le supérieur public, fin de Parcoursup et MonMaster",
+          "detail": "Avec le recrutement de 90 000 enseignants.",
+          "en_clair": "Les universités publiques auraient 300 000 places de plus. Parcoursup et MonMaster, les plateformes d'admission, seraient supprimés.",
+          "source": {
+            "nom": "Site de campagne de Fabien Roussel — Nos propositions",
+            "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Institutions et démocratie",
+      "axe": "autres",
+      "propositions": [
+        {
+          "titre": "Plus de moyens pour l'audiovisuel public",
+          "detail": "Financement plus important et garanti dans la durée pour France Télévisions et Radio France, liberté des journalistes.",
+          "en_clair": "France Télévisions et Radio France recevraient plus d'argent, garanti sur plusieurs années.",
+          "source": {
+            "nom": "Site de campagne de Fabien Roussel — Nos propositions",
+            "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "International et défense",
+      "axe": "international",
+      "propositions": [
+        {
+          "titre": "Sortir de l'OTAN",
+          "detail": "Il juge l'OTAN caduque et veut une sécurité européenne indépendante, fondée sur la sécurité collective.",
+          "en_clair": "La France quitterait l'OTAN, l'alliance militaire avec les États-Unis, pour une défense européenne indépendante.",
+          "source": {
+            "nom": "Site de campagne de Fabien Roussel — Nos propositions",
+            "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Geler les budgets militaires",
+          "detail": "Il refuse la forte hausse prévue par la loi de programmation militaire et l'objectif OTAN de 5 % du PIB.",
+          "en_clair": "Le budget de l'armée n'augmenterait plus, alors que la loi prévoit une forte hausse.",
+          "source": {
+            "nom": "Site de campagne de Fabien Roussel — Nos propositions",
+            "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    }
+  ],
   "positions": [
     {
       "sujet": "Salaires",
@@ -146,6 +376,32 @@
       "date": "2026-12-15"
     }
   ],
+  "axes": [
+    {
+      "axe": "international",
+      "resume": "Sortir de l'OTAN et geler les budgets militaires."
+    },
+    {
+      "axe": "economie_emploi",
+      "resume": "Nationaliser TotalEnergies, plafonner les carburants à 1,60 € le litre, un fonds public de 500 milliards pour l'industrie, deux millions de logements en cinq ans, l'encadrement des loyers et l'égalité salariale en un an."
+    },
+    {
+      "axe": "services_publics",
+      "resume": "100 000 emplois à l'hôpital public, des soins remboursés à 100 %, 300 000 places de plus à l'université et la fin de Parcoursup."
+    },
+    {
+      "axe": "securite",
+      "resume": "Rétablir la police de proximité."
+    },
+    {
+      "axe": "ecologie",
+      "resume": "Sortir du marché européen de l'électricité pour des prix 30 % plus bas, doubler l'électricité décarbonée d'ici 2050 et produire un million de voitures électriques en France."
+    },
+    {
+      "axe": "autres",
+      "resume": "Plus de moyens, garantis dans la durée, pour l'audiovisuel public."
+    }
+  ],
   "positionnement": {
     "echelle": 1.7,
     "methode_echelle": "experts",
@@ -165,6 +421,6 @@
     },
     "methode_etiquette": "publiee"
   },
-  "mis_a_jour": "2026-12-15T08:53:56+01:00",
+  "mis_a_jour": "2026-12-19T08:45:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « Roussel_Fabien_1.jpg » (https://commons.wikimedia.org/wiki/File:Roussel_Fabien_1.jpg)"
 }

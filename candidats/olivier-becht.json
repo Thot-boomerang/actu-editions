@@ -42,6 +42,146 @@
       "fonction": "Député de la 5e circonscription du Haut-Rhin"
     }
   ],
+  "programme": [
+    {
+      "theme": "Économie et pouvoir d'achat",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "Ni hausse ni baisse des taux d'impôt, un rabot de 3 % sur les dépenses",
+          "detail": "Aucun taux d'impôt ne changerait ; un rabot de 3 % sur toutes les dépenses (environ 50 milliards), l'équilibre budgétaire en moins de 7 ans et une dette sous 85 % du PIB en moins de 10 ans.",
+          "en_clair": "Aucun impôt ne monterait ni ne baisserait. Toutes les dépenses publiques baisseraient de 3 %, pour équilibrer le budget en moins de sept ans.",
+          "source": {
+            "nom": "Site de campagne Becht 2027 — Le Projet France, partie 10 : Un nouveau modèle pour redresser nos comptes publics (page sans date, consultée le 19/12/2026)",
+            "url": "https://becht2027.fr/chapitre/partie-10/",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Travail et retraites",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "Un CDI universel à la place de l'assurance chômage",
+          "detail": "Un contrat portable d'une entreprise à l'autre, jamais payé sous le salaire minimum ; sans poste, formation ou 25 heures par semaine au service d'une collectivité ou d'une association. Il remplace l'assurance chômage, le RSA et les aides au logement.",
+          "en_clair": "Un contrat de travail suivrait le salarié d'une entreprise à l'autre. Sans emploi, il se formerait ou travaillerait 25 heures par semaine pour une commune ou une association. Ce contrat remplacerait le chômage et le RSA.",
+          "source": {
+            "nom": "Site de campagne Becht 2027 — Le Projet France, partie 5 : Un nouveau modèle social (page sans date, consultée le 19/12/2026)",
+            "url": "https://becht2027.fr/chapitre/partie-5/",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Écologie et énergie",
+      "axe": "ecologie",
+      "propositions": [
+        {
+          "titre": "Déroger à la règle zéro artificialisation nette",
+          "detail": "Pour installer de nouvelles activités et usines, sur des terrains non agricoles en priorité.",
+          "en_clair": "On pourrait construire des usines sur des terres aujourd'hui protégées par l'objectif de ne plus bétonner (ZAN), en priorité sur des terrains non agricoles.",
+          "source": {
+            "nom": "Site de campagne Becht 2027 — Le Projet France, partie 4 : Un nouveau modèle économique (page sans date, consultée le 19/12/2026)",
+            "url": "https://becht2027.fr/chapitre/partie-4/",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Santé",
+      "axe": "services_publics",
+      "propositions": [
+        {
+          "titre": "Supprimer les agences régionales de santé",
+          "detail": "Les ARS seraient supprimées et leurs missions confiées aux préfets en lien avec les élus ; une faculté de médecine dans presque chaque département ; consultation portée à 40 euros.",
+          "en_clair": "Les agences régionales de santé (ARS) seraient supprimées et leur rôle confié aux préfets. Presque chaque département aurait une faculté de médecine.",
+          "source": {
+            "nom": "Site de campagne Becht 2027 — Le Projet France, partie 6 : Un nouveau modèle de santé (page sans date, consultée le 19/12/2026)",
+            "url": "https://becht2027.fr/chapitre/partie-6/",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Institutions et démocratie",
+      "axe": "autres",
+      "propositions": [
+        {
+          "titre": "Annuler une élection si le vote blanc atteint la moitié des votants",
+          "detail": "L'élection serait rejouée dans les trois mois ; il propose aussi de limiter le droit de dissolution et de rendre l'essentiel de l'initiative des lois aux parlementaires.",
+          "en_clair": "Si la moitié des électeurs votaient blanc, l'élection serait annulée et refaite dans les trois mois.",
+          "source": {
+            "nom": "Site de campagne Becht 2027 — Le Projet France, partie 8 : Un nouveau modèle d'organisation de la République et des Libertés (page sans date, consultée le 19/12/2026)",
+            "url": "https://becht2027.fr/chapitre/partie-8/",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Europe",
+      "axe": "international",
+      "propositions": [
+        {
+          "titre": "Une Confédération européenne de 6 à 10 États, avec une dissuasion à double clé",
+          "detail": "Un noyau dur autour de l'axe franco-allemand, capitale à Strasbourg-Kehl, compétent pour la défense, l'IA, l'énergie, le financement et la diplomatie ; l'arme nucléaire française protégerait aussi la Confédération, la décision exigeant l'accord des deux présidents.",
+          "en_clair": "6 à 10 pays européens formeraient une union plus étroite pour la défense, l'énergie et la diplomatie. La bombe atomique française les protégerait aussi, avec une décision partagée entre deux présidents.",
+          "source": {
+            "nom": "Site de campagne Becht 2027 — Le Projet France, partie 9 : Un nouveau modèle de rayonnement (page sans date, consultée le 19/12/2026)",
+            "url": "https://becht2027.fr/chapitre/partie-9/",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "International et défense",
+      "axe": "international",
+      "propositions": [
+        {
+          "titre": "Dix mois de service à la Nation pour chaque Français",
+          "detail": "À côté du service militaire volontaire, chaque Français consacrerait au cours de sa vie active 10 mois à la protection de la Nation, d'un bloc dans les armées ou par périodes avec la gendarmerie, la police, les pompiers ou la sécurité civile.",
+          "en_clair": "Chaque Français donnerait dix mois de sa vie active à la protection du pays : dans l'armée, la police, la gendarmerie, les pompiers ou la sécurité civile.",
+          "source": {
+            "nom": "Site de campagne Becht 2027 — Le Projet France, partie 7 : Un nouveau modèle de sécurité (page sans date, consultée le 19/12/2026)",
+            "url": "https://becht2027.fr/chapitre/partie-7/",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Une armée renforcée et 100 000 drones",
+          "detail": "Armée de Terre portée à 150 000 hommes, 300 avions de combat, un deuxième porte-avions, 100 000 drones d'ici 5 ans, une filière nationale de munitions de petit calibre.",
+          "en_clair": "L'armée de Terre aurait 150 000 soldats. La France aurait un deuxième porte-avions et 100 000 drones d'ici cinq ans.",
+          "source": {
+            "nom": "Site de campagne Becht 2027 — Le Projet France, partie 7 : Un nouveau modèle de sécurité (page sans date, consultée le 19/12/2026)",
+            "url": "https://becht2027.fr/chapitre/partie-7/",
+            "date": "2026-12-19"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    }
+  ],
   "positions": [
     {
       "sujet": "Emploi et protection sociale",
@@ -160,6 +300,28 @@
       "date": "2026-12-15"
     }
   ],
+  "axes": [
+    {
+      "axe": "international",
+      "resume": "Dix mois de service à la Nation pour chaque Français, une armée renforcée, et une confédération de 6 à 10 pays européens protégée par la dissuasion française."
+    },
+    {
+      "axe": "economie_emploi",
+      "resume": "Un « CDI universel » à la place de l'assurance chômage et du RSA, aucun taux d'impôt modifié et 3 % de dépenses publiques en moins."
+    },
+    {
+      "axe": "services_publics",
+      "resume": "Supprimer les agences régionales de santé et ouvrir une faculté de médecine dans presque chaque département."
+    },
+    {
+      "axe": "ecologie",
+      "resume": "Permettre des dérogations à l'objectif « zéro artificialisation nette » pour installer des usines."
+    },
+    {
+      "axe": "autres",
+      "resume": "Annuler une élection si la moitié des votants votent blanc."
+    }
+  ],
   "positionnement": {
     "echelle": 6.5,
     "methode_echelle": "estimation",
@@ -193,6 +355,6 @@
     ],
     "note": "Candidat sans étiquette : pas de note d'experts ni de classement de parti."
   },
-  "mis_a_jour": "2026-12-15T08:50:20+01:00",
+  "mis_a_jour": "2026-12-19T08:45:00+01:00",
   "photo_source": "Wikimedia Commons — fichier « Olivier_Becht_2023_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:Olivier_Becht_2023_%28cropped%29.jpg)"
 }
