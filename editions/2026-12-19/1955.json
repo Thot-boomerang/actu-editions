@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-1955",
+  "creneau": "1955",
+  "publie_le": "2026-12-19T19:40:00+01:00",
+  "titre_edition": "Le point du soir",
+  "notification": {
+    "titre": "La Roumanie accuse la Russie",
+    "texte": "Trois cargos ont été visés par des drones en mer Noire. Bucarest, membre de l'Otan, désigne Moscou.",
+    "presidentielle": "L'ancien premier ministre l'accuse de viser une entente avec l'extrême droite. Lisnard dénonce des mensonges.",
+    "monde": "Trois cargos ont été visés par des drones en mer Noire. Bucarest, membre de l'Otan, désigne Moscou."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-19-1955-1",
+      "rubrique": "monde",
+      "titre": "La Roumanie accuse la Russie",
+      "texte": "Trois cargos ont été visés par des drones en mer Noire. Bucarest, membre de l'Otan, désigne Moscou.",
+      "article_id": "2026-12-19-roumanie-navires-mer-noire"
+    },
+    {
+      "id": "2026-12-19-1955-2",
+      "rubrique": "presidentielle",
+      "titre": "Lisnard et Bayrou s'affrontent",
+      "texte": "L'ancien premier ministre l'accuse de viser une entente avec l'extrême droite. Lisnard dénonce des mensonges.",
+      "article_id": "2026-12-19-lisnard-bayrou"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Mer Noire : la Roumanie accuse Moscou",
+      "texte": "Trois cargos ont été frappés par des drones vendredi 18 décembre près de Sulina. Le président roumain désigne la Russie, qui nie viser les navires marchands.",
+      "article_id": "2026-12-19-roumanie-navires-mer-noire",
+      "date": "2026-12-19T15:46:00+01:00"
+    },
+    {
+      "titre": "Lisnard répond à Bayrou",
+      "texte": "François Bayrou l'accuse d'« ouvrir la porte à une entente avec l'extrême droite ». David Lisnard dénonce des « sentences mensongères ». Bayrou a répondu à son tour.",
+      "article_id": "2026-12-19-lisnard-bayrou",
+      "date": "2026-12-19T18:15:00+01:00"
+    },
+    {
+      "titre": "Gaza : tensions sur le cessez-le-feu",
+      "texte": "Gadi Eisenkot exclut un retrait de l'armée « dans un avenir proche ». Le Hamas dénonce un « mépris flagrant » de l'accord de cessez-le-feu.",
+      "article_id": "2026-12-19-gaza-eisenkot-hamas",
+      "date": "2026-12-19T13:45:00+01:00"
+    },
+    {
+      "titre": "Retailleau reçu à déjeuner à Marseille",
+      "texte": "Pour l'émission « Devine qui vient dîner », le candidat LR a déjeuné chez Fadela, habitante des quartiers nord, qui ne savait pas qui venait.",
+      "article_id": "2026-12-19-retailleau-pujadas-marseille",
+      "date": "2026-12-19T14:34:00+01:00"
+    },
+    {
+      "titre": "Chili : une mine de cuivre à l'arrêt",
+      "texte": "Un tribunal suspend dix jours la mine de Los Bronces, près de Santiago, après un déversement polluant. L'eau potable reste buvable, assurent les autorités.",
+      "article_id": "2026-12-19-chili-los-bronces",
+      "date": "2026-12-19T18:44:00+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-19-lisnard-bayrou",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Lisnard et Bayrou s'affrontent sur une possible entente avec l'extrême droite",
+      "chapo": "L'ancien premier ministre accuse le candidat de Nouvelle Énergie d'« ouvrir la porte à une entente avec l'extrême droite ». David Lisnard dénonce des « sentences mensongères ».",
+      "resume": "Sur X, samedi 19 décembre à 8 h, David Lisnard, candidat de Nouvelle Énergie, a demandé à François Bayrou d'interrompre ses « sentences mensongères » et de « ne plus squatter la République ». Il a conclu : « Il faut partir maintenant ». Selon *Le Figaro*, son message avait recueilli 9 000 « j'aime » à midi.\n\nTout part d'un entretien de David Lisnard dans *Valeurs actuelles*. Le maire de Cannes y dit qu'il « ne gouvernerait pas » avec le Rassemblement national, mais qu'un membre de ce parti, « de la gauche ou d'ailleurs », qui « adhérerait sincèrement » à son projet, pourrait « naturellement » le rejoindre. Jeudi 17 décembre sur BFMTV, François Bayrou y a vu un pas vers un rapprochement avec « l'extrême droite ».\n\nFrançois Bayrou a répondu samedi, après 18 h, par un texte publié sur le site du MoDem. Il écrit notamment : « Votre projet n'aime pas la démocratie. » Il avait déjà qualifié le programme de David Lisnard d'« ultralibéral ».",
+      "pour_comprendre": "François Bayrou, président du MoDem (parti du centre), a été premier ministre jusqu'en septembre 2025, quand il a remis sa démission après avoir perdu un vote de confiance à l'Assemblée nationale. Il commente régulièrement la campagne à la télévision. David Lisnard, maire de Cannes, est candidat à la présidentielle de 2027 pour son mouvement Nouvelle Énergie. Les deux hommes s'opposent depuis plusieurs mois.",
+      "citations": [
+        {
+          "texte": "Il faut partir maintenant",
+          "auteur": "David Lisnard",
+          "source": {
+            "nom": "Le Figaro — « Il faut partir maintenant » : David Lisnard répond à François Bayrou",
+            "url": "https://www.lefigaro.fr/elections/presidentielles/il-faut-partir-maintenant-david-lisnard-repond-a-francois-bayrou-qui-lui-reproche-d-ouvrir-la-porte-a-une-entente-avec-l-extreme-droite-20261219",
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "texte": "ouvrir la porte à une entente avec l'extrême droite",
+          "auteur": "François Bayrou",
+          "source": {
+            "nom": "Le Figaro — « Il faut partir maintenant » : David Lisnard répond à François Bayrou",
+            "url": "https://www.lefigaro.fr/elections/presidentielles/il-faut-partir-maintenant-david-lisnard-repond-a-francois-bayrou-qui-lui-reproche-d-ouvrir-la-porte-a-une-entente-avec-l-extreme-droite-20261219",
+            "date": "2026-12-19"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro — « Il faut partir maintenant » : David Lisnard répond à François Bayrou",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/il-faut-partir-maintenant-david-lisnard-repond-a-francois-bayrou-qui-lui-reproche-d-ouvrir-la-porte-a-une-entente-avec-l-extreme-droite-20261219",
+          "date": "2026-12-19"
+        }
+      ],
+      "publie_le": "2026-12-19T18:15:00+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-19-retailleau-pujadas-marseille",
+      "rubrique": "coulisses",
+      "importance": 3,
+      "titre": "À Marseille, Bruno Retailleau déjeune chez une habitante des quartiers nord pour une émission politique",
+      "chapo": "Pour « Devine qui vient dîner », de David Pujadas, le président des Républicains a été reçu par Fadela, qui ne savait pas qui viendrait.",
+      "resume": "Sur la porte de l'appartement, un autocollant de La France insoumise réclame un cessez-le-feu à Gaza. Derrière, Fadela, mère seule des quartiers nord de Marseille, attend un invité surprise. « Si c'est Bruno Retailleau, je referme la porte, vais mettre un foulard et reviens », plaisantait-elle avant l'arrivée.\n\nC'est bien le président des Républicains, candidat à la présidentielle, qui entre. « Bonjour madame, c'est la surprise ? », lance-t-il. « La grosse surprise », répond-elle. L'émission de David Pujadas, « Devine qui vient dîner », fait dialoguer des candidats et des électeurs aux convictions a priori opposées, autour d'un repas à domicile.\n\nLa discussion a porté surtout sur les liens entre la France et l'Algérie. Au débriefing, Fadela raconte sa première réaction : « Putain, pas lui ». Selon *20 Minutes*, l'ambiance est restée légère jusqu'au thé à la menthe, sans que le déjeuner semble avoir fait bouger les positions de l'un ou de l'autre.",
+      "pour_comprendre": "Bruno Retailleau préside Les Républicains (droite) et se présente à la présidentielle de 2027. Il a tenu des positions sévères envers l'Algérie, au sujet des relations entre les deux pays. L'émission cherche à réunir des personnes qui ne votent pas pour les mêmes idées ; les candidats ne savent pas chez qui ils vont, et les hôtes ne savent pas qui viendra.",
+      "citations": [
+        {
+          "texte": "Putain, pas lui",
+          "auteur": "Fadela, hôte du repas",
+          "source": {
+            "nom": "20 Minutes — « Putain, pas lui »… La famille qui reçoit Retailleau à dîner pas emballée",
+            "url": "https://www.20minutes.fr/politique/4271096-20261219-presidentielle-2027-putain-famille-recoit-retailleau-diner-emballe",
+            "date": "2026-12-19"
+          }
+        }
+      ],
+      "candidats": [
+        "bruno-retailleau"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — « Putain, pas lui »… La famille qui reçoit Retailleau à dîner pas emballée",
+          "url": "https://www.20minutes.fr/politique/4271096-20261219-presidentielle-2027-putain-famille-recoit-retailleau-diner-emballe",
+          "date": "2026-12-19"
+        }
+      ],
+      "publie_le": "2026-12-19T14:34:17+01:00",
+      "nouveau": true
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-19-roumanie-navires-mer-noire",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Mer Noire : la Roumanie accuse la Russie d'avoir frappé trois cargos avec des drones",
+      "chapo": "Trois navires marchands ont été touchés vendredi 18 décembre près du port roumain de Sulina. Le capitaine de l'un d'eux reste porté disparu. Moscou nie viser les navires marchands.",
+      "resume": "Un cargo en feu, un capitaine que son second a vu se jeter à l'eau pour fuir les flammes, et toujours pas de nouvelles de lui : c'est ce que rapporte la BBC sur le navire le plus touché, l'Oris Sofi, dont le capitaine est turc. Trois cargos ont été frappés vendredi 18 décembre par des drones, près de Sulina, dans l'ouest de la mer Noire, à proximité de la frontière ukrainienne.\n\nSamedi 19 décembre, le président roumain Nicusor Dan a désigné la Russie : « Il n'y a absolument aucun doute : il s'agit d'une agression russe contre des navires commerciaux », a-t-il dit, disant disposer de « preuves scientifiques issues de l'examen des débris de drone ». D'après la BBC, il situe le départ des drones en Crimée. Samedi, un F-16 roumain a abattu un drone dans l'espace aérien du pays.\n\nEmmanuel Macron et le président du Conseil européen, Antonio Costa, ont condamné les attaques. Selon la BBC, dix-huit navires marchands ont été touchés dans la zone ces derniers temps. La Russie dit ne pas viser les navires marchands ; elle affirme cibler ceux qui livrent des armes à l'Ukraine, selon la BBC.",
+      "pour_comprendre": "La mer Noire est la route par laquelle l'Ukraine exporte ses céréales et son huile de tournesol. La Roumanie, qui partage 614 km de frontière avec l'Ukraine, est membre de l'Otan, l'alliance militaire occidentale. Jusqu'ici, Bucarest hésitait à accuser Moscou directement ; l'Otan a renforcé sa surveillance de la zone depuis octobre, selon la BBC. Vendredi, huit pays, dont la France, le Royaume-Uni et l'Allemagne, ont demandé un cessez-le-feu pour le trafic maritime en mer Noire.",
+      "citations": [
+        {
+          "texte": "Il n'y a absolument aucun doute : il s'agit d'une agression russe contre des navires commerciaux",
+          "auteur": "Nicusor Dan, président de la Roumanie",
+          "source": {
+            "nom": "franceinfo — Trois navires marchands attaqués par des drones en mer Noire, la Roumanie accuse Moscou",
+            "url": "https://www.franceinfo.fr/monde/europe/trois-navires-marchands-attaques-par-des-drones-en-mer-noire-la-roumanie-accuse-moscou_8336589.html",
+            "date": "2026-12-19"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "image": {
+        "type": "carte",
+        "lieu": "Sulina, delta du Danube, Roumanie",
+        "lat": 45.16,
+        "lon": 29.65,
+        "zoom": 7
+      },
+      "sources": [
+        {
+          "nom": "franceinfo — Trois navires marchands attaqués par des drones en mer Noire, la Roumanie accuse Moscou",
+          "url": "https://www.franceinfo.fr/monde/europe/trois-navires-marchands-attaques-par-des-drones-en-mer-noire-la-roumanie-accuse-moscou_8336589.html",
+          "date": "2026-12-19"
+        },
+        {
+          "nom": "BBC — Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+          "date": "2026-12-19"
+        }
+      ],
+      "publie_le": "2026-12-19T15:46:43+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-19-gaza-eisenkot-hamas",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Gaza : le Hamas accuse Gadi Eisenkot de ne pas respecter le cessez-le-feu",
+      "chapo": "Le dirigeant israélien a exclu un retrait de l'armée de Gaza « dans un avenir proche ». Le Hamas dénonce un « mépris flagrant » de l'accord.",
+      "resume": "Vendredi 18 décembre, lors d'une visite près de Gaza, Gadi Eisenkot a estimé que l'objectif de démanteler les capacités militaires du Hamas et du Jihad islamique n'était pas atteint. Il a exclu un retrait israélien de la bande de Gaza dans un « avenir proche ».\n\nSamedi 19 décembre, Bassem Naïm, du bureau politique du Hamas, a dénoncé auprès de l'AFP un « mépris flagrant » de ce qui avait été convenu avec le Conseil de la paix. Le mouvement dit rester attaché à l'accord et réclame la mise en œuvre de ses dispositions, notamment le début de la reconstruction.\n\nSamedi, au moins cinq Palestiniens ont été tués, selon les secours et des sources hospitalières, d'après France 24. Depuis le début du cessez-le-feu, au moins 1 756 Palestiniens ont été tués, selon un décompte de l'AFP établi à partir des données du ministère de la Santé de Gaza. L'armée israélienne dénombre sept soldats et un intervenant civil tués sur la même période.",
+      "pour_comprendre": "L'accord de cessez-le-feu a été conclu en octobre 2025 sous l'égide des États-Unis. Il prévoit le désarmement du Hamas et la démilitarisation de Gaza, avec, selon la feuille de route du Conseil de la paix, un retrait progressif de l'armée israélienne. Israël et le Hamas s'accusent mutuellement de le violer, et les frappes israéliennes se poursuivent.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "image": {
+        "type": "carte",
+        "lieu": "Bande de Gaza",
+        "lat": 31.45,
+        "lon": 34.4,
+        "zoom": 8
+      },
+      "sources": [
+        {
+          "nom": "France 24 — Gaza : le Hamas accuse Gadi Eisenkot de ne pas tenir ses engagements sur le cessez-le-feu",
+          "url": "https://www.france24.com/fr/moyen-orient/20261219-bande-de-gaza-le-hamas-accuse-gadi-eisenkot-de-ne-pas-tenir-ses-engagements-de-cessez-le-feu",
+          "date": "2026-12-19"
+        }
+      ],
+      "publie_le": "2026-12-19T13:45:00+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-19-chili-los-bronces",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 2,
+      "titre": "Chili : un tribunal suspend dix jours la mine de cuivre de Los Bronces après un déversement polluant",
+      "chapo": "Un nouveau rejet de solutions acides dans un affluent du Mapocho, qui traverse Santiago, a conduit à l'arrêt de la mine du groupe Anglo American.",
+      "resume": "Six usines de traitement d'eau potable ont dû s'arrêter à Santiago à cause d'un excès de manganèse. Le gouvernement et la compagnie Aguas Andinas assurent que l'eau distribuée peut être bue sans danger, car elle est captée dans un autre cours d'eau et dans des sources souterraines.\n\nSamedi 19 décembre, un tribunal environnemental a ordonné l'arrêt de l'exploitation « pour une durée de 10 jours consécutifs », a dit le ministère de l'Environnement, quelques heures après un nouveau déversement de solutions acides riches en cuivre. La mine, à 65 km à l'est de la capitale, appartient au groupe britannique Anglo American, dont la filiale chilienne dit se conformer à la décision « immédiatement ».\n\nL'autorité de contrôle lui reproche d'avoir signalé l'incident « tardivement et de manière incomplète ». La société a jusqu'au 20 janvier pour se défendre ; elle risque une amende pouvant aller jusqu'à 13,8 millions de dollars, la fermeture de ses installations ou le retrait de son autorisation environnementale. Une enquête pénale est ouverte.",
+      "pour_comprendre": "Los Bronces détient 2 % des réserves mondiales de cuivre et a produit 164 600 tonnes de cuivre fin en 2025, selon franceinfo. Environ 1 800 personnes y travaillent. Le Mapocho traverse Santiago ; une partie de l'eau de la capitale provient de ce cours d'eau.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "image": {
+        "type": "carte",
+        "lieu": "Los Bronces, à l'est de Santiago, Chili",
+        "lat": -33.15,
+        "lon": -70.28,
+        "zoom": 8
+      },
+      "sources": [
+        {
+          "nom": "franceinfo — Au Chili, la justice ordonne l'arrêt des activités dans l'une des plus grandes mines de cuivre du monde",
+          "url": "https://www.franceinfo.fr/monde/ameriques/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-du-monde-apres-un-deversement-polluant_8336748.html",
+          "date": "2026-12-19"
+        }
+      ],
+      "publie_le": "2026-12-19T18:44:13+01:00",
+      "nouveau": true
+    }
+  ]
+}
