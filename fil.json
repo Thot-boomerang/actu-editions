@@ -1,13 +1,258 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-20T06:37:33+01:00",
+  "genere_le": "2026-12-20T11:31:58+01:00",
   "fenetre_jours": 30,
   "max_par_onglet": 10,
   "articles": [
     {
-      "id": "2026-12-20-philippe-campagne-papa",
+      "id": "2026-12-20-pigasse-renonce",
+      "rubrique": "campagne",
+      "importance": 1,
+      "titre": "Matthieu Pigasse renonce à se présenter et prône une coalition de la gauche autour de Jean-Luc Mélenchon",
+      "chapo": "Le banquier et patron de presse, longtemps pressenti, a annoncé dimanche 20 décembre sur Sud Radio qu'il ne serait pas candidat. Il veut que la gauche s'unise derrière le candidat le mieux placé dans les sondages.",
+      "resume": "« Non, moi je ne suis pas candidat, et je ne vais pas ajouter une candidature à des candidatures, ou de la confusion à la confusion. » Dimanche 20 décembre, sur Sud Radio, Matthieu Pigasse a mis fin à une hypothèse qu'il entretenait depuis des mois. Le banquier d'affaires, propriétaire de Radio Nova et patron de presse engagé à gauche, avait gardé l'idée de sa propre candidature jusqu'à la rentrée de septembre, avant de se faire plus discret, rapporte franceinfo.\n\nIl plaide désormais pour une « coalition » à gauche. Selon lui, elle doit être « menée par celui qui est aujourd'hui en tête des sondages, en l'occurrence Jean-Luc Mélenchon », et « respecter les sensibilités, les différences de chacun ». Il estime que la gauche peut « gagner en étant unie ».\n\nSon rôle, dit-il : être « un trait d'union au sein de la gauche », et entre la gauche et les milieux économiques, car « il ne peut pas y avoir de partage des richesses sans création de richesses ». Interrogé sur un éventuel ministère ou Matignon en cas de victoire, il répond qu'il n'est pas « dans une bataille de places » : « On verra où chacun peut être le plus utile. »",
+      "pour_comprendre": "Matthieu Pigasse dirige le bureau parisien de la banque d'affaires Centerview Partners et possède plusieurs médias, dont Radio Nova. Il était classé « pressenti » : il n'avait jamais déclaré de candidature. Sa fiche passe donc au statut « retiré ». À gauche, Jean-Luc Mélenchon (La France insoumise) est soutenu par Les Écologistes depuis le 13 décembre ; Raphaël Glucksmann, lui, se présente séparément.",
+      "citations": [
+        {
+          "texte": "Non, moi je ne suis pas candidat, et je ne vais pas ajouter une candidature à des candidatures, ou de la confusion à la confusion.",
+          "auteur": "Matthieu Pigasse, banquier d'affaires",
+          "source": {
+            "nom": "franceinfo — Présidentielle 2027 : le banquier d'affaires Matthieu Pigasse prône une « coalition » autour de Jean-Luc Mélenchon",
+            "url": "https://www.franceinfo.fr/elections/presidentielle-2027-le-banquier-d-affaires-matthieu-pigasse-prone-une-coalition-autour-de-jean-luc-melenchon_8337375.html",
+            "date": "2026-12-20"
+          }
+        }
+      ],
+      "candidats": [
+        "matthieu-pigasse",
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Présidentielle 2027 : le banquier d'affaires Matthieu Pigasse prône une « coalition » autour de Jean-Luc Mélenchon",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-2027-le-banquier-d-affaires-matthieu-pigasse-prone-une-coalition-autour-de-jean-luc-melenchon_8337375.html",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "Le Monde — Présidentielle 2027 : Matthieu Pigasse renonce à se présenter et prône une « coalition » autour de Jean-Luc Mélenchon",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-autour-de-jean-luc-melenchon_6823731_823448.html",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T11:09:20+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-20-1155",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-20-beaune-demission",
+      "rubrique": "coulisses",
+      "importance": 3,
+      "titre": "Clément Beaune démissionnera du Haut-commissariat au Plan si Marine Le Pen ou Jean-Luc Mélenchon est élu",
+      "chapo": "Le haut-commissaire l'a dit dimanche 20 décembre sur France Inter. Il avait déjà fait cette annonce pour Marine Le Pen.",
+      "resume": "Vendredi 18 décembre sur TF1, Clément Beaune avait dit qu'il démissionnerait si Marine Le Pen était élue. Dimanche 20 décembre sur France Inter, on lui demande s'il ferait de même avec Jean-Luc Mélenchon. Réponse : « Je le pense, c'est une question de logique. »\n\nSon argument : le Haut-commissariat est « rattaché directement au Premier ministre, donc il faut pouvoir adhérer au projet », explique-t-il, selon franceinfo. Il décrit une institution qui « participe au débat public » et a donc « une dimension politique ».\n\nClément Beaune se dit « un homme du centre gauche, un social-démocrate pro-européen ». Il compte s'impliquer dans la campagne « le moment venu, en début d'année », en distinguant son rôle d'institution et un engagement personnel.",
+      "pour_comprendre": "Le Haut-commissariat à la Stratégie et au Plan est un organisme public qui conseille le gouvernement sur le long terme ; il dépend du Premier ministre. Son titulaire change donc avec la majorité au pouvoir.",
+      "citations": [
+        {
+          "texte": "Je le pense, c'est une question de logique.",
+          "auteur": "Clément Beaune, Haut-commissaire à la Stratégie et au Plan",
+          "source": {
+            "nom": "franceinfo — Présidentielle 2027 : le Haut-commissaire au Plan Clément Beaune démissionnera en cas d'élection de Marine Le Pen ou de Jean-Luc Mélenchon",
+            "url": "https://www.franceinfo.fr/elections/presidentielle-2027-le-haut-commissaire-au-plan-clement-beaune-demissionnera-en-cas-d-election-de-marine-le-pen-ou-de-jean-luc-melenchon_8337339.html",
+            "date": "2026-12-20"
+          }
+        }
+      ],
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Présidentielle 2027 : le Haut-commissaire au Plan Clément Beaune démissionnera en cas d'élection de Marine Le Pen ou de Jean-Luc Mélenchon",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-2027-le-haut-commissaire-au-plan-clement-beaune-demissionnera-en-cas-d-election-de-marine-le-pen-ou-de-jean-luc-melenchon_8337339.html",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T10:00:52+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-20-1155",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-20-ukraine-pont-crimee",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Ukraine : Moscou affirme que le pont de Crimée a été de nouveau attaqué, avec plus de 200 drones et missiles",
+      "chapo": "Selon le responsable installé par la Russie en Crimée, la circulation des trains est suspendue. Kiev n'avait pas commenté dans les articles consultés.",
+      "resume": "Dimanche 20 décembre, Sergueï Aksionov, le responsable nommé par Moscou à la tête de la Crimée annexée, a écrit sur la messagerie russe Max : « L'ennemi a de nouveau attaqué le pont de Crimée. » Selon lui, l'Ukraine a lancé « plus de 200 drones et missiles ». Ce chiffre vient uniquement de la partie russe, et il n'a pas détaillé d'éventuels dégâts. Le trafic ferroviaire est suspendu, sans indication de durée.\n\nC'est la deuxième attaque annoncée en deux jours : une précédente, vendredi, avait déjà interrompu les trains pendant plusieurs heures. Le pont avait aussi été frappé en novembre ; depuis, seuls les trains l'empruntent, la circulation routière étant arrêtée, selon France 24.\n\nSur le front, le président ukrainien Volodymyr Zelensky a dit que les frappes russes avaient fait quatre morts et 65 blessés en 24 heures, notamment à Zaporijjia. L'armée de l'air ukrainienne dit que la Russie a lancé 311 drones dans la nuit, dont 230 abattus ou neutralisés (France 24). Le Figaro situe cette attaque « à quatre jours de la trêve de Noël entre la Russie et l'Ukraine ».",
+      "pour_comprendre": "Le pont de Crimée relie la Russie à la péninsule de Crimée, annexée par Moscou en 2014. C'est un axe de ravitaillement important pour l'armée russe et un symbole pour le Kremlin, ce qui en fait une cible récurrente. Les chiffres de chaque camp sur les frappes sont difficiles à vérifier de manière indépendante.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-20-ukraine-pont-crimee.jpg",
+        "legende": "Le pont de Crimée, à Kertch, en mai 2021 (photo d'archives)",
+        "credit": "Photo : Alexxx1979 / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Kerch._Crimean_Bridge_P5030811_2350.jpg"
+      },
+      "sources": [
+        {
+          "nom": "franceinfo — Le pont de Crimée de nouveau attaqué par l'Ukraine, selon un responsable russe",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-pont-de-crimee-de-nouveau-attaque-par-l-ukraine-selon-un-responsable-russe_8337240.html",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "France 24 — Ukraine en direct : au moins quatre morts dans des frappes russes à Zaporijjia",
+          "url": "https://www.france24.com/fr/europe/20261220-le-pont-de-crimee-de-nouveau-cible-par-une-attaque-ukrainienne-selon-moscou-guerre-ukraine-russie",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T08:08:00+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-20-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-20-israel-manifestation-netanyahou",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 1,
+      "titre": "Israël : une manifestation de partisans de Netanyahou tourne à l'affrontement à Tel-Aviv, 43 policiers blessés",
+      "chapo": "Samedi 19 décembre, plus de 8 000 personnes ont répondu à l'appel de l'ancien Premier ministre contre le nouveau gouvernement de Gadi Eisenkot. Le bilan de la police a été revu à la hausse : 43 policiers blessés, 45 interpellations.",
+      "resume": "Des pierres, des engins pyrotechniques, des incendies sur une autoroute : samedi soir à Tel-Aviv, la manifestation de partisans de Benyamin Netanyahou a dégénéré. Correction : un premier bilan faisait état de 29 policiers blessés et de plus de 20 interpellations ; la police a ensuite annoncé 43 policiers blessés et 45 personnes interpellées, selon franceinfo. Elle parle de « centaines » d'émeutiers qui ont bloqué l'un des principaux axes routiers de la ville. Selon des journalistes de l'AFP, plus de 8 000 personnes s'étaient rassemblées. La BBC rapporte que la police a utilisé des canons à eau et des gaz lacrymogènes.\n\nBenyamin Netanyahou, évincé du pouvoir après un vote de la Knesset, le Parlement israélien, avait promis de rejoindre ses partisans. Il s'est finalement exprimé par message vidéo, depuis un bâtiment voisin. Il conteste la légitimité du gouvernement de Gadi Eisenkot, investi le 10 décembre avec le soutien de députés arabes israéliens. « Nous nous battrons [...] dans les rues et partout ailleurs pour notre identité et notre existence même », a-t-il déclaré, selon l'AFP.\n\nLe nouveau ministre de la Sécurité intérieure, Yair Golan, accuse Netanyahou d'attiser « la haine, la violence et le chaos », selon la BBC (traduction). Netanyahou répond en le traitant de « ministre fasciste » (traduction, d'après le quotidien Haaretz cité par la BBC). Gadi Eisenkot a appelé au calme ; dimanche 20 décembre, en Conseil des ministres, il a demandé à l'opposition d'« agir de manière responsable » (franceinfo) ; il dit que le droit de manifester est fondamental, mais que s'en prendre à des citoyens, juifs ou arabes, est inacceptable (traduction).\n\nSelon la BBC, des manifestants ont aussi retenu le président de la Knesset, Matan Kahana, pendant environ quatre heures dans un bâtiment avant que la police ne l'évacue, d'après des médias locaux. La semaine précédente, des rassemblements avaient donné lieu à des violences contre des citoyens arabes d'Israël, que Gadi Eisenkot avait condamnées.",
+      "pour_comprendre": "Benyamin Netanyahou a dirigé le gouvernement israélien pendant 19 ans au total depuis 1996. Gadi Eisenkot lui a succédé après un vote de la Knesset : sa coalition compte sur le soutien de partis et de députés arabes israéliens, ce que Netanyahou et ses partisans contestent. Les citoyens arabes d'Israël représentent environ un cinquième de la population.",
+      "citations": [
+        {
+          "texte": "dans les rues et partout ailleurs pour notre identité et notre existence même",
+          "auteur": "Benyamin Netanyahou, ancien Premier ministre israélien",
+          "source": {
+            "nom": "Le Figaro avec AFP — Israël : une manifestation pro-Netanyahou dégénère, 29 policiers blessés",
+            "url": "https://www.lefigaro.fr/international/israel-une-manifestation-pro-netanyahou-degenere-29-policiers-blesses-20261220",
+            "date": "2026-12-20"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-20-israel-manifestation-netanyahou.jpg",
+        "legende": "Gadi Eisenkot, nouveau Premier ministre d'Israël, en juin 2026",
+        "credit": "Photo : Yahav Trudler / Wikimedia Commons",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped2).jpg"
+      },
+      "sources": [
+        {
+          "nom": "franceinfo — Une manifestation pro-Nétanyahou dégénère en Israël, 43 policiers blessés",
+          "url": "https://www.franceinfo.fr/monde/israel/une-manifestation-pro-netanyahou-degenere-en-israel-29-policiers-blesses_8337204.html",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "Le Figaro avec AFP — Israël : une manifestation pro-Netanyahou dégénère, 29 policiers blessés",
+          "url": "https://www.lefigaro.fr/international/israel-une-manifestation-pro-netanyahou-degenere-29-policiers-blesses-20261220",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "BBC — Police officers injured as Israel anti-government protests turn violent",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T07:24:41+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-20-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-20-israel-barrot-visite",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Jean-Noël Barrot en Israël pour relancer les relations avec le gouvernement Eisenkot",
+      "chapo": "Le ministre français des Affaires étrangères est à Jérusalem dimanche 20 décembre, première visite depuis l'arrivée du nouveau gouvernement. Les relations entre Paris et Tel-Aviv s'étaient dégradées.",
+      "resume": "Dimanche 20 décembre, Jean-Noël Barrot devait rencontrer à Jérusalem son homologue israélien, Yaïr Lapid, avant une déclaration à la presse, selon France 24. Le porte-parole de la diplomatie israélienne, Oren Marmorstein, l'a accueilli sur X d'un « Bienvenue en Israël ». L'issue des entretiens n'était pas connue au moment de cette édition.\n\nLes relations entre les deux pays s'étaient dégradées, notamment depuis la reconnaissance de l'État de Palestine par la France, en septembre 2025. Avant l'investiture du gouvernement de Gadi Eisenkot, Jean-Noël Barrot avait espéré un « changement radical de cap » par rapport à la politique de Benyamin Netanyahou. Emmanuel Macron s'est entretenu avec Gadi Eisenkot et lui a redit sa volonté de relancer la relation.\n\nLes sujets de friction restent nombreux. Le ministère français a jugé « préoccupante » l'approbation par Israël de plus de 3 000 nouveaux logements en Cisjordanie, et Paris a prévenu qu'il jugerait le nouveau gouvernement sur ses actes. La France fait aussi partie de douze pays qui ont annoncé leur intention de restreindre le commerce des produits issus des colonies ; les modalités restent à l'étude.",
+      "pour_comprendre": "Gadi Eisenkot est Premier ministre d'Israël depuis son investiture par la Knesset le 10 décembre ; il a succédé à Benyamin Netanyahou, qui conteste la légitimité de son gouvernement. Les colonies sont des localités israéliennes construites en Cisjordanie, territoire palestinien occupé ; la plupart des pays, dont la France, les jugent contraires au droit international.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-20-israel-barrot-visite.jpg",
+        "legende": "Jean-Noël Barrot, en février 2024, alors ministre délégué chargé de l'Europe (photo d'archives)",
+        "credit": "Photo : Aurore Martignoni / European Union, 2024 / EC - Audiovisual Service / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Jean-No%C3%ABl_Barrot_-_2024.jpg"
+      },
+      "sources": [
+        {
+          "nom": "France 24 — Le chef de la diplomatie française en Israël pour tenter de relancer les relations bilatérales",
+          "url": "https://www.france24.com/fr/moyen-orient/20261220-le-chef-de-la-diplomatie-fran%C3%A7aise-barrot-en-israel-pour-tenter-de-relancer-les-relations-bilaterales-eisenkot-netanyahu",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "RFI — Israël : Jean-Noël Barrot en visite pour renouer des relations dégradées",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-jean-no%C3%ABl-barrot-en-visite-dans-l-%C3%A9tat-h%C3%A9breu-pour-renouer-des-relations-d%C3%A9grad%C3%A9es",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T06:30:00+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-20-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-20-lisnard-bayrou",
       "rubrique": "campagne",
       "importance": 2,
+      "titre": "David Lisnard et François Bayrou s'affrontent par messages publics interposés",
+      "chapo": "Samedi 19 décembre, le candidat Nouvelle Énergie et le président du MoDem ont échangé des attaques sur X. Chacun conteste le projet de l'autre.",
+      "resume": "« Il faut partir maintenant. » Samedi 19 décembre, David Lisnard, maire de Cannes et candidat Nouvelle Énergie, a répondu sur X à François Bayrou, ancien Premier ministre et président du MoDem. Dans un entretien à BFMTV, ce dernier l'accusait d'ouvrir « la porte à une entente avec l'extrême droite », rapporte 20 Minutes. David Lisnard lui a écrit qu'il n'avait « plus de mandat » et lui a reproché son « incapacité à obtenir le moindre résultat ».\n\nFrançois Bayrou a répliqué par une longue lettre publique. Il y juge que le projet du candidat « n'est pas un projet libéral » mais un projet qui « donne dans notre société le pouvoir aux moyens matériels, à l'argent, à la richesse ». Il cite aussi l'idée de passer « à la broyeuse » la Sécurité sociale, l'éducation nationale et le système de retraites, expression qu'il attribue à son adversaire.\n\nLe candidat est régulièrement attaqué sur son ambiguïté vis-à-vis de l'extrême droite, note 20 Minutes : il refuse par exemple de dire pour qui il voterait entre Marine Le Pen et Édouard Philippe. Dans les sondages, David Lisnard est donné devant Édouard Philippe dans la plupart des hypothèses testées.",
+      "pour_comprendre": "François Bayrou, ancien Premier ministre, n'a plus de mandat depuis sa défaite à Pau, selon 20 Minutes. Le MoDem est un parti du centre. David Lisnard défend un programme libéral : moins d'État et moins d'impôts. Les deux hommes ne sont pas dans le même camp, mais ils parlent à une partie du même électorat, au centre et à droite.",
+      "citations": [
+        {
+          "texte": "Il faut partir maintenant.",
+          "auteur": "David Lisnard, candidat Nouvelle Énergie",
+          "source": {
+            "nom": "20 Minutes — En pleine présidentielle, les critiques fusent entre Lisnard et Bayrou",
+            "url": "https://www.20minutes.fr/politique/4271148-20261220-presidentielle-2027-pleine-campagne-critiques-fusent-entre-lisnard-bayrou",
+            "date": "2026-12-20"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard",
+        "edouard-philippe"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — En pleine présidentielle, les critiques fusent entre Lisnard et Bayrou",
+          "url": "https://www.20minutes.fr/politique/4271148-20261220-presidentielle-2027-pleine-campagne-critiques-fusent-entre-lisnard-bayrou",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T06:26:06+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-20-1155",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-20-philippe-campagne-papa",
+      "rubrique": "campagne",
+      "importance": 3,
       "titre": "Édouard Philippe, distancé dans les sondages, garde sa campagne sans coup d'éclat",
       "chapo": "Samedi 19 décembre, dans le Nord, le candidat Horizons a répété qu'il ne fallait pas « tout casser ». Dans son camp, certains s'interrogent sur le rythme de sa campagne.",
       "resume": "Plus de 300 personnes à Templeuve-en-Pévèle, un marché à Douai, un échange avec des élus et des chefs d'entreprise à Lauwin-Planque : samedi 19 décembre, Édouard Philippe, maire du Havre et candidat Horizons, a poursuivi son « tour de France » commencé début novembre. Il était accompagné de Gérald Darmanin, ministre de la Justice. Il y a déroulé une partie de son programme : fin des 35 heures par accord d'entreprise, 4 millions de logements construits en dix ans, fin de la surtransposition des normes européennes. Prochain rendez-vous annoncé : un meeting à Arras, le 14 janvier.\n\nSans attaquer frontalement David Lisnard, maire de Cannes et candidat Nouvelle Énergie, il a mis en garde contre la tentation de la rupture. Le Figaro (avec l'AFP) rapporte ses mots : « une fois qu'on a renversé la table, il faut savoir où est-ce qu'on mange ». Il a ajouté qu'on ne peut « pas casser son école » ni la Sécurité sociale.\n\nLe contexte est moins confortable. Selon 20 Minutes, le candidat est donné entre 6 et 16 % au premier tour selon les hypothèses testées, et il est systématiquement devancé par David Lisnard. Selon 20 Minutes, certains s'interrogent en interne sur une stratégie de campagne sans réelle prise de risque. Bérangère Abba, secrétaire générale déléguée d'Horizons, répond : « On continue de rencontrer des gens sur le terrain, j’ai lu que ça faisait campagne à la papa, mais c’est quand même plus sain que les réseaux sociaux. »\n\nSur les réseaux sociaux, l'écart est net, d'après 20 Minutes : le compte de campagne d'Édouard Philippe compte moins de 28 000 abonnés sur TikTok, contre 192 000 pour David Lisnard, 1,7 million pour Marine Le Pen et 3,4 millions pour Jean-Luc Mélenchon. Sur Instagram, 230 000 abonnés, contre 775 000 pour le maire de Cannes.",
@@ -41,58 +286,9 @@
         }
       ],
       "publie_le": "2026-12-20T06:02:36+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-20-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-20-1155",
       "partie": "presidentielle"
-    },
-    {
-      "id": "2026-12-20-israel-manifestation-netanyahou",
-      "rubrique": "monde",
-      "region": "Moyen-Orient",
-      "importance": 1,
-      "titre": "Israël : une manifestation de partisans de Netanyahou tourne à l'affrontement à Tel-Aviv, 29 policiers blessés",
-      "chapo": "Samedi 19 décembre, plus de 8 000 personnes ont répondu à l'appel de l'ancien Premier ministre contre le nouveau gouvernement de Gadi Eisenkot. La police a arrêté plus de 20 personnes.",
-      "resume": "Des pierres, des engins pyrotechniques, des incendies sur une autoroute : samedi soir à Tel-Aviv, la manifestation de partisans de Benyamin Netanyahou a dégénéré. La police a annoncé que 29 de ses agents ont été blessés et que plus de 20 personnes ont été interpellées ; elle parle de « centaines » d'émeutiers qui ont bloqué l'un des principaux axes routiers de la ville. Selon des journalistes de l'AFP, plus de 8 000 personnes s'étaient rassemblées. La BBC rapporte que la police a utilisé des canons à eau et des gaz lacrymogènes.\n\nBenyamin Netanyahou, évincé du pouvoir après un vote de la Knesset, le Parlement israélien, avait promis de rejoindre ses partisans. Il s'est finalement exprimé par message vidéo, depuis un bâtiment voisin. Il conteste la légitimité du gouvernement de Gadi Eisenkot, investi le 10 décembre avec le soutien de députés arabes israéliens. « Nous nous battrons [...] dans les rues et partout ailleurs pour notre identité et notre existence même », a-t-il déclaré, selon l'AFP.\n\nLe nouveau ministre de la Sécurité intérieure, Yair Golan, accuse Netanyahou d'attiser « la haine, la violence et le chaos », selon la BBC (traduction). Netanyahou répond en le traitant de « ministre fasciste » (traduction, d'après le quotidien Haaretz cité par la BBC). Gadi Eisenkot a appelé au calme ; il dit que le droit de manifester est fondamental, mais que s'en prendre à des citoyens, juifs ou arabes, est inacceptable (traduction).\n\nSelon la BBC, des manifestants ont aussi retenu le président de la Knesset, Matan Kahana, pendant environ quatre heures dans un bâtiment avant que la police ne l'évacue, d'après des médias locaux. La semaine précédente, des rassemblements avaient donné lieu à des violences contre des citoyens arabes d'Israël, que Gadi Eisenkot avait condamnées.",
-      "pour_comprendre": "Benyamin Netanyahou a dirigé le gouvernement israélien pendant 19 ans au total depuis 1996. Gadi Eisenkot lui a succédé après un vote de la Knesset : sa coalition compte sur le soutien de partis et de députés arabes israéliens, ce que Netanyahou et ses partisans contestent. Les citoyens arabes d'Israël représentent environ un cinquième de la population.",
-      "citations": [
-        {
-          "texte": "dans les rues et partout ailleurs pour notre identité et notre existence même",
-          "auteur": "Benyamin Netanyahou, ancien Premier ministre israélien",
-          "source": {
-            "nom": "Le Figaro avec AFP — Israël : une manifestation pro-Netanyahou dégénère, 29 policiers blessés",
-            "url": "https://www.lefigaro.fr/international/israel-une-manifestation-pro-netanyahou-degenere-29-policiers-blesses-20261220",
-            "date": "2026-12-20"
-          }
-        }
-      ],
-      "candidats": [],
-      "dossiers": [
-        "israel-gaza-liban"
-      ],
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-20-israel-manifestation-netanyahou.jpg",
-        "legende": "Gadi Eisenkot, nouveau Premier ministre d'Israël, en juin 2026",
-        "credit": "Photo : Yahav Trudler / Wikimedia Commons",
-        "licence": "CC BY-SA 3.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped2).jpg"
-      },
-      "sources": [
-        {
-          "nom": "Le Figaro avec AFP — Israël : une manifestation pro-Netanyahou dégénère, 29 policiers blessés",
-          "url": "https://www.lefigaro.fr/international/israel-une-manifestation-pro-netanyahou-degenere-29-policiers-blesses-20261220",
-          "date": "2026-12-20"
-        },
-        {
-          "nom": "BBC — Police officers injured as Israel anti-government protests turn violent",
-          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
-          "date": "2026-12-20"
-        }
-      ],
-      "publie_le": "2026-12-20T04:53:07+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-20-0655",
-      "partie": "monde"
     },
     {
       "id": "2026-12-20-serbie-usine-prva-iskra",
@@ -129,8 +325,8 @@
         }
       ],
       "publie_le": "2026-12-20T03:00:00+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-20-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-20-1155",
       "partie": "monde"
     },
     {
@@ -159,8 +355,8 @@
         }
       ],
       "publie_le": "2026-12-19T22:07:29+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-20-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-20-1155",
       "partie": "presidentielle"
     },
     {
@@ -209,8 +405,8 @@
         }
       ],
       "publie_le": "2026-12-19T21:14:39+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-20-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-20-1155",
       "partie": "monde"
     },
     {
@@ -953,48 +1149,6 @@
       "partie": "presidentielle"
     },
     {
-      "id": "2026-12-18-cazeneuve-glucksmann",
-      "rubrique": "campagne",
-      "importance": 1,
-      "titre": "Bernard Cazeneuve apporte son soutien à Raphaël Glucksmann",
-      "chapo": "L'ancien Premier ministre, un temps cité parmi les prétendants à l'Élysée, aide le candidat issu de la primaire socialiste. Il appelle à « un large rassemblement ».",
-      "resume": "« Je suis là pour aider, pour vous aider. » Vendredi 18 décembre, à Paris, Bernard Cazeneuve s'est tenu à côté de Raphaël Glucksmann pour une conférence de presse commune. L'ancien Premier ministre socialiste, qui avait quitté le Parti socialiste en 2022 après l'accord de la Nupes avec La France insoumise, a dit soutenir un candidat « sur la bonne orientation », celle qu'il « préconise depuis des années ».\n\nIl a justifié son choix par le risque d'une « confrontation des dégagismes » et appelé à « un large rassemblement ». Il a précisé qu'il apporterait son « aide » selon des modalités que le candidat fixera.\n\nRaphaël Glucksmann, eurodéputé, candidat du Parti socialiste et de Place publique, a promis de rassembler « à gauche et avec des personnalités centristes évidemment ». Il a espéré que ce soutien en entraînera d'autres, en citant François Hollande, qui n'a pas dit s'il serait candidat.",
-      "pour_comprendre": "Raphaël Glucksmann est le candidat social-démocrate issu de la primaire du Parti socialiste. Bernard Cazeneuve, Premier ministre de 2016 à 2017 sous François Hollande, a quitté le PS en 2022 et a fondé le mouvement La Convention. Le « dégagisme » désigne la volonté de chasser les dirigeants en place : Bernard Cazeneuve y voit un risque de duel entre deux camps qui rejettent le système.",
-      "citations": [
-        {
-          "texte": "Mon but n'est pas d'être premier à gauche, mais de gagner l'élection présidentielle",
-          "auteur": "Raphaël Glucksmann",
-          "source": {
-            "nom": "franceinfo — Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann pour la présidentielle",
-            "url": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html",
-            "date": "2026-12-18"
-          }
-        }
-      ],
-      "candidats": [
-        "raphael-glucksmann",
-        "bernard-cazeneuve",
-        "francois-hollande"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann pour la présidentielle",
-          "url": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html",
-          "date": "2026-12-18"
-        },
-        {
-          "nom": "LCP — Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann",
-          "url": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de",
-          "date": "2026-12-18"
-        }
-      ],
-      "publie_le": "2026-12-18T14:07:54+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-18-1955",
-      "partie": "presidentielle"
-    },
-    {
       "id": "2026-12-18-colonies-3000-logements",
       "rubrique": "monde",
       "region": "Moyen-Orient",
@@ -1066,65 +1220,6 @@
       "nouveau": false,
       "edition_id": "2026-12-18-1155",
       "partie": "monde"
-    },
-    {
-      "id": "2026-12-18-dates-scrutin-cassation",
-      "rubrique": "campagne",
-      "importance": 1,
-      "titre": "Présidentielle : les dates du scrutin et l'audience de Marine Le Pen en cassation, un calendrier qui inquiète à droite comme à gauche",
-      "chapo": "Le ministère de l'Intérieur envisage d'avancer le vote d'une semaine, et la Cour de cassation examinera le pourvoi de Marine Le Pen le 4 mars 2027. Le RN et La France insoumise s'en inquiètent chacun à sa manière.",
-      "resume": "« Quand est-ce qu'on vote ? On ne sait pas. » Jeudi 17 décembre, en meeting en Guadeloupe, Jean-Luc Mélenchon s'est alarmé de la date de l'élection. Les dates actuelles, dimanche 18 avril pour le premier tour et dimanche 2 mai pour le second, pourraient être avancées d'une semaine, après une réunion entre le ministère de l'Intérieur et les forces politiques. La France insoumise s'y oppose, surtout pour des raisons logistiques, selon 20 Minutes. Le candidat insoumis juge aussi que le calendrier de la décision de la Cour de cassation sur Marine Le Pen menace l'élection de « chaos ».\n\nCôté Rassemblement national, le député Thomas Ménagé, porte-parole du groupe à l'Assemblée, a dénoncé vendredi 18 décembre sur France Inter « une ingérence sur la vie démocratique » : l'audience de Marine Le Pen et de plusieurs élus du RN devant la Cour de cassation est fixée au 4 mars 2027, et il regrette qu'une décision tombe « quelques jours » avant le premier tour. Il dit que la candidate doit choisir entre retirer son pourvoi et le maintenir, avec le risque, selon lui, d'un retour au jugement de première instance. Il se dit confiant : « Marine Le Pen sera sur la ligne de départ ».\n\nSur LCI, son collègue Sébastien Chenu a écarté tout « sujet éthique » : « Marine Le Pen sera candidate devant les Français. »",
-      "pour_comprendre": "Marine Le Pen a été condamnée en appel le 7 juillet 2026 dans l'affaire des assistants d'eurodéputés du FN ; elle a formé un pourvoi, c'est-à-dire qu'elle demande à la **Cour de cassation**, la plus haute juridiction judiciaire, de vérifier que la loi a bien été appliquée. La condamnation n'est donc pas définitive et elle reste présumée innocente. Les dates du premier et du second tour (18 avril et 2 mai 2027) sont à ce jour celles qui sont prévues ; aucun décret ne les a encore fixées.",
-      "citations": [
-        {
-          "texte": "Quand est-ce qu’on vote ? On ne sait pas",
-          "auteur": "Jean-Luc Mélenchon",
-          "source": {
-            "nom": "20 Minutes — EN DIRECT Présidentielle 2027 : 48 % des Français jugent le RN dangereux pour la démocratie",
-            "url": "https://www.20minutes.fr/politique/4270852-20261218-direct-presidentielle-2027-melenchon-estime-tenue-election-menacee-chaos",
-            "date": "2026-12-18"
-          }
-        },
-        {
-          "texte": "une ingérence sur la vie démocratique",
-          "auteur": "Thomas Ménagé",
-          "source": {
-            "nom": "franceinfo — Audience de Le Pen devant la Cour de cassation : « C'est une ingérence sur la vie démocratique », dénonce le député RN Thomas Ménagé",
-            "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/audience-de-le-pen-devant-la-cour-de-cassation-c-est-une-ingerence-sur-la-vie-democratique-denonce-le-depute-rn-thomas-menage_8334741.html",
-            "date": "2026-12-18"
-          }
-        },
-        {
-          "texte": "Marine Le Pen sera candidate devant les Français",
-          "auteur": "Sébastien Chenu",
-          "source": {
-            "nom": "20 Minutes — EN DIRECT Présidentielle 2027 : 48 % des Français jugent le RN dangereux pour la démocratie",
-            "url": "https://www.20minutes.fr/politique/4270852-20261218-direct-presidentielle-2027-melenchon-estime-tenue-election-menacee-chaos",
-            "date": "2026-12-18"
-          }
-        }
-      ],
-      "candidats": [
-        "marine-le-pen",
-        "jean-luc-melenchon"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — Audience de Le Pen devant la Cour de cassation : « C'est une ingérence sur la vie démocratique », dénonce le député RN Thomas Ménagé",
-          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/audience-de-le-pen-devant-la-cour-de-cassation-c-est-une-ingerence-sur-la-vie-democratique-denonce-le-depute-rn-thomas-menage_8334741.html",
-          "date": "2026-12-18"
-        },
-        {
-          "nom": "20 Minutes — EN DIRECT Présidentielle 2027 : 48 % des Français jugent le RN dangereux pour la démocratie",
-          "url": "https://www.20minutes.fr/politique/4270852-20261218-direct-presidentielle-2027-melenchon-estime-tenue-election-menacee-chaos",
-          "date": "2026-12-18"
-        }
-      ],
-      "publie_le": "2026-12-18T09:52:36+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-18-1155",
-      "partie": "presidentielle"
     },
     {
       "id": "2026-12-18-hamza-stage-elysee",
@@ -2439,55 +2534,6 @@
       "partie": "presidentielle"
     },
     {
-      "id": "2026-12-14-israel-commission-enquete-7-octobre",
-      "rubrique": "monde",
-      "region": "Moyen-Orient",
-      "importance": 2,
-      "titre": "Israël : le gouvernement Eisenkot approuve une commission d'enquête d'État sur le 7-Octobre",
-      "chapo": "Le gouvernement israélien a approuvé à l'unanimité, lundi 14 décembre, la création de la commission d'enquête sur l'attaque du Hamas du 7 octobre 2023. Ses travaux examineront aussi les choix de Benyamin Nétanyahou.",
-      "resume": "Le Conseil des ministres présidé par Gadi Eisenkot a approuvé à l'unanimité la création d'une **commission d'enquête d'État** sur les massacres du 7 octobre 2023, selon Le Figaro. Des familles de victimes et d'otages avaient été conviées à la réunion. « Nous ne pouvons pas effacer les échecs du passé et nous ne pouvons pas effacer la douleur de la guerre, mais nous pouvons assumer la responsabilité de notre passé et de notre avenir », a déclaré le chef du gouvernement.\n\nLe périmètre est large : les enquêteurs remonteront au **26 août 2014** et iront jusqu'au **26 janvier 2026**, date du retour de la dépouille du dernier otage. Selon Le Figaro, la commission examinera donc aussi la conduite de la guerre, les décisions sur les otages, l'évacuation des habitants et la réhabilitation des localités touchées, ainsi que les choix de Benyamin Nétanyahou et de plusieurs ministres du nouveau cabinet. Le quotidien rappelle que l'attaque du Hamas a fait environ 1 200 morts et 251 enlevés.\n\nNous n'avons pu lire que la partie en accès libre de l'article du Figaro ; la composition de la commission et son calendrier ne sont pas précisés ici.",
-      "pour_comprendre": "Gadi Eisenkot, ancien chef d'état-major, a été investi Premier ministre le 10 décembre (58 voix contre 50), mettant fin à l'ère Nétanyahou. Une commission d'enquête d'État est, en Israël, un organe indépendant chargé d'établir les responsabilités d'un échec majeur ; les familles de victimes la réclamaient depuis l'attaque du 7 octobre 2023.",
-      "citations": [
-        {
-          "texte": "Nous ne pouvons pas effacer les échecs du passé et nous ne pouvons pas effacer la douleur de la guerre, mais nous pouvons assumer la responsabilité de notre passé et de notre avenir",
-          "auteur": "Gadi Eisenkot, Premier ministre israélien",
-          "source": {
-            "nom": "Le Figaro — En Israël, Gadi Eisenkot approuve une commission d'enquête sur les massacres du 7 Octobre",
-            "url": "https://www.lefigaro.fr/international/en-israel-gadi-eisenkot-approuve-une-commission-d-enquete-sur-les-massacres-du-7-octobre-20261214",
-            "date": "2026-12-14"
-          }
-        }
-      ],
-      "candidats": [],
-      "dossiers": [
-        "israel-gaza-liban"
-      ],
-      "sources": [
-        {
-          "nom": "Le Figaro — En Israël, Gadi Eisenkot approuve une commission d'enquête sur les massacres du 7 Octobre",
-          "url": "https://www.lefigaro.fr/international/en-israel-gadi-eisenkot-approuve-une-commission-d-enquete-sur-les-massacres-du-7-octobre-20261214",
-          "date": "2026-12-14"
-        },
-        {
-          "nom": "France 24 — Israël : Eisenkot approuve une commission d'enquête indépendante sur le 7 Octobre",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-isra%C3%ABl-eisenkot-approuve-une-comission-d-enqu%C3%AAte-ind%C3%A9pendante-sur-le-7-octobre",
-          "date": "2026-12-14"
-        }
-      ],
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-14-israel-commission-enquete-7-octobre.jpg",
-        "legende": "Gadi Eisenkot en 2023",
-        "credit": "Photo : Elad Malka / Wikimedia Commons",
-        "licence": "CC BY-SA 3.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_1.jpg"
-      },
-      "publie_le": "2026-12-14T19:00:00+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-14-2000",
-      "partie": "monde"
-    },
-    {
       "id": "2026-12-14-bayrou-centre-candidats",
       "rubrique": "coulisses",
       "importance": 2,
@@ -2644,29 +2690,6 @@
       "partie": "presidentielle"
     },
     {
-      "id": "2026-12-14-macron-paquet-constitutionnel",
-      "rubrique": "coulisses",
-      "importance": 3,
-      "titre": "Macron réfléchirait à un « paquet constitutionnel », selon Yaël Braun-Pivet",
-      "chapo": "La présidente de l'Assemblée nationale dit avoir compris que le chef de l'État souhaiterait réunir règle d'or budgétaire, indépendance du parquet et autonomie de la Corse dans une même révision.",
-      "resume": "Invitée de l'émission « Franc jeu » (France 2 et France Inter), Yaël Braun-Pivet a déclaré : « J'ai cru comprendre qu'il souhaitait plutôt qu'il y ait un pack constitutionnel, et donc que ce soit le parquet, la règle d'or, et la Corse. » Elle indique qu'une consultation de toutes les forces politiques est en cours et qu'elle a dîné mercredi avec Emmanuel Macron et le président du Sénat Gérard Larcher sur ces sujets.\n\nJusqu'ici, Emmanuel Macron n'avait évoqué que la règle d'or budgétaire. Une révision par le Congrès (députés et sénateurs réunis) exige une majorité des trois cinquièmes.",
-      "pour_comprendre": "Le Congrès réunit les deux assemblées à Versailles pour adopter une révision de la Constitution. La « règle d'or » vise à inscrire dans la Constitution un objectif d'équilibre des comptes publics.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — Selon Yaël Braun-Pivet, Emmanuel Macron réfléchirait à une réforme constitutionnelle",
-          "url": "https://www.franceinfo.fr/politique/selon-yael-braun-pivet-emmanuel-macron-reflechirait-a-une-reforme-constitutionnelle-incluant-la-regle-d-or-le-statut-de-l-autonomie-de-la-corse-et-la-nomination-des-procureurs_8328672.html",
-          "date": "2026-12-14"
-        }
-      ],
-      "publie_le": "2026-12-14T12:32:14+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-14-1700",
-      "partie": "presidentielle"
-    },
-    {
       "id": "2026-12-13-meetings-lisnard-melenchon",
       "rubrique": "discours",
       "importance": 2,
@@ -2788,18 +2811,20 @@
   ],
   "onglets": {
     "presidentielle": [
+      "2026-12-20-pigasse-renonce",
+      "2026-12-20-beaune-demission",
+      "2026-12-20-lisnard-bayrou",
       "2026-12-20-philippe-campagne-papa",
       "2026-12-20-ipsos-satisfaction-victoire",
       "2026-12-19-lisnard-bayrou",
       "2026-12-19-retailleau-pujadas-marseille",
       "2026-12-19-melenchon-medef-confidence",
       "2026-12-19-lisnard-ambigu-attal",
-      "2026-12-19-le-pen-banquet-colmar",
-      "2026-12-18-budget-adoption-finale",
-      "2026-12-18-candidats-repas-noel",
-      "2026-12-18-le-pen-pourvoi-maintenu"
+      "2026-12-19-le-pen-banquet-colmar"
     ],
     "presidentielle/campagne": [
+      "2026-12-20-pigasse-renonce",
+      "2026-12-20-lisnard-bayrou",
       "2026-12-20-philippe-campagne-papa",
       "2026-12-19-lisnard-bayrou",
       "2026-12-19-lisnard-ambigu-attal",
@@ -2807,35 +2832,34 @@
       "2026-12-18-budget-adoption-finale",
       "2026-12-18-candidats-repas-noel",
       "2026-12-18-le-pen-pourvoi-maintenu",
-      "2026-12-18-braun-pivet-candidat-centre",
-      "2026-12-18-cazeneuve-glucksmann",
-      "2026-12-18-dates-scrutin-cassation"
+      "2026-12-18-braun-pivet-candidat-centre"
+    ],
+    "presidentielle/coulisses": [
+      "2026-12-20-beaune-demission",
+      "2026-12-19-retailleau-pujadas-marseille",
+      "2026-12-19-melenchon-medef-confidence",
+      "2026-12-18-hamza-stage-elysee",
+      "2026-12-17-bayrou-relaxe-appel",
+      "2026-12-14-le-pen-cassation-qpc",
+      "2026-12-16-autain-exclue-accord-lfi-ecologistes",
+      "2026-12-15-arnault-plaintes-diffamation",
+      "2026-12-14-bayrou-centre-candidats",
+      "2026-12-14-budget-secu-49-3"
     ],
     "monde": [
+      "2026-12-20-ukraine-pont-crimee",
       "2026-12-20-israel-manifestation-netanyahou",
+      "2026-12-20-israel-barrot-visite",
       "2026-12-20-serbie-usine-prva-iskra",
       "2026-12-20-cuba-trump-diaz-canel",
       "2026-12-19-chili-los-bronces",
       "2026-12-19-roumanie-navires-mer-noire",
       "2026-12-19-gaza-eisenkot-hamas",
       "2026-12-19-mangione-35-ans",
-      "2026-12-19-equateur-perou-intemperies",
-      "2026-12-19-onu-secretaire-general",
-      "2026-12-19-armes-israel-7-milliards"
-    ],
-    "monde/Moyen-Orient": [
-      "2026-12-20-israel-manifestation-netanyahou",
-      "2026-12-19-gaza-eisenkot-hamas",
-      "2026-12-19-armes-israel-7-milliards",
-      "2026-12-19-finul-mandat-2027",
-      "2026-12-18-colonies-3000-logements",
-      "2026-12-18-gaza-police-egypte",
-      "2026-12-16-syrie-casques-bleus",
-      "2026-12-15-kallas-israel-reset",
-      "2026-12-15-israel-eisenkot-gaza",
-      "2026-12-14-israel-commission-enquete-7-octobre"
+      "2026-12-19-equateur-perou-intemperies"
     ],
     "monde/Europe": [
+      "2026-12-20-ukraine-pont-crimee",
       "2026-12-20-serbie-usine-prva-iskra",
       "2026-12-19-roumanie-navires-mer-noire",
       "2026-12-18-tiktok-amende-ue",
@@ -2844,8 +2868,19 @@
       "2026-12-17-tiktok-amende-dsa",
       "2026-12-18-vox-perquisition",
       "2026-12-17-ue-ukraine-adhesion-chapitres",
-      "2026-12-15-zelensky-paris-defense-antiaerienne",
-      "2026-12-15-ukraine-echange-prisonniers"
+      "2026-12-15-zelensky-paris-defense-antiaerienne"
+    ],
+    "monde/Moyen-Orient": [
+      "2026-12-20-israel-manifestation-netanyahou",
+      "2026-12-20-israel-barrot-visite",
+      "2026-12-19-gaza-eisenkot-hamas",
+      "2026-12-19-armes-israel-7-milliards",
+      "2026-12-19-finul-mandat-2027",
+      "2026-12-18-colonies-3000-logements",
+      "2026-12-18-gaza-police-egypte",
+      "2026-12-16-syrie-casques-bleus",
+      "2026-12-15-kallas-israel-reset",
+      "2026-12-15-israel-eisenkot-gaza"
     ],
     "presidentielle/sondage": [
       "2026-12-20-ipsos-satisfaction-victoire",
@@ -2865,18 +2900,6 @@
       "2026-12-16-cuba-prisonniers",
       "2026-12-16-pretti-agent-inculpe",
       "2026-12-15-venezuela-grace"
-    ],
-    "presidentielle/coulisses": [
-      "2026-12-19-retailleau-pujadas-marseille",
-      "2026-12-19-melenchon-medef-confidence",
-      "2026-12-18-hamza-stage-elysee",
-      "2026-12-17-bayrou-relaxe-appel",
-      "2026-12-14-le-pen-cassation-qpc",
-      "2026-12-16-autain-exclue-accord-lfi-ecologistes",
-      "2026-12-15-arnault-plaintes-diffamation",
-      "2026-12-14-bayrou-centre-candidats",
-      "2026-12-14-budget-secu-49-3",
-      "2026-12-14-macron-paquet-constitutionnel"
     ],
     "monde/Monde": [
       "2026-12-19-onu-secretaire-general",

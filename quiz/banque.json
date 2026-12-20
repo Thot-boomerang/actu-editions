@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-19T09:35:00+01:00",
+  "mis_a_jour": "2026-12-20T11:40:00+01:00",
   "questions": [
     {
       "id": "qp-retraite-60-62-premier-emploi",
@@ -708,34 +708,6 @@
       "mis_a_jour": "2026-12-19"
     },
     {
-      "id": "qp-isf-comme-en-2016",
-      "type": "qui_propose",
-      "axe": "economie_emploi",
-      "sujet": "Impôts",
-      "question": "Qui veut rétablir un impôt sur la fortune proche de celui de 2016, sans taxer les biens qui servent au travail ?",
-      "choix": [
-        "david-lisnard",
-        "raphael-glucksmann",
-        "matthieu-pigasse",
-        "dominique-de-villepin"
-      ],
-      "reponse": "dominique-de-villepin",
-      "explication": "Dominique de Villepin veut un impôt sur le patrimoine des 1 % les plus riches, proche de l'ISF de 2016. David Lisnard veut supprimer l'impôt sur la fortune immobilière, Matthieu Pigasse la « taxe Zucman » sur les très grandes fortunes, Raphaël Glucksmann une taxe exceptionnelle d'une année.",
-      "difficulte": "moyen",
-      "candidat_lien": {
-        "candidat": "dominique-de-villepin",
-        "axe": "economie_emploi"
-      },
-      "sources": [
-        {
-          "nom": "La France humaniste — Programme, chapitre 1",
-          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
-          "date": "2026-11-20"
-        }
-      ],
-      "mis_a_jour": "2026-12-19"
-    },
-    {
       "id": "qp-carburants-entre-1-75-et-2-50",
       "type": "qui_propose",
       "axe": "ecologie",
@@ -871,34 +843,6 @@
           "nom": "LCP — Retraites, salaires, sécurité : que propose Teddy Riner ?",
           "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
           "date": "2026-11-10"
-        }
-      ],
-      "mis_a_jour": "2026-12-19"
-    },
-    {
-      "id": "qp-smic-1600-cotisations",
-      "type": "qui_propose",
-      "axe": "economie_emploi",
-      "sujet": "Salaires",
-      "question": "Qui veut porter le SMIC à 1 600 euros net en baissant les cotisations payées par les salariés ?",
-      "choix": [
-        "matthieu-pigasse",
-        "nicolas-dupont-aignan",
-        "nathalie-arthaud",
-        "bruno-retailleau"
-      ],
-      "reponse": "nicolas-dupont-aignan",
-      "explication": "Nicolas Dupont-Aignan veut un SMIC à 1 600 euros net grâce à moins de cotisations salariales. Matthieu Pigasse veut 1 773 euros net, Nathalie Arthaud 2 200 euros net, Bruno Retailleau baisser les charges plutôt qu'augmenter le SMIC.",
-      "difficulte": "difficile",
-      "candidat_lien": {
-        "candidat": "nicolas-dupont-aignan",
-        "axe": "economie_emploi"
-      },
-      "sources": [
-        {
-          "nom": "Debout la France — Programme et plan de financement économique",
-          "url": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
-          "date": "2026-11-16"
         }
       ],
       "mis_a_jour": "2026-12-19"
@@ -1459,34 +1403,6 @@
           "nom": "Les Ruches (mouvement de Juan Branco) — La Voie, programme pour 2027",
           "url": "https://ruches.org/le-projet",
           "date": "2026-12-15"
-        }
-      ],
-      "mis_a_jour": "2026-12-19"
-    },
-    {
-      "id": "qp-taxe-zucman",
-      "type": "qui_propose",
-      "axe": "economie_emploi",
-      "sujet": "Impôts",
-      "question": "Qui veut faire payer aux plus riches la « taxe Zucman », un impôt minimum sur les très grandes fortunes ?",
-      "choix": [
-        "matthieu-pigasse",
-        "david-lisnard",
-        "francois-hollande",
-        "edouard-philippe"
-      ],
-      "reponse": "matthieu-pigasse",
-      "explication": "Matthieu Pigasse estime que les plus riches devraient payer la taxe Zucman. François Hollande est contre, Édouard Philippe ne veut aucun nouvel impôt et David Lisnard veut supprimer l'impôt sur la fortune immobilière.",
-      "difficulte": "difficile",
-      "candidat_lien": {
-        "candidat": "matthieu-pigasse",
-        "axe": "economie_emploi"
-      },
-      "sources": [
-        {
-          "nom": "France 24 (AFP) — Vacances luxueuses, primaire : les ambitions présidentielles de Pigasse contrariées",
-          "url": "https://www.france24.com/fr/info-en-continu/20260924-vacances-luxueuses-primaire-les-ambitions-pr%C3%A9sidentielles-de-pigasse-contrari%C3%A9es",
-          "date": "2026-09-24"
         }
       ],
       "mis_a_jour": "2026-12-19"

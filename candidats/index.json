@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-19T09:35:00+01:00",
+  "mis_a_jour": "2026-12-20T11:27:08+01:00",
   "candidats": [
     {
       "id": "marine-le-pen",
@@ -120,19 +120,6 @@
       "nb_casseroles": 4
     },
     {
-      "id": "teddy-riner",
-      "nom": "Teddy Riner",
-      "nom_court": "Riner",
-      "parti": "Sans étiquette (« La France qu'on veut »)",
-      "couleur": "#D35400",
-      "statut": "declare",
-      "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/teddy-riner.jpg",
-      "echelle": 6.5,
-      "famille": "centre_droit",
-      "methode_echelle": "estimation",
-      "nb_casseroles": 3
-    },
-    {
       "id": "nicolas-dupont-aignan",
       "nom": "Nicolas Dupont-Aignan",
       "nom_court": "Dupont-Aignan",
@@ -144,6 +131,19 @@
       "famille": "droite_radicale",
       "methode_echelle": "estimation",
       "nb_casseroles": 1
+    },
+    {
+      "id": "teddy-riner",
+      "nom": "Teddy Riner",
+      "nom_court": "Riner",
+      "parti": "Sans étiquette (« La France qu'on veut »)",
+      "couleur": "#D35400",
+      "statut": "declare",
+      "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/teddy-riner.jpg",
+      "echelle": 6.5,
+      "famille": "centre_droit",
+      "methode_echelle": "estimation",
+      "nb_casseroles": 3
     },
     {
       "id": "fabien-roussel",
@@ -586,7 +586,7 @@
       "nom_court": "Pigasse",
       "parti": "Sans étiquette",
       "couleur": "#8D298E",
-      "statut": "pressenti",
+      "statut": "retire",
       "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/matthieu-pigasse-v2.jpg",
       "echelle": 2.0,
       "famille": "gauche_radicale",
