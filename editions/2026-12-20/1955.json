@@ -1,0 +1,376 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-1955",
+  "creneau": "1955",
+  "publie_le": "2026-12-20T19:40:00+01:00",
+  "titre_edition": "Le point du soir",
+  "notification": {
+    "titre": "Un projet d'attentat déjoué en France",
+    "texte": "Deux jeunes de 17 et 18 ans sont mis en examen. Ils visaient des médias et des élus, dont LFI.",
+    "presidentielle": "Deux jeunes de 17 et 18 ans sont mis en examen. Ils visaient des médias et des élus, dont LFI.",
+    "monde": "Une personne a été tuée par balle. Le mouvement refuse de rendre ses armes."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-20-1955-1",
+      "rubrique": "presidentielle",
+      "titre": "Un projet d'attentat déjoué en France",
+      "texte": "Deux jeunes de 17 et 18 ans sont mis en examen. Ils visaient des médias et des élus, dont LFI.",
+      "article_id": "2026-12-20-attentat-dejoue-lfi"
+    },
+    {
+      "id": "2026-12-20-1955-2",
+      "rubrique": "monde",
+      "titre": "Hezbollah : 150 000 manifestants à Beyrouth",
+      "texte": "Une personne a été tuée par balle. Le mouvement refuse de rendre ses armes.",
+      "article_id": "2026-12-20-liban-hezbollah-rassemblement"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Attentat déjoué : deux jeunes mis en examen",
+      "texte": "Deux jeunes de 17 et 18 ans sont soupçonnés d'avoir préparé une attaque contre des personnalités politiques et des médias, dont le siège de LFI. Ils contestent les faits, selon une source judiciaire. Le ministre de l'Intérieur l'a confirmé dimanche 20 décembre.",
+      "article_id": "2026-12-20-attentat-dejoue-lfi",
+      "date": "2026-12-20T17:20:36+01:00"
+    },
+    {
+      "titre": "Dates de la présidentielle : décision imminente",
+      "texte": "Laurent Nuñez annonce que le gouvernement tranchera « dans les jours qui viennent » entre le 18 avril et le 2 mai, dates prévues, et les 11 et 25 avril, souhaités par plusieurs candidats.",
+      "article_id": "2026-12-20-dates-presidentielle-decision",
+      "date": "2026-12-20T14:11:30+01:00"
+    },
+    {
+      "titre": "Beyrouth : le Hezbollah dans la rue",
+      "texte": "Plus de 150 000 partisans ont défilé contre le désarmement du mouvement, selon une source sécuritaire citée par l'AFP. Une personne a été tuée par balle en marge du cortège. Emmanuel Macron est attendu lundi au Liban.",
+      "article_id": "2026-12-20-liban-hezbollah-rassemblement",
+      "date": "2026-12-20T17:29:00+01:00"
+    },
+    {
+      "titre": "Soudan : frappes de drones sur un camp",
+      "texte": "Un terrain de football et un marché ont été visés à Nyala, au Darfour, samedi 19 décembre. Les bilans varient de 9 morts à des dizaines, selon les sources. La France envoie 700 tonnes d'aide.",
+      "article_id": "2026-12-20-soudan-nyala-drones",
+      "date": "2026-12-19T22:00:00+01:00"
+    },
+    {
+      "titre": "Pont de Crimée : Kiev revendique l'attaque",
+      "texte": "L'armée ukrainienne dit avoir frappé l'arche et les voies ferrées, dimanche 20 décembre. Le trafic des trains est interrompu. Les trêves de Noël commencent le 24 décembre.",
+      "article_id": "2026-12-20-ukraine-pont-crimee",
+      "date": "2026-12-20T15:39:00+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-20-attentat-dejoue-lfi",
+      "rubrique": "campagne",
+      "importance": 1,
+      "titre": "Projet d'attentat déjoué : deux jeunes mis en examen, le siège de La France insoumise parmi les cibles",
+      "chapo": "Un lycéen de 17 ans et un jeune homme de 18 ans sont soupçonnés d'avoir préparé une attaque contre des personnalités politiques et des médias. Le ministre de l'Intérieur l'a confirmé dimanche 20 décembre.",
+      "resume": "Deux jeunes de 17 et 18 ans ont été **mis en examen** pour « association de malfaiteurs terroriste ». Ils sont soupçonnés d'avoir élaboré un projet d'attaque contre des personnalités politiques et des médias. L'information, révélée par Le Monde et TF1-LCI, a été confirmée dimanche 20 décembre par le ministre de l'Intérieur, Laurent Nuñez.\n\nIls avaient été placés en garde à vue le 18 novembre, après une enquête ouverte le 10 septembre par le Parquet national antiterroriste (Pnat). Selon Le Monde, ils envisageaient d'envoyer au siège de La France insoumise (LFI) des enveloppes contenant de la **ricine**, un poison. Une source proche de l'enquête confirme à franceinfo la découverte d'une imprimante 3D et de poudre de ricine.\n\nLes cibles étaient « nombreuses » et « diverses », a dit Laurent Nuñez : des médias plutôt proches de l'extrême droite, des personnalités de LFI, des élus d'autres bords. Selon TF1-LCI, l'un des suspects avait menacé de mort la députée européenne Rima Hassan et le député Sébastien Delogu.\n\nPour le ministre, ces jeunes, « très déstructurés », relèvent de « la mouvance du nihilisme violent ». Selon Le Monde, la DGSI, le service de renseignement intérieur, a été alertée par **un service étranger**, qui serait le FBI d'après TF1-LCI. **Les deux suspects contestent les faits**, indique une source judiciaire à franceinfo.\n\nJean-Luc Mélenchon, candidat de LFI à la présidentielle, a remercié sur X le FBI et le renseignement français. Manuel Bompard, coordinateur du parti, juge « stupéfiant » de ne pas avoir été informé directement. Laurent Nuñez répond qu'« on n'a pas à prévenir toutes les personnes qui ont été concernées ».",
+      "pour_comprendre": "Le Pnat est le parquet spécialisé dans les affaires de terrorisme. Une **mise en examen** n'est pas une condamnation : les deux suspects sont présumés innocents et la procédure ne fait que commencer.\n\nPar « nihilisme violent », Laurent Nuñez désigne de jeunes gens isolés, nourris de réseaux sociaux, qui adhèrent à des thèses prônant la violence. Selon lui, c'est une forme de terrorisme qui commence à apparaître en France.",
+      "citations": [
+        {
+          "texte": "C'est une action qui a été déjouée",
+          "auteur": "Laurent Nuñez, ministre de l'Intérieur",
+          "source": {
+            "nom": "franceinfo — Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir « à la mouvance du nihilisme violent »",
+            "url": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "texte": "Je remercie le FBI et le renseignement français qui ont permis d'arrêter des gens qui voulaient nous tuer",
+          "auteur": "Jean-Luc Mélenchon, candidat de La France insoumise",
+          "source": {
+            "nom": "franceinfo — Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir « à la mouvance du nihilisme violent »",
+            "url": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html",
+            "date": "2026-12-20"
+          }
+        }
+      ],
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir « à la mouvance du nihilisme violent »",
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "France 24 — Laurent Nuñez confirme un projet d'attentat déjoué visant des politiques et des médias",
+          "url": "https://www.france24.com/fr/france/20261220-france-laurent-nu%C3%B1ez-confirme-un-projet-d-attentat-d%C3%A9jou%C3%A9-visant-des-politiques-et-des-m%C3%A9dias",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T17:20:36+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-20-dates-presidentielle-decision",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Dates de la présidentielle : le gouvernement tranchera « dans les jours qui viennent »",
+      "chapo": "Le ministre de l'Intérieur a indiqué dimanche 20 décembre que le président de la République allait choisir entre les 18 avril et 2 mai, ou les 11 et 25 avril.",
+      "resume": "Laurent Nuñez, ministre de l'Intérieur, a annoncé dimanche 20 décembre que la décision sur les dates de l'élection présidentielle serait prise **dans les jours qui viennent**.\n\nLes dates actuellement prévues sont **le 18 avril pour le premier tour et le 2 mai pour le second**, au lendemain des défilés du 1er-Mai. Plusieurs candidats souhaitent les avancer aux 11 et 25 avril.\n\nMardi 15 décembre, à la demande d'Emmanuel Macron, le ministre a reçu les partis. Il a ensuite « rendu compte » au chef de l'État, qui « prend sa décision ». Selon lui, une majorité des partis demande d'avancer le scrutin.\n\nChaque option a ses limites, dit Laurent Nuñez. Avec les 11 et 25 avril, le temps entre le second tour et la passation de pouvoir serait plus long qu'avant : « On n'a jamais dépassé dix jours sur ces trois derniers scrutins présidentiels. » Un second tour le 2 mai serait « plus confortable » : une seule zone de vacances scolaires, contre deux le 25 avril.\n\nLe décret qui convoque les électeurs et fixe définitivement la date doit être publié **dix semaines avant le premier tour**.",
+      "pour_comprendre": "L'élection présidentielle se joue en deux tours, à deux semaines d'intervalle : le premier choisit les deux finalistes, le second désigne le président. Le mandat d'Emmanuel Macron s'achève le 14 mai 2027, quelle que soit la date du vote.",
+      "citations": [
+        {
+          "texte": "On n'a jamais dépassé dix jours sur ces trois derniers scrutins présidentiels",
+          "auteur": "Laurent Nuñez, ministre de l'Intérieur",
+          "source": {
+            "nom": "Le Figaro (avec l'AFP) — Dates de la présidentielle : « La décision sera prise dans les jours qui viennent », affirme Laurent Nuñez",
+            "url": "https://www.lefigaro.fr/elections/presidentielles/modalites/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-affirme-laurent-nunez-20261220",
+            "date": "2026-12-20"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec l'AFP) — Dates de la présidentielle : « La décision sera prise dans les jours qui viennent », affirme Laurent Nuñez",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/modalites/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-affirme-laurent-nunez-20261220",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T14:11:30+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-20-lisnard-bayrou",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "David Lisnard et François Bayrou s'affrontent par messages publics interposés",
+      "chapo": "Samedi 19 décembre, le candidat Nouvelle Énergie et le président du MoDem ont échangé des attaques sur X. Chacun conteste le projet de l'autre.",
+      "resume": "**« Il faut partir maintenant. »** Samedi 19 décembre, David Lisnard, maire de Cannes et candidat Nouvelle Énergie, a répondu sur X à François Bayrou, ancien Premier ministre et président du MoDem.\n\nDans un entretien à BFMTV, ce dernier l'accusait d'**ouvrir « la porte à une entente avec l'extrême droite »**, rapporte 20 Minutes. David Lisnard lui a écrit qu'il n'avait « plus de mandat » et lui a reproché son « incapacité à obtenir le moindre résultat ».\n\nFrançois Bayrou a répliqué par une **longue lettre publique**. Il y juge que le projet du candidat « n'est pas un projet libéral » mais un projet qui « donne dans notre société le pouvoir aux moyens matériels, à l'argent, à la richesse ». Il cite aussi l'idée de passer « à la broyeuse » la Sécurité sociale, l'éducation nationale et le système de retraites, expression qu'il attribue à son adversaire.\n\nLe candidat est régulièrement attaqué sur son ambiguïté vis-à-vis de l'extrême droite, note 20 Minutes : il refuse par exemple de dire pour qui il voterait entre Marine Le Pen et Édouard Philippe. Dans les sondages, David Lisnard est donné devant Édouard Philippe dans la plupart des hypothèses testées.",
+      "pour_comprendre": "François Bayrou, ancien Premier ministre, n'a plus de mandat depuis sa défaite à Pau, selon 20 Minutes. Le MoDem est un parti du centre. David Lisnard défend un programme libéral : moins d'État et moins d'impôts. Les deux hommes ne sont pas dans le même camp, mais ils parlent à une partie du même électorat, au centre et à droite.",
+      "citations": [
+        {
+          "texte": "Il faut partir maintenant.",
+          "auteur": "David Lisnard, candidat Nouvelle Énergie",
+          "source": {
+            "nom": "20 Minutes — En pleine présidentielle, les critiques fusent entre Lisnard et Bayrou",
+            "url": "https://www.20minutes.fr/politique/4271148-20261220-presidentielle-2027-pleine-campagne-critiques-fusent-entre-lisnard-bayrou",
+            "date": "2026-12-20"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard",
+        "edouard-philippe"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — En pleine présidentielle, les critiques fusent entre Lisnard et Bayrou",
+          "url": "https://www.20minutes.fr/politique/4271148-20261220-presidentielle-2027-pleine-campagne-critiques-fusent-entre-lisnard-bayrou",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T06:26:06+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-20-pigasse-renonce",
+      "rubrique": "campagne",
+      "importance": 3,
+      "titre": "Matthieu Pigasse renonce à se présenter et prône une coalition de la gauche autour de Jean-Luc Mélenchon",
+      "chapo": "Le banquier et patron de presse, longtemps pressenti, a annoncé dimanche 20 décembre sur Sud Radio qu'il ne serait pas candidat. Il veut que la gauche s'unise derrière le candidat le mieux placé dans les sondages.",
+      "resume": "« Non, moi je ne suis pas candidat, et je ne vais pas ajouter une candidature à des candidatures, ou de la confusion à la confusion. » Dimanche 20 décembre, sur Sud Radio, **Matthieu Pigasse a mis fin** à une hypothèse qu'il entretenait depuis des mois.\n\nLe banquier d'affaires, propriétaire de Radio Nova et patron de presse engagé à gauche, avait gardé l'idée de sa propre candidature jusqu'à la rentrée de septembre, avant de se faire plus discret, rapporte franceinfo.\n\nIl plaide désormais pour une « coalition » à gauche. Selon lui, elle doit être « menée par celui qui est aujourd'hui en tête des sondages, en l'occurrence **Jean-Luc Mélenchon** », et « respecter les sensibilités, les différences de chacun ». Il estime que la gauche peut « gagner en étant unie ».\n\nSon rôle, dit-il : être « **un trait d'union au sein de la gauche** », et entre la gauche et les milieux économiques, car « il ne peut pas y avoir de partage des richesses sans création de richesses ». Interrogé sur un éventuel ministère ou Matignon en cas de victoire, il répond qu'il n'est pas « dans une bataille de places » : « On verra où chacun peut être le plus utile. »",
+      "pour_comprendre": "Matthieu Pigasse dirige le bureau parisien de la banque d'affaires Centerview Partners et possède plusieurs médias, dont Radio Nova. Il était classé « pressenti » : il n'avait jamais déclaré de candidature. Sa fiche passe donc au statut « retiré ».\n\nÀ gauche, Jean-Luc Mélenchon (La France insoumise) est soutenu par Les Écologistes depuis le 13 décembre ; Raphaël Glucksmann, lui, se présente séparément.",
+      "citations": [
+        {
+          "texte": "Non, moi je ne suis pas candidat, et je ne vais pas ajouter une candidature à des candidatures, ou de la confusion à la confusion.",
+          "auteur": "Matthieu Pigasse, banquier d'affaires",
+          "source": {
+            "nom": "franceinfo — Présidentielle 2027 : le banquier d'affaires Matthieu Pigasse prône une « coalition » autour de Jean-Luc Mélenchon",
+            "url": "https://www.franceinfo.fr/elections/presidentielle-2027-le-banquier-d-affaires-matthieu-pigasse-prone-une-coalition-autour-de-jean-luc-melenchon_8337375.html",
+            "date": "2026-12-20"
+          }
+        }
+      ],
+      "candidats": [
+        "matthieu-pigasse",
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Présidentielle 2027 : le banquier d'affaires Matthieu Pigasse prône une « coalition » autour de Jean-Luc Mélenchon",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-2027-le-banquier-d-affaires-matthieu-pigasse-prone-une-coalition-autour-de-jean-luc-melenchon_8337375.html",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "Le Monde — Présidentielle 2027 : Matthieu Pigasse renonce à se présenter et prône une « coalition » autour de Jean-Luc Mélenchon",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-autour-de-jean-luc-melenchon_6823731_823448.html",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T11:09:20+01:00",
+      "nouveau": false
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-20-liban-hezbollah-rassemblement",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 1,
+      "titre": "Liban : plus de 150 000 partisans du Hezbollah défilent à Beyrouth contre son désarmement",
+      "chapo": "Une personne a été tuée par balle en marge du cortège, le premier mort depuis le début de la contestation, le 1er décembre. Emmanuel Macron est attendu lundi au Liban, selon l'AFP.",
+      "resume": "Des drapeaux jaunes et des portraits de combattants tués dans les guerres contre Israël, près du siège du gouvernement : **plus de 150 000 partisans du Hezbollah** ont défilé dimanche 20 décembre à Beyrouth, selon une source sécuritaire citée par l'AFP.\n\n**Une personne a été tuée par balle** en marge du cortège, a indiqué l'armée libanaise à l'AFP. C'est le premier mort depuis le début de la contestation. L'armée dit avoir arrêté l'auteur des tirs, sans donner son identité.\n\nNaim Qassem, chef du Hezbollah, a assuré que le mouvement resterait « pacifique ». Selon la BBC, il a aussi réclamé l'expulsion de l'ambassadeur des États-Unis, Michel Issa, et affirmé qu'il n'y avait pas de limites à la mobilisation (traduction).\n\nDepuis le **1er décembre**, le Hezbollah manifeste contre les autorités, avec des routes bloquées et des heurts : plus de 150 membres des forces de l'ordre ont été blessés. Le mouvement est né quand la justice d'exception a été saisie de l'affaire de la saisie d'une demi-tonne d'explosifs, que le Hezbollah dit destinée à lutter contre Israël.\n\nLe gouvernement a interdit en mars les activités militaires du groupe, seule formation non étatique armée du pays. Un accord-cadre avec Israël, signé en juin sous l'égide des États-Unis, prévoit le retrait israélien du sud du pays et le désarmement du Hezbollah.\n\nEmmanuel Macron est attendu lundi 21 décembre au Liban, auprès des soldats français de la Finul, la force de l'ONU, selon l'AFP. Le déplacement n'était pas confirmé officiellement dimanche.",
+      "pour_comprendre": "Le **Hezbollah** est à la fois un parti politique libanais et un groupe armé, chiite et soutenu par l'Iran. Depuis les guerres avec Israël, l'État libanais veut qu'il rende ses armes, ce que le mouvement refuse.\n\nLa Finul est la force de l'ONU déployée dans le sud du Liban, avec un contingent français. Le Conseil de sécurité a voté cette semaine un texte rédigé par Paris qui prolonge certaines de ses missions jusqu'à fin 2027, selon France 24.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Plus de 150 000 partisans du Hezbollah ont manifesté au Liban, une personne tuée par balle en marge du cortège",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/plus-de-150-000-partisans-du-hezbollah-manifestent-au-liban_8337654.html",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "BBC — Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "France 24 — Emmanuel Macron est attendu lundi au Liban auprès des troupes françaises de la Finul",
+          "url": "https://www.france24.com/fr/moyen-orient/20261220-emmanuel-macron-est-attendu-lundi-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul-onu-casques-bleus",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T17:29:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-20-liban-hezbollah-rassemblement.jpg",
+        "legende": "Des partisans du Hezbollah et de leurs alliés dans le centre de Beyrouth, en décembre 2006 (photo d'archives)",
+        "credit": "Photo : Mary Madigan from Highland Park, NJ and Santa Fe, NM, USA / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Hezbollah_occupies_Beirut%2C_Dec._2006_(5556099497).jpg"
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-20-soudan-nyala-drones",
+      "rubrique": "monde",
+      "region": "Afrique",
+      "importance": 1,
+      "titre": "Soudan : des frappes de drones font des dizaines de morts, dont des enfants, dans un camp de déplacés du Darfour",
+      "chapo": "Les attaques ont visé un terrain de football et un marché à Nyala, samedi 19 décembre. Le bilan n'est pas établi : les sources donnent entre 9 morts et plusieurs dizaines.",
+      "resume": "Samedi 19 décembre en soirée, des frappes de drone ont visé **un terrain de football où jouaient des enfants** et un marché dans un camp de déplacés de Nyala, au Darfour-Sud, dans l'ouest du Soudan, selon France 24.\n\nLe bilan varie selon les sources. L'ONU (OCHA) parle au conditionnel de **dizaines de morts** et de centaines de blessés. L'ONG Emergency Lawyers compte 13 civils tués, dont quatre enfants. Un témoin et une source médicale font état de neuf morts, dont trois enfants.\n\nNyala, capitale de l'État du Darfour-Sud, est contrôlée par les paramilitaires des Forces de soutien rapide (FSR). Emergency Lawyers attribue l'une des attaques à l'armée soudanaise, qui n'avait pas réagi dans l'immédiat.\n\nL'ONU se dit profondément alarmée et rappelle que les personnes qui fuient la violence doivent pouvoir trouver un lieu sûr.\n\nDimanche 20 décembre, Emmanuel Macron a annoncé que **700 tonnes d'aide humanitaire** avaient quitté Le Havre pour secourir 80 000 personnes au Soudan, en particulier des enfants souffrant de malnutrition. Elle sera distribuée par le Programme alimentaire mondial.",
+      "pour_comprendre": "Depuis 2023, l'armée soudanaise et les FSR se battent pour le pouvoir. La guerre a fait plus de 200 000 morts, selon les travailleurs humanitaires, et déplacé des millions de personnes. Selon l'ONU, près de 75 % des civils tués cette année l'ont été par des drones.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "soudan"
+      ],
+      "sources": [
+        {
+          "nom": "France 24 — Soudan : des dizaines de morts, dont des enfants tués en plein match de football dans un camp de déplacés",
+          "url": "https://www.france24.com/fr/afrique/20261220-soudan-des-dizaines-de-morts-dont-enfants-tu%C3%A9s-en-plein-match-de-football-dans-un-camp-d%C3%A9plac%C3%A9es",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "Le Figaro (avec l'AFP) — « 700 tonnes d'aide humanitaire française » envoyées vers le Soudan, annonce Emmanuel Macron",
+          "url": "https://www.lefigaro.fr/international/700-tonnes-d-aide-humanitaire-francaise-envoyees-vers-le-soudan-annonce-emmanuel-macron-20261220",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T17:56:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-20-soudan-nyala-drones.jpg",
+        "legende": "Des abris de fortune dans un camp de déplacés près de Nyala, au Darfour-Sud, vers 2005 (photo d'archives)",
+        "credit": "Photo : USAID / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Darfur_IDPs_1_camp.jpg"
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-20-jordanie-executions",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Jordanie : neuf condamnés pour terrorisme pendus, dont les auteurs de l'attaque d'une église",
+      "chapo": "C'est la plus importante vague d'exécutions dans le pays depuis 2017. L'Union européenne regrette ces exécutions et demande le retour d'un moratoire.",
+      "resume": "À l'aube, dimanche 20 décembre, la Jordanie a **pendu neuf personnes** condamnées pour « terrorisme », à la prison de Swaqa, au sud d'Amman. Le porte-parole du gouvernement, Mohammed al-Momani, a annoncé que leurs condamnations étaient devenues définitives.\n\nTrois d'entre elles, deux frères et un proche, avaient été condamnées pour **l'attaque d'une église grecque orthodoxe à Karak**, le 23 octobre. Des hommes armés avaient ouvert le feu pendant des obsèques : dix morts et 25 blessés, selon franceinfo. Arrêtés trois jours après, ils avaient été condamnés à mort en novembre, d'après la BBC.\n\nLes six autres exécutés avaient été condamnés pour des faits de terrorisme dans d'autres affaires, que nos sources ne détaillent pas. La BBC et franceinfo parlent de la plus importante vague d'exécutions depuis mars 2017, où quinze personnes avaient été pendues.\n\nL'Union européenne juge ces exécutions profondément regrettables. Elle estime que les auteurs d'actes terroristes doivent être jugés, mais que la peine de mort ne peut se justifier, même pour les crimes les plus graves, et demande un moratoire.\n\nOn ignore encore pourquoi les assaillants ont choisi cette église, selon la BBC. Karak abrite une communauté chrétienne importante dans ce pays à majorité musulmane.",
+      "pour_comprendre": "Un moratoire sur la peine de mort est une pause : l'État continue de prononcer des condamnations mais n'exécute personne. L'Union européenne s'oppose à la peine de mort en toutes circonstances et le dit à ses partenaires.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Neuf personnes exécutées en Jordanie, dont les auteurs de l'attaque d'une église",
+          "url": "https://www.franceinfo.fr/monde/moyen-orient/neuf-personnes-executees-en-jordanie-dont-les-auteurs-de-l-attaque-d-une-eglise_8337201.html",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "BBC — Jordan executes three men over deadly church shooting",
+          "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T10:49:00+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Karak, Jordanie",
+        "lat": 31.18,
+        "lon": 35.7,
+        "zoom": 8
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-20-ukraine-pont-crimee",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Ukraine : Moscou affirme que le pont de Crimée a été de nouveau attaqué, avec plus de 200 drones et missiles",
+      "chapo": "L'armée ukrainienne revendique une attaque « massive » contre l'arche et les voies ferrées. Le trafic des trains est interrompu, selon Moscou comme selon Kiev.",
+      "resume": "Dimanche 20 décembre, Sergueï Aksionov, le responsable nommé par Moscou à la tête de la Crimée annexée, a écrit : « L'ennemi a de nouveau attaqué le pont de Crimée. » Selon lui, l'Ukraine a lancé **plus de 200 drones et missiles**. **Le trafic ferroviaire est suspendu**.\n\nKiev a revendiqué l'attaque. L'état-major ukrainien parle d'une opération « en plusieurs étapes » : plus de 20 impacts sur la partie ferroviaire, dont des missiles FP-5 Flamingo sur l'arche (traduction, BBC). Ces chiffres viennent des deux camps et ne sont pas vérifiés de façon indépendante.\n\nC'est la deuxième attaque en deux jours : vendredi, une première avait déjà arrêté les trains pendant plusieurs heures. Le pont avait aussi été frappé en novembre ; depuis, seuls les trains l'empruntaient.\n\nAilleurs, le président ukrainien Volodymyr Zelensky a fait état de **quatre morts et 65 blessés** en 24 heures dans des frappes russes, notamment à Zaporijjia (France 24).\n\nLa Russie et l'Ukraine ont confirmé trois trêves pour les fêtes : **du 24 au 26 décembre**, du 31 décembre au 2 janvier, et du 6 au 8 janvier. Le pape Léon XIV a dit dimanche espérer que les engagements soient respectés (20 Minutes).",
+      "pour_comprendre": "Le pont de Crimée relie la Russie à la péninsule de Crimée, annexée par Moscou en 2014. C'est un axe de ravitaillement important pour l'armée russe et un symbole pour le Kremlin, ce qui en fait une cible récurrente.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-20-ukraine-pont-crimee.jpg",
+        "legende": "Le pont de Crimée, à Kertch, en mai 2021 (photo d'archives)",
+        "credit": "Photo : Alexxx1979 / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Kerch._Crimean_Bridge_P5030811_2350.jpg"
+      },
+      "sources": [
+        {
+          "nom": "franceinfo — Le pont de Crimée de nouveau attaqué par l'Ukraine, selon un responsable russe",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-pont-de-crimee-de-nouveau-attaque-par-l-ukraine-selon-un-responsable-russe_8337240.html",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "France 24 — Ukraine en direct : au moins quatre morts dans des frappes russes à Zaporijjia",
+          "url": "https://www.france24.com/fr/europe/20261220-le-pont-de-crimee-de-nouveau-cible-par-une-attaque-ukrainienne-selon-moscou-guerre-ukraine-russie",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "BBC — Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "20 Minutes — Guerre en Ukraine : le pont de Crimée à nouveau attaqué, le maire de Sloviansk appelle à évacuer",
+          "url": "https://www.20minutes.fr/monde/ukraine/4271181-20261220-guerre-ukraine-pont-crimee-a-nouveau-attaque-le-maire-de-sloviansk-appelle-a-evacuer",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T08:08:00+01:00",
+      "nouveau": false
+    }
+  ]
+}
