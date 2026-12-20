@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-20-0655",
+  "creneau": "0655",
+  "publie_le": "2026-12-20T06:40:00+01:00",
+  "titre_edition": "Le point du matin",
+  "notification": {
+    "titre": "Heurts à Tel-Aviv contre le nouveau pouvoir",
+    "texte": "Des partisans de Netanyahou ont affronté la police : 29 agents blessés. Ils contestent le gouvernement.",
+    "presidentielle": "Ipsos BVA pour La Tribune Dimanche, 1 000 personnes. Ce n'est pas une intention de vote.",
+    "monde": "Des partisans de Netanyahou ont affronté la police : 29 agents blessés. Ils contestent le gouvernement."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-20-0655-1",
+      "rubrique": "monde",
+      "titre": "Heurts à Tel-Aviv contre le nouveau pouvoir",
+      "texte": "Des partisans de Netanyahou ont affronté la police : 29 agents blessés. Ils contestent le gouvernement.",
+      "article_id": "2026-12-20-israel-manifestation-netanyahou"
+    },
+    {
+      "id": "2026-12-20-0655-2",
+      "rubrique": "presidentielle",
+      "titre": "Sondage : 24 % satisfaits si Lisnard gagnait",
+      "texte": "Ipsos BVA pour La Tribune Dimanche, 1 000 personnes. Ce n'est pas une intention de vote.",
+      "article_id": "2026-12-20-ipsos-satisfaction-victoire"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Israël : heurts à Tel-Aviv",
+      "texte": "Samedi 19 décembre, une manifestation de partisans de Netanyahou contre le gouvernement Eisenkot a dégénéré : 29 policiers blessés, plus de 20 interpellations, selon la police.",
+      "article_id": "2026-12-20-israel-manifestation-netanyahou",
+      "date": "2026-12-20T04:53:07+01:00"
+    },
+    {
+      "titre": "Cuba : « l'enfer sur terre » pour un envahisseur",
+      "texte": "Après les propos de Donald Trump sur des événements « spectaculaires » à Cuba, le président Díaz-Canel dit que l'île se défendra. Il garde la porte du dialogue ouverte.",
+      "article_id": "2026-12-20-cuba-trump-diaz-canel",
+      "date": "2026-12-19T21:14:39+01:00"
+    },
+    {
+      "titre": "Philippe : une campagne sans coup d'éclat",
+      "texte": "Distancé par David Lisnard dans les sondages, Édouard Philippe refuse de « tout casser ». Des proches s'interrogent sur le rythme de sa campagne.",
+      "article_id": "2026-12-20-philippe-campagne-papa",
+      "date": "2026-12-20T06:02:36+01:00"
+    },
+    {
+      "titre": "Ipsos : satisfaction si un candidat gagnait",
+      "texte": "24 % des sondés seraient satisfaits d'une victoire de David Lisnard, 21 % de Raphaël Glucksmann, 33 % de Marine Le Pen ou Jordan Bardella. Ce n'est pas une intention de vote.",
+      "article_id": "2026-12-20-ipsos-satisfaction-victoire",
+      "date": "2026-12-19T22:07:29+01:00"
+    },
+    {
+      "titre": "Serbie : l'enquête s'internationalise",
+      "texte": "Après l'explosion de l'usine de Barič (16 morts), Belgrade demande de l'aide à l'étranger. Le New York Times cite des sources américaines qui mettent en cause le GRU russe ; Moscou dément.",
+      "article_id": "2026-12-20-serbie-usine-prva-iskra",
+      "date": "2026-12-20T03:00:00+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-20-philippe-campagne-papa",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Édouard Philippe, distancé dans les sondages, garde sa campagne sans coup d'éclat",
+      "chapo": "Samedi 19 décembre, dans le Nord, le candidat Horizons a répété qu'il ne fallait pas « tout casser ». Dans son camp, certains s'interrogent sur le rythme de sa campagne.",
+      "resume": "Plus de 300 personnes à Templeuve-en-Pévèle, un marché à Douai, un échange avec des élus et des chefs d'entreprise à Lauwin-Planque : samedi 19 décembre, Édouard Philippe, maire du Havre et candidat Horizons, a poursuivi son « tour de France » commencé début novembre. Il était accompagné de Gérald Darmanin, ministre de la Justice. Il y a déroulé une partie de son programme : fin des 35 heures par accord d'entreprise, 4 millions de logements construits en dix ans, fin de la surtransposition des normes européennes. Prochain rendez-vous annoncé : un meeting à Arras, le 14 janvier.\n\nSans attaquer frontalement David Lisnard, maire de Cannes et candidat Nouvelle Énergie, il a mis en garde contre la tentation de la rupture. Le Figaro (avec l'AFP) rapporte ses mots : « une fois qu'on a renversé la table, il faut savoir où est-ce qu'on mange ». Il a ajouté qu'on ne peut « pas casser son école » ni la Sécurité sociale.\n\nLe contexte est moins confortable. Selon 20 Minutes, le candidat est donné entre 6 et 16 % au premier tour selon les hypothèses testées, et il est systématiquement devancé par David Lisnard. Selon 20 Minutes, certains s'interrogent en interne sur une stratégie de campagne sans réelle prise de risque. Bérangère Abba, secrétaire générale déléguée d'Horizons, répond : « On continue de rencontrer des gens sur le terrain, j’ai lu que ça faisait campagne à la papa, mais c’est quand même plus sain que les réseaux sociaux. »\n\nSur les réseaux sociaux, l'écart est net, d'après 20 Minutes : le compte de campagne d'Édouard Philippe compte moins de 28 000 abonnés sur TikTok, contre 192 000 pour David Lisnard, 1,7 million pour Marine Le Pen et 3,4 millions pour Jean-Luc Mélenchon. Sur Instagram, 230 000 abonnés, contre 775 000 pour le maire de Cannes.",
+      "pour_comprendre": "Édouard Philippe, ancien Premier ministre, est le candidat d'Horizons, un parti du centre droit. David Lisnard, maire de Cannes, se présente sous l'étiquette Nouvelle Énergie : les deux hommes cherchent à rassembler une partie du même électorat, à droite et au centre. Les sondages de premier tour dépendent des candidats testés : un même candidat peut y obtenir des scores très différents d'une hypothèse à l'autre. Un nombre d'abonnés sur les réseaux sociaux ne mesure pas les intentions de vote.",
+      "citations": [
+        {
+          "texte": "Une fois qu'on a renversé la table, il faut savoir où est-ce qu'on mange",
+          "auteur": "Édouard Philippe, candidat Horizons",
+          "source": {
+            "nom": "Le Figaro avec AFP — Présidentielle 2027 : dans le Nord, Édouard Philippe poursuit sa campagne sans «renverser la table»",
+            "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-dans-le-nord-edouard-philippe-poursuit-sa-campagne-sans-renverser-la-table-20261219",
+            "date": "2026-12-19"
+          }
+        }
+      ],
+      "candidats": [
+        "edouard-philippe",
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Présidentielle 2027 : en difficulté dans les sondages, Édouard Philippe paye-t-il sa « campagne à la papa » ?",
+          "url": "https://www.20minutes.fr/politique/4270903-20261220-presidentielle-2027-difficulte-sondages-edouard-philippe-paye-campagne-papa",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "Le Figaro avec AFP — Présidentielle 2027 : dans le Nord, Édouard Philippe poursuit sa campagne sans «renverser la table»",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-dans-le-nord-edouard-philippe-poursuit-sa-campagne-sans-renverser-la-table-20261219",
+          "date": "2026-12-19"
+        }
+      ],
+      "publie_le": "2026-12-20T06:02:36+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-20-ipsos-satisfaction-victoire",
+      "rubrique": "sondage",
+      "importance": 2,
+      "titre": "Sondage Ipsos BVA : 24 % des Français seraient satisfaits d'une victoire de David Lisnard",
+      "chapo": "Ce baromètre ne mesure pas les intentions de vote : il demande si l'on serait satisfait ou mécontent de voir telle personnalité élue. Marine Le Pen et Jordan Bardella arrivent en tête, à 33 %.",
+      "resume": "Publié samedi 19 décembre, le baromètre Ipsos BVA / CESI École d'ingénieurs pour La Tribune Dimanche pose une question simple : seriez-vous satisfait ou mécontent de voir telle personnalité devenir présidente ou président de la République ?\n\nDavid Lisnard obtient 24 % de satisfaits, contre 20 % le mois précédent. Raphaël Glucksmann en obtient 21 % (+ 4 points). Marine Le Pen et Jordan Bardella font mieux, à 33 % chacun, en baisse de 3 et de 1 point. Jean-Luc Mélenchon est cinquième ; 69 % des personnes interrogées seraient mécontentes de le voir élu, un point de moins que pour Éric Zemmour, selon Le Figaro (avec l'AFP).\n\nLa même enquête mesure la popularité de l'exécutif : 18 % d'opinions favorables pour Emmanuel Macron (+ 4 points) et 24 % pour le Premier ministre Sébastien Lecornu (+ 5 points).\n\nL'enquête a été réalisée les 16 et 17 décembre auprès de 1 000 personnes représentatives de la population française de 18 ans et plus. La marge d'erreur annoncée va de ± 0,6 à ± 3,1 points selon les résultats.",
+      "pour_comprendre": "Il existe plusieurs sortes de sondages. Une **intention de vote** demande : « si le premier tour avait lieu dimanche prochain, pour qui voteriez-vous ? ». Ce baromètre-ci mesure autre chose : la **satisfaction** d'une éventuelle élection. On peut être satisfait de voir quelqu'un élu sans voter pour lui au premier tour, et inversement. Ces résultats n'entrent donc ni dans la moyenne des sondages d'intentions de vote de l'application ni dans ses courbes. Un sondage est une photographie à un moment donné, pas un pronostic. La Tribune Dimanche est le journal qui a commandé l'enquête.",
+      "citations": [],
+      "candidats": [
+        "david-lisnard",
+        "raphael-glucksmann",
+        "marine-le-pen",
+        "jordan-bardella",
+        "jean-luc-melenchon",
+        "eric-zemmour"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro avec AFP — Présidentielle 2027 : la victoire de David Lisnard satisferait de plus en plus de Français, selon un sondage",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-la-victoire-de-david-lisnard-satisferait-de-plus-en-plus-de-francais-selon-un-sondage-20261219",
+          "date": "2026-12-19"
+        }
+      ],
+      "publie_le": "2026-12-19T22:07:29+01:00",
+      "nouveau": true
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-20-israel-manifestation-netanyahou",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 1,
+      "titre": "Israël : une manifestation de partisans de Netanyahou tourne à l'affrontement à Tel-Aviv, 29 policiers blessés",
+      "chapo": "Samedi 19 décembre, plus de 8 000 personnes ont répondu à l'appel de l'ancien Premier ministre contre le nouveau gouvernement de Gadi Eisenkot. La police a arrêté plus de 20 personnes.",
+      "resume": "Des pierres, des engins pyrotechniques, des incendies sur une autoroute : samedi soir à Tel-Aviv, la manifestation de partisans de Benyamin Netanyahou a dégénéré. La police a annoncé que 29 de ses agents ont été blessés et que plus de 20 personnes ont été interpellées ; elle parle de « centaines » d'émeutiers qui ont bloqué l'un des principaux axes routiers de la ville. Selon des journalistes de l'AFP, plus de 8 000 personnes s'étaient rassemblées. La BBC rapporte que la police a utilisé des canons à eau et des gaz lacrymogènes.\n\nBenyamin Netanyahou, évincé du pouvoir après un vote de la Knesset, le Parlement israélien, avait promis de rejoindre ses partisans. Il s'est finalement exprimé par message vidéo, depuis un bâtiment voisin. Il conteste la légitimité du gouvernement de Gadi Eisenkot, investi le 10 décembre avec le soutien de députés arabes israéliens. « Nous nous battrons [...] dans les rues et partout ailleurs pour notre identité et notre existence même », a-t-il déclaré, selon l'AFP.\n\nLe nouveau ministre de la Sécurité intérieure, Yair Golan, accuse Netanyahou d'attiser « la haine, la violence et le chaos », selon la BBC (traduction). Netanyahou répond en le traitant de « ministre fasciste » (traduction, d'après le quotidien Haaretz cité par la BBC). Gadi Eisenkot a appelé au calme ; il dit que le droit de manifester est fondamental, mais que s'en prendre à des citoyens, juifs ou arabes, est inacceptable (traduction).\n\nSelon la BBC, des manifestants ont aussi retenu le président de la Knesset, Matan Kahana, pendant environ quatre heures dans un bâtiment avant que la police ne l'évacue, d'après des médias locaux. La semaine précédente, des rassemblements avaient donné lieu à des violences contre des citoyens arabes d'Israël, que Gadi Eisenkot avait condamnées.",
+      "pour_comprendre": "Benyamin Netanyahou a dirigé le gouvernement israélien pendant 19 ans au total depuis 1996. Gadi Eisenkot lui a succédé après un vote de la Knesset : sa coalition compte sur le soutien de partis et de députés arabes israéliens, ce que Netanyahou et ses partisans contestent. Les citoyens arabes d'Israël représentent environ un cinquième de la population.",
+      "citations": [
+        {
+          "texte": "dans les rues et partout ailleurs pour notre identité et notre existence même",
+          "auteur": "Benyamin Netanyahou, ancien Premier ministre israélien",
+          "source": {
+            "nom": "Le Figaro avec AFP — Israël : une manifestation pro-Netanyahou dégénère, 29 policiers blessés",
+            "url": "https://www.lefigaro.fr/international/israel-une-manifestation-pro-netanyahou-degenere-29-policiers-blesses-20261220",
+            "date": "2026-12-20"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-20-israel-manifestation-netanyahou.jpg",
+        "legende": "Gadi Eisenkot, nouveau Premier ministre d'Israël, en juin 2026",
+        "credit": "Photo : Yahav Trudler / Wikimedia Commons",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped2).jpg"
+      },
+      "sources": [
+        {
+          "nom": "Le Figaro avec AFP — Israël : une manifestation pro-Netanyahou dégénère, 29 policiers blessés",
+          "url": "https://www.lefigaro.fr/international/israel-une-manifestation-pro-netanyahou-degenere-29-policiers-blesses-20261220",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "BBC — Police officers injured as Israel anti-government protests turn violent",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T04:53:07+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-20-cuba-trump-diaz-canel",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 2,
+      "titre": "Cuba : le président promet « l'enfer sur terre » à tout envahisseur après les propos de Trump",
+      "chapo": "Vendredi 18 décembre, Donald Trump a prédit des événements « spectaculaires » à Cuba. Samedi, Miguel Díaz-Canel a répondu que l'île ne voulait pas la confrontation mais se préparait à se défendre.",
+      "resume": "À Varadero, la plage la plus célèbre de Cuba, il n'y a plus personne. Depuis que les États-Unis ont bloqué l'accès au pétrole vénézuélien, il n'y a plus de vols directs depuis l'Europe ou le Canada, faute de carburant, et le pays a perdu 60 % de ses visiteurs en six mois, rapporte franceinfo. D'après le reportage, 70 % des établissements sont fermés et 30 000 emplois ont disparu dans le tourisme. À La Havane, un guide qui promène habituellement des clients dans sa Ford Fairlane de 1957 dit qu'il lui arrive « très souvent » de n'avoir aucun client de la journée.\n\nC'est dans ce contexte que Donald Trump a déclaré vendredi à des journalistes, en Floride, que des événements « spectaculaires » se produiraient à Cuba dans les deux ans. Interrogé sur un possible renversement des dirigeants cubains, il a ajouté : « Cela pourrait aller encore plus vite ».\n\nSamedi 19 décembre, à la clôture de la session annuelle du Parlement, Miguel Díaz-Canel a répondu que Cuba « ne souhaite pas la confrontation avec les États-Unis » mais que le pays avait « aménagé le théâtre des opérations » pour qu'il devienne « l'enfer sur terre pour tout envahisseur ». Il a aussi dit que Cuba gardait la volonté de chercher, « par la voie d'un dialogue sérieux et responsable », des solutions à certains différends, selon l'AFP.\n\nLe ministre cubain de l'Économie a annoncé vendredi que le PIB devrait reculer d'environ 12 % en 2026. Selon l'AFP, plusieurs médias américains ont avancé que l'administration Trump poussait les dirigeants cubains à l'exil et que l'un d'eux annonçait même une possible intervention américaine avant la fin de l'année.",
+      "pour_comprendre": "Début 2026, les États-Unis ont capturé le président vénézuélien Nicolás Maduro, grand allié de La Havane et fournisseur de pétrole. Depuis janvier, Washington applique un quasi-blocus pétrolier à l'île, ce qui a paralysé des secteurs clés comme le tourisme. Un blocus empêche des marchandises d'arriver ; une intervention militaire serait autre chose, et aucune n'a été annoncée.",
+      "citations": [
+        {
+          "texte": "l'enfer sur terre pour tout envahisseur",
+          "auteur": "Miguel Díaz-Canel, président de Cuba",
+          "source": {
+            "nom": "AFP via Outre-mer La 1ère — Le président de Cuba promet « l'enfer sur terre » à un éventuel agresseur après les menaces de Trump",
+            "url": "https://la1ere.franceinfo.fr/martinique/le-president-de-cuba-promet-l-enfer-sur-terre-a-un-eventuel-agresseur-apres-les-menaces-de-trump-1769033.html",
+            "date": "2026-12-19"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela",
+        "etats-unis-trump"
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-20-cuba-trump-diaz-canel.jpg",
+        "legende": "Le Capitole de La Havane, en 2018 (photo d'illustration)",
+        "credit": "Photo : Virtual-Pano / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:09423_-_Havanna_Capitol_E_facade.jpg"
+      },
+      "sources": [
+        {
+          "nom": "AFP via Outre-mer La 1ère — Le président de Cuba promet « l'enfer sur terre » à un éventuel agresseur après les menaces de Trump",
+          "url": "https://la1ere.franceinfo.fr/martinique/le-president-de-cuba-promet-l-enfer-sur-terre-a-un-eventuel-agresseur-apres-les-menaces-de-trump-1769033.html",
+          "date": "2026-12-19"
+        },
+        {
+          "nom": "franceinfo — « Il faut qu'on résiste, c'est tout » : Cuba, un pays asphyxié par la crise",
+          "url": "https://www.franceinfo.fr/monde/cuba/il-faut-qu-on-resiste-c-est-tout-cuba-un-pays-asphyxie-par-la-crise_8336844.html",
+          "date": "2026-12-19"
+        }
+      ],
+      "publie_le": "2026-12-19T21:14:39+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-20-serbie-usine-prva-iskra",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Serbie : l'enquête sur l'usine d'explosifs de Barič s'internationalise, Moscou est mis en cause par la presse américaine",
+      "chapo": "Selon le New York Times, les renseignements américains attribuent les explosions du 12 décembre au GRU russe. La Russie dément ; Belgrade ne ferme aucune piste et demande de l'aide à l'étranger.",
+      "resume": "Seize morts, plus de 1 700 blessés, 6 000 personnes déplacées : l'explosion en chaîne de l'usine Prva Iskra, à Barič, à une trentaine de kilomètres de Belgrade, a dévasté la petite ville le samedi 12 décembre. Le feu n'a été éteint que mercredi, et les secours fouillent encore les décombres ; 48 personnes ont été extraites des gravats, selon le ministère serbe de l'Intérieur cité par la BBC.\n\nSamedi 19 décembre, après une réunion du Conseil de sécurité nationale, le président par intérim, Aleksandar Čupić, a annoncé que l'enquête allait être « internationalisée » et qu'une aide d'experts étrangers serait demandée, à la demande du parquet. Les procureurs serbes ne sont entrés sur le site que jeudi et n'écartent aucune cause.\n\nLe même jour, le New York Times a écrit, en citant des responsables américains non nommés et un haut responsable du renseignement d'un pays allié, que les services américains pensent que le GRU, le renseignement militaire russe, est responsable. D'après le journal, des usines serbes expédient discrètement des armes vers des intermédiaires européens pour l'Ukraine. Une source serbe citée par le journal dit que seize tonnes de pentolite, un explosif militaire, devaient quitter l'usine deux jours plus tard ; leur destination n'était pas connue, mais le transport devait être assuré par une entreprise tchèque qui exporte des munitions vers l'Ukraine (Le Figaro). Ni Washington, ni Belgrade, ni Moscou n'avaient commenté auprès du journal.\n\nLa porte-parole de la diplomatie russe, Maria Zakharova, a ensuite dénoncé des spéculations sans fondement et dit son indignation devant l'idée d'un « lien russe ». À ce stade, aucune cause officielle n'a été établie.",
+      "pour_comprendre": "La Serbie n'est ni dans l'Union européenne ni dans l'Otan, et n'a pas adopté de sanctions contre la Russie ; Moscou et Belgrade sont traditionnellement proches. Le pays traverse une transition politique : le président Aleksandar Vučić a démissionné fin septembre après des manifestations étudiantes, son parti a perdu les législatives d'octobre et une élection présidentielle est prévue le 27 décembre, selon Le Figaro. Une attribution à Moscou n'est pour l'instant qu'une information de presse fondée sur des sources anonymes : aucune enquête officielle ne l'a confirmée.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-20-serbie-usine-prva-iskra.jpg",
+        "legende": "L'usine d'explosifs Prva Iskra à Barič, en 2015, avant les explosions du 12 décembre 2026",
+        "credit": "Photo : Bjoertvedt / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Explosives_factory_Prva_Iskra_in_Bari%C4%8D_2015.jpg"
+      },
+      "sources": [
+        {
+          "nom": "BBC — Serbia seeks international help to investigate factory explosion",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "Le Figaro — Les renseignements américains attribuent à la Russie les explosions dans une usine d'armement en Serbie",
+          "url": "https://www.lefigaro.fr/international/les-renseignements-americains-attribuent-a-la-russie-les-explosions-dans-une-usine-d-armement-en-serbie-qui-ont-fait-16-morts-et-1700-blesses-20261219",
+          "date": "2026-12-19"
+        }
+      ],
+      "publie_le": "2026-12-20T03:00:00+01:00",
+      "nouveau": true
+    }
+  ]
+}
