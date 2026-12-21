@@ -2855,13 +2855,8 @@
         },
         {
           "candidat": "gilles-platret",
-          "precision": "Il veut l'« accélération du réarmement militaire français face aux menaces extérieures » (communiqué du 09/10/2026), sans dire de combien ni comment le financer.",
-          "statut": "sans_position",
-          "source": {
-            "nom": "CNews — Présidentielle 2027 : le maire de Chalon-sur-Saône Gilles Platret annonce sa candidature (communiqué du 09/10/2026 reproduit)",
-            "url": "https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa",
-            "date": "2026-10-10"
-          }
+          "precision": "Aucune déclaration vérifiée sur le budget de la défense ni sur son financement.",
+          "statut": "sans_position"
         },
         {
           "candidat": "jean-lassalle",
@@ -5936,12 +5931,12 @@
         },
         {
           "candidat": "gilles-platret",
-          "precision": "Son communiqué (09/10/2026) dit que le retour aux 39 heures « permettra de limiter le recul de l'âge légal de départ en retraite » ; il parle aussi de « partir avec un temps plein plus tôt à 65 ans » (info-chalon), sans fixer clairement l'âge légal visé ni dire s'il dépasserait 64 ans.",
+          "precision": "Veut revenir aux 39 heures, « avec un effet immédiat sur les retraites en travaillant plus », sans fixer l'âge légal visé.",
           "statut": "ambigu",
           "source": {
-            "nom": "CNews — Présidentielle 2027 : le maire de Chalon-sur-Saône Gilles Platret annonce sa candidature (communiqué du 09/10/2026 reproduit)",
-            "url": "https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa",
-            "date": "2026-10-10"
+            "nom": "Info-Chalon — Gilles Platret s'élance dans la présidentielle 2027 (compte rendu de sa réunion de candidature)",
+            "url": "https://www.info-chalon.com/articles/2026/10/09/114461/presidentielle-abrogation-des-35h-retablissement-des-frontieres-nationales-decheance-des-mandats-pour-les-ennemis-de-l-interieur-gilles-platret-s-elance-dans-la-presidentielle-2027/",
+            "date": "2026-10-09"
           }
         },
         {
@@ -23074,14 +23069,12 @@
         },
         {
           "candidat": "gilles-platret",
-          "option": "baisse",
-          "formulation": "Réduction drastique des titres de séjour et rétablissement des frontières",
-          "precision": "Son communiqué de candidature (09/10/2026) annonce une « politique de réduction drastique de la délivrance des titres de séjour », sans chiffre ; en 2024 il écartait l'immigration zéro.",
-          "statut": "position",
+          "precision": "Annonce le « rétablissement des frontières nationales », sans dire combien de titres de séjour il veut délivrer.",
+          "statut": "ambigu",
           "source": {
-            "nom": "CNews — Présidentielle 2027 : le maire de Chalon-sur-Saône Gilles Platret annonce sa candidature (communiqué du 09/10/2026 reproduit)",
-            "url": "https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa",
-            "date": "2026-10-10"
+            "nom": "Info-Chalon — Gilles Platret s'élance dans la présidentielle 2027 (compte rendu de sa réunion de candidature)",
+            "url": "https://www.info-chalon.com/articles/2026/10/09/114461/presidentielle-abrogation-des-35h-retablissement-des-frontieres-nationales-decheance-des-mandats-pour-les-ennemis-de-l-interieur-gilles-platret-s-elance-dans-la-presidentielle-2027/",
+            "date": "2026-10-09"
           }
         }
       ],

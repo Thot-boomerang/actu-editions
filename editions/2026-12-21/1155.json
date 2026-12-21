@@ -289,10 +289,10 @@
       "image": {
         "type": "photo",
         "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-21-barrot-gaza.jpg",
-        "legende": "Jean-Noël Barrot à Bruxelles, en février 2024 (photo d'archives)",
-        "credit": "Photo : Aurore Martignoni / European Union, 2024 / EC - Audiovisual Service / Wikimedia Commons",
-        "licence": "CC BY 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Jean-No%C3%ABl_Barrot_-_2024.jpg"
+        "legende": "Un camion d'aide humanitaire au point de passage de Kissufim, vers Gaza, en décembre 2025 (photo d'illustration)",
+        "credit": "Photo : U.S. Army USARCENT by Staff Sgt. Michael Ito / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Humanitarian_aid_at_the_Kissufim_Crossing_Point_(9434243).jpg"
       },
       "nouveau": true
     },
@@ -430,7 +430,8 @@
         "legende": "Emmanuel Macron en août 2024 (photo d'archives)",
         "credit": "Photo : Simon Dawson / Wikimedia Commons",
         "licence": "CC BY 2.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_August_2024.jpg"
+        "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_August_2024.jpg",
+        "cadrage": 0.17
       },
       "nouveau": false
     },

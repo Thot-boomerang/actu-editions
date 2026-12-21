@@ -42,7 +42,8 @@
         "legende": "Emmanuel Macron en août 2024 (photo d'archives)",
         "credit": "Photo : Simon Dawson / Wikimedia Commons",
         "licence": "CC BY 2.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_August_2024.jpg"
+        "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_August_2024.jpg",
+        "cadrage": 0.17
       },
       "nouveau": false,
       "edition_id": "2026-12-21-1955",
@@ -324,10 +325,10 @@
       "image": {
         "type": "photo",
         "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-21-barrot-gaza.jpg",
-        "legende": "Jean-Noël Barrot à Bruxelles, en février 2024 (photo d'archives)",
-        "credit": "Photo : Aurore Martignoni / European Union, 2024 / EC - Audiovisual Service / Wikimedia Commons",
-        "licence": "CC BY 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Jean-No%C3%ABl_Barrot_-_2024.jpg"
+        "legende": "Un camion d'aide humanitaire au point de passage de Kissufim, vers Gaza, en décembre 2025 (photo d'illustration)",
+        "credit": "Photo : U.S. Army USARCENT by Staff Sgt. Michael Ito / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Humanitarian_aid_at_the_Kissufim_Crossing_Point_(9434243).jpg"
       },
       "nouveau": false,
       "edition_id": "2026-12-21-1955",
@@ -417,7 +418,8 @@
         "legende": "Anwar Ibrahim, Premier ministre de Malaisie, en juin 2023",
         "credit": "Photo : Laily Rachev / Wikimedia Commons",
         "licence": "domaine public",
-        "page": "https://commons.wikimedia.org/wiki/File:Anwar_Ibrahim_20230608.jpg"
+        "page": "https://commons.wikimedia.org/wiki/File:Anwar_Ibrahim_20230608.jpg",
+        "cadrage": 0.24
       },
       "nouveau": false,
       "edition_id": "2026-12-21-0655",
@@ -518,10 +520,10 @@
       "image": {
         "type": "photo",
         "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-20-soudan-nyala-drones.jpg",
-        "legende": "Des abris de fortune dans un camp de déplacés près de Nyala, au Darfour-Sud, vers 2005 (photo d'archives)",
-        "credit": "Photo : USAID / Wikimedia Commons",
-        "licence": "domaine public",
-        "page": "https://commons.wikimedia.org/wiki/File:Darfur_IDPs_1_camp.jpg"
+        "legende": "Un véhicule de l'ONU près du camp de déplacés de Kalma, à côté de Nyala, au Darfour-Sud (photo d'archives)",
+        "credit": "Photo : EU Civil Protection and Humanitarian Aid / Flickr",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://www.flickr.com/photos/69583224@N05/7780804390"
       },
       "nouveau": false,
       "edition_id": "2026-12-21-0655",
@@ -850,7 +852,8 @@
         "legende": "Gadi Eisenkot, nouveau Premier ministre d'Israël, en juin 2026",
         "credit": "Photo : Yahav Trudler / Wikimedia Commons",
         "licence": "CC BY-SA 3.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped2).jpg"
+        "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped2).jpg",
+        "cadrage": 0.08
       },
       "sources": [
         {
@@ -1430,7 +1433,8 @@
         "legende": "Le siège des Nations unies, à New York, en 2023",
         "credit": "Photo : Jakub Hałun / Wikimedia Commons",
         "licence": "CC BY 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg"
+        "page": "https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg",
+        "cadrage": 0.2
       },
       "sources": [
         {
@@ -1665,10 +1669,10 @@
       "image": {
         "type": "photo",
         "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-18-pont-crimee-attaque.jpg",
-        "legende": "Le pont de Crimée vu de Kertch, en 2021 (photo d'illustration)",
-        "credit": "Photo : Alexxx1979 / Wikimedia Commons",
-        "licence": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Kerch._Crimean_Bridge_P5030811_2350.jpg"
+        "legende": "Le pont de Crimée, dans le détroit de Kertch, en mai 2018 (photo d'archives)",
+        "credit": "Photo : VMorozoff / Wikimedia Commons",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Crimean_Bridge_1.jpg"
       },
       "publie_le": "2026-12-18T09:07:00+01:00",
       "nouveau": false,
@@ -1705,7 +1709,8 @@
         "legende": "Sara Duterte, vice-présidente des Philippines, dans son portrait officiel de 2022",
         "credit": "Photo : Philippine Department of Foreign Affairs / Wikimedia Commons",
         "licence": "domaine public",
-        "page": "https://commons.wikimedia.org/wiki/File:VPSDPortrait_(cropped)_(3).jpg"
+        "page": "https://commons.wikimedia.org/wiki/File:VPSDPortrait_(cropped)_(3).jpg",
+        "cadrage": 0.25
       },
       "publie_le": "2026-12-18T08:05:36+01:00",
       "nouveau": false,
@@ -2110,10 +2115,11 @@
       "image": {
         "type": "photo",
         "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-17-tiktok-amende-dsa.jpg",
-        "legende": "Le siège de TikTok à Culver City, en Californie, en 2024",
-        "credit": "Photo : Coolcaesar / Wikimedia Commons",
+        "legende": "Le Berlaymont, siège de la Commission européenne, à Bruxelles, en 2018",
+        "credit": "Photo : acediscovery / Wikimedia Commons",
         "licence": "CC BY 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:TikTok_Headquarters.jpg"
+        "page": "https://commons.wikimedia.org/wiki/File:Berlaymont_EU_Building-Brussels.jpg",
+        "cadrage": 0.25
       },
       "publie_le": "2026-12-17T12:04:38+01:00",
       "citations": [],
