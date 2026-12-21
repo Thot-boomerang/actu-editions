@@ -105,6 +105,69 @@
       "axe": "autres"
     }
   ],
+  "histoire_parti": {
+    "parti": "Les Patriotes",
+    "texte": "Les Patriotes a été lancé à la mi-mai 2017, d'abord comme une association, par Florian Philippot, alors vice-président du Front national (FN, devenu le Rassemblement national) et ancien directeur stratégique de la campagne présidentielle de Marine Le Pen.\n\nLe 20 septembre 2017, Marine Le Pen lui retire ses responsabilités au FN, en lui reprochant de diriger en même temps Les Patriotes. Il quitte le FN le lendemain. Le 29 septembre 2017, il annonce que l'association devient un parti.\n\nAux élections européennes de 2019, la liste des Patriotes obtient 0,65 % des voix. Florian Philippot, élu député européen en 2014 sur la liste du FN, perd alors son siège. En 2022, il ne réunit qu'un seul parrainage d'élu sur les 500 nécessaires et ne peut pas se présenter. Le parti ne s'est donc encore jamais présenté à une présidentielle.",
+    "dates": [
+      {
+        "date": "2017-05",
+        "fait": "Florian Philippot, vice-président du FN, lance l'association Les Patriotes."
+      },
+      {
+        "date": "2017-09-21",
+        "fait": "Privé de ses responsabilités la veille, Florian Philippot quitte le Front national."
+      },
+      {
+        "date": "2017-09-29",
+        "fait": "Il annonce que l'association Les Patriotes devient un parti politique."
+      },
+      {
+        "date": "2019-05-26",
+        "fait": "La liste des Patriotes obtient 0,65 % aux européennes ; Florian Philippot perd son siège de député européen."
+      },
+      {
+        "date": "2022",
+        "fait": "Avec un seul parrainage d'élu, Florian Philippot ne peut pas se présenter à la présidentielle."
+      },
+      {
+        "date": "2026-05-09",
+        "fait": "Florian Philippot annonce sa candidature à la présidentielle de 2027."
+      }
+    ],
+    "sources": [
+      {
+        "nom": "Larousse — France : vie politique depuis 1958",
+        "url": "https://www.larousse.fr/encyclopedie/divers/France%C2%A0_vie_politique_depuis_1958/186032",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "France 24 — En crise ouverte avec Marine Le Pen, Florian Philippot quitte le FN",
+        "url": "https://www.france24.com/fr/20170921-france-fn-front-national-florian-philippot-depart-marine-le-pen-politique",
+        "date": "2017-09-21"
+      },
+      {
+        "nom": "Public Sénat — Philippot transforme son association « Les Patriotes » en parti",
+        "url": "https://www.publicsenat.fr/actualites/non-classe/philippot-transforme-son-association-les-patriotes-en-parti-77892",
+        "date": "2017-09-29"
+      },
+      {
+        "nom": "franceinfo — Européennes 2019 : la liste Les Patriotes obtient 0,65 % des voix, Florian Philippot perd son siège",
+        "url": "https://www.franceinfo.fr/elections/europeennes/europeennes-la-liste-les-patriotes-de-florian-philippot-obtient-0-7-des-voix-selon-notre-estimation-ipsos-sopra-steria_3456961.html",
+        "date": "2019-05-27"
+      },
+      {
+        "nom": "franceinfo — Florian Philippot annonce sa candidature à la présidentielle de 2027",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-le-souverainiste-florian-philippot-annonce-sa-candidature-a-l-elysee_7993346.html",
+        "date": "2026-05-09"
+      },
+      {
+        "nom": "franceinfo — Florian Philippot (page de présentation)",
+        "url": "https://www.franceinfo.fr/politique/florian-philippot/",
+        "date": "2026-12-21"
+      }
+    ],
+    "mis_a_jour": "2026-12-21"
+  },
   "controverses": [
     {
       "titre": "Plainte en diffamation du Qatar",

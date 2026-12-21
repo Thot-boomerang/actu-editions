@@ -519,6 +519,46 @@
       ]
     }
   ],
+  "histoire_parti": {
+    "parti": "La France humaniste",
+    "texte": "La France humaniste est un parti créé en juin 2025 par Dominique de Villepin, Premier ministre de Jacques Chirac de 2005 à 2007. Il en a annoncé la création dans un entretien au Parisien. Ce n'est pas son premier mouvement : en juin 2010, il avait lancé République solidaire, puis quitté l'UMP (Union pour un mouvement populaire, la droite de l'époque) en janvier 2011. En 2012, faute de signatures d'élus, il n'avait pas pu se présenter à la présidentielle.\n\nEn novembre 2026, le parti revendique 78 000 adhérents. Il est présidé par Benoît Jimenez, maire de Garges-lès-Gonesse (Val-d'Oise).\n\nLe parti, créé en 2025, ne s'est encore présenté à aucune présidentielle. Dominique de Villepin a annoncé sa candidature le 20 novembre 2026.",
+    "dates": [
+      {
+        "date": "2010-06",
+        "fait": "Dominique de Villepin lance un premier mouvement, République solidaire."
+      },
+      {
+        "date": "2011-01",
+        "fait": "Dominique de Villepin quitte l'UMP."
+      },
+      {
+        "date": "2025-06",
+        "fait": "Dominique de Villepin annonce la création de La France humaniste."
+      },
+      {
+        "date": "2026-11-20",
+        "fait": "Dominique de Villepin annonce sa candidature à la présidentielle de 2027."
+      }
+    ],
+    "sources": [
+      {
+        "nom": "Larousse — Dominique Galouzeau de Villepin",
+        "url": "https://www.larousse.fr/encyclopedie/personnage/Dominique_Galouzeau_de_Villepin/149004",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "Euronews — Former French Prime Minister Dominique de Villepin launches humanist political party",
+        "url": "https://www.euronews.com/2025/06/25/former-french-prime-minister-dominique-de-villepin-launches-humanist-political-party",
+        "date": "2025-06-25"
+      },
+      {
+        "nom": "franceinfo — Dominique de Villepin se lance dans la course présidentielle malgré les embûches",
+        "url": "https://www.franceinfo.fr/elections/vu-a-quel-niveau-sont-les-autres-on-n-est-pas-si-loin-dominique-de-villepin-se-lance-dans-la-course-presidentielle-malgre-les-embuches_8288267.html",
+        "date": "2026-11-20"
+      }
+    ],
+    "mis_a_jour": "2026-12-21"
+  },
   "positions": [
     {
       "sujet": "Rôle du président de la République",

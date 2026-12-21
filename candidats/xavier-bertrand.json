@@ -119,6 +119,92 @@
       "axe": "securite"
     }
   ],
+  "histoire_parti": {
+    "parti": "Les Républicains",
+    "texte": "Les Républicains (LR) s'appelaient d'abord l'UMP. Il a été créé au printemps 2002 pour soutenir Jacques Chirac, sous le nom d'Union pour la majorité présidentielle, puis est devenu en novembre 2002 l'Union pour un mouvement populaire (UMP). Il réunissait l'ancien RPR (Rassemblement pour la République, le parti gaulliste de Jacques Chirac), Démocratie libérale et des membres de l'UDF (Union pour la démocratie française).\n\nEn mai 2015, sous la présidence de Nicolas Sarkozy, l'UMP a pris le nom de Les Républicains. En juin 2024, son président, Éric Ciotti, a fait alliance avec le Rassemblement national pour les législatives, ce qui a divisé LR ; en août, il a lancé son propre parti, l'UDR (Union des droites pour la République).\n\nNicolas Sarkozy a été élu président en 2007 avec 53,06 % des voix, son meilleur résultat ; le parti a gouverné de 2002 à 2012. François Fillon a obtenu 20,01 % en 2017 et Valérie Pécresse 4,78 % en 2022. En septembre 2024, Bruno Retailleau (LR) est devenu ministre de l'Intérieur ; en octobre 2025, LR a refusé d'entrer dans le second gouvernement Lecornu. Fin 2026, il compte 46 députés et 124 sénateurs.",
+    "dates": [
+      {
+        "date": "2002-11-17",
+        "fait": "Au congrès du Bourget, l'Union pour la majorité présidentielle devient l'Union pour un mouvement populaire (UMP), présidée par Alain Juppé."
+      },
+      {
+        "date": "2004-11",
+        "fait": "Nicolas Sarkozy devient président de l'UMP."
+      },
+      {
+        "date": "2007-05",
+        "fait": "Nicolas Sarkozy est élu président de la République avec 53,06 % des voix."
+      },
+      {
+        "date": "2012-05-06",
+        "fait": "Nicolas Sarkozy est battu par François Hollande ; l'UMP passe dans l'opposition."
+      },
+      {
+        "date": "2015-05",
+        "fait": "L'UMP prend le nom de Les Républicains."
+      },
+      {
+        "date": "2017-04-23",
+        "fait": "François Fillon, candidat LR, obtient 20,01 % des voix au premier tour de la présidentielle."
+      },
+      {
+        "date": "2024-06-11",
+        "fait": "Le président de LR, Éric Ciotti, annonce une alliance avec le Rassemblement national pour les législatives ; le parti se divise."
+      },
+      {
+        "date": "2025-10-11",
+        "fait": "LR refuse d'entrer dans le second gouvernement de Sébastien Lecornu et promet un soutien « texte par texte »."
+      }
+    ],
+    "sources": [
+      {
+        "nom": "Encyclopédie Larousse — Les Républicains (UMP)",
+        "url": "https://www.larousse.fr/encyclopedie/divers/UMP/147871",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "Public Sénat — De l'UMP à LR, une histoire mouvementée, un parti divisé",
+        "url": "https://www.publicsenat.fr/actualites/politique/de-l-ump-a-lr-une-histoire-mouvementee-un-parti-divise-141653",
+        "date": "2019-06-02"
+      },
+      {
+        "nom": "Public Sénat — Changer le nom des partis, une passion française",
+        "url": "https://www.publicsenat.fr/actualites/politique/changer-le-nom-des-partis-une-passion-francaise-83759",
+        "date": "2018-03-16"
+      },
+      {
+        "nom": "franceinfo — Les Républicains (page de présentation du parti)",
+        "url": "https://www.franceinfo.fr/politique/les-republicains/",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "franceinfo — Éric Ciotti lance son propre parti, l'Union des droites pour la République",
+        "url": "https://www.franceinfo.fr/politique/eric-ciotti-va-lancer-son-propre-parti-union-des-droites-pour-la-republique_6755497.html",
+        "date": "2024-08-31"
+      },
+      {
+        "nom": "franceinfo — Gouvernement de Michel Barnier : Bruno Retailleau nommé au ministère de l'Intérieur",
+        "url": "https://www.franceinfo.fr/politique/gouvernement-de-michel-barnier/gouvernement-de-michel-barnier-bruno-retailleau-un-conservateur-fervent-opposant-a-emmanuel-macron-nomme-au-ministere-de-l-interieur_6794272.html",
+        "date": "2024-09-21"
+      },
+      {
+        "nom": "LCP — Les Républicains ne participeront pas au gouvernement Lecornu 2",
+        "url": "https://lcp.fr/actualites/les-republicains-ne-participeront-pas-au-gouvernement-lecornu-2-408213",
+        "date": "2025-10-11"
+      },
+      {
+        "nom": "Conseil constitutionnel — Décision n° 2017-169 PDR du 26 avril 2017 (résultats du premier tour)",
+        "url": "https://www.conseil-constitutionnel.fr/decision/2017/2017169PDR.htm",
+        "date": "2017-04-26"
+      },
+      {
+        "nom": "Conseil constitutionnel — Décision n° 2022-195 PDR du 13 avril 2022 (résultats du premier tour)",
+        "url": "https://www.conseil-constitutionnel.fr/decision/2022/2022195PDR.htm",
+        "date": "2022-04-13"
+      }
+    ],
+    "mis_a_jour": "2026-12-21"
+  },
   "controverses": [],
   "controverses_verifiees": true,
   "sources": [

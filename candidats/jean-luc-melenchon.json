@@ -1059,6 +1059,69 @@
       ]
     }
   ],
+  "histoire_parti": {
+    "parti": "La France insoumise",
+    "texte": "La France insoumise (LFI) a été créée en février 2016 par Jean-Luc Mélenchon, pour porter sa candidature à la présidentielle de 2017 en dehors des partis. Jean-Luc Mélenchon avait fait carrière au Parti socialiste (PS), qu'il a quitté en novembre 2008 pour fonder le Parti de gauche. En 2009, ce parti s'était allié au Parti communiste français (PCF) dans le Front de gauche.\n\nLFI est organisée autour de groupes locaux et d'une plateforme en ligne, plutôt que comme un parti classique. Elle a fait partie des alliances de gauche appelées Nupes (2022) puis Nouveau Front populaire (2024), avant de s'en éloigner.\n\nJean-Luc Mélenchon a obtenu 19,58 % des voix en 2017 et 21,95 % en 2022 (troisième place), le meilleur résultat du mouvement. Fin 2026, le groupe LFI compte 71 députés. En septembre 2026, LFI a eu son premier sénateur, Gabriel Amard, élu dans le Rhône.",
+    "dates": [
+      {
+        "date": "2008-11",
+        "fait": "Jean-Luc Mélenchon quitte le Parti socialiste et fonde le Parti de gauche."
+      },
+      {
+        "date": "2009-06",
+        "fait": "Le Front de gauche, alliance du Parti de gauche et du PCF, obtient 6,47 % des voix aux élections européennes."
+      },
+      {
+        "date": "2016-02",
+        "fait": "Jean-Luc Mélenchon annonce sa candidature à la présidentielle de 2017 et crée La France insoumise."
+      },
+      {
+        "date": "2017-04-23",
+        "fait": "Jean-Luc Mélenchon obtient 19,58 % des voix au premier tour de la présidentielle."
+      },
+      {
+        "date": "2022-04-10",
+        "fait": "Jean-Luc Mélenchon obtient 21,95 % des voix et arrive troisième du premier tour."
+      },
+      {
+        "date": "2026-09-27",
+        "fait": "Gabriel Amard, élu dans le Rhône, devient le premier sénateur LFI."
+      }
+    ],
+    "sources": [
+      {
+        "nom": "Encyclopædia Universalis — Jean-Luc Mélenchon : le dissident",
+        "url": "https://www.universalis.fr/encyclopedie/jean-luc-melenchon/2-le-dissident/",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "The Conversation (Paul Smith, université de Nottingham) — Profile : Jean-Luc Mélenchon, the far-left candidate shaking up the French election",
+        "url": "https://theconversation.com/profile-jean-luc-melenchon-the-far-left-candidate-shaking-up-the-french-election-76384",
+        "date": "2017-04-19"
+      },
+      {
+        "nom": "franceinfo — La France insoumise (page de présentation du parti)",
+        "url": "https://www.franceinfo.fr/politique/la-france-insoumise/",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "franceinfo — Résultats des élections sénatoriales 2026 : dix ans après sa création, La France insoumise fait son entrée au Sénat",
+        "url": "https://www.franceinfo.fr/elections/senatoriales/resultats-des-elections-senatoriales-2026-la-france-insoumise-fait-son-entree-au-senat-dix-ans-apres-sa-creation_8212526.html",
+        "date": "2026-09-27"
+      },
+      {
+        "nom": "Conseil constitutionnel — Décision n° 2017-169 PDR du 26 avril 2017 (résultats du premier tour)",
+        "url": "https://www.conseil-constitutionnel.fr/decision/2017/2017169PDR.htm",
+        "date": "2017-04-26"
+      },
+      {
+        "nom": "Conseil constitutionnel — Décision n° 2022-195 PDR du 13 avril 2022 (résultats du premier tour)",
+        "url": "https://www.conseil-constitutionnel.fr/decision/2022/2022195PDR.htm",
+        "date": "2022-04-13"
+      }
+    ],
+    "mis_a_jour": "2026-12-21"
+  },
   "votes": [
     {
       "date": "2017-07-13",

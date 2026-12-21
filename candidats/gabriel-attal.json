@@ -1286,6 +1286,93 @@
       ]
     }
   ],
+  "histoire_parti": {
+    "parti": "Renaissance",
+    "texte": "Renaissance a été lancé le 6 avril 2016 à Amiens par Emmanuel Macron, sous le nom d'En marche !. Emmanuel Macron était alors ministre de l'Économie, depuis août 2014 ; il avait auparavant été secrétaire général adjoint de l'Élysée. Il quitte le gouvernement le 30 août 2016.\n\nLe 8 mai 2017, le mouvement annonce qu'il devient La République en marche (LREM). Le 17 septembre 2022, il prend le nom de Renaissance ; deux autres partis, Agir et Territoires de progrès, y sont associés.\n\nEmmanuel Macron est élu président de la République en 2017, après 24,01 % des voix au premier tour. Il est réélu en 2022, après 27,85 % au premier tour, le meilleur résultat du parti. Aux législatives de 2017, le parti obtient 308 députés sur 577, la majorité absolue. En 2022, il en obtient 172, dans une coalition de 250 députés.",
+    "dates": [
+      {
+        "date": "2016-04-06",
+        "fait": "Emmanuel Macron, ministre de l'Économie, lance à Amiens le mouvement En marche !."
+      },
+      {
+        "date": "2016-08-30",
+        "fait": "Emmanuel Macron quitte le gouvernement."
+      },
+      {
+        "date": "2017-05-07",
+        "fait": "Emmanuel Macron est élu président de la République avec 66,1 % des voix au second tour."
+      },
+      {
+        "date": "2017-05-08",
+        "fait": "Le mouvement annonce qu'il prend le nom de La République en marche."
+      },
+      {
+        "date": "2017-06-18",
+        "fait": "Aux législatives, La République en marche obtient 308 députés sur 577."
+      },
+      {
+        "date": "2022-04-24",
+        "fait": "Emmanuel Macron est réélu président de la République ; il avait obtenu 27,85 % au premier tour."
+      },
+      {
+        "date": "2022-09-17",
+        "fait": "Lors d'un congrès au Carrousel du Louvre, La République en marche devient Renaissance ; Agir et Territoires de progrès y sont associés."
+      }
+    ],
+    "sources": [
+      {
+        "nom": "Larousse — France : vie politique depuis 1958",
+        "url": "https://www.larousse.fr/encyclopedie/divers/France%C2%A0_vie_politique_depuis_1958/186032",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "Encyclopædia Universalis — France. Élections législatives. 7-30 juin 2022",
+        "url": "https://www.universalis.fr/evenement/7-30-juin-2022-elections-legislatives/",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "Public Sénat — Portrait. La « Marche » d'Emmanuel Macron vers l'Élysée",
+        "url": "https://www.publicsenat.fr/actualites/non-classe/portrait-la-marche-d-emmanuel-macron-vers-l-elysee-60102",
+        "date": "2017-05-07"
+      },
+      {
+        "nom": "Public Sénat — Richard Ferrand présente la feuille de route d'En Marche pour les législatives",
+        "url": "https://www.publicsenat.fr/actualites/non-classe/richard-ferrand-presente-la-feuille-de-route-d-en-marche-pour-les-legislatives",
+        "date": "2017-05-08"
+      },
+      {
+        "nom": "franceinfo — Législatives : La République en marche et le MoDem obtiennent une majorité moins large qu'attendu, avec 350 députés sur 577",
+        "url": "https://www.franceinfo.fr/elections/legislatives/legislatives-la-republique-en-marche-obtient-une-majorite-moins-large-qu-attendu-avec-355-deputes-sur-577-selon-notre-estimation-ipsos-sopra-steria_2239455.html",
+        "date": "2017-06-18"
+      },
+      {
+        "nom": "franceinfo — Avec le lancement du parti Renaissance, le mouvement macroniste va-t-il se remettre en ordre de marche ?",
+        "url": "https://www.franceinfo.fr/politique/la-republique-en-marche/avec-le-lancement-du-parti-renaissance-le-mouvement-macroniste-va-t-il-se-remettre-en-ordre-de-marche_5360680.html",
+        "date": "2022-09-17"
+      },
+      {
+        "nom": "France 24 (AFP) — LREM devient officiellement Renaissance, Séjourné secrétaire général",
+        "url": "https://www.france24.com/fr/info-en-continu/20220917-lrem-devient-officiellement-renaissance-s%C3%A9journ%C3%A9-secr%C3%A9taire-g%C3%A9n%C3%A9ral",
+        "date": "2022-09-17"
+      },
+      {
+        "nom": "Conseil constitutionnel — Résultats officiels du premier tour de l'élection présidentielle 2022",
+        "url": "https://presidentielle2022.conseil-constitutionnel.fr/les-communiques/resultats-du-premier-tour.html",
+        "date": "2022-04-13"
+      },
+      {
+        "nom": "Conseil constitutionnel — Proclamation des résultats de l'élection du Président de la République (décision n° 2022-197 PDR)",
+        "url": "https://presidentielle2022.conseil-constitutionnel.fr/les-communiques/proclamation-des-resultats-de-l-election-du-president-de-la-republique.html",
+        "date": "2022-04-27"
+      },
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déclarés ? (liste au 03/12/2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      }
+    ],
+    "mis_a_jour": "2026-12-21"
+  },
   "votes": [
     {
       "date": "2025-03-12",

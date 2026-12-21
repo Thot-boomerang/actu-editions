@@ -79,6 +79,51 @@
       "axe": "services_publics"
     }
   ],
+  "histoire_parti": {
+    "parti": "Solution démocratique",
+    "texte": "Solution démocratique est un parti créé en août 2024, selon son site, par des membres du mouvement Espoir RIC. Le RIC, ou référendum d'initiative citoyenne, permettrait aux citoyens de lancer eux-mêmes un référendum. Ses membres fondateurs sont Nelly Darbois, Albin Guillaud, Clara Egger et Raùl Magni-Berton : deux chercheurs en science politique spécialistes de la démocratie directe et deux entrepreneurs. Nelly Darbois en est la présidente.\n\nEspoir RIC était un mouvement sans structure juridique. Pour la présidentielle de 2022, il avait réuni 36 parrainages d'élus pour Clara Egger, loin des 500 nécessaires. Il a aussi fait campagne pour le RIC aux législatives de 2022 et de 2024.\n\nLe parti ne s'est encore présenté à aucune présidentielle. En avril 2026, il a annoncé la candidature de Clara Egger pour 2027.",
+    "dates": [
+      {
+        "date": "2022",
+        "fait": "Le mouvement Espoir RIC réunit 36 parrainages pour Clara Egger, qui ne peut pas être candidate."
+      },
+      {
+        "date": "2024-05-13",
+        "fait": "Agrément de l'association de financement du futur parti."
+      },
+      {
+        "date": "2024-08",
+        "fait": "Des membres d'Espoir RIC créent le parti Solution démocratique."
+      },
+      {
+        "date": "2026-04",
+        "fait": "Le parti annonce la candidature de Clara Egger à la présidentielle de 2027."
+      }
+    ],
+    "sources": [
+      {
+        "nom": "Solution démocratique — Qui sommes-nous ?",
+        "url": "https://solutiondemocratique.fr/qui-sommes-nous/",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "Solution démocratique — Mentions légales",
+        "url": "https://solutiondemocratique.fr/mentions-legales-et-politique-de-confidentalite/",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "Solution démocratique — Présidentielle 2027 : Clara Egger annonce sa candidature",
+        "url": "https://solutiondemocratique.fr/presidentielle2027-annonce-candidature-clara-egger/",
+        "date": "2026-04-19"
+      },
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déclarés ? (Clara Egger)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-18"
+      }
+    ],
+    "mis_a_jour": "2026-12-21"
+  },
   "controverses": [],
   "controverses_verifiees": true,
   "sources": [

@@ -110,6 +110,59 @@
       "axe": "autres"
     }
   ],
+  "histoire_parti": {
+    "parti": "Résistons !",
+    "texte": "Résistons ! est un mouvement fondé en 2016 par Jean Lassalle, ancien berger, alors député des Pyrénées-Atlantiques. Jean Lassalle venait du centre : il avait été à l'UDF (Union pour la démocratie française), puis au MoDem (Mouvement démocrate), le parti de François Bayrou, avec qui il a rompu en 2016. Il préside toujours le mouvement.\n\nJean Lassalle s'est présenté à la présidentielle en 2017, où il a obtenu 1,21 % des voix, puis en 2022, où il a obtenu 3,13 %, son meilleur résultat. Aux élections européennes de 2024, il a mené la liste Alliance rurale, avec la Fédération nationale des chasseurs : elle a obtenu 2,35 % des voix, sans élu.\n\nLe 14 décembre 2026, il a confirmé être candidat une troisième fois.",
+    "dates": [
+      {
+        "date": "2002",
+        "fait": "Jean Lassalle, issu de l'UDF, est élu député des Pyrénées-Atlantiques (il le reste jusqu'en 2022)."
+      },
+      {
+        "date": "2016",
+        "fait": "Jean Lassalle rompt avec François Bayrou et le MoDem, et fonde Résistons !."
+      },
+      {
+        "date": "2017-04-23",
+        "fait": "Jean Lassalle obtient 1,21 % des voix au premier tour de la présidentielle."
+      },
+      {
+        "date": "2022-04-10",
+        "fait": "Jean Lassalle obtient 3,13 % des voix au premier tour de la présidentielle."
+      },
+      {
+        "date": "2024-06",
+        "fait": "La liste Alliance rurale, menée par Jean Lassalle avec la Fédération nationale des chasseurs, obtient 2,35 % aux européennes."
+      },
+      {
+        "date": "2026-12-14",
+        "fait": "Jean Lassalle confirme sa troisième candidature à la présidentielle."
+      }
+    ],
+    "sources": [
+      {
+        "nom": "franceinfo — Jean Lassalle (page de présentation)",
+        "url": "https://www.franceinfo.fr/politique/jean-lassalle/",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "Conseil constitutionnel — Décision n° 2017-169 PDR du 26 avril 2017 (résultats du premier tour)",
+        "url": "https://www.conseil-constitutionnel.fr/decision/2017/2017169PDR.htm",
+        "date": "2017-04-26"
+      },
+      {
+        "nom": "Conseil constitutionnel — Décision n° 2022-195 PDR du 13 avril 2022 (résultats du premier tour)",
+        "url": "https://www.conseil-constitutionnel.fr/decision/2022/2022195PDR.htm",
+        "date": "2022-04-13"
+      },
+      {
+        "nom": "ICI Béarn Bigorre — Présidentielle 2027 : « ça me manquait », Jean Lassalle repart en campagne mais doit réunir suffisamment d'argent",
+        "url": "https://www.ici.fr/emissions/l-invite-de-la-redaction-de-ici-bearn-bigorre/presidentielle-2027-ca-me-manquait-jean-lassalle-repart-en-campagne-mais-doit-reunir-suffisamment-d-argent-8570491",
+        "date": "2026-12-14"
+      }
+    ],
+    "mis_a_jour": "2026-12-21"
+  },
   "controverses": [
     {
       "titre": "Enquête pour viol et agression sexuelle, classée sans suite",

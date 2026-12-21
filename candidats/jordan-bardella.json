@@ -486,6 +486,97 @@
       ]
     }
   ],
+  "histoire_parti": {
+    "parti": "Rassemblement national",
+    "texte": "Le Rassemblement national (RN) s'appelait d'abord le Front national (FN). Il a été fondé le 5 octobre 1972 à Paris, à l'initiative d'Ordre nouveau, un mouvement nationaliste et révolutionnaire. Jean-Marie Le Pen, un ancien poujadiste, l'a présidé jusqu'en 2011.\n\nDébut 1999, les partisans de Bruno Mégret, numéro deux du parti, l'ont quitté pour créer le Mouvement national républicain (MNR). Marine Le Pen a pris la tête du FN en 2011. En juin 2018, après un vote des adhérents, il est devenu le Rassemblement national.\n\nJean-Marie Le Pen a atteint le second tour de la présidentielle en 2002. Marine Le Pen l'a atteint en 2017 et en 2022, où elle a obtenu 41,45 % des voix, le meilleur résultat du parti. Le FN a eu 35 députés en 1986 ; fin 2026, le groupe RN en compte environ 120.\n\nLe parti lui-même a été condamné : en 2024, définitivement, à 250 000 euros d'amende (affaire des « kits de campagne » des législatives de 2012) ; puis le 7 juillet 2026, en appel, à 2 millions d'euros d'amende dont 1 million avec sursis, pour avoir profité de fonds du Parlement européen détournés. Cette affaire est devant la Cour de cassation.",
+    "dates": [
+      {
+        "date": "1972-10-05",
+        "fait": "Fondation du Front national pour l'unité française, à l'initiative d'Ordre nouveau ; Jean-Marie Le Pen en devient président."
+      },
+      {
+        "date": "1986",
+        "fait": "35 députés FN entrent à l'Assemblée nationale, élus à la proportionnelle."
+      },
+      {
+        "date": "1999-01",
+        "fait": "Au congrès de Marignane, les partisans de Bruno Mégret créent un parti rival, qui deviendra le Mouvement national républicain (MNR)."
+      },
+      {
+        "date": "2002-04-21",
+        "fait": "Jean-Marie Le Pen se qualifie pour le second tour de l'élection présidentielle."
+      },
+      {
+        "date": "2011-01",
+        "fait": "Marine Le Pen succède à son père à la présidence du FN."
+      },
+      {
+        "date": "2018-06",
+        "fait": "Le FN devient le Rassemblement national, après un vote des adhérents (80,8 % de oui)."
+      },
+      {
+        "date": "2022-04-24",
+        "fait": "Au second tour de la présidentielle, Marine Le Pen obtient 41,45 % des voix face à Emmanuel Macron."
+      },
+      {
+        "date": "2026-07-07",
+        "fait": "La cour d'appel de Paris condamne le RN, en tant que parti, à 2 millions d'euros d'amende dont 1 million avec sursis (affaire des assistants parlementaires européens)."
+      }
+    ],
+    "sources": [
+      {
+        "nom": "Encyclopædia Universalis — 1er-22 juin 2018 : changement de nom du Front national",
+        "url": "https://www.universalis.fr/evenement/1er-22-juin-2018-changement-de-nom-du-front-national/",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "Encyclopædia Universalis — France, l'année politique 1999 : l'implosion du Front national",
+        "url": "https://www.universalis.fr/encyclopedie/france-l-annee-politique-1999/2-l-implosion-du-front-national/",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "Bibliothèque nationale de France — Notice d'autorité « Rassemblement national (France ; 2018-....) »",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb11993012f",
+        "date": "2019-04-02"
+      },
+      {
+        "nom": "Public Sénat — De l'activisme radical à la normalisation, retour sur les 50 ans du FN",
+        "url": "https://www.publicsenat.fr/actualites/politique/de-l-activisme-radical-a-la-normalisation-retour-sur-les-50-ans-du-fn-222269",
+        "date": "2022-10-04"
+      },
+      {
+        "nom": "franceinfo — Rassemblement national (page de présentation du parti)",
+        "url": "https://www.franceinfo.fr/politique/front-national/",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "Conseil constitutionnel — Décision n° 2022-197 PDR du 27 avril 2022 (résultats du second tour)",
+        "url": "https://www.conseil-constitutionnel.fr/decision/2022/2022197PDR.htm",
+        "date": "2022-04-27"
+      },
+      {
+        "nom": "franceinfo — La Cour de cassation valide la condamnation du RN dans l'affaire des kits de campagne",
+        "url": "https://www.franceinfo.fr/faits-divers/justice-proces/la-cour-de-cassation-valide-la-condamnation-du-rn-dans-l-affaire-des-kits-de-campagne_6613695.html",
+        "date": "2024-06-19"
+      },
+      {
+        "nom": "Cour d'appel de Paris — Communiqué de presse : décision du 7 juillet 2026, affaire dite « des assistants parlementaires du Front National »",
+        "url": "https://www.cours-appel.justice.fr/sites/default/files/2026-07/20260707%20-%20CA%20Paris%20-%20CP.pdf",
+        "date": "2026-07-07"
+      },
+      {
+        "nom": "Cour d'appel de Paris — Tableau récapitulatif des peines, arrêt du 7 juillet 2026",
+        "url": "https://www.cours-appel.justice.fr/sites/default/files/2026-07/20260707%20-%20CA%20Paris%20-%20Tableau.pdf",
+        "date": "2026-07-07"
+      },
+      {
+        "nom": "franceinfo — Si l'examen du pourvoi en cassation de Marine Le Pen se tient le 4 mars 2027, que peut-il se passer ?",
+        "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/si-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-se-tient-le-4-mars-2027-que-peut-il-se-passer-pour-la-candidate-du-rn-a-la-presidentielle_8325306.html",
+        "date": "2026-12-16"
+      }
+    ],
+    "mis_a_jour": "2026-12-21"
+  },
   "votes": [
     {
       "date": "2024-04-10",

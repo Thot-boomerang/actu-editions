@@ -116,6 +116,73 @@
       "axe": "autres"
     }
   ],
+  "histoire_parti": {
+    "parti": "Génération écologie",
+    "texte": "Génération écologie (GE) a été créé en mai 1990 autour de Brice Lalonde, alors ministre délégué à l'Environnement, avec notamment Jean-Louis Borloo, Noël Mamère, Corinne Lepage et Yves Piétrasanta. Brice Lalonde avait présidé l'association Les Amis de la Terre et avait été le candidat écologiste à la présidentielle de 1981 (4 % des voix). Il reste au gouvernement, comme ministre de l'Environnement, jusqu'en 1992.\n\nAux élections régionales de mars 1992, GE obtient 7,1 % des voix, un peu plus que les Verts (6,8 %). Le parti s'affaiblit ensuite au fil de plusieurs scissions. En 2011, il s'associe au Parti radical de gauche (PRG) dans un « Pôle radical et écologiste ».\n\nEn 2018, Delphine Batho, ancienne ministre de l'Écologie, quitte le Parti socialiste (PS) et prend la tête de GE. Elle se présente en 2021 à la primaire des écologistes pour la présidentielle de 2022, sans la gagner. Le 25 novembre 2025, elle annonce sa candidature à la présidentielle de 2027.",
+    "dates": [
+      {
+        "date": "1990-05",
+        "fait": "Création de Génération écologie autour de Brice Lalonde, ministre délégué à l'Environnement."
+      },
+      {
+        "date": "1992-03",
+        "fait": "Aux régionales, GE obtient 7,1 % des voix."
+      },
+      {
+        "date": "1992",
+        "fait": "Brice Lalonde quitte le gouvernement, où il était ministre de l'Environnement."
+      },
+      {
+        "date": "2011",
+        "fait": "GE s'associe au Parti radical de gauche dans un « Pôle radical et écologiste »."
+      },
+      {
+        "date": "2018",
+        "fait": "Delphine Batho quitte le PS et prend la tête de Génération écologie."
+      },
+      {
+        "date": "2021",
+        "fait": "Delphine Batho est candidate à la primaire des écologistes pour 2022, sans la gagner."
+      },
+      {
+        "date": "2025-11-25",
+        "fait": "Delphine Batho annonce sa candidature à la présidentielle de 2027."
+      }
+    ],
+    "sources": [
+      {
+        "nom": "Larousse — Brice Lalonde",
+        "url": "https://www.larousse.fr/encyclopedie/personnage/Brice_Lalonde/181017",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "Histoire Politique (OpenEdition) — A. Vrignon, « La candidature de Dominique Voynet à l'élection présidentielle de 1995 », n° 44",
+        "url": "https://journals.openedition.org/histoirepolitique/1082",
+        "date": "2021-06-01"
+      },
+      {
+        "nom": "Larousse, Journal de l'année 1993 — Chroniques politiques (régionales de 1992)",
+        "url": "https://www.larousse.fr/archives/journaux_annee/1993/73/chroniques_politiques",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "Public Sénat — Delphine Batho quitte le PS pour prendre la tête de Génération écologie",
+        "url": "https://www.publicsenat.fr/actualites/politique/delphine-batho-quitte-le-ps-pour-prendre-la-tete-de-generation-ecologie-85531",
+        "date": "2018-05-02"
+      },
+      {
+        "nom": "France 24 (AFP) — L'ex-ministre Delphine Batho candidate à la présidentielle",
+        "url": "https://www.france24.com/fr/info-en-continu/20251125-l-ex-ministre-delphine-batho-candidate-%C3%A0-la-pr%C3%A9sidentielle-pour-conjurer-la-rikikisation-de-l-%C3%A9cologie",
+        "date": "2025-11-25"
+      },
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déclarés ? (Delphine Batho)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-18"
+      }
+    ],
+    "mis_a_jour": "2026-12-21"
+  },
   "controverses": [
     {
       "titre": "Logement à loyer modéré à Paris (2012)",

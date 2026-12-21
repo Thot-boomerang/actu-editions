@@ -107,6 +107,46 @@
       ]
     }
   ],
+  "histoire_parti": {
+    "parti": "Équinoxe",
+    "texte": "Équinoxe a été fondé en 2021 par de jeunes étudiants et actifs. En quelques mois, une cinquantaine de bénévoles rédigent son manifeste.\n\nAux législatives de 2022, il présente des candidats à Paris, Lyon et Strasbourg. Aux élections européennes de 2024, sa liste, menée par Marine Cholley, obtient 0,29 % des voix, selon le parti. Le parti ne s'est encore présenté à aucune présidentielle. En 2026, il revendique 6 500 adhérents et 65 élus locaux après les municipales.",
+    "dates": [
+      {
+        "date": "2021",
+        "fait": "Fondation d'Équinoxe par de jeunes étudiants et actifs."
+      },
+      {
+        "date": "2022-06",
+        "fait": "Aux législatives, le parti présente des candidats à Paris, Lyon et Strasbourg."
+      },
+      {
+        "date": "2024-06-09",
+        "fait": "Aux européennes, sa liste menée par Marine Cholley obtient 0,29 % des voix, selon le parti."
+      },
+      {
+        "date": "2026-03",
+        "fait": "Après les municipales, le parti revendique 65 élus locaux."
+      }
+    ],
+    "sources": [
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déclarés ? (liste au 03/12/2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      },
+      {
+        "nom": "Équinoxe — Notre histoire (site officiel)",
+        "url": "https://parti-equinoxe.fr/notre-histoire/",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "Conseil constitutionnel — Résultats officiels du premier tour de l'élection présidentielle 2022",
+        "url": "https://presidentielle2022.conseil-constitutionnel.fr/les-communiques/resultats-du-premier-tour.html",
+        "date": "2022-04-13"
+      }
+    ],
+    "mis_a_jour": "2026-12-21"
+  },
   "positions": [
     {
       "sujet": "Institutions",

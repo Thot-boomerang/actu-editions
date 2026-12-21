@@ -105,6 +105,69 @@
       "axe": "autres"
     }
   ],
+  "histoire_parti": {
+    "parti": "Union populaire républicaine",
+    "texte": "L'Union populaire républicaine (UPR) a été fondée le 25 mars 2007 par François Asselineau, pour les 50 ans du traité de Rome, l'un des traités fondateurs de l'Europe. Inspecteur général des finances, il avait travaillé dans les cabinets de plusieurs ministres entre 1993 et 1997. En 1999, il devient porte-parole du Rassemblement pour la France (RPF), le parti de Charles Pasqua. Il est ensuite membre de l'UMP (la droite de l'époque) pendant son mandat au Conseil de Paris, puis il la quitte. Il préside l'UPR depuis sa création.\n\nEn 2012, François Asselineau ne peut pas se présenter à la présidentielle, faute de parrainages d'élus. En 2017, il en réunit 524 et obtient 0,92 % des voix. Aux européennes de 2019, la liste de l'UPR obtient 1,17 %, sans élu. En 2022, il échoue de nouveau à réunir les 500 parrainages. Le parti n'a aucun député, sénateur ou député européen.",
+    "dates": [
+      {
+        "date": "1999",
+        "fait": "François Asselineau devient porte-parole du RPF de Charles Pasqua."
+      },
+      {
+        "date": "2007-03-25",
+        "fait": "François Asselineau fonde l'UPR, pour les 50 ans du traité de Rome."
+      },
+      {
+        "date": "2012",
+        "fait": "Faute de parrainages suffisants, François Asselineau ne peut pas se présenter à la présidentielle."
+      },
+      {
+        "date": "2017-04-23",
+        "fait": "Qualifié avec 524 parrainages, François Asselineau obtient 0,92 % des voix au premier tour."
+      },
+      {
+        "date": "2019-05-26",
+        "fait": "La liste de l'UPR obtient 1,17 % aux élections européennes, sans élu."
+      },
+      {
+        "date": "2022",
+        "fait": "François Asselineau échoue de nouveau à réunir les 500 parrainages."
+      }
+    ],
+    "sources": [
+      {
+        "nom": "Questions de communication (OpenEdition) — C. Le Caroff et M. Foulot, « L'adhésion au \"complotisme\" saisie à partir du commentaire sur Facebook », n° 35",
+        "url": "https://journals.openedition.org/questionsdecommunication/19405",
+        "date": "2019-10-01"
+      },
+      {
+        "nom": "Larousse — France : vie politique depuis 1958",
+        "url": "https://www.larousse.fr/encyclopedie/divers/France%C2%A0_vie_politique_depuis_1958/186032",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "Public Sénat — Asselineau, partisan du « Frexit » et candidat inattendu à l'élection",
+        "url": "https://www.publicsenat.fr/article/politique/asselineau-partisan-du-frexit-et-candidat-inattendu-a-l-election-56898",
+        "date": "2017-03-10"
+      },
+      {
+        "nom": "franceinfo — Union populaire républicaine (UPR) : présentation du parti",
+        "url": "https://www.franceinfo.fr/politique/upr/",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "franceinfo — Européennes 2019 : les scores des listes qui ont fait moins de 5 %",
+        "url": "https://www.franceinfo.fr/elections/europeennes/resultats-europeennes-2019-quels-sont-les-scores-des-listes-qui-ont-fait-moins-de-5-en-france_3462385.html",
+        "date": "2019-05-27"
+      },
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déclarés ? (échecs de 2012 et 2022)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-18"
+      }
+    ],
+    "mis_a_jour": "2026-12-21"
+  },
   "controverses": [
     {
       "titre": "Renvoi en procès pour harcèlement sexuel et agressions sexuelles sur deux anciens collaborateurs",

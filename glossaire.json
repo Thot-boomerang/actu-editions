@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-19T08:45:00+01:00",
+  "mis_a_jour": "2026-12-21T19:38:44+01:00",
   "termes": [
     {
       "id": "49-3",
@@ -2221,6 +2221,25 @@
           "nom": "Larousse — Définitions : dépénaliser",
           "url": "https://www.larousse.fr/dictionnaires/francais/d%C3%A9p%C3%A9naliser",
           "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "avoirs-russes-geles",
+      "terme": "avoirs russes gelés",
+      "variantes": [
+        "avoirs russes",
+        "actifs russes gelés",
+        "argent russe bloqué"
+      ],
+      "definition": "Argent et biens russes bloqués dans les banques européennes depuis l'invasion de l'Ukraine : leurs propriétaires ne peuvent plus s'en servir. Le droit européen interdit pour l'instant de les saisir, mais les intérêts qu'ils rapportent servent déjà à aider l'Ukraine.",
+      "exemple": "En mars 2025, la Commission européenne estimait à 210 milliards d'euros les avoirs bancaires russes bloqués dans l'Union européenne.",
+      "theme": "international",
+      "sources": [
+        {
+          "nom": "Public Sénat — Guerre en Ukraine : 5 questions sur les avoirs russes, ces 200 milliards d'euros gelés dans les banques européennes",
+          "url": "https://www.publicsenat.fr/actualites/international/guerre-en-ukraine-5-questions-sur-les-avoirs-russes-ces-200-milliards-deuros-qui-dorment-dans-les-caisses-europeennes",
+          "date": "2025-03-10"
         }
       ]
     }

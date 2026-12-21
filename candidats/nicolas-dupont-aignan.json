@@ -192,6 +192,77 @@
       ]
     }
   ],
+  "histoire_parti": {
+    "parti": "Debout la France",
+    "texte": "Debout la France (DLF) a été créé par Nicolas Dupont-Aignan, maire de Yerres (Essonne) depuis 1995, puis député de l'Essonne. Il a d'abord été membre du RPR (Rassemblement pour la République), qu'il quitte en 1999, puis de l'UMP (Union pour un mouvement populaire), qu'il rejoint en 2002. En 2007, il rompt avec Nicolas Sarkozy sur la politique européenne et quitte l'UMP pour créer son propre parti, Debout la République. Le parti est fondé officiellement en novembre 2008.\n\nLe 12 octobre 2014, après un vote de ses adhérents (87 % pour), il prend le nom de Debout la France.\n\nNicolas Dupont-Aignan obtient 1,79 % des voix à la présidentielle de 2012, puis 4,70 % en 2017, le meilleur résultat du parti, et 2,06 % en 2022. Entre les deux tours de 2017, il soutient Marine Le Pen, qui annonce qu'il serait son Premier ministre si elle était élue.",
+    "dates": [
+      {
+        "date": "1999",
+        "fait": "Nicolas Dupont-Aignan quitte le RPR."
+      },
+      {
+        "date": "2002",
+        "fait": "Il rejoint l'UMP."
+      },
+      {
+        "date": "2007",
+        "fait": "Il quitte l'UMP, en désaccord avec Nicolas Sarkozy sur l'Europe, pour créer son propre parti, Debout la République."
+      },
+      {
+        "date": "2008-11",
+        "fait": "Fondation officielle du parti Debout la République."
+      },
+      {
+        "date": "2012",
+        "fait": "Nicolas Dupont-Aignan obtient 1,79 % des voix à la présidentielle."
+      },
+      {
+        "date": "2014-10-12",
+        "fait": "Après un vote de 87 % des adhérents, le parti devient Debout la France."
+      },
+      {
+        "date": "2017-04",
+        "fait": "Nicolas Dupont-Aignan obtient 4,70 % au premier tour, puis soutient Marine Le Pen, qui annonce qu'il serait son Premier ministre."
+      },
+      {
+        "date": "2022-04-10",
+        "fait": "Nicolas Dupont-Aignan obtient 2,06 % au premier tour de la présidentielle."
+      }
+    ],
+    "sources": [
+      {
+        "nom": "The Conversation — Paul Smith (université de Nottingham), Le Pen's PM : an 11th hour alliance to woo right-wing voters",
+        "url": "https://theconversation.com/le-pens-pm-an-11th-hour-alliance-to-woo-right-wing-voters-77037",
+        "date": "2017-05-03"
+      },
+      {
+        "nom": "Larousse — France : vie politique depuis 1958",
+        "url": "https://www.larousse.fr/encyclopedie/divers/France%C2%A0_vie_politique_depuis_1958/186032",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "franceinfo — Debout la République, le parti de Nicolas Dupont-Aignan, devient « Debout la France »",
+        "url": "https://www.franceinfo.fr/politique/debout-la-republique-le-parti-de-nicolas-dupont-aignan-devient-debout-la-france_717721.html",
+        "date": "2014-10-12"
+      },
+      {
+        "nom": "franceinfo (France 3 Nouvelle-Aquitaine) — Présidentielle : qui est Nicolas Dupont-Aignan ?",
+        "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/presidentielle-qui-est-nicolas-dupont-aignan-1234447.html",
+        "date": "2017-04-15"
+      },
+      {
+        "nom": "Conseil constitutionnel — Résultats officiels du premier tour de l'élection présidentielle 2022",
+        "url": "https://presidentielle2022.conseil-constitutionnel.fr/les-communiques/resultats-du-premier-tour.html",
+        "date": "2022-04-13"
+      },
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déclarés ? (liste au 03/12/2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      }
+    ],
+    "mis_a_jour": "2026-12-21"
+  },
   "positions": [
     {
       "sujet": "Union européenne",

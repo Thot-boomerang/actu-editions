@@ -906,6 +906,88 @@
       ]
     }
   ],
+  "histoire_parti": {
+    "parti": "Reconquête",
+    "texte": "Reconquête a été fondé en décembre 2021 par Éric Zemmour, ancien journaliste et commentateur, pour soutenir sa candidature à la présidentielle de 2022. Il est issu des « Amis d'Éric Zemmour », lancés en avril 2021. Le nom du parti est dévoilé le 5 décembre 2021, lors de son premier meeting, à Villepinte (Seine-Saint-Denis). Il attire d'anciens membres du Rassemblement national (RN), comme Marion Maréchal et Nicolas Bay, et des élus venus des Républicains (LR), comme Guillaume Peltier.\n\nÀ la présidentielle de 2022, Éric Zemmour obtient 7,07 % des voix. Aux législatives qui suivent, aucun candidat du parti n'atteint le second tour. Aux européennes de 2024, la liste menée par Marion Maréchal obtient 5,47 % et cinq sièges. Le 12 juin 2024, Éric Zemmour l'exclut du parti, après qu'elle a appelé à voter pour les candidats soutenus par le RN aux législatives.\n\nLe 4 mars 2022, le tribunal judiciaire de Paris a condamné le parti, Éric Zemmour et un de ses proches à verser 70 000 euros pour contrefaçon : son clip de candidature utilisait des extraits de films sans autorisation. Éric Zemmour avait annoncé faire appel.",
+    "dates": [
+      {
+        "date": "2021-04",
+        "fait": "Lancement des « Amis d'Éric Zemmour », dont le parti est issu."
+      },
+      {
+        "date": "2021-12-05",
+        "fait": "Au premier meeting d'Éric Zemmour, à Villepinte, le nom du parti, Reconquête, est dévoilé."
+      },
+      {
+        "date": "2022-03-04",
+        "fait": "Le tribunal judiciaire de Paris condamne le parti, Éric Zemmour et un proche à verser 70 000 euros pour contrefaçon de droits d'auteur (clip de candidature) ; un appel est annoncé."
+      },
+      {
+        "date": "2022-04-10",
+        "fait": "Éric Zemmour obtient 7,07 % des voix au premier tour de la présidentielle."
+      },
+      {
+        "date": "2022-06",
+        "fait": "Aux législatives, aucun candidat du parti n'accède au second tour."
+      },
+      {
+        "date": "2024-06-09",
+        "fait": "Aux européennes, la liste menée par Marion Maréchal obtient 5,47 % des voix et cinq sièges."
+      },
+      {
+        "date": "2024-06-12",
+        "fait": "Éric Zemmour exclut Marion Maréchal du parti, après son appel à voter pour les candidats soutenus par le RN aux législatives."
+      }
+    ],
+    "sources": [
+      {
+        "nom": "Encyclopædia Universalis — France. Élections législatives. 7-30 juin 2022",
+        "url": "https://www.universalis.fr/evenement/7-30-juin-2022-elections-legislatives/",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "franceinfo — Reconquête ! : page du parti (présentation)",
+        "url": "https://www.franceinfo.fr/politique/parti-reconquete/",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "franceinfo — Présidentielle : près de 13 000 personnes au premier meeting d'Éric Zemmour",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-pres-de-13-000-personnes-au-premier-meeting-d-eric-zemmour_4870505.html",
+        "date": "2021-12-05"
+      },
+      {
+        "nom": "franceinfo — Eric Zemmour condamné pour « contrefaçon de droits d'auteur » dans son clip d'annonce de candidature",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/eric-zemmour-condamne-pour-contrefacon-de-droits-d-auteur-dans-son-clip-d-annonce-de-candidature_4991810.html",
+        "date": "2022-03-04"
+      },
+      {
+        "nom": "France 24 (AFP) — Clip de campagne : Eric Zemmour condamné pour « contrefaçon de droits d'auteur »",
+        "url": "https://www.france24.com/fr/info-en-continu/20220304-clip-de-campagne-eric-zemmour-condamn%C3%A9-pour-contrefa%C3%A7on-de-droits-d-auteur",
+        "date": "2022-03-04"
+      },
+      {
+        "nom": "Conseil constitutionnel — Résultats officiels du premier tour de l'élection présidentielle 2022",
+        "url": "https://presidentielle2022.conseil-constitutionnel.fr/les-communiques/resultats-du-premier-tour.html",
+        "date": "2022-04-13"
+      },
+      {
+        "nom": "franceinfo — Résultats des européennes 2024 : la liste Reconquête recueille 5,47 % des voix",
+        "url": "https://www.franceinfo.fr/elections/resultats-des-europeennes-2024-la-liste-reconquete-recueille-5-5-des-voix-selon-notre-estimation-ipsos_6584664.html",
+        "date": "2024-06-09"
+      },
+      {
+        "nom": "franceinfo — Élections législatives 2024 : Eric Zemmour annonce exclure Marion Maréchal de son parti, Reconquête",
+        "url": "https://www.franceinfo.fr/elections/legislatives/elections-legislatives-2024-eric-zemmour-annonce-exclure-marion-marechal-de-son-parti-reconquete_6601212.html",
+        "date": "2024-06-13"
+      },
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déclarés ? (liste au 03/12/2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      }
+    ],
+    "mis_a_jour": "2026-12-21"
+  },
   "positions": [
     {
       "sujet": "Immigration et « remigration »",

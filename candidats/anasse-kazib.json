@@ -122,6 +122,43 @@
       "axe": "autres"
     }
   ],
+  "histoire_parti": {
+    "parti": "Révolution permanente",
+    "texte": "Révolution permanente est né en 2022 d'une scission avec le Nouveau Parti anticapitaliste (NPA). Ses militants formaient auparavant un courant à l'intérieur du NPA, qui est devenu indépendant.\n\nLe parti ne s'est encore présenté à aucune présidentielle. En 2022, Anasse Kazib, cheminot et syndicaliste, a voulu être candidat, mais il n'a réuni que 160 parrainages d'élus, sur les 500 nécessaires.",
+    "dates": [
+      {
+        "date": "2022",
+        "fait": "Naissance de Révolution permanente, d'une scission avec le Nouveau Parti anticapitaliste (NPA)."
+      },
+      {
+        "date": "2022",
+        "fait": "Anasse Kazib ne réunit que 160 parrainages d'élus sur les 500 nécessaires pour se présenter à la présidentielle."
+      }
+    ],
+    "sources": [
+      {
+        "nom": "franceinfo — Présidentielle 2027 : le cheminot Anasse Kazib annonce sa candidature",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-le-cheminot-anasse-kazib-annonce-sa-candidature_8040020.html",
+        "date": "2026-06-01"
+      },
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déclarés ? (liste au 03/12/2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      },
+      {
+        "nom": "ICI — Présidentielle 2027 : qui sont les candidats déclarés ?",
+        "url": "https://www.ici.fr/infos/politique/presidentielle-2027-qui-sont-les-candidats-declares-1598133",
+        "date": "2026-12-14"
+      },
+      {
+        "nom": "Conseil constitutionnel — Résultats officiels du premier tour de l'élection présidentielle 2022",
+        "url": "https://presidentielle2022.conseil-constitutionnel.fr/les-communiques/resultats-du-premier-tour.html",
+        "date": "2022-04-13"
+      }
+    ],
+    "mis_a_jour": "2026-12-21"
+  },
   "controverses": [
     {
       "titre": "Poursuites pour « apologie du terrorisme » après des messages publiés le 7 octobre 2023",

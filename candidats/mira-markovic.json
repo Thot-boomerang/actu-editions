@@ -68,6 +68,69 @@
       "axe": "autres"
     }
   ],
+  "histoire_parti": {
+    "parti": "Parti animaliste",
+    "texte": "Le Parti animaliste a été lancé en novembre 2016, lors d'une conférence de presse à Paris. Parmi ses fondateurs figurent Hélène Thouy et Mira Markovic, une ancienne psychologue.\n\nAux législatives de 2017, il présente 147 candidats. Aux européennes de 2019, il obtient environ 2,2 % des voix. En 2022, sa candidate, Hélène Thouy, n'obtient pas les 500 parrainages d'élus nécessaires pour se présenter à la présidentielle. En juin 2024, après la dissolution de l'Assemblée nationale, le parti, endetté, ne présente pas de candidats aux législatives. Aux municipales de mars 2026, 28 de ses candidats sont élus dans 27 communes, selon le parti.",
+    "dates": [
+      {
+        "date": "2016-11",
+        "fait": "Lancement du parti lors d'une conférence de presse à Paris."
+      },
+      {
+        "date": "2017-06",
+        "fait": "Aux législatives, le parti présente 147 candidats."
+      },
+      {
+        "date": "2019-05-26",
+        "fait": "Aux européennes, la liste du parti obtient environ 2,2 % des voix."
+      },
+      {
+        "date": "2022",
+        "fait": "Hélène Thouy, candidate du parti, n'obtient pas les 500 parrainages nécessaires pour se présenter à la présidentielle."
+      },
+      {
+        "date": "2024-06",
+        "fait": "Après la dissolution de l'Assemblée nationale, le parti, endetté par la campagne européenne, ne présente pas de candidats aux législatives."
+      },
+      {
+        "date": "2026-03",
+        "fait": "Aux municipales, 28 candidats du parti sont élus dans 27 communes, selon le parti."
+      }
+    ],
+    "sources": [
+      {
+        "nom": "The Conversation — Turquoise Samantha Simon (docteure en science politique, université de Lorraine), Les petits partis politiques, grands perdants de la dissolution ?",
+        "url": "https://theconversation.com/les-petits-partis-politiques-grands-perdants-de-la-dissolution-233358",
+        "date": "2024-06-27"
+      },
+      {
+        "nom": "Vie publique (La Documentation française) — Doc en poche « Les animaux ont-ils des droits ? », extrait",
+        "url": "https://www.vie-publique.fr/files/2022-10/9782111576414_Extrait.pdf",
+        "date": "2022-09-08"
+      },
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déclarés ? (liste au 03/12/2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      },
+      {
+        "nom": "Parti animaliste — Foire aux questions (site officiel)",
+        "url": "https://parti-animaliste.fr/faq",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "Parti animaliste — Mira Markovic 2027 (site officiel)",
+        "url": "https://parti-animaliste.fr/mira-markovic-2027",
+        "date": "2026-12-15"
+      },
+      {
+        "nom": "Parti animaliste — Congrès des 10 ans du Parti animaliste : un mouvement politique est né (communiqué)",
+        "url": "https://parti-animaliste.fr/news/communique-de-presse/congres-des-10-ans-du-parti-animaliste-un-mouvement-politique-est-ne",
+        "date": "2026-10-22"
+      }
+    ],
+    "mis_a_jour": "2026-12-21"
+  },
   "controverses": [],
   "controverses_verifiees": true,
   "sources": [

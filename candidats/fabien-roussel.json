@@ -257,6 +257,72 @@
       ]
     }
   ],
+  "histoire_parti": {
+    "parti": "Parti communiste français",
+    "texte": "Le Parti communiste français (PCF) est né le 29 décembre 1920, au congrès de Tours. Ce jour-là, la majorité des membres de la SFIO (Section française de l'Internationale ouvrière, le parti socialiste de l'époque) vote l'adhésion à l'Internationale communiste, fondée à Moscou en 1919. Le nouveau parti s'appelle d'abord Section française de l'Internationale communiste (SFIC). Il est porté par l'aile gauche des socialistes (Fernand Loriot, Boris Souvarine, Paul Vaillant-Couturier), avec l'appui de Marcel Cachin et Ludovic-Oscar Frossard.\n\nIl prend le nom de Parti communiste en 1922. Il est dissous le 26 septembre 1939.\n\nEn novembre 1946, il est le premier parti de France, avec 28,6 % des voix et 169 députés. Des ministres communistes participent au gouvernement de 1944 à 1947, de 1981 à 1984 et de 1997 à 2002. Son meilleur résultat à une présidentielle est 21,27 % des voix, obtenu par Jacques Duclos en 1969.",
+    "dates": [
+      {
+        "date": "1920-12-29",
+        "fait": "Au congrès de Tours, la majorité de la SFIO vote l'adhésion à l'Internationale communiste : naissance de la Section française de l'Internationale communiste (SFIC)."
+      },
+      {
+        "date": "1922",
+        "fait": "Le parti prend officiellement le nom de Parti communiste."
+      },
+      {
+        "date": "1939-09-26",
+        "fait": "Le parti est dissous."
+      },
+      {
+        "date": "1946-11",
+        "fait": "Aux législatives, il obtient 28,6 % des voix et 169 députés : il est le premier parti de France."
+      },
+      {
+        "date": "1947-05-04",
+        "fait": "Le président du Conseil Paul Ramadier révoque les ministres communistes, au gouvernement depuis 1944."
+      },
+      {
+        "date": "1969-06-01",
+        "fait": "Jacques Duclos obtient 21,27 % des voix au premier tour de la présidentielle, le meilleur résultat du parti."
+      },
+      {
+        "date": "1981-06",
+        "fait": "Quatre ministres communistes entrent dans le gouvernement de Pierre Mauroy ; le parti en sort en juillet 1984."
+      },
+      {
+        "date": "1997",
+        "fait": "Le PCF entre dans le gouvernement de Lionel Jospin, jusqu'en 2002."
+      }
+    ],
+    "sources": [
+      {
+        "nom": "Larousse — PCF (Parti communiste français)",
+        "url": "https://www.larousse.fr/encyclopedie/divers/PCF/114255",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "Encyclopædia Universalis — PCF (Parti communiste français), parti politique (partie en accès libre)",
+        "url": "https://www.universalis.fr/encyclopedie/pcf-parti-communiste-francais-parti-politique/",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "franceinfo (France 3 Centre-Val de Loire) — Le Congrès de Tours a 100 ans : l'inévitable scission de la gauche française (3/3)",
+        "url": "https://france3-regions.franceinfo.fr/centre-val-de-loire/indre-loire/congres-tours-100-ans-inevitable-scission-gauche-francaise-33-1909036.html",
+        "date": "2020-12-27"
+      },
+      {
+        "nom": "Conseil constitutionnel — Décision n° 69-20 PDR du 3 juin 1969 (résultats du premier tour de l'élection présidentielle)",
+        "url": "https://www.conseil-constitutionnel.fr/decision/1969/6920PDR.htm",
+        "date": "1969-06-03"
+      },
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déclarés ? (liste au 03/12/2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      }
+    ],
+    "mis_a_jour": "2026-12-21"
+  },
   "positions": [
     {
       "sujet": "Salaires",

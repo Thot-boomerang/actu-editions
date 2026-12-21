@@ -752,6 +752,56 @@
       ]
     }
   ],
+  "histoire_parti": {
+    "parti": "Place publique",
+    "texte": "Place publique a été fondé fin 2018, notamment à l'initiative de Raphaël Glucksmann, Claire Nouvian et Diana Filippova. Les deux fondatrices ont quitté le mouvement en 2019. Raphaël Glucksmann et Aurore Lalucq en sont aujourd'hui coprésidents.\n\nAux élections européennes, il présente des listes communes avec le Parti socialiste (PS), menées par Raphaël Glucksmann. En 2019, la liste obtient 6,2 % des voix et 5 sièges. En 2024, elle obtient 13,83 % des voix et 13 sièges.\n\nLe parti n'avait pas de candidat à la présidentielle de 2022. En 2026, il revendique plus de 28 000 adhérents et compte un député, un sénateur et trois députés européens.",
+    "dates": [
+      {
+        "date": "2018",
+        "fait": "Fondation de Place publique, notamment par Raphaël Glucksmann, Claire Nouvian et Diana Filippova."
+      },
+      {
+        "date": "2019",
+        "fait": "Claire Nouvian et Diana Filippova quittent le mouvement."
+      },
+      {
+        "date": "2019-05-26",
+        "fait": "Aux européennes, la liste commune PS-Place publique menée par Raphaël Glucksmann obtient 6,2 % des voix et 5 sièges."
+      },
+      {
+        "date": "2024-06-09",
+        "fait": "Aux européennes, la liste PS-Place publique menée par Raphaël Glucksmann obtient 13,83 % des voix et 13 sièges."
+      }
+    ],
+    "sources": [
+      {
+        "nom": "Encyclopædia Universalis — Élections européennes du 26 mai 2019 (événement)",
+        "url": "https://www.universalis.fr/evenement/26-mai-2019-elections-europeennes/",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "franceinfo — Place publique : page du parti (présentation)",
+        "url": "https://www.franceinfo.fr/politique/place-publique/",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "franceinfo — Résultats des européennes 2024 : le RN réalise un score historique (31,37 %), le camp présidentiel à 14,6 %, talonné par le PS",
+        "url": "https://www.franceinfo.fr/elections/europeennes/resultats-des-europeennes-2024-le-rassemblement-national-a-un-niveau-historique-avec-31-5-des-voix-le-camp-presidentiel-a-seulement-15-2-talonne-par-le-ps-14-selon-notre-estimation-ipsos_6572705.html",
+        "date": "2024-06-09"
+      },
+      {
+        "nom": "Conseil constitutionnel — Résultats officiels du premier tour de l'élection présidentielle 2022",
+        "url": "https://presidentielle2022.conseil-constitutionnel.fr/les-communiques/resultats-du-premier-tour.html",
+        "date": "2022-04-13"
+      },
+      {
+        "nom": "franceinfo — Présidentielle 2027 : qui sont les candidats déclarés ? (liste au 03/12/2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-03"
+      }
+    ],
+    "mis_a_jour": "2026-12-21"
+  },
   "votes": [
     {
       "date": "2023-02-14",

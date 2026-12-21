@@ -120,6 +120,82 @@
       "axe": "international"
     }
   ],
+  "histoire_parti": {
+    "parti": "Parti socialiste",
+    "texte": "Le Parti socialiste (PS) a été fondé en 1969 pour succéder à la SFIO (Section française de l'Internationale ouvrière), l'ancien parti socialiste, rejointe par plusieurs clubs de gauche. En juin 1971, au congrès d'Épinay, la Convention des institutions républicaines (CIR), le mouvement de François Mitterrand, l'a rejoint, et Mitterrand en a pris la direction.\n\nEn novembre 2008, Jean-Luc Mélenchon l'a quitté pour fonder le Parti de gauche.\n\nFrançois Mitterrand a été élu président en 1981, puis réélu en 1988 avec 54,02 % des voix au second tour, le meilleur résultat du parti. François Hollande a été élu en 2012 avec 51,63 %. Le PS a été au gouvernement de 1981 à 1986, de 1988 à 1993, de 1997 à 2002 et de 2012 à 2017. En 2012, il avait 295 députés, soit à lui seul la majorité absolue. En 2022, sa candidate, Anne Hidalgo, a obtenu 1,75 % des voix. Fin 2026, le groupe socialiste compte 68 députés.",
+    "dates": [
+      {
+        "date": "1969-05",
+        "fait": "Au congrès d'Alfortville, la SFIO et plusieurs clubs donnent naissance au nouveau Parti socialiste."
+      },
+      {
+        "date": "1971-06",
+        "fait": "Congrès d'Épinay : la Convention des institutions républicaines rejoint le PS et François Mitterrand en devient le premier secrétaire."
+      },
+      {
+        "date": "1981-05",
+        "fait": "François Mitterrand est élu président de la République ; le PS entre au gouvernement de Pierre Mauroy."
+      },
+      {
+        "date": "1988-05-08",
+        "fait": "François Mitterrand est réélu avec 54,02 % des voix au second tour."
+      },
+      {
+        "date": "1997-06",
+        "fait": "Après les législatives, Lionel Jospin devient Premier ministre d'une cohabitation, jusqu'en 2002."
+      },
+      {
+        "date": "2008-11",
+        "fait": "Jean-Luc Mélenchon quitte le PS et fonde le Parti de gauche."
+      },
+      {
+        "date": "2012-05-06",
+        "fait": "François Hollande est élu président avec 51,63 % des voix ; en juin, le PS obtient 295 députés."
+      },
+      {
+        "date": "2022-04-10",
+        "fait": "Anne Hidalgo, candidate du PS, obtient 1,75 % des voix au premier tour de la présidentielle."
+      }
+    ],
+    "sources": [
+      {
+        "nom": "Encyclopédie Larousse — PS, sigle de Parti socialiste",
+        "url": "https://www.larousse.fr/encyclopedie/divers/PS/144648",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "Encyclopædia Universalis — Jean-Luc Mélenchon : le dissident",
+        "url": "https://www.universalis.fr/encyclopedie/jean-luc-melenchon/2-le-dissident/",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "INA — Congrès d'Épinay : il y a 50 ans, les socialistes s'unissent derrière François Mitterrand",
+        "url": "https://www.ina.fr/ina-eclaire-actu/congres-d-epinay-il-y-a-50-ans-les-socialistes-s-unissent-derriere-francois-mitterrand",
+        "date": "2021-06-11"
+      },
+      {
+        "nom": "franceinfo — Le Parti socialiste : 1971-2014 ? (Histoires d'info, Thomas Snégaroff)",
+        "url": "https://www.franceinfo.fr/replay-radio/histoires-d-info/le-parti-socialiste-1971-2014_1767861.html",
+        "date": "2014-10-23"
+      },
+      {
+        "nom": "franceinfo — Parti socialiste (page de présentation du parti)",
+        "url": "https://www.franceinfo.fr/politique/ps/",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "Élysée — Proclamation des résultats du scrutin du 8 mai 1988 par le Conseil constitutionnel",
+        "url": "https://www.elysee.fr/la-presidence/proclamation-des-resultats-du-scrutin-du-8-mai-198",
+        "date": "1988-05-11"
+      },
+      {
+        "nom": "Conseil constitutionnel — Décision n° 2022-195 PDR du 13 avril 2022 (résultats du premier tour)",
+        "url": "https://www.conseil-constitutionnel.fr/decision/2022/2022195PDR.htm",
+        "date": "2022-04-13"
+      }
+    ],
+    "mis_a_jour": "2026-12-21"
+  },
   "controverses": [
     {
       "titre": "Propos sur la justice dans le livre « Un président ne devrait pas dire ça… » (2016)",

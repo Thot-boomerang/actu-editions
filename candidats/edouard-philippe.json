@@ -1185,6 +1185,61 @@
       ]
     }
   ],
+  "histoire_parti": {
+    "parti": "Horizons",
+    "texte": "Horizons a été fondé le 9 octobre 2021 par Édouard Philippe. Celui-ci était un cadre des Républicains (LR), le parti de droite, quand Emmanuel Macron l'a nommé Premier ministre ; il l'est resté de 2017 à 2020, puis a quitté LR. Horizons a rejoint la majorité présidentielle d'Emmanuel Macron.\n\nLe parti a été créé en 2021 : il ne s'est encore jamais présenté à une présidentielle. Édouard Philippe, qui a annoncé sa candidature en septembre 2024, est son premier candidat.\n\nAprès la dissolution de l'Assemblée en 2024, Horizons a gardé le même nombre de députés. En octobre 2025, il a dit soutenir le second gouvernement de Sébastien Lecornu sans y participer officiellement. Fin 2026, le groupe Horizons et indépendants compte 35 députés, dont 28 membres du parti.",
+    "dates": [
+      {
+        "date": "2017-05-15",
+        "fait": "Édouard Philippe, alors cadre des Républicains, est nommé Premier ministre par Emmanuel Macron ; il le reste jusqu'en 2020."
+      },
+      {
+        "date": "2021-10-09",
+        "fait": "Édouard Philippe fonde Horizons, qui rejoint la majorité présidentielle."
+      },
+      {
+        "date": "2024-09-03",
+        "fait": "Édouard Philippe annonce sa candidature à la présidentielle, la première d'Horizons."
+      },
+      {
+        "date": "2025-10",
+        "fait": "Horizons annonce soutenir le second gouvernement de Sébastien Lecornu « sans participation » officielle."
+      }
+    ],
+    "sources": [
+      {
+        "nom": "Encyclopædia Universalis — Édouard Philippe",
+        "url": "https://www.universalis.fr/encyclopedie/edouard-philippe/",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "franceinfo — Horizons (page de présentation du parti)",
+        "url": "https://www.franceinfo.fr/politique/horizons/",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "franceinfo — Présidentielle 2027 : Édouard Philippe se déclare candidat et acte sa rupture avec Emmanuel Macron",
+        "url": "https://www.franceinfo.fr/politique/edouard-philippe/presidentielle-2027-edouard-philippe-se-declare-candidat-et-acte-sa-rupture-avec-emmanuel-macron_6762466.html",
+        "date": "2024-09-03"
+      },
+      {
+        "nom": "France 24 — En pleine crise politique, Édouard Philippe annonce sa candidature à l'Élysée",
+        "url": "https://www.france24.com/fr/france/20240903-en-pleine-crise-politique-%C3%A9douard-philippe-annonce-sa-candidature-%C3%A0-l-%C3%A9lys%C3%A9e",
+        "date": "2024-09-03"
+      },
+      {
+        "nom": "Public Sénat — Édouard Philippe candidat à la présidentielle : « Ce que je proposerai sera massif »",
+        "url": "https://www.publicsenat.fr/actualites/politique/edouard-philippe-candidat-a-la-presidentielle-ce-que-je-proposerai-sera-massif",
+        "date": "2024-09-04"
+      },
+      {
+        "nom": "franceinfo — Des profils techniques, des personnalités LR malgré les consignes du parti... Ce qu'il faut retenir du nouveau gouvernement de Sébastien Lecornu",
+        "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/des-profils-techniques-des-personnalites-lr-malgre-les-consignes-du-parti-ce-qu-il-faut-retenir-du-nouveau-gouvernement-de-sebastien-lecornu_7548397.html",
+        "date": "2025-10-12"
+      }
+    ],
+    "mis_a_jour": "2026-12-21"
+  },
   "votes": [
     {
       "date": "2012-10-09",

@@ -95,6 +95,62 @@
       "axe": "autres"
     }
   ],
+  "histoire_parti": {
+    "parti": "Lutte ouvrière",
+    "texte": "Lutte ouvrière (LO) descend d'un petit groupe trotskiste (le trotskisme est un courant du communisme révolutionnaire) né en 1936, devenu l'Union communiste en 1939. En 1956 est créé le groupe Voix ouvrière.\n\nAprès les événements de mai 1968, le pouvoir dissout Voix ouvrière. Le groupe continue sous le nom de son nouveau journal, Lutte ouvrière, lancé en juin 1968.\n\nEn 1974, LO est le premier parti à présenter une femme à la présidentielle : Arlette Laguiller (2,33 %). Elle se présente six fois, jusqu'en 2007. Son meilleur score, 5,72 % des voix, date de 2002. En 1999, une liste commune avec la Ligue communiste révolutionnaire (LCR) obtient cinq sièges au Parlement européen, dont trois pour LO.\n\nDepuis décembre 2008, la porte-parole du parti est Nathalie Arthaud. Candidate en 2012, 2017 et 2022, elle a obtenu entre 0,56 % et 0,64 % des voix.",
+    "dates": [
+      {
+        "date": "1936",
+        "fait": "Naissance du petit groupe trotskiste dont descend Lutte ouvrière."
+      },
+      {
+        "date": "1939",
+        "fait": "Ce groupe prend le nom d'Union communiste."
+      },
+      {
+        "date": "1956",
+        "fait": "Création du groupe Voix ouvrière."
+      },
+      {
+        "date": "1968-06",
+        "fait": "Après la dissolution de Voix ouvrière, le groupe continue sous le nom de son journal, Lutte ouvrière."
+      },
+      {
+        "date": "1974",
+        "fait": "Arlette Laguiller est la première femme candidate à une présidentielle (2,33 %)."
+      },
+      {
+        "date": "1999",
+        "fait": "Une liste commune LO-LCR obtient cinq députés européens, dont trois de LO."
+      },
+      {
+        "date": "2002-04-21",
+        "fait": "Arlette Laguiller obtient 5,72 % des voix, le meilleur score du parti à une présidentielle."
+      },
+      {
+        "date": "2008-12",
+        "fait": "Nathalie Arthaud succède à Arlette Laguiller comme porte-parole."
+      }
+    ],
+    "sources": [
+      {
+        "nom": "Larousse — Lutte ouvrière (LO)",
+        "url": "https://www.larousse.fr/encyclopedie/divers/LO/103133",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "franceinfo — Lutte ouvrière (LO) : présentation du parti",
+        "url": "https://www.franceinfo.fr/politique/lutte-ouvriere/",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "Conseil constitutionnel — Élection présidentielle 2002 : résultats du 1er tour",
+        "url": "https://www.conseil-constitutionnel.fr/election-presidentielle-2002/resultats-du-1er-tour",
+        "date": "2026-12-21"
+      }
+    ],
+    "mis_a_jour": "2026-12-21"
+  },
   "controverses": [],
   "controverses_verifiees": true,
   "sources": [

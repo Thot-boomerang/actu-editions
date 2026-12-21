@@ -127,6 +127,59 @@
       "axe": "ecologie"
     }
   ],
+  "histoire_parti": {
+    "parti": "Mouvement écologiste indépendant",
+    "texte": "Le Mouvement écologiste indépendant (MEI) est né en 1994 d'une scission des Verts, le principal parti écologiste de l'époque. Son fondateur est Antoine Waechter. En 1986, son courant avait pris la direction des Verts et leur avait fait adopter la ligne « ni droite ni gauche ». À la présidentielle de 1988, il avait obtenu 3,78 % des voix.\n\nLe parti n'a jamais réussi à se présenter à une présidentielle : Antoine Waechter a renoncé en 2017 et en 2022, faute d'avoir réuni les 500 signatures d'élus nécessaires.\n\nPour 2027, le MEI a désigné Erwan Rohou comme candidat, fin août 2026 ; Antoine Waechter dirige sa campagne.",
+    "dates": [
+      {
+        "date": "1986",
+        "fait": "Une nouvelle majorité, dominée par Antoine Waechter, prend la direction des Verts ; le « ni droite ni gauche » devient leur position officielle."
+      },
+      {
+        "date": "1988",
+        "fait": "Antoine Waechter obtient 3,78 % des voix à l'élection présidentielle."
+      },
+      {
+        "date": "1994",
+        "fait": "Création du MEI, issu d'une scission des Verts, autour d'Antoine Waechter."
+      },
+      {
+        "date": "2017",
+        "fait": "Antoine Waechter renonce à la présidentielle, faute de parrainages suffisants."
+      },
+      {
+        "date": "2022",
+        "fait": "Antoine Waechter renonce de nouveau, faute de parrainages suffisants."
+      },
+      {
+        "date": "2026-08",
+        "fait": "Le MEI désigne Erwan Rohou comme candidat à la présidentielle de 2027."
+      }
+    ],
+    "sources": [
+      {
+        "nom": "Encyclopædia Universalis — Les Verts (France)",
+        "url": "https://www.universalis.fr/encyclopedie/les-verts-france/",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "France 3 Bretagne — Qui est ce Breton candidat à l'élection présidentielle ?",
+        "url": "https://france3-regions.franceinfo.fr/bretagne/morbihan/vannes/qui-est-ce-breton-candidat-a-l-election-presidentielle-3460547.html",
+        "date": "2026-12-04"
+      },
+      {
+        "nom": "Info du jour — Le Mouvement écologiste indépendant a désigné son candidat à la présidentielle",
+        "url": "https://infodujour.fr/politique/elections/presidentielles/86679-le-mouvement-ecologiste-independant-a-designe-son-candidat-a-la-presidentielle",
+        "date": "2026-09-02"
+      },
+      {
+        "nom": "Mouvement écologiste indépendant (site du parti) — L'histoire du MEI",
+        "url": "https://les-ecologistes-mei.org/lhistoire-du-mei/",
+        "date": "2026-12-21"
+      }
+    ],
+    "mis_a_jour": "2026-12-21"
+  },
   "controverses": [],
   "controverses_verifiees": true,
   "sources": [

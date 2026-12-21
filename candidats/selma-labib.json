@@ -95,6 +95,46 @@
       "axe": "autres"
     }
   ],
+  "histoire_parti": {
+    "parti": "NPA-Révolutionnaires",
+    "texte": "Le NPA-Révolutionnaires (NPA-R) est issu du NPA (Nouveau Parti anticapitaliste). En décembre 2022, au congrès du NPA à Saint-Denis, une partie de la direction est partie avant les votes : le NPA s'est alors divisé en deux partis. Ceux qui sont restés ont continué sous le nom de NPA, devenu NPA-Révolutionnaires ; les autres ont formé le NPA-Anticapitaliste, avec Olivier Besancenot et Philippe Poutou.\n\nAvant cette scission, le NPA avait présenté Philippe Poutou à la présidentielle ; en 2022, il avait obtenu 0,77 % des voix.\n\nSous son nom actuel, le NPA-R ne s'est encore jamais présenté à une présidentielle. Aux européennes de 2024, sa liste, menée par Selma Labib, a obtenu 0,15 % des voix. Pour 2027, il a proposé une campagne commune à Lutte ouvrière, qui a refusé, puis a choisi Selma Labib comme candidate en juin 2026.",
+    "dates": [
+      {
+        "date": "2022-04-10",
+        "fait": "Philippe Poutou, candidat du NPA, obtient 0,77 % des voix au premier tour de la présidentielle."
+      },
+      {
+        "date": "2022-12-11",
+        "fait": "Au congrès de Saint-Denis, une partie de la direction quitte le NPA avant les votes ; le parti se divise en deux."
+      },
+      {
+        "date": "2024-06",
+        "fait": "Aux européennes, la liste du NPA-Révolutionnaires menée par Selma Labib obtient 0,15 % des voix."
+      },
+      {
+        "date": "2026-06",
+        "fait": "Après le refus de Lutte ouvrière d'une campagne commune, le NPA-R désigne Selma Labib comme candidate pour 2027."
+      }
+    ],
+    "sources": [
+      {
+        "nom": "Le Télégramme (avec AFP), repris par le NPA-R — Présidentielle 2027 : Selma Labib, conductrice de bus, sera la candidate du parti d'extrême gauche NPA-Révolutionnaires",
+        "url": "https://npa-revolutionnaires.org/articles/dans-le-telegramme-presidentielle-2027-selma-labib-conductrice-de-bus-sera-la-candidate-du-parti-dextreme-gauche-npa-revolutionnaires",
+        "date": "2026-06-17"
+      },
+      {
+        "nom": "NPA-Révolutionnaires (site officiel) — À propos (déclaration sur le congrès de décembre 2022)",
+        "url": "https://npa-revolutionnaires.org/a-propos",
+        "date": "2026-12-21"
+      },
+      {
+        "nom": "Conseil constitutionnel — Décision n° 2022-195 PDR du 13 avril 2022 (résultats du premier tour)",
+        "url": "https://www.conseil-constitutionnel.fr/decision/2022/2022195PDR.htm",
+        "date": "2022-04-13"
+      }
+    ],
+    "mis_a_jour": "2026-12-21"
+  },
   "controverses": [],
   "controverses_verifiees": true,
   "sources": [
