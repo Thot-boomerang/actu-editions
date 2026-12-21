@@ -1,9 +1,166 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-20T19:50:24+01:00",
+  "genere_le": "2026-12-21T06:30:39+01:00",
   "fenetre_jours": 30,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2026-12-21-textes-avant-presidentielle",
+      "rubrique": "campagne",
+      "importance": 3,
+      "titre": "Avant la présidentielle, quels projets de loi reste-t-il à examiner au Parlement ?",
+      "chapo": "Le gouvernement de Sébastien Lecornu a mis plusieurs textes à l'agenda de l'Assemblée après l'adoption du budget, mais la session s'arrête le 28 février.",
+      "resume": "Le budget a été adopté vendredi 18 décembre sans que le gouvernement soit censuré. Selon franceinfo, **Sébastien Lecornu** devrait rester Premier ministre jusqu'à la présidentielle.\n\nLa session à l'Assemblée nationale se termine **le 28 février**, pour laisser place à la campagne. L'agenda est connu jusqu'à fin janvier ; pour la suite, « ce n'est pas arbitré », dit l'entourage du ministre chargé des Relations avec le Parlement.\n\nLe projet de loi sur **l'interdiction des réseaux sociaux aux moins de 15 ans** a été présenté en Conseil des ministres le 17 décembre. Il sera examiné à l'Assemblée le 18 janvier. Entrée en vigueur espérée : 1er avril pour les nouveaux comptes, 1er août pour tous.\n\nLe projet de loi « casseurs-payeurs », adopté fin octobre au Sénat, sera examiné au Parlement **en février**, a annoncé Sébastien Lecornu.",
+      "pour_comprendre": "Un projet de loi est un texte proposé par le gouvernement ; le Parlement (Assemblée nationale et Sénat) le discute et le vote. Avant une élection présidentielle, le temps disponible se réduit : le gouvernement doit choisir les textes qu'il veut faire adopter en priorité.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Interdiction des réseaux sociaux aux moins de 15 ans, lutte contre le racisme et l'antisémitisme… Quels textes reste-t-il à examiner avant la présidentielle ?",
+          "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-lutte-contre-le-racisme-et-l-antisemitisme-quels-textes-reste-t-il-a-examiner-avant-la-presidentielle_8336586.html",
+          "date": "2026-12-21"
+        }
+      ],
+      "publie_le": "2026-12-21T05:54:56+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-21-0655",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-21-malaisie-barisan",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 3,
+      "titre": "Malaisie : une coalition clé retire son soutien au gouvernement d'Anwar Ibrahim",
+      "chapo": "Le Barisan Nasional, mené par l'UMNO, accuse le Premier ministre d'avoir violé l'accord de 2022. Ses ministres démissionnent.",
+      "resume": "Lundi 21 décembre, la coalition **Barisan Nasional** a annoncé qu'elle ne soutenait plus le gouvernement d'union nationale du Premier ministre malaisien Anwar Ibrahim, formé quatre ans plus tôt, et qu'elle avait « perdu confiance » en lui.\n\nElle l'accuse d'avoir violé l'accord conclu en 2022. **Tous ses ministres et ministres délégués** ont décidé de démissionner, selon la coalition.\n\nSelon le journal local The Edge, cité par l'AFP, le gouvernement garderait la majorité au Parlement, mais avec une marge plus étroite.\n\nLa chercheuse Bridget Welsh a dit à l'AFP : « Il faut voir comment la situation va évoluer. Ce n'est pas une crise. »",
+      "pour_comprendre": "En 2022, Anwar Ibrahim est arrivé en tête aux législatives sans obtenir seul la majorité. Il a dû s'allier au Barisan Nasional, dirigé par le parti UMNO, pour former un gouvernement d'union nationale.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (AFP) — Malaisie : une coalition clé retire son soutien au gouvernement d'Anwar Ibrahim",
+          "url": "https://www.lefigaro.fr/international/malaisie-une-coalition-cle-retire-son-soutien-au-gouvernement-d-anwar-ibrahim-20261221",
+          "date": "2026-12-21"
+        }
+      ],
+      "publie_le": "2026-12-21T05:52:57+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Kuala Lumpur, Malaisie",
+        "lat": 3.14,
+        "lon": 101.69,
+        "zoom": 8
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-21-0655",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-21-macron-liban-noel",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 1,
+      "titre": "Liban : Emmanuel Macron passe son dernier Noël de président auprès des Casques bleus français",
+      "chapo": "Le chef de l'État est attendu lundi 21 décembre auprès du contingent français de la Finul, dont le mandat expire le 31 décembre, dans un climat tendu entre le Hezbollah et les autorités.",
+      "resume": "Emmanuel Macron est attendu **lundi 21 décembre** auprès des soldats français de la Finul, la force de l'ONU au Liban. Il doit assister à des démonstrations militaires et partager un dîner de Noël avec eux, selon 20 Minutes.\n\nLe contingent français compte environ **700 soldats**, d'après une source proche du dossier citée par 20 Minutes. L'Élysée n'avait pas annoncé officiellement le déplacement.\n\nLa visite suit de peu la manifestation du Hezbollah à Beyrouth, dimanche 20 décembre. Un homme a été tué par balle, le premier mort depuis le début de la contestation, le 1er décembre. Le Premier ministre libanais, Nawaf Salam, a appelé à l'unité.\n\nLe mandat de la Finul expire **le 31 décembre**. Une résolution de l'ONU adoptée vendredi 18 décembre l'autorise toutefois à poursuivre certaines missions jusqu'à sa liquidation fin 2027, ce que défendait la France. Nawaf Salam y voit un moyen d'éviter un « vide sécuritaire ».\n\nLe Conseil de sécurité doit se retrouver fin mars pour décider de la suite.",
+      "pour_comprendre": "La **Finul** est la force de l'ONU déployée depuis 1978 dans le sud du Liban pour surveiller les hostilités avec Israël. Elle compte environ 7 500 membres venus de près de 50 pays. Washington et Israël veulent son retrait progressif. Emmanuel Macron fête chaque année Noël avec des troupes françaises à l'étranger ; son mandat s'achève en mai 2027.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "20 Minutes — Un dernier Noël de président au Liban auprès des troupes pour Macron",
+          "url": "https://www.20minutes.fr/politique/4271196-20261220-emmanuel-macron-passera-dernier-noel-president-aupres-troupes-liban",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "Le Figaro (AFP) — Liban : le premier ministre appelle à l'unité après la mort d'un partisan du Hezbollah",
+          "url": "https://www.lefigaro.fr/international/liban-le-premier-ministre-appelle-a-l-unite-apres-la-mort-d-un-partisan-du-hezbollah-20261220",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T22:12:54+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Sud-Liban",
+        "lat": 33.27,
+        "lon": 35.2,
+        "zoom": 8
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-21-0655",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-21-sondage-harris-melenchon-lisnard",
+      "rubrique": "sondage",
+      "importance": 1,
+      "titre": "Sondage Toluna Harris Interactive : Marine Le Pen en tête, Mélenchon et Lisnard au coude à coude",
+      "chapo": "Publié dimanche 20 décembre pour M6, RTL et L'Express, ce sondage place Jean-Luc Mélenchon et David Lisnard à moins de deux points l'un de l'autre. Le détail des hypothèses testées n'est pas encore consulté.",
+      "resume": "**Marine Le Pen** recueillerait **31 à 32 %** des intentions de vote au premier tour, selon la configuration testée, d'après un sondage Toluna Harris Interactive pour M6, RTL et L'Express publié dimanche 20 décembre, rapporté par 20 Minutes.\n\nJean-Luc Mélenchon réunit **entre 18 et 19 %**, David Lisnard **entre 17 et 18 %**, selon les hypothèses. Les deux sont au coude à coude pour la deuxième place.\n\nQuand Édouard Philippe est testé comme candidat du bloc central, sans Gabriel Attal ni Bruno Retailleau, il recueille **8 %**. Raphaël Glucksmann recueille 10 %.\n\nSelon 20 Minutes, ces chiffres sont stables par rapport aux précédents sondages de l'institut. Le précédent, du 2 et 3 décembre, donnait 31 % à Marine Le Pen, 17 % à Jean-Luc Mélenchon et 16 % à David Lisnard.\n\nNous n'avons pas encore lu la notice : échantillon, dates de terrain et marge d'erreur seront ajoutés avec le sondage quand elle sera consultée. Un sondage est une photographie à un instant donné, pas une prévision.",
+      "pour_comprendre": "Un sondage d'intentions de vote interroge un échantillon de personnes sur leur choix « si le premier tour avait lieu dimanche prochain ». Les résultats changent selon les candidats testés : c'est pourquoi les instituts publient plusieurs hypothèses. Le premier tour est prévu le **18 avril 2027**, sauf changement de date.",
+      "citations": [],
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "david-lisnard",
+        "edouard-philippe",
+        "raphael-glucksmann"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Présidentielle 2027 : Philippe tacle LFI et le RN, Mélenchon et Lisnard toujours au coude à coude",
+          "url": "https://www.20minutes.fr/politique/4271182-20261220-presidentielle-2027-philippe-tacle-lfi-rn-melenchon-lisnard-toujours-coude-coude",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T21:04:00+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-21-0655",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-21-philippe-deux-machoires",
+      "rubrique": "discours",
+      "importance": 2,
+      "titre": "Édouard Philippe renvoie LFI et le RN dos à dos : « les deux mâchoires du même étau »",
+      "chapo": "Dans La Tribune Dimanche, le candidat d'Horizon répond aussi à David Lisnard, qui jugeait LFI « le plus dangereux et liberticide des extrémismes ».",
+      "resume": "« Ce sont les deux mâchoires d'un même étau. Entre ces deux mâchoires, il y a des Français. Et il y a la France. » Interrogé par La Tribune Dimanche, **Édouard Philippe met sur le même plan le RN et LFI**.\n\nSelon lui, les deux partis « ont des cultures, des propositions différentes, mais ils partagent la même volonté de casser l'Europe, de lâcher l'Ukraine, de remettre en question l'économie de marché ».\n\nIl était interrogé sur la sortie de David Lisnard, qui avait estimé la semaine précédente que LFI était « le plus dangereux et liberticide des extrémismes ». **L'ancien Premier ministre répond** : « Ce genre de hiérarchie exprime une ambiguïté vis-à-vis de l'extrême droite. »\n\nSur sa propre campagne, il dit : « J'ai trois mois pour démontrer ma capacité à rompre. » Dans le sondage Toluna Harris Interactive du 20 décembre, il recueille 8 % dans l'hypothèse où il est le candidat du bloc central.",
+      "pour_comprendre": "Édouard Philippe, ancien Premier ministre, est candidat à la présidentielle pour son parti, Horizon. David Lisnard, maire de Cannes, est lui aussi candidat. Les deux se disputent l'électorat de droite et du centre, ce qui explique cet échange public.",
+      "citations": [
+        {
+          "texte": "Ce sont les deux mâchoires d'un même étau. Entre ces deux mâchoires, il y a des Français. Et il y a la France.",
+          "auteur": "Édouard Philippe",
+          "source": {
+            "nom": "20 Minutes — Présidentielle 2027 : Philippe tacle LFI et le RN (propos recueillis par La Tribune Dimanche)",
+            "url": "https://www.20minutes.fr/politique/4271182-20261220-presidentielle-2027-philippe-tacle-lfi-rn-melenchon-lisnard-toujours-coude-coude",
+            "date": "2026-12-20"
+          }
+        }
+      ],
+      "candidats": [
+        "edouard-philippe",
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Présidentielle 2027 : Philippe tacle LFI et le RN, Mélenchon et Lisnard toujours au coude à coude",
+          "url": "https://www.20minutes.fr/politique/4271182-20261220-presidentielle-2027-philippe-tacle-lfi-rn-melenchon-lisnard-toujours-coude-coude",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T21:04:00+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-21-0655",
+      "partie": "presidentielle"
+    },
     {
       "id": "2026-12-20-soudan-nyala-drones",
       "rubrique": "monde",
@@ -39,15 +196,15 @@
         "licence": "domaine public",
         "page": "https://commons.wikimedia.org/wiki/File:Darfur_IDPs_1_camp.jpg"
       },
-      "nouveau": true,
-      "edition_id": "2026-12-20-1955",
+      "nouveau": false,
+      "edition_id": "2026-12-21-0655",
       "partie": "monde"
     },
     {
       "id": "2026-12-20-liban-hezbollah-rassemblement",
       "rubrique": "monde",
       "region": "Moyen-Orient",
-      "importance": 1,
+      "importance": 2,
       "titre": "Liban : plus de 150 000 partisans du Hezbollah défilent à Beyrouth contre son désarmement",
       "chapo": "Une personne a été tuée par balle en marge du cortège, le premier mort depuis le début de la contestation, le 1er décembre. Emmanuel Macron est attendu lundi au Liban, selon l'AFP.",
       "resume": "Des drapeaux jaunes et des portraits de combattants tués dans les guerres contre Israël, près du siège du gouvernement : **plus de 150 000 partisans du Hezbollah** ont défilé dimanche 20 décembre à Beyrouth, selon une source sécuritaire citée par l'AFP.\n\n**Une personne a été tuée par balle** en marge du cortège, a indiqué l'armée libanaise à l'AFP. C'est le premier mort depuis le début de la contestation. L'armée dit avoir arrêté l'auteur des tirs, sans donner son identité.\n\nNaim Qassem, chef du Hezbollah, a assuré que le mouvement resterait « pacifique ». Selon la BBC, il a aussi réclamé l'expulsion de l'ambassadeur des États-Unis, Michel Issa, et affirmé qu'il n'y avait pas de limites à la mobilisation (traduction).\n\nDepuis le **1er décembre**, le Hezbollah manifeste contre les autorités, avec des routes bloquées et des heurts : plus de 150 membres des forces de l'ordre ont été blessés. Le mouvement est né quand la justice d'exception a été saisie de l'affaire de la saisie d'une demi-tonne d'explosifs, que le Hezbollah dit destinée à lutter contre Israël.\n\nLe gouvernement a interdit en mars les activités militaires du groupe, seule formation non étatique armée du pays. Un accord-cadre avec Israël, signé en juin sous l'égide des États-Unis, prévoit le retrait israélien du sud du pays et le désarmement du Hezbollah.\n\nEmmanuel Macron est attendu lundi 21 décembre au Liban, auprès des soldats français de la Finul, la force de l'ONU, selon l'AFP. Le déplacement n'était pas confirmé officiellement dimanche.",
@@ -83,8 +240,8 @@
         "licence": "CC BY 2.0",
         "page": "https://commons.wikimedia.org/wiki/File:Hezbollah_occupies_Beirut%2C_Dec._2006_(5556099497).jpg"
       },
-      "nouveau": true,
-      "edition_id": "2026-12-20-1955",
+      "nouveau": false,
+      "edition_id": "2026-12-21-0655",
       "partie": "monde"
     },
     {
@@ -132,8 +289,8 @@
         }
       ],
       "publie_le": "2026-12-20T17:20:36+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-20-1955",
+      "nouveau": false,
+      "edition_id": "2026-12-21-0655",
       "partie": "presidentielle"
     },
     {
@@ -165,8 +322,8 @@
         }
       ],
       "publie_le": "2026-12-20T14:11:30+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-20-1955",
+      "nouveau": false,
+      "edition_id": "2026-12-21-0655",
       "partie": "presidentielle"
     },
     {
@@ -242,7 +399,7 @@
         "lon": 35.7,
         "zoom": 8
       },
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-20-1955",
       "partie": "monde"
     },
@@ -328,7 +485,7 @@
       ],
       "publie_le": "2026-12-20T08:08:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-20-1955",
+      "edition_id": "2026-12-21-0655",
       "partie": "monde"
     },
     {
@@ -1180,34 +1337,6 @@
       "nouveau": false,
       "edition_id": "2026-12-19-1155",
       "partie": "monde"
-    },
-    {
-      "id": "2026-12-18-candidats-repas-noel",
-      "rubrique": "campagne",
-      "importance": 3,
-      "titre": "Jeux, cartes postales, application : les candidats veulent s'inviter aux repas de Noël",
-      "chapo": "Quatre mois avant l'élection, les équipes de Gabriel Attal, Édouard Philippe, Raphaël Glucksmann et Jean-Luc Mélenchon ont préparé des outils pour que l'on parle d'eux en famille pendant les fêtes.",
-      "resume": "« Ton parrain Hubert, 55 ans, notaire à Angers » est l'un des onze personnages du jeu « A table », lancé cette semaine dans l'application mobile d'Édouard Philippe. Le joueur répond à leurs affirmations avec des arguments tirés du programme du candidat d'Horizons. Les personnages sont « volontairement caricaturaux », explique son équipe de campagne, citée par LCP. L'application propose aussi une boutique avec tee-shirt, tote bag et carnet.\n\nL'équipe de Gabriel Attal prépare une opération « dinde de Noël XXL » : des épisodes de 5 à 7 minutes sur ses réseaux sociaux, chaque jour entre Noël et le Nouvel An, où le candidat Renaissance partage un repas avec des électeurs de sensibilités différentes ; une carte postale envoyée dans trois millions de boîtes aux lettres, sans son nom ; une intelligence artificielle baptisée Joël, censée aider à répondre aux discussions de table ; et un jeu vidéo, « Noël du futur », lancé lundi.\n\nSelon Le Figaro, cité par LCP, Raphaël Glucksmann s'apprête à dévoiler un « carnet de Noël » avec jeux, questionnaires et bingo, ainsi qu'une boutique à petit budget. Jean-Luc Mélenchon a son « jeu des 7 familles pour les fêtes », avec des profils de proches et des arguments pour répondre aux idées reçues ; l'une des familles est celle des « dégoûtés ». LCP rappelle que La France insoumise avait mis le sujet sur la table avec des propos controversés de la députée Mathilde Panot, qui appelait les enfants à convaincre leurs parents et leurs grands-parents de voter pour Jean-Luc Mélenchon.",
-      "pour_comprendre": "À l'approche des fêtes, les familles se retrouvent et parlent souvent d'actualité. Les équipes de campagne cherchent à profiter de ce moment pour faire connaître leur candidat et son programme. Les outils décrits ici sont publiés par les candidats eux-mêmes : ce sont des documents de campagne, pas des informations neutres.",
-      "citations": [],
-      "candidats": [
-        "gabriel-attal",
-        "edouard-philippe",
-        "raphael-glucksmann",
-        "jean-luc-melenchon"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "LCP — Attal, Philippe, Glucksmann, Mélenchon : comment ils veulent faire parler d'eux aux repas de Noël",
-          "url": "https://lcp.fr/actualites/attal-philippe-glucksmann-melenchon-comment-ils-veulent-faire-parler-d-eux-aux-repas-de",
-          "date": "2026-12-18"
-        }
-      ],
-      "publie_le": "2026-12-18T18:01:31+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-19-0655",
-      "partie": "presidentielle"
     },
     {
       "id": "2026-12-18-tiktok-amende-ue",
@@ -2102,45 +2231,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-16-syrie-casques-bleus",
-      "rubrique": "monde",
-      "region": "Moyen-Orient",
-      "importance": 2,
-      "titre": "Syrie : quatre Casques bleus népalais tués par un tir d'artillerie israélien sur le Golan, Israël parle d'une erreur",
-      "chapo": "Selon l'ONU, quatre soldats de la paix du Népal sont morts et douze ont été blessés mercredi 16 décembre. L'armée israélienne dit avoir touché « par inadvertance » un site de l'ONU.",
-      "resume": "Quatre Casques bleus népalais de la Force des Nations unies chargée d'observer le dégagement (FNUOD) ont été tués mercredi 16 décembre quand leur position, près du mont Hermon, dans le sud de la Syrie, a été touchée par un tir d'artillerie israélien. Jean-Pierre Lacroix, chef des opérations de paix de l'ONU, a confirmé le bilan ; le secrétaire général António Guterres avait annoncé douze blessés. Un premier bilan faisait état de deux morts : il est passé à quatre, selon la BBC.\n\nL'armée israélienne affirme avoir frappé « par inadvertance » une installation de l'ONU et a annoncé une enquête ; le gouvernement israélien a exprimé son « profond regret » au Népal. Selon la chaîne publique israélienne Kan, citant des sources militaires, une batterie devait tirer un seul obus par-dessus la position pour un exercice, dans une zone dégagée du sud de la Syrie ; l'obus serait tombé trop court. Le Premier ministre népalais, Balendra Shah, a condamné une attaque « inacceptable ». Le gouvernement syrien a condamné ce qu'il décrit comme un « ciblage » d'une position de l'ONU. L'Union européenne a exprimé sa « pleine solidarité » avec l'ONU et le Népal.",
-      "pour_comprendre": "La FNUOD surveille depuis 1974 la zone tampon entre la Syrie et le plateau du Golan, que la plupart des Israéliens occupent depuis 1967. Après la chute de Bachar al-Assad il y a deux ans, l'armée israélienne a pénétré dans une partie de cette zone, ainsi que sur le mont Hermon. Les Casques bleus sont des soldats prêtés par des pays membres de l'ONU pour surveiller un cessez-le-feu ou une frontière.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "israel-gaza-liban"
-      ],
-      "sources": [
-        {
-          "nom": "BBC — Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
-          "date": "2026-12-16"
-        },
-        {
-          "nom": "RFI — Syrie : deux Casques bleus de l'ONU tués dans une frappe accidentelle d'Israël",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261216-syrie-des-membres-de-l-onu-tu%C3%A9s-dans-une-frappe-accidentelle-d-isra%C3%ABl",
-          "date": "2026-12-16"
-        }
-      ],
-      "publie_le": "2026-12-16T17:46:00+01:00",
-      "nouveau": false,
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-16-syrie-casques-bleus.jpg",
-        "legende": "Des Casques bleus népalais en patrouille en Ituri (RD Congo), en décembre 2021 (photo d'illustration)",
-        "credit": "Photo : MONUSCO Photos / Wikimedia Commons",
-        "licence": "CC BY-SA 2.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Gina%2C_Ituri_-_December_29%2C_2021%2C_Nepalese_Peacekeepers_launched_targeted_day_patrols_in_the_Gina_area_on_the_RN_27.jpg"
-      },
-      "edition_id": "2026-12-17-1955",
-      "partie": "monde"
-    },
-    {
       "id": "2026-12-15-zelensky-paris-defense-antiaerienne",
       "rubrique": "monde",
       "region": "Europe",
@@ -2867,46 +2957,20 @@
     }
   ],
   "onglets": {
-    "monde": [
-      "2026-12-20-soudan-nyala-drones",
-      "2026-12-20-liban-hezbollah-rassemblement",
-      "2026-12-20-jordanie-executions",
-      "2026-12-20-ukraine-pont-crimee",
-      "2026-12-20-israel-manifestation-netanyahou",
-      "2026-12-20-israel-barrot-visite",
-      "2026-12-20-serbie-usine-prva-iskra",
-      "2026-12-20-cuba-trump-diaz-canel",
-      "2026-12-19-chili-los-bronces",
-      "2026-12-19-roumanie-navires-mer-noire"
-    ],
-    "monde/Afrique": [
-      "2026-12-20-soudan-nyala-drones"
-    ],
-    "monde/Moyen-Orient": [
-      "2026-12-20-liban-hezbollah-rassemblement",
-      "2026-12-20-jordanie-executions",
-      "2026-12-20-israel-manifestation-netanyahou",
-      "2026-12-20-israel-barrot-visite",
-      "2026-12-19-gaza-eisenkot-hamas",
-      "2026-12-19-armes-israel-7-milliards",
-      "2026-12-19-finul-mandat-2027",
-      "2026-12-18-colonies-3000-logements",
-      "2026-12-18-gaza-police-egypte",
-      "2026-12-16-syrie-casques-bleus"
-    ],
     "presidentielle": [
+      "2026-12-21-textes-avant-presidentielle",
+      "2026-12-21-sondage-harris-melenchon-lisnard",
+      "2026-12-21-philippe-deux-machoires",
       "2026-12-20-attentat-dejoue-lfi",
       "2026-12-20-dates-presidentielle-decision",
       "2026-12-20-pigasse-renonce",
       "2026-12-20-beaune-demission",
       "2026-12-20-lisnard-bayrou",
       "2026-12-20-philippe-campagne-papa",
-      "2026-12-20-ipsos-satisfaction-victoire",
-      "2026-12-19-lisnard-bayrou",
-      "2026-12-19-retailleau-pujadas-marseille",
-      "2026-12-19-melenchon-medef-confidence"
+      "2026-12-20-ipsos-satisfaction-victoire"
     ],
     "presidentielle/campagne": [
+      "2026-12-21-textes-avant-presidentielle",
       "2026-12-20-attentat-dejoue-lfi",
       "2026-12-20-dates-presidentielle-decision",
       "2026-12-20-pigasse-renonce",
@@ -2915,8 +2979,58 @@
       "2026-12-19-lisnard-bayrou",
       "2026-12-19-lisnard-ambigu-attal",
       "2026-12-19-le-pen-banquet-colmar",
-      "2026-12-18-budget-adoption-finale",
-      "2026-12-18-candidats-repas-noel"
+      "2026-12-18-budget-adoption-finale"
+    ],
+    "monde": [
+      "2026-12-21-malaisie-barisan",
+      "2026-12-21-macron-liban-noel",
+      "2026-12-20-soudan-nyala-drones",
+      "2026-12-20-liban-hezbollah-rassemblement",
+      "2026-12-20-jordanie-executions",
+      "2026-12-20-ukraine-pont-crimee",
+      "2026-12-20-israel-manifestation-netanyahou",
+      "2026-12-20-israel-barrot-visite",
+      "2026-12-20-serbie-usine-prva-iskra",
+      "2026-12-20-cuba-trump-diaz-canel"
+    ],
+    "monde/Asie": [
+      "2026-12-21-malaisie-barisan",
+      "2026-12-18-duterte-destituee",
+      "2026-12-18-inde-mine-charbon",
+      "2026-12-18-sydney-rapport-bondi",
+      "2026-12-17-philippines-sara-duterte",
+      "2026-12-16-ue-inde-accord-libre-echange",
+      "2026-12-15-coree-nord-nucleaire",
+      "2026-12-14-chine-seisme-gansu"
+    ],
+    "monde/Moyen-Orient": [
+      "2026-12-21-macron-liban-noel",
+      "2026-12-20-liban-hezbollah-rassemblement",
+      "2026-12-20-jordanie-executions",
+      "2026-12-20-israel-manifestation-netanyahou",
+      "2026-12-20-israel-barrot-visite",
+      "2026-12-19-gaza-eisenkot-hamas",
+      "2026-12-19-armes-israel-7-milliards",
+      "2026-12-19-finul-mandat-2027",
+      "2026-12-18-colonies-3000-logements",
+      "2026-12-18-gaza-police-egypte"
+    ],
+    "presidentielle/sondage": [
+      "2026-12-21-sondage-harris-melenchon-lisnard",
+      "2026-12-20-ipsos-satisfaction-victoire",
+      "2026-12-18-verian-rn-danger",
+      "2026-12-16-sondage-ifop-figaro",
+      "2026-12-15-odoxa-barometre-popularite",
+      "2026-12-12-sondage-elabe-decembre"
+    ],
+    "presidentielle/discours": [
+      "2026-12-21-philippe-deux-machoires",
+      "2026-12-18-glucksmann-president-democrate",
+      "2026-12-15-philippe-ehpad-primaire",
+      "2026-12-13-meetings-lisnard-melenchon"
+    ],
+    "monde/Afrique": [
+      "2026-12-20-soudan-nyala-drones"
     ],
     "presidentielle/coulisses": [
       "2026-12-20-beaune-demission",
@@ -2942,13 +3056,6 @@
       "2026-12-17-ue-ukraine-adhesion-chapitres",
       "2026-12-15-zelensky-paris-defense-antiaerienne"
     ],
-    "presidentielle/sondage": [
-      "2026-12-20-ipsos-satisfaction-victoire",
-      "2026-12-18-verian-rn-danger",
-      "2026-12-16-sondage-ifop-figaro",
-      "2026-12-15-odoxa-barometre-popularite",
-      "2026-12-12-sondage-elabe-decembre"
-    ],
     "monde/Amériques": [
       "2026-12-20-cuba-trump-diaz-canel",
       "2026-12-19-chili-los-bronces",
@@ -2964,20 +3071,6 @@
     "monde/Monde": [
       "2026-12-19-onu-secretaire-general",
       "2026-12-14-g20-miami"
-    ],
-    "monde/Asie": [
-      "2026-12-18-duterte-destituee",
-      "2026-12-18-inde-mine-charbon",
-      "2026-12-18-sydney-rapport-bondi",
-      "2026-12-17-philippines-sara-duterte",
-      "2026-12-16-ue-inde-accord-libre-echange",
-      "2026-12-15-coree-nord-nucleaire",
-      "2026-12-14-chine-seisme-gansu"
-    ],
-    "presidentielle/discours": [
-      "2026-12-18-glucksmann-president-democrate",
-      "2026-12-15-philippe-ehpad-primaire",
-      "2026-12-13-meetings-lisnard-melenchon"
     ],
     "presidentielle/programme": [
       "2026-12-18-lisnard-ars",

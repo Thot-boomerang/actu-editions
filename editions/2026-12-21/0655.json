@@ -1,0 +1,416 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-21-0655",
+  "creneau": "0655",
+  "publie_le": "2026-12-21T06:40:00+01:00",
+  "titre_edition": "Le point du matin",
+  "notification": {
+    "titre": "Mélenchon et Lisnard au coude à coude",
+    "texte": "Marine Le Pen en tête à 31-32 %, selon Toluna Harris Interactive. Une photo du moment, pas un pronostic.",
+    "presidentielle": "Marine Le Pen en tête à 31-32 %, selon Toluna Harris Interactive. Une photo du moment, pas un pronostic.",
+    "monde": "Il rend visite aux Casques bleus français. La mission de l'ONU au Liban expire le 31 décembre."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-21-0655-1",
+      "rubrique": "presidentielle",
+      "titre": "Mélenchon et Lisnard au coude à coude",
+      "texte": "Marine Le Pen en tête à 31-32 %, selon Toluna Harris Interactive. Une photo du moment, pas un pronostic.",
+      "article_id": "2026-12-21-sondage-harris-melenchon-lisnard"
+    },
+    {
+      "id": "2026-12-21-0655-2",
+      "rubrique": "monde",
+      "titre": "Macron au Liban pour Noël avec les troupes",
+      "texte": "Il rend visite aux Casques bleus français. La mission de l'ONU au Liban expire le 31 décembre.",
+      "article_id": "2026-12-21-macron-liban-noel"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Macron au Liban pour Noël",
+      "texte": "Emmanuel Macron est attendu lundi 21 décembre auprès des quelque 700 soldats français de la Finul, dont le mandat expire le 31 décembre. La visite suit la manifestation du Hezbollah à Beyrouth.",
+      "article_id": "2026-12-21-macron-liban-noel",
+      "date": "2026-12-20T22:12:00+01:00"
+    },
+    {
+      "titre": "Sondage : Le Pen en tête, Mélenchon et Lisnard au coude à coude",
+      "texte": "Selon Toluna Harris Interactive (M6, RTL, L'Express), Marine Le Pen recueille 31 à 32 % au premier tour, Jean-Luc Mélenchon 18 à 19 %, David Lisnard 17 à 18 %. Notice à venir.",
+      "article_id": "2026-12-21-sondage-harris-melenchon-lisnard",
+      "date": "2026-12-20"
+    },
+    {
+      "titre": "Attentat déjoué : deux jeunes mis en examen",
+      "texte": "Deux jeunes de 17 et 18 ans, soupçonnés d'avoir préparé une action violente, ont été mis en examen. Le siège de La France insoumise figurait parmi leurs cibles.",
+      "article_id": "2026-12-20-attentat-dejoue-lfi",
+      "date": "2026-12-20T18:20:00+01:00"
+    },
+    {
+      "titre": "Malaisie : le gouvernement perd un allié",
+      "texte": "Le Barisan Nasional retire son soutien au Premier ministre Anwar Ibrahim et ses ministres démissionnent. Le gouvernement garderait une majorité réduite, selon The Edge.",
+      "article_id": "2026-12-21-malaisie-barisan",
+      "date": "2026-12-21T05:52:00+01:00"
+    },
+    {
+      "titre": "Dates de la présidentielle : décision imminente",
+      "texte": "Le ministre de l'Intérieur a annoncé dimanche 20 décembre que le choix entre les 18 avril et 2 mai ou les 11 et 25 avril serait fait « dans les jours qui viennent ».",
+      "article_id": "2026-12-20-dates-presidentielle-decision",
+      "date": "2026-12-20T14:11:00+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-21-sondage-harris-melenchon-lisnard",
+      "rubrique": "sondage",
+      "importance": 1,
+      "titre": "Sondage Toluna Harris Interactive : Marine Le Pen en tête, Mélenchon et Lisnard au coude à coude",
+      "chapo": "Publié dimanche 20 décembre pour M6, RTL et L'Express, ce sondage place Jean-Luc Mélenchon et David Lisnard à moins de deux points l'un de l'autre. Le détail des hypothèses testées n'est pas encore consulté.",
+      "resume": "**Marine Le Pen** recueillerait **31 à 32 %** des intentions de vote au premier tour, selon la configuration testée, d'après un sondage Toluna Harris Interactive pour M6, RTL et L'Express publié dimanche 20 décembre, rapporté par 20 Minutes.\n\nJean-Luc Mélenchon réunit **entre 18 et 19 %**, David Lisnard **entre 17 et 18 %**, selon les hypothèses. Les deux sont au coude à coude pour la deuxième place.\n\nQuand Édouard Philippe est testé comme candidat du bloc central, sans Gabriel Attal ni Bruno Retailleau, il recueille **8 %**. Raphaël Glucksmann recueille 10 %.\n\nSelon 20 Minutes, ces chiffres sont stables par rapport aux précédents sondages de l'institut. Le précédent, du 2 et 3 décembre, donnait 31 % à Marine Le Pen, 17 % à Jean-Luc Mélenchon et 16 % à David Lisnard.\n\nNous n'avons pas encore lu la notice : échantillon, dates de terrain et marge d'erreur seront ajoutés avec le sondage quand elle sera consultée. Un sondage est une photographie à un instant donné, pas une prévision.",
+      "pour_comprendre": "Un sondage d'intentions de vote interroge un échantillon de personnes sur leur choix « si le premier tour avait lieu dimanche prochain ». Les résultats changent selon les candidats testés : c'est pourquoi les instituts publient plusieurs hypothèses. Le premier tour est prévu le **18 avril 2027**, sauf changement de date.",
+      "citations": [],
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "david-lisnard",
+        "edouard-philippe",
+        "raphael-glucksmann"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Présidentielle 2027 : Philippe tacle LFI et le RN, Mélenchon et Lisnard toujours au coude à coude",
+          "url": "https://www.20minutes.fr/politique/4271182-20261220-presidentielle-2027-philippe-tacle-lfi-rn-melenchon-lisnard-toujours-coude-coude",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T21:04:00+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-20-attentat-dejoue-lfi",
+      "rubrique": "campagne",
+      "importance": 1,
+      "titre": "Projet d'attentat déjoué : deux jeunes mis en examen, le siège de La France insoumise parmi les cibles",
+      "chapo": "Un lycéen de 17 ans et un jeune homme de 18 ans sont soupçonnés d'avoir préparé une attaque contre des personnalités politiques et des médias. Le ministre de l'Intérieur l'a confirmé dimanche 20 décembre.",
+      "resume": "Deux jeunes de 17 et 18 ans ont été **mis en examen** pour « association de malfaiteurs terroriste ». Ils sont soupçonnés d'avoir élaboré un projet d'attaque contre des personnalités politiques et des médias. L'information, révélée par Le Monde et TF1-LCI, a été confirmée dimanche 20 décembre par le ministre de l'Intérieur, Laurent Nuñez.\n\nIls avaient été placés en garde à vue le 18 novembre, après une enquête ouverte le 10 septembre par le Parquet national antiterroriste (Pnat). Selon Le Monde, ils envisageaient d'envoyer au siège de La France insoumise (LFI) des enveloppes contenant de la **ricine**, un poison. Une source proche de l'enquête confirme à franceinfo la découverte d'une imprimante 3D et de poudre de ricine.\n\nLes cibles étaient « nombreuses » et « diverses », a dit Laurent Nuñez : des médias plutôt proches de l'extrême droite, des personnalités de LFI, des élus d'autres bords. Selon TF1-LCI, l'un des suspects avait menacé de mort la députée européenne Rima Hassan et le député Sébastien Delogu.\n\nPour le ministre, ces jeunes, « très déstructurés », relèvent de « la mouvance du nihilisme violent ». Selon Le Monde, la DGSI, le service de renseignement intérieur, a été alertée par **un service étranger**, qui serait le FBI d'après TF1-LCI. **Les deux suspects contestent les faits**, indique une source judiciaire à franceinfo.\n\nJean-Luc Mélenchon, candidat de LFI à la présidentielle, a remercié sur X le FBI et le renseignement français. Manuel Bompard, coordinateur du parti, juge « stupéfiant » de ne pas avoir été informé directement. Laurent Nuñez répond qu'« on n'a pas à prévenir toutes les personnes qui ont été concernées ».",
+      "pour_comprendre": "Le Pnat est le parquet spécialisé dans les affaires de terrorisme. Une **mise en examen** n'est pas une condamnation : les deux suspects sont présumés innocents et la procédure ne fait que commencer.\n\nPar « nihilisme violent », Laurent Nuñez désigne de jeunes gens isolés, nourris de réseaux sociaux, qui adhèrent à des thèses prônant la violence. Selon lui, c'est une forme de terrorisme qui commence à apparaître en France.",
+      "citations": [
+        {
+          "texte": "C'est une action qui a été déjouée",
+          "auteur": "Laurent Nuñez, ministre de l'Intérieur",
+          "source": {
+            "nom": "franceinfo — Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir « à la mouvance du nihilisme violent »",
+            "url": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html",
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "texte": "Je remercie le FBI et le renseignement français qui ont permis d'arrêter des gens qui voulaient nous tuer",
+          "auteur": "Jean-Luc Mélenchon, candidat de La France insoumise",
+          "source": {
+            "nom": "franceinfo — Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir « à la mouvance du nihilisme violent »",
+            "url": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html",
+            "date": "2026-12-20"
+          }
+        }
+      ],
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir « à la mouvance du nihilisme violent »",
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "France 24 — Laurent Nuñez confirme un projet d'attentat déjoué visant des politiques et des médias",
+          "url": "https://www.france24.com/fr/france/20261220-france-laurent-nu%C3%B1ez-confirme-un-projet-d-attentat-d%C3%A9jou%C3%A9-visant-des-politiques-et-des-m%C3%A9dias",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T17:20:36+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-20-dates-presidentielle-decision",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Dates de la présidentielle : le gouvernement tranchera « dans les jours qui viennent »",
+      "chapo": "Le ministre de l'Intérieur a indiqué dimanche 20 décembre que le président de la République allait choisir entre les 18 avril et 2 mai, ou les 11 et 25 avril.",
+      "resume": "Laurent Nuñez, ministre de l'Intérieur, a annoncé dimanche 20 décembre que la décision sur les dates de l'élection présidentielle serait prise **dans les jours qui viennent**.\n\nLes dates actuellement prévues sont **le 18 avril pour le premier tour et le 2 mai pour le second**, au lendemain des défilés du 1er-Mai. Plusieurs candidats souhaitent les avancer aux 11 et 25 avril.\n\nMardi 15 décembre, à la demande d'Emmanuel Macron, le ministre a reçu les partis. Il a ensuite « rendu compte » au chef de l'État, qui « prend sa décision ». Selon lui, une majorité des partis demande d'avancer le scrutin.\n\nChaque option a ses limites, dit Laurent Nuñez. Avec les 11 et 25 avril, le temps entre le second tour et la passation de pouvoir serait plus long qu'avant : « On n'a jamais dépassé dix jours sur ces trois derniers scrutins présidentiels. » Un second tour le 2 mai serait « plus confortable » : une seule zone de vacances scolaires, contre deux le 25 avril.\n\nLe décret qui convoque les électeurs et fixe définitivement la date doit être publié **dix semaines avant le premier tour**.",
+      "pour_comprendre": "L'élection présidentielle se joue en deux tours, à deux semaines d'intervalle : le premier choisit les deux finalistes, le second désigne le président. Le mandat d'Emmanuel Macron s'achève le 14 mai 2027, quelle que soit la date du vote.",
+      "citations": [
+        {
+          "texte": "On n'a jamais dépassé dix jours sur ces trois derniers scrutins présidentiels",
+          "auteur": "Laurent Nuñez, ministre de l'Intérieur",
+          "source": {
+            "nom": "Le Figaro (avec l'AFP) — Dates de la présidentielle : « La décision sera prise dans les jours qui viennent », affirme Laurent Nuñez",
+            "url": "https://www.lefigaro.fr/elections/presidentielles/modalites/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-affirme-laurent-nunez-20261220",
+            "date": "2026-12-20"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec l'AFP) — Dates de la présidentielle : « La décision sera prise dans les jours qui viennent », affirme Laurent Nuñez",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/modalites/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-affirme-laurent-nunez-20261220",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T14:11:30+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-21-philippe-deux-machoires",
+      "rubrique": "discours",
+      "importance": 2,
+      "titre": "Édouard Philippe renvoie LFI et le RN dos à dos : « les deux mâchoires du même étau »",
+      "chapo": "Dans La Tribune Dimanche, le candidat d'Horizon répond aussi à David Lisnard, qui jugeait LFI « le plus dangereux et liberticide des extrémismes ».",
+      "resume": "« Ce sont les deux mâchoires d'un même étau. Entre ces deux mâchoires, il y a des Français. Et il y a la France. » Interrogé par La Tribune Dimanche, **Édouard Philippe met sur le même plan le RN et LFI**.\n\nSelon lui, les deux partis « ont des cultures, des propositions différentes, mais ils partagent la même volonté de casser l'Europe, de lâcher l'Ukraine, de remettre en question l'économie de marché ».\n\nIl était interrogé sur la sortie de David Lisnard, qui avait estimé la semaine précédente que LFI était « le plus dangereux et liberticide des extrémismes ». **L'ancien Premier ministre répond** : « Ce genre de hiérarchie exprime une ambiguïté vis-à-vis de l'extrême droite. »\n\nSur sa propre campagne, il dit : « J'ai trois mois pour démontrer ma capacité à rompre. » Dans le sondage Toluna Harris Interactive du 20 décembre, il recueille 8 % dans l'hypothèse où il est le candidat du bloc central.",
+      "pour_comprendre": "Édouard Philippe, ancien Premier ministre, est candidat à la présidentielle pour son parti, Horizon. David Lisnard, maire de Cannes, est lui aussi candidat. Les deux se disputent l'électorat de droite et du centre, ce qui explique cet échange public.",
+      "citations": [
+        {
+          "texte": "Ce sont les deux mâchoires d'un même étau. Entre ces deux mâchoires, il y a des Français. Et il y a la France.",
+          "auteur": "Édouard Philippe",
+          "source": {
+            "nom": "20 Minutes — Présidentielle 2027 : Philippe tacle LFI et le RN (propos recueillis par La Tribune Dimanche)",
+            "url": "https://www.20minutes.fr/politique/4271182-20261220-presidentielle-2027-philippe-tacle-lfi-rn-melenchon-lisnard-toujours-coude-coude",
+            "date": "2026-12-20"
+          }
+        }
+      ],
+      "candidats": [
+        "edouard-philippe",
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Présidentielle 2027 : Philippe tacle LFI et le RN, Mélenchon et Lisnard toujours au coude à coude",
+          "url": "https://www.20minutes.fr/politique/4271182-20261220-presidentielle-2027-philippe-tacle-lfi-rn-melenchon-lisnard-toujours-coude-coude",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T21:04:00+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-21-textes-avant-presidentielle",
+      "rubrique": "campagne",
+      "importance": 3,
+      "titre": "Avant la présidentielle, quels projets de loi reste-t-il à examiner au Parlement ?",
+      "chapo": "Le gouvernement de Sébastien Lecornu a mis plusieurs textes à l'agenda de l'Assemblée après l'adoption du budget, mais la session s'arrête le 28 février.",
+      "resume": "Le budget a été adopté vendredi 18 décembre sans que le gouvernement soit censuré. Selon franceinfo, **Sébastien Lecornu** devrait rester Premier ministre jusqu'à la présidentielle.\n\nLa session à l'Assemblée nationale se termine **le 28 février**, pour laisser place à la campagne. L'agenda est connu jusqu'à fin janvier ; pour la suite, « ce n'est pas arbitré », dit l'entourage du ministre chargé des Relations avec le Parlement.\n\nLe projet de loi sur **l'interdiction des réseaux sociaux aux moins de 15 ans** a été présenté en Conseil des ministres le 17 décembre. Il sera examiné à l'Assemblée le 18 janvier. Entrée en vigueur espérée : 1er avril pour les nouveaux comptes, 1er août pour tous.\n\nLe projet de loi « casseurs-payeurs », adopté fin octobre au Sénat, sera examiné au Parlement **en février**, a annoncé Sébastien Lecornu.",
+      "pour_comprendre": "Un projet de loi est un texte proposé par le gouvernement ; le Parlement (Assemblée nationale et Sénat) le discute et le vote. Avant une élection présidentielle, le temps disponible se réduit : le gouvernement doit choisir les textes qu'il veut faire adopter en priorité.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Interdiction des réseaux sociaux aux moins de 15 ans, lutte contre le racisme et l'antisémitisme… Quels textes reste-t-il à examiner avant la présidentielle ?",
+          "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-lutte-contre-le-racisme-et-l-antisemitisme-quels-textes-reste-t-il-a-examiner-avant-la-presidentielle_8336586.html",
+          "date": "2026-12-21"
+        }
+      ],
+      "publie_le": "2026-12-21T05:54:56+01:00",
+      "nouveau": true
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-21-macron-liban-noel",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 1,
+      "titre": "Liban : Emmanuel Macron passe son dernier Noël de président auprès des Casques bleus français",
+      "chapo": "Le chef de l'État est attendu lundi 21 décembre auprès du contingent français de la Finul, dont le mandat expire le 31 décembre, dans un climat tendu entre le Hezbollah et les autorités.",
+      "resume": "Emmanuel Macron est attendu **lundi 21 décembre** auprès des soldats français de la Finul, la force de l'ONU au Liban. Il doit assister à des démonstrations militaires et partager un dîner de Noël avec eux, selon 20 Minutes.\n\nLe contingent français compte environ **700 soldats**, d'après une source proche du dossier citée par 20 Minutes. L'Élysée n'avait pas annoncé officiellement le déplacement.\n\nLa visite suit de peu la manifestation du Hezbollah à Beyrouth, dimanche 20 décembre. Un homme a été tué par balle, le premier mort depuis le début de la contestation, le 1er décembre. Le Premier ministre libanais, Nawaf Salam, a appelé à l'unité.\n\nLe mandat de la Finul expire **le 31 décembre**. Une résolution de l'ONU adoptée vendredi 18 décembre l'autorise toutefois à poursuivre certaines missions jusqu'à sa liquidation fin 2027, ce que défendait la France. Nawaf Salam y voit un moyen d'éviter un « vide sécuritaire ».\n\nLe Conseil de sécurité doit se retrouver fin mars pour décider de la suite.",
+      "pour_comprendre": "La **Finul** est la force de l'ONU déployée depuis 1978 dans le sud du Liban pour surveiller les hostilités avec Israël. Elle compte environ 7 500 membres venus de près de 50 pays. Washington et Israël veulent son retrait progressif. Emmanuel Macron fête chaque année Noël avec des troupes françaises à l'étranger ; son mandat s'achève en mai 2027.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "20 Minutes — Un dernier Noël de président au Liban auprès des troupes pour Macron",
+          "url": "https://www.20minutes.fr/politique/4271196-20261220-emmanuel-macron-passera-dernier-noel-president-aupres-troupes-liban",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "Le Figaro (AFP) — Liban : le premier ministre appelle à l'unité après la mort d'un partisan du Hezbollah",
+          "url": "https://www.lefigaro.fr/international/liban-le-premier-ministre-appelle-a-l-unite-apres-la-mort-d-un-partisan-du-hezbollah-20261220",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T22:12:54+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Sud-Liban",
+        "lat": 33.27,
+        "lon": 35.2,
+        "zoom": 8
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-20-soudan-nyala-drones",
+      "rubrique": "monde",
+      "region": "Afrique",
+      "importance": 1,
+      "titre": "Soudan : des frappes de drones font des dizaines de morts, dont des enfants, dans un camp de déplacés du Darfour",
+      "chapo": "Les attaques ont visé un terrain de football et un marché à Nyala, samedi 19 décembre. Le bilan n'est pas établi : les sources donnent entre 9 morts et plusieurs dizaines.",
+      "resume": "Samedi 19 décembre en soirée, des frappes de drone ont visé **un terrain de football où jouaient des enfants** et un marché dans un camp de déplacés de Nyala, au Darfour-Sud, dans l'ouest du Soudan, selon France 24.\n\nLe bilan varie selon les sources. L'ONU (OCHA) parle au conditionnel de **dizaines de morts** et de centaines de blessés. L'ONG Emergency Lawyers compte 13 civils tués, dont quatre enfants. Un témoin et une source médicale font état de neuf morts, dont trois enfants.\n\nNyala, capitale de l'État du Darfour-Sud, est contrôlée par les paramilitaires des Forces de soutien rapide (FSR). Emergency Lawyers attribue l'une des attaques à l'armée soudanaise, qui n'avait pas réagi dans l'immédiat.\n\nL'ONU se dit profondément alarmée et rappelle que les personnes qui fuient la violence doivent pouvoir trouver un lieu sûr.\n\nDimanche 20 décembre, Emmanuel Macron a annoncé que **700 tonnes d'aide humanitaire** avaient quitté Le Havre pour secourir 80 000 personnes au Soudan, en particulier des enfants souffrant de malnutrition. Elle sera distribuée par le Programme alimentaire mondial.",
+      "pour_comprendre": "Depuis 2023, l'armée soudanaise et les FSR se battent pour le pouvoir. La guerre a fait plus de 200 000 morts, selon les travailleurs humanitaires, et déplacé des millions de personnes. Selon l'ONU, près de 75 % des civils tués cette année l'ont été par des drones.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "soudan"
+      ],
+      "sources": [
+        {
+          "nom": "France 24 — Soudan : des dizaines de morts, dont des enfants tués en plein match de football dans un camp de déplacés",
+          "url": "https://www.france24.com/fr/afrique/20261220-soudan-des-dizaines-de-morts-dont-enfants-tu%C3%A9s-en-plein-match-de-football-dans-un-camp-d%C3%A9plac%C3%A9es",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "Le Figaro (avec l'AFP) — « 700 tonnes d'aide humanitaire française » envoyées vers le Soudan, annonce Emmanuel Macron",
+          "url": "https://www.lefigaro.fr/international/700-tonnes-d-aide-humanitaire-francaise-envoyees-vers-le-soudan-annonce-emmanuel-macron-20261220",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T17:56:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-20-soudan-nyala-drones.jpg",
+        "legende": "Des abris de fortune dans un camp de déplacés près de Nyala, au Darfour-Sud, vers 2005 (photo d'archives)",
+        "credit": "Photo : USAID / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Darfur_IDPs_1_camp.jpg"
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-20-liban-hezbollah-rassemblement",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Liban : plus de 150 000 partisans du Hezbollah défilent à Beyrouth contre son désarmement",
+      "chapo": "Une personne a été tuée par balle en marge du cortège, le premier mort depuis le début de la contestation, le 1er décembre. Emmanuel Macron est attendu lundi au Liban, selon l'AFP.",
+      "resume": "Des drapeaux jaunes et des portraits de combattants tués dans les guerres contre Israël, près du siège du gouvernement : **plus de 150 000 partisans du Hezbollah** ont défilé dimanche 20 décembre à Beyrouth, selon une source sécuritaire citée par l'AFP.\n\n**Une personne a été tuée par balle** en marge du cortège, a indiqué l'armée libanaise à l'AFP. C'est le premier mort depuis le début de la contestation. L'armée dit avoir arrêté l'auteur des tirs, sans donner son identité.\n\nNaim Qassem, chef du Hezbollah, a assuré que le mouvement resterait « pacifique ». Selon la BBC, il a aussi réclamé l'expulsion de l'ambassadeur des États-Unis, Michel Issa, et affirmé qu'il n'y avait pas de limites à la mobilisation (traduction).\n\nDepuis le **1er décembre**, le Hezbollah manifeste contre les autorités, avec des routes bloquées et des heurts : plus de 150 membres des forces de l'ordre ont été blessés. Le mouvement est né quand la justice d'exception a été saisie de l'affaire de la saisie d'une demi-tonne d'explosifs, que le Hezbollah dit destinée à lutter contre Israël.\n\nLe gouvernement a interdit en mars les activités militaires du groupe, seule formation non étatique armée du pays. Un accord-cadre avec Israël, signé en juin sous l'égide des États-Unis, prévoit le retrait israélien du sud du pays et le désarmement du Hezbollah.\n\nEmmanuel Macron est attendu lundi 21 décembre au Liban, auprès des soldats français de la Finul, la force de l'ONU, selon l'AFP. Le déplacement n'était pas confirmé officiellement dimanche.",
+      "pour_comprendre": "Le **Hezbollah** est à la fois un parti politique libanais et un groupe armé, chiite et soutenu par l'Iran. Depuis les guerres avec Israël, l'État libanais veut qu'il rende ses armes, ce que le mouvement refuse.\n\nLa Finul est la force de l'ONU déployée dans le sud du Liban, avec un contingent français. Le Conseil de sécurité a voté cette semaine un texte rédigé par Paris qui prolonge certaines de ses missions jusqu'à fin 2027, selon France 24.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Plus de 150 000 partisans du Hezbollah ont manifesté au Liban, une personne tuée par balle en marge du cortège",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/plus-de-150-000-partisans-du-hezbollah-manifestent-au-liban_8337654.html",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "BBC — Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "France 24 — Emmanuel Macron est attendu lundi au Liban auprès des troupes françaises de la Finul",
+          "url": "https://www.france24.com/fr/moyen-orient/20261220-emmanuel-macron-est-attendu-lundi-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul-onu-casques-bleus",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T17:29:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-20-liban-hezbollah-rassemblement.jpg",
+        "legende": "Des partisans du Hezbollah et de leurs alliés dans le centre de Beyrouth, en décembre 2006 (photo d'archives)",
+        "credit": "Photo : Mary Madigan from Highland Park, NJ and Santa Fe, NM, USA / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Hezbollah_occupies_Beirut%2C_Dec._2006_(5556099497).jpg"
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-20-ukraine-pont-crimee",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Ukraine : Moscou affirme que le pont de Crimée a été de nouveau attaqué, avec plus de 200 drones et missiles",
+      "chapo": "L'armée ukrainienne revendique une attaque « massive » contre l'arche et les voies ferrées. Le trafic des trains est interrompu, selon Moscou comme selon Kiev.",
+      "resume": "Dimanche 20 décembre, Sergueï Aksionov, le responsable nommé par Moscou à la tête de la Crimée annexée, a écrit : « L'ennemi a de nouveau attaqué le pont de Crimée. » Selon lui, l'Ukraine a lancé **plus de 200 drones et missiles**. **Le trafic ferroviaire est suspendu**.\n\nKiev a revendiqué l'attaque. L'état-major ukrainien parle d'une opération « en plusieurs étapes » : plus de 20 impacts sur la partie ferroviaire, dont des missiles FP-5 Flamingo sur l'arche (traduction, BBC). Ces chiffres viennent des deux camps et ne sont pas vérifiés de façon indépendante.\n\nC'est la deuxième attaque en deux jours : vendredi, une première avait déjà arrêté les trains pendant plusieurs heures. Le pont avait aussi été frappé en novembre ; depuis, seuls les trains l'empruntaient.\n\nAilleurs, le président ukrainien Volodymyr Zelensky a fait état de **quatre morts et 65 blessés** en 24 heures dans des frappes russes, notamment à Zaporijjia (France 24).\n\nLa Russie et l'Ukraine ont confirmé trois trêves pour les fêtes : **du 24 au 26 décembre**, du 31 décembre au 2 janvier, et du 6 au 8 janvier. Le pape Léon XIV a dit dimanche espérer que les engagements soient respectés (20 Minutes).",
+      "pour_comprendre": "Le pont de Crimée relie la Russie à la péninsule de Crimée, annexée par Moscou en 2014. C'est un axe de ravitaillement important pour l'armée russe et un symbole pour le Kremlin, ce qui en fait une cible récurrente.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-20-ukraine-pont-crimee.jpg",
+        "legende": "Le pont de Crimée, à Kertch, en mai 2021 (photo d'archives)",
+        "credit": "Photo : Alexxx1979 / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Kerch._Crimean_Bridge_P5030811_2350.jpg"
+      },
+      "sources": [
+        {
+          "nom": "franceinfo — Le pont de Crimée de nouveau attaqué par l'Ukraine, selon un responsable russe",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-pont-de-crimee-de-nouveau-attaque-par-l-ukraine-selon-un-responsable-russe_8337240.html",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "France 24 — Ukraine en direct : au moins quatre morts dans des frappes russes à Zaporijjia",
+          "url": "https://www.france24.com/fr/europe/20261220-le-pont-de-crimee-de-nouveau-cible-par-une-attaque-ukrainienne-selon-moscou-guerre-ukraine-russie",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "BBC — Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "20 Minutes — Guerre en Ukraine : le pont de Crimée à nouveau attaqué, le maire de Sloviansk appelle à évacuer",
+          "url": "https://www.20minutes.fr/monde/ukraine/4271181-20261220-guerre-ukraine-pont-crimee-a-nouveau-attaque-le-maire-de-sloviansk-appelle-a-evacuer",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T08:08:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-21-malaisie-barisan",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 3,
+      "titre": "Malaisie : une coalition clé retire son soutien au gouvernement d'Anwar Ibrahim",
+      "chapo": "Le Barisan Nasional, mené par l'UMNO, accuse le Premier ministre d'avoir violé l'accord de 2022. Ses ministres démissionnent.",
+      "resume": "Lundi 21 décembre, la coalition **Barisan Nasional** a annoncé qu'elle ne soutenait plus le gouvernement d'union nationale du Premier ministre malaisien Anwar Ibrahim, formé quatre ans plus tôt, et qu'elle avait « perdu confiance » en lui.\n\nElle l'accuse d'avoir violé l'accord conclu en 2022. **Tous ses ministres et ministres délégués** ont décidé de démissionner, selon la coalition.\n\nSelon le journal local The Edge, cité par l'AFP, le gouvernement garderait la majorité au Parlement, mais avec une marge plus étroite.\n\nLa chercheuse Bridget Welsh a dit à l'AFP : « Il faut voir comment la situation va évoluer. Ce n'est pas une crise. »",
+      "pour_comprendre": "En 2022, Anwar Ibrahim est arrivé en tête aux législatives sans obtenir seul la majorité. Il a dû s'allier au Barisan Nasional, dirigé par le parti UMNO, pour former un gouvernement d'union nationale.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (AFP) — Malaisie : une coalition clé retire son soutien au gouvernement d'Anwar Ibrahim",
+          "url": "https://www.lefigaro.fr/international/malaisie-une-coalition-cle-retire-son-soutien-au-gouvernement-d-anwar-ibrahim-20261221",
+          "date": "2026-12-21"
+        }
+      ],
+      "publie_le": "2026-12-21T05:52:57+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Kuala Lumpur, Malaisie",
+        "lat": 3.14,
+        "lon": 101.69,
+        "zoom": 8
+      },
+      "nouveau": true
+    }
+  ]
+}
