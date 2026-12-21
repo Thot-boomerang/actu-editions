@@ -1,9 +1,171 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-21T11:39:28+01:00",
+  "genere_le": "2026-12-21T19:35:17+01:00",
   "fenetre_jours": 30,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2026-12-21-macron-liban-noel",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Liban : Emmanuel Macron fête Noël avec les Casques bleus français, qui se préparent à partir",
+      "chapo": "Le chef de l'État s'est rendu lundi 21 décembre sur la base de Deir Kifa. Environ 700 militaires français sont déployés dans le sud du pays.",
+      "resume": "Emmanuel Macron s'est rendu **lundi 21 décembre sur la base de Deir Kifa**, dans le sud du Liban, pour fêter Noël avec les soldats français de la Finul, la force de l'ONU, selon franceinfo.\n\nEnviron **700 militaires français** y sont déployés. Selon franceinfo, ils seront amenés à se retirer prochainement : c'est le dernier Noël du président aux côtés des Casques bleus.\n\nLa visite suit de peu la manifestation du Hezbollah à Beyrouth, dimanche 20 décembre. Un homme a été tué par balle, le premier mort depuis le début de la contestation, le 1er décembre. Le Premier ministre libanais, Nawaf Salam, a appelé à l'unité.\n\nLe mandat de la Finul expire **le 31 décembre**. Une résolution de l'ONU adoptée vendredi 18 décembre l'autorise toutefois à poursuivre certaines missions jusqu'à sa liquidation fin 2027.\n\nLe Conseil de sécurité doit se retrouver fin mars pour décider de la suite.",
+      "pour_comprendre": "La **Finul** est la force de l'ONU déployée depuis 1978 dans le sud du Liban pour surveiller les hostilités avec Israël. Elle compte environ 7 500 membres venus de près de 50 pays. Washington et Israël veulent son retrait progressif. Emmanuel Macron fête chaque année Noël avec des troupes françaises à l'étranger ; son mandat s'achève en mai 2027.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Les Casques bleus français se préparent à quitter le sud du Liban",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/les-casques-bleus-francais-se-preparent-a-quitter-le-sud-du-liban_8338814.html",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "20 Minutes — Un dernier Noël de président au Liban auprès des troupes pour Macron",
+          "url": "https://www.20minutes.fr/politique/4271196-20261220-emmanuel-macron-passera-dernier-noel-president-aupres-troupes-liban",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "Le Figaro (AFP) — Liban : le premier ministre appelle à l'unité après la mort d'un partisan du Hezbollah",
+          "url": "https://www.lefigaro.fr/international/liban-le-premier-ministre-appelle-a-l-unite-apres-la-mort-d-un-partisan-du-hezbollah-20261220",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-21T19:00:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-21-macron-liban-noel.jpg",
+        "legende": "Emmanuel Macron en août 2024 (photo d'archives)",
+        "credit": "Photo : Simon Dawson / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_August_2024.jpg"
+      },
+      "nouveau": false,
+      "edition_id": "2026-12-21-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-21-kessaci-ecologistes",
+      "rubrique": "campagne",
+      "importance": 1,
+      "titre": "Amine Kessaci quitte la direction des Écologistes après l'accord avec La France insoumise",
+      "chapo": "Le militant marseillais anti-narcotrafic refuse l'alliance conclue par son parti avec Jean-Luc Mélenchon. La trésorière Samia Lakehal part aussi.",
+      "resume": "« Je préfère renoncer à une fonction que de renoncer à mes convictions. » Lundi 21 décembre, **Amine Kessaci a démissionné de son poste de porte-parole national** des Écologistes, sur le réseau X.\n\nIl refuse l'accord conclu par la patronne du parti, Marine Tondelier, avec La France insoumise pour la présidentielle. « Je respecte cette décision collective, mais je ne peux ni la partager ni l'incarner », écrit cet adjoint au maire de Marseille.\n\nIl avait été désigné co-porte-parole le 26 octobre avec 79 % des suffrages exprimés. Les adhérents du parti s'étaient prononcés à **67 % le 13 décembre** pour une coalition avec Jean-Luc Mélenchon, selon 20 Minutes.\n\nLa trésorière **Samia Lakehal quitte aussi** la direction, en disant ne plus reconnaître « les valeurs d'indépendance, de pluralisme et d'exigence démocratique » du parti.\n\nAmine Kessaci doit rencontrer Raphaël Glucksmann, candidat du PS et de Place publique, attendu à Marseille. Rien ne dit à ce stade que cette rencontre vaudra ralliement.",
+      "pour_comprendre": "Les Écologistes (ex-EELV) sont dirigés par Marine Tondelier. Amine Kessaci est devenu une figure de la lutte contre le narcotrafic après l'assassinat de deux de ses frères, en 2020 et en novembre 2025. Il vit sous protection policière. Il dit rester « un homme de gauche » et « profondément écologiste ».",
+      "citations": [
+        {
+          "texte": "Je préfère renoncer à une fonction que de renoncer à mes convictions",
+          "auteur": "Amine Kessaci",
+          "source": {
+            "nom": "franceinfo — Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html",
+            "date": "2026-12-21"
+          }
+        }
+      ],
+      "candidats": [
+        "marine-tondelier",
+        "jean-luc-melenchon",
+        "raphael-glucksmann"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — « Je préfère renoncer à une fonction qu'à mes convictions »",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "20 Minutes — Face à l'alliance avec LFI, Amine Kessaci claque la porte des Écologistes",
+          "url": "https://www.20minutes.fr/politique/4271505-20261221-presidentielle-2027-amine-kessaci-quitte-fonctions-porte-parole-ecologistes-apres-accord-lfi",
+          "date": "2026-12-21"
+        }
+      ],
+      "publie_le": "2026-12-21T17:44:09+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-21-1955",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-21-liban-port-beyrouth-arrestations",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 1,
+      "titre": "Liban : explosion du port de Beyrouth, procédure inédite contre l'ancien président Michel Aoun",
+      "chapo": "Après l'arrestation d'anciens hauts gradés, le juge Tarek Bitar demande au Parlement de dire si Michel Aoun doit être jugé, six ans après la catastrophe.",
+      "resume": "Le juge **Tarek Bitar**, qui dirige l'enquête sur l'explosion du port de Beyrouth, a émis lundi 21 décembre des mandats d'arrêt contre cinq anciens responsables militaires, selon Al Jazeera. Quatre ont été placés en détention : l'ancien chef de l'armée **Jean Kahwaji**, l'ancien chef du renseignement de l'armée Camille Daher et les anciens généraux de brigade Joudat Oueidat et Ghassan Gharzeddine.\n\nLe juge a aussi lancé une **procédure contre l'ancien président Michel Aoun** : il demande au Parlement de dire s'il est responsable de la catastrophe et s'il doit être jugé par une juridiction spéciale, une première dans l'histoire du Liban, selon France 24.\n\nDes mandats d'arrêt par défaut visent l'ancien Premier ministre **Hassan Diab** et trois anciens ministres. Le 14 décembre, 30 personnes avaient reçu des citations à comparaître.\n\nLe juge a convoqué 30 personnes, dont, selon la presse, l'ancien Premier ministre Hassan Diab. L'explosion de 2 750 tonnes de nitrate d'ammonium mal stockées, le 4 août 2020, a fait au moins 220 morts et 6 500 blessés.",
+      "pour_comprendre": "Pendant des années, les responsables politiques et militaires libanais ont échappé aux poursuites dans cette affaire : recours en série, immunité parlementaire invoquée, juges écartés. Toute action judiciaire contre eux est souvent lue au Liban comme une manœuvre politique. Une arrestation n'est pas une condamnation : les personnes visées sont présumées innocentes.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Probe into Beirut blast arrests former military officials",
+          "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "France 24 — Explosion au port de Beyrouth : procédure contre l'ex-président Aoun",
+          "url": "https://www.france24.com/fr/moyen-orient/20261221-explosion-port-beyrouth-ex-chef-arm%C3%A9e-plusieurs-responsables-militaires-arr%C3%AAt%C3%A9s",
+          "date": "2026-12-21"
+        }
+      ],
+      "publie_le": "2026-12-21T16:57:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-21-liban-port-beyrouth-arrestations.jpg",
+        "legende": "Le port de Beyrouth le 15 août 2020, onze jours après l'explosion",
+        "credit": "Photo : HJP11 / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Port_of_Beirut_15-8-2020.jpg"
+      },
+      "nouveau": false,
+      "edition_id": "2026-12-21-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-21-soudan-nyala-drone",
+      "rubrique": "monde",
+      "region": "Afrique",
+      "importance": 1,
+      "titre": "Soudan : une frappe de drone fait au moins 43 morts à Nyala, selon MSF",
+      "chapo": "Le Conseil de sécurité de l'ONU se réunit lundi sur la guerre, qui s'étend à l'État du Nil Bleu, sans cessez-le-feu en vue.",
+      "resume": "Une frappe de drone a tué **au moins 43 civils** dans la région du Darfour-Sud, selon Médecins sans frontières. Elle a visé un terrain de football d'un camp de déplacés à Nyala, ville contrôlée par les paramilitaires des Forces de soutien rapide (FSR).\n\nLe groupe de défense des droits Emergency Lawyers attribue la frappe à **l'armée soudanaise**, rapporte Al Jazeera.\n\nSelon l'ONU, les combats s'étendent à l'**État du Nil Bleu**, les frappes de drones font des victimes civiles à travers le pays et les tensions avec l'Éthiopie voisine s'accentuent.\n\nLe Conseil de sécurité se réunit lundi 21 décembre. Les efforts pour obtenir un cessez-le-feu restent au point mort et la famine persiste dans certaines régions.\n\nAl Jazeera titre par ailleurs sur l'effondrement d'une mine d'or au Soudan qui a fait au moins 30 morts.",
+      "pour_comprendre": "Depuis 2023, l'armée soudanaise et les Forces de soutien rapide se disputent le pouvoir. Les bilans viennent d'ONG et de l'ONU : ils sont difficiles à vérifier sur place.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Sudan drone attack kills more than 40 civilians, says MSF",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "ONU Info — Conseil de sécurité : au Soudan, la guerre gagne du terrain",
+          "url": "https://news.un.org/feed/view/fr/story/2026/12/1160047",
+          "date": "2026-12-21"
+        }
+      ],
+      "publie_le": "2026-12-21T16:48:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-21-soudan-nyala-drone.jpg",
+        "legende": "Des abris de fortune dans un camp de déplacés près de Nyala, au Darfour-Sud, vers 2005 (photo d'illustration)",
+        "credit": "Photo : USAID / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Darfur_IDPs_1_camp.jpg"
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-21-1955",
+      "partie": "monde"
+    },
     {
       "id": "2026-12-21-serbie-explosion-usine",
       "rubrique": "monde",
@@ -39,8 +201,8 @@
         "licence": "CC BY 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:Students_preparing_donations_for_Baric_Port_of_Belgrade_2.jpg"
       },
-      "nouveau": true,
-      "edition_id": "2026-12-21-1155",
+      "nouveau": false,
+      "edition_id": "2026-12-21-1955",
       "partie": "monde"
     },
     {
@@ -67,7 +229,7 @@
         }
       ],
       "publie_le": "2026-12-21T11:09:44+01:00",
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-21-1155",
       "partie": "presidentielle"
     },
@@ -99,7 +261,7 @@
         "licence": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/w/index.php?curid=46195408"
       },
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-21-1155",
       "partie": "monde"
     },
@@ -133,49 +295,15 @@
         "licence": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_from_35%2C000_Feet.jpg"
       },
-      "nouveau": true,
-      "edition_id": "2026-12-21-1155",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-21-liban-port-beyrouth-arrestations",
-      "rubrique": "monde",
-      "region": "Moyen-Orient",
-      "importance": 2,
-      "titre": "Liban : l'ancien chef de l'armée et trois autres officiers arrêtés dans l'enquête sur l'explosion du port de Beyrouth",
-      "chapo": "Le juge Tarek Bitar a ordonné lundi 21 décembre l'arrestation de plusieurs anciens hauts gradés, six ans après la catastrophe du 4 août 2020.",
-      "resume": "Le juge **Tarek Bitar**, qui dirige l'enquête sur l'explosion du port de Beyrouth, a émis lundi 21 décembre des mandats d'arrêt contre cinq anciens responsables militaires, selon Al Jazeera. Quatre ont été placés en détention : l'ancien chef de l'armée **Jean Kahwaji**, l'ancien chef du renseignement de l'armée Camille Daher et les anciens généraux de brigade Joudat Oueidat et Ghassan Gharzeddine.\n\nUne interdiction de quitter le territoire vise l'ancien chef d'état-major Walid Salman. Un mandat d'arrêt a aussi été émis par défaut contre l'ancien directeur de la Sûreté générale, **Abbas Ibrahim**.\n\nLe juge a convoqué 30 personnes, dont, selon la presse, l'ancien Premier ministre Hassan Diab. L'explosion de 2 750 tonnes de nitrate d'ammonium mal stockées, le 4 août 2020, a fait au moins 220 morts et 6 500 blessés.\n\nL'enquête avait été bloquée à plusieurs reprises. Elle a repris après l'élection du président Joseph Aoun et du Premier ministre Nawaf Salam en 2025, qui ont promis de faire la lumière sur la catastrophe.",
-      "pour_comprendre": "Pendant des années, les responsables politiques et militaires libanais ont échappé aux poursuites dans cette affaire : recours en série, immunité parlementaire invoquée, juges écartés. Toute action judiciaire contre eux est souvent lue au Liban comme une manœuvre politique. Une arrestation n'est pas une condamnation : les personnes visées sont présumées innocentes.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "israel-gaza-liban"
-      ],
-      "sources": [
-        {
-          "nom": "Al Jazeera — Probe into Beirut blast arrests former military officials",
-          "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast",
-          "date": "2026-12-21"
-        }
-      ],
-      "publie_le": "2026-12-21T09:28:59+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-21-liban-port-beyrouth-arrestations.jpg",
-        "legende": "Le port de Beyrouth le 15 août 2020, onze jours après l'explosion",
-        "credit": "Photo : HJP11 / Wikimedia Commons",
-        "licence": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Port_of_Beirut_15-8-2020.jpg"
-      },
-      "nouveau": true,
-      "edition_id": "2026-12-21-1155",
+      "nouveau": false,
+      "edition_id": "2026-12-21-1955",
       "partie": "monde"
     },
     {
       "id": "2026-12-21-barrot-gaza",
       "rubrique": "monde",
       "region": "Moyen-Orient",
-      "importance": 1,
+      "importance": 2,
       "titre": "Gaza : Jean-Noël Barrot entre brièvement dans l'enclave, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
       "chapo": "Le chef de la diplomatie française a accompagné lundi 21 décembre un convoi d'aide humanitaire à un point de passage de la bande de Gaza. Il annonce d'autres convois dans les prochains jours.",
       "resume": "« Je viens d'entrer à Gaza en territoire palestinien, entrer symboliquement mais entrer néanmoins », a déclaré **Jean-Noël Barrot**, lundi 21 décembre, depuis un point de passage situé à la triple frontière entre Gaza, Israël et l'Égypte.\n\nLe ministre dit avoir fait passer **un convoi de sept camions** chargés de tentes pour des familles palestiniennes. D'autres convois, dont certains bloqués depuis deux ans par les autorités israéliennes, doivent acheminer près de **90 tonnes d'aide française** et des ambulances dans les prochains jours.\n\nIl annonce aussi l'évacuation, dans l'autre sens, de Palestiniens ayant des liens avec la France. Selon lui, c'est la première fois depuis trois ans que le blocus imposé par le gouvernement de Benyamin Nétanyahou est levé. La France l'avait dénoncé.\n\nLa visite survient un peu plus de dix jours après l'investiture du successeur de Benyamin Nétanyahou, **Gadi Eisenkot**, qui a pour ambition de restaurer l'image internationale d'Israël, rapporte franceinfo.\n\n« La porte de Gaza s'est ouverte aujourd'hui. Elle ne doit plus jamais se refermer, ni à l'aide humanitaire, ni aux journalistes, ni aux diplomates », a écrit Jean-Noël Barrot.",
@@ -201,8 +329,8 @@
         "licence": "CC BY 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:Jean-No%C3%ABl_Barrot_-_2024.jpg"
       },
-      "nouveau": true,
-      "edition_id": "2026-12-21-1155",
+      "nouveau": false,
+      "edition_id": "2026-12-21-1955",
       "partie": "monde"
     },
     {
@@ -236,8 +364,8 @@
         }
       ],
       "publie_le": "2026-12-21T09:02:48+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-21-1155",
+      "nouveau": false,
+      "edition_id": "2026-12-21-1955",
       "partie": "presidentielle"
     },
     {
@@ -296,45 +424,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-21-macron-liban-noel",
-      "rubrique": "monde",
-      "region": "Moyen-Orient",
-      "importance": 2,
-      "titre": "Liban : Emmanuel Macron passe son dernier Noël de président auprès des Casques bleus français",
-      "chapo": "Le chef de l'État est attendu lundi 21 décembre auprès du contingent français de la Finul, dont le mandat expire le 31 décembre, dans un climat tendu entre le Hezbollah et les autorités.",
-      "resume": "Emmanuel Macron est attendu **lundi 21 décembre** auprès des soldats français de la Finul, la force de l'ONU au Liban. Il doit assister à des démonstrations militaires et partager un dîner de Noël avec eux, selon 20 Minutes.\n\nLe contingent français compte environ **700 soldats**, d'après une source proche du dossier citée par 20 Minutes. L'Élysée n'avait pas annoncé officiellement le déplacement.\n\nLa visite suit de peu la manifestation du Hezbollah à Beyrouth, dimanche 20 décembre. Un homme a été tué par balle, le premier mort depuis le début de la contestation, le 1er décembre. Le Premier ministre libanais, Nawaf Salam, a appelé à l'unité.\n\nLe mandat de la Finul expire **le 31 décembre**. Une résolution de l'ONU adoptée vendredi 18 décembre l'autorise toutefois à poursuivre certaines missions jusqu'à sa liquidation fin 2027, ce que défendait la France. Nawaf Salam y voit un moyen d'éviter un « vide sécuritaire ».\n\nLe Conseil de sécurité doit se retrouver fin mars pour décider de la suite.",
-      "pour_comprendre": "La **Finul** est la force de l'ONU déployée depuis 1978 dans le sud du Liban pour surveiller les hostilités avec Israël. Elle compte environ 7 500 membres venus de près de 50 pays. Washington et Israël veulent son retrait progressif. Emmanuel Macron fête chaque année Noël avec des troupes françaises à l'étranger ; son mandat s'achève en mai 2027.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "israel-gaza-liban"
-      ],
-      "sources": [
-        {
-          "nom": "20 Minutes — Un dernier Noël de président au Liban auprès des troupes pour Macron",
-          "url": "https://www.20minutes.fr/politique/4271196-20261220-emmanuel-macron-passera-dernier-noel-president-aupres-troupes-liban",
-          "date": "2026-12-20"
-        },
-        {
-          "nom": "Le Figaro (AFP) — Liban : le premier ministre appelle à l'unité après la mort d'un partisan du Hezbollah",
-          "url": "https://www.lefigaro.fr/international/liban-le-premier-ministre-appelle-a-l-unite-apres-la-mort-d-un-partisan-du-hezbollah-20261220",
-          "date": "2026-12-20"
-        }
-      ],
-      "publie_le": "2026-12-20T22:12:54+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-21-macron-liban-noel.jpg",
-        "legende": "Emmanuel Macron en août 2024 (photo d'archives)",
-        "credit": "Photo : Simon Dawson / Wikimedia Commons",
-        "licence": "CC BY 2.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_August_2024.jpg"
-      },
-      "nouveau": false,
-      "edition_id": "2026-12-21-1155",
-      "partie": "monde"
-    },
-    {
       "id": "2026-12-21-sondage-harris-melenchon-lisnard",
       "rubrique": "sondage",
       "importance": 1,
@@ -360,7 +449,7 @@
       ],
       "publie_le": "2026-12-20T21:04:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-21-1155",
+      "edition_id": "2026-12-21-1955",
       "partie": "presidentielle"
     },
     {
@@ -396,7 +485,7 @@
       ],
       "publie_le": "2026-12-20T21:04:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-21-1155",
+      "edition_id": "2026-12-21-1955",
       "partie": "presidentielle"
     },
     {
@@ -485,7 +574,7 @@
     {
       "id": "2026-12-20-attentat-dejoue-lfi",
       "rubrique": "campagne",
-      "importance": 1,
+      "importance": 2,
       "titre": "Projet d'attentat déjoué : deux jeunes mis en examen, le siège de La France insoumise parmi les cibles",
       "chapo": "Le procureur national antiterroriste précise lundi 21 décembre que le passage à l'acte n'était « pas imminent ». La France insoumise regrette de ne pas avoir été prévenue.",
       "resume": "Deux jeunes de 17 et 18 ans ont été **mis en examen** pour « association de malfaiteurs terroriste ». Ils sont soupçonnés d'avoir élaboré un projet d'attaque contre des personnalités politiques et des médias. L'information, révélée par Le Monde et TF1-LCI, a été confirmée dimanche 20 décembre par le ministre de l'Intérieur, Laurent Nuñez.\n\nLundi 21 décembre sur franceinfo, le procureur national antiterroriste, Olivier Christen, précise que le passage à l'acte **n'était pas « imminent »** au moment de l'arrestation, le 18 novembre, mais « était envisageable à relativement court terme ». Il y avait « certains éléments de préparation », dit-il : des échanges entre les suspects et des objets en leur possession.\n\nDe la poudre de **ricine**, un poison, et une imprimante 3D ont été retrouvées lors des perquisitions, selon une source proche de l'enquête citée par franceinfo. Selon Le Monde, les suspects envisageaient d'envoyer des enveloppes contenant ce poison au siège de La France insoumise (LFI).\n\nPour le procureur, « il n'y a pas eu réellement de cible précise » : il n'y a eu ni repérage, ni filature, ni recherche d'adresses. Les suspects contestent l'idée d'un passage à l'acte, mais pas forcément les propos tenus entre eux.\n\nCôté LFI, le député Éric Coquerel dit que son parti n'a « pas pu assurer la sécurité » de son local et annonce que **l'avocat du parti demandera à consulter le dossier**. L'eurodéputée Manon Aubry reproche à Laurent Nuñez de minimiser les menaces. Le ministre répond qu'« on n'a pas à prévenir toutes les personnes qui ont été concernées » et ne voit pas de raison de relever le niveau de sécurité.",
@@ -533,7 +622,7 @@
       ],
       "publie_le": "2026-12-20T17:20:36+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-21-1155",
+      "edition_id": "2026-12-21-1955",
       "partie": "presidentielle"
     },
     {
@@ -566,7 +655,7 @@
       ],
       "publie_le": "2026-12-20T14:11:30+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-21-1155",
+      "edition_id": "2026-12-21-1955",
       "partie": "presidentielle"
     },
     {
@@ -1281,38 +1370,6 @@
       "nouveau": false,
       "edition_id": "2026-12-19-1155",
       "partie": "monde"
-    },
-    {
-      "id": "2026-12-19-lisnard-ambigu-attal",
-      "rubrique": "campagne",
-      "importance": 2,
-      "titre": "Lisnard « extrêmement ambigu » selon la co-responsable du programme d'Attal, alors que sa percée se confirme",
-      "chapo": "Invitée de franceinfo samedi 19 décembre, Agnès Pannier-Runacher a attaqué le positionnement du maire de Cannes, que plusieurs médias décrivent en progression chez les électeurs de droite.",
-      "resume": "Agnès Pannier-Runacher, co-responsable du programme de Gabriel Attal, était l'invitée politique de franceinfo samedi 19 décembre à 7 h 40. Interrogée sur David Lisnard, elle a vivement critiqué ses propositions et dénoncé un positionnement qu'elle juge « extrêmement ambigu », selon franceinfo. Elle a aussi dit que le budget 2027, adopté vendredi, « n'apportera pas de réponse à la question du pouvoir d'achat » et que son camp veut baisser les charges sociales.\n\nDavid Lisnard, maire de Cannes depuis douze ans et fondateur du parti Nouvelle Énergie, a quitté Les Républicains en mars. Son programme prévoit de baisser les impôts, de supprimer 450 000 postes dans le secteur public et de permettre de choisir une assurance maladie privée. Il veut aussi mettre fin à l'acquisition automatique de la nationalité française par la naissance en France, selon Al Jazeera.\n\nDans un scénario de premier tour testé par OpinionWay, il serait passé de 10 % en novembre à 16 % en décembre, à la troisième place, deux points derrière Jean-Luc Mélenchon, d'après Al Jazeera, qui ne détaille pas ici le commanditaire ni l'échantillon. Un sondage est une photographie, pas un pronostic. Pour le politologue Bruno Cautrès, cité par la chaîne, la question est de savoir s'il maintiendra ce niveau quand son programme sera examiné de plus près.",
-      "pour_comprendre": "Gabriel Attal, ancien Premier ministre, est candidat à la présidentielle de 2027. **Nouvelle Énergie** est le parti de David Lisnard. Un sondage d'intentions de vote est une photographie à un instant donné ; ce score n'entre pas dans la moyenne du site tant que la notice du sondage n'a pas été lue.",
-      "citations": [],
-      "candidats": [
-        "david-lisnard",
-        "gabriel-attal",
-        "jean-luc-melenchon"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — « David Lisnard est un candidat extrêmement ambigu », lance Agnès Pannier-Runacher",
-          "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/david-lisnard-est-un-candidat-extremement-ambigu-lance-agnes-pannier-runacher-co-responsable-du-programme-de-gabriel-attal_8307888.html",
-          "date": "2026-12-19"
-        },
-        {
-          "nom": "Al Jazeera — Who is David Lisnard, the Cannes mayor shaking up French presidential race?",
-          "url": "https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race",
-          "date": "2026-12-19"
-        }
-      ],
-      "publie_le": "2026-12-19T09:33:55+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-19-1155",
-      "partie": "presidentielle"
     },
     {
       "id": "2026-12-19-equateur-perou-intemperies",
@@ -2904,16 +2961,56 @@
   ],
   "onglets": {
     "monde": [
+      "2026-12-21-macron-liban-noel",
+      "2026-12-21-liban-port-beyrouth-arrestations",
+      "2026-12-21-soudan-nyala-drone",
       "2026-12-21-serbie-explosion-usine",
       "2026-12-21-turquie-dink-enquete",
       "2026-12-21-ormuz-navires-touches",
-      "2026-12-21-liban-port-beyrouth-arrestations",
       "2026-12-21-barrot-gaza",
       "2026-12-21-malaisie-barisan",
-      "2026-12-21-macron-liban-noel",
       "2026-12-20-soudan-nyala-drones",
+      "2026-12-20-liban-hezbollah-rassemblement"
+    ],
+    "monde/Moyen-Orient": [
+      "2026-12-21-macron-liban-noel",
+      "2026-12-21-liban-port-beyrouth-arrestations",
+      "2026-12-21-ormuz-navires-touches",
+      "2026-12-21-barrot-gaza",
       "2026-12-20-liban-hezbollah-rassemblement",
-      "2026-12-20-jordanie-executions"
+      "2026-12-20-jordanie-executions",
+      "2026-12-20-israel-manifestation-netanyahou",
+      "2026-12-20-israel-barrot-visite",
+      "2026-12-19-gaza-eisenkot-hamas",
+      "2026-12-19-armes-israel-7-milliards"
+    ],
+    "presidentielle": [
+      "2026-12-21-kessaci-ecologistes",
+      "2026-12-21-vote-a-distance-vacances",
+      "2026-12-21-le-pen-avis-cassation",
+      "2026-12-21-textes-avant-presidentielle",
+      "2026-12-21-sondage-harris-melenchon-lisnard",
+      "2026-12-21-philippe-deux-machoires",
+      "2026-12-20-attentat-dejoue-lfi",
+      "2026-12-20-dates-presidentielle-decision",
+      "2026-12-20-pigasse-renonce",
+      "2026-12-20-beaune-demission"
+    ],
+    "presidentielle/campagne": [
+      "2026-12-21-kessaci-ecologistes",
+      "2026-12-21-vote-a-distance-vacances",
+      "2026-12-21-le-pen-avis-cassation",
+      "2026-12-21-textes-avant-presidentielle",
+      "2026-12-20-attentat-dejoue-lfi",
+      "2026-12-20-dates-presidentielle-decision",
+      "2026-12-20-pigasse-renonce",
+      "2026-12-20-lisnard-bayrou",
+      "2026-12-20-philippe-campagne-papa",
+      "2026-12-19-lisnard-bayrou"
+    ],
+    "monde/Afrique": [
+      "2026-12-21-soudan-nyala-drone",
+      "2026-12-20-soudan-nyala-drones"
     ],
     "monde/Europe": [
       "2026-12-21-serbie-explosion-usine",
@@ -2926,42 +3023,6 @@
       "2026-12-18-pont-crimee-attaque",
       "2026-12-17-tiktok-amende-dsa",
       "2026-12-18-vox-perquisition"
-    ],
-    "presidentielle": [
-      "2026-12-21-vote-a-distance-vacances",
-      "2026-12-21-le-pen-avis-cassation",
-      "2026-12-21-textes-avant-presidentielle",
-      "2026-12-21-sondage-harris-melenchon-lisnard",
-      "2026-12-21-philippe-deux-machoires",
-      "2026-12-20-attentat-dejoue-lfi",
-      "2026-12-20-dates-presidentielle-decision",
-      "2026-12-20-pigasse-renonce",
-      "2026-12-20-beaune-demission",
-      "2026-12-20-lisnard-bayrou"
-    ],
-    "presidentielle/campagne": [
-      "2026-12-21-vote-a-distance-vacances",
-      "2026-12-21-le-pen-avis-cassation",
-      "2026-12-21-textes-avant-presidentielle",
-      "2026-12-20-attentat-dejoue-lfi",
-      "2026-12-20-dates-presidentielle-decision",
-      "2026-12-20-pigasse-renonce",
-      "2026-12-20-lisnard-bayrou",
-      "2026-12-20-philippe-campagne-papa",
-      "2026-12-19-lisnard-bayrou",
-      "2026-12-19-lisnard-ambigu-attal"
-    ],
-    "monde/Moyen-Orient": [
-      "2026-12-21-ormuz-navires-touches",
-      "2026-12-21-liban-port-beyrouth-arrestations",
-      "2026-12-21-barrot-gaza",
-      "2026-12-21-macron-liban-noel",
-      "2026-12-20-liban-hezbollah-rassemblement",
-      "2026-12-20-jordanie-executions",
-      "2026-12-20-israel-manifestation-netanyahou",
-      "2026-12-20-israel-barrot-visite",
-      "2026-12-19-gaza-eisenkot-hamas",
-      "2026-12-19-armes-israel-7-milliards"
     ],
     "monde/Asie": [
       "2026-12-21-malaisie-barisan",
@@ -2986,9 +3047,6 @@
       "2026-12-18-glucksmann-president-democrate",
       "2026-12-15-philippe-ehpad-primaire",
       "2026-12-13-meetings-lisnard-melenchon"
-    ],
-    "monde/Afrique": [
-      "2026-12-20-soudan-nyala-drones"
     ],
     "presidentielle/coulisses": [
       "2026-12-20-beaune-demission",
