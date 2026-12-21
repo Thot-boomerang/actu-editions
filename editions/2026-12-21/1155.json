@@ -287,11 +287,12 @@
       ],
       "publie_le": "2026-12-21T09:12:54+01:00",
       "image": {
-        "type": "carte",
-        "lieu": "Point de passage de Gaza",
-        "lat": 31.23,
-        "lon": 34.27,
-        "zoom": 9
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-21-barrot-gaza.jpg",
+        "legende": "Jean-Noël Barrot à Bruxelles, en février 2024 (photo d'archives)",
+        "credit": "Photo : Aurore Martignoni / European Union, 2024 / EC - Audiovisual Service / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Jean-No%C3%ABl_Barrot_-_2024.jpg"
       },
       "nouveau": true
     },
@@ -318,11 +319,12 @@
       ],
       "publie_le": "2026-12-21T09:37:50+01:00",
       "image": {
-        "type": "carte",
-        "lieu": "Détroit d'Ormuz",
-        "lat": 26.57,
-        "lon": 56.25,
-        "zoom": 7
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-21-ormuz-navires-touches.jpg",
+        "legende": "Le détroit d'Ormuz vu d'avion, en mars 2020 (photo d'illustration)",
+        "credit": "Photo : Richard Weil / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_from_35%2C000_Feet.jpg"
       },
       "nouveau": true
     },
@@ -349,11 +351,12 @@
       ],
       "publie_le": "2026-12-21T09:28:59+01:00",
       "image": {
-        "type": "carte",
-        "lieu": "Port de Beyrouth",
-        "lat": 33.9,
-        "lon": 35.52,
-        "zoom": 10
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-21-liban-port-beyrouth-arrestations.jpg",
+        "legende": "Le port de Beyrouth le 15 août 2020, onze jours après l'explosion",
+        "credit": "Photo : HJP11 / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Port_of_Beirut_15-8-2020.jpg"
       },
       "nouveau": true
     },
@@ -385,11 +388,12 @@
       ],
       "publie_le": "2026-12-21T11:10:01+01:00",
       "image": {
-        "type": "carte",
-        "lieu": "Barič, près de Belgrade",
-        "lat": 44.62,
-        "lon": 20.28,
-        "zoom": 9
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-21-serbie-explosion-usine.jpg",
+        "legende": "Des étudiants préparent des dons pour les habitants de Barič, au port de Belgrade, le 15 décembre",
+        "credit": "Photo : Emilija Knezevic / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Students_preparing_donations_for_Baric_Port_of_Belgrade_2.jpg"
       },
       "nouveau": true
     },
@@ -421,11 +425,12 @@
       ],
       "publie_le": "2026-12-20T22:12:54+01:00",
       "image": {
-        "type": "carte",
-        "lieu": "Sud-Liban",
-        "lat": 33.27,
-        "lon": 35.2,
-        "zoom": 8
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-21-macron-liban-noel.jpg",
+        "legende": "Emmanuel Macron en août 2024 (photo d'archives)",
+        "credit": "Photo : Simon Dawson / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_August_2024.jpg"
       },
       "nouveau": false
     },
@@ -450,11 +455,12 @@
       ],
       "publie_le": "2026-12-21T09:56:17+01:00",
       "image": {
-        "type": "carte",
-        "lieu": "Istanbul",
-        "lat": 41.01,
-        "lon": 28.98,
-        "zoom": 10
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-21-turquie-dink-enquete.jpg",
+        "legende": "Une plaque devant les locaux du journal Agos, à Istanbul, là où Hrant Dink a été tué en 2007",
+        "credit": "Photo : Janbazian / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/w/index.php?curid=46195408"
       },
       "nouveau": true
     }
