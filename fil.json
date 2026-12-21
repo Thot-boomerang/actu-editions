@@ -1,9 +1,240 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-21T06:30:39+01:00",
+  "genere_le": "2026-12-21T11:39:28+01:00",
   "fenetre_jours": 30,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2026-12-21-serbie-explosion-usine",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Serbie : après l'explosion d'une usine d'armement, des enquêteurs européens arrivent et le renseignement américain évoque la Russie",
+      "chapo": "L'explosion du 12 décembre près de Belgrade a fait 16 morts. Une équipe d'Eurojust aide la justice serbe, tandis que Moscou nie toute implication.",
+      "resume": "L'explosion survenue le **12 décembre** dans une usine de munitions de Barič, près de Belgrade, a fait **16 morts** et plus de 1 700 blessés, selon la BBC. Une équipe d'Eurojust, l'agence européenne de coopération judiciaire, doit arriver en Serbie lundi 21 décembre pour aider les procureurs serbes.\n\nLe New York Times cite des responsables américains selon lesquels le renseignement américain **soupçonne le service de renseignement militaire russe**. Moscou a déjà démenti. Une porte-parole russe s'est dite scandalisée par l'idée d'un lien russe, rapporte la BBC.\n\nLe journal écrit aussi que des usines serbes envoient discrètement des armes à des intermédiaires européens, pour l'Ukraine. Le gouvernement serbe n'a pas commenté ce reportage.\n\nLe procureur Branko Stamenkovic dit que **toutes les pistes restent ouvertes**. Le président par intérim, Aleksandar Čupić, indique que les procureurs ne sont entrés sur le site que jeudi. Un nouveau gouvernement doit être nommé cette semaine et une présidentielle se tient le week-end prochain.",
+      "pour_comprendre": "Plusieurs services de renseignement européens ont averti que la Russie préparait des attaques contre des usines d'armement qui approvisionnent l'Ukraine, selon la BBC. La cause de l'explosion de Barič n'est **pas établie** : les enquêteurs examinent le site et comparent avec d'autres sabotages et attaques de drones en Europe.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — European investigators to help Serbia establish cause of deadly explosion",
+          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "franceinfo — Explosions en Serbie : la Russie pointée du doigt",
+          "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosions-en-serbie-la-russie-pointee-du-doigt_8338359.html",
+          "date": "2026-12-21"
+        }
+      ],
+      "publie_le": "2026-12-21T11:10:01+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Barič, près de Belgrade",
+        "lat": 44.62,
+        "lon": 20.28,
+        "zoom": 9
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-21-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-21-vote-a-distance-vacances",
+      "rubrique": "campagne",
+      "importance": 3,
+      "titre": "Présidentielle : les sénateurs centristes réfléchissent à un vote à distance si le scrutin tombe pendant les vacances",
+      "chapo": "Le groupe UDI du Sénat veut faciliter le vote des Français en vacances, si le scrutin était avancé aux 11 et 25 avril.",
+      "resume": "Hervé Marseille, président du groupe UDI au Sénat, a dit dimanche 20 décembre sur RTL, dans Le Grand jury, qu'un **projet de loi sur le vote à distance** était en préparation chez les sénateurs centristes.\n\nLes deux tours doivent normalement avoir lieu **les 18 avril et 2 mai**. Certains alertent sur un risque de débordements au second tour, au lendemain des manifestations du 1er-Mai. Hervé Marseille juge judicieux de les avancer aux 11 et 25 avril, ce qui est possible mais pas évident.\n\nCes dates tombent en plein pendant les vacances de printemps : la zone A est en congés aux deux dates, la zone C au premier tour, la zone B au second, précise 20 Minutes. Beaucoup de Français pourraient être loin de chez eux.\n\nSelon le sénateur, la solution ne passerait pas forcément par une proposition de loi, souvent « compliquée » à mettre en place. Il imagine plutôt, comme pendant le Covid, la possibilité d'une **double procuration**. Le gouvernement n'a pas encore tranché sur les dates.",
+      "pour_comprendre": "La date de l'élection est fixée par un **décret du gouvernement**, publié dix semaines avant le premier tour. Aujourd'hui, un électeur absent le jour du vote peut donner une **procuration** à un autre électeur ; la double procuration permettrait à une même personne d'en porter deux.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Pourrons-nous voter pour la présidentielle depuis un lieu de vacances ?",
+          "url": "https://www.20minutes.fr/politique/4271373-20261221-presidentielle-2027-voter-lieu-vacances-senateurs-centristes-planchent-projet-loi",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "Le Figaro (avec l'AFP) — Dates de la présidentielle : « La décision sera prise dans les jours qui viennent », affirme Laurent Nuñez",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/modalites/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-affirme-laurent-nunez-20261220",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-21T11:09:44+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-21-1155",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-21-turquie-dink-enquete",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 3,
+      "titre": "Turquie : l'enquête sur l'assassinat du journaliste Hrant Dink est rouverte",
+      "chapo": "Le parquet d'Istanbul rouvre le dossier du meurtre commis en 2007, après de nouveaux éléments présentés par la famille.",
+      "resume": "Le parquet d'Istanbul a **rouvert l'enquête** sur l'assassinat du journaliste Hrant Dink, tué en 2007, a rapporté lundi 21 décembre l'agence étatique Anadolu. L'enquête fait suite à la plainte déposée la semaine dernière par la famille et sera menée par le bureau chargé des crimes terroristes.\n\nHrant Dink, rédacteur en chef du journal bilingue turc et arménien Agos, avait été tué de deux balles dans la tête devant le siège de sa publication, à Istanbul. Il avait 52 ans.\n\nLes avocats de la famille doutent qu'**Ogün Samast**, proche de l'extrême droite et mineur au moment des faits, ait été le seul tireur. Deux rapports audio et vidéo des images du crime rendent « impossible de maintenir que Samast a tiré tous les coups de feu ce jour-là », a affirmé l'une des avocates, Hülya Deveci.",
+      "pour_comprendre": "Hrant Dink se voulait le chantre de la réconciliation entre Turcs et Arméniens. Son assassinat a marqué la Turquie, où Ogün Samast a été jugé coupable.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec l'AFP) — Turquie : la justice rouvre l'enquête sur l'assassinat de Hrant Dink",
+          "url": "https://www.lefigaro.fr/international/turquie-la-justice-rouvre-l-enquete-sur-l-assassinat-de-hrant-dink-celebre-journaliste-turc-d-origine-armenienne-tue-en-2007-20261221",
+          "date": "2026-12-21"
+        }
+      ],
+      "publie_le": "2026-12-21T09:56:17+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Istanbul",
+        "lat": 41.01,
+        "lon": 28.98,
+        "zoom": 10
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-21-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-21-ormuz-navires-touches",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Détroit d'Ormuz : deux navires de plus touchés par des tirs alors que le blocus américain se poursuit",
+      "chapo": "Un pétrolier et un vraquier ont pris feu dimanche 20 décembre. Les Gardiens de la révolution disent avoir frappé quatre navires samedi et au moins huit jeudi.",
+      "resume": "Un **pétrolier** et un **vraquier** ont pris feu dimanche 20 décembre dans le détroit d'Ormuz après avoir été touchés par des projectiles, indique l'agence britannique UKMTO. L'incendie du pétrolier a été éteint. Aucune victime ni pollution n'est signalée.\n\nL'Iran a intensifié ses attaques contre les navires qui n'empruntent pas les routes qu'il autorise, rapporte Al Jazeera. Les Gardiens de la révolution disent avoir touché quatre navires samedi et au moins huit jeudi, le plus grand nombre en un jour depuis le début de la guerre.\n\nLe Commandement central américain affirme maintenir son « blocus » des ports iraniens : **174 navires commerciaux ont été déroutés** et sept neutralisés, selon lui, au 20 décembre.\n\nLe ministre iranien des Affaires étrangères, Abbas Araghchi, dit que le blocus et les sanctions ont fait du mal aux Iraniens mais que les États-Unis n'ont pas atteint leurs objectifs. L'Iran a annoncé un rationnement du gaz et des horaires de bureau réduits.\n\nLe secrétaire d'État américain, Marco Rubio, dit que les États-Unis ne sont pas plus près d'une solution. Dimanche, le Sénat américain a refusé de faire avancer un budget de défense de 1 150 milliards de dollars, la plupart des démocrates réclamant des limites aux opérations militaires contre l'Iran.",
+      "pour_comprendre": "Le **détroit d'Ormuz**, entre l'Iran et Oman, est un passage étroit par lequel transite une part importante du pétrole mondial. La guerre a commencé le **28 février 2026**, avec une offensive américano-israélienne contre l'Iran. Depuis, l'Iran veut contrôler la navigation dans le détroit et les États-Unis bloquent les ports iraniens.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-iran"
+      ],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Two more ships attacked in Hormuz as Iran remains defiant",
+          "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant",
+          "date": "2026-12-21"
+        }
+      ],
+      "publie_le": "2026-12-21T09:37:50+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Détroit d'Ormuz",
+        "lat": 26.57,
+        "lon": 56.25,
+        "zoom": 7
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-21-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-21-liban-port-beyrouth-arrestations",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Liban : l'ancien chef de l'armée et trois autres officiers arrêtés dans l'enquête sur l'explosion du port de Beyrouth",
+      "chapo": "Le juge Tarek Bitar a ordonné lundi 21 décembre l'arrestation de plusieurs anciens hauts gradés, six ans après la catastrophe du 4 août 2020.",
+      "resume": "Le juge **Tarek Bitar**, qui dirige l'enquête sur l'explosion du port de Beyrouth, a émis lundi 21 décembre des mandats d'arrêt contre cinq anciens responsables militaires, selon Al Jazeera. Quatre ont été placés en détention : l'ancien chef de l'armée **Jean Kahwaji**, l'ancien chef du renseignement de l'armée Camille Daher et les anciens généraux de brigade Joudat Oueidat et Ghassan Gharzeddine.\n\nUne interdiction de quitter le territoire vise l'ancien chef d'état-major Walid Salman. Un mandat d'arrêt a aussi été émis par défaut contre l'ancien directeur de la Sûreté générale, **Abbas Ibrahim**.\n\nLe juge a convoqué 30 personnes, dont, selon la presse, l'ancien Premier ministre Hassan Diab. L'explosion de 2 750 tonnes de nitrate d'ammonium mal stockées, le 4 août 2020, a fait au moins 220 morts et 6 500 blessés.\n\nL'enquête avait été bloquée à plusieurs reprises. Elle a repris après l'élection du président Joseph Aoun et du Premier ministre Nawaf Salam en 2025, qui ont promis de faire la lumière sur la catastrophe.",
+      "pour_comprendre": "Pendant des années, les responsables politiques et militaires libanais ont échappé aux poursuites dans cette affaire : recours en série, immunité parlementaire invoquée, juges écartés. Toute action judiciaire contre eux est souvent lue au Liban comme une manœuvre politique. Une arrestation n'est pas une condamnation : les personnes visées sont présumées innocentes.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Probe into Beirut blast arrests former military officials",
+          "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast",
+          "date": "2026-12-21"
+        }
+      ],
+      "publie_le": "2026-12-21T09:28:59+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Port de Beyrouth",
+        "lat": 33.9,
+        "lon": 35.52,
+        "zoom": 10
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-21-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-21-barrot-gaza",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 1,
+      "titre": "Gaza : Jean-Noël Barrot entre brièvement dans l'enclave, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
+      "chapo": "Le chef de la diplomatie française a accompagné lundi 21 décembre un convoi d'aide humanitaire à un point de passage de la bande de Gaza. Il annonce d'autres convois dans les prochains jours.",
+      "resume": "« Je viens d'entrer à Gaza en territoire palestinien, entrer symboliquement mais entrer néanmoins », a déclaré **Jean-Noël Barrot**, lundi 21 décembre, depuis un point de passage situé à la triple frontière entre Gaza, Israël et l'Égypte.\n\nLe ministre dit avoir fait passer **un convoi de sept camions** chargés de tentes pour des familles palestiniennes. D'autres convois, dont certains bloqués depuis deux ans par les autorités israéliennes, doivent acheminer près de **90 tonnes d'aide française** et des ambulances dans les prochains jours.\n\nIl annonce aussi l'évacuation, dans l'autre sens, de Palestiniens ayant des liens avec la France. Selon lui, c'est la première fois depuis trois ans que le blocus imposé par le gouvernement de Benyamin Nétanyahou est levé. La France l'avait dénoncé.\n\nLa visite survient un peu plus de dix jours après l'investiture du successeur de Benyamin Nétanyahou, **Gadi Eisenkot**, qui a pour ambition de restaurer l'image internationale d'Israël, rapporte franceinfo.\n\n« La porte de Gaza s'est ouverte aujourd'hui. Elle ne doit plus jamais se refermer, ni à l'aide humanitaire, ni aux journalistes, ni aux diplomates », a écrit Jean-Noël Barrot.",
+      "pour_comprendre": "La guerre à Gaza a été déclenchée par Israël après l'attaque meurtrière du Hamas le **7 octobre 2023**. Depuis, l'entrée de l'aide, des journalistes et des diplomates dans l'enclave dépend des autorités israéliennes. La première visite d'un ministre des Affaires étrangères est présentée comme telle par Jean-Noël Barrot lui-même ; franceinfo la rapporte avec cette précision.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
+          "url": "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-est-brievement-entre-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_8338296.html",
+          "date": "2026-12-21"
+        }
+      ],
+      "publie_le": "2026-12-21T09:12:54+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Point de passage de Gaza",
+        "lat": 31.23,
+        "lon": 34.27,
+        "zoom": 9
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-21-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-21-le-pen-avis-cassation",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Marine Le Pen veut que la Cour de cassation se prononce avant l'examen de son pourvoi sur une possible inéligibilité",
+      "chapo": "La candidate du Rassemblement national demande un avis préalable sur un point qui divise les juristes. Son pourvoi sera examiné le 4 mars 2027.",
+      "resume": "Marine Le Pen va demander à la Cour de cassation de rendre un **avis avant l'examen de son pourvoi**, selon l'éditorial politique de franceinfo, lundi 21 décembre. La question porte sur un point annexe, pas sur le fond de l'affaire des assistants d'eurodéputés du Front national.\n\nSi la Cour de cassation annulait sa condamnation en appel, la peine d'inéligibilité prononcée en première instance s'appliquerait-elle de nouveau en attendant un troisième procès ? Les juristes sont divisés, rapporte franceinfo.\n\nMarine Le Pen veut une réponse **avant le 4 mars**, pour pouvoir retirer son pourvoi si sa candidature était menacée, indique Public Sénat. Selon franceinfo, une telle demande doit en principe venir d'une autre institution judiciaire, pas du justiciable.\n\nLa Cour de cassation a jugé irrecevable mercredi 16 décembre la question prioritaire de constitutionnalité qu'elle avait posée. Le pourvoi sera examiné **le 4 mars 2027**, et la décision rendue environ quatre semaines plus tard, avant le premier tour.",
+      "pour_comprendre": "Marine Le Pen a été condamnée en appel en juillet 2026, dans l'affaire des assistants d'eurodéputés du FN, à trois ans de prison dont un an ferme aménageable, 100 000 euros d'amende et **45 mois d'inéligibilité**, dont 15 mois ferme. Son pourvoi en cassation suspend la peine : elle reste présumée innocente jusqu'à l'arrêt de la Cour de cassation.\n\nLa Cour de cassation ne rejuge pas les faits : elle vérifie que la loi a été bien appliquée. Elle peut rejeter le pourvoi, ce qui rend la condamnation définitive, ou casser l'arrêt, ce qui ouvre un nouveau procès en appel.",
+      "citations": [],
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Édito : le nouveau coup de pression de Marine Le Pen sur la justice",
+          "url": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-le-nouveau-coup-de-pression-de-marine-le-pen-sur-la-justice_8314701.html",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "Public Sénat — Affaire des assistants parlementaires du FN : la Cour de cassation rejette la question prioritaire de constitutionnalité",
+          "url": "https://www.publicsenat.fr/actualites/politique/affaire-des-assistants-parlementaires-du-fn-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "franceinfo — Marine Le Pen peut-elle être écartée de la présidentielle 2027 ? Les scénarios qui attendent la candidate",
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/si-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-se-tient-le-4-mars-2027-que-peut-il-se-passer-pour-la-candidate-du-rn-a-la-presidentielle_8325306.html",
+          "date": "2026-12-11"
+        }
+      ],
+      "publie_le": "2026-12-21T09:02:48+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-21-1155",
+      "partie": "presidentielle"
+    },
     {
       "id": "2026-12-21-textes-avant-presidentielle",
       "rubrique": "campagne",
@@ -23,7 +254,7 @@
         }
       ],
       "publie_le": "2026-12-21T05:54:56+01:00",
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-21-0655",
       "partie": "presidentielle"
     },
@@ -54,7 +285,7 @@
         "lon": 101.69,
         "zoom": 8
       },
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-21-0655",
       "partie": "monde"
     },
@@ -62,7 +293,7 @@
       "id": "2026-12-21-macron-liban-noel",
       "rubrique": "monde",
       "region": "Moyen-Orient",
-      "importance": 1,
+      "importance": 2,
       "titre": "Liban : Emmanuel Macron passe son dernier Noël de président auprès des Casques bleus français",
       "chapo": "Le chef de l'État est attendu lundi 21 décembre auprès du contingent français de la Finul, dont le mandat expire le 31 décembre, dans un climat tendu entre le Hezbollah et les autorités.",
       "resume": "Emmanuel Macron est attendu **lundi 21 décembre** auprès des soldats français de la Finul, la force de l'ONU au Liban. Il doit assister à des démonstrations militaires et partager un dîner de Noël avec eux, selon 20 Minutes.\n\nLe contingent français compte environ **700 soldats**, d'après une source proche du dossier citée par 20 Minutes. L'Élysée n'avait pas annoncé officiellement le déplacement.\n\nLa visite suit de peu la manifestation du Hezbollah à Beyrouth, dimanche 20 décembre. Un homme a été tué par balle, le premier mort depuis le début de la contestation, le 1er décembre. Le Premier ministre libanais, Nawaf Salam, a appelé à l'unité.\n\nLe mandat de la Finul expire **le 31 décembre**. Une résolution de l'ONU adoptée vendredi 18 décembre l'autorise toutefois à poursuivre certaines missions jusqu'à sa liquidation fin 2027, ce que défendait la France. Nawaf Salam y voit un moyen d'éviter un « vide sécuritaire ».\n\nLe Conseil de sécurité doit se retrouver fin mars pour décider de la suite.",
@@ -92,8 +323,8 @@
         "lon": 35.2,
         "zoom": 8
       },
-      "nouveau": true,
-      "edition_id": "2026-12-21-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-21-1155",
       "partie": "monde"
     },
     {
@@ -121,8 +352,8 @@
         }
       ],
       "publie_le": "2026-12-20T21:04:00+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-21-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-21-1155",
       "partie": "presidentielle"
     },
     {
@@ -157,8 +388,8 @@
         }
       ],
       "publie_le": "2026-12-20T21:04:00+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-21-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-21-1155",
       "partie": "presidentielle"
     },
     {
@@ -249,24 +480,24 @@
       "rubrique": "campagne",
       "importance": 1,
       "titre": "Projet d'attentat déjoué : deux jeunes mis en examen, le siège de La France insoumise parmi les cibles",
-      "chapo": "Un lycéen de 17 ans et un jeune homme de 18 ans sont soupçonnés d'avoir préparé une attaque contre des personnalités politiques et des médias. Le ministre de l'Intérieur l'a confirmé dimanche 20 décembre.",
-      "resume": "Deux jeunes de 17 et 18 ans ont été **mis en examen** pour « association de malfaiteurs terroriste ». Ils sont soupçonnés d'avoir élaboré un projet d'attaque contre des personnalités politiques et des médias. L'information, révélée par Le Monde et TF1-LCI, a été confirmée dimanche 20 décembre par le ministre de l'Intérieur, Laurent Nuñez.\n\nIls avaient été placés en garde à vue le 18 novembre, après une enquête ouverte le 10 septembre par le Parquet national antiterroriste (Pnat). Selon Le Monde, ils envisageaient d'envoyer au siège de La France insoumise (LFI) des enveloppes contenant de la **ricine**, un poison. Une source proche de l'enquête confirme à franceinfo la découverte d'une imprimante 3D et de poudre de ricine.\n\nLes cibles étaient « nombreuses » et « diverses », a dit Laurent Nuñez : des médias plutôt proches de l'extrême droite, des personnalités de LFI, des élus d'autres bords. Selon TF1-LCI, l'un des suspects avait menacé de mort la députée européenne Rima Hassan et le député Sébastien Delogu.\n\nPour le ministre, ces jeunes, « très déstructurés », relèvent de « la mouvance du nihilisme violent ». Selon Le Monde, la DGSI, le service de renseignement intérieur, a été alertée par **un service étranger**, qui serait le FBI d'après TF1-LCI. **Les deux suspects contestent les faits**, indique une source judiciaire à franceinfo.\n\nJean-Luc Mélenchon, candidat de LFI à la présidentielle, a remercié sur X le FBI et le renseignement français. Manuel Bompard, coordinateur du parti, juge « stupéfiant » de ne pas avoir été informé directement. Laurent Nuñez répond qu'« on n'a pas à prévenir toutes les personnes qui ont été concernées ».",
+      "chapo": "Le procureur national antiterroriste précise lundi 21 décembre que le passage à l'acte n'était « pas imminent ». La France insoumise regrette de ne pas avoir été prévenue.",
+      "resume": "Deux jeunes de 17 et 18 ans ont été **mis en examen** pour « association de malfaiteurs terroriste ». Ils sont soupçonnés d'avoir élaboré un projet d'attaque contre des personnalités politiques et des médias. L'information, révélée par Le Monde et TF1-LCI, a été confirmée dimanche 20 décembre par le ministre de l'Intérieur, Laurent Nuñez.\n\nLundi 21 décembre sur franceinfo, le procureur national antiterroriste, Olivier Christen, précise que le passage à l'acte **n'était pas « imminent »** au moment de l'arrestation, le 18 novembre, mais « était envisageable à relativement court terme ». Il y avait « certains éléments de préparation », dit-il : des échanges entre les suspects et des objets en leur possession.\n\nDe la poudre de **ricine**, un poison, et une imprimante 3D ont été retrouvées lors des perquisitions, selon une source proche de l'enquête citée par franceinfo. Selon Le Monde, les suspects envisageaient d'envoyer des enveloppes contenant ce poison au siège de La France insoumise (LFI).\n\nPour le procureur, « il n'y a pas eu réellement de cible précise » : il n'y a eu ni repérage, ni filature, ni recherche d'adresses. Les suspects contestent l'idée d'un passage à l'acte, mais pas forcément les propos tenus entre eux.\n\nCôté LFI, le député Éric Coquerel dit que son parti n'a « pas pu assurer la sécurité » de son local et annonce que **l'avocat du parti demandera à consulter le dossier**. L'eurodéputée Manon Aubry reproche à Laurent Nuñez de minimiser les menaces. Le ministre répond qu'« on n'a pas à prévenir toutes les personnes qui ont été concernées » et ne voit pas de raison de relever le niveau de sécurité.",
       "pour_comprendre": "Le Pnat est le parquet spécialisé dans les affaires de terrorisme. Une **mise en examen** n'est pas une condamnation : les deux suspects sont présumés innocents et la procédure ne fait que commencer.\n\nPar « nihilisme violent », Laurent Nuñez désigne de jeunes gens isolés, nourris de réseaux sociaux, qui adhèrent à des thèses prônant la violence. Selon lui, c'est une forme de terrorisme qui commence à apparaître en France.",
       "citations": [
         {
-          "texte": "C'est une action qui a été déjouée",
-          "auteur": "Laurent Nuñez, ministre de l'Intérieur",
+          "texte": "était envisageable à relativement court terme",
+          "auteur": "Olivier Christen, procureur national antiterroriste",
           "source": {
-            "nom": "franceinfo — Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir « à la mouvance du nihilisme violent »",
-            "url": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html",
-            "date": "2026-12-20"
+            "nom": "franceinfo — Le passage à l'acte n'était pas « imminent » mais « envisageable à relativement court terme », dit le procureur national antiterroriste",
+            "url": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-le-passage-a-l-acte-n-etait-pas-imminent-mais-etait-envisageable-a-relativement-court-terme-dit-le-procureur-national-antiterroriste_8338257.html",
+            "date": "2026-12-21"
           }
         },
         {
-          "texte": "Je remercie le FBI et le renseignement français qui ont permis d'arrêter des gens qui voulaient nous tuer",
-          "auteur": "Jean-Luc Mélenchon, candidat de La France insoumise",
+          "texte": "On n'a pas à prévenir toutes les personnes qui ont été concernées",
+          "auteur": "Laurent Nuñez, ministre de l'Intérieur",
           "source": {
-            "nom": "franceinfo — Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir « à la mouvance du nihilisme violent »",
+            "nom": "franceinfo — Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir « à la mouvance du nihilisme violent »",
             "url": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html",
             "date": "2026-12-20"
           }
@@ -278,19 +509,24 @@
       "dossiers": [],
       "sources": [
         {
-          "nom": "franceinfo — Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir « à la mouvance du nihilisme violent »",
-          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html",
-          "date": "2026-12-20"
+          "nom": "franceinfo — Le passage à l'acte n'était pas « imminent » mais « envisageable à relativement court terme », dit le procureur national antiterroriste",
+          "url": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-le-passage-a-l-acte-n-etait-pas-imminent-mais-etait-envisageable-a-relativement-court-terme-dit-le-procureur-national-antiterroriste_8338257.html",
+          "date": "2026-12-21"
         },
         {
-          "nom": "France 24 — Laurent Nuñez confirme un projet d'attentat déjoué visant des politiques et des médias",
-          "url": "https://www.france24.com/fr/france/20261220-france-laurent-nu%C3%B1ez-confirme-un-projet-d-attentat-d%C3%A9jou%C3%A9-visant-des-politiques-et-des-m%C3%A9dias",
+          "nom": "Le Figaro (avec l'AFP) — « Il y a eu un manque » : LFI accuse Laurent Nuñez de « minimiser » les menaces la visant",
+          "url": "https://www.lefigaro.fr/politique/projet-d-attaque-visant-elus-et-medias-il-y-a-eu-un-manque-lfi-accuse-laurent-nunez-de-minimiser-les-menaces-la-visant-20261221",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "franceinfo — Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir « à la mouvance du nihilisme violent »",
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html",
           "date": "2026-12-20"
         }
       ],
       "publie_le": "2026-12-20T17:20:36+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-21-0655",
+      "edition_id": "2026-12-21-1155",
       "partie": "presidentielle"
     },
     {
@@ -323,7 +559,7 @@
       ],
       "publie_le": "2026-12-20T14:11:30+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-21-0655",
+      "edition_id": "2026-12-21-1155",
       "partie": "presidentielle"
     },
     {
@@ -1072,46 +1308,6 @@
       "partie": "presidentielle"
     },
     {
-      "id": "2026-12-19-le-pen-banquet-colmar",
-      "rubrique": "campagne",
-      "importance": 1,
-      "titre": "À Colmar, Marine Le Pen réunit près de 2 000 personnes autour d'un banquet de Noël",
-      "chapo": "Pour le dernier grand rendez-vous de sa campagne avant la trêve de Noël, la candidate du RN a repris le format des banquets du Canon français, récemment au cœur d'une polémique.",
-      "resume": "Ils sont nombreux à monter sur les bancs, drapeau français à la main, quand Marine Le Pen ouvre le bal, rapporte franceinfo. Vendredi 18 décembre, à Colmar (Haut-Rhin), son parti avait réuni près de 2 000 participants autour de longues tablées. Au menu, une choucroute arrosée de vin et de bière, pour 20 euros.\n\nLa candidate du Rassemblement national a visé les opposants aux banquets du Canon français, accusés de véhiculer des idées d'extrême droite. La France insoumise avait tenté d'interdire l'un d'eux à Colmar, et d'autres rassemblements ont été marqués par des échauffourées avec des opposants. « Nous sommes en train de participer à une activité particulièrement subversive », a ironisé Marine Le Pen. Elle a ensuite jugé que ce rendez-vous était devenu « un acte de résistance à LFI, et un pied de nez, joyeux et pacifique, à ces fatwas imbéciles contre la fête et l'amitié ».\n\nUn participant, Gaëtan, qui porte sur son béret le nom du Canon français, se dit satisfait de voir la candidate s'en inspirer : « C'est l'ambiance, c'est la gastronomie, ce sont les traditions. » Une participante qui n'a jamais voté RN dit se retrouver dans le discours : « Les gens qui sont patriotes sont traités de fachos. » Selon franceinfo, la candidate doit désormais se faire discrète pendant les fêtes.",
-      "pour_comprendre": "Le **Canon français** organise des banquets présentés comme une célébration des traditions françaises ; ses détracteurs, dont La France insoumise (LFI), l'accusent de porter des idées d'extrême droite. Le **Rassemblement national** (RN) est le parti de Marine Le Pen, qui se présente à la présidentielle de 2027.",
-      "citations": [
-        {
-          "texte": "Dites-vous que c'est devenu en quelque sorte un acte de résistance à LFI, et un pied de nez, joyeux et pacifique, à ces fatwas imbéciles contre la fête et l'amitié.",
-          "auteur": "Marine Le Pen, à Colmar",
-          "source": {
-            "nom": "franceinfo — banquet de Noël à Colmar",
-            "url": "https://www.franceinfo.fr/politique/marine-le-pen/un-acte-de-resistance-a-lfi-a-colmar-marine-le-pen-organise-un-banquet-de-noel-aux-airs-de-canon-francais_8336232.html",
-            "date": "2026-12-19"
-          }
-        }
-      ],
-      "candidats": [
-        "marine-le-pen"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — « Un acte de résistance à LFI » : à Colmar, Marine Le Pen organise un banquet de Noël aux airs de Canon français",
-          "url": "https://www.franceinfo.fr/politique/marine-le-pen/un-acte-de-resistance-a-lfi-a-colmar-marine-le-pen-organise-un-banquet-de-noel-aux-airs-de-canon-francais_8336232.html",
-          "date": "2026-12-19"
-        },
-        {
-          "nom": "20 Minutes — Présidentielle 2027 : Marine Le Pen s'attaque à LFI et dénonce des « fatwas » contre les banquets (direct)",
-          "url": "https://www.20minutes.fr/politique/4271071-20261219-direct-presidentielle-2027-budgets-etat-secu-adoptes-repit-lecornu",
-          "date": "2026-12-19"
-        }
-      ],
-      "publie_le": "2026-12-19T08:39:55+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-19-1155",
-      "partie": "presidentielle"
-    },
-    {
       "id": "2026-12-19-equateur-perou-intemperies",
       "rubrique": "monde",
       "region": "Amériques",
@@ -1258,87 +1454,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-18-budget-adoption-finale",
-      "rubrique": "campagne",
-      "importance": 2,
-      "titre": "Budget 2027 : les quatre dernières motions de censure rejetées, les textes sont adoptés",
-      "chapo": "Vendredi 18 décembre, l'Assemblée a écarté les dernières motions de censure de la gauche. Le RN n'a pas voté la censure : les budgets de l'État et de la Sécurité sociale pour 2027 sont définitivement adoptés.",
-      "resume": "Dans un hémicycle clairsemé, Sébastien Lecornu a gagné son pari. Vendredi 18 décembre au soir, les quatre dernières motions de censure ont été rejetées, sans qu'aucune dépasse 150 voix, alors qu'il en fallait 288 pour faire tomber le gouvernement, selon LCP. Le budget de l'État et celui de la Sécurité sociale sont donc définitivement adoptés ; le Conseil constitutionnel doit encore les examiner avant leur promulgation.\n\nLe gouvernement a eu recours sept fois au 49.3, et la gauche a déposé quatorze motions de censure. Le Rassemblement national, dont les députés étaient décisifs, avait fait savoir qu'il ne voterait pas la censure, ce que plusieurs élus de gauche lui ont reproché à la tribune. « Vous êtes la courroie de transmission du lepénisme », a lancé Hadrien Clouet (La France insoumise) au gouvernement. « Votre discours était une honte », a répondu le Premier ministre. Sébastien Lecornu a aussi regretté qu'aucun compromis n'ait été possible entre les camps, qu'il attribue à « l'ombre portée » de l'élection présidentielle et des législatives qui suivront probablement.\n\nLes textes comportent 58 milliards d'euros d'économies pour ramener le déficit public à 5 % du PIB en 2027, selon LCP et franceinfo. Côté ménages, franceinfo relève notamment : l'abattement fiscal de 10 % des retraités, plafonné à 1 000 euros par foyer au lieu de 4 439 ; le gel des aides au logement (APL) et de la prime d'activité, qu'un décret pourrait rétablir ; la hausse de 6,2 % à 9,2 % de la CSG sur les allocations-chômage. Toutes les pensions de retraite restent indexées sur l'inflation. En réponse au mouvement des lycéens et des étudiants, près de 1 000 enseignants seront recrutés en 2027 et 30 000 places créées dans l'enseignement supérieur dès la rentrée 2027.\n\nSébastien Lecornu a annoncé qu'il saisirait lui-même le Conseil constitutionnel sur une mesure très contestée, y compris dans son camp : l'impôt, avec effet rétroactif sur 2026, sur les indemnités de rupture conventionnelle ou de licenciement au-delà de 48 060 euros.",
-      "pour_comprendre": "Le **49.3** est un article de la Constitution qui permet au gouvernement de faire adopter un texte sans vote des députés. Les députés peuvent alors déposer une **motion de censure** : si la majorité absolue d'entre eux (288 sur 575) la vote, le gouvernement tombe. Depuis la dissolution de 2024, c'est la première fois que les deux budgets sont adoptés à temps, sans loi spéciale ni ordonnance, selon LCP. Ce sont des budgets « de transition » avant la présidentielle : le prochain président pourra les revoir.",
-      "citations": [
-        {
-          "texte": "Vous êtes la courroie de transmission du lepénisme",
-          "auteur": "Hadrien Clouet, député La France insoumise",
-          "source": {
-            "nom": "LCP — Budgets de l'État et de la Sécu : les deux textes définitivement adoptés",
-            "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-les-deux-textes-definitivement-adoptes-apres-le-rejet-d",
-            "date": "2026-12-18"
-          }
-        },
-        {
-          "texte": "Votre discours était une honte",
-          "auteur": "Sébastien Lecornu, Premier ministre",
-          "source": {
-            "nom": "LCP — Budgets de l'État et de la Sécu : les deux textes définitivement adoptés",
-            "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-les-deux-textes-definitivement-adoptes-apres-le-rejet-d",
-            "date": "2026-12-18"
-          }
-        }
-      ],
-      "candidats": [],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "LCP — Budgets de l'État et de la Sécu : les deux textes définitivement adoptés après le rejet d'ultimes motions de censure à l'Assemblée",
-          "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-les-deux-textes-definitivement-adoptes-apres-le-rejet-d",
-          "date": "2026-12-18"
-        },
-        {
-          "nom": "franceinfo — Voici les principales mesures qui vous concernent dans le budget 2027 adopté vendredi",
-          "url": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html",
-          "date": "2026-12-18"
-        }
-      ],
-      "publie_le": "2026-12-18T21:20:25+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-19-1155",
-      "partie": "presidentielle"
-    },
-    {
-      "id": "2026-12-19-finul-mandat-2027",
-      "rubrique": "monde",
-      "region": "Moyen-Orient",
-      "importance": 2,
-      "titre": "Liban : l'ONU autorise la Finul à poursuivre quatre missions jusqu'à son retrait, fin 2027",
-      "chapo": "Le Conseil de sécurité a adopté, à l'initiative de la France, une résolution qui prolonge une partie du travail des Casques bleus au Liban pendant leur retrait progressif.",
-      "resume": "Vendredi 18 décembre, le Conseil de sécurité de l'ONU a adopté une résolution sur la Finul, la force de Casques bleus déployée dans le sud du Liban depuis 1978 : 13 voix pour, la Russie et la Chine se sont abstenues, selon France 24. Son mandat devait expirer le 31 décembre. Le texte, présenté par la France, lui permet de poursuivre certaines missions jusqu'à sa liquidation, fixée à fin 2027. La force compte environ 7 500 membres venus de près de 50 pays. Son retrait progressif commence après le 31 décembre et se déroule tout au long de 2027.\n\nQuatre missions sont maintenues : aider l'armée libanaise au déminage, soutenir la marine libanaise, informer le Conseil de sécurité des événements majeurs au sud du fleuve Litani, et maintenir le contact entre les armées libanaise et israélienne pour sécuriser les déplacements de la Finul. Le Conseil a jusqu'au 31 mars 2027 pour décider du soutien multilatéral futur au Liban.\n\nLa France a salué une bonne nouvelle pour le Liban ; Jean-Noël Barrot parle d'un retrait progressif et ordonné. Le Premier ministre libanais, Nawaf Salam, juge que la résolution, bien qu'insuffisante sur certains points, répond à plusieurs revendications essentielles. Le président Joseph Aoun demande une force multinationale pour aider l'armée à se déployer dans les zones que la Finul quittera. Israël occupe une bande frontalière dans le sud du Liban et a indiqué qu'il y resterait tant que ses questions de sécurité ne seraient pas résolues.",
-      "pour_comprendre": "La **Finul** (Force intérimaire des Nations unies au Liban) surveille la frontière entre le Liban et Israël. Selon France 24, la pression des États-Unis avait conduit le Conseil de sécurité à voter, l'an dernier, la fin de son mandat. Un accord-cadre conclu en juin sous égide américaine prévoit un retrait israélien progressif du sud du Liban, à condition que le Hezbollah soit désarmé ; sa mise en œuvre est au point mort.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "israel-gaza-liban"
-      ],
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-19-finul-mandat-2027.jpg",
-        "legende": "Des Casques bleus de la Finul lors d'une cérémonie au Liban, en 2013 (photo d'illustration)",
-        "credit": "Photo : Irish Defence Forces from Ireland / Wikimedia Commons",
-        "licence": "CC BY 2.0",
-        "page": "https://commons.wikimedia.org/wiki/File:UNIFIL_(8878875794).jpg"
-      },
-      "sources": [
-        {
-          "nom": "France 24 — Liban : la Finul autorisée à poursuivre certaines de ses missions en 2027",
-          "url": "https://www.france24.com/fr/moyen-orient/20261218-liban-finul-autoris%C3%A9e-poursuivre-certaines-missions-2027-onu-r%C3%A9solution-france",
-          "date": "2026-12-18"
-        }
-      ],
-      "publie_le": "2026-12-18T19:08:00+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-19-1155",
-      "partie": "monde"
-    },
-    {
       "id": "2026-12-18-tiktok-amende-ue",
       "rubrique": "monde",
       "region": "Europe",
@@ -1410,79 +1525,6 @@
       "publie_le": "2026-12-18T16:06:22+01:00",
       "nouveau": false,
       "edition_id": "2026-12-18-1955",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-18-colonies-3000-logements",
-      "rubrique": "monde",
-      "region": "Moyen-Orient",
-      "importance": 2,
-      "titre": "Cisjordanie : Israël valide plus de 3 000 logements dans des colonies, Paris parle d'un « signal préoccupant »",
-      "chapo": "Le feu vert à 3 028 logements, dont certains dans trois colonies récentes, tombe quelques jours après l'arrivée au pouvoir du Premier ministre Gadi Eisenkot.",
-      "resume": "Mercredi 16 décembre, une commission israélienne chargée de planifier les colonies a approuvé la poursuite des procédures pour 3 028 logements en Cisjordanie occupée, dont des logements dans trois nouvelles colonies établies dans le nord du territoire.\n\nJeudi 17 décembre, le porte-parole du ministère français des Affaires étrangères, Pascal Confavreux, y a vu un « signal préoccupant ». La France a « engagé des échanges » avec le nouveau gouvernement israélien, mais « nous jugerons sur les actes », a-t-il dit : « Nous attendons un changement de cap. »\n\nLe nouveau Premier ministre, Gadi Eisenkot, a promis de lutter contre les violences des colons envers les Palestiniens, mais n'a pas remis en cause le principe des colonies, que le droit international juge illégales. La France fait partie des douze pays qui ont annoncé en septembre vouloir restreindre ou interdire le commerce des biens venus des colonies ; ses modalités sont encore en discussion.",
-      "pour_comprendre": "La **Cisjordanie**, territoire palestinien occupé par Israël depuis 1967, compte plusieurs centaines de milliers de colons israéliens. Une **colonie** est une localité construite par Israël en territoire occupé ; elle est considérée comme illégale au regard du droit international, ce que conteste Israël.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "israel-gaza-liban"
-      ],
-      "sources": [
-        {
-          "nom": "franceinfo — Le gouvernement israélien valide la construction de 3 000 logements dans des colonies de Cisjordanie occupée, la France y voit un « signal préoccupant »",
-          "url": "https://www.franceinfo.fr/monde/israel/le-gouvernement-israelien-valide-la-construction-de-3-000-logements-dans-des-colonies-de-cisjordanie-occupee-la-france-y-voit-un-signal-preoccupant_8334825.html",
-          "date": "2026-12-18"
-        }
-      ],
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-18-colonies-3000-logements.jpg",
-        "legende": "La colonie de Maalé Adoumim, en Cisjordanie, en 2020 (photo d'illustration)",
-        "credit": "Photo : שמעון אבי מסתמה / Wikimedia Commons",
-        "licence": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Ma%27ale_Adumim_IMG_4652.jpg"
-      },
-      "publie_le": "2026-12-18T11:04:26+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-18-1155",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-18-gaza-police-egypte",
-      "rubrique": "monde",
-      "region": "Moyen-Orient",
-      "importance": 2,
-      "titre": "Gaza : l'Égypte formera la nouvelle police, annonce le « Conseil de paix » de Donald Trump",
-      "chapo": "Un protocole d'accord a été signé jeudi. Selon l'émissaire américain Jared Kushner, près de 300 000 Palestiniens se sont portés candidats.",
-      "resume": "Le « Conseil de paix » de Donald Trump et le Comité national pour l'administration de Gaza ont signé jeudi 17 décembre un protocole d'accord avec l'Égypte pour former les recrues de la nouvelle police civile de Gaza. La formation sera donnée par des entités liées au ministère égyptien de l'Intérieur, avec l'accent sur la police de proximité et la formation de policières.\n\nSelon Jared Kushner, près de 300 000 Palestiniens ont postulé, ce qu'il juge « un signe encourageant ». Pour Nickolay Mladenov, haut représentant du Conseil pour Gaza, une police « professionnelle et responsable » doit permettre aux Palestiniens de se sentir en sécurité et aux Israéliens de savoir que Gaza ne sera plus une menace. Fin novembre, Israël avait annoncé un premier « déploiement pilote » de la Force internationale de stabilisation prévue par le plan de paix.\n\nDans le même temps, 1,4 million de Palestiniens vivent sous des tentes à Gaza, où le froid et la pluie font monter les infections respiratoires, constatent les médecins de l'hôpital de campagne d'Al-Mawasi, selon franceinfo.",
-      "pour_comprendre": "Le **Conseil de paix** est l'organisme prévu par le plan en 20 points de Donald Trump pour l'après-guerre à Gaza. Le plan prévoit notamment la création d'une force de police palestinienne et d'une force internationale de stabilisation.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "israel-gaza-liban"
-      ],
-      "sources": [
-        {
-          "nom": "franceinfo — L'Egypte va former la nouvelle police de Gaza, annonce le « Conseil de paix » de Donald Trump",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/l-egypte-va-former-la-nouvelle-police-de-gaza-annonce-le-conseil-de-paix_8334411.html",
-          "date": "2026-12-18"
-        },
-        {
-          "nom": "franceinfo — Dossier Israël (maladies respiratoires à Gaza, hôpital d'Al-Mawasi)",
-          "url": "https://www.franceinfo.fr/monde/israel/",
-          "date": "2026-12-18"
-        }
-      ],
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-18-gaza-police-egypte.jpg",
-        "legende": "Deir el-Balah, dans la bande de Gaza, en 2008 (photo d'illustration)",
-        "credit": "Photo : شنكوتي / Wikimedia Commons",
-        "licence": "CC0",
-        "page": "https://commons.wikimedia.org/wiki/File:Deir_al-Balah.jpg"
-      },
-      "publie_le": "2026-12-18T10:15:55+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-18-1155",
       "partie": "monde"
     },
     {
@@ -2055,55 +2097,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-17-ue-ukraine-adhesion-chapitres",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 1,
-      "titre": "Ukraine : les 27 conviennent d'ouvrir les derniers chapitres de négociation d'adhésion à l'UE, après la levée d'un veto hongrois et slovaque",
-      "chapo": "Réunis en sommet mercredi 16 décembre en présence de Volodymyr Zelensky, les dirigeants de l'UE ont aussi décidé de réduire « substantiellement » les visas de tourisme accordés aux Russes.",
-      "resume": "Les 27 ont « officiellement convenu » d'ouvrir les derniers chapitres de négociation du processus d'adhésion de l'Ukraine à l'Union européenne, ainsi que ceux de la Moldavie, a annoncé jeudi 17 décembre le ministre irlandais des Affaires européennes, Thomas Byrne. Cette décision a été rendue possible par la levée d'un veto de la Hongrie et de la Slovaquie, selon franceinfo. Kiev espère toujours rejoindre l'UE d'ici 2030.\n\nLes dirigeants européens ont aussi confirmé leur volonté de réduire « substantiellement » le nombre de visas de tourisme accordés aux citoyens russes. Après une brève apparition devant le sommet, Volodymyr Zelensky a salué sur X : « Nous préservons notre unité, et cela est particulièrement évident aujourd'hui, juste après le sommet du G20 ». L'Ukraine était absente à la table du G20, où la Russie avait été invitée par les États-Unis ; elle était pourtant « présente dans la salle tout au long des échanges », a assuré Ursula von der Leyen, présidente de la Commission européenne.\n\nLe président du Conseil européen, Antonio Costa, a rejeté les propos de Donald Trump, qui avait dit mardi que Vladimir Poutine veut la paix, contrairement à Volodymyr Zelensky : « personne ne souhaite davantage la paix que le peuple ukrainien », a-t-il répondu, estimant que la paix n'est pas encore là parce que la Russie persiste dans la guerre. Ursula von der Leyen a salué le rôle des États-Unis dans la trêve de Noël en Ukraine, acceptée par Moscou, en espérant qu'elle débouche sur une « paix durable ».",
-      "pour_comprendre": "Pour entrer dans l'UE, un pays candidat doit négocier, **chapitre par chapitre**, l'alignement de son droit sur celui de l'Union : économie, justice, environnement… Ouvrir un chapitre demande l'accord des 27, d'où l'importance de la levée du veto de la Hongrie et de la Slovaquie. Ouvrir les chapitres ne veut pas dire que l'adhésion est acquise : il faut ensuite les conclure tous.\n\nLe **G20** est le groupe des vingt grandes économies du monde. Celui de Miami s'est tenu cette semaine, sans l'Ukraine à la table des dirigeants.",
-      "citations": [
-        {
-          "texte": "personne ne souhaite davantage la paix que le peuple ukrainien",
-          "auteur": "Antonio Costa, président du Conseil européen",
-          "source": {
-            "nom": "franceinfo — Guerre en Ukraine : l'Union européenne affiche son soutien à Volodymyr Zelensky, malmené au G20",
-            "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-union-europeenne-affiche-son-soutien-a-volodymyr-zelensky-malmene-au-g20_8332899.html",
-            "date": "2026-12-17"
-          }
-        }
-      ],
-      "candidats": [],
-      "dossiers": [
-        "guerre-ukraine"
-      ],
-      "sources": [
-        {
-          "nom": "franceinfo — Guerre en Ukraine : l'Union européenne affiche son soutien à Volodymyr Zelensky, malmené au G20",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-union-europeenne-affiche-son-soutien-a-volodymyr-zelensky-malmene-au-g20_8332899.html",
-          "date": "2026-12-17"
-        },
-        {
-          "nom": "Le Monde — Guerre en Ukraine : un sommet européen express pour faire bloc derrière Volodymyr Zelensky",
-          "url": "https://www.lemonde.fr/international/article/2026/12/17/guerre-en-ukraine-un-sommet-europeen-express-pour-faire-bloc-derriere-volodymyr-zelensky_6822498_3210.html",
-          "date": "2026-12-17"
-        }
-      ],
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-17-ue-ukraine-adhesion-chapitres.jpg",
-        "legende": "Ursula von der Leyen, Volodymyr Zelensky et António Costa à Bruxelles, le 17 décembre 2026",
-        "credit": "Photo : Xavier Lejeune, Commission européenne / Wikimedia Commons",
-        "licence": "CC BY 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Trilateral_meeting_between_Volodymyr_Zelenskyy%2C_President_of_Ukraine%2C_Ant%C3%B3nio_Costa%2C_President_of_the_European_Council%2C_and_Ursula_von_der_Leyen%2C_President_of_the_EC_(P-071280-00-01).jpg"
-      },
-      "publie_le": "2026-12-17T10:52:00+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-18-0655",
-      "partie": "monde"
-    },
-    {
       "id": "2026-12-14-le-pen-cassation-qpc",
       "rubrique": "coulisses",
       "importance": 1,
@@ -2226,60 +2219,6 @@
         "page": "https://commons.wikimedia.org/wiki/File:El_Capitolio_Havana_Cuba.jpg"
       },
       "publie_le": "2026-12-16T18:45:00+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-16-1955",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-15-zelensky-paris-defense-antiaerienne",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 1,
-      "titre": "Ukraine : Zelensky à l'Élysée, Macron annonce le test du premier intercepteur antibalistique Freyja début 2027",
-      "chapo": "Emmanuel Macron et Volodymyr Zelensky ont réuni mercredi 16 décembre à Paris la « coalition antibalistique ». Le président français vise un test de l'intercepteur Freyja début 2027, après des frappes russes qui ont fait au moins sept morts à Kiev mardi.",
-      "resume": "Des missiles russes ont tué au moins sept personnes à Kiev mardi 15 décembre, a indiqué le maire, Vitali Klitschko, qui fait aussi état de 12 blessés, de dégâts sur des infrastructures essentielles et de coupures de chauffage dans deux quartiers, selon franceinfo. Une autre personne est morte dans une frappe sur Dnipro, d'après le gouverneur régional. Al Jazeera donne un bilan plus large : au moins sept morts à Kiev, deux dans la région de Dnipropetrovsk et de Zaporijjia, deux dans celle de Kirovohrad, et au moins 20 blessés dont quatre enfants, selon des responsables. Volodymyr Zelensky a accusé la Russie d'essayer de faire en sorte que la paix ne se rapproche pas.\n\nLe président ukrainien est attendu mercredi 16 décembre à Paris pour une réunion avec une dizaine de pays sur un projet d'intercepteur de missiles balistiques, selon l'Élysée. Cette « coalition antibalistique » travaille sur le projet « Freyja », initié par Kiev, qui vise à mettre au point un système de défense antibalistique alternatif au Patriot américain mais plus abordable, selon franceinfo. La réunion est pilotée côté français par la ministre déléguée aux Armées, Alice Rufo, et côté ukrainien par Roustem Oumerov, et des entreprises y sont associées ; Emmanuel Macron et Volodymyr Zelensky doivent ensuite retrouver en visioconférence des dirigeants des pays associés, selon l'Élysée (annonce du mardi 15 décembre).\n\n**Mise à jour du mercredi 16 décembre au soir.** Selon Le Figaro, Emmanuel Macron a annoncé le test du premier intercepteur antibalistique ukraino-européen Freyja « début 2027 », avec l'objectif de valider le concept industriel et de lancer les premières capacités de production fin 2027, tout en admettant que ces jalons sont « extrêmement ambitieux ». Il a appelé les pays qui le peuvent à fournir des intercepteurs de missiles à l'Ukraine. Volodymyr Zelensky a accusé Vladimir Poutine de vouloir « briser » l'Ukraine cet hiver en visant les civils. La coalition, créée le 13 juillet à Paris, réunit plus d'une dizaine de pays.",
-      "pour_comprendre": "Un missile **balistique** suit une trajectoire très haute et très rapide, ce qui le rend difficile à intercepter ; le Patriot est le système américain utilisé par l'Ukraine pour s'en défendre. L'Ukraine demande depuis des mois davantage d'intercepteurs. Les frappes ont eu lieu pendant l'échange de prisonniers, qui n'annonce ni cessez-le-feu ni accord de paix.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "guerre-ukraine"
-      ],
-      "sources": [
-        {
-          "nom": "Le Figaro — « Coalition antibalistique », « accélérer le soutien à l'Ukraine » : ce qu'il faut retenir de la visite de Zelensky à l'Élysée",
-          "url": "https://www.lefigaro.fr/international/coalition-antibalistique-accelerer-le-soutien-a-l-ukraine-ce-qu-il-faut-retenir-de-la-visite-de-zelensky-a-l-elysee-20261216",
-          "date": "2026-12-16"
-        },
-        {
-          "nom": "franceinfo — DIRECT. Guerre en Ukraine : des frappes russes font sept morts à Kiev, quelques heures avant une visite de Volodymyr Zelensky à Paris",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html",
-          "date": "2026-12-16"
-        },
-        {
-          "nom": "Al Jazeera — Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
-          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
-          "date": "2026-12-16"
-        },
-        {
-          "nom": "franceinfo — Le président ukrainien, Volodymyr Zelensky, reçu à Paris mercredi pour une réunion sur la défense antiaérienne",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-president-ukrainien-volodymyr-zelensky-sera-a-paris-mercredi-pour-une-reunion-sur-la-defense-antiaerienne_8330286.html",
-          "date": "2026-12-15"
-        },
-        {
-          "nom": "Ouest-France — Ukraine : Volodymyr Zelensky assistera mercredi à Paris à une réunion sur un projet d'intercepteur de missiles",
-          "url": "https://www.ouest-france.fr/europe/ukraine/volodymyr-zelensky/ukraine-zelensky-assistera-mercredi-a-paris-a-une-reunion-sur-un-projet-dintercepteur-de-missiles-60eccb8c-f882-11f1-bc35-f5b0b2963f67",
-          "date": "2026-12-15"
-        }
-      ],
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-15-zelensky-paris-defense-antiaerienne.jpg",
-        "legende": "Emmanuel Macron accueille Volodymyr Zelensky à l'Élysée, en janvier 2026",
-        "credit": "Photo : Vinnytsia Oblast State Administration / Wikimedia Commons",
-        "licence": "CC BY 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_and_Volodymyr_Zelenskyy_in_Paris_on_January_2026_(1767702506).jpg"
-      },
-      "publie_le": "2026-12-16T17:32:47+01:00",
       "nouveau": false,
       "edition_id": "2026-12-16-1955",
       "partie": "monde"
@@ -2957,7 +2896,33 @@
     }
   ],
   "onglets": {
+    "monde": [
+      "2026-12-21-serbie-explosion-usine",
+      "2026-12-21-turquie-dink-enquete",
+      "2026-12-21-ormuz-navires-touches",
+      "2026-12-21-liban-port-beyrouth-arrestations",
+      "2026-12-21-barrot-gaza",
+      "2026-12-21-malaisie-barisan",
+      "2026-12-21-macron-liban-noel",
+      "2026-12-20-soudan-nyala-drones",
+      "2026-12-20-liban-hezbollah-rassemblement",
+      "2026-12-20-jordanie-executions"
+    ],
+    "monde/Europe": [
+      "2026-12-21-serbie-explosion-usine",
+      "2026-12-21-turquie-dink-enquete",
+      "2026-12-20-ukraine-pont-crimee",
+      "2026-12-20-serbie-usine-prva-iskra",
+      "2026-12-19-roumanie-navires-mer-noire",
+      "2026-12-18-tiktok-amende-ue",
+      "2026-12-18-lampedusa-naufrage",
+      "2026-12-18-pont-crimee-attaque",
+      "2026-12-17-tiktok-amende-dsa",
+      "2026-12-18-vox-perquisition"
+    ],
     "presidentielle": [
+      "2026-12-21-vote-a-distance-vacances",
+      "2026-12-21-le-pen-avis-cassation",
       "2026-12-21-textes-avant-presidentielle",
       "2026-12-21-sondage-harris-melenchon-lisnard",
       "2026-12-21-philippe-deux-machoires",
@@ -2965,11 +2930,11 @@
       "2026-12-20-dates-presidentielle-decision",
       "2026-12-20-pigasse-renonce",
       "2026-12-20-beaune-demission",
-      "2026-12-20-lisnard-bayrou",
-      "2026-12-20-philippe-campagne-papa",
-      "2026-12-20-ipsos-satisfaction-victoire"
+      "2026-12-20-lisnard-bayrou"
     ],
     "presidentielle/campagne": [
+      "2026-12-21-vote-a-distance-vacances",
+      "2026-12-21-le-pen-avis-cassation",
       "2026-12-21-textes-avant-presidentielle",
       "2026-12-20-attentat-dejoue-lfi",
       "2026-12-20-dates-presidentielle-decision",
@@ -2977,21 +2942,19 @@
       "2026-12-20-lisnard-bayrou",
       "2026-12-20-philippe-campagne-papa",
       "2026-12-19-lisnard-bayrou",
-      "2026-12-19-lisnard-ambigu-attal",
-      "2026-12-19-le-pen-banquet-colmar",
-      "2026-12-18-budget-adoption-finale"
+      "2026-12-19-lisnard-ambigu-attal"
     ],
-    "monde": [
-      "2026-12-21-malaisie-barisan",
+    "monde/Moyen-Orient": [
+      "2026-12-21-ormuz-navires-touches",
+      "2026-12-21-liban-port-beyrouth-arrestations",
+      "2026-12-21-barrot-gaza",
       "2026-12-21-macron-liban-noel",
-      "2026-12-20-soudan-nyala-drones",
       "2026-12-20-liban-hezbollah-rassemblement",
       "2026-12-20-jordanie-executions",
-      "2026-12-20-ukraine-pont-crimee",
       "2026-12-20-israel-manifestation-netanyahou",
       "2026-12-20-israel-barrot-visite",
-      "2026-12-20-serbie-usine-prva-iskra",
-      "2026-12-20-cuba-trump-diaz-canel"
+      "2026-12-19-gaza-eisenkot-hamas",
+      "2026-12-19-armes-israel-7-milliards"
     ],
     "monde/Asie": [
       "2026-12-21-malaisie-barisan",
@@ -3002,18 +2965,6 @@
       "2026-12-16-ue-inde-accord-libre-echange",
       "2026-12-15-coree-nord-nucleaire",
       "2026-12-14-chine-seisme-gansu"
-    ],
-    "monde/Moyen-Orient": [
-      "2026-12-21-macron-liban-noel",
-      "2026-12-20-liban-hezbollah-rassemblement",
-      "2026-12-20-jordanie-executions",
-      "2026-12-20-israel-manifestation-netanyahou",
-      "2026-12-20-israel-barrot-visite",
-      "2026-12-19-gaza-eisenkot-hamas",
-      "2026-12-19-armes-israel-7-milliards",
-      "2026-12-19-finul-mandat-2027",
-      "2026-12-18-colonies-3000-logements",
-      "2026-12-18-gaza-police-egypte"
     ],
     "presidentielle/sondage": [
       "2026-12-21-sondage-harris-melenchon-lisnard",
@@ -3043,18 +2994,6 @@
       "2026-12-15-arnault-plaintes-diffamation",
       "2026-12-14-bayrou-centre-candidats",
       "2026-12-14-budget-secu-49-3"
-    ],
-    "monde/Europe": [
-      "2026-12-20-ukraine-pont-crimee",
-      "2026-12-20-serbie-usine-prva-iskra",
-      "2026-12-19-roumanie-navires-mer-noire",
-      "2026-12-18-tiktok-amende-ue",
-      "2026-12-18-lampedusa-naufrage",
-      "2026-12-18-pont-crimee-attaque",
-      "2026-12-17-tiktok-amende-dsa",
-      "2026-12-18-vox-perquisition",
-      "2026-12-17-ue-ukraine-adhesion-chapitres",
-      "2026-12-15-zelensky-paris-defense-antiaerienne"
     ],
     "monde/Amériques": [
       "2026-12-20-cuba-trump-diaz-canel",
