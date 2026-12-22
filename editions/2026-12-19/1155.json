@@ -295,11 +295,12 @@
       "candidats": [],
       "dossiers": [],
       "image": {
-        "type": "carte",
-        "lieu": "Manhattan, New York",
-        "lat": 40.7128,
-        "lon": -74.006,
-        "zoom": 10
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-19-mangione-35-ans.jpg",
+        "legende": "Le palais de justice pénale de Manhattan, au 100 Centre Street, à New York, en 1942 (photo d'archives)",
+        "credit": "Photo : Gottscho-Schleisner Collection / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Criminal_Courts_Building%2C_100_Center_St.%2C_New_York_City._LOC_gsc.5a08406.jpg"
       },
       "sources": [
         {
@@ -396,11 +397,13 @@
         "etats-unis-trump"
       ],
       "image": {
-        "type": "carte",
-        "lieu": "Minnesota, États-Unis",
-        "lat": 45.5,
-        "lon": -94.5,
-        "zoom": 5
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-19-refugies-somaliens-expulsion.jpg",
+        "legende": "La fête de l'indépendance somalienne sur Lake Street, à Minneapolis, en 2019 (photo d'archives)",
+        "credit": "Photo : Myotus / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Somali_Independence_Day_Celebration_(Minneapolis)_2019-06.jpg",
+        "cadrage": 0.4
       },
       "sources": [
         {
@@ -440,11 +443,12 @@
       "candidats": [],
       "dossiers": [],
       "image": {
-        "type": "carte",
-        "lieu": "Équateur et Pérou",
-        "lat": -4.5,
-        "lon": -78.0,
-        "zoom": 4
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-19-equateur-perou-intemperies.jpg",
+        "legende": "Le glissement de terrain d'Alausí, en Équateur, en 2023 (photo d'archives)",
+        "credit": "Photo : Arabsalam / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Panamericana_Alaus%C3%AD_Ecuador_1557.jpg"
       },
       "sources": [
         {

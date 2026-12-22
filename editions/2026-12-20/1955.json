@@ -317,11 +317,12 @@
       ],
       "publie_le": "2026-12-20T10:49:00+01:00",
       "image": {
-        "type": "carte",
-        "lieu": "Karak, Jordanie",
-        "lat": 31.18,
-        "lon": 35.7,
-        "zoom": 8
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-20-jordanie-executions.jpg",
+        "legende": "Le château de Karak, en Jordanie, en 2023 (photo d'archives)",
+        "credit": "Photo : Petar Milošević / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Karak_Castle%2C_Jordan_(%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%83%D8%B1%D9%83).jpg"
       },
       "nouveau": true
     },

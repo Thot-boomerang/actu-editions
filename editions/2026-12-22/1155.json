@@ -354,11 +354,12 @@
       ],
       "publie_le": "2026-12-21T21:30:00+01:00",
       "image": {
-        "type": "carte",
-        "lieu": "Siège de l'ONU, New York",
-        "lat": 40.749,
-        "lon": -73.968,
-        "zoom": 9
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-22-onu-pollard-interim.jpg",
+        "legende": "La salle de l'Assemblée générale de l'ONU, à New York, en 2024 (photo d'archives)",
+        "credit": "Photo : Mojnsen / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_2024.jpg"
       },
       "nouveau": false
     },
@@ -448,11 +449,12 @@
       "publie_le": "2026-12-22T11:01:00+01:00",
       "region": "Moyen-Orient",
       "image": {
-        "type": "carte",
-        "lieu": "Port de Beyrouth, Liban",
-        "lat": 33.9,
-        "lon": 35.52,
-        "zoom": 10
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-22-beyrouth-port-mandats.jpg",
+        "legende": "Le cargo Rhosus, qui avait apporté le nitrate d'ammonium, au port de Beyrouth en 2017 (photo d'archives)",
+        "credit": "Photo : HJP11 / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:MV_Rhosus_Beirut.jpg"
       },
       "nouveau": true
     },
@@ -485,11 +487,13 @@
       ],
       "publie_le": "2026-12-22T00:00:00+01:00",
       "image": {
-        "type": "carte",
-        "lieu": "Mar-a-Lago, Palm Beach (Floride)",
-        "lat": 26.677,
-        "lon": -80.037,
-        "zoom": 9
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-22-eisenkot-trump.jpg",
+        "legende": "Gadi Eisenkot en novembre 2022 (photo d'archives)",
+        "credit": "Photo : Ronen Horesh / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_(R_H_3639).jpg",
+        "cadrage": 0.12
       },
       "nouveau": false
     },
@@ -521,11 +525,12 @@
       ],
       "publie_le": "2026-12-21T23:25:00+01:00",
       "image": {
-        "type": "carte",
-        "lieu": "Capitole, Washington",
-        "lat": 38.89,
-        "lon": -77.009,
-        "zoom": 9
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-22-congres-puces-chine.jpg",
+        "legende": "Une galette de silicium sortie d'une machine de fabrication de puces (photo d'illustration)",
+        "credit": "Photo : YouTube — Purdue Engineering / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:A_semiconductor_wafer_being_removed_from_processing_equipment.jpg"
       },
       "nouveau": false
     },

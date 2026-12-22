@@ -161,11 +161,12 @@
         "guerre-ukraine"
       ],
       "image": {
-        "type": "carte",
-        "lieu": "Sulina, delta du Danube, Roumanie",
-        "lat": 45.16,
-        "lon": 29.65,
-        "zoom": 7
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-19-roumanie-navires-mer-noire.jpg",
+        "legende": "Le Danube à Sulina, port roumain à l'embouchure du fleuve sur la mer Noire, en 2012 (photo d'archives)",
+        "credit": "Photo : Nenea hartia / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Danube_in_Sulina%2C_Romania.12.jpg"
       },
       "sources": [
         {
@@ -226,11 +227,12 @@
       "candidats": [],
       "dossiers": [],
       "image": {
-        "type": "carte",
-        "lieu": "Los Bronces, à l'est de Santiago, Chili",
-        "lat": -33.15,
-        "lon": -70.28,
-        "zoom": 8
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-19-chili-los-bronces.jpg",
+        "legende": "Le campement minier de Los Bronces, à l'est de Santiago, en 2014 (photo d'archives)",
+        "credit": "Photo : ErwinWoenckhaus / Wikimedia Commons",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Campamento_minero.JPG"
       },
       "sources": [
         {
