@@ -1,0 +1,548 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-1955",
+  "creneau": "1955",
+  "publie_le": "2026-12-22T19:40:00+01:00",
+  "titre_edition": "Le point du soir",
+  "notification": {
+    "titre": "Amine Kessaci rejoint Raphaël Glucksmann",
+    "texte": "Le militant anti-narcotrafic quitte Les Écologistes, opposé à leur accord avec La France insoumise.",
+    "presidentielle": "Le militant anti-narcotrafic quitte Les Écologistes, opposé à leur accord avec La France insoumise.",
+    "monde": "Russes et Ukrainiens ont prévu trois trêves courtes pour Noël et le Nouvel An, la première le 24 décembre."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-22-1955-1",
+      "rubrique": "presidentielle",
+      "titre": "Amine Kessaci rejoint Raphaël Glucksmann",
+      "texte": "Le militant anti-narcotrafic quitte Les Écologistes, opposé à leur accord avec La France insoumise.",
+      "article_id": "2026-12-21-kessaci-ecologistes"
+    },
+    {
+      "id": "2026-12-22-1955-2",
+      "rubrique": "monde",
+      "titre": "Trois cessez-le-feu prévus en Ukraine",
+      "texte": "Russes et Ukrainiens ont prévu trois trêves courtes pour Noël et le Nouvel An, la première le 24 décembre.",
+      "article_id": "2026-12-22-ukraine-cessez-le-feu-fetes"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Kessaci rejoint Glucksmann",
+      "texte": "Quitté Les Écologistes, opposé à leur accord avec LFI, Amine Kessaci soutient Raphaël Glucksmann, à Marseille.",
+      "article_id": "2026-12-21-kessaci-ecologistes",
+      "date": "2026-12-22T15:00:00+01:00"
+    },
+    {
+      "titre": "Trois trêves en Ukraine pour les fêtes",
+      "texte": "Russes et Ukrainiens ont prévu trois cessez-le-feu courts : 24-26 décembre, 31 décembre-2 janvier, 6-8 janvier. Les frappes sur les ponts continuent.",
+      "article_id": "2026-12-22-ukraine-cessez-le-feu-fetes",
+      "date": "2026-12-22T16:22:00+01:00"
+    },
+    {
+      "titre": "Dates de la présidentielle : décision proche",
+      "texte": "Le gouvernement fera connaître « dans les prochains jours » s'il garde les 18 avril et 2 mai ou avance le scrutin aux 11 et 25 avril.",
+      "article_id": "2026-12-20-dates-presidentielle-decision",
+      "date": "2026-12-22T12:07:00+01:00"
+    },
+    {
+      "titre": "Exercices américains près de Cuba",
+      "texte": "Les États-Unis mènent des exercices maritimes et amphibies dans les Caraïbes, près de Guantánamo, sur fond de tensions avec La Havane.",
+      "article_id": "2026-12-22-cuba-exercices-militaires",
+      "date": "2026-12-22T18:28:00+01:00"
+    },
+    {
+      "titre": "Serbie : 20 morts, Moscou nie",
+      "texte": "L'explosion de l'usine d'armement près de Belgrade a fait 20 morts. Le Kremlin rejette les accusations du renseignement américain.",
+      "article_id": "2026-12-21-serbie-explosion-usine",
+      "date": "2026-12-22T13:58:00+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-21-kessaci-ecologistes",
+      "rubrique": "campagne",
+      "importance": 1,
+      "titre": "Amine Kessaci rejoint Raphaël Glucksmann après avoir quitté Les Écologistes",
+      "chapo": "Opposé à l'accord de son parti avec La France insoumise, le militant marseillais anti-narcotrafic apporte son soutien au candidat social-démocrate, à Marseille.",
+      "resume": "« Je suis très fier aujourd'hui de rejoindre Raphaël Glucksmann dans l'élection présidentielle, parce que je crois qu'il est celui qui incarne le projet républicain. » Mardi 22 décembre, à Marseille, **Amine Kessaci a annoncé son soutien à Raphaël Glucksmann**.\n\nQuelques heures plus tôt, il avait **quitté Les Écologistes**, après avoir renoncé lundi à son poste de porte-parole. Il refuse l'accord conclu par le parti avec La France insoumise pour la présidentielle : « Jamais je ne pourrai militer pour LFI », a-t-il dit sur BFMTV.\n\nLe candidat l'avait invité à visiter la cité de la Paternelle, dans les quartiers nord. « Le soutien d'Amine Kessaci m'oblige », a réagi Raphaël Glucksmann, qui promet de « traquer les narcotrafiquants où qu'ils soient, en bas des immeubles ou à Dubaï ».\n\nLes adhérents des Écologistes s'étaient prononcés à **67 % le 13 décembre** pour une coalition avec Jean-Luc Mélenchon. La trésorière Samia Lakehal a elle aussi quitté la direction.",
+      "pour_comprendre": "Les Écologistes (ex-EELV) sont dirigés par Marine Tondelier. Raphaël Glucksmann est le candidat socialiste (Place publique). Amine Kessaci est devenu une figure de la lutte contre le narcotrafic après l'assassinat de deux de ses frères, en 2020 et en novembre 2025. Il vit sous protection policière.",
+      "citations": [
+        {
+          "texte": "Je suis très fier aujourd'hui de rejoindre Raphaël Glucksmann dans l'élection présidentielle, parce que je crois qu'il est celui qui incarne le projet républicain",
+          "auteur": "Amine Kessaci",
+          "source": {
+            "nom": "franceinfo — Présidentielle 2027 : direct du 22 décembre",
+            "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html",
+            "date": "2026-12-22"
+          }
+        }
+      ],
+      "candidats": [
+        "marine-tondelier",
+        "jean-luc-melenchon",
+        "raphael-glucksmann"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Direct présidentielle 2027 : Amine Kessaci rejoint Raphaël Glucksmann",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "20 Minutes — Après avoir claqué la porte des Écologistes, Kessaci rejoint Glucksmann",
+          "url": "https://www.20minutes.fr/politique/4271692-20261222-presidentielle-2027-apres-avoir-claque-porte-ecologistes-amine-kessaci-rejoint-raphael-glucksmann",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "LCP — Après avoir claqué la porte des Écologistes, Amine Kessaci pourrait rallier la candidature de Raphaël Glucksmann",
+          "url": "https://lcp.fr/actualites/apres-avoir-claque-la-porte-des-ecologistes-amine-kessaci-pourrait-rallier-la",
+          "date": "2026-12-22"
+        }
+      ],
+      "publie_le": "2026-12-22T17:00:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-21-sondage-harris-melenchon-lisnard",
+      "rubrique": "sondage",
+      "importance": 1,
+      "titre": "Sondage Toluna Harris Interactive : Marine Le Pen en tête, Mélenchon et Lisnard au coude à coude",
+      "chapo": "Publié dimanche 20 décembre pour M6, RTL et L'Express, ce sondage place Jean-Luc Mélenchon et David Lisnard à moins de deux points l'un de l'autre. Le détail des hypothèses testées n'est pas encore consulté.",
+      "resume": "**Marine Le Pen** recueillerait **31 à 32 %** des intentions de vote au premier tour, selon la configuration testée, d'après un sondage Toluna Harris Interactive pour M6, RTL et L'Express publié dimanche 20 décembre, rapporté par 20 Minutes.\n\nJean-Luc Mélenchon réunit **entre 18 et 19 %**, David Lisnard **entre 17 et 18 %**, selon les hypothèses. Les deux sont au coude à coude pour la deuxième place.\n\nQuand Édouard Philippe est testé comme candidat du bloc central, sans Gabriel Attal ni Bruno Retailleau, il recueille **8 %**. Raphaël Glucksmann recueille 10 %.\n\nSelon 20 Minutes, ces chiffres sont stables par rapport aux précédents sondages de l'institut. Le précédent, du 2 et 3 décembre, donnait 31 % à Marine Le Pen, 17 % à Jean-Luc Mélenchon et 16 % à David Lisnard.\n\nNous n'avons pas encore lu la notice : échantillon, dates de terrain et marge d'erreur seront ajoutés avec le sondage quand elle sera consultée. Un sondage est une photographie à un instant donné, pas une prévision.",
+      "pour_comprendre": "Un sondage d'intentions de vote interroge un échantillon de personnes sur leur choix « si le premier tour avait lieu dimanche prochain ». Les résultats changent selon les candidats testés : c'est pourquoi les instituts publient plusieurs hypothèses. Le premier tour est prévu le **18 avril 2027**, sauf changement de date.",
+      "citations": [],
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "david-lisnard",
+        "edouard-philippe",
+        "raphael-glucksmann"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Présidentielle 2027 : Philippe tacle LFI et le RN, Mélenchon et Lisnard toujours au coude à coude",
+          "url": "https://www.20minutes.fr/politique/4271182-20261220-presidentielle-2027-philippe-tacle-lfi-rn-melenchon-lisnard-toujours-coude-coude",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T21:04:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-20-attentat-dejoue-lfi",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Projet d'attentat déjoué : deux jeunes mis en examen, le siège de La France insoumise parmi les cibles",
+      "chapo": "Selon le parquet antiterroriste, les deux jeunes visaient le siège de La France insoumise, des mosquées et des synagogues. La polémique se poursuit sur l'information des partis menacés.",
+      "resume": "Deux jeunes de 17 et 18 ans, arrêtés le 18 novembre, ont été **mis en examen** pour un projet d'attentat. Selon franceinfo, l'un vit à Marseille, l'autre dans les Yvelines. Chez eux, les enquêteurs ont trouvé une imprimante 3D, un pistolet et de la ricine, un poison.\n\nLeurs cibles présumées : **le siège de La France insoumise (LFI), des mosquées et des synagogues**. Selon Le Monde, repris par LCP, le projet visant LFI consistait à envoyer au siège du parti des enveloppes contenant de la ricine.\n\nLe procureur national antiterroriste, Olivier Christen, dit que les suspects « se sont montrés des admirateurs des auteurs de violence de masse, de tuerie de masse ». Il précise qu'il n'y a eu ni repérage ni filature, et que le passage à l'acte « était envisageable à relativement court terme ».\n\nManuel Bompard, coordinateur de LFI, a jugé « stupéfiant » de ne pas avoir été « directement informé » du projet. Le député Éric Coquerel dit que l'avocat du parti **demandera à consulter le dossier**.\n\nLaurent Nuñez, ministre de l'Intérieur, répond qu'« on n'a pas à prévenir toutes les personnes qui ont été concernées », parce qu'elles étaient très nombreuses. Il estime qu'il n'y a pas lieu de renforcer la protection des sièges de partis ni des candidats, déjà **à un niveau très élevé** selon lui.\n\nMardi 22 décembre, Laurent Nuñez a envoyé une note aux préfets : **« aucun déplacement, aucune réunion politique »** ne doit être empêché pendant la campagne, avec « une attention toute particulière » aux permanences et aux sièges de campagne, rapporte franceinfo.\n\nLa présidente du groupe RN au Sénat, Edwige Diaz, y voit « la démonstration que le ministre de l'Intérieur et le gouvernement n'ont pas été à la hauteur ». Elle dit ne pas avoir plus d'informations sur des élus de son parti qui auraient été ciblés.",
+      "pour_comprendre": "Le Pnat est le parquet spécialisé dans les affaires de terrorisme. Une **mise en examen** n'est pas une condamnation : les deux suspects sont présumés innocents et la procédure ne fait que commencer.\n\nPar « nihilisme violent », Laurent Nuñez désigne de jeunes gens isolés, nourris de réseaux sociaux, qui adhèrent à des thèses prônant la violence. Selon lui, c'est une forme de terrorisme qui commence à apparaître en France.",
+      "citations": [
+        {
+          "texte": "était envisageable à relativement court terme",
+          "auteur": "Olivier Christen, procureur national antiterroriste",
+          "source": {
+            "nom": "franceinfo — Le passage à l'acte n'était pas « imminent » mais « envisageable à relativement court terme », dit le procureur national antiterroriste",
+            "url": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-le-passage-a-l-acte-n-etait-pas-imminent-mais-etait-envisageable-a-relativement-court-terme-dit-le-procureur-national-antiterroriste_8338257.html",
+            "date": "2026-12-21"
+          }
+        },
+        {
+          "texte": "Les individus se sont montrés des admirateurs des auteurs de violence de masse, de tuerie de masse",
+          "auteur": "Olivier Christen, procureur national antiterroriste",
+          "source": {
+            "nom": "franceinfo — Projet d'attentat déjoué : ce que l'on sait des deux jeunes suspects arrêtés",
+            "url": "https://www.franceinfo.fr/politique/projet-d-attentat-dejoue-ce-que-l-on-sait-des-deux-jeunes-suspects-arretes_8339108.html",
+            "date": "2026-12-21"
+          }
+        },
+        {
+          "texte": "Stupéfiant",
+          "auteur": "Manuel Bompard, coordinateur de La France insoumise",
+          "source": {
+            "nom": "LCP — Projet terroriste contre le siège de La France insoumise : quels dispositifs de protection pour nos responsables politiques ?",
+            "url": "https://lcp.fr/actualites/projet-terroriste-contre-le-siege-de-la-france-insoumise-quels-dispositifs-de-protection",
+            "date": "2026-12-21"
+          }
+        }
+      ],
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Projet d'attentat déjoué : ce que l'on sait des deux jeunes suspects arrêtés",
+          "url": "https://www.franceinfo.fr/politique/projet-d-attentat-dejoue-ce-que-l-on-sait-des-deux-jeunes-suspects-arretes_8339108.html",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "LCP — Projet terroriste contre le siège de La France insoumise : quels dispositifs de protection pour nos responsables politiques ?",
+          "url": "https://lcp.fr/actualites/projet-terroriste-contre-le-siege-de-la-france-insoumise-quels-dispositifs-de-protection",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "franceinfo — Le passage à l'acte n'était pas « imminent » mais « envisageable à relativement court terme », dit le procureur national antiterroriste",
+          "url": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-le-passage-a-l-acte-n-etait-pas-imminent-mais-etait-envisageable-a-relativement-court-terme-dit-le-procureur-national-antiterroriste_8338257.html",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "Le Figaro (avec l'AFP) — « Il y a eu un manque » : LFI accuse Laurent Nuñez de « minimiser » les menaces la visant",
+          "url": "https://www.lefigaro.fr/politique/projet-d-attaque-visant-elus-et-medias-il-y-a-eu-un-manque-lfi-accuse-laurent-nunez-de-minimiser-les-menaces-la-visant-20261221",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "franceinfo — Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir « à la mouvance du nihilisme violent »",
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "franceinfo — Direct présidentielle 2027 : Laurent Nuñez demande aux préfets qu'aucun déplacement ne soit empêché",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html",
+          "date": "2026-12-22"
+        }
+      ],
+      "publie_le": "2026-12-22T10:20:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-20-dates-presidentielle-decision",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Dates de la présidentielle : la décision sera connue « dans les prochains jours »",
+      "chapo": "Le porte-parole du gouvernement dit qu'il n'y a « pas de bonne date ». Le scrutin est prévu les 18 avril et 2 mai ; plusieurs candidats veulent l'avancer d'une semaine.",
+      "resume": "« Il n'y a pas de bonne date. » Mardi 22 décembre sur franceinfo, le porte-parole du gouvernement, Mathieu Lefèvre, a confirmé que le choix des dates **sera connu « dans les prochains jours »**.\n\nPour l'instant, le scrutin est fixé **aux 18 avril et 2 mai**. Le second tour tomberait au lendemain des manifestations du 1er-Mai, ce qui inquiète de nombreux responsables politiques.\n\nBruno Retailleau, David Lisnard, Édouard Philippe et Raphaël Glucksmann plaident pour **avancer les dates aux 11 et 25 avril**, rapporte LCP. La France insoumise y est hostile : Manuel Bompard n'est « pas à l'aise pour changer les règles du jeu alors que la partie a commencé ».\n\n« Il n'y a pas d'unanimité des forces politiques pour une ou pour l'autre date », a dit Mathieu Lefèvre. Le décret de convocation des électeurs n'est **pas encore publié** : le calendrier n'est donc pas définitif.\n\nDimanche 20 décembre, Laurent Nuñez, ministre de l'Intérieur, avait déjà annoncé une décision « dans les jours qui viennent ». Les sénateurs centristes veulent aussi plancher sur un vote à distance.",
+      "pour_comprendre": "L'élection présidentielle se joue en deux tours, à deux semaines d'intervalle : le premier choisit les deux finalistes, le second désigne le président. Le mandat d'Emmanuel Macron s'achève le 14 mai 2027, quelle que soit la date du vote.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "LCP — Les dates définitives de l'élection présidentielle connues « dans les prochains jours »",
+          "url": "https://lcp.fr/actualites/les-dates-definitives-de-l-election-presidentielle-connues-dans-les-prochains-jours",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "franceinfo — Direct présidentielle 2027 du 22 décembre",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Le Figaro (avec l'AFP) — Dates de la présidentielle : « La décision sera prise dans les jours qui viennent », affirme Laurent Nuñez",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/modalites/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-affirme-laurent-nunez-20261220",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-22T12:07:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-21-le-pen-avis-cassation",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Marine Le Pen veut que la Cour de cassation se prononce avant l'examen de son pourvoi sur une possible inéligibilité",
+      "chapo": "La candidate du Rassemblement national demande un avis préalable sur un point qui divise les juristes. Son pourvoi sera examiné le 4 mars 2027.",
+      "resume": "Marine Le Pen va demander à la Cour de cassation de rendre un **avis avant l'examen de son pourvoi**, selon l'éditorial politique de franceinfo, lundi 21 décembre. La question porte sur un point annexe, pas sur le fond de l'affaire des assistants d'eurodéputés du Front national.\n\nSi la Cour de cassation annulait sa condamnation en appel, la peine d'inéligibilité prononcée en première instance s'appliquerait-elle de nouveau en attendant un troisième procès ? Les juristes sont divisés, rapporte franceinfo.\n\nMarine Le Pen veut une réponse **avant le 4 mars**, pour pouvoir retirer son pourvoi si sa candidature était menacée, indique Public Sénat. Selon franceinfo, une telle demande doit en principe venir d'une autre institution judiciaire, pas du justiciable.\n\nLa Cour de cassation a jugé irrecevable mercredi 16 décembre la question prioritaire de constitutionnalité qu'elle avait posée. Le pourvoi sera examiné **le 4 mars 2027**, et la décision rendue environ quatre semaines plus tard, avant le premier tour.",
+      "pour_comprendre": "Marine Le Pen a été condamnée en appel en juillet 2026, dans l'affaire des assistants d'eurodéputés du FN, à trois ans de prison dont un an ferme aménageable, 100 000 euros d'amende et **45 mois d'inéligibilité**, dont 15 mois ferme. Son pourvoi en cassation suspend la peine : elle reste présumée innocente jusqu'à l'arrêt de la Cour de cassation.\n\nLa Cour de cassation ne rejuge pas les faits : elle vérifie que la loi a été bien appliquée. Elle peut rejeter le pourvoi, ce qui rend la condamnation définitive, ou casser l'arrêt, ce qui ouvre un nouveau procès en appel.",
+      "citations": [],
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Édito : le nouveau coup de pression de Marine Le Pen sur la justice",
+          "url": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-le-nouveau-coup-de-pression-de-marine-le-pen-sur-la-justice_8314701.html",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "Public Sénat — Affaire des assistants parlementaires du FN : la Cour de cassation rejette la question prioritaire de constitutionnalité",
+          "url": "https://www.publicsenat.fr/actualites/politique/affaire-des-assistants-parlementaires-du-fn-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite",
+          "date": "2026-12-16"
+        },
+        {
+          "nom": "franceinfo — Marine Le Pen peut-elle être écartée de la présidentielle 2027 ? Les scénarios qui attendent la candidate",
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/si-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-se-tient-le-4-mars-2027-que-peut-il-se-passer-pour-la-candidate-du-rn-a-la-presidentielle_8325306.html",
+          "date": "2026-12-11"
+        }
+      ],
+      "publie_le": "2026-12-21T09:02:48+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-22-lisnard-assurance-maladie",
+      "rubrique": "programme",
+      "importance": 2,
+      "titre": "Assurance maladie : David Lisnard veut s'inspirer du modèle néerlandais",
+      "chapo": "Le candidat propose de laisser chacun choisir entre la Sécurité sociale et un assureur privé. Que fait-on aux Pays-Bas, et en quoi son projet diffère-t-il ?",
+      "resume": "David Lisnard, maire de Cannes et candidat à la présidentielle, veut **mettre la Sécurité sociale en concurrence** sur le modèle des Pays-Bas, selon son site de campagne cité par Public Sénat.\n\nSon idée : un panier de soins obligatoire qu'aucun organisme ne pourrait refuser de rembourser. Chacun garderait la Sécurité sociale, avec une complémentaire, ou choisirait une assurance maladie privée.\n\nAux Pays-Bas, depuis la réforme de 2006, l'État définit un panier de soins de base et chaque assuré le couvre auprès d'un assureur privé, qui doit accepter tout le monde. En 2026, la prime moyenne est de **1 884 euros par an**, soit 157 euros par mois, et une franchise annuelle de 385 euros s'ajoute, selon Public Sénat qui cite le gouvernement néerlandais.\n\nLe projet français diffère sur deux points, d'après Public Sénat : la prime serait liée aux revenus, et il ne prévoit pas de franchise. Selon l'OCDE, les dépenses de santé représentent 10 % du PIB aux Pays-Bas, contre 11,5 % en France.\n\nDavid Lisnard affirme que la concurrence évite le « double guichet », coûteux en frais de gestion. Brigitte Dormont, économiste de la santé, doute, auprès de l'AFP, de cet effet. Elle cite la Drees : les frais de gestion représentent **21 % des prestations** pour les complémentaires, contre 3 % pour la Sécurité sociale.\n\nUn reportage de franceinfo aux Pays-Bas rapporte que les patients interrogés se disent globalement satisfaits, malgré des cotisations élevées.",
+      "pour_comprendre": "En France, la Sécurité sociale rembourse environ 70 % des soins, et les complémentaires santé, des assureurs privés, 12,3 % (chiffres de la Drees cités par Public Sénat). Le projet de David Lisnard changerait **qui rembourse les soins de base**.",
+      "citations": [],
+      "candidats": [
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Public Sénat — Assurance-maladie : comment fonctionne le modèle néerlandais qui inspire David Lisnard ?",
+          "url": "https://www.publicsenat.fr/actualites/sante/assurance-maladie-comment-fonctionne-le-modele-neerlandais-qui-inspire-david-lisnard",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "franceinfo — « C'est cher mais ça fonctionne bien » : à la découverte du système néerlandais de sécurité sociale, vanté par David Lisnard",
+          "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-c-est-cher-mais-ca-fonctionne-bien-a-la-decouverte-du-systeme-neerlandais-de-securite-sociale-vante-par-david-lisnard_8314608.html",
+          "date": "2026-12-21"
+        }
+      ],
+      "publie_le": "2026-12-21T07:00:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-21-philippe-deux-machoires",
+      "rubrique": "discours",
+      "importance": 2,
+      "titre": "Édouard Philippe renvoie LFI et le RN dos à dos : « les deux mâchoires du même étau »",
+      "chapo": "Dans La Tribune Dimanche, le candidat d'Horizon répond aussi à David Lisnard, qui jugeait LFI « le plus dangereux et liberticide des extrémismes ».",
+      "resume": "« Ce sont les deux mâchoires d'un même étau. Entre ces deux mâchoires, il y a des Français. Et il y a la France. » Interrogé par La Tribune Dimanche, **Édouard Philippe met sur le même plan le RN et LFI**.\n\nSelon lui, les deux partis « ont des cultures, des propositions différentes, mais ils partagent la même volonté de casser l'Europe, de lâcher l'Ukraine, de remettre en question l'économie de marché ».\n\nIl était interrogé sur la sortie de David Lisnard, qui avait estimé la semaine précédente que LFI était « le plus dangereux et liberticide des extrémismes ». **L'ancien Premier ministre répond** : « Ce genre de hiérarchie exprime une ambiguïté vis-à-vis de l'extrême droite. »\n\nSur sa propre campagne, il dit : « J'ai trois mois pour démontrer ma capacité à rompre. » Dans le sondage Toluna Harris Interactive du 20 décembre, il recueille 8 % dans l'hypothèse où il est le candidat du bloc central.",
+      "pour_comprendre": "Édouard Philippe, ancien Premier ministre, est candidat à la présidentielle pour son parti, Horizon. David Lisnard, maire de Cannes, est lui aussi candidat. Les deux se disputent l'électorat de droite et du centre, ce qui explique cet échange public.",
+      "citations": [
+        {
+          "texte": "Ce sont les deux mâchoires d'un même étau. Entre ces deux mâchoires, il y a des Français. Et il y a la France.",
+          "auteur": "Édouard Philippe",
+          "source": {
+            "nom": "20 Minutes — Présidentielle 2027 : Philippe tacle LFI et le RN (propos recueillis par La Tribune Dimanche)",
+            "url": "https://www.20minutes.fr/politique/4271182-20261220-presidentielle-2027-philippe-tacle-lfi-rn-melenchon-lisnard-toujours-coude-coude",
+            "date": "2026-12-20"
+          }
+        }
+      ],
+      "candidats": [
+        "edouard-philippe",
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Présidentielle 2027 : Philippe tacle LFI et le RN, Mélenchon et Lisnard toujours au coude à coude",
+          "url": "https://www.20minutes.fr/politique/4271182-20261220-presidentielle-2027-philippe-tacle-lfi-rn-melenchon-lisnard-toujours-coude-coude",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-20T21:04:00+01:00",
+      "nouveau": false
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-22-ukraine-cessez-le-feu-fetes",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "positif": true,
+      "titre": "Ukraine : trois courts cessez-le-feu sont prévus pour les fêtes de fin d'année",
+      "chapo": "Russes et Ukrainiens se sont accordés, sous médiation américaine, sur trois trêves courtes. Les frappes sur les ponts se multiplient pourtant avant la première.",
+      "resume": "**Trois cessez-le-feu** sont prévus en Ukraine : du 24 au 26 décembre pour Noël, du 31 décembre au 2 janvier pour le Nouvel An et du 6 au 8 janvier pour le Noël orthodoxe, selon l'AFP. Russes et Ukrainiens en sont convenus sous médiation américaine.\n\nMardi 22 décembre, Volodymyr Zelensky a dit sur Telegram avoir parlé au téléphone avec Donald Trump : « Nous nous préparons à un cessez-le-feu pendant les fêtes de Noël et du Nouvel An. Il est très important que tout se passe bien. »\n\nIl a aussi évoqué avec lui la **prochaine étape des échanges de prisonniers**, attendue d'ici la fin de l'année, et des livraisons d'intercepteurs de missiles. Mi-décembre, plus de 2 000 prisonniers avaient déjà été échangés en deux jours.\n\nLa trêve reste fragile. La BBC rapporte que Russes et Ukrainiens ont **intensifié leurs frappes sur les ponts** : dix drones ont touché un pont vers la Crimée, et à Zaporijjia, la mairie craint que les ponts ne soient plus ouverts qu'aux piétons.",
+      "pour_comprendre": "La guerre a commencé en février 2022, quand la Russie a envahi l'Ukraine. Un cessez-le-feu est un arrêt des combats décidé par les deux camps. Ces trois trêves sont **courtes** (48 heures environ) et ne sont pas un accord de paix : aucun texte ne met fin à la guerre.",
+      "citations": [
+        {
+          "texte": "Nous nous préparons à un cessez-le-feu pendant les fêtes de Noël et du Nouvel An. Il est très important que tout se passe bien",
+          "auteur": "Volodymyr Zelensky",
+          "source": {
+            "nom": "franceinfo — Volodymyr Zelensky affirme avoir discuté avec Donald Trump avant les trêves de fin d'année en Ukraine",
+            "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-avoir-discute-avec-donald-trump-avant-les-treves-de-fin-d-annee-en-ukraine_8340308.html",
+            "date": "2026-12-22"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Volodymyr Zelensky affirme avoir discuté avec Donald Trump avant les trêves de fin d'année en Ukraine",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-avoir-discute-avec-donald-trump-avant-les-treves-de-fin-d-annee-en-ukraine_8340308.html",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Le Figaro (AFP) — Guerre en Ukraine : Zelensky assure avoir discuté avec Trump avant les trêves de fin d'année",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-zelensky-assure-avoir-discute-avec-trump-avant-les-treves-de-fin-d-annee-20261222",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "BBC — Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
+          "date": "2026-12-22"
+        }
+      ],
+      "publie_le": "2026-12-22T16:22:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-22-ukraine-cessez-le-feu-fetes.jpg",
+        "legende": "Le marché de Noël de la place Sainte-Sophie, à Kyiv, en 2017 (photo d'illustration)",
+        "credit": "Photo : Роман Рябенко / Wikimedia Commons",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:%D0%A0%D1%96%D0%B7%D0%B4%D0%B2%D1%8F%D0%BD%D0%B8%D0%B9_%D1%8F%D1%80%D0%BC%D0%B0%D1%80%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%A1%D0%BE%D1%84%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D1%96%D0%B9_%D0%BF%D0%BB%D0%BE%D1%89%D1%96.jpg"
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-22-cuba-exercices-militaires",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 2,
+      "titre": "Cuba : les États-Unis annoncent des exercices militaires près de la base de Guantánamo",
+      "chapo": "Le commandement américain parle d'entraînements maritimes et amphibies dans les Caraïbes, alors que les tensions montent avec La Havane.",
+      "resume": "Mardi 22 décembre, les forces américaines **mènent des exercices d'entraînement maritime et amphibie** dans les Caraïbes, « y compris à proximité de la base navale américaine de Guantánamo à Cuba », selon le commandement militaire américain pour la région (Southcom).\n\nCes manœuvres arrivent après les propos de Donald Trump. Vendredi 18 décembre, il a dit que « quelque chose de très spectaculaire et de positif » se produirait à Cuba dans les deux ans, « ou peut-être plus vite ».\n\nSamedi, le président cubain Miguel Díaz-Canel a promis « l'enfer sur terre » à tout agresseur éventuel.\n\nDepuis janvier, Cuba subit un **quasi-blocus pétrolier** américain, qui a paralysé le tourisme et les mines. Washington a aussi pris de nouvelles sanctions contre des dirigeants cubains. Plusieurs médias américains disent que l'administration Trump pousserait ces dirigeants à l'exil, selon l'AFP.",
+      "pour_comprendre": "Les États-Unis et Cuba s'opposent depuis la révolution de 1959. Les États-Unis gardent une base navale à Guantánamo, sur l'île, depuis plus d'un siècle. La pression a augmenté en 2026 après la capture du président vénézuélien Nicolas Maduro, grand allié de La Havane.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela",
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Les Etats-Unis annoncent mener des exercices militaires près de Cuba",
+          "url": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-annoncent-mener-des-exercices-militaires-pres-de-cuba_8340509.html",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Le Figaro (AFP) — Washington annonce des exercices militaires à proximité de Cuba",
+          "url": "https://www.lefigaro.fr/international/washington-annonce-des-exercices-militaires-a-proximite-de-cuba-dans-un-contexte-de-tensions-croissantes-20261222",
+          "date": "2026-12-22"
+        }
+      ],
+      "publie_le": "2026-12-22T18:28:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-22-cuba-exercices-militaires.jpg",
+        "legende": "Un exercice amphibie du navire USS Iwo Jima dans les Caraïbes, le 6 décembre 2025 (photo d'illustration)",
+        "credit": "Photo : U.S. Navy Amphibious-Squadron-8 by Seaman Andrew Eggert / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:USS_Iwo_Jima_Conducts_Amphibious_Assault_Exercise_(9454512).jpg"
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-21-serbie-explosion-usine",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Serbie : l'explosion de l'usine d'armement fait 20 morts, Moscou nie toute implication",
+      "chapo": "Le bilan est passé de 16 à 20 morts. Le Kremlin dément les accusations du renseignement américain.",
+      "resume": "Le bilan de l'explosion du **12 décembre** dans l'usine d'explosifs Prva Iskra, près de Belgrade, est passé de 16 à **20 morts**, a dit le ministre de l'Intérieur par intérim, Ivica Dacic, cité par la télévision publique RTS. Une personne est morte à l'hôpital et trois autres victimes ont été identifiées.\n\nL'explosion a touché une zone résidentielle, endommagé des centaines de maisons et forcé des milliers d'habitants à partir, selon Al Jazeera. Les autorités serbes, aidées par des procureurs européens, n'écartent **pas l'hypothèse d'un sabotage**.\n\nLe New York Times a écrit samedi que le renseignement américain attribue l'attaque au GRU, le renseignement militaire russe. Mardi 22 décembre, le porte-parole du Kremlin, Dmitri Peskov, a parlé d'« accusations complètement vides » et dit les « démentir catégoriquement ».\n\nLundi, le ministre russe de l'Économie, Maxime Rechetnikov, a dit à Belgrade que Moscou n'avait « aucun motif » et était prêt à participer à l'enquête.",
+      "pour_comprendre": "Plusieurs services de renseignement européens ont averti que la Russie préparait des attaques contre des usines d'armement qui approvisionnent l'Ukraine, selon la BBC. La cause de l'explosion de Barič n'est **pas établie** : les enquêteurs examinent le site et comparent avec d'autres sabotages et attaques de drones en Europe.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — European investigators to help Serbia establish cause of deadly explosion",
+          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "franceinfo — Explosions en Serbie : la Russie pointée du doigt",
+          "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosions-en-serbie-la-russie-pointee-du-doigt_8338359.html",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "Al Jazeera — Death toll in Serbia blasts rises to 20 as Russia denies involvement",
+          "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement",
+          "date": "2026-12-22"
+        }
+      ],
+      "publie_le": "2026-12-22T13:58:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-21-serbie-explosion-usine.jpg",
+        "legende": "Des étudiants préparent des dons pour les habitants de Barič, au port de Belgrade, le 15 décembre",
+        "credit": "Photo : Emilija Knezevic / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Students_preparing_donations_for_Baric_Port_of_Belgrade_2.jpg"
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-22-eisenkot-trump",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Israël : le Premier ministre Gadi Eisenkot reçu par Donald Trump en Floride",
+      "chapo": "Leur première rencontre est prévue mardi 22 décembre à Mar-a-Lago. L'Iran et Gaza sont à l'ordre du jour.",
+      "resume": "**Gadi Eisenkot doit rencontrer Donald Trump mardi 22 décembre** à Mar-a-Lago, en Floride, pour une visite éclair. C'est leur première rencontre depuis son entrée en fonctions le 10 décembre, selon France 24. Lui-même parle d'une réunion « très courte et ciblée ».\n\nCet ancien chef de l'armée a succédé à Benjamin Netanyahu. Selon Al Jazeera, il dirige un gouvernement minoritaire, soutenu par 58 députés (50 contre, 11 abstentions), après des élections en octobre sans majorité de 61 sièges.\n\nPremier sujet : l'Iran. Gadi Eisenkot dit vouloir empêcher Téhéran d'obtenir l'arme nucléaire. Donald Trump a déclaré, selon Al Jazeera, que le Premier ministre avait un point de vue « très similaire » au sien sur l'Iran.\n\nSur Gaza, France 24 écrit que Gadi Eisenkot veut poursuivre la guerre jusqu'à la fin du pouvoir du Hamas, et appliquer le **plan de paix de Donald Trump, actuellement suspendu**.\n\nEn Cisjordanie, il promet de sanctionner les colons violents tout en soutenant la colonisation, que le droit international juge illégale. Au moment de la rédaction, la rencontre n'a pas encore eu lieu.",
+      "pour_comprendre": "Donald Trump avait soutenu Benjamin Netanyahu pendant la campagne israélienne, selon France 24 et Al Jazeera. Cette rencontre montre **comment Washington et le nouveau gouvernement vont travailler ensemble**.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban",
+        "guerre-iran"
+      ],
+      "sources": [
+        {
+          "nom": "France 24 — Israël : Gadi Eisenkot va rencontrer Donald Trump pour la première fois à Mar-a-Lago",
+          "url": "https://www.france24.com/fr/moyen-orient/20261222-israel-gadi-eisenkot-va-rencontrer-donald-trump-mar-a-lago-etats-unis",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Al Jazeera — Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
+          "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week",
+          "date": "2026-12-14"
+        }
+      ],
+      "publie_le": "2026-12-22T00:00:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-22-eisenkot-trump.jpg",
+        "legende": "Gadi Eisenkot en novembre 2022 (photo d'archives)",
+        "credit": "Photo : Ronen Horesh / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_(R_H_3639).jpg",
+        "cadrage": 0.12
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-22-congres-puces-chine",
+      "rubrique": "monde",
+      "region": "Monde",
+      "importance": 2,
+      "titre": "Le Congrès américain restreint les exportations de puces vers la Chine",
+      "chapo": "Le texte, adopté à l'unanimité par la Chambre lundi 21 décembre, attend la signature de Donald Trump. Pékin promet une réponse « vigoureuse ».",
+      "resume": "Lundi 21 décembre, le Congrès américain a adopté un projet de loi qui **restreint les exportations de puces informatiques**, surtout les plus avancées, vers la Chine. Ces puces comptent beaucoup dans la course mondiale à l'intelligence artificielle.\n\nLe Sénat l'avait voté dimanche ; la Chambre des représentants l'a approuvé **à l'unanimité** lundi. Selon Le Figaro, le texte fait suite au scandale Nvidia.\n\nIl doit maintenant être promulgué par Donald Trump, qui dispose de dix jours, dimanches non compris. Il pourrait y opposer son veto, mais, selon franceinfo, l'ampleur de la majorité rend un veto risqué : le Congrès pourrait le contourner.\n\nLe texte s'oppose à la ligne de la Maison-Blanche. Selon Le Figaro, Donald Trump a dit à Xi Jinping la semaine dernière, en marge du G20 en Floride, que les États-Unis étaient « disposés à exporter davantage de puces vers la Chine ».\n\n**La Chine promet des « mesures vigoureuses »**, a dit un porte-parole de son ministère des Affaires étrangères, Guo Jiakun. La présidente de la Commission européenne, Ursula von der Leyen, regrette le texte, qui prévoit des contrôles à l'export y compris vers les partenaires proches des États-Unis.",
+      "pour_comprendre": "Les puces avancées servent à entraîner et faire tourner les systèmes d'intelligence artificielle. Les États-Unis ont une avance dans ce domaine et veulent la garder ; franceinfo évoque un risque de reprise du **conflit commercial** entre Washington et Pékin.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "chine-etats-unis-taiwan"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Le Congrès américain restreint l'exportation de puces informatiques, l'UE « regrette » cette décision et la Chine promet une réponse « vigoureuse »",
+          "url": "https://www.franceinfo.fr/monde/usa/le-congres-americain-restreint-l-exportation-de-puces-informatiques-l-ue-regrette-cette-decision-et-la-chine-promet-une-reponse-vigoureuse_8339198.html",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "Le Figaro (avec l'AFP) — Le Congrès américain restreint la vente de puces électroniques à Pékin et impose une ligne dure face à la Chine",
+          "url": "https://www.lefigaro.fr/flash-eco/le-congres-americain-adopte-des-restrictions-a-l-exportation-de-puces-avec-la-chine-dans-le-viseur-20261221",
+          "date": "2026-12-21"
+        }
+      ],
+      "publie_le": "2026-12-21T23:25:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-22-congres-puces-chine.jpg",
+        "legende": "Une galette de silicium sortie d'une machine de fabrication de puces (photo d'illustration)",
+        "credit": "Photo : YouTube — Purdue Engineering / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:A_semiconductor_wafer_being_removed_from_processing_equipment.jpg"
+      },
+      "nouveau": false
+    }
+  ]
+}

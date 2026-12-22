@@ -1,9 +1,228 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-22T14:20:36+01:00",
+  "genere_le": "2026-12-22T19:35:42+01:00",
   "fenetre_jours": null,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2026-12-22-cuba-exercices-militaires",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 2,
+      "titre": "Cuba : les États-Unis annoncent des exercices militaires près de la base de Guantánamo",
+      "chapo": "Le commandement américain parle d'entraînements maritimes et amphibies dans les Caraïbes, alors que les tensions montent avec La Havane.",
+      "resume": "Mardi 22 décembre, les forces américaines **mènent des exercices d'entraînement maritime et amphibie** dans les Caraïbes, « y compris à proximité de la base navale américaine de Guantánamo à Cuba », selon le commandement militaire américain pour la région (Southcom).\n\nCes manœuvres arrivent après les propos de Donald Trump. Vendredi 18 décembre, il a dit que « quelque chose de très spectaculaire et de positif » se produirait à Cuba dans les deux ans, « ou peut-être plus vite ».\n\nSamedi, le président cubain Miguel Díaz-Canel a promis « l'enfer sur terre » à tout agresseur éventuel.\n\nDepuis janvier, Cuba subit un **quasi-blocus pétrolier** américain, qui a paralysé le tourisme et les mines. Washington a aussi pris de nouvelles sanctions contre des dirigeants cubains. Plusieurs médias américains disent que l'administration Trump pousserait ces dirigeants à l'exil, selon l'AFP.",
+      "pour_comprendre": "Les États-Unis et Cuba s'opposent depuis la révolution de 1959. Les États-Unis gardent une base navale à Guantánamo, sur l'île, depuis plus d'un siècle. La pression a augmenté en 2026 après la capture du président vénézuélien Nicolas Maduro, grand allié de La Havane.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela",
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Les Etats-Unis annoncent mener des exercices militaires près de Cuba",
+          "url": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-annoncent-mener-des-exercices-militaires-pres-de-cuba_8340509.html",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Le Figaro (AFP) — Washington annonce des exercices militaires à proximité de Cuba",
+          "url": "https://www.lefigaro.fr/international/washington-annonce-des-exercices-militaires-a-proximite-de-cuba-dans-un-contexte-de-tensions-croissantes-20261222",
+          "date": "2026-12-22"
+        }
+      ],
+      "publie_le": "2026-12-22T18:28:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-22-cuba-exercices-militaires.jpg",
+        "legende": "Un exercice amphibie du navire USS Iwo Jima dans les Caraïbes, le 6 décembre 2025 (photo d'illustration)",
+        "credit": "Photo : U.S. Navy Amphibious-Squadron-8 by Seaman Andrew Eggert / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:USS_Iwo_Jima_Conducts_Amphibious_Assault_Exercise_(9454512).jpg"
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-22-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-21-kessaci-ecologistes",
+      "rubrique": "campagne",
+      "importance": 1,
+      "titre": "Amine Kessaci rejoint Raphaël Glucksmann après avoir quitté Les Écologistes",
+      "chapo": "Opposé à l'accord de son parti avec La France insoumise, le militant marseillais anti-narcotrafic apporte son soutien au candidat social-démocrate, à Marseille.",
+      "resume": "« Je suis très fier aujourd'hui de rejoindre Raphaël Glucksmann dans l'élection présidentielle, parce que je crois qu'il est celui qui incarne le projet républicain. » Mardi 22 décembre, à Marseille, **Amine Kessaci a annoncé son soutien à Raphaël Glucksmann**.\n\nQuelques heures plus tôt, il avait **quitté Les Écologistes**, après avoir renoncé lundi à son poste de porte-parole. Il refuse l'accord conclu par le parti avec La France insoumise pour la présidentielle : « Jamais je ne pourrai militer pour LFI », a-t-il dit sur BFMTV.\n\nLe candidat l'avait invité à visiter la cité de la Paternelle, dans les quartiers nord. « Le soutien d'Amine Kessaci m'oblige », a réagi Raphaël Glucksmann, qui promet de « traquer les narcotrafiquants où qu'ils soient, en bas des immeubles ou à Dubaï ».\n\nLes adhérents des Écologistes s'étaient prononcés à **67 % le 13 décembre** pour une coalition avec Jean-Luc Mélenchon. La trésorière Samia Lakehal a elle aussi quitté la direction.",
+      "pour_comprendre": "Les Écologistes (ex-EELV) sont dirigés par Marine Tondelier. Raphaël Glucksmann est le candidat socialiste (Place publique). Amine Kessaci est devenu une figure de la lutte contre le narcotrafic après l'assassinat de deux de ses frères, en 2020 et en novembre 2025. Il vit sous protection policière.",
+      "citations": [
+        {
+          "texte": "Je suis très fier aujourd'hui de rejoindre Raphaël Glucksmann dans l'élection présidentielle, parce que je crois qu'il est celui qui incarne le projet républicain",
+          "auteur": "Amine Kessaci",
+          "source": {
+            "nom": "franceinfo — Présidentielle 2027 : direct du 22 décembre",
+            "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html",
+            "date": "2026-12-22"
+          }
+        }
+      ],
+      "candidats": [
+        "marine-tondelier",
+        "jean-luc-melenchon",
+        "raphael-glucksmann"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Direct présidentielle 2027 : Amine Kessaci rejoint Raphaël Glucksmann",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "20 Minutes — Après avoir claqué la porte des Écologistes, Kessaci rejoint Glucksmann",
+          "url": "https://www.20minutes.fr/politique/4271692-20261222-presidentielle-2027-apres-avoir-claque-porte-ecologistes-amine-kessaci-rejoint-raphael-glucksmann",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "LCP — Après avoir claqué la porte des Écologistes, Amine Kessaci pourrait rallier la candidature de Raphaël Glucksmann",
+          "url": "https://lcp.fr/actualites/apres-avoir-claque-la-porte-des-ecologistes-amine-kessaci-pourrait-rallier-la",
+          "date": "2026-12-22"
+        }
+      ],
+      "publie_le": "2026-12-22T17:00:00+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-22-1955",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-22-ukraine-cessez-le-feu-fetes",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "positif": true,
+      "titre": "Ukraine : trois courts cessez-le-feu sont prévus pour les fêtes de fin d'année",
+      "chapo": "Russes et Ukrainiens se sont accordés, sous médiation américaine, sur trois trêves courtes. Les frappes sur les ponts se multiplient pourtant avant la première.",
+      "resume": "**Trois cessez-le-feu** sont prévus en Ukraine : du 24 au 26 décembre pour Noël, du 31 décembre au 2 janvier pour le Nouvel An et du 6 au 8 janvier pour le Noël orthodoxe, selon l'AFP. Russes et Ukrainiens en sont convenus sous médiation américaine.\n\nMardi 22 décembre, Volodymyr Zelensky a dit sur Telegram avoir parlé au téléphone avec Donald Trump : « Nous nous préparons à un cessez-le-feu pendant les fêtes de Noël et du Nouvel An. Il est très important que tout se passe bien. »\n\nIl a aussi évoqué avec lui la **prochaine étape des échanges de prisonniers**, attendue d'ici la fin de l'année, et des livraisons d'intercepteurs de missiles. Mi-décembre, plus de 2 000 prisonniers avaient déjà été échangés en deux jours.\n\nLa trêve reste fragile. La BBC rapporte que Russes et Ukrainiens ont **intensifié leurs frappes sur les ponts** : dix drones ont touché un pont vers la Crimée, et à Zaporijjia, la mairie craint que les ponts ne soient plus ouverts qu'aux piétons.",
+      "pour_comprendre": "La guerre a commencé en février 2022, quand la Russie a envahi l'Ukraine. Un cessez-le-feu est un arrêt des combats décidé par les deux camps. Ces trois trêves sont **courtes** (48 heures environ) et ne sont pas un accord de paix : aucun texte ne met fin à la guerre.",
+      "citations": [
+        {
+          "texte": "Nous nous préparons à un cessez-le-feu pendant les fêtes de Noël et du Nouvel An. Il est très important que tout se passe bien",
+          "auteur": "Volodymyr Zelensky",
+          "source": {
+            "nom": "franceinfo — Volodymyr Zelensky affirme avoir discuté avec Donald Trump avant les trêves de fin d'année en Ukraine",
+            "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-avoir-discute-avec-donald-trump-avant-les-treves-de-fin-d-annee-en-ukraine_8340308.html",
+            "date": "2026-12-22"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Volodymyr Zelensky affirme avoir discuté avec Donald Trump avant les trêves de fin d'année en Ukraine",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-avoir-discute-avec-donald-trump-avant-les-treves-de-fin-d-annee-en-ukraine_8340308.html",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Le Figaro (AFP) — Guerre en Ukraine : Zelensky assure avoir discuté avec Trump avant les trêves de fin d'année",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-zelensky-assure-avoir-discute-avec-trump-avant-les-treves-de-fin-d-annee-20261222",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "BBC — Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
+          "date": "2026-12-22"
+        }
+      ],
+      "publie_le": "2026-12-22T16:22:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-22-ukraine-cessez-le-feu-fetes.jpg",
+        "legende": "Le marché de Noël de la place Sainte-Sophie, à Kyiv, en 2017 (photo d'illustration)",
+        "credit": "Photo : Роман Рябенко / Wikimedia Commons",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:%D0%A0%D1%96%D0%B7%D0%B4%D0%B2%D1%8F%D0%BD%D0%B8%D0%B9_%D1%8F%D1%80%D0%BC%D0%B0%D1%80%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%A1%D0%BE%D1%84%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D1%96%D0%B9_%D0%BF%D0%BB%D0%BE%D1%89%D1%96.jpg"
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-22-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-21-serbie-explosion-usine",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Serbie : l'explosion de l'usine d'armement fait 20 morts, Moscou nie toute implication",
+      "chapo": "Le bilan est passé de 16 à 20 morts. Le Kremlin dément les accusations du renseignement américain.",
+      "resume": "Le bilan de l'explosion du **12 décembre** dans l'usine d'explosifs Prva Iskra, près de Belgrade, est passé de 16 à **20 morts**, a dit le ministre de l'Intérieur par intérim, Ivica Dacic, cité par la télévision publique RTS. Une personne est morte à l'hôpital et trois autres victimes ont été identifiées.\n\nL'explosion a touché une zone résidentielle, endommagé des centaines de maisons et forcé des milliers d'habitants à partir, selon Al Jazeera. Les autorités serbes, aidées par des procureurs européens, n'écartent **pas l'hypothèse d'un sabotage**.\n\nLe New York Times a écrit samedi que le renseignement américain attribue l'attaque au GRU, le renseignement militaire russe. Mardi 22 décembre, le porte-parole du Kremlin, Dmitri Peskov, a parlé d'« accusations complètement vides » et dit les « démentir catégoriquement ».\n\nLundi, le ministre russe de l'Économie, Maxime Rechetnikov, a dit à Belgrade que Moscou n'avait « aucun motif » et était prêt à participer à l'enquête.",
+      "pour_comprendre": "Plusieurs services de renseignement européens ont averti que la Russie préparait des attaques contre des usines d'armement qui approvisionnent l'Ukraine, selon la BBC. La cause de l'explosion de Barič n'est **pas établie** : les enquêteurs examinent le site et comparent avec d'autres sabotages et attaques de drones en Europe.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — European investigators to help Serbia establish cause of deadly explosion",
+          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "franceinfo — Explosions en Serbie : la Russie pointée du doigt",
+          "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosions-en-serbie-la-russie-pointee-du-doigt_8338359.html",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "Al Jazeera — Death toll in Serbia blasts rises to 20 as Russia denies involvement",
+          "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement",
+          "date": "2026-12-22"
+        }
+      ],
+      "publie_le": "2026-12-22T13:58:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-21-serbie-explosion-usine.jpg",
+        "legende": "Des étudiants préparent des dons pour les habitants de Barič, au port de Belgrade, le 15 décembre",
+        "credit": "Photo : Emilija Knezevic / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Students_preparing_donations_for_Baric_Port_of_Belgrade_2.jpg"
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-22-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-20-dates-presidentielle-decision",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Dates de la présidentielle : la décision sera connue « dans les prochains jours »",
+      "chapo": "Le porte-parole du gouvernement dit qu'il n'y a « pas de bonne date ». Le scrutin est prévu les 18 avril et 2 mai ; plusieurs candidats veulent l'avancer d'une semaine.",
+      "resume": "« Il n'y a pas de bonne date. » Mardi 22 décembre sur franceinfo, le porte-parole du gouvernement, Mathieu Lefèvre, a confirmé que le choix des dates **sera connu « dans les prochains jours »**.\n\nPour l'instant, le scrutin est fixé **aux 18 avril et 2 mai**. Le second tour tomberait au lendemain des manifestations du 1er-Mai, ce qui inquiète de nombreux responsables politiques.\n\nBruno Retailleau, David Lisnard, Édouard Philippe et Raphaël Glucksmann plaident pour **avancer les dates aux 11 et 25 avril**, rapporte LCP. La France insoumise y est hostile : Manuel Bompard n'est « pas à l'aise pour changer les règles du jeu alors que la partie a commencé ».\n\n« Il n'y a pas d'unanimité des forces politiques pour une ou pour l'autre date », a dit Mathieu Lefèvre. Le décret de convocation des électeurs n'est **pas encore publié** : le calendrier n'est donc pas définitif.\n\nDimanche 20 décembre, Laurent Nuñez, ministre de l'Intérieur, avait déjà annoncé une décision « dans les jours qui viennent ». Les sénateurs centristes veulent aussi plancher sur un vote à distance.",
+      "pour_comprendre": "L'élection présidentielle se joue en deux tours, à deux semaines d'intervalle : le premier choisit les deux finalistes, le second désigne le président. Le mandat d'Emmanuel Macron s'achève le 14 mai 2027, quelle que soit la date du vote.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "LCP — Les dates définitives de l'élection présidentielle connues « dans les prochains jours »",
+          "url": "https://lcp.fr/actualites/les-dates-definitives-de-l-election-presidentielle-connues-dans-les-prochains-jours",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "franceinfo — Direct présidentielle 2027 du 22 décembre",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Le Figaro (avec l'AFP) — Dates de la présidentielle : « La décision sera prise dans les jours qui viennent », affirme Laurent Nuñez",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/modalites/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-affirme-laurent-nunez-20261220",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-22T12:07:00+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-22-1955",
+      "partie": "presidentielle"
+    },
     {
       "id": "2026-12-22-beyrouth-port-mandats",
       "rubrique": "monde",
@@ -49,55 +268,86 @@
         "licence": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:MV_Rhosus_Beirut.jpg"
       },
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-22-1155",
       "partie": "monde"
     },
     {
-      "id": "2026-12-21-kessaci-ecologistes",
+      "id": "2026-12-20-attentat-dejoue-lfi",
       "rubrique": "campagne",
       "importance": 2,
-      "titre": "Amine Kessaci quitte la direction des Écologistes après l'accord avec La France insoumise",
-      "chapo": "Le militant marseillais anti-narcotrafic refuse l'alliance conclue par son parti avec Jean-Luc Mélenchon. La trésorière Samia Lakehal part aussi.",
-      "resume": "« Je préfère renoncer à une fonction que de renoncer à mes convictions. » Lundi 21 décembre, **Amine Kessaci a démissionné de son poste de porte-parole national** des Écologistes, sur le réseau X.\n\nIl refuse l'accord conclu par la patronne du parti, Marine Tondelier, avec La France insoumise pour la présidentielle. « Je respecte cette décision collective, mais je ne peux ni la partager ni l'incarner », écrit cet adjoint au maire de Marseille.\n\nLes adhérents s'étaient prononcés à **67 % le 13 décembre** pour une coalition avec Jean-Luc Mélenchon. La trésorière **Samia Lakehal quitte aussi** la direction.\n\nIl met en avant son désaccord sur l'Europe et les orientations internationales des Insoumis, et plaide pour « une Europe fédérale, ambitieuse et écologiste », rapporte LCP.\n\nSelon les informations du Monde reprises par LCP, il doit accueillir **mardi 22 décembre Raphaël Glucksmann** dans les quartiers nord de Marseille. Yannick Jadot, qui soutient Raphaël Glucksmann, a salué sa décision. Un ralliement n'est pas annoncé.",
-      "pour_comprendre": "Les Écologistes (ex-EELV) sont dirigés par Marine Tondelier. Amine Kessaci est devenu une figure de la lutte contre le narcotrafic après l'assassinat de deux de ses frères, en 2020 et en novembre 2025. Il vit sous protection policière. Il dit rester « un homme de gauche » et « profondément écologiste ».",
+      "titre": "Projet d'attentat déjoué : deux jeunes mis en examen, le siège de La France insoumise parmi les cibles",
+      "chapo": "Selon le parquet antiterroriste, les deux jeunes visaient le siège de La France insoumise, des mosquées et des synagogues. La polémique se poursuit sur l'information des partis menacés.",
+      "resume": "Deux jeunes de 17 et 18 ans, arrêtés le 18 novembre, ont été **mis en examen** pour un projet d'attentat. Selon franceinfo, l'un vit à Marseille, l'autre dans les Yvelines. Chez eux, les enquêteurs ont trouvé une imprimante 3D, un pistolet et de la ricine, un poison.\n\nLeurs cibles présumées : **le siège de La France insoumise (LFI), des mosquées et des synagogues**. Selon Le Monde, repris par LCP, le projet visant LFI consistait à envoyer au siège du parti des enveloppes contenant de la ricine.\n\nLe procureur national antiterroriste, Olivier Christen, dit que les suspects « se sont montrés des admirateurs des auteurs de violence de masse, de tuerie de masse ». Il précise qu'il n'y a eu ni repérage ni filature, et que le passage à l'acte « était envisageable à relativement court terme ».\n\nManuel Bompard, coordinateur de LFI, a jugé « stupéfiant » de ne pas avoir été « directement informé » du projet. Le député Éric Coquerel dit que l'avocat du parti **demandera à consulter le dossier**.\n\nLaurent Nuñez, ministre de l'Intérieur, répond qu'« on n'a pas à prévenir toutes les personnes qui ont été concernées », parce qu'elles étaient très nombreuses. Il estime qu'il n'y a pas lieu de renforcer la protection des sièges de partis ni des candidats, déjà **à un niveau très élevé** selon lui.\n\nMardi 22 décembre, Laurent Nuñez a envoyé une note aux préfets : **« aucun déplacement, aucune réunion politique »** ne doit être empêché pendant la campagne, avec « une attention toute particulière » aux permanences et aux sièges de campagne, rapporte franceinfo.\n\nLa présidente du groupe RN au Sénat, Edwige Diaz, y voit « la démonstration que le ministre de l'Intérieur et le gouvernement n'ont pas été à la hauteur ». Elle dit ne pas avoir plus d'informations sur des élus de son parti qui auraient été ciblés.",
+      "pour_comprendre": "Le Pnat est le parquet spécialisé dans les affaires de terrorisme. Une **mise en examen** n'est pas une condamnation : les deux suspects sont présumés innocents et la procédure ne fait que commencer.\n\nPar « nihilisme violent », Laurent Nuñez désigne de jeunes gens isolés, nourris de réseaux sociaux, qui adhèrent à des thèses prônant la violence. Selon lui, c'est une forme de terrorisme qui commence à apparaître en France.",
       "citations": [
         {
-          "texte": "Je préfère renoncer à une fonction que de renoncer à mes convictions",
-          "auteur": "Amine Kessaci",
+          "texte": "était envisageable à relativement court terme",
+          "auteur": "Olivier Christen, procureur national antiterroriste",
           "source": {
-            "nom": "franceinfo — Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes",
-            "url": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html",
+            "nom": "franceinfo — Le passage à l'acte n'était pas « imminent » mais « envisageable à relativement court terme », dit le procureur national antiterroriste",
+            "url": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-le-passage-a-l-acte-n-etait-pas-imminent-mais-etait-envisageable-a-relativement-court-terme-dit-le-procureur-national-antiterroriste_8338257.html",
+            "date": "2026-12-21"
+          }
+        },
+        {
+          "texte": "Les individus se sont montrés des admirateurs des auteurs de violence de masse, de tuerie de masse",
+          "auteur": "Olivier Christen, procureur national antiterroriste",
+          "source": {
+            "nom": "franceinfo — Projet d'attentat déjoué : ce que l'on sait des deux jeunes suspects arrêtés",
+            "url": "https://www.franceinfo.fr/politique/projet-d-attentat-dejoue-ce-que-l-on-sait-des-deux-jeunes-suspects-arretes_8339108.html",
+            "date": "2026-12-21"
+          }
+        },
+        {
+          "texte": "Stupéfiant",
+          "auteur": "Manuel Bompard, coordinateur de La France insoumise",
+          "source": {
+            "nom": "LCP — Projet terroriste contre le siège de La France insoumise : quels dispositifs de protection pour nos responsables politiques ?",
+            "url": "https://lcp.fr/actualites/projet-terroriste-contre-le-siege-de-la-france-insoumise-quels-dispositifs-de-protection",
             "date": "2026-12-21"
           }
         }
       ],
       "candidats": [
-        "marine-tondelier",
-        "jean-luc-melenchon",
-        "raphael-glucksmann"
+        "jean-luc-melenchon"
       ],
       "dossiers": [],
       "sources": [
         {
-          "nom": "franceinfo — « Je préfère renoncer à une fonction qu'à mes convictions »",
-          "url": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html",
+          "nom": "franceinfo — Projet d'attentat déjoué : ce que l'on sait des deux jeunes suspects arrêtés",
+          "url": "https://www.franceinfo.fr/politique/projet-d-attentat-dejoue-ce-que-l-on-sait-des-deux-jeunes-suspects-arretes_8339108.html",
           "date": "2026-12-21"
         },
         {
-          "nom": "20 Minutes — Face à l'alliance avec LFI, Amine Kessaci claque la porte des Écologistes",
-          "url": "https://www.20minutes.fr/politique/4271505-20261221-presidentielle-2027-amine-kessaci-quitte-fonctions-porte-parole-ecologistes-apres-accord-lfi",
+          "nom": "LCP — Projet terroriste contre le siège de La France insoumise : quels dispositifs de protection pour nos responsables politiques ?",
+          "url": "https://lcp.fr/actualites/projet-terroriste-contre-le-siege-de-la-france-insoumise-quels-dispositifs-de-protection",
           "date": "2026-12-21"
         },
         {
-          "nom": "LCP — Après avoir claqué la porte des Écologistes, Amine Kessaci pourrait rallier la candidature de Raphaël Glucksmann",
-          "url": "https://lcp.fr/actualites/apres-avoir-claque-la-porte-des-ecologistes-amine-kessaci-pourrait-rallier-la",
+          "nom": "franceinfo — Le passage à l'acte n'était pas « imminent » mais « envisageable à relativement court terme », dit le procureur national antiterroriste",
+          "url": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-le-passage-a-l-acte-n-etait-pas-imminent-mais-etait-envisageable-a-relativement-court-terme-dit-le-procureur-national-antiterroriste_8338257.html",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "Le Figaro (avec l'AFP) — « Il y a eu un manque » : LFI accuse Laurent Nuñez de « minimiser » les menaces la visant",
+          "url": "https://www.lefigaro.fr/politique/projet-d-attaque-visant-elus-et-medias-il-y-a-eu-un-manque-lfi-accuse-laurent-nunez-de-minimiser-les-menaces-la-visant-20261221",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "franceinfo — Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir « à la mouvance du nihilisme violent »",
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "franceinfo — Direct présidentielle 2027 : Laurent Nuñez demande aux préfets qu'aucun déplacement ne soit empêché",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html",
           "date": "2026-12-22"
         }
       ],
-      "publie_le": "2026-12-22T09:42:00+01:00",
+      "publie_le": "2026-12-22T10:20:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-22-1155",
+      "edition_id": "2026-12-22-1955",
       "partie": "presidentielle"
     },
     {
@@ -188,7 +438,7 @@
         "cadrage": 0.12
       },
       "nouveau": false,
-      "edition_id": "2026-12-22-1155",
+      "edition_id": "2026-12-22-1955",
       "partie": "monde"
     },
     {
@@ -227,81 +477,8 @@
         "page": "https://commons.wikimedia.org/wiki/File:A_semiconductor_wafer_being_removed_from_processing_equipment.jpg"
       },
       "nouveau": false,
-      "edition_id": "2026-12-22-1155",
+      "edition_id": "2026-12-22-1955",
       "partie": "monde"
-    },
-    {
-      "id": "2026-12-20-attentat-dejoue-lfi",
-      "rubrique": "campagne",
-      "importance": 1,
-      "titre": "Projet d'attentat déjoué : deux jeunes mis en examen, le siège de La France insoumise parmi les cibles",
-      "chapo": "Selon le parquet antiterroriste, les deux jeunes visaient le siège de La France insoumise, des mosquées et des synagogues. La polémique se poursuit sur l'information des partis menacés.",
-      "resume": "Deux jeunes de 17 et 18 ans, arrêtés le 18 novembre, ont été **mis en examen** pour un projet d'attentat. Selon franceinfo, l'un vit à Marseille, l'autre dans les Yvelines. Chez eux, les enquêteurs ont trouvé une imprimante 3D, un pistolet et de la ricine, un poison.\n\nLeurs cibles présumées : **le siège de La France insoumise (LFI), des mosquées et des synagogues**. Selon Le Monde, repris par LCP, le projet visant LFI consistait à envoyer au siège du parti des enveloppes contenant de la ricine.\n\nLe procureur national antiterroriste, Olivier Christen, dit que les suspects « se sont montrés des admirateurs des auteurs de violence de masse, de tuerie de masse ». Il précise qu'il n'y a eu ni repérage ni filature, et que le passage à l'acte « était envisageable à relativement court terme ».\n\nManuel Bompard, coordinateur de LFI, a jugé « stupéfiant » de ne pas avoir été « directement informé » du projet. Le député Éric Coquerel dit que l'avocat du parti **demandera à consulter le dossier**.\n\nLaurent Nuñez, ministre de l'Intérieur, répond qu'« on n'a pas à prévenir toutes les personnes qui ont été concernées », parce qu'elles étaient très nombreuses. Il estime qu'il n'y a pas lieu de renforcer la protection des sièges de partis ni des candidats, déjà **à un niveau très élevé** selon lui.",
-      "pour_comprendre": "Le Pnat est le parquet spécialisé dans les affaires de terrorisme. Une **mise en examen** n'est pas une condamnation : les deux suspects sont présumés innocents et la procédure ne fait que commencer.\n\nPar « nihilisme violent », Laurent Nuñez désigne de jeunes gens isolés, nourris de réseaux sociaux, qui adhèrent à des thèses prônant la violence. Selon lui, c'est une forme de terrorisme qui commence à apparaître en France.",
-      "citations": [
-        {
-          "texte": "était envisageable à relativement court terme",
-          "auteur": "Olivier Christen, procureur national antiterroriste",
-          "source": {
-            "nom": "franceinfo — Le passage à l'acte n'était pas « imminent » mais « envisageable à relativement court terme », dit le procureur national antiterroriste",
-            "url": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-le-passage-a-l-acte-n-etait-pas-imminent-mais-etait-envisageable-a-relativement-court-terme-dit-le-procureur-national-antiterroriste_8338257.html",
-            "date": "2026-12-21"
-          }
-        },
-        {
-          "texte": "Les individus se sont montrés des admirateurs des auteurs de violence de masse, de tuerie de masse",
-          "auteur": "Olivier Christen, procureur national antiterroriste",
-          "source": {
-            "nom": "franceinfo — Projet d'attentat déjoué : ce que l'on sait des deux jeunes suspects arrêtés",
-            "url": "https://www.franceinfo.fr/politique/projet-d-attentat-dejoue-ce-que-l-on-sait-des-deux-jeunes-suspects-arretes_8339108.html",
-            "date": "2026-12-21"
-          }
-        },
-        {
-          "texte": "Stupéfiant",
-          "auteur": "Manuel Bompard, coordinateur de La France insoumise",
-          "source": {
-            "nom": "LCP — Projet terroriste contre le siège de La France insoumise : quels dispositifs de protection pour nos responsables politiques ?",
-            "url": "https://lcp.fr/actualites/projet-terroriste-contre-le-siege-de-la-france-insoumise-quels-dispositifs-de-protection",
-            "date": "2026-12-21"
-          }
-        }
-      ],
-      "candidats": [
-        "jean-luc-melenchon"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — Projet d'attentat déjoué : ce que l'on sait des deux jeunes suspects arrêtés",
-          "url": "https://www.franceinfo.fr/politique/projet-d-attentat-dejoue-ce-que-l-on-sait-des-deux-jeunes-suspects-arretes_8339108.html",
-          "date": "2026-12-21"
-        },
-        {
-          "nom": "LCP — Projet terroriste contre le siège de La France insoumise : quels dispositifs de protection pour nos responsables politiques ?",
-          "url": "https://lcp.fr/actualites/projet-terroriste-contre-le-siege-de-la-france-insoumise-quels-dispositifs-de-protection",
-          "date": "2026-12-21"
-        },
-        {
-          "nom": "franceinfo — Le passage à l'acte n'était pas « imminent » mais « envisageable à relativement court terme », dit le procureur national antiterroriste",
-          "url": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-le-passage-a-l-acte-n-etait-pas-imminent-mais-etait-envisageable-a-relativement-court-terme-dit-le-procureur-national-antiterroriste_8338257.html",
-          "date": "2026-12-21"
-        },
-        {
-          "nom": "Le Figaro (avec l'AFP) — « Il y a eu un manque » : LFI accuse Laurent Nuñez de « minimiser » les menaces la visant",
-          "url": "https://www.lefigaro.fr/politique/projet-d-attaque-visant-elus-et-medias-il-y-a-eu-un-manque-lfi-accuse-laurent-nunez-de-minimiser-les-menaces-la-visant-20261221",
-          "date": "2026-12-21"
-        },
-        {
-          "nom": "franceinfo — Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir « à la mouvance du nihilisme violent »",
-          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html",
-          "date": "2026-12-20"
-        }
-      ],
-      "publie_le": "2026-12-21T22:00:00+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-22-1155",
-      "partie": "presidentielle"
     },
     {
       "id": "2026-12-22-onu-pollard-interim",
@@ -417,45 +594,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-21-serbie-explosion-usine",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 3,
-      "titre": "Serbie : après l'explosion d'une usine d'armement, des enquêteurs européens arrivent et le renseignement américain évoque la Russie",
-      "chapo": "L'explosion du 12 décembre près de Belgrade a fait 16 morts. Une équipe d'Eurojust aide la justice serbe, tandis que Moscou nie toute implication.",
-      "resume": "L'explosion survenue le **12 décembre** dans une usine de munitions de Barič, près de Belgrade, a fait **16 morts** et plus de 1 700 blessés, selon la BBC. Une équipe d'Eurojust, l'agence européenne de coopération judiciaire, doit arriver en Serbie lundi 21 décembre pour aider les procureurs serbes.\n\nLe New York Times cite des responsables américains selon lesquels le renseignement américain **soupçonne le service de renseignement militaire russe**. Moscou a déjà démenti. Une porte-parole russe s'est dite scandalisée par l'idée d'un lien russe, rapporte la BBC.\n\nLe journal écrit aussi que des usines serbes envoient discrètement des armes à des intermédiaires européens, pour l'Ukraine. Le gouvernement serbe n'a pas commenté ce reportage.\n\nLe procureur Branko Stamenkovic dit que **toutes les pistes restent ouvertes**. Le président par intérim, Aleksandar Čupić, indique que les procureurs ne sont entrés sur le site que jeudi. Un nouveau gouvernement doit être nommé cette semaine et une présidentielle se tient le week-end prochain.",
-      "pour_comprendre": "Plusieurs services de renseignement européens ont averti que la Russie préparait des attaques contre des usines d'armement qui approvisionnent l'Ukraine, selon la BBC. La cause de l'explosion de Barič n'est **pas établie** : les enquêteurs examinent le site et comparent avec d'autres sabotages et attaques de drones en Europe.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "guerre-ukraine"
-      ],
-      "sources": [
-        {
-          "nom": "BBC — European investigators to help Serbia establish cause of deadly explosion",
-          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
-          "date": "2026-12-21"
-        },
-        {
-          "nom": "franceinfo — Explosions en Serbie : la Russie pointée du doigt",
-          "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosions-en-serbie-la-russie-pointee-du-doigt_8338359.html",
-          "date": "2026-12-21"
-        }
-      ],
-      "publie_le": "2026-12-21T11:10:01+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-21-serbie-explosion-usine.jpg",
-        "legende": "Des étudiants préparent des dons pour les habitants de Barič, au port de Belgrade, le 15 décembre",
-        "credit": "Photo : Emilija Knezevic / Wikimedia Commons",
-        "licence": "CC BY 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Students_preparing_donations_for_Baric_Port_of_Belgrade_2.jpg"
-      },
-      "nouveau": false,
-      "edition_id": "2026-12-22-0655",
-      "partie": "monde"
-    },
-    {
       "id": "2026-12-21-vote-a-distance-vacances",
       "rubrique": "campagne",
       "importance": 3,
@@ -481,44 +619,6 @@
       "publie_le": "2026-12-21T11:09:44+01:00",
       "nouveau": false,
       "edition_id": "2026-12-21-1155",
-      "partie": "presidentielle"
-    },
-    {
-      "id": "2026-12-20-dates-presidentielle-decision",
-      "rubrique": "campagne",
-      "importance": 2,
-      "titre": "Dates de la présidentielle : des sénateurs centristes veulent aussi faciliter le vote à distance",
-      "chapo": "Le gouvernement doit encore choisir entre les 18 avril et 2 mai, ou les 11 et 25 avril. Le patron des sénateurs UDI propose d'avancer le scrutin et de permettre le vote à distance.",
-      "resume": "Laurent Nuñez, ministre de l'Intérieur, a annoncé dimanche 20 décembre que la décision sur les dates de l'élection présidentielle serait prise **dans les jours qui viennent**.\n\nLes dates actuellement prévues sont **le 18 avril pour le premier tour et le 2 mai pour le second**, au lendemain des défilés du 1er-Mai. Plusieurs candidats souhaitent les avancer aux 11 et 25 avril.\n\nMardi 15 décembre, à la demande d'Emmanuel Macron, le ministre a reçu les partis. Il a ensuite « rendu compte » au chef de l'État, qui « prend sa décision ». Selon lui, une majorité des partis demande d'avancer le scrutin.\n\nChaque option a ses limites, dit Laurent Nuñez. Avec les 11 et 25 avril, le temps entre le second tour et la passation de pouvoir serait plus long qu'avant : « On n'a jamais dépassé dix jours sur ces trois derniers scrutins présidentiels. » Un second tour le 2 mai serait « plus confortable » : une seule zone de vacances scolaires, contre deux le 25 avril.\n\nLe décret qui convoque les électeurs et fixe définitivement la date doit être publié **dix semaines avant le premier tour**.\n\nDimanche 20 décembre, Hervé Marseille, chef du groupe UDI au Sénat, a jugé sur RTL (Le Grand jury) qu'il serait judicieux d'**avancer les deux tours aux 11 et 25 avril**, selon 20 Minutes. Ces dates tombent pendant les vacances de printemps de la zone A, et la zone C serait en congés pour le premier tour.\n\nLes sénateurs centristes veulent donc plancher sur un **vote à distance**. Hervé Marseille évoque plutôt un scénario comme celui du Covid, avec une « double procuration », qu'une proposition de loi, « compliquée » à mettre en place.",
-      "pour_comprendre": "L'élection présidentielle se joue en deux tours, à deux semaines d'intervalle : le premier choisit les deux finalistes, le second désigne le président. Le mandat d'Emmanuel Macron s'achève le 14 mai 2027, quelle que soit la date du vote.",
-      "citations": [
-        {
-          "texte": "On n'a jamais dépassé dix jours sur ces trois derniers scrutins présidentiels",
-          "auteur": "Laurent Nuñez, ministre de l'Intérieur",
-          "source": {
-            "nom": "Le Figaro (avec l'AFP) — Dates de la présidentielle : « La décision sera prise dans les jours qui viennent », affirme Laurent Nuñez",
-            "url": "https://www.lefigaro.fr/elections/presidentielles/modalites/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-affirme-laurent-nunez-20261220",
-            "date": "2026-12-20"
-          }
-        }
-      ],
-      "candidats": [],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "Le Figaro (avec l'AFP) — Dates de la présidentielle : « La décision sera prise dans les jours qui viennent », affirme Laurent Nuñez",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/modalites/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-affirme-laurent-nunez-20261220",
-          "date": "2026-12-20"
-        },
-        {
-          "nom": "20 Minutes — Pourrons-nous voter pour la présidentielle depuis un lieu de vacances ?",
-          "url": "https://www.20minutes.fr/politique/4271373-20261221-presidentielle-2027-voter-lieu-vacances-senateurs-centristes-planchent-projet-loi",
-          "date": "2026-12-21"
-        }
-      ],
-      "publie_le": "2026-12-21T11:09:00+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-22-1155",
       "partie": "presidentielle"
     },
     {
@@ -553,7 +653,7 @@
       ],
       "publie_le": "2026-12-21T09:02:48+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-22-1155",
+      "edition_id": "2026-12-22-1955",
       "partie": "presidentielle"
     },
     {
@@ -583,7 +683,7 @@
       ],
       "publie_le": "2026-12-21T07:00:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-22-1155",
+      "edition_id": "2026-12-22-1955",
       "partie": "presidentielle"
     },
     {
@@ -1730,55 +1830,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-17-ue-ukraine-adhesion-chapitres",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 1,
-      "titre": "Ukraine : les 27 conviennent d'ouvrir les derniers chapitres de négociation d'adhésion à l'UE, après la levée d'un veto hongrois et slovaque",
-      "chapo": "Réunis en sommet mercredi 16 décembre en présence de Volodymyr Zelensky, les dirigeants de l'UE ont aussi décidé de réduire « substantiellement » les visas de tourisme accordés aux Russes.",
-      "resume": "Les 27 ont « officiellement convenu » d'ouvrir les derniers chapitres de négociation du processus d'adhésion de l'Ukraine à l'Union européenne, ainsi que ceux de la Moldavie, a annoncé jeudi 17 décembre le ministre irlandais des Affaires européennes, Thomas Byrne. Cette décision a été rendue possible par la levée d'un veto de la Hongrie et de la Slovaquie, selon franceinfo. Kiev espère toujours rejoindre l'UE d'ici 2030.\n\nLes dirigeants européens ont aussi confirmé leur volonté de réduire « substantiellement » le nombre de visas de tourisme accordés aux citoyens russes. Après une brève apparition devant le sommet, Volodymyr Zelensky a salué sur X : « Nous préservons notre unité, et cela est particulièrement évident aujourd'hui, juste après le sommet du G20 ». L'Ukraine était absente à la table du G20, où la Russie avait été invitée par les États-Unis ; elle était pourtant « présente dans la salle tout au long des échanges », a assuré Ursula von der Leyen, présidente de la Commission européenne.\n\nLe président du Conseil européen, Antonio Costa, a rejeté les propos de Donald Trump, qui avait dit mardi que Vladimir Poutine veut la paix, contrairement à Volodymyr Zelensky : « personne ne souhaite davantage la paix que le peuple ukrainien », a-t-il répondu, estimant que la paix n'est pas encore là parce que la Russie persiste dans la guerre. Ursula von der Leyen a salué le rôle des États-Unis dans la trêve de Noël en Ukraine, acceptée par Moscou, en espérant qu'elle débouche sur une « paix durable ».",
-      "pour_comprendre": "Pour entrer dans l'UE, un pays candidat doit négocier, **chapitre par chapitre**, l'alignement de son droit sur celui de l'Union : économie, justice, environnement… Ouvrir un chapitre demande l'accord des 27, d'où l'importance de la levée du veto de la Hongrie et de la Slovaquie. Ouvrir les chapitres ne veut pas dire que l'adhésion est acquise : il faut ensuite les conclure tous.\n\nLe **G20** est le groupe des vingt grandes économies du monde. Celui de Miami s'est tenu cette semaine, sans l'Ukraine à la table des dirigeants.",
-      "citations": [
-        {
-          "texte": "personne ne souhaite davantage la paix que le peuple ukrainien",
-          "auteur": "Antonio Costa, président du Conseil européen",
-          "source": {
-            "nom": "franceinfo — Guerre en Ukraine : l'Union européenne affiche son soutien à Volodymyr Zelensky, malmené au G20",
-            "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-union-europeenne-affiche-son-soutien-a-volodymyr-zelensky-malmene-au-g20_8332899.html",
-            "date": "2026-12-17"
-          }
-        }
-      ],
-      "candidats": [],
-      "dossiers": [
-        "guerre-ukraine"
-      ],
-      "sources": [
-        {
-          "nom": "franceinfo — Guerre en Ukraine : l'Union européenne affiche son soutien à Volodymyr Zelensky, malmené au G20",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-union-europeenne-affiche-son-soutien-a-volodymyr-zelensky-malmene-au-g20_8332899.html",
-          "date": "2026-12-17"
-        },
-        {
-          "nom": "Le Monde — Guerre en Ukraine : un sommet européen express pour faire bloc derrière Volodymyr Zelensky",
-          "url": "https://www.lemonde.fr/international/article/2026/12/17/guerre-en-ukraine-un-sommet-europeen-express-pour-faire-bloc-derriere-volodymyr-zelensky_6822498_3210.html",
-          "date": "2026-12-17"
-        }
-      ],
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-17-ue-ukraine-adhesion-chapitres.jpg",
-        "legende": "Ursula von der Leyen, Volodymyr Zelensky et António Costa à Bruxelles, le 17 décembre 2026",
-        "credit": "Photo : Xavier Lejeune, Commission européenne / Wikimedia Commons",
-        "licence": "CC BY 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Trilateral_meeting_between_Volodymyr_Zelenskyy%2C_President_of_Ukraine%2C_Ant%C3%B3nio_Costa%2C_President_of_the_European_Council%2C_and_Ursula_von_der_Leyen%2C_President_of_the_EC_(P-071280-00-01).jpg"
-      },
-      "publie_le": "2026-12-17T10:52:00+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-18-0655",
-      "partie": "monde"
-    },
-    {
       "id": "2026-12-14-le-pen-cassation-qpc",
       "rubrique": "coulisses",
       "importance": 1,
@@ -2377,16 +2428,64 @@
   ],
   "onglets": {
     "monde": [
+      "2026-12-22-cuba-exercices-militaires",
+      "2026-12-22-ukraine-cessez-le-feu-fetes",
+      "2026-12-21-serbie-explosion-usine",
       "2026-12-22-beyrouth-port-mandats",
       "2026-12-21-macron-liban-noel",
       "2026-12-22-eisenkot-trump",
       "2026-12-22-congres-puces-chine",
       "2026-12-22-onu-pollard-interim",
       "2026-12-21-liban-port-beyrouth-arrestations",
-      "2026-12-21-soudan-nyala-drone",
+      "2026-12-21-soudan-nyala-drone"
+    ],
+    "monde/Amériques": [
+      "2026-12-22-cuba-exercices-militaires",
+      "2026-12-20-cuba-trump-diaz-canel",
+      "2026-12-19-mangione-35-ans",
+      "2026-12-19-refugies-somaliens-expulsion",
+      "2026-12-17-trump-veto-epstein",
+      "2026-12-14-bresil-deces-raoni"
+    ],
+    "presidentielle": [
+      "2026-12-21-kessaci-ecologistes",
+      "2026-12-20-dates-presidentielle-decision",
+      "2026-12-20-attentat-dejoue-lfi",
+      "2026-12-21-vote-a-distance-vacances",
+      "2026-12-21-le-pen-avis-cassation",
+      "2026-12-22-lisnard-assurance-maladie",
+      "2026-12-20-pigasse-renonce",
+      "2026-12-20-philippe-campagne-papa",
+      "2026-12-19-lisnard-ambigu-attal",
+      "2026-12-19-le-pen-banquet-colmar"
+    ],
+    "presidentielle/campagne": [
+      "2026-12-21-kessaci-ecologistes",
+      "2026-12-20-dates-presidentielle-decision",
+      "2026-12-20-attentat-dejoue-lfi",
+      "2026-12-21-vote-a-distance-vacances",
+      "2026-12-21-le-pen-avis-cassation",
+      "2026-12-20-pigasse-renonce",
+      "2026-12-20-philippe-campagne-papa",
+      "2026-12-19-lisnard-ambigu-attal",
+      "2026-12-19-le-pen-banquet-colmar",
+      "2026-12-18-budget-adoption-finale"
+    ],
+    "monde/Europe": [
+      "2026-12-22-ukraine-cessez-le-feu-fetes",
       "2026-12-21-serbie-explosion-usine",
-      "2026-12-20-soudan-nyala-drones",
-      "2026-12-20-liban-hezbollah-rassemblement"
+      "2026-12-20-ukraine-pont-crimee",
+      "2026-12-20-serbie-usine-prva-iskra",
+      "2026-12-19-roumanie-navires-mer-noire",
+      "2026-12-18-tiktok-amende-ue",
+      "2026-12-18-lampedusa-naufrage",
+      "2026-12-18-pont-crimee-attaque",
+      "2026-12-17-tiktok-amende-dsa",
+      "2026-12-18-vox-perquisition"
+    ],
+    "positif": [
+      "2026-12-22-ukraine-cessez-le-feu-fetes",
+      "2026-12-15-ukraine-echange-prisonniers"
     ],
     "monde/Moyen-Orient": [
       "2026-12-22-beyrouth-port-mandats",
@@ -2400,30 +2499,6 @@
       "2026-12-16-syrie-casques-bleus",
       "2026-12-15-kallas-israel-reset"
     ],
-    "presidentielle": [
-      "2026-12-21-kessaci-ecologistes",
-      "2026-12-20-attentat-dejoue-lfi",
-      "2026-12-21-vote-a-distance-vacances",
-      "2026-12-20-dates-presidentielle-decision",
-      "2026-12-21-le-pen-avis-cassation",
-      "2026-12-22-lisnard-assurance-maladie",
-      "2026-12-20-pigasse-renonce",
-      "2026-12-20-philippe-campagne-papa",
-      "2026-12-19-lisnard-ambigu-attal",
-      "2026-12-19-le-pen-banquet-colmar"
-    ],
-    "presidentielle/campagne": [
-      "2026-12-21-kessaci-ecologistes",
-      "2026-12-20-attentat-dejoue-lfi",
-      "2026-12-21-vote-a-distance-vacances",
-      "2026-12-20-dates-presidentielle-decision",
-      "2026-12-21-le-pen-avis-cassation",
-      "2026-12-20-pigasse-renonce",
-      "2026-12-20-philippe-campagne-papa",
-      "2026-12-19-lisnard-ambigu-attal",
-      "2026-12-19-le-pen-banquet-colmar",
-      "2026-12-18-budget-adoption-finale"
-    ],
     "monde/Monde": [
       "2026-12-22-congres-puces-chine",
       "2026-12-22-onu-pollard-interim",
@@ -2433,27 +2508,8 @@
       "2026-12-21-soudan-nyala-drone",
       "2026-12-20-soudan-nyala-drones"
     ],
-    "monde/Europe": [
-      "2026-12-21-serbie-explosion-usine",
-      "2026-12-20-ukraine-pont-crimee",
-      "2026-12-20-serbie-usine-prva-iskra",
-      "2026-12-19-roumanie-navires-mer-noire",
-      "2026-12-18-tiktok-amende-ue",
-      "2026-12-18-lampedusa-naufrage",
-      "2026-12-18-pont-crimee-attaque",
-      "2026-12-17-tiktok-amende-dsa",
-      "2026-12-18-vox-perquisition",
-      "2026-12-17-ue-ukraine-adhesion-chapitres"
-    ],
     "presidentielle/programme": [
       "2026-12-22-lisnard-assurance-maladie"
-    ],
-    "monde/Amériques": [
-      "2026-12-20-cuba-trump-diaz-canel",
-      "2026-12-19-mangione-35-ans",
-      "2026-12-19-refugies-somaliens-expulsion",
-      "2026-12-17-trump-veto-epstein",
-      "2026-12-14-bresil-deces-raoni"
     ],
     "monde/Asie": [
       "2026-12-18-duterte-destituee",
@@ -2475,9 +2531,6 @@
       "2026-12-15-arnault-plaintes-diffamation",
       "2026-12-14-budget-secu-49-3",
       "2026-12-13-primaire-droite-centre-impasse"
-    ],
-    "positif": [
-      "2026-12-15-ukraine-echange-prisonniers"
     ]
   }
 }
