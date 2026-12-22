@@ -10,6 +10,62 @@
   "parrainages": null,
   "en_bref": "Manolo Mlekuz est étudiant en histoire à l'université Paris 8 et a mis ses études en pause pour faire campagne. Il a milité au PS (Parti socialiste) dès 15 ans, puis s'est éloigné des partis. Avec son mouvement, Trajectoire, il veut que 200 citoyens tirés au sort écrivent une nouvelle Constitution, soumise ensuite à un référendum. Il parcourt la France en van pour obtenir les 500 signatures d'élus nécessaires.",
   "bio": "Manolo Mlekuz a grandi en Seine-Saint-Denis. Il avait 20 ans à l'automne 2026, selon la presse. Il étudie l'histoire à l'université Paris 8 et a mis ses études en pause pour faire campagne. Peu d'informations publiques existent sur son parcours.\n\nSelon le site de son mouvement, il a adhéré au PS (Parti socialiste) à 15 ans, puis a fait un stage à La France insoumise (LFI) et a fait campagne pour le Nouveau Front populaire, l'alliance de gauche de 2024. Il dit en être sorti déçu de la politique traditionnelle. Il s'inspire de la Convention citoyenne pour le climat, une assemblée de citoyens tirés au sort.\n\nIl est candidat avec Trajectoire, un petit mouvement dont l'équipe compte six personnes. Son projet porte uniquement sur les institutions : une assemblée de citoyens tirés au sort écrirait une nouvelle Constitution, soumise à référendum, pour passer à une VIe République au 1er janvier 2029. Il dit qu'il quitterait ensuite la présidence. La date exacte de l'annonce de sa candidature n'a pas pu être vérifiée.\n\nIl parcourt la France en van pour rencontrer des maires. Fin octobre 2026, il annonçait quatre promesses de parrainage fermes sur les 500 nécessaires, à réunir avant le 12 mars 2027. Un film, « Mon fils Président », réalisé par Mathias Mlekuz, raconte ce voyage ; il est sorti au cinéma le 2 décembre 2026.",
+  "programme": [
+    {
+      "theme": "Institutions et démocratie",
+      "axe": "autres",
+      "propositions": [
+        {
+          "titre": "Un double référendum pour lancer une nouvelle Constitution",
+          "detail": "En même temps que le premier tour des élections législatives de juin 2027, il organiserait un double référendum qui déclencherait et encadrerait le processus d'écriture d'une nouvelle Constitution.",
+          "en_clair": "Un référendum est un vote où les citoyens répondent directement par oui ou par non. Il propose que, le jour du premier tour des législatives (l'élection des députés), les Français votent aussi pour lancer l'écriture d'une nouvelle Constitution, le texte qui fixe les règles de l'État.",
+          "source": {
+            "nom": "Site de Trajectoire — Programme (consulté le 22/12/2026)",
+            "url": "https://trajectoire2027.fr/programme",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Une assemblée constituante tirée au sort",
+          "detail": "Une assemblée composée d'un échantillon représentatif de Français tirés au sort rédigerait une nouvelle Constitution, qui serait ensuite soumise au référendum.",
+          "en_clair": "Une assemblée constituante est un groupe chargé d'écrire une Constitution. Il propose qu'elle soit formée de Français tirés au sort, représentatifs de la population. Le texte serait ensuite adopté ou rejeté par un référendum.",
+          "source": {
+            "nom": "Site de Trajectoire — Page d'accueil (consulté le 22/12/2026)",
+            "url": "https://trajectoire2027.fr/",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Dissoudre l'Assemblée et nommer Premier ministre le chef de la majorité",
+          "detail": "Il dissoudrait l'Assemblée nationale et, après les élections législatives, nommerait Premier ou Première ministre le président ou la présidente du parti ou de la coalition arrivée en tête, pour la durée des deux ans de travaux.",
+          "en_clair": "La dissolution met fin au mandat des députés et provoque de nouvelles élections législatives. Il propose de dissoudre l'Assemblée, puis de confier le gouvernement au chef du parti ou de l'alliance arrivée en tête.",
+          "source": {
+            "nom": "Site de Trajectoire — Programme (consulté le 22/12/2026)",
+            "url": "https://trajectoire2027.fr/programme",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Quitter la présidence à la fin du processus",
+          "detail": "Que la nouvelle Constitution soit adoptée ou rejetée, il quitterait la présidence de la République une fois le processus terminé.",
+          "en_clair": "Le mandat du président dure normalement cinq ans. Il s'engage à démissionner une fois le processus d'écriture de la nouvelle Constitution terminé, quel que soit le résultat du référendum.",
+          "source": {
+            "nom": "Site de Trajectoire — Programme (consulté le 22/12/2026)",
+            "url": "https://trajectoire2027.fr/programme",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    }
+  ],
   "positions": [
     {
       "sujet": "Nouvelle Constitution",
@@ -85,6 +141,12 @@
       "date": "2026-12-15"
     }
   ],
+  "axes": [
+    {
+      "axe": "autres",
+      "resume": "Il propose de lancer par un double référendum, en juin 2027, une assemblée constituante tirée au sort dont le texte serait soumis au référendum. Il dissoudrait l'Assemblée, confierait le gouvernement au chef de la majorité et quitterait la présidence à la fin du processus."
+    }
+  ],
   "positionnement": {
     "echelle": null,
     "base": "parti",
@@ -93,6 +155,6 @@
     "etiquette": "Non classé",
     "note": "Seule position connue : une Assemblée constituante. Pas assez d'éléments pour le placer."
   },
-  "mis_a_jour": "2026-12-15T08:49:39+01:00",
+  "mis_a_jour": "2026-12-22T13:12:18+01:00",
   "photo_source": "Site du mouvement Trajectoire — page « L'équipe », image « Manolo Mlekuz — Candidat Trajectoire » (https://trajectoire2027.fr/equipe), consultée le 16/12/2026"
 }

@@ -37,6 +37,158 @@
       "fonction": "Candidat du MEI à l'élection présidentielle de 2027"
     }
   ],
+  "programme": [
+    {
+      "theme": "Économie et pouvoir d'achat",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "Relocaliser les productions essentielles",
+          "detail": "Retrouver en France des capacités de production dans les secteurs indispensables à la vie quotidienne et à l'indépendance du pays.",
+          "en_clair": "Relocaliser, c'est faire revenir en France des productions faites aujourd'hui à l'étranger. Il vise les secteurs jugés indispensables à la vie quotidienne et à l'indépendance du pays.",
+          "source": {
+            "nom": "Les Écologistes MEI — Projet politique du MEI pour 2027",
+            "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+            "date": "2026-10-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Maîtriser les finances publiques",
+          "detail": "Maîtriser les finances publiques pour conserver des marges de manœuvre et ne pas reporter durablement les choix d'aujourd'hui sur les générations futures.",
+          "en_clair": "Les finances publiques, ce sont les dépenses et les recettes de l'État et des autres administrations. Il veut les maîtriser pour ne pas laisser la charge aux générations futures.",
+          "source": {
+            "nom": "Les Écologistes MEI — Projet politique du MEI pour 2027",
+            "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+            "date": "2026-10-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Travail et retraites",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "Garder la retraite par répartition",
+          "detail": "Des règles de départ à la retraite qui tiennent compte de la durée de cotisation, des situations individuelles et de l'équilibre financier du système. Le texte ne fixe pas d'âge de départ.",
+          "en_clair": "Dans la retraite par répartition, les cotisations des actifs paient les pensions des retraités du moment. Il veut garder ce système, avec des règles de départ qui tiennent compte des années cotisées et de la situation de chacun.",
+          "source": {
+            "nom": "Les Écologistes MEI — Projet politique du MEI pour 2027",
+            "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+            "date": "2026-10-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Écologie et énergie",
+      "axe": "ecologie",
+      "propositions": [
+        {
+          "titre": "Créer un Défenseur de l'Environnement",
+          "detail": "Créer une institution indépendante chargée d'alerter, de conseiller et d'intervenir lorsque des décisions publiques menacent gravement l'environnement.",
+          "en_clair": "Il propose un nouvel organisme, indépendant du gouvernement, consacré à l'environnement. Il pourrait donner l'alerte, conseiller et intervenir quand une décision publique risque de nuire gravement à la nature.",
+          "source": {
+            "nom": "Les Écologistes MEI — Projet politique du MEI pour 2027",
+            "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+            "date": "2026-10-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Garder du nucléaire pour une production pilotable",
+          "detail": "Le nucléaire peut contribuer à une production d'électricité disponible à la demande, à condition que les exigences de sûreté restent absolues.",
+          "en_clair": "Une électricité « pilotable » peut être produite au moment où on en a besoin, contrairement à celle du soleil ou du vent. Il estime que les centrales nucléaires peuvent y contribuer, si la sûreté reste absolue.",
+          "source": {
+            "nom": "Les Écologistes MEI — Projet politique du MEI pour 2027",
+            "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+            "date": "2026-10-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Faire de la rénovation des bâtiments un chantier national",
+          "detail": "La rénovation des logements et des bâtiments doit devenir un chantier national, avec une attention particulière aux bâtiments les moins performants.",
+          "en_clair": "Rénover un bâtiment peut vouloir dire, par exemple, mieux l'isoler pour qu'il consomme moins d'énergie. Il veut en faire une priorité nationale, en s'occupant d'abord des bâtiments les moins performants.",
+          "source": {
+            "nom": "Les Écologistes MEI — Projet politique du MEI pour 2027",
+            "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+            "date": "2026-10-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Donner la priorité au train du quotidien",
+          "detail": "Investir pour entretenir le réseau ferroviaire existant, renforcer les TER et, lorsque c'est pertinent, rouvrir certaines dessertes.",
+          "en_clair": "Les TER (trains express régionaux) relient les villes d'une même région. Il veut investir dans l'entretien des voies, renforcer ces trains et rouvrir certaines dessertes.",
+          "source": {
+            "nom": "Les Écologistes MEI — Projet politique du MEI pour 2027",
+            "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+            "date": "2026-10-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Institutions et démocratie",
+      "axe": "autres",
+      "propositions": [
+        {
+          "titre": "Introduire une part de proportionnelle",
+          "detail": "Une représentation davantage proportionnelle dans les assemblées, pour que les différentes sensibilités politiques soient mieux représentées et pour favoriser la recherche de compromis.",
+          "en_clair": "Aujourd'hui, les députés sont élus au scrutin majoritaire : dans chaque circonscription, un seul candidat l'emporte. Avec la proportionnelle, les sièges sont partagés selon le pourcentage de voix de chaque parti. Il veut aller davantage dans ce sens.",
+          "source": {
+            "nom": "Les Écologistes MEI — Projet politique du MEI pour 2027",
+            "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+            "date": "2026-10-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Instaurer un référendum d'initiative citoyenne",
+          "detail": "Le référendum d'initiative citoyenne serait un outil supplémentaire permettant aux électeurs de se saisir directement de certaines questions, avec un débat contradictoire, une participation suffisante et des règles claires.",
+          "en_clair": "Le RIC (référendum d'initiative citoyenne) permettrait à des citoyens, et non au gouvernement ou au Parlement, de déclencher un vote de tous les électeurs. Il n'existe pas aujourd'hui en France. Il le propose avec des règles claires et une participation suffisante.",
+          "source": {
+            "nom": "Les Écologistes MEI — Projet politique du MEI pour 2027",
+            "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+            "date": "2026-10-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Europe",
+      "axe": "international",
+      "propositions": [
+        {
+          "titre": "Construire une Europe politique",
+          "detail": "Face aux grandes puissances économiques et géopolitiques, les États européens doivent pouvoir davantage coordonner leurs politiques et défendre ensemble leurs intérêts communs.",
+          "en_clair": "Les pays de l'Union européenne décident ensemble dans certains domaines et chacun de leur côté dans d'autres. Il veut qu'ils agissent davantage ensemble pour peser face aux grandes puissances.",
+          "source": {
+            "nom": "Les Écologistes MEI — Projet politique du MEI pour 2027",
+            "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+            "date": "2026-10-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    }
+  ],
   "positions": [
     {
       "sujet": "Nucléaire et économies d'énergie",
@@ -202,6 +354,29 @@
       "nom": "Mouvement écologiste indépendant (site du parti) — Erwan Rohou (page sans date)",
       "url": "https://les-ecologistes-mei.org/erwan-rohou/",
       "date": "2026-12-15"
+    },
+    {
+      "nom": "Les Écologistes MEI — Projet politique du MEI pour 2027",
+      "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+      "date": "2026-10-22"
+    }
+  ],
+  "axes": [
+    {
+      "axe": "international",
+      "resume": "Il propose que les États européens coordonnent davantage leurs politiques et défendent ensemble leurs intérêts face aux grandes puissances."
+    },
+    {
+      "axe": "economie_emploi",
+      "resume": "Il propose de relocaliser les productions essentielles et de maîtriser les finances publiques. Il veut garder la retraite par répartition, avec des règles de départ qui tiennent compte de la durée de cotisation et des situations individuelles."
+    },
+    {
+      "axe": "ecologie",
+      "resume": "Il propose de créer un Défenseur de l'Environnement, de garder le nucléaire pour une électricité disponible à la demande, de faire de la rénovation des bâtiments un chantier national et de donner la priorité aux trains du quotidien."
+    },
+    {
+      "axe": "autres",
+      "resume": "Il propose une représentation plus proportionnelle dans les assemblées et un référendum d'initiative citoyenne encadré par des règles claires."
     }
   ],
   "positionnement": {
@@ -247,6 +422,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-19T08:45:00+01:00",
+  "mis_a_jour": "2026-12-22T13:12:18+01:00",
   "photo_source": "Wikimedia Commons — fichier « Erwan-rohou-2026.jpg » (https://commons.wikimedia.org/wiki/File:Erwan-rohou-2026.jpg), 2026"
 }

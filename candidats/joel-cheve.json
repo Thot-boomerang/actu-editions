@@ -10,6 +10,134 @@
   "parrainages": null,
   "en_bref": "Joël Chevé est masseur-kinésithérapeute dans la Manche. En 2023, il a créé l'association La France adulte, présentée comme un « laboratoire politique ». Il veut créer la « Remontée citoyenne », un moyen pour chacun d'écrire aux décideurs et d'obtenir une réponse. Il veut aussi séparer en deux le pouvoir de gouverner. Il se dit apolitique et doit réunir 500 signatures d'élus pour être candidat.",
   "bio": "Joël Chevé a 35 ans. Il est masseur-kinésithérapeute dans le sud de la Manche, en Normandie. Peu d'informations publiques existent sur son parcours : on ne lui connaît ni mandat d'élu ni engagement dans un parti.\n\nEn 2023, il a créé l'association La France adulte, présentée comme un « laboratoire politique ». Elle veut inventer une nouvelle façon de gouverner, fondée sur les « remontées citoyennes » : un droit permanent, pour chaque citoyen, de donner son avis ou de poser une question aux responsables publics, avec un suivi et une réponse motivée. Il présente sa candidature à la présidentielle de 2027 comme apolitique. Comme tous les candidats, il doit réunir 500 parrainages d'élus pour pouvoir se présenter.",
+  "programme": [
+    {
+      "theme": "Économie et pouvoir d'achat",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "Un coût de 250 à 440 millions d'euros par an une fois en place",
+          "detail": "Il estime le coût de fonctionnement de la Remontée citoyenne, une fois installée, entre 250 et 440 millions d'euros par an, soit 4 à 6 euros par habitant et par an. Selon lui, elle reposerait surtout sur l'accompagnement et la reconversion progressive d'agents publics déjà en poste.",
+          "en_clair": "Il chiffre le coût annuel de sa principale réforme, la Remontée citoyenne : entre 250 et 440 millions d'euros par an, selon son propre calcul. Il compte surtout sur des fonctionnaires déjà en poste, formés à cette nouvelle mission.",
+          "source": {
+            "nom": "Site de campagne de Joël Chevé — Le programme (consulté le 22/12/2026)",
+            "url": "https://joelcheve.fr/programme/",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Pas de bouleversement des lois de finances",
+          "detail": "Les lois de finances ne seraient pas « bouleversées par des promesses idéologiques », mais guidées par des ajustements tirés des besoins constatés dans les services publics. La seule ligne budgétaire nouvelle serait le déploiement de la Remontée citoyenne.",
+          "en_clair": "La loi de finances est le budget de l'État, voté chaque année par le Parlement. Il ne promet pas de grand changement dans ce budget : il l'ajusterait selon les besoins des services publics, et la seule dépense nouvelle serait la Remontée citoyenne.",
+          "source": {
+            "nom": "Site de campagne de Joël Chevé — Le programme (consulté le 22/12/2026)",
+            "url": "https://joelcheve.fr/programme/",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Institutions et démocratie",
+      "axe": "autres",
+      "propositions": [
+        {
+          "titre": "Créer la « Remontée citoyenne »",
+          "detail": "Un droit permanent de saisine de l'État, en ligne ou dans un guichet de proximité, avec sept types de requêtes (avis, question, proposition, demande, droits, remarque, contrôle de l'action publique). Chaque contribution aurait un suivi daté, serait orientée vers l'autorité compétente et recevrait une réponse motivée.",
+          "en_clair": "Il propose que chaque citoyen puisse, à tout moment, s'adresser à l'État sur internet ou dans un guichet près de chez lui : donner son avis, poser une question, faire une proposition ou signaler un problème. L'administration serait obligée de suivre la demande et d'y répondre en expliquant sa réponse.",
+          "source": {
+            "nom": "Site de campagne de Joël Chevé — Le programme (consulté le 22/12/2026)",
+            "url": "https://joelcheve.fr/programme/",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Scinder le pouvoir exécutif en deux",
+          "detail": "Il propose de scinder le pouvoir exécutif en deux pouvoirs indépendants, ce qu'il juge nécessaire au bon fonctionnement de la Remontée citoyenne et du dialogue entre le gouvernement et les citoyens.",
+          "en_clair": "Le pouvoir exécutif est celui qui gouverne et fait appliquer les lois ; il est aujourd'hui partagé entre le président et le gouvernement. Il propose de le diviser en deux pouvoirs indépendants, condition selon lui pour que la Remontée citoyenne fonctionne.",
+          "source": {
+            "nom": "Site de campagne de Joël Chevé — Le programme (consulté le 22/12/2026)",
+            "url": "https://joelcheve.fr/programme/",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Tester la Remontée citoyenne sur 10 % de la population en 2028",
+          "detail": "Une expérimentation couvrirait environ 10 % de la population, dans deux régions de métropole et un territoire d'outre-mer, avec 8 000 à 10 000 agents formés, pour un budget de 110 à 185 millions d'euros.",
+          "en_clair": "Avant de l'étendre à tout le pays, il propose d'essayer la Remontée citoyenne dans deux régions et un territoire d'outre-mer. Cet essai coûterait de 110 à 185 millions d'euros selon son estimation.",
+          "source": {
+            "nom": "Site de campagne de Joël Chevé — Le programme (consulté le 22/12/2026)",
+            "url": "https://joelcheve.fr/programme/",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Article 16 seulement en cas de menace grave",
+          "detail": "Il ne déclencherait l'article 16 qu'en cas de menace grave et immédiate, doublée d'une interruption avérée du fonctionnement régulier des pouvoirs publics.",
+          "en_clair": "L'article 16 de la Constitution donne des pouvoirs exceptionnels au président en cas de crise très grave. Il s'engage à ne l'utiliser que si le pays est gravement menacé et que les institutions ne fonctionnent plus normalement.",
+          "source": {
+            "nom": "Site de campagne de Joël Chevé — Le programme (consulté le 22/12/2026)",
+            "url": "https://joelcheve.fr/programme/",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Dissolution seulement en cas de crise majeure",
+          "detail": "Il n'envisagerait la dissolution de l'Assemblée nationale que pour débloquer une crise institutionnelle majeure.",
+          "en_clair": "La dissolution permet au président de mettre fin au mandat des députés et de provoquer de nouvelles élections législatives. Il s'engage à ne l'utiliser que pour sortir d'une crise grave entre les institutions.",
+          "source": {
+            "nom": "Site de campagne de Joël Chevé — Le programme (consulté le 22/12/2026)",
+            "url": "https://joelcheve.fr/programme/",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Pas de référendum-plébiscite",
+          "detail": "Il n'utiliserait pas le référendum législatif comme un outil de plébiscite et le réserverait aux domaines prévus par la Constitution.",
+          "en_clair": "Un référendum est un vote où les citoyens répondent par oui ou par non. Un plébiscite est un vote utilisé surtout pour montrer le soutien au dirigeant. Il s'engage à ne pas se servir du référendum de cette façon.",
+          "source": {
+            "nom": "Site de campagne de Joël Chevé — Le programme (consulté le 22/12/2026)",
+            "url": "https://joelcheve.fr/programme/",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Europe",
+      "axe": "international",
+      "propositions": [
+        {
+          "titre": "Référendum pour toute nouvelle adhésion à l'Union européenne",
+          "detail": "Les traités les plus engageants seraient ratifiés après un vote du Parlement, et toute nouvelle adhésion à l'Union européenne serait soumise au référendum, « comme prévu par nos textes ». Il promet la prudence sur les traités tant que la Remontée citoyenne n'existe pas.",
+          "en_clair": "Ratifier un traité, c'est l'approuver officiellement pour qu'il s'applique. Il s'engage à faire voter le Parlement sur les traités importants et à soumettre au vote des Français l'entrée de tout nouveau pays dans l'Union européenne.",
+          "source": {
+            "nom": "Site de campagne de Joël Chevé — Le programme (consulté le 22/12/2026)",
+            "url": "https://joelcheve.fr/programme/",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    }
+  ],
   "positions": [
     {
       "sujet": "Remontée citoyenne",
@@ -73,6 +201,25 @@
       "nom": "Joël Chevé (site de campagne) — page d'accueil",
       "url": "https://joelcheve.fr/",
       "date": "2026-12-15"
+    },
+    {
+      "nom": "Site de campagne de Joël Chevé — Le programme, simple, clair et précis (consulté le 22/12/2026)",
+      "url": "https://joelcheve.fr/programme/",
+      "date": "2026-12-22"
+    }
+  ],
+  "axes": [
+    {
+      "axe": "economie_emploi",
+      "resume": "Il propose de ne pas bouleverser le budget de l'État, la seule dépense nouvelle étant la Remontée citoyenne, dont il estime le coût à 250 à 440 millions d'euros par an."
+    },
+    {
+      "axe": "international",
+      "resume": "Il propose de faire voter le Parlement sur les traités les plus engageants et de soumettre au référendum toute nouvelle adhésion à l'Union européenne."
+    },
+    {
+      "axe": "autres",
+      "resume": "Il propose de créer la « Remontée citoyenne », un droit permanent de s'adresser à l'État avec obligation de réponse, testé sur 10 % de la population en 2028, et de scinder le pouvoir exécutif en deux. Il s'engage à n'utiliser l'article 16, la dissolution et le référendum que de façon limitée."
     }
   ],
   "positionnement": {
@@ -83,6 +230,6 @@
     "etiquette": "Non classé",
     "note": "Seules positions connues : sur les institutions. Pas assez d'éléments pour le placer."
   },
-  "mis_a_jour": "2026-12-15T08:51:50+01:00",
+  "mis_a_jour": "2026-12-22T13:12:18+01:00",
   "photo_source": "Site de campagne de Joël Chevé — page d'accueil, image « Portrait de Joël Chevé » (https://joelcheve.fr/), consultée le 16/12/2026"
 }

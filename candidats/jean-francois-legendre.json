@@ -10,6 +10,176 @@
   "parrainages": null,
   "en_bref": "Jean-François Legendre est un ancien chef d'entreprise qui vit dans les Alpes-de-Haute-Provence. Il n'appartient à aucun parti et porte un mouvement citoyen créé en 2026, À nous maintenant. Il veut faire participer davantage les citoyens grâce aux référendums, donner plus de pouvoir aux maires et voter des budgets sans déficit pour réduire la dette. Il est candidat et doit encore réunir 500 signatures d'élus.",
   "bio": "Jean-François Legendre a 70 ans. C'est un ancien chef d'entreprise, qui habite dans les Alpes-de-Haute-Provence. Il se présente comme un « citoyen engagé et observateur des fractures de notre société ». Peu d'informations publiques existent sur son parcours : on ne lui connaît pas de mandat d'élu ni d'engagement dans un parti.\n\nIl porte le mouvement À nous maintenant, un « site et un mouvement citoyen indépendant » fondé en 2026 et basé en Provence-Alpes-Côte d'Azur. En mai 2026, le mouvement le présentait déjà comme son candidat à la présidentielle de 2027. Il dit vouloir porter « une alternative citoyenne » : plus de démocratie participative, plus de pouvoir pour les maires, et l'objectif de « briser la dette ». Comme tous les candidats, il doit réunir 500 parrainages d'élus pour pouvoir se présenter.",
+  "programme": [
+    {
+      "theme": "Économie et pouvoir d'achat",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "Voter des budgets à l'équilibre",
+          "detail": "Les budgets devraient au minimum être à l'équilibre, sans déficit, qu'il s'agisse de celui de l'État, de la Sécurité sociale ou des retraites.",
+          "en_clair": "Un budget est à l'équilibre quand les dépenses ne dépassent pas les recettes. Aujourd'hui, l'État et la Sécurité sociale dépensent plus qu'ils ne perçoivent et empruntent pour combler l'écart. Il veut qu'il n'y ait plus de déficit.",
+          "source": {
+            "nom": "À nous maintenant — Manifeste « 64 % — vers une alternative citoyenne en France » (consulté le 22/12/2026)",
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Travail et retraites",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "Réduire des prestations sociales pendant quelques années",
+          "detail": "Pendant quelques années, moins de remboursements des actes médicaux et des médicaments, moins de prestations chômage et sociales, moins de niches fiscales et moins d'aides aux entreprises.",
+          "en_clair": "Les prestations sociales sont des aides versées par l'État ou la Sécurité sociale, comme les allocations chômage. Les niches fiscales sont des réductions d'impôt accordées dans certains cas. Il propose de réduire les unes et les autres pendant quelques années, ainsi que les aides aux entreprises.",
+          "source": {
+            "nom": "À nous maintenant — Manifeste « 64 % — vers une alternative citoyenne en France » (consulté le 22/12/2026)",
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Sécurité et justice",
+      "axe": "securite",
+      "propositions": [
+        {
+          "titre": "Nouvelles unités du RAID et du GIGN, plus de commissariats",
+          "detail": "Créer de nouvelles unités du RAID et du GIGN et ouvrir des commissariats dans les villes ou villages qui en ont besoin ; il veut aussi des peines plus lourdes et appliquées.",
+          "en_clair": "Le RAID (police) et le GIGN (gendarmerie) sont des unités d'élite chargées des interventions les plus dangereuses, comme les prises d'otages. Il propose d'en créer de nouvelles et d'ouvrir des commissariats là où il en faut.",
+          "source": {
+            "nom": "À nous maintenant — Manifeste « 64 % — vers une alternative citoyenne en France » (consulté le 22/12/2026)",
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Placer des détenus à l'étranger si les prisons débordent",
+          "detail": "Si les prisons françaises débordent, conclure des accords avec les pays qui proposent d'accueillir des criminels.",
+          "en_clair": "Les prisons françaises comptent aujourd'hui plus de détenus que de places. Il propose, si elles débordent, de signer des accords avec des pays prêts à accueillir des détenus.",
+          "source": {
+            "nom": "À nous maintenant — Manifeste « 64 % — vers une alternative citoyenne en France » (consulté le 22/12/2026)",
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Immigration",
+      "axe": "autres",
+      "propositions": [
+        {
+          "titre": "Demande préalable à l'ambassade pour les migrants économiques",
+          "detail": "Les personnes venant pour des raisons économiques ne seraient plus acceptées si elles n'ont pas fait de demande préalable auprès de l'ambassade de France de leur pays d'origine.",
+          "en_clair": "Les migrants économiques sont des personnes qui viennent pour travailler ou pour vivre mieux. Il propose qu'ils demandent l'autorisation à l'ambassade de France dans leur pays avant de partir, faute de quoi ils seraient refusés.",
+          "source": {
+            "nom": "À nous maintenant — Manifeste « 64 % — vers une alternative citoyenne en France » (consulté le 22/12/2026)",
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Accueil temporaire des réfugiés, sans naturalisation",
+          "detail": "Les réfugiés seraient accueillis temporairement et repartiraient une fois la paix revenue ; ils ne pourraient pas obtenir la nationalité française, et leurs enfants nés en France ne deviendraient pas français.",
+          "en_clair": "Un réfugié est une personne protégée parce qu'elle fuit la guerre ou les persécutions. Aujourd'hui, un enfant né en France de parents étrangers peut, sous conditions, devenir français. Il propose de fermer cette possibilité aux réfugiés et à leurs enfants.",
+          "source": {
+            "nom": "À nous maintenant — Manifeste « 64 % — vers une alternative citoyenne en France » (consulté le 22/12/2026)",
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Écologie et énergie",
+      "axe": "ecologie",
+      "propositions": [
+        {
+          "titre": "Soutenir le nucléaire",
+          "detail": "Être résolument en faveur du nucléaire : selon lui, aucun autre moyen de produire de l'électricité ne pourrait suffire à la consommation sans gaz à effet de serre.",
+          "en_clair": "Les centrales nucléaires produisent aujourd'hui la majeure partie de l'électricité en France. Il veut s'appuyer sur elles, estimant qu'aucune autre source ne suffirait aux besoins.",
+          "source": {
+            "nom": "À nous maintenant — Manifeste « 64 % — vers une alternative citoyenne en France » (consulté le 22/12/2026)",
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Institutions et démocratie",
+      "axe": "autres",
+      "propositions": [
+        {
+          "titre": "Instaurer le référendum d'initiative citoyenne",
+          "detail": "Un texte réunissant un certain nombre de signatures citoyennes, et respectant la Constitution, serait soumis à la population par référendum d'initiative citoyenne (RIC).",
+          "en_clair": "Le RIC (référendum d'initiative citoyenne) permettrait à des citoyens, et non au gouvernement ou au Parlement, de déclencher un vote de tous les électeurs. Il n'existe pas aujourd'hui en France. Il propose qu'un texte signé par assez de citoyens soit soumis à référendum.",
+          "source": {
+            "nom": "À nous maintenant — Manifeste « 64 % — vers une alternative citoyenne en France » (consulté le 22/12/2026)",
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Europe",
+      "axe": "international",
+      "propositions": [
+        {
+          "titre": "Mettre fin à la revente obligée d'électricité (ARENH, EPEX)",
+          "detail": "Mettre fin au mécanisme imposé, selon lui, par la Commission européenne, qui oblige à revendre de l'électricité (ARENH, bourse EPEX), et qu'il juge « ubuesque ».",
+          "en_clair": "L'ARENH (accès régulé à l'électricité nucléaire historique) est un mécanisme qui obligeait EDF à vendre une partie de son électricité nucléaire à prix fixe à ses concurrents. EPEX est une bourse européenne où s'échange l'électricité. Il veut mettre fin à ces obligations de revente.",
+          "source": {
+            "nom": "À nous maintenant — Manifeste « 64 % — vers une alternative citoyenne en France » (consulté le 22/12/2026)",
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "International et défense",
+      "axe": "international",
+      "propositions": [
+        {
+          "titre": "Garder et renforcer les alliances (UE, OTAN, ONU, OMC)",
+          "detail": "Les alliances et partenariats de la France (Union européenne, OTAN, ONU, OMC) doivent durer et être renforcés, en les faisant évoluer : fin de l'unanimité dans l'UE et du droit de veto à l'ONU.",
+          "en_clair": "L'OTAN est une alliance militaire, l'ONU (Organisation des Nations unies) réunit presque tous les pays du monde et l'OMC (Organisation mondiale du commerce) fixe des règles du commerce international. Aujourd'hui, certaines décisions de l'UE exigent l'accord de tous les pays, et cinq pays peuvent bloquer seuls une décision du Conseil de sécurité de l'ONU. Il veut supprimer ces blocages.",
+          "source": {
+            "nom": "À nous maintenant — Manifeste « 64 % — vers une alternative citoyenne en France » (consulté le 22/12/2026)",
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    }
+  ],
   "positions": [
     {
       "sujet": "Démocratie et référendums",
@@ -78,6 +248,33 @@
       "nom": "À nous maintenant (site du mouvement) — page d'accueil",
       "url": "https://www.anousmaintenant.fr",
       "date": "2026-12-15"
+    },
+    {
+      "nom": "À nous maintenant — Manifeste « 64 % — vers une alternative citoyenne en France » (consulté le 22/12/2026)",
+      "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+      "date": "2026-12-22"
+    }
+  ],
+  "axes": [
+    {
+      "axe": "international",
+      "resume": "Il propose de mettre fin à la revente obligée d'électricité imposée selon lui par la Commission européenne, et de garder et renforcer les alliances de la France en supprimant l'unanimité dans l'UE et le veto à l'ONU."
+    },
+    {
+      "axe": "economie_emploi",
+      "resume": "Il propose des budgets à l'équilibre pour l'État, la Sécurité sociale et les retraites, et de réduire pendant quelques années remboursements, prestations sociales, niches fiscales et aides aux entreprises."
+    },
+    {
+      "axe": "securite",
+      "resume": "Il propose de créer de nouvelles unités du RAID et du GIGN, d'ouvrir des commissariats et de placer des détenus à l'étranger si les prisons débordent."
+    },
+    {
+      "axe": "ecologie",
+      "resume": "Il se dit résolument en faveur du nucléaire pour produire l'électricité."
+    },
+    {
+      "axe": "autres",
+      "resume": "Il propose le référendum d'initiative citoyenne, une demande préalable à l'ambassade pour les migrants économiques et un accueil seulement temporaire des réfugiés, sans accès à la nationalité."
     }
   ],
   "positionnement": {
@@ -113,6 +310,6 @@
     ],
     "note": "À nous maintenant : parti non noté par la Chapel Hill Expert Survey 2024 et sans classement publié (pas de page Wikipédia)."
   },
-  "mis_a_jour": "2026-12-15T08:51:47+01:00",
+  "mis_a_jour": "2026-12-22T13:12:18+01:00",
   "photo_source": "Site du mouvement À nous maintenant — page d'accueil, image légendée « Jean-François Legendre, candidat citoyen » (https://www.anousmaintenant.fr), consultée le 16/12/2026"
 }
