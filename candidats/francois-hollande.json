@@ -9,7 +9,7 @@
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/francois-hollande.jpg",
   "parrainages": null,
   "en_bref": "François Hollande a été président de la République de 2012 à 2017. Il est aujourd'hui député de la Corrèze pour le PS (Parti socialiste). Dans un livre paru en septembre 2026, il propose la retraite vers 63 ans, une hausse de la TVA pour augmenter les salaires nets et des règles plus strictes pour le regroupement familial des immigrés. Il n'est pas candidat pour l'instant : il a dit qu'il déciderait fin janvier ou début février 2027.",
-  "bio": "François Hollande est né le 12 août 1954 à Rouen. Il a étudié à HEC, une école de commerce, à Sciences Po, puis à l'ENA (École nationale d'administration), l'école qui forme les hauts fonctionnaires. En 1980, il est entré à la Cour des comptes, l'institution qui contrôle l'usage de l'argent public.\n\nIl a été député socialiste de la Corrèze de 1988 à 1993, puis de 1997 à 2012. Il a dirigé le PS (Parti socialiste) comme premier secrétaire de 1997 à 2008. Il a aussi été maire de Tulle de 2001 à 2008, puis président du conseil général de la Corrèze de 2008 à 2012. Élu président de la République en mai 2012, il a annoncé le 1er décembre 2016 qu'il ne se représenterait pas. En juillet 2024, il est redevenu député de la Corrèze.\n\nLe 3 septembre 2026, il a publié un livre, « Unir. Nouveau monde, nouvelle gauche », qui contient plus de 80 propositions. Il n'a pas participé à la primaire de la gauche sociale-démocrate, remportée le 11 octobre 2026 par Raphaël Glucksmann. Il a d'abord dit qu'il déciderait en décembre, puis a repoussé sa décision à fin janvier ou début février 2027. Il attend de voir comment évolue la campagne de Raphaël Glucksmann et n'est pas allé à son meeting du 6 décembre 2026. Il juge qu'« Il n'y a pas eu une élection plus décisive, plus importante, plus lourde de conséquences depuis cinquante ans ».\n\nLe 1er décembre 2026, une trentaine de ses soutiens (universitaires, élus locaux, chefs d'entreprise) ont publié une tribune intitulée « François, reviens ! La France a besoin de toi ! » pour l'appeler à se présenter.",
+  "bio": "François Hollande est né le 12 août 1954 à Rouen. Il a étudié à HEC, une école de commerce, à Sciences Po, puis à l'ENA (École nationale d'administration), l'école qui forme les hauts fonctionnaires. En 1980, il est entré à la Cour des comptes, l'institution qui contrôle l'usage de l'argent public.\n\nIl a été député socialiste de la Corrèze de 1988 à 1993, puis de 1997 à 2012. Il a dirigé le PS (Parti socialiste) comme premier secrétaire de 1997 à 2008. Il a aussi été maire de Tulle de 2001 à 2008, puis président du conseil général de la Corrèze de 2008 à 2012. Élu président de la République en mai 2012, il a annoncé le 1er décembre 2016 qu'il ne se représenterait pas. En juillet 2024, il est redevenu député de la Corrèze.\n\nLe 3 septembre 2026, il a publié un livre, « Unir. Nouveau monde, nouvelle gauche », qui contient plus de 80 propositions. Il n'a pas participé à la primaire de la gauche sociale-démocrate, remportée le 11 octobre 2026 par Raphaël Glucksmann. Il a d'abord dit qu'il déciderait en décembre, puis a repoussé sa décision à fin janvier ou début février 2027. Il attend de voir comment évolue la campagne de Raphaël Glucksmann et n'est pas allé à son meeting du 6 décembre 2026. Il juge que cette élection est « la plus décisive, la plus lourde de conséquences depuis 50 ans ».\n\nLe 1er décembre 2026, une trentaine de ses soutiens (universitaires, élus locaux, chefs d'entreprise) ont publié une tribune intitulée « François, reviens ! La France a besoin de toi ! » pour l'appeler à se présenter.",
   "parcours": [
     {
       "debut": "1980",
@@ -369,9 +369,14 @@
       "date": "2026-12-15"
     },
     {
-      "nom": "Le JDD — Présidentielle 2027 : Hollande n'ira pas au meeting de Glucksmann... et entretient le doute sur sa candidature",
-      "url": "https://www.lejdd.fr/politique/presidentielle-2027-hollande-nira-pas-au-meeting-de-glucksmann-et-entretient-le-doute-sur-sa-candidature-189213",
-      "date": "2026-11-20"
+      "nom": "franceinfo — Édito : François Hollande joue la montre... et avec les nerfs de ses concurrents",
+      "url": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-presidentielle-2027-francois-hollande-joue-la-montre-et-avec-les-nerfs-de-ses-concurrents_8277146.html",
+      "date": "2026-11-25"
+    },
+    {
+      "nom": "franceinfo — Raphaël Glucksmann « coupe l'herbe sous le pied » de François Hollande, estime une politologue",
+      "url": "https://www.franceinfo.fr/politique/raphael-glucksmann/raphael-glucksmann-coupe-l-herbe-sous-le-pied-de-francois-hollande-estime-une-politologue_8317779.html",
+      "date": "2026-12-07"
     },
     {
       "nom": "Sud Radio — « François Hollande est l'homme de la situation » (tribune de soutiens)",
@@ -379,9 +384,9 @@
       "date": "2026-12-01"
     },
     {
-      "nom": "Le JDD — Victoire de Glucksmann à la primaire de la gauche : Hollande salue la « clarification d'une ligne »",
-      "url": "https://www.lejdd.fr/politique/victoire-de-glucksmann-a-la-primaire-de-la-gauche-hollande-salue-la-clarification-dune-ligne-185817",
-      "date": "2026-10-12"
+      "nom": "Le Figaro — Primaire à gauche : après sa victoire, Hollande félicite Glucksmann, qui lui tend la main en vue de la présidentielle",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/primaire-a-gauche-apres-sa-victoire-hollande-felicite-glucksmann-qui-lui-tend-la-main-en-vue-de-la-presidentielle-20261011",
+      "date": "2026-10-11"
     },
     {
       "nom": "LCP — Unir. Nouveau monde, nouvelle gauche (livre-programme de François Hollande, Robert Laffont)",
