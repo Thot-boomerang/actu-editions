@@ -37,6 +37,182 @@
       "fonction": "Candidat à l'élection présidentielle de 2027, avec le mouvement Les Ruches"
     }
   ],
+  "programme": [
+    {
+      "theme": "Économie et pouvoir d'achat",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "Rétablir l'ISF",
+          "detail": "L'impôt de solidarité sur la fortune (ISF) serait rétabli, avec un mécanisme de précompte sur les droits de succession.",
+          "en_clair": "L'ISF était un impôt payé chaque année par les personnes les plus riches sur tout ce qu'elles possèdent. Il a été supprimé et remplacé par un impôt qui ne touche que l'immobilier. Il serait rétabli et relié aux droits de succession, l'impôt payé sur un héritage.",
+          "source": {
+            "nom": "Les Ruches — La Voie, programme de Juan Branco pour 2027 (consulté le 22/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Travail et retraites",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "SMIC à 1 500 euros net au minimum",
+          "detail": "Le SMIC serait « déconcentré », c'est-à-dire fixé par territoire, avec un seuil minimal national relevé à 1 500 euros net.",
+          "en_clair": "Le SMIC est le salaire minimum : aucun salarié ne peut être payé moins. Il est aujourd'hui fixé au niveau national. Il pourrait varier selon les territoires, sans jamais descendre sous 1 500 euros net par mois.",
+          "source": {
+            "nom": "Les Ruches — La Voie, programme de Juan Branco pour 2027 (consulté le 22/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Immigration",
+      "axe": "autres",
+      "propositions": [
+        {
+          "titre": "Conditionner le regroupement familial",
+          "detail": "Le regroupement familial serait soumis à conditions et le traitement des demandes d'asile serait confié aux consulats.",
+          "en_clair": "Le regroupement familial permet à un étranger qui vit en France de faire venir sa famille proche. Il serait soumis à des conditions, que cette mesure ne détaille pas. Les demandes d'asile, la protection donnée aux personnes menacées dans leur pays, seraient traitées dans les consulats, les bureaux de la France à l'étranger.",
+          "source": {
+            "nom": "Les Ruches — La Voie, programme de Juan Branco pour 2027 (consulté le 22/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Écologie et énergie",
+      "axe": "ecologie",
+      "propositions": [
+        {
+          "titre": "14 réacteurs EPR 2 et sortie du marché européen de l'électricité",
+          "detail": "Construction de 14 réacteurs EPR 2 et d'une filière de réacteurs à neutrons rapides (RNR-NA), nationalisation de la distribution d'électricité et sortie du marché européen de l'électricité.",
+          "en_clair": "Les EPR 2 sont un nouveau modèle de grands réacteurs nucléaires : il veut en construire 14. La vente d'électricité aux clients reviendrait à l'État seul, sans concurrence. La France quitterait le marché européen où les pays achètent et vendent leur électricité.",
+          "source": {
+            "nom": "Les Ruches — La Voie, programme de Juan Branco pour 2027 (consulté le 22/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Santé",
+      "axe": "services_publics",
+      "propositions": [
+        {
+          "titre": "Des centres de santé départementaux contre les déserts médicaux",
+          "detail": "Les dispositifs contre les déserts médicaux seraient fusionnés en une politique unique menée par des centres de santé départementaux, avec des obligations d'exercer en zone sous-dotée, une régulation de l'installation et un corps de médecins généralistes d'État.",
+          "en_clair": "Un désert médical est une zone où il manque des médecins. Les aides actuelles seraient réunies et confiées à des centres de santé dans chaque département. Il y aurait des obligations d'exercer dans les zones qui manquent de médecins, et des médecins employés par l'État.",
+          "source": {
+            "nom": "Les Ruches — La Voie, programme de Juan Branco pour 2027 (consulté le 22/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Éducation",
+      "axe": "services_publics",
+      "propositions": [
+        {
+          "titre": "Supprimer Parcoursup",
+          "detail": "Parcoursup et les missions d'intérêt général (MIG, ex-SNU) seraient supprimés.",
+          "en_clair": "Parcoursup est le site par lequel les lycéens demandent une place dans l'enseignement supérieur. Il serait supprimé, sans que cette mesure dise ce qui le remplacerait. Les missions d'intérêt général, issues du service national universel (SNU) pour les jeunes, disparaîtraient aussi.",
+          "source": {
+            "nom": "Les Ruches — La Voie, programme de Juan Branco pour 2027 (consulté le 22/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Institutions et démocratie",
+      "axe": "autres",
+      "propositions": [
+        {
+          "titre": "Un RIC sur tous les sujets",
+          "detail": "Création d'un référendum d'initiative citoyenne (RIC) en toutes matières, avec le principe du mandat révocable.",
+          "en_clair": "Un RIC (référendum d'initiative citoyenne) permet aux citoyens de déclencher eux-mêmes un vote de tous les électeurs sur une question. Il pourrait porter sur tous les sujets. Les élus pourraient aussi être révoqués, c'est-à-dire renvoyés avant la fin de leur mandat.",
+          "source": {
+            "nom": "Les Ruches — La Voie, programme de Juan Branco pour 2027 (consulté le 22/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Mandat présidentiel de 7 ans et fin du 49.3",
+          "detail": "Le mandat présidentiel passerait à 7 ans, limité à trois mandats, et les articles 49.3 et assimilés de la Constitution seraient abrogés.",
+          "en_clair": "Le président serait élu pour 7 ans, plus longtemps qu'aujourd'hui, et ne pourrait pas faire plus de trois mandats. Le 49.3 permet au gouvernement de faire adopter un texte sans vote des députés, sauf s'ils le renversent. Il serait supprimé.",
+          "source": {
+            "nom": "Les Ruches — La Voie, programme de Juan Branco pour 2027 (consulté le 22/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Europe",
+      "axe": "international",
+      "propositions": [
+        {
+          "titre": "Référendum sur la sortie de l'UE et de l'euro",
+          "detail": "Un référendum fondé sur l'article 11 de la Constitution proposerait la sortie de l'Union européenne, de l'euro, du Conseil de l'Europe et/ou de l'espace Schengen.",
+          "en_clair": "Les Français voteraient pour dire s'ils veulent quitter l'Union européenne (UE), l'euro, le Conseil de l'Europe (une organisation qui défend les droits de l'homme) et l'espace Schengen, où l'on passe les frontières sans contrôle.",
+          "source": {
+            "nom": "Les Ruches — La Voie, programme de Juan Branco pour 2027 (consulté le 22/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "International et défense",
+      "axe": "international",
+      "propositions": [
+        {
+          "titre": "Arrêter les livraisons d'armes à l'Ukraine",
+          "detail": "Le programme prévoit l'arrêt des livraisons d'armes à l'Ukraine.",
+          "en_clair": "Depuis l'invasion russe, la France livre des armes à l'Ukraine pour l'aider à se défendre. Ces livraisons s'arrêteraient.",
+          "source": {
+            "nom": "Les Ruches — La Voie, programme de Juan Branco pour 2027 (consulté le 22/12/2026)",
+            "url": "https://ruches.org/le-projet",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    }
+  ],
   "positions": [
     {
       "sujet": "Nationalisations",
@@ -231,6 +407,33 @@
       "nom": "Les Ruches — Mouvement citoyen pour Juan Branco en 2027 (accueil)",
       "url": "https://ruches.org/",
       "date": "2026-12-15"
+    },
+    {
+      "nom": "Les Ruches — La Voie, programme de Juan Branco pour 2027 (consulté le 22/12/2026)",
+      "url": "https://ruches.org/le-projet",
+      "date": "2026-12-22"
+    }
+  ],
+  "axes": [
+    {
+      "axe": "economie_emploi",
+      "resume": "Il propose de rétablir l'impôt sur la fortune (ISF) et de fixer le salaire minimum (SMIC) selon les territoires, avec un plancher national de 1 500 euros net."
+    },
+    {
+      "axe": "autres",
+      "resume": "Il propose de soumettre le regroupement familial à des conditions et de traiter les demandes d'asile dans les consulats. Il veut aussi un référendum d'initiative citoyenne (RIC) sur tous les sujets, un mandat présidentiel de 7 ans et la fin du 49.3, qui permet d'adopter une loi sans vote."
+    },
+    {
+      "axe": "ecologie",
+      "resume": "Il propose de construire 14 réacteurs nucléaires EPR 2, de confier à l'État seul la vente d'électricité et de quitter le marché européen de l'électricité."
+    },
+    {
+      "axe": "services_publics",
+      "resume": "Il propose de confier la lutte contre les déserts médicaux à des centres de santé départementaux, avec des obligations d'exercer dans les zones qui manquent de médecins, et de supprimer Parcoursup."
+    },
+    {
+      "axe": "international",
+      "resume": "Il propose un référendum sur la sortie de l'Union européenne, de l'euro et de l'espace Schengen, et l'arrêt des livraisons d'armes à l'Ukraine."
     }
   ],
   "positionnement": {
@@ -266,6 +469,6 @@
     ],
     "note": "Les Ruches : parti non noté par la Chapel Hill Expert Survey 2024 et sans classement publié (pas de page Wikipédia)."
   },
-  "mis_a_jour": "2026-12-15T08:49:34+01:00",
+  "mis_a_jour": "2026-12-22T13:12:18+01:00",
   "photo_source": "Wikimedia Commons — fichier « 2019_-_Centre_Stage_-_Day_2_VJR21625_(49024215596).jpg » (https://commons.wikimedia.org/wiki/File:2019_-_Centre_Stage_-_Day_2_VJR21625_%2849024215596%29.jpg)"
 }

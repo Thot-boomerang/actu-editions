@@ -150,6 +150,18 @@
           },
           "votes_verifies": false,
           "votes_lies": []
+        },
+        {
+          "titre": "197 milliards d'euros d'économies d'ici 2032",
+          "detail": "Sur 197 milliards d'euros d'économies en 2032, 146 milliards iraient à la réduction du déficit public, qui passerait sous 3 % en 2031 et à 2,2 % en 2032.",
+          "en_clair": "Le déficit public, c'est quand l'État et les autres administrations dépensent plus qu'ils ne gagnent : il faut alors emprunter. Il veut faire 197 milliards d'euros d'économies d'ici 2032, dont 146 milliards pour réduire ce déficit.",
+          "source": {
+            "nom": "Site de campagne de Bruno Retailleau — Réduire le déficit pour retrouver notre souveraineté",
+            "url": "https://www.avecretailleau.fr/projet/mesure/reduire-le-deficit-pour-retrouver-notre-souverainete-146-md",
+            "date": "2026-11-12"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
         }
       ]
     },
@@ -309,6 +321,42 @@
               }
             }
           ]
+        },
+        {
+          "titre": "Départ dès 63 ans, taux plein garanti à 65 ans",
+          "detail": "Partir dès 63 ans serait un droit, avec une pension réduite d'environ 7 % par année avant 65 ans ; à 65 ans, le taux plein serait garanti à tous, quels que soient les trimestres cotisés ou validés. Ces âges évolueraient ensuite avec l'espérance de vie.",
+          "en_clair": "Le taux plein veut dire qu'on ne subit pas de « décote », une baisse de la pension liée à un départ trop tôt. On pourrait partir dès 63 ans avec une décote, ou à 65 ans sans décote, quel que soit le nombre de trimestres cotisés. Ensuite, ces âges suivraient l'espérance de vie.",
+          "source": {
+            "nom": "Site de campagne de Bruno Retailleau — Pouvoir partir dès 63 ans, à 65 ans pour un taux plein garanti",
+            "url": "https://www.avecretailleau.fr/projet/mesure/d",
+            "date": "2026-10-15"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Un capital retraite pour chaque salarié",
+          "detail": "Chaque salarié, du privé comme du public, aurait un compte individuel de retraite bloqué jusqu'à son départ et protégé par la Constitution, alimenté par une cotisation de 1 % du salaire, en plus du système par répartition.",
+          "en_clair": "Aujourd'hui, les retraites sont surtout payées par répartition : les cotisations de ceux qui travaillent paient les pensions des retraités du moment. En plus, chaque salarié mettrait de l'argent de côté sur un compte à son nom, qu'il récupérerait à la retraite.",
+          "source": {
+            "nom": "Site de campagne de Bruno Retailleau — Donner à chaque salarié un capital pour sa retraite",
+            "url": "https://www.avecretailleau.fr/projet/mesure/donner-a-chaque-francais-un-capital-pour-sa-retraite",
+            "date": "2026-10-15"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Réduire la durée et plafonner les allocations chômage",
+          "detail": "Appliquer les règles votées en juin 2024 et jamais mises en œuvre, et mettre fin à l'indemnisation après le refus d'une troisième offre raisonnable. Limiter à six mois et plafonner l'indemnisation des ruptures conventionnelles, et plafonner l'allocation avec une baisse accélérée au-dessus de 3 000 euros nets.",
+          "en_clair": "L'assurance chômage verse une allocation aux personnes qui ont perdu leur emploi. Après le refus d'une troisième offre d'emploi raisonnable, elle s'arrêterait. Une rupture conventionnelle, quand salarié et employeur se séparent d'un commun accord, donnerait droit à une indemnisation plus courte et plafonnée.",
+          "source": {
+            "nom": "Site de campagne de Bruno Retailleau — Réduire les durées et plafonner les allocations chômage",
+            "url": "https://www.avecretailleau.fr/projet/mesure/reduire-les-durees-et-plafonner-les-allocations-chomage",
+            "date": "2026-09-11"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
         }
       ]
     },
@@ -511,6 +559,18 @@
             "nom": "Les Républicains — « Les pressions ne marchent pas avec moi, rien ne m'arrêtera » (entretien au JDD)",
             "url": "https://republicains.fr/actualites/2026/09/12/les-pressions-ne-marchent-pas-avec-moi-rien-ne-marretera/",
             "date": "2026-09-12"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Expulsion obligatoire des étrangers condamnés",
+          "detail": "Rendre obligatoire l'expulsion de tout étranger condamné pénalement ou menaçant l'ordre public, sans qu'aucune norme puisse y faire obstacle. Ce principe serait inscrit dans la Constitution.",
+          "en_clair": "Aujourd'hui, un étranger condamné n'est pas toujours expulsé : des règles et des décisions de justice peuvent l'empêcher. L'expulsion deviendrait obligatoire pour tout étranger condamné ou jugé dangereux, et ce serait écrit dans la Constitution, le texte qui fixe les règles les plus importantes du pays.",
+          "source": {
+            "nom": "Site de campagne de Bruno Retailleau — Rendre à la France la maîtrise de son immigration",
+            "url": "https://www.avecretailleau.fr/projet/mesure/rendre-a-la-france-la-maitrise-de-son-immigration",
+            "date": "2026-09-24"
           },
           "votes_verifies": false,
           "votes_lies": []
@@ -1375,6 +1435,11 @@
       "nom": "Public Sénat — Les adhérents LR désignent Bruno Retailleau comme candidat",
       "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-bruno-retailleau-designe-candidat-par-les-adherents-lr",
       "date": "2026-04-19"
+    },
+    {
+      "nom": "Site de campagne de Bruno Retailleau — Le projet : 14 thèmes, 150 mesures",
+      "url": "https://www.avecretailleau.fr/projet",
+      "date": "2026-12-15"
     }
   ],
   "representation": {
@@ -1407,7 +1472,7 @@
     },
     {
       "axe": "economie_emploi",
-      "resume": "Baisser les droits de succession et ne pas remplacer tous les fonctionnaires partant à la retraite. Seuil « zéro cotisation », revenu d'incitation à l'activité, compte social unique et travail des seniors facilité."
+      "resume": "Il propose de baisser les droits de succession, de faire 197 milliards d'euros d'économies d'ici 2032 et de ne pas remplacer tous les fonctionnaires partant à la retraite. Il veut aussi permettre de partir à la retraite dès 63 ans avec un taux plein garanti à 65 ans, donner à chaque salarié un capital retraite, raccourcir et plafonner les allocations chômage et créer un seuil « zéro cotisation »."
     },
     {
       "axe": "services_publics",
@@ -1423,7 +1488,7 @@
     },
     {
       "axe": "autres",
-      "resume": "Abolir le droit du sol et réserver la libre circulation dans Schengen aux Européens. Élargir le référendum par une révision constitutionnelle et permettre de soumettre au peuple une loi censurée par le Conseil constitutionnel."
+      "resume": "Il propose d'abolir le droit du sol, de rendre obligatoire l'expulsion des étrangers condamnés et de réserver la libre circulation dans l'espace Schengen aux Européens. Il veut aussi élargir le référendum et permettre de soumettre au peuple une loi censurée par le Conseil constitutionnel."
     }
   ],
   "positionnement": {
@@ -1445,6 +1510,6 @@
     },
     "methode_etiquette": "publiee"
   },
-  "mis_a_jour": "2026-12-19T08:45:00+01:00",
+  "mis_a_jour": "2026-12-22T13:12:18+01:00",
   "photo_source": "Wikimedia Commons — fichier « Bruno_Retailleau_-_Ministre_de_l'Intérieur_français_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:Bruno_Retailleau_-_Ministre_de_l%27Int%C3%A9rieur_fran%C3%A7ais_%28cropped%29.jpg)"
 }

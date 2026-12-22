@@ -22,6 +22,170 @@
       "fonction": "Candidate de Solution démocratique à l'élection présidentielle de 2027"
     }
   ],
+  "programme": [
+    {
+      "theme": "Économie et pouvoir d'achat",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "Le budget soumis chaque année à référendum",
+          "detail": "Chaque année, la loi de finances adoptée par le Parlement serait soumise à référendum. Aucun déficit ne pourrait y être inscrit sans le consentement explicite des électeurs.",
+          "en_clair": "La loi de finances est le budget de l'État, voté chaque année par le Parlement. Elle propose que les Français l'approuvent ou le rejettent ensuite par un vote. Un budget en déficit, c'est-à-dire qui dépense plus qu'il ne reçoit, ne pourrait pas passer sans leur accord.",
+          "source": {
+            "nom": "Solution démocratique — Programme pour l'élection présidentielle 2027",
+            "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+            "date": "2026-11-04"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Travail et retraites",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "Les réformes des retraites soumises à référendum",
+          "detail": "Les principales réformes, dont celles des retraites, seraient expliquées et soumises à référendum. Elle ferait aussi publier une enquête sur les régimes spéciaux des hauts fonctionnaires et des responsables politiques.",
+          "en_clair": "Un référendum est un vote où les citoyens répondent directement par oui ou par non. Elle propose que les grandes réformes des retraites passent par ce vote. Elle veut aussi rendre publique une enquête sur les règles de retraite propres aux hauts fonctionnaires et aux élus.",
+          "source": {
+            "nom": "Solution démocratique — Programme pour l'élection présidentielle 2027",
+            "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+            "date": "2026-11-04"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Immigration",
+      "axe": "autres",
+      "propositions": [
+        {
+          "titre": "Bilan des politiques migratoires et référendum si les Français le demandent",
+          "detail": "Un bilan des politiques migratoires serait établi, et les décisions les plus importantes en matière d'immigration seraient soumises à référendum si suffisamment de Français le demandent.",
+          "en_clair": "Elle propose de faire le point sur les politiques d'immigration menées jusqu'ici. Les grandes décisions sur l'immigration seraient soumises au vote des Français si assez de citoyens le réclament.",
+          "source": {
+            "nom": "Solution démocratique — Programme pour l'élection présidentielle 2027",
+            "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+            "date": "2026-11-04"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Écologie et énergie",
+      "axe": "ecologie",
+      "propositions": [
+        {
+          "titre": "Les politiques environnementales soumises à référendum",
+          "detail": "Les principales politiques environnementales du gouvernement et du Parlement, comme les traités dans ce domaine, seraient systématiquement soumises à référendum, dans le respect des engagements de l'accord de Paris.",
+          "en_clair": "L'accord de Paris est un traité international de 2015 pour limiter le réchauffement climatique. Elle propose que les grandes décisions sur l'environnement soient votées directement par les Français, tout en respectant cet accord.",
+          "source": {
+            "nom": "Solution démocratique — Programme pour l'élection présidentielle 2027",
+            "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+            "date": "2026-11-04"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Un référendum sur la place du nucléaire",
+          "detail": "Elle soumettrait au vote une loi d'orientation du gouvernement sur la place du nucléaire. Arbitre du vote, elle ne prendrait pas elle-même position.",
+          "en_clair": "Elle propose que les Français décident par référendum de la place du nucléaire dans la production d'énergie. Elle s'engage à ne pas donner son propre avis pendant la campagne de ce vote.",
+          "source": {
+            "nom": "Solution démocratique — Programme pour l'élection présidentielle 2027",
+            "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+            "date": "2026-11-04"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Institutions et démocratie",
+      "axe": "autres",
+      "propositions": [
+        {
+          "titre": "Un référendum sur le RIC constituant dès la première semaine",
+          "detail": "Dans la semaine suivant la nomination du Premier ministre, elle soumettrait à référendum la révision de l'article 89 publiée par son parti, pour permettre aux citoyens d'exercer directement leur souveraineté. Le seuil prévu est de 700 000 signatures en 18 mois.",
+          "en_clair": "L'article 89 de la Constitution fixe la façon de la modifier ; aujourd'hui, seuls le président et les parlementaires peuvent lancer une révision. Elle propose de le changer par référendum pour créer un RIC (référendum d'initiative citoyenne) constituant : les citoyens pourraient eux-mêmes proposer de modifier la Constitution, avec 700 000 signatures recueillies en 18 mois.",
+          "source": {
+            "nom": "Solution démocratique — Programme pour l'élection présidentielle 2027",
+            "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+            "date": "2026-11-04"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "S'opposer au 49.3 et aux ordonnances",
+          "detail": "Elle refuserait de signer les ordonnances qui priveraient le Parlement d'un débat qui lui revient et s'opposerait en Conseil des ministres au recours au 49.3, sauf circonstances exceptionnelles liées à des urgences. Elle ne propose pas de supprimer ces articles.",
+          "en_clair": "Le 49.3 est un article de la Constitution qui permet au gouvernement de faire adopter une loi sans vote des députés, sauf s'ils renversent le gouvernement. Les ordonnances permettent au gouvernement de prendre des mesures qui relèvent normalement de la loi. Elle s'engage à s'opposer à ces deux outils, sauf urgence.",
+          "source": {
+            "nom": "Solution démocratique — Programme pour l'élection présidentielle 2027",
+            "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+            "date": "2026-11-04"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Europe",
+      "axe": "international",
+      "propositions": [
+        {
+          "titre": "Une Europe où les peuples choisissent leur coopération",
+          "detail": "Elle défendrait au sein de l'Union européenne un modèle où les peuples décident eux-mêmes de la coopération qu'ils souhaitent avec les autres. Elle chercherait des clauses de retrait et respecterait un vote de sortie de l'Union.",
+          "en_clair": "Elle propose que chaque peuple européen choisisse sur quels sujets il veut coopérer avec les autres pays. Elle chercherait à pouvoir se retirer de certaines règles et respecterait un vote des Français pour quitter l'Union européenne, si un tel vote avait lieu.",
+          "source": {
+            "nom": "Solution démocratique — Programme pour l'élection présidentielle 2027",
+            "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+            "date": "2026-11-04"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "International et défense",
+      "axe": "international",
+      "propositions": [
+        {
+          "titre": "Aucun traité durable ratifié sans les Français",
+          "detail": "Aucun traité qui engage durablement les Français ne serait ratifié sans eux. Les traités ayant des effets sur la Constitution passeraient obligatoirement par un vote des citoyens.",
+          "en_clair": "Ratifier un traité, c'est l'approuver officiellement pour qu'il s'applique. Elle propose que les traités qui engagent la France sur le long terme soient approuvés par les Français eux-mêmes, par un vote.",
+          "source": {
+            "nom": "Solution démocratique — Programme pour l'élection présidentielle 2027",
+            "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+            "date": "2026-11-04"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Des interventions armées contestables par un vote populaire",
+          "detail": "Les décisions d'intervention armée prises en urgence par le gouvernement, puis confirmées par le Parlement (article 35), pourraient être remises en cause par un vote populaire. Les décisions de défense seraient rendues plus transparentes.",
+          "en_clair": "Aujourd'hui, le gouvernement peut engager l'armée à l'étranger ; l'article 35 de la Constitution prévoit qu'au-delà de quatre mois, le Parlement doit autoriser la prolongation. Elle propose que les Français puissent remettre en cause ces décisions par un vote.",
+          "source": {
+            "nom": "Solution démocratique — Programme pour l'élection présidentielle 2027",
+            "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+            "date": "2026-11-04"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    }
+  ],
   "positions": [
     {
       "sujet": "RIC constituant",
@@ -146,6 +310,29 @@
       "nom": "Université Érasme de Rotterdam — Fiche de Clara Egger",
       "url": "https://www.eur.nl/en/people/clara-egger",
       "date": "2026-12-15"
+    },
+    {
+      "nom": "Solution démocratique — Programme de Solution démocratique à l'élection présidentielle 2027",
+      "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+      "date": "2026-11-04"
+    }
+  ],
+  "axes": [
+    {
+      "axe": "economie_emploi",
+      "resume": "Elle propose de soumettre chaque année le budget de l'État à référendum, sans déficit possible sans l'accord des électeurs, ainsi que les grandes réformes des retraites."
+    },
+    {
+      "axe": "ecologie",
+      "resume": "Elle propose de soumettre à référendum les principales politiques environnementales, dans le respect de l'accord de Paris, et la place du nucléaire, sans prendre position elle-même."
+    },
+    {
+      "axe": "international",
+      "resume": "Elle propose que les traités qui engagent durablement la France et les interventions armées puissent être soumis au vote des Français, et une Europe où chaque peuple choisit sa coopération."
+    },
+    {
+      "axe": "autres",
+      "resume": "Elle propose un référendum, dès la première semaine, pour créer un RIC permettant aux citoyens de modifier la Constitution, et s'engage à s'opposer au 49.3 et aux ordonnances sauf urgence. Les grandes décisions sur l'immigration iraient au référendum si assez de Français le demandent."
     }
   ],
   "positionnement": {
@@ -156,6 +343,6 @@
     "etiquette": "Non classé",
     "note": "Positions connues seulement sur les institutions (RIC, décentralisation) : pas assez d'éléments pour la placer sur l'axe gauche-droite."
   },
-  "mis_a_jour": "2026-12-15T08:54:22+01:00",
+  "mis_a_jour": "2026-12-22T13:12:18+01:00",
   "photo_source": "Wikimedia Commons — fichier « Clara_Egger.jpg » (https://commons.wikimedia.org/wiki/File:Clara_Egger.jpg)"
 }

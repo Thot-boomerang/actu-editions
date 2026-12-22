@@ -37,6 +37,158 @@
       "fonction": "Candidate de Génération écologie à l'élection présidentielle de 2027"
     }
   ],
+  "programme": [
+    {
+      "theme": "Économie et pouvoir d'achat",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "Budget pluriannuel pour la transition et nouveaux indicateurs",
+          "detail": "Instaurer des budgets pluriannuels pour la sortie des énergies fossiles, l'adaptation au changement climatique et la souveraineté écologique, comme pour la défense et la sécurité. Guider l'État avec l'empreinte écologique et un indice de santé sociale plutôt qu'avec le seul objectif de croissance du PIB.",
+          "en_clair": "Aujourd'hui, le budget de l'État est voté chaque année. Pour sortir du pétrole, du gaz et du charbon et s'adapter au climat, les dépenses seraient fixées pour plusieurs années, comme pour l'armée. Le PIB, qui mesure la richesse produite, ne serait plus le seul repère : on mesurerait aussi la pollution et la qualité de vie.",
+          "source": {
+            "nom": "Site de campagne de Delphine Batho — Priorités : La République terrestre",
+            "url": "https://www.delphinebatho.fr/priorites/la-republique-terrestre/",
+            "date": "2026-11-02"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Sécurité et justice",
+      "axe": "securite",
+      "propositions": [
+        {
+          "titre": "Un ministère de la sécurité civile",
+          "detail": "Donner aux pompiers la loi de programmation budgétaire qu'ils réclament et créer un ministère régalien dédié à la sécurité civile.",
+          "en_clair": "La sécurité civile protège la population face aux catastrophes, avec notamment les pompiers. Elle dépend aujourd'hui du ministère de l'Intérieur. Elle aurait son propre ministère, et les pompiers une loi qui fixe leurs moyens pour plusieurs années.",
+          "source": {
+            "nom": "Site de campagne de Delphine Batho — Priorités : La sécurité climatique et la paix",
+            "url": "https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/",
+            "date": "2026-10-08"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Écologie et énergie",
+      "axe": "ecologie",
+      "propositions": [
+        {
+          "titre": "Sortir des pesticides en cinq ans",
+          "detail": "Retirer immédiatement les autorisations des pesticides cancérigènes, mutagènes, reprotoxiques et perturbateurs endocriniens. À la fin du quinquennat, réserver les aides publiques agricoles à l'agriculture biologique et à l'agroécologie régénérative.",
+          "en_clair": "Les pesticides sont des produits qui tuent insectes, herbes ou champignons dans les cultures. Ceux qui peuvent causer des cancers, abîmer l'ADN, nuire à la fertilité ou dérégler les hormones seraient interdits tout de suite. À la fin du mandat, l'argent public pour l'agriculture irait seulement aux fermes bio ou à celles qui régénèrent les sols.",
+          "source": {
+            "nom": "Site de campagne de Delphine Batho — Priorités : La pleine santé",
+            "url": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
+            "date": "2026-10-08"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Créer une sécurité sociale climatique",
+          "detail": "Développer massivement la géothermie et l'autoconsommation collective pour se chauffer et se rafraîchir, et créer une sécurité sociale climatique face aux inégalités liées aux dommages des catastrophes.",
+          "en_clair": "La géothermie utilise la chaleur du sous-sol pour chauffer ou rafraîchir. L'autoconsommation collective permet à des voisins de partager l'électricité qu'ils produisent. Une « sécurité sociale climatique » serait créée face aux dégâts des catastrophes ; son fonctionnement n'est pas détaillé.",
+          "source": {
+            "nom": "Site de campagne de Delphine Batho — Priorités : La sécurité climatique et la paix",
+            "url": "https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/",
+            "date": "2026-10-08"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Remplacer la publicité de rue par des œuvres d'art",
+          "detail": "Remplacer progressivement les publicités dans l'espace public par des œuvres d'art, en commençant par supprimer les écrans publicitaires numériques.",
+          "en_clair": "Les affiches et les écrans de publicité dans la rue disparaîtraient peu à peu, remplacés par des œuvres d'art. Les écrans publicitaires numériques seraient retirés en premier.",
+          "source": {
+            "nom": "Site de campagne de Delphine Batho — Priorités : La beauté pour vivre mieux",
+            "url": "https://www.delphinebatho.fr/priorites/la-beaute-pour-vivre-mieux/",
+            "date": "2026-10-08"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Santé",
+      "axe": "services_publics",
+      "propositions": [
+        {
+          "titre": "Réguler l'installation des médecins",
+          "detail": "Faire adopter la proposition de loi transpartisane contre les déserts médicaux, déjà prête, pour réguler l'installation des médecins et créer des centres de santé.",
+          "en_clair": "Un désert médical est une zone où il manque des médecins. Aujourd'hui, les médecins libéraux choisissent où ils s'installent. Leur installation serait encadrée, et des centres de santé seraient créés.",
+          "source": {
+            "nom": "Site de campagne de Delphine Batho — Priorités : La pleine santé",
+            "url": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
+            "date": "2026-10-08"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Nutriscore obligatoire et publicité interdite pour les produits nocifs",
+          "detail": "Rendre le Nutriscore obligatoire, interdire la publicité pour les produits nocifs et ne plus autoriser les ingrédients toxiques dont les effets sur la santé sont établis. Le ministère de l'Agriculture deviendrait celui du « bien-manger ».",
+          "en_clair": "Le Nutriscore est une note de A à E, sur l'emballage, qui indique si un aliment est bon pour la santé. Il est aujourd'hui facultatif. Il deviendrait obligatoire, et la publicité pour les produits mauvais pour la santé serait interdite.",
+          "source": {
+            "nom": "Site de campagne de Delphine Batho — Priorités : La pleine santé",
+            "url": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
+            "date": "2026-10-08"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Institutions et démocratie",
+      "axe": "autres",
+      "propositions": [
+        {
+          "titre": "Inscrire la « pleine santé » et l'habitabilité dans la Constitution",
+          "detail": "Créer un ou une Défenseur de la santé humaine et animale, doté de pouvoirs d'enquête et saisissable par les citoyens, et inscrire la pleine santé et le principe d'habitabilité dans la Constitution.",
+          "en_clair": "La Constitution est le texte qui fixe les règles les plus importantes du pays. Elle protégerait la « pleine santé » et le fait que le pays reste vivable. Un « Défenseur », que chaque citoyen pourrait saisir, pourrait enquêter sur la santé des humains et des animaux.",
+          "source": {
+            "nom": "Site de campagne de Delphine Batho — Priorités : La pleine santé",
+            "url": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
+            "date": "2026-10-08"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "En finir avec le présidentialisme",
+          "detail": "Abolir la concentration des pouvoirs par le présidentialisme, pour une démocratie qui fait place à la délibération citoyenne, respecte le Parlement et reconnaît le rôle des corps intermédiaires.",
+          "en_clair": "Le présidentialisme désigne un système où le président de la République concentre l'essentiel des pouvoirs. Elle veut y mettre fin et donner plus de place au Parlement et aux corps intermédiaires, comme les syndicats et les associations. La page ne détaille pas comment.",
+          "source": {
+            "nom": "Site de campagne de Delphine Batho — Priorités : La République terrestre",
+            "url": "https://www.delphinebatho.fr/priorites/la-republique-terrestre/",
+            "date": "2026-11-02"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Une loi de séparation des lobbies et de l'État",
+          "detail": "Saisir le Parlement d'une loi de séparation des lobbies et de l'État, pour une frontière étanche entre l'intérêt général et les intérêts privés.",
+          "en_clair": "Les lobbies sont des groupes qui défendent des intérêts privés auprès des responsables politiques. Une loi tracerait une séparation stricte entre eux et l'État. La page ne précise pas son contenu.",
+          "source": {
+            "nom": "Site de campagne de Delphine Batho — Priorités : La République terrestre",
+            "url": "https://www.delphinebatho.fr/priorites/la-republique-terrestre/",
+            "date": "2026-11-02"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    }
+  ],
   "positions": [
     {
       "sujet": "Pesticides et agriculture",
@@ -242,6 +394,33 @@
       "nom": "Delphine Batho 2027 (site de campagne) — Mon parcours",
       "url": "https://www.delphinebatho.fr/mon-parcours/",
       "date": "2026-12-15"
+    },
+    {
+      "nom": "Site de campagne de Delphine Batho — Priorités, premières propositions",
+      "url": "https://www.delphinebatho.fr/priorites/",
+      "date": "2026-11-02"
+    }
+  ],
+  "axes": [
+    {
+      "axe": "economie_emploi",
+      "resume": "Elle propose de fixer pour plusieurs années le budget de la sortie des énergies fossiles et de l'adaptation au climat, et de guider l'État avec l'empreinte écologique et un indice de santé sociale plutôt qu'avec la seule croissance."
+    },
+    {
+      "axe": "securite",
+      "resume": "Elle propose un ministère dédié à la sécurité civile et une loi qui fixe pour plusieurs années les moyens des pompiers."
+    },
+    {
+      "axe": "ecologie",
+      "resume": "Elle propose d'interdire tout de suite les pesticides les plus dangereux, de réserver à terme les aides agricoles au bio et à l'agroécologie, et de créer une sécurité sociale climatique. Elle veut aussi remplacer peu à peu la publicité de rue par des œuvres d'art."
+    },
+    {
+      "axe": "services_publics",
+      "resume": "Elle propose de réguler l'installation des médecins, de créer des centres de santé, de rendre obligatoire le Nutriscore (la note sur les emballages des aliments) et d'interdire la publicité pour les produits nocifs."
+    },
+    {
+      "axe": "autres",
+      "resume": "Elle propose d'inscrire la « pleine santé » dans la Constitution, de créer un Défenseur de la santé humaine et animale, de mettre fin au présidentialisme et de séparer les lobbies et l'État."
     }
   ],
   "positionnement": {
@@ -282,6 +461,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-15T08:50:35+01:00",
+  "mis_a_jour": "2026-12-22T13:12:18+01:00",
   "photo_source": "Wikimedia Commons — fichier « Delphine_Batho_(cropped-2).png » (https://commons.wikimedia.org/wiki/File:Delphine_Batho_%28cropped-2%29.png)"
 }

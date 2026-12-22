@@ -32,6 +32,170 @@
       "fonction": "Militant de Révolution permanente, candidat du parti pour 2027"
     }
   ],
+  "programme": [
+    {
+      "theme": "Économie et pouvoir d'achat",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "SMIC à 2 000 € net et salaires +500 €",
+          "detail": "SMIC à 2 000 € net, augmentation des salaires de 500 €, revalorisation de toutes les allocations et indexation sur l'inflation.",
+          "en_clair": "Le SMIC est le salaire minimum légal en France. Il propose de le porter à 2 000 € net, d'augmenter les salaires de 500 € et de les faire suivre automatiquement la hausse des prix.",
+          "source": {
+            "nom": "Site de campagne d'Anasse Kazib — Programme 2027, premières mesures (consulté le 22/12/2026)",
+            "url": "https://anasse2027.fr/programme",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Exproprier les secteurs stratégiques",
+          "detail": "Expropriation des secteurs stratégiques (énergie, transports, banques, santé…) et placement sous le contrôle des travailleurs.",
+          "en_clair": "Exproprier, c'est retirer à quelqu'un la propriété d'un bien. Il propose de le faire pour les entreprises de secteurs jugés stratégiques, comme l'énergie ou les banques, et d'en confier le contrôle aux salariés.",
+          "source": {
+            "nom": "Site de campagne d'Anasse Kazib — Programme 2027, premières mesures (consulté le 22/12/2026)",
+            "url": "https://anasse2027.fr/programme",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Exproprier les logements vides, geler les loyers",
+          "detail": "Expropriation des logements vides, plafonnement et gel des loyers.",
+          "en_clair": "Geler les loyers, c'est les empêcher d'augmenter ; les plafonner, c'est leur fixer un montant maximum. Il propose aussi de retirer les logements vides à leurs propriétaires.",
+          "source": {
+            "nom": "Site de campagne d'Anasse Kazib — Programme 2027, premières mesures (consulté le 22/12/2026)",
+            "url": "https://anasse2027.fr/programme",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Travail et retraites",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "Retraite à 60 ans, 55 ans pour les métiers pénibles",
+          "detail": "Retraite à 60 ans, et à 55 ans pour les métiers pénibles, sans condition de nombre d'années de cotisation (annuités).",
+          "en_clair": "Aujourd'hui, pour partir avec une retraite complète, il faut avoir atteint un âge minimum et avoir cotisé un certain nombre de trimestres. Il propose la retraite à 60 ans, et à 55 ans pour les métiers pénibles, sans exiger de durée de cotisation.",
+          "source": {
+            "nom": "Site de campagne d'Anasse Kazib — Programme 2027, premières mesures (consulté le 22/12/2026)",
+            "url": "https://anasse2027.fr/programme",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Semaine de 28 heures sans baisse de salaire",
+          "detail": "Répartir le travail pour passer à une semaine de 28 heures, sans baisse de salaire.",
+          "en_clair": "La durée légale du travail est aujourd'hui de 35 heures par semaine. Il propose de la ramener à 28 heures en partageant le travail, sans baisser les salaires.",
+          "source": {
+            "nom": "Site de campagne d'Anasse Kazib — Programme 2027, premières mesures (consulté le 22/12/2026)",
+            "url": "https://anasse2027.fr/programme",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Sécurité et justice",
+      "axe": "securite",
+      "propositions": [
+        {
+          "titre": "Dissoudre les unités spéciales de police",
+          "detail": "Dissolution des corps spéciaux de police, avec l'abrogation de lois qu'il qualifie de « sécuritaires ».",
+          "en_clair": "La police compte, en plus des policiers ordinaires, des unités spécialisées. Il propose de dissoudre ces « corps spéciaux » et d'abroger, c'est-à-dire d'annuler, des lois qu'il juge « sécuritaires ».",
+          "source": {
+            "nom": "Site de campagne d'Anasse Kazib — Programme 2027, premières mesures (consulté le 22/12/2026)",
+            "url": "https://anasse2027.fr/programme",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Immigration",
+      "axe": "autres",
+      "propositions": [
+        {
+          "titre": "Régulariser tous les sans-papiers",
+          "detail": "Régularisation de tous les sans-papiers, avec liberté de circulation et d'installation.",
+          "en_clair": "Les sans-papiers sont des étrangers qui vivent en France sans titre de séjour valable ; les régulariser, c'est leur en donner un. Il propose de le faire pour tous et de laisser chacun libre de circuler et de s'installer.",
+          "source": {
+            "nom": "Site de campagne d'Anasse Kazib — Programme 2027, premières mesures (consulté le 22/12/2026)",
+            "url": "https://anasse2027.fr/programme",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Éducation",
+      "axe": "services_publics",
+      "propositions": [
+        {
+          "titre": "Abroger Parcoursup",
+          "detail": "Abrogation de Parcoursup, dans le volet « soutien à la révolte de la jeunesse » de son programme.",
+          "en_clair": "Parcoursup est le site internet sur lequel les lycéens font leurs vœux pour entrer dans l'enseignement supérieur. Il propose de le supprimer.",
+          "source": {
+            "nom": "Site de campagne d'Anasse Kazib — Programme 2027, premières mesures (consulté le 22/12/2026)",
+            "url": "https://anasse2027.fr/programme",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Institutions et démocratie",
+      "axe": "autres",
+      "propositions": [
+        {
+          "titre": "Fin de la Ve République, du Sénat et du président",
+          "detail": "Fin de la Ve République, du Sénat et de la fonction présidentielle.",
+          "en_clair": "La Ve République est le régime politique de la France depuis 1958, avec un président élu et un Parlement formé de l'Assemblée nationale et du Sénat. Il propose d'en finir avec ce régime, en supprimant le Sénat et la fonction de président.",
+          "source": {
+            "nom": "Site de campagne d'Anasse Kazib — Programme 2027, premières mesures (consulté le 22/12/2026)",
+            "url": "https://anasse2027.fr/programme",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "International et défense",
+      "axe": "international",
+      "propositions": [
+        {
+          "titre": "« Pas un euro pour la guerre »",
+          "detail": "Pas un euro pour la guerre : démanteler la « machine de guerre française » (industrie d'armement), présentée comme le 2e exportateur d'armes mondial, et retirer les troupes françaises de l'étranger.",
+          "en_clair": "La France fabrique des armes et en vend à d'autres pays ; son programme la présente comme le 2e exportateur d'armes au monde. Il propose de ne plus financer la guerre, de démanteler cette industrie et de faire revenir les soldats français stationnés à l'étranger.",
+          "source": {
+            "nom": "Site de campagne d'Anasse Kazib — Programme 2027, premières mesures (consulté le 22/12/2026)",
+            "url": "https://anasse2027.fr/programme",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    }
+  ],
   "positions": [
     {
       "sujet": "Salaires et retraites",
@@ -213,6 +377,33 @@
       "nom": "Wikipédia (en) — Anasse Kazib (naissance, métier, parcours syndical)",
       "url": "https://en.wikipedia.org/wiki/Anasse_Kazib",
       "date": "2026-12-15"
+    },
+    {
+      "nom": "Site de campagne d'Anasse Kazib — Programme 2027, premières mesures (consulté le 22/12/2026)",
+      "url": "https://anasse2027.fr/programme",
+      "date": "2026-12-22"
+    }
+  ],
+  "axes": [
+    {
+      "axe": "international",
+      "resume": "Il propose de ne plus financer la guerre, de démanteler l'industrie d'armement française et de retirer les troupes françaises de l'étranger."
+    },
+    {
+      "axe": "economie_emploi",
+      "resume": "Il propose un SMIC à 2 000 € net, une hausse des salaires de 500 €, l'expropriation des secteurs stratégiques et des logements vides, et le gel des loyers. Il veut aussi la retraite à 60 ans (55 ans pour les métiers pénibles) et la semaine de 28 heures sans baisse de salaire."
+    },
+    {
+      "axe": "services_publics",
+      "resume": "Il propose d'abroger Parcoursup."
+    },
+    {
+      "axe": "securite",
+      "resume": "Il propose de dissoudre les corps spéciaux de police et d'abroger des lois qu'il juge « sécuritaires »."
+    },
+    {
+      "axe": "autres",
+      "resume": "Il propose de régulariser tous les sans-papiers, avec liberté de circulation et d'installation, et de mettre fin à la Ve République, au Sénat et à la fonction présidentielle."
     }
   ],
   "positionnement": {
@@ -253,6 +444,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-15T08:42:38+01:00",
+  "mis_a_jour": "2026-12-22T13:12:18+01:00",
   "photo_source": "Wikimedia Commons — fichier « Anasse_Kazib,_décembre_2021.jpg » (https://commons.wikimedia.org/wiki/File:Anasse_Kazib%2C_d%C3%A9cembre_2021.jpg)"
 }

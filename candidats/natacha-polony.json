@@ -42,6 +42,176 @@
       "fonction": "Candidate déclarée à l'élection présidentielle de 2027 (« Nous sommes la France »)"
     }
   ],
+  "programme": [
+    {
+      "theme": "Économie et pouvoir d'achat",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "+250 euros net par mois pour les salaires jusqu'à 4 500 euros brut",
+          "detail": "Elle augmenterait de 250 euros le salaire net mensuel jusqu'à 4 500 euros brut, en transférant une partie des cotisations sociales salariales et patronales vers une CSG à assiette élargie, pour « moins taxer le travail et mieux taxer la richesse ».",
+          "en_clair": "Le salaire net est ce qui reste sur la fiche de paie après les cotisations sociales, qui financent la Sécurité sociale. Elle propose de baisser ces cotisations et de les remplacer en partie par la CSG (contribution sociale généralisée), un prélèvement sur les revenus qui toucherait alors plus de types de revenus. Les salariés gagnant jusqu'à 4 500 euros brut par mois toucheraient 250 euros net de plus.",
+          "source": {
+            "nom": "Site de campagne de Natacha Polony — 15 mesures pour changer la France",
+            "url": "https://www.npolony.fr/projet/mesures",
+            "date": "2026-12-12"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Un fonds souverain de 400 milliards d'euros pour l'industrie",
+          "detail": "Un fonds souverain doté d'au moins 400 milliards d'euros, alimenté notamment par l'épargne des Français grâce à des incitations fiscales, financerait la réindustrialisation et injecterait 27 milliards d'euros par an dans l'économie pendant 15 ans. L'objectif est d'un million d'emplois industriels d'ici 2040.",
+          "en_clair": "Un fonds souverain est une réserve d'argent public placée dans des entreprises. Elle propose d'en créer un, financé en partie par l'épargne des Français grâce à des avantages fiscaux, pour développer l'industrie en France.",
+          "source": {
+            "nom": "Site de campagne de Natacha Polony — 15 mesures pour changer la France",
+            "url": "https://www.npolony.fr/projet/mesures",
+            "date": "2026-12-12"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Encadrer les loyers et les geler cinq ans",
+          "detail": "Un système national de points, inspiré des Pays-Bas, fixerait le loyer maximal d'un logement. Les loyers nouvellement plafonnés seraient gelés pendant cinq ans, sauf amélioration du logement.",
+          "en_clair": "L'encadrement des loyers fixe un prix maximum de location ; il existe aujourd'hui dans certaines villes comme Paris. Elle propose un système national où chaque logement recevrait des points pour calculer son loyer maximum. Ces loyers ne pourraient plus augmenter pendant cinq ans, sauf travaux d'amélioration.",
+          "source": {
+            "nom": "Site de campagne de Natacha Polony — 15 mesures pour changer la France",
+            "url": "https://www.npolony.fr/projet/mesures",
+            "date": "2026-12-12"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Travail et retraites",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "Ne plus augmenter les pensions au-dessus de 2 500 euros",
+          "detail": "Parmi les premières mesures de financement, elle prévoit une désindexation des pensions de retraite supérieures à 2 500 euros par mois, afin de préserver le pouvoir d'achat des retraités les plus modestes.",
+          "en_clair": "Chaque année, les pensions de retraite sont augmentées pour suivre les prix : c'est l'indexation. Elle propose que les pensions de plus de 2 500 euros par mois ne soient plus augmentées de cette façon.",
+          "source": {
+            "nom": "Site de campagne de Natacha Polony — 15 mesures pour changer la France",
+            "url": "https://www.npolony.fr/projet/mesures",
+            "date": "2026-12-12"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Sécurité et justice",
+      "axe": "securite",
+      "propositions": [
+        {
+          "titre": "Prison dès la première condamnation pour violence ou narcotrafic",
+          "detail": "Des peines planchers de prison ferme, courtes, immédiates et incompressibles seraient instaurées dès la première condamnation pour violence physique volontaire, infraction commise avec une arme ou narcotrafic, sans attendre la récidive.",
+          "en_clair": "Une peine plancher est une peine minimum que le juge doit prononcer. Elle propose une courte peine de prison ferme, appliquée tout de suite et sans réduction possible, dès la première condamnation pour violence, infraction avec une arme ou trafic de drogue.",
+          "source": {
+            "nom": "Site de campagne de Natacha Polony — 15 mesures pour changer la France",
+            "url": "https://www.npolony.fr/projet/mesures",
+            "date": "2026-12-12"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Immigration",
+      "axe": "autres",
+      "propositions": [
+        {
+          "titre": "Un « Grand Plan immigration » inspiré du Danemark",
+          "detail": "Inspiré de la méthode danoise, le plan conditionnerait le regroupement familial à cinq années de résidence et à des revenus professionnels équivalents à deux SMIC bruts, externaliserait les demandes d'asile et adapterait l'immigration étudiante aux besoins économiques et stratégiques. Il rétablirait aussi le délit de séjour irrégulier.",
+          "en_clair": "Le regroupement familial permet à un étranger installé en France de faire venir sa famille. Elle propose de l'autoriser seulement après cinq ans de séjour et avec des revenus égaux à deux SMIC (salaire minimum) bruts. Les demandes d'asile seraient traitées hors de France, et vivre en France sans papiers redeviendrait un délit.",
+          "source": {
+            "nom": "Site de campagne de Natacha Polony — 15 mesures pour changer la France",
+            "url": "https://www.npolony.fr/projet/mesures",
+            "date": "2026-12-12"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Écologie et énergie",
+      "axe": "ecologie",
+      "propositions": [
+        {
+          "titre": "Un « Grand Plan Eau »",
+          "detail": "Le plan prévoit la rénovation des canalisations, de multiplier par dix la réutilisation des eaux usées traitées d'ici 2030, de renforcer la protection des nappes phréatiques et des milieux aquatiques, et de garantir l'eau potable outre-mer.",
+          "en_clair": "Les eaux usées traitées sont les eaux sales nettoyées en station d'épuration. Elle propose d'en réutiliser dix fois plus d'ici 2030, de réparer les canalisations, de mieux protéger les réserves d'eau souterraines et de garantir l'eau potable en outre-mer.",
+          "source": {
+            "nom": "Site de campagne de Natacha Polony — 15 mesures pour changer la France",
+            "url": "https://www.npolony.fr/projet/mesures",
+            "date": "2026-12-12"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Santé",
+      "axe": "services_publics",
+      "propositions": [
+        {
+          "titre": "20 000 médecins dans les déserts médicaux",
+          "detail": "Un service territorial obligatoire de trois ans pour les nouveaux médecins des spécialités en tension permettrait de déployer 10 000 généralistes et 10 000 spécialistes supplémentaires dans les territoires sous-dotés.",
+          "en_clair": "Les déserts médicaux sont des zones où il manque des médecins. Elle propose que les nouveaux médecins des spécialités qui manquent de praticiens doivent exercer trois ans dans ces zones, pour y envoyer 10 000 généralistes et 10 000 spécialistes de plus.",
+          "source": {
+            "nom": "Site de campagne de Natacha Polony — 15 mesures pour changer la France",
+            "url": "https://www.npolony.fr/projet/mesures",
+            "date": "2026-12-12"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Éducation",
+      "axe": "services_publics",
+      "propositions": [
+        {
+          "titre": "Recréer les Écoles normales et augmenter les professeurs",
+          "detail": "Elle recréerait les Écoles normales, et les professeurs suivraient 100 heures de formation par an. Cet effort s'accompagnerait d'une hausse de leur rémunération d'au moins 20 %, avec un effort particulier sur les milieux de carrière.",
+          "en_clair": "Les Écoles normales formaient autrefois les instituteurs. Elle propose de les recréer, d'imposer 100 heures de formation par an aux professeurs et d'augmenter leur salaire d'au moins 20 %.",
+          "source": {
+            "nom": "Site de campagne de Natacha Polony — 15 mesures pour changer la France",
+            "url": "https://www.npolony.fr/projet/mesures",
+            "date": "2026-12-12"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Institutions et démocratie",
+      "axe": "autres",
+      "propositions": [
+        {
+          "titre": "Instaurer le référendum d'initiative citoyenne",
+          "detail": "Inspiré du modèle suisse, le RIC permettrait de proposer une modification de la Constitution avec un million de signatures en dix-huit mois, de proposer une loi avec 500 000 signatures en un an, ou de demander l'abrogation d'une loi nouvellement votée avec 500 000 signatures en cent jours. Les lois budgétaires en seraient exclues.",
+          "en_clair": "Le RIC (référendum d'initiative citoyenne) permettrait aux citoyens de déclencher eux-mêmes un vote national s'ils réunissent assez de signatures. Ils pourraient ainsi proposer de changer la Constitution, proposer une loi ou demander l'annulation d'une loi récente. Le budget de l'État ne pourrait pas être soumis à ce vote.",
+          "source": {
+            "nom": "Site de campagne de Natacha Polony — 15 mesures pour changer la France",
+            "url": "https://www.npolony.fr/projet/mesures",
+            "date": "2026-12-12"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    }
+  ],
   "positions": [
     {
       "sujet": "Production en France",
@@ -191,6 +361,33 @@
       "nom": "Natacha Polony 2027 (site de campagne) — Nous sommes la France",
       "url": "https://www.npolony.fr/",
       "date": "2026-12-15"
+    },
+    {
+      "nom": "Site de campagne de Natacha Polony — 15 mesures pour changer la France",
+      "url": "https://www.npolony.fr/projet/mesures",
+      "date": "2026-12-12"
+    }
+  ],
+  "axes": [
+    {
+      "axe": "economie_emploi",
+      "resume": "Elle propose d'augmenter de 250 euros net les salaires jusqu'à 4 500 euros brut en transférant des cotisations vers la CSG, de créer un fonds souverain de 400 milliards d'euros pour l'industrie et d'encadrer puis geler les loyers. Elle prévoit de ne plus indexer les pensions de plus de 2 500 euros par mois."
+    },
+    {
+      "axe": "securite",
+      "resume": "Elle propose des peines planchers de prison ferme dès la première condamnation pour violence, infraction avec une arme ou narcotrafic."
+    },
+    {
+      "axe": "ecologie",
+      "resume": "Elle propose un « Grand Plan Eau » : rénovation des canalisations, réutilisation des eaux usées traitées et protection des nappes phréatiques."
+    },
+    {
+      "axe": "services_publics",
+      "resume": "Elle propose d'envoyer 20 000 médecins dans les déserts médicaux par un service obligatoire de trois ans, et de recréer les Écoles normales avec une hausse d'au moins 20 % du salaire des professeurs."
+    },
+    {
+      "axe": "autres",
+      "resume": "Elle propose un « Grand Plan immigration » inspiré du Danemark, qui conditionnerait le regroupement familial à cinq ans de résidence et à des revenus de deux SMIC et externaliserait l'asile, et un RIC inspiré du modèle suisse."
     }
   ],
   "positionnement": {
@@ -231,6 +428,6 @@
     ],
     "note": "Candidat sans étiquette : pas de note d'experts ni de classement de parti."
   },
-  "mis_a_jour": "2026-12-15T08:42:04+01:00",
+  "mis_a_jour": "2026-12-22T13:12:18+01:00",
   "photo_source": "Wikimedia Commons — fichier « Natacha_Polony_Cannes_2015.jpg » (https://commons.wikimedia.org/wiki/File:Natacha_Polony_Cannes_2015.jpg)"
 }

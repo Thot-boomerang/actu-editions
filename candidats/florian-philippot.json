@@ -37,6 +37,170 @@
       "fonction": "Président des Patriotes, parti qu'il a fondé"
     }
   ],
+  "programme": [
+    {
+      "theme": "Travail et retraites",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "Baisser l'âge de départ à la retraite",
+          "detail": "Une fois sortie de l'Union européenne, la France pourrait selon lui fixer seule les conditions de départ à la retraite et baisser l'âge de départ « si les Français le désirent ». Aucun âge précis n'est indiqué.",
+          "en_clair": "L'âge de départ est l'âge à partir duquel on peut toucher sa retraite. Il propose de pouvoir le baisser après une sortie de l'Union européenne, si les Français le souhaitent, sans donner d'âge précis.",
+          "source": {
+            "nom": "Les Patriotes — Projet pour la France, édition 2026-2027",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+            "date": "2026-09-24"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Sécurité et justice",
+      "axe": "securite",
+      "propositions": [
+        {
+          "titre": "Construire des dizaines de milliers de places de prison",
+          "detail": "Il propose de construire les dizaines de milliers de places de prison qui manquent selon lui et d'expulser les prisonniers étrangers, qui représentent selon lui 25 % des détenus.",
+          "en_clair": "Il veut construire beaucoup de nouvelles places de prison. Il propose aussi de renvoyer dans leur pays les détenus étrangers, qui sont selon lui un quart des prisonniers.",
+          "source": {
+            "nom": "Les Patriotes — Projet pour la France, édition 2026-2027",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+            "date": "2026-09-24"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Immigration",
+      "axe": "autres",
+      "propositions": [
+        {
+          "titre": "Quitter la CEDH et Schengen pour décider seuls des règles d'immigration",
+          "detail": "Pour décider seule de ses règles d'accueil et d'expulsion des étrangers, la France devrait selon lui dénoncer la Convention européenne des droits de l'homme. La sortie de l'espace Schengen fait partie de son projet de quitter les instances supranationales.",
+          "en_clair": "La CEDH (Convention européenne des droits de l'homme) est un traité qui protège les droits fondamentaux ; une cour européenne veille à son respect. L'espace Schengen permet de passer les frontières entre pays européens sans contrôle. Il propose de quitter les deux pour que la France fixe seule ses règles d'accueil et d'expulsion des étrangers.",
+          "source": {
+            "nom": "Les Patriotes — Projet pour la France, édition 2026-2027",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+            "date": "2026-09-24"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Écologie et énergie",
+      "axe": "ecologie",
+      "propositions": [
+        {
+          "titre": "Quitter le marché européen de l'électricité",
+          "detail": "Il propose de quitter le marché européen de l'électricité, dont les règles ont selon lui été pensées pour empêcher la France de profiter de l'avantage que lui donne le nucléaire, et de revenir à des règles nationales pour baisser les tarifs.",
+          "en_clair": "La France fait partie d'un marché européen de l'électricité, où les pays s'échangent du courant selon des règles communes. Il propose d'en sortir et d'appliquer des règles françaises, pour faire baisser les prix selon lui.",
+          "source": {
+            "nom": "Les Patriotes — Projet pour la France, édition 2026-2027",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+            "date": "2026-09-24"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Investir massivement dans le nucléaire",
+          "detail": "Il propose d'investir massivement dans le nucléaire et que la France choisisse seule son mix énergétique.",
+          "en_clair": "Le mix énergétique, c'est la répartition des sources d'énergie utilisées par un pays (nucléaire, gaz, vent, soleil…). Il propose d'investir fortement dans les centrales nucléaires et que la France décide seule de ce partage.",
+          "source": {
+            "nom": "Les Patriotes — Projet pour la France, édition 2026-2027",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+            "date": "2026-09-24"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Arrêter et démanteler les éoliennes",
+          "detail": "Il demande un moratoire total et définitif sur les éoliennes, sur terre et en mer, qu'il juge imposées par l'Union européenne, et un plan de démantèlement des éoliennes installées avec recyclage des matériaux.",
+          "en_clair": "Un moratoire est un arrêt : plus aucune nouvelle éolienne ne serait construite. Il propose aussi de démonter celles qui existent déjà et de recycler leurs matériaux.",
+          "source": {
+            "nom": "Les Patriotes — Projet pour la France, édition 2026-2027",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+            "date": "2026-09-24"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Institutions et démocratie",
+      "axe": "autres",
+      "propositions": [
+        {
+          "titre": "Un RIC sur tout sujet, inscrit dans la Constitution",
+          "detail": "Il propose de créer le référendum d'initiative citoyenne sur tout sujet et de l'inscrire dans la Constitution. La Constitution ne pourrait plus être révisée que par référendum, ce qui supprimerait la révision par le Congrès.",
+          "en_clair": "Le RIC (référendum d'initiative citoyenne) permettrait aux citoyens de déclencher eux-mêmes un vote national. Aujourd'hui, la Constitution peut être modifiée par référendum ou par le Congrès, c'est-à-dire les députés et sénateurs réunis ensemble. Il propose que seul le référendum le permette.",
+          "source": {
+            "nom": "Les Patriotes — Projet pour la France, édition 2026-2027",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+            "date": "2026-09-24"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Europe",
+      "axe": "international",
+      "propositions": [
+        {
+          "titre": "Frexit : quitter l'Union européenne et l'euro",
+          "detail": "Il propose que la France retrouve sa souveraineté nationale en quittant toutes les instances supranationales : Union européenne, euro, Schengen, CEDH, OTAN et OMS.",
+          "en_clair": "Le « Frexit » désigne la sortie de la France de l'Union européenne. Il propose aussi de quitter l'euro, l'espace Schengen, la CEDH (Convention européenne des droits de l'homme), l'OTAN (une alliance militaire) et l'OMS (l'Organisation mondiale de la santé).",
+          "source": {
+            "nom": "Les Patriotes — Projet pour la France, édition 2026-2027",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+            "date": "2026-09-24"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "International et défense",
+      "axe": "international",
+      "propositions": [
+        {
+          "titre": "Quitter l'OTAN",
+          "detail": "Quitter l'OTAN est selon lui l'une des conditions de l'indépendance de la France sur la scène internationale.",
+          "en_clair": "L'OTAN (Organisation du traité de l'Atlantique Nord) est une alliance militaire entre les États-Unis, le Canada et de nombreux pays européens, dont la France. Il propose que la France en sorte.",
+          "source": {
+            "nom": "Les Patriotes — Projet pour la France, édition 2026-2027",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+            "date": "2026-09-24"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Couper les financements de la guerre en Ukraine",
+          "detail": "Il propose de couper les financements de la guerre en Ukraine, qui selon lui « disparaissent dans la corruption ».",
+          "en_clair": "La France aide l'Ukraine, attaquée par la Russie, notamment avec de l'argent et du matériel. Il propose d'arrêter ces financements.",
+          "source": {
+            "nom": "Les Patriotes — Projet pour la France, édition 2026-2027",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+            "date": "2026-09-24"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    }
+  ],
   "positions": [
     {
       "sujet": "Union européenne",
@@ -269,6 +433,33 @@
       "nom": "Wikipédia — Florian Philippot (dates de naissance, d'études et de mandats)",
       "url": "https://fr.wikipedia.org/wiki/Florian_Philippot",
       "date": "2026-12-15"
+    },
+    {
+      "nom": "Les Patriotes — Grandes orientations pour un projet patriote, Projet pour la France 2026-2027",
+      "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+      "date": "2026-09-24"
+    }
+  ],
+  "axes": [
+    {
+      "axe": "economie_emploi",
+      "resume": "Il propose de pouvoir baisser l'âge de départ à la retraite une fois la France sortie de l'Union européenne."
+    },
+    {
+      "axe": "securite",
+      "resume": "Il propose de construire des dizaines de milliers de places de prison et d'expulser les prisonniers étrangers."
+    },
+    {
+      "axe": "ecologie",
+      "resume": "Il propose de quitter le marché européen de l'électricité, d'investir massivement dans le nucléaire, et d'arrêter puis démanteler les éoliennes."
+    },
+    {
+      "axe": "international",
+      "resume": "Il propose de quitter l'Union européenne, l'euro, Schengen, la CEDH, l'OTAN et l'OMS, et de couper les financements de la guerre en Ukraine."
+    },
+    {
+      "axe": "autres",
+      "resume": "Il propose de quitter la CEDH et Schengen pour que la France fixe seule ses règles d'immigration, et de créer un RIC sur tout sujet, la Constitution ne pouvant plus être révisée que par référendum."
     }
   ],
   "positionnement": {
@@ -309,6 +500,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-15T08:54:02+01:00",
+  "mis_a_jour": "2026-12-22T13:12:18+01:00",
   "photo_source": "Wikimedia Commons — fichier « Florian Philippot1.jpg » (https://commons.wikimedia.org/wiki/File:Florian_Philippot1.jpg), 2025"
 }

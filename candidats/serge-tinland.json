@@ -27,6 +27,164 @@
       "fonction": "Responsable du développement des formations aéronautiques à l'IFAERO (CCI Nice Côte d'Azur)"
     }
   ],
+  "programme": [
+    {
+      "theme": "Économie et pouvoir d'achat",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "Revenu universel de 1 800 € par mois",
+          "detail": "Un revenu universel sans contrepartie de 1 800 € par mois pour les adultes et 900 € par mois pour les mineurs, de la naissance au décès. Il remplacerait les allocations chômage et les aides au logement et serait financé par la TVA.",
+          "en_clair": "Un revenu universel est une somme versée chaque mois à tout le monde, sans condition. Il le fixe à 1 800 € par adulte et 900 € par mineur, à la place des allocations chômage et des aides au logement. Il serait financé par la TVA (taxe sur la valeur ajoutée), l'impôt compris dans le prix des achats.",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Présidentielle 2027, programme (consulté le 22/12/2026)",
+            "url": "https://www.sergetinland2027.fr/",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Écologie et énergie",
+      "axe": "ecologie",
+      "propositions": [
+        {
+          "titre": "Fermer toutes les centrales nucléaires",
+          "detail": "Fermeture programmée de toutes les centrales nucléaires à court et moyen terme, remplacées par des centrales solaires thermiques.",
+          "en_clair": "Les centrales nucléaires produisent aujourd'hui la majeure partie de l'électricité en France. Il propose de toutes les fermer et de les remplacer par des centrales solaires thermiques, qui utilisent la chaleur du soleil pour produire de l'électricité.",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Présidentielle 2027, programme (consulté le 22/12/2026)",
+            "url": "https://www.sergetinland2027.fr/",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Fin et démantèlement des éoliennes",
+          "detail": "Fin des implantations de parcs éoliens en France et démantèlement des parcs déjà existants.",
+          "en_clair": "Les éoliennes produisent de l'électricité avec la force du vent. Il propose de ne plus en installer et de démonter celles qui existent.",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Présidentielle 2027, programme (consulté le 22/12/2026)",
+            "url": "https://www.sergetinland2027.fr/",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Santé",
+      "axe": "services_publics",
+      "propositions": [
+        {
+          "titre": "Soins gratuits pour les plus fragiles",
+          "detail": "Accès aux soins totalement gratuit pour les personnes sans emploi, les personnes âgées et toutes les personnes fragiles.",
+          "en_clair": "Aujourd'hui, l'Assurance maladie rembourse une partie des soins, le reste étant payé par le patient ou sa mutuelle, sauf cas particuliers. Il propose que les soins soient entièrement gratuits pour les sans-emploi, les personnes âgées et les personnes fragiles.",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Présidentielle 2027, programme (consulté le 22/12/2026)",
+            "url": "https://www.sergetinland2027.fr/",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Institutions et démocratie",
+      "axe": "autres",
+      "propositions": [
+        {
+          "titre": "Dissolution immédiate de l'Assemblée",
+          "detail": "Dissolution immédiate de l'Assemblée nationale et référendum pour moderniser la Constitution.",
+          "en_clair": "Le président de la République peut dissoudre l'Assemblée nationale, ce qui entraîne de nouvelles élections des députés. Il propose de le faire immédiatement et d'organiser un référendum pour changer la Constitution.",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Présidentielle 2027, programme (consulté le 22/12/2026)",
+            "url": "https://www.sergetinland2027.fr/",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Abroger l'article 49.3",
+          "detail": "Abroger l'article 49.3, pour en finir avec l'adoption d'une loi sans majorité pour la voter.",
+          "en_clair": "L'article 49.3 de la Constitution permet au gouvernement de faire adopter un texte sans vote des députés, sauf s'ils renversent le gouvernement par une motion de censure. Il propose de le supprimer.",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Présidentielle 2027, programme (consulté le 22/12/2026)",
+            "url": "https://www.sergetinland2027.fr/",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Supprimer le Sénat",
+          "detail": "Fin du Sénat et des sénateurs, qu'il juge inutiles et coûteux.",
+          "en_clair": "Le Sénat est, avec l'Assemblée nationale, l'une des deux chambres du Parlement qui votent les lois. Il propose de le supprimer.",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Présidentielle 2027, programme (consulté le 22/12/2026)",
+            "url": "https://www.sergetinland2027.fr/",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Europe",
+      "axe": "international",
+      "propositions": [
+        {
+          "titre": "Référendum sur la sortie de l'UE",
+          "detail": "Un référendum sur la sortie immédiate de l'Union européenne et de l'euro ; si le oui l'emporte, la sortie serait immédiate.",
+          "en_clair": "La France est membre de l'Union européenne (UE) et utilise l'euro comme monnaie. Il propose de demander aux Français, par référendum, s'ils veulent en sortir tout de suite.",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Présidentielle 2027, programme (consulté le 22/12/2026)",
+            "url": "https://www.sergetinland2027.fr/",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "International et défense",
+      "axe": "international",
+      "propositions": [
+        {
+          "titre": "Sortie immédiate de l'OTAN",
+          "detail": "Sortie immédiate de l'OTAN et retrait des théâtres de guerre.",
+          "en_clair": "L'OTAN (Organisation du traité de l'Atlantique Nord) est une alliance militaire entre les États-Unis, le Canada et de nombreux pays européens, dont la France. Il propose de la quitter immédiatement et de retirer l'armée française des zones de guerre.",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Présidentielle 2027, programme (consulté le 22/12/2026)",
+            "url": "https://www.sergetinland2027.fr/",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Service militaire civil volontaire",
+          "detail": "Un service militaire civil non obligatoire d'au moins six mois, pour rompre avec la professionnalisation de l'armée et « renouer avec le peuple ».",
+          "en_clair": "Depuis la fin du service militaire obligatoire, décidée en 1997, l'armée française est composée de militaires professionnels. Il propose un service militaire civil, sur la base du volontariat, d'au moins six mois.",
+          "source": {
+            "nom": "Site de campagne de Serge Tinland — Présidentielle 2027, programme (consulté le 22/12/2026)",
+            "url": "https://www.sergetinland2027.fr/",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    }
+  ],
   "positions": [
     {
       "sujet": "Revenu universel",
@@ -114,6 +272,28 @@
       "date": "2026-12-15"
     }
   ],
+  "axes": [
+    {
+      "axe": "international",
+      "resume": "Il propose un référendum sur la sortie immédiate de l'Union européenne et de l'euro, la sortie immédiate de l'OTAN et un service militaire civil volontaire."
+    },
+    {
+      "axe": "economie_emploi",
+      "resume": "Il propose un revenu universel de 1 800 € par mois pour les adultes et 900 € pour les mineurs, financé par la TVA, qui remplacerait les allocations chômage et les aides au logement."
+    },
+    {
+      "axe": "services_publics",
+      "resume": "Il propose des soins totalement gratuits pour les sans-emploi, les personnes âgées et les personnes fragiles."
+    },
+    {
+      "axe": "ecologie",
+      "resume": "Il propose de fermer toutes les centrales nucléaires au profit de centrales solaires thermiques et de démanteler les parcs éoliens."
+    },
+    {
+      "axe": "autres",
+      "resume": "Il propose de dissoudre immédiatement l'Assemblée nationale, d'organiser un référendum pour moderniser la Constitution, d'abroger l'article 49.3 et de supprimer le Sénat."
+    }
+  ],
   "positionnement": {
     "echelle": null,
     "base": "parti",
@@ -122,6 +302,6 @@
     "etiquette": "Non classé",
     "note": "Une seule source sur ses positions : pas d'estimation possible."
   },
-  "mis_a_jour": "2026-12-15T08:49:42+01:00",
+  "mis_a_jour": "2026-12-22T13:12:18+01:00",
   "photo_source": "Site de campagne de Serge Tinland — page « Biographie », photo « Serge Tinland » (https://www.sergetinland2027.fr/biographie/), consultée le 16/12/2026"
 }

@@ -27,6 +27,134 @@
       "fonction": "Professeure d'économie et gestion dans un lycée d'Aubervilliers (Seine-Saint-Denis)"
     }
   ],
+  "programme": [
+    {
+      "theme": "Économie et pouvoir d'achat",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "2 200 euros net minimum et salaires indexés sur les prix",
+          "detail": "Elle appelle à exiger au moins 2 200 euros net par mois et une augmentation massive des salaires, des allocations et des pensions, indexés sur la hausse réelle des prix.",
+          "en_clair": "Indexer veut dire que les salaires, les pensions de retraite et les aides augmenteraient automatiquement quand les prix montent. Elle estime qu'il faut gagner au moins 2 200 euros net par mois pour s'en sortir.",
+          "source": {
+            "nom": "Site de campagne de Nathalie Arthaud — Brochure « Présidentielle 2027 » (supplément à Lutte ouvrière)",
+            "url": "https://www.nathalie-arthaud.info/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+            "date": "2026-06-26"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Lever le secret des affaires",
+          "detail": "Lever le secret commercial et le secret des affaires pour rendre publics les comptes des grandes entreprises, de leurs filiales et de leurs maisons-mères.",
+          "en_clair": "Le secret des affaires protège des informations qu'une entreprise ne veut pas rendre publiques. Il serait levé : tous les comptes des grandes entreprises seraient publiés, y compris ceux qui sont cachés.",
+          "source": {
+            "nom": "Site de campagne de Nathalie Arthaud — Brochure « Présidentielle 2027 » (supplément à Lutte ouvrière)",
+            "url": "https://www.nathalie-arthaud.info/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+            "date": "2026-06-26"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Confisquer les bénéfices des « profiteurs de guerre »",
+          "detail": "Confisquer les bénéfices de ceux qu'elle appelle les « profiteurs de guerre », les groupes pétroliers et d'armement, et affecter ces milliards aux hôpitaux et aux écoles.",
+          "en_clair": "Les bénéfices sont l'argent que gagne une entreprise une fois ses dépenses payées. Ceux des entreprises du pétrole et de l'armement seraient confisqués, et l'argent irait aux hôpitaux et aux écoles.",
+          "source": {
+            "nom": "Site de campagne de Nathalie Arthaud — Brochure « Présidentielle 2027 » (supplément à Lutte ouvrière)",
+            "url": "https://www.nathalie-arthaud.info/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+            "date": "2026-06-26"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Exproprier les groupes pétroliers et d'armement",
+          "detail": "Exproprier les grands groupes sans indemnité ni rachat de leurs actionnaires, en commençant par ceux de l'industrie pétrolière et des industries de guerre.",
+          "en_clair": "Exproprier veut dire retirer une entreprise à ses propriétaires. Les actionnaires, qui possèdent ces entreprises, ne recevraient aucun argent en échange. On commencerait par le pétrole et l'armement.",
+          "source": {
+            "nom": "Site de campagne de Nathalie Arthaud — Brochure « Présidentielle 2027 » (supplément à Lutte ouvrière)",
+            "url": "https://www.nathalie-arthaud.info/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+            "date": "2026-06-26"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Travail et retraites",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "Répartir le travail entre tous sans perte de salaire",
+          "detail": "Baisser le temps et la charge de travail sans perte de salaire et répartir le travail entre tous, pour que personne ne soit au chômage. La brochure ne chiffre pas la durée du travail visée.",
+          "en_clair": "On travaillerait moins longtemps et moins intensément, pour le même salaire. Le travail serait partagé entre tous, pour que plus personne ne soit au chômage.",
+          "source": {
+            "nom": "Site de campagne de Nathalie Arthaud — Brochure « Présidentielle 2027 » (supplément à Lutte ouvrière)",
+            "url": "https://www.nathalie-arthaud.info/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+            "date": "2026-06-26"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Immigration",
+      "axe": "autres",
+      "propositions": [
+        {
+          "titre": "Régulariser tous les sans-papiers",
+          "detail": "Régulariser tous les sans-papiers et instaurer la liberté de circulation et d'installation pour chaque être humain.",
+          "en_clair": "Les sans-papiers sont des étrangers qui vivent en France sans titre de séjour. Ils recevraient tous des papiers. Toute personne pourrait venir et s'installer dans le pays de son choix.",
+          "source": {
+            "nom": "Site de campagne de Nathalie Arthaud — Brochure « Présidentielle 2027 » (supplément à Lutte ouvrière)",
+            "url": "https://www.nathalie-arthaud.info/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+            "date": "2026-06-26"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Santé",
+      "axe": "services_publics",
+      "propositions": [
+        {
+          "titre": "Des centaines de milliers d'embauches dans les services publics",
+          "detail": "Embaucher dans les hôpitaux, les Ehpad, l'éducation et les transports publics selon les besoins listés par le personnel, soit selon elle des centaines de milliers d'emplois à créer tout de suite.",
+          "en_clair": "Un Ehpad est une maison de retraite médicalisée pour les personnes âgées dépendantes. Le personnel des hôpitaux, des Ehpad, des écoles et des transports publics dirait combien de personnes il manque, et on embaucherait en conséquence.",
+          "source": {
+            "nom": "Site de campagne de Nathalie Arthaud — Brochure « Présidentielle 2027 » (supplément à Lutte ouvrière)",
+            "url": "https://www.nathalie-arthaud.info/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+            "date": "2026-06-26"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "International et défense",
+      "axe": "international",
+      "propositions": [
+        {
+          "titre": "Contre la hausse du budget militaire",
+          "detail": "Elle dénonce les 36 milliards d'euros de rallonge votés pour l'armée et estime que les 10 milliards destinés au nouveau porte-avions manqueront aux hôpitaux et aux écoles.",
+          "en_clair": "Le budget militaire est l'argent que l'État consacre à l'armée. Elle s'oppose à sa hausse et voudrait que cet argent aille plutôt aux hôpitaux et aux écoles.",
+          "source": {
+            "nom": "Site de campagne de Nathalie Arthaud — Brochure « Présidentielle 2027 » (supplément à Lutte ouvrière)",
+            "url": "https://www.nathalie-arthaud.info/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+            "date": "2026-06-26"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    }
+  ],
   "positions": [
     {
       "sujet": "Salaires",
@@ -183,6 +311,29 @@
       "nom": "Site de campagne de Nathalie Arthaud",
       "url": "https://www.nathalie-arthaud.info/",
       "date": "2026-12-15"
+    },
+    {
+      "nom": "Site de campagne de Nathalie Arthaud — Brochure « Présidentielle 2027 » (supplément à Lutte ouvrière)",
+      "url": "https://www.nathalie-arthaud.info/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+      "date": "2026-06-26"
+    }
+  ],
+  "axes": [
+    {
+      "axe": "economie_emploi",
+      "resume": "Elle propose au moins 2 200 euros net par mois, des salaires, pensions et allocations qui suivent les prix, et un partage du travail entre tous sans perte de salaire. Elle veut aussi rendre publics les comptes des grandes entreprises et exproprier sans indemnité les groupes du pétrole et de l'armement."
+    },
+    {
+      "axe": "autres",
+      "resume": "Elle propose de régulariser tous les sans-papiers et de laisser chacun libre de circuler et de s'installer où il veut."
+    },
+    {
+      "axe": "services_publics",
+      "resume": "Elle propose d'embaucher des centaines de milliers de personnes dans les hôpitaux, les maisons de retraite médicalisées (Ehpad), l'éducation et les transports publics."
+    },
+    {
+      "axe": "international",
+      "resume": "Elle s'oppose à la hausse du budget militaire et veut que cet argent aille aux hôpitaux et aux écoles."
     }
   ],
   "positionnement": {
@@ -228,6 +379,6 @@
     ],
     "note": "Parti non noté par la Chapel Hill Expert Survey 2024."
   },
-  "mis_a_jour": "2026-12-15T08:53:59+01:00",
+  "mis_a_jour": "2026-12-22T13:12:18+01:00",
   "photo_source": "Wikimedia Commons — fichier « Nathalie_Arthaud_(LO)_19-05-2024.jpg » (https://commons.wikimedia.org/wiki/File:Nathalie_Arthaud_%28LO%29_19-05-2024.jpg)"
 }

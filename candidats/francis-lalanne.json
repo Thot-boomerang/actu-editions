@@ -47,6 +47,164 @@
       "fonction": "Candidat à l'élection présidentielle de 2027, soutenu par le mouvement France libre"
     }
   ],
+  "programme": [
+    {
+      "theme": "Économie et pouvoir d'achat",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "Revenir au franc",
+          "detail": "Retour au franc et reprise en main de la Banque de France, au nom de la souveraineté monétaire.",
+          "en_clair": "La France utilise l'euro depuis 2002, une monnaie gérée par la Banque centrale européenne. Il propose de revenir au franc et de redonner la main sur la monnaie à la Banque de France.",
+          "source": {
+            "nom": "Site de campagne de Francis Lalanne — Le Projet 2027",
+            "url": "https://dieudolalanne2027.com/programme",
+            "date": "2026-07-26"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Baisse radicale des impôts et des taxes sur les carburants",
+          "detail": "Baisse radicale des impôts, et surtout des taxes sur les carburants.",
+          "en_clair": "Une grande partie du prix de l'essence et du gazole est faite de taxes. Il propose de baisser fortement les impôts, et en particulier ces taxes.",
+          "source": {
+            "nom": "Site de campagne de Francis Lalanne — Le Projet 2027",
+            "url": "https://dieudolalanne2027.com/programme",
+            "date": "2026-07-26"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Nationaliser des entreprises",
+          "detail": "Nationalisation des entreprises « à vocation sociale » qui assurent un profit à l'État, et récupération du patrimoine cédé au privé.",
+          "en_clair": "Nationaliser, c'est faire passer une entreprise privée sous la propriété de l'État. Il le propose pour des entreprises « à vocation sociale » qui rapportent de l'argent à l'État, et veut récupérer des biens publics vendus au privé.",
+          "source": {
+            "nom": "Site de campagne de Francis Lalanne — Le Projet 2027",
+            "url": "https://dieudolalanne2027.com/programme",
+            "date": "2026-07-26"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Écologie et énergie",
+      "axe": "ecologie",
+      "propositions": [
+        {
+          "titre": "Transports publics gratuits",
+          "detail": "Mise en place de la gratuité des transports publics.",
+          "en_clair": "Aujourd'hui, on paie en général un billet ou un abonnement pour prendre le bus, le métro ou le train. Il propose de rendre les transports publics gratuits.",
+          "source": {
+            "nom": "Site de campagne de Francis Lalanne — Le Projet 2027",
+            "url": "https://dieudolalanne2027.com/programme",
+            "date": "2026-07-26"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Santé",
+      "axe": "services_publics",
+      "propositions": [
+        {
+          "titre": "Fin des obligations médicales",
+          "detail": "Fin du pass et des obligations médicales, et interdiction dans la Constitution de toute discrimination fondée sur le statut médical.",
+          "en_clair": "Pendant l'épidémie de Covid-19, un pass sanitaire puis vaccinal a été exigé pour certaines activités, et certains vaccins sont obligatoires. Il propose de supprimer ces obligations et d'interdire dans la Constitution de traiter différemment une personne selon son statut médical.",
+          "source": {
+            "nom": "Site de campagne de Francis Lalanne — Le Projet 2027",
+            "url": "https://dieudolalanne2027.com/programme",
+            "date": "2026-07-26"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Institutions et démocratie",
+      "axe": "autres",
+      "propositions": [
+        {
+          "titre": "RIC en toutes matières et assemblée constituante",
+          "detail": "Inscrire dans la Constitution le référendum d'initiative citoyenne en toutes matières et créer une assemblée constituante.",
+          "en_clair": "Le RIC (référendum d'initiative citoyenne) permettrait à des citoyens de déclencher eux-mêmes un vote de tous les électeurs ; « en toutes matières » veut dire sur n'importe quel sujet. Une assemblée constituante est une assemblée chargée d'écrire une nouvelle Constitution.",
+          "source": {
+            "nom": "Site de campagne de Francis Lalanne — Le Projet 2027",
+            "url": "https://dieudolalanne2027.com/programme",
+            "date": "2026-07-26"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Aligner le salaire des élus sur le salaire moyen",
+          "detail": "Au nom de la « chasse au gaspillage », aligner le salaire de tous les élus sur le salaire moyen des Français et réduire le salaire annuel des hauts fonctionnaires.",
+          "en_clair": "Les élus, comme les députés ou les maires, reçoivent une indemnité fixée par la loi. Il propose qu'elle soit égale au salaire moyen des Français et de baisser la rémunération des hauts fonctionnaires, les cadres supérieurs de l'État.",
+          "source": {
+            "nom": "Site de campagne de Francis Lalanne — Le Projet 2027",
+            "url": "https://dieudolalanne2027.com/programme",
+            "date": "2026-07-26"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Europe",
+      "axe": "international",
+      "propositions": [
+        {
+          "titre": "Sortir de l'Union européenne (« Frexit organisé »)",
+          "detail": "« Frexit organisé » : sortir de l'Union européenne pour retrouver la maîtrise des lois et des frontières.",
+          "en_clair": "Le Frexit désigne une sortie de la France de l'Union européenne (UE), comme le Royaume-Uni l'a fait en 2020 avec le Brexit. Il propose cette sortie pour que la France décide seule de ses lois et de ses frontières.",
+          "source": {
+            "nom": "Site de campagne de Francis Lalanne — Le Projet 2027",
+            "url": "https://dieudolalanne2027.com/programme",
+            "date": "2026-07-26"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "International et défense",
+      "axe": "international",
+      "propositions": [
+        {
+          "titre": "Sortir de l'OTAN",
+          "detail": "Sortir de l'OTAN pour retrouver une indépendance militaire et diplomatique et refuser de participer à ce qu'il appelle des « guerres impérialistes ».",
+          "en_clair": "L'OTAN (Organisation du traité de l'Atlantique Nord) est une alliance militaire entre les États-Unis, le Canada et de nombreux pays européens, dont la France. Il propose que la France la quitte.",
+          "source": {
+            "nom": "Site de campagne de Francis Lalanne — Le Projet 2027",
+            "url": "https://dieudolalanne2027.com/programme",
+            "date": "2026-07-26"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Retirer les troupes des pays en guerre",
+          "detail": "Retirer les troupes françaises engagées à l'étranger sur des territoires en guerre et mettre fin aux subventions versées à des pays en guerre pour soutenir un pays contre un autre.",
+          "en_clair": "La France peut aider un pays en guerre, par exemple avec de l'argent ou du matériel. Il propose d'arrêter ces aides et de faire revenir les soldats français présents dans des pays en guerre.",
+          "source": {
+            "nom": "Site de campagne de Francis Lalanne — Le Projet 2027",
+            "url": "https://dieudolalanne2027.com/programme",
+            "date": "2026-07-26"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    }
+  ],
   "positions": [
     {
       "sujet": "Union européenne et euro",
@@ -278,6 +436,33 @@
       "nom": "Wikipédia — Francis Lalanne (biographie et candidatures passées)",
       "url": "https://fr.wikipedia.org/wiki/Francis_Lalanne",
       "date": "2026-12-15"
+    },
+    {
+      "nom": "Site de campagne de Francis Lalanne — Le Projet 2027",
+      "url": "https://dieudolalanne2027.com/programme",
+      "date": "2026-07-26"
+    }
+  ],
+  "axes": [
+    {
+      "axe": "international",
+      "resume": "Il propose de sortir de l'Union européenne et de l'OTAN, de retirer les troupes françaises des pays en guerre et de mettre fin aux aides à ces pays."
+    },
+    {
+      "axe": "economie_emploi",
+      "resume": "Il propose de revenir au franc, de baisser fortement les impôts, surtout les taxes sur les carburants, et de nationaliser des entreprises « à vocation sociale »."
+    },
+    {
+      "axe": "services_publics",
+      "resume": "Il propose de mettre fin au pass et aux obligations médicales, et d'interdire dans la Constitution toute discrimination fondée sur le statut médical."
+    },
+    {
+      "axe": "ecologie",
+      "resume": "Il propose de rendre les transports publics gratuits."
+    },
+    {
+      "axe": "autres",
+      "resume": "Il propose d'inscrire le RIC en toutes matières dans la Constitution, de créer une assemblée constituante et d'aligner le salaire des élus sur le salaire moyen des Français."
     }
   ],
   "positionnement": {
@@ -313,6 +498,6 @@
     ],
     "note": "Candidat sans étiquette : pas de note d'experts ni de classement de parti."
   },
-  "mis_a_jour": "2026-12-15T08:49:37+01:00",
+  "mis_a_jour": "2026-12-22T13:12:18+01:00",
   "photo_source": "Wikimedia Commons — fichier « Lalanne_2021_(cropped).jpg » (https://commons.wikimedia.org/wiki/File:Lalanne_2021_%28cropped%29.jpg)"
 }

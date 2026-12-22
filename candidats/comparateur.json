@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-21T20:34:46+01:00",
+  "mis_a_jour": "2026-12-22T13:23:24+01:00",
   "questions": [
     {
       "id": "aide-militaire-ukraine",
@@ -160,12 +160,14 @@
         },
         {
           "candidat": "jordan-bardella",
-          "precision": "Il a critiqué le prêt européen de 90 milliards à l'Ukraine, contre lequel il a voté, mais ne dit pas s'il veut poursuivre, réduire ou arrêter l'aide militaire.",
-          "statut": "ambigu",
+          "option": "reduire",
+          "formulation": "Ne plus financer l'effort de guerre ukrainien « sans garantie ni sans fin »",
+          "precision": "Il assure qu'« en cas de victoire, la France sera fidèle au soutien à l'Ukraine », mais veut conditionner l'aide et réunir les Occidentaux pour négocier avec Vladimir Poutine ; il s'oppose au prêt européen de 90 milliards.",
+          "statut": "position",
           "source": {
-            "nom": "Public Sénat — Jordan Bardella en Pologne : un déplacement qui ne lève pas les ambiguïtés du RN sur l'Ukraine et l'Europe",
-            "url": "https://www.publicsenat.fr/actualites/politique/jordan-bardella-en-pologne-un-deplacement-qui-ne-leve-pas-les-ambiguites-du-rn-sur-lukraine-et-leurope",
-            "date": "2026-06-19"
+            "nom": "franceinfo — Les candidats fustigent la position du RN sur l'aide à l'Ukraine",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/parti-de-la-soumission-a-la-russie-patriotes-de-pacotille-les-candidats-a-la-presidentielle-fustigent-la-position-du-rn-sur-l-aide-a-l-ukraine_8178707.html",
+            "date": "2026-09-05"
           }
         },
         {
@@ -1856,8 +1858,13 @@
         },
         {
           "candidat": "jean-luc-melenchon",
-          "precision": "Son programme 2027 veut une défense souveraine et l'aide aux alliés européens (art. 42-7), sans parler de la dissuasion nucléaire.",
-          "statut": "sans_position"
+          "precision": "Après le discours de Macron sur la « dissuasion avancée » ouverte à huit pays européens (2 mars 2026), il a jugé la décision bonne parce que la France décide seule, sans dire s'il approuve l'extension aux voisins ; son programme 2027 n'en parle pas.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "franceinfo — Nucléaire français : réactions aux annonces d'Emmanuel Macron (direct)",
+            "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-emmanuel-macron-s-exprime-sur-la-dissuasion-nucleaire-francaise-et-la-securite-europeenne_7840541.html",
+            "date": "2026-03-02"
+          }
         },
         {
           "candidat": "bernard-cazeneuve",
@@ -1873,8 +1880,13 @@
         },
         {
           "candidat": "edouard-philippe",
-          "precision": "Son programme promet seulement « une dissuasion nucléaire modernisée », sans dire si elle doit protéger les voisins européens.",
-          "statut": "sans_position"
+          "precision": "Il dit que la décision reste française, sans dire si la dissuasion doit aussi protéger les voisins européens ni s'il faut en discuter avec eux.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Avec Édouard 2027 — BFMTV, entretien depuis Berlin",
+            "url": "https://www.edouardphilippe.fr/actualites/bfmtv-dissuasion-nucleaire-il-y-a-des-sujets-plus-grands-que-nous",
+            "date": "2026-12-11"
+          }
         },
         {
           "candidat": "bruno-retailleau",
@@ -2489,12 +2501,14 @@
         },
         {
           "candidat": "florian-philippot",
-          "precision": "Son projet 2026-2027 veut quitter l'OTAN et refuse une armée européenne, sans objectif de dépense militaire ; seule trace : un appel de 2017 à « annuler la baisse du budget de l'armée ».",
-          "statut": "sans_position",
+          "option": "3-5-plus",
+          "formulation": "Porter le budget militaire à 4 % du PIB, sans passer par Bruxelles",
+          "precision": "Tract national de son parti Les Patriotes (mars 2026), qui refuse aussi tout partage de la dissuasion et toute armée européenne ; pas de date cible ni de financement.",
+          "statut": "position",
           "source": {
-            "nom": "Les Patriotes — Projet pour la France 2026-2027",
-            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-            "date": "2026-09-30"
+            "nom": "Les Patriotes — Tract « Macron, nous ne mourrons pas pour l'Ukraine ! » (PDF)",
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/03/tractmacronukraine.pdf",
+            "date": "2026-03-12"
           }
         },
         {
@@ -5148,14 +5162,14 @@
         },
         {
           "candidat": "raphael-glucksmann",
-          "option": "autre",
-          "formulation": "Moduler l'âge de départ selon l'espérance de vie en bonne santé",
-          "precision": "Abroger la réforme de 2023 et ne plus se focaliser sur l'âge légal ; départ modulé selon l'espérance de vie en bonne santé.",
+          "option": "62",
+          "formulation": "Abroger la réforme de 2023 et revenir à 62 ans",
+          "precision": "Il écarte un retour à 60 ans et veut mieux tenir compte de la pénibilité.",
           "statut": "position",
           "source": {
-            "nom": "franceinfo — Retraites : que proposent les principaux candidats à la présidentielle",
-            "url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/changement-de-systeme-passage-a-60-ou-a-65-ans-capitalisation-que-proposent-les-principaux-candidats-a-l-election-presidentielle-pour-les-retraites_8215784.html",
-            "date": "2026-09-30"
+            "nom": "LCP — Ce qu'il faut retenir du dernier débat de la primaire socialiste",
+            "url": "https://lcp.fr/actualites/glucksmann-face-a-royal-divisions-sur-lfi-lycees-ce-qu-il-faut-retenir-du-dernier-debat",
+            "date": "2026-10-05"
           }
         },
         {
@@ -5289,13 +5303,13 @@
         {
           "candidat": "fabien-roussel",
           "option": "60",
-          "formulation": "Abroger la réforme des 64 ans, avec l'objectif d'un retour à 60 ans",
-          "precision": "Abroger la réforme des 64 ans, avec un « horizon » de 60 ans.",
+          "formulation": "Abroger la réforme de 2023 et revenir à la retraite à 60 ans à taux plein",
+          "precision": "Financement par plus d'emplois et de salaires, une contribution des revenus financiers des entreprises et la fin des exonérations de cotisations.",
           "statut": "position",
           "source": {
-            "nom": "PCF — 80 ans de la Sécurité sociale, introduction de Fabien Roussel",
-            "url": "https://www.pcf.fr/introduction_de_fabien_roussel_securite_sociale",
-            "date": "2025-10-02"
+            "nom": "Site de campagne Fabien Roussel 2027 — Nos propositions (consulté le 22/12/2026)",
+            "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+            "date": "2026-12-22"
           }
         },
         {
@@ -5666,12 +5680,12 @@
         },
         {
           "candidat": "raphael-glucksmann",
-          "precision": "Il demande l'abrogation de la réforme de 2023 mais veut que ceux qui vivent plus longtemps en bonne santé partent plus tard, sans fixer d'âge ni dire comment payer les pensions.",
+          "precision": "Il fixe désormais 62 ans (débat du 04/10/2026) mais ne dit pas comment financer ce retour ; aucune option « -prix » ne peut donc être choisie.",
           "statut": "ambigu",
           "source": {
-            "nom": "Public Sénat — Reculer ou avancer l'âge légal, avec ou sans capitalisation : ce que proposent les principaux candidats sur les retraites",
-            "url": "https://www.publicsenat.fr/actualites/politique/reculer-ou-avancer-lage-legal-avec-ou-sans-capitalisation-ce-que-proposent-les-principaux-candidats-a-lelection-presidentielle-sur-les-retraites",
-            "date": "2026-09-30"
+            "nom": "LCP — Ce qu'il faut retenir du dernier débat de la primaire socialiste",
+            "url": "https://lcp.fr/actualites/glucksmann-face-a-royal-divisions-sur-lfi-lycees-ce-qu-il-faut-retenir-du-dernier-debat",
+            "date": "2026-10-05"
           }
         },
         {
@@ -6875,8 +6889,13 @@
         },
         {
           "candidat": "nicolas-dupont-aignan",
-          "precision": "Ni le programme Économie et finances de Debout la France ni ses entretiens 2026 lus ne parlent de l'IFI ou d'un impôt sur la fortune ; seules des positions de 2017 existent.",
-          "statut": "sans_position"
+          "precision": "Sa page Logement (17/12/2026) garde l'IFI en exonérant la résidence principale, mais ses pages Sport et associations (modifiée en 2024) et Sciences parlent d'un « impôt sur les très grandes fortunes » qu'il « rétablira ».",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Debout la France — Projet Logement",
+            "url": "https://www.debout-la-france.fr/projet/logement/",
+            "date": "2026-12-17"
+          }
         },
         {
           "candidat": "mira-markovic",
@@ -6948,12 +6967,12 @@
         },
         {
           "candidat": "gabriel-attal",
-          "precision": "Il refuse la taxe Zucman et veut une taxation minimale des grandes fortunes au niveau international, sans dire ce qu'il fait de l'IFI en France.",
+          "precision": "Au débat de la REF (27/08/2026), il revendique la suppression de l'ISF et « refuse tout retour en arrière » ; ailleurs il veut une taxation minimale des très grandes fortunes au niveau international ; il ne dit jamais s'il garde ou supprime l'impôt sur la fortune immobilière.",
           "statut": "ambigu",
           "source": {
-            "nom": "Attal président — « Arrêter de sacrifier l'avenir au présent » : Gabriel Attal détaille son programme économique sur Aktionnaire",
-            "url": "https://attalpresident.fr/actualites/gabriel-attal-aktionnaire-programme-economique",
-            "date": "2026-12-11"
+            "nom": "attalpresident.fr — À La REF : Gabriel Attal, grand gagnant du premier débat de la présidentielle 2027",
+            "url": "https://attalpresident.fr/actualites/a-la-ref-gabriel-attal-grand-gagnant-du-premier-debat-de-la-presidentielle-2027",
+            "date": "2026-08-27"
           }
         },
         {
@@ -7898,13 +7917,13 @@
         {
           "candidat": "fabien-roussel",
           "option": "baisser",
-          "formulation": "Baisser la TVA sur l'énergie, dont les carburants",
-          "precision": "En septembre 2026, il demandait une TVA à 5,5 % au lieu de 20 % sur l'essence.",
+          "formulation": "Ramener la TVA sur le gaz et l'électricité de 20 % à 5,5 %",
+          "precision": "Il veut aussi réduire les taxes sur l'essence, pour baisser de 30 % les factures d'énergie.",
           "statut": "position",
           "source": {
-            "nom": "Site de campagne de Fabien Roussel — Nos propositions",
-            "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
-            "date": "2026-12-19"
+            "nom": "Site de campagne Fabien Roussel 2027 — Actualités : invité de la matinale BFMTV-RMC",
+            "url": "https://www.fabienroussel2027.fr/posts",
+            "date": "2026-12-07"
           }
         },
         {
@@ -8077,6 +8096,28 @@
             "nom": "Mouvement écologiste indépendant — Réponses d'Erwan Rohou aux questions du collectif La Colère des Sans Trains",
             "url": "https://les-ecologistes-mei.org/reponses-aux-questions-du-collectif-la-colere-des-sans-trains/",
             "date": "2026-12-09"
+          }
+        },
+        {
+          "candidat": "nathalie-arthaud",
+          "precision": "Elle dit que la TVA « mériterait de disparaître », mais met en garde : si la bourgeoisie ne compense pas, ce serait « une belle entourloupe » ; elle ne propose ni de la baisser ni de la garder.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Lutte ouvrière — Éditorial de Nathalie Arthaud : « Essence : à bas les profiteurs de guerre ! »",
+            "url": "https://www.lutte-ouvriere.org/portail/editoriaux/essence-bas-profiteurs-guerre-augmentation-salaires-193163.html",
+            "date": "2026-03-30"
+          }
+        },
+        {
+          "candidat": "selma-labib",
+          "option": "baisser",
+          "formulation": "Supprimer la TVA, remplacée par un impôt progressif sur les revenus et les bénéfices",
+          "precision": "Elle va au-delà d'une baisse sur les produits du quotidien : elle veut supprimer toute la TVA.",
+          "statut": "position",
+          "source": {
+            "nom": "NPA-Révolutionnaires — Réponse de Selma Labib à Philippe Juvin",
+            "url": "https://npa-revolutionnaires.org/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances/",
+            "date": "2026-10-26"
           }
         }
       ],
@@ -9529,12 +9570,12 @@
         },
         {
           "candidat": "gabriel-attal",
-          "precision": "Il veut un « pilier de capitalisation » pour tous et 1 000 € versés à chaque naissance, sans dire si les cotisations des actifs seraient obligatoires.",
+          "precision": "Il rend obligatoire le versement de la moitié de l'intéressement et de la participation sur un plan d'épargne retraite et verse 1 000 € à chaque naissance, sans cotisation de capitalisation obligatoire pour tous les actifs.",
           "statut": "ambigu",
           "source": {
-            "nom": "Attal président — Retraite : une part de capitalisation fléchée vers l'innovation",
-            "url": "https://attalpresident.fr/programme/mesures/capitalisation-startups",
-            "date": "2026-06-18"
+            "nom": "Attal président — Gabriel Attal détaille son programme économique sur Aktionnaire",
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-aktionnaire-programme-economique",
+            "date": "2026-12-11"
           }
         },
         {
@@ -10843,8 +10884,15 @@
         },
         {
           "candidat": "bruno-retailleau",
-          "precision": "Son plan d'économies d'octobre 2026 parle de surveiller les prescriptions des médecins, pas de leur installation.",
-          "statut": "sans_position"
+          "option": "reguler",
+          "formulation": "Réguler l'installation des médecins là où l'offre manque",
+          "precision": "Avec la revalorisation des carrières hospitalières et le soutien aux maisons de santé ; le mécanisme de régulation n'est pas détaillé.",
+          "statut": "position",
+          "source": {
+            "nom": "Avec Retailleau — Questions fréquentes (consulté le 22/12/2026)",
+            "url": "https://www.avecretailleau.fr/projet/faq",
+            "date": "2026-12-22"
+          }
         },
         {
           "candidat": "jean-lassalle",
@@ -10950,14 +10998,12 @@
         },
         {
           "candidat": "bruno-retailleau",
-          "option": "generaliser",
-          "formulation": "Rendre la tenue scolaire obligatoire, comme dans sa proposition de loi de 2022",
-          "precision": "Cosignataire en 2022 d'une proposition de loi rendant obligatoire une tenue scolaire ; aucune déclaration plus récente trouvée.",
-          "statut": "position",
+          "precision": "Sa page Éducation dit que l'uniforme « sera encouragé », alors que la foire aux questions de son site parle d'« uniforme généralisé au collège » : les deux pages ne disent pas la même chose.",
+          "statut": "ambigu",
           "source": {
-            "nom": "Public Sénat — Uniformes obligatoires à l'école : une proposition de loi déposée au Sénat",
-            "url": "https://www.publicsenat.fr/actualites/politique/uniformes-obligatoires-a-l-ecole-une-proposition-de-loi-deposee-au-senat-231733",
-            "date": "2023-01-05"
+            "nom": "Avec Retailleau — Protéger les professeurs et faire respecter la laïcité",
+            "url": "https://www.avecretailleau.fr/projet/mesure/refonder-l-education-prioritaire-et-passer-de-l-inclusion",
+            "date": "2026-09-24"
           }
         },
         {
@@ -11319,14 +11365,14 @@
         },
         {
           "candidat": "bruno-retailleau",
-          "option": "supprimer",
-          "formulation": "Remplacer Parcoursup par une plateforme qui sélectionne au mérite",
-          "precision": "Il veut le remplacer par une nouvelle plateforme assumant une sélection à l'université fondée sur le mérite.",
+          "option": "reformer",
+          "formulation": "Transformer Parcoursup et orienter les jeunes à chaque cycle",
+          "precision": "Sa page Éducation parle d'« un Parcoursup refondé en outil d'information et de sélection, intégrant les résultats du baccalauréat ».",
           "statut": "position",
           "source": {
-            "nom": "LCP — Parcoursup : suppression, remplacement, réforme... Ce que proposent les candidats",
-            "url": "https://lcp.fr/actualites/parcoursup-suppression-remplacement-reforme-ce-que-proposent-les-candidats-a-la",
-            "date": "2026-10-26"
+            "nom": "Avec Retailleau — Orienter chaque jeune vers la réussite",
+            "url": "https://www.avecretailleau.fr/projet/mesure/orienter-chaque-jeune-vers-la-reussite",
+            "date": "2026-12-15"
           }
         },
         {
@@ -11528,22 +11574,26 @@
         },
         {
           "candidat": "edouard-philippe",
-          "precision": "Il veut que chaque université choisisse son mode de sélection et refonder l'enseignement supérieur, sans dire ce qu'il ferait de Parcoursup.",
-          "statut": "ambigu",
+          "option": "reformer",
+          "formulation": "Améliorer Parcoursup sans revenir en arrière",
+          "precision": "Il défend Parcoursup « avec les corrections apportées depuis » et veut renforcer l'orientation en amont (réponses de sa réunion du 15 octobre 2026).",
+          "statut": "position",
           "source": {
-            "nom": "Avec Édouard 2027 — programme, école",
-            "url": "https://www.edouardphilippe.fr/programme/ecole",
-            "date": "2026-11-30"
+            "nom": "Avec Édouard 2027 — L'école : vos questions, ses réponses (consulté le 22/12/2026)",
+            "url": "https://www.edouardphilippe.fr/questions-reponses/ecoles",
+            "date": "2026-12-22"
           }
         },
         {
           "candidat": "david-lisnard",
-          "precision": "La suppression de Parcoursup figure dans son volet santé ; la page ne dit pas si elle vaut pour toutes les filières.",
-          "statut": "ambigu",
+          "option": "supprimer",
+          "formulation": "Remplacer Parcoursup par une vraie politique d'orientation",
+          "precision": "Son programme santé dit aussi « supprimer Parcoursup » ; il veut le remplacer, pas seulement le corriger.",
+          "statut": "position",
           "source": {
-            "nom": "Nouvelle Énergie — Comment David Lisnard compte-t-il lutter contre les déserts médicaux ?",
-            "url": "https://www.unenouvelleenergie.fr/questions/comment-david-lisnard-compte-t-il-lutter-contre-les-deserts-medicaux/",
-            "date": "2026-11-27"
+            "nom": "Nouvelle Énergie — Lisnard sur BFMTV et RMC",
+            "url": "https://www.unenouvelleenergie.fr/david-lisnard-sur-bfmtv-et-rmc-lhyper-bureaucratisation-et-lhyper-centralisation-sont-en-train-de-flinguer-nos-enfants/",
+            "date": "2026-10-13"
           }
         },
         {
@@ -11573,8 +11623,15 @@
         },
         {
           "candidat": "eric-zemmour",
-          "precision": "Rien trouvé ; le plan budgétaire de Sarah Knafo cite une « réforme de l'enseignement supérieur » sans parler de Parcoursup, et ce n'est pas une déclaration du candidat.",
-          "statut": "sans_position"
+          "option": "reformer",
+          "formulation": "Réformer Parcoursup : algorithmes transparents, sans rubrique « engagement citoyen »",
+          "precision": "Déclaration de la campagne 2022 (France Inter, rapportée en mars 2022) ; rien de plus récent trouvé qui la contredise.",
+          "statut": "position",
+          "source": {
+            "nom": "Public Sénat — Parcoursup : que proposent les candidats ?",
+            "url": "https://www.publicsenat.fr/actualites/politique/parcoursup-que-proposent-les-candidats-sur-l-affectation-postbac-200502",
+            "date": "2022-03-29"
+          }
         },
         {
           "candidat": "francois-hollande",
@@ -11756,8 +11813,13 @@
         },
         {
           "candidat": "francois-asselineau",
-          "precision": "Le programme 2022 prévoit des postes de soignants à l'hôpital, mais rien sur le nombre total d'agents publics.",
-          "statut": "sans_position"
+          "precision": "Il supprime les conseils régionaux et refuse de réduire les agents des hôpitaux, de la police, de la gendarmerie et des écoles, sans objectif sur le nombre total d'agents.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "UPR — Asselineau invité de Richard de Seze sur Radio Courtoisie",
+            "url": "https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-09-12-2026",
+            "date": "2026-12-09"
+          }
         },
         {
           "candidat": "florian-philippot",
@@ -11943,12 +12005,14 @@
         },
         {
           "candidat": "nathalie-arthaud",
-          "precision": "Elle réclame des « plans d'embauches massives » de professionnels de santé à l'école, à l'université et dans les services publics (2022), sans annonce générale sur le nombre d'agents publics.",
-          "statut": "ambigu",
+          "option": "augmenter",
+          "formulation": "Embaucher massivement dans les hôpitaux, les Ehpad, l'éducation et les transports publics",
+          "precision": "Elle dénonce aussi les suppressions de postes et le non-remplacement des départs à la retraite par l'État et les collectivités, sans chiffre précis d'embauches.",
+          "statut": "position",
           "source": {
-            "nom": "Lutte ouvrière — Réponse de Nathalie Arthaud à l'Association de citoyens contre les déserts médicaux",
-            "url": "https://audio.lutte-ouvriere.org/medias/presentation/fichiers/2022/03/Deserts-medicaux.pdf",
-            "date": "2022-02-15"
+            "nom": "Nathalie Arthaud 2027 — Brochure de campagne (supplément à Lutte ouvrière n° 3021)",
+            "url": "https://www.nathalie-arthaud.info/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+            "date": "2026-06-26"
           }
         },
         {
@@ -12006,8 +12070,15 @@
       "reponses": [
         {
           "candidat": "marine-le-pen",
-          "precision": "Aucun chiffre ni engagement sur le nombre d'agents publics dans ses discours, ses pages de campagne ni son entretien au Grand Continent (09/12/2026).",
-          "statut": "sans_position"
+          "option": "reduire",
+          "formulation": "Moins d'agents publics, en ne remplaçant pas certains départs à la retraite",
+          "precision": "Annoncé avec son contre-budget du 6 octobre 2026 (140 milliards d'économies d'ici 2032) ; douanes et DGCCRF seraient renforcées. Pas de chiffre global d'agents.",
+          "statut": "position",
+          "source": {
+            "nom": "Acteurs publics — La réforme de l'État au cœur des économies programmées par le RN",
+            "url": "https://acteurspublics.fr/articles/la-reforme-de-letat-et-des-collectivites-au-coeur-des-economies-programmees-par-le-rn/",
+            "date": "2026-10-06"
+          }
         },
         {
           "candidat": "jean-luc-melenchon",
@@ -12861,8 +12932,13 @@
         },
         {
           "candidat": "edouard-philippe",
-          "precision": "Absent de son programme et rien trouvé dans la presse depuis sa candidature.",
-          "statut": "sans_position"
+          "precision": "Au grand oral de la presse présidentielle (7 décembre 2026), il refuse de le vendre ou de le privatiser, sans dire s'il garde ou réduit son budget.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "LCP — Presse présidentielle : ce qu'il faut retenir du grand oral des candidats",
+            "url": "https://lcp.fr/actualites/presse-presidentielle-ce-qu-il-faut-retenir-du-grand-oral-des-candidats-a-l-elysee",
+            "date": "2026-12-07"
+          }
         },
         {
           "candidat": "bruno-retailleau",
@@ -13641,12 +13717,12 @@
         {
           "candidat": "bruno-retailleau",
           "option": "assouplir",
-          "formulation": "Transformer la loi SRU et rendre aux maires la maîtrise du logement social",
-          "precision": "Il ne dit pas s'il baisserait ou supprimerait le quota de 20 à 25 % ; il veut l'« adapter à la réalité du terrain ».",
+          "formulation": "Mettre fin aux quotas SRU, objectifs fixés selon les besoins locaux",
+          "precision": "Plus d'objectif en zone non tendue ; en zone tendue, des objectifs en volume et non plus en pourcentage, et fin des sanctions financières.",
           "statut": "position",
           "source": {
-            "nom": "Les Républicains — « Les pressions ne marchent pas avec moi, rien ne m'arrêtera » (entretien au JDD)",
-            "url": "https://republicains.fr/actualites/2026/09/12/les-pressions-ne-marchent-pas-avec-moi-rien-ne-marretera/",
+            "nom": "Avec Retailleau — Mettre fin aux quotas SRU",
+            "url": "https://www.avecretailleau.fr/projet/mesure/construire-des-logements-sociaux-selon-les-besoins-locaux",
             "date": "2026-09-12"
           }
         },
@@ -13914,12 +13990,12 @@
         },
         {
           "candidat": "nathalie-arthaud",
-          "precision": "Elle dénonce le manque de logements sociaux et veut planifier la construction, sans parler de l'obligation de 20 à 25 % (loi SRU).",
-          "statut": "sans_position",
+          "precision": "Positions envoyées par Lutte ouvrière à la fédération SOLIHA en avril 2017 : elle veut que l'État fasse appliquer la loi SRU et trouve l'amende trop faible, sans proposer explicitement de renforcer l'obligation ; rien de plus récent trouvé.",
+          "statut": "ambigu",
           "source": {
-            "nom": "Nathalie Arthaud, le camp des travailleurs — Logement : un droit fondamental à conquérir",
-            "url": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous/qui-sommes-nous-nos-idees-et-positions-politiques-logement-un-droit-fondamental-conquerir",
-            "date": "2022-02-21"
+            "nom": "SOLIHA — Réponse de Lutte ouvrière (positions de Nathalie Arthaud), présidentielle 2017",
+            "url": "https://www.soliha.fr/uploads/2017/04/Reponse_Lutte-Ouvriere_interpellation_presidentielle.pdf",
+            "date": "2017-04-11"
           }
         },
         {
@@ -16954,12 +17030,14 @@
         },
         {
           "candidat": "bruno-retailleau",
-          "precision": "Il veut durcir la justice des mineurs et regrette la censure d'une loi en ce sens, sans dire si les 16-17 ans seraient jugés comme des adultes.",
-          "statut": "ambigu",
+          "option": "oui",
+          "formulation": "Abaisser la majorité pénale à 15 ans par une révision constitutionnelle",
+          "precision": "Avec une majorité pénale à 15 ans, les 16-17 ans seraient jugés comme des majeurs ; il l'a dit après les violences du 17 octobre 2026.",
+          "statut": "position",
           "source": {
-            "nom": "franceinfo — Présidentielle 2027 : Bruno Retailleau veut « économiser 300 000 postes » dans la fonction publique grâce à l'intelligence artificielle",
-            "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html",
-            "date": "2026-11-12"
+            "nom": "franceinfo — Les élus LFI « ont armé la violence avec leurs mots d'ordre », accuse Bruno Retailleau",
+            "url": "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/les-elus-lfi-ont-arme-la-violence-avec-leurs-mots-d-ordre-accuse-le-president-de-lr-bruno-retailleau_8242834.html",
+            "date": "2026-10-18"
           }
         },
         {
@@ -18248,12 +18326,12 @@
         },
         {
           "candidat": "marine-le-pen",
-          "precision": "Elle promet « la certitude de la peine » et « la certitude de son exécution », sans dire si les peines de moins d'un an se feraient toutes en prison.",
+          "precision": "Elle veut que les peines de plus de six mois pour atteinte à l'intégrité physique se fassent en prison, mais ne dit rien des peines plus courtes ni des autres délits : aucune option ne correspond exactement.",
           "statut": "ambigu",
           "source": {
-            "nom": "Site de campagne de Marine Le Pen — Discours de Marine Le Pen à Orléans",
-            "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
-            "date": "2026-10-25"
+            "nom": "LCP — Marine Le Pen passe son « Brevet présidentiel »",
+            "url": "https://lcp.fr/actualites/permis-gratuit-apl-climatisation-des-ecoles-marine-le-pen-passe-son-brevet-presidentiel",
+            "date": "2026-11-15"
           }
         },
         {
@@ -18355,8 +18433,15 @@
         },
         {
           "candidat": "xavier-bertrand",
-          "precision": "Aucune déclaration de sa part trouvée.",
-          "statut": "sans_position"
+          "option": "prison",
+          "formulation": "Rétablir les courtes peines de prison, même de moins d'un mois",
+          "precision": "Discours de septembre 2021 : il veut aussi mettre fin aux aménagements de peine quasi automatiques, réservés à ceux qui offrent toutes les garanties de réinsertion ; rien de plus récent trouvé qui le contredise.",
+          "statut": "position",
+          "source": {
+            "nom": "Nous France (site de son mouvement) — La sécurité à nouveau, discours de Saint-Quentin",
+            "url": "https://www.nousfrance.fr/2021/09/la-securite-a-nouveau-discours-de-saint-quentin/",
+            "date": "2021-09-20"
+          }
         }
       ],
       "aide": {
@@ -18639,12 +18724,14 @@
         },
         {
           "candidat": "bruno-retailleau",
-          "precision": "Il veut pouvoir expulser les étrangers dangereux malgré la CEDH et, dès 2022, supprimer toutes les exceptions aux expulsions judiciaires et rétablir la « double peine », sans dire si l'expulsion serait automatique pour tout condamné.",
-          "statut": "ambigu",
+          "option": "toujours",
+          "formulation": "Expulsion obligatoire de tout étranger condamné pénalement",
+          "precision": "Principe à inscrire dans la Constitution ; il vaut aussi pour les étrangers menaçant l'ordre public.",
+          "statut": "position",
           "source": {
-            "nom": "Les Républicains — « En France, la seule cour suprême, c'est le peuple » (entretien de Bruno Retailleau)",
-            "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
-            "date": "2026-09-02"
+            "nom": "Avec Retailleau — Rendre à la France la maîtrise de son immigration",
+            "url": "https://www.avecretailleau.fr/projet/mesure/rendre-a-la-france-la-maitrise-de-son-immigration",
+            "date": "2026-09-24"
           }
         },
         {
@@ -18950,13 +19037,13 @@
         {
           "candidat": "fabien-roussel",
           "option": "relancer",
-          "formulation": "Construire 20 nouvelles centrales nucléaires",
-          "precision": "Production de 20 nouvelles centrales nucléaires.",
+          "formulation": "Construire 20 EPR2 et 12 petits réacteurs nucléaires d'ici 2050",
+          "precision": "Dans un pôle public de l'énergie, pour doubler la production d'électricité décarbonée avec le nucléaire et les renouvelables.",
           "statut": "position",
           "source": {
-            "nom": "PCF — Université d'été 2025, discours de Fabien Roussel",
-            "url": "https://www.pcf.fr/ue_25_discours_fr",
-            "date": "2025-08-26"
+            "nom": "Site de campagne Fabien Roussel 2027 — Nos propositions (consulté le 22/12/2026)",
+            "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+            "date": "2026-12-22"
           }
         },
         {
@@ -19320,12 +19407,14 @@
         },
         {
           "candidat": "david-lisnard",
-          "precision": "Il veut réinvestir dans le nucléaire les sommes économisées sur les renouvelables « dérogatoires », mais dit n'avoir rien contre l'éolien choisi localement pour l'autoconsommation.",
-          "statut": "ambigu",
+          "option": "arreter",
+          "formulation": "Mettre fin aux aides dérogatoires aux renouvelables et réinvestir dans le nucléaire",
+          "precision": "Il veut que les projets d'énergies renouvelables, dont l'éolien, perdent leurs prix garantis et leurs règles d'urbanisme à part, et rentrent dans le droit commun.",
+          "statut": "position",
           "source": {
-            "nom": "Nouvelle Énergie — Quel candidat à la présidentielle 2027 défend une écologie pragmatique et non punitive ?",
-            "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-une-ecologie-pragmatique-et-non-punitive/",
-            "date": "2026-11-27"
+            "nom": "Nouvelle Énergie — programme, « Le renouveau civique » (consulté le 22/12/2026)",
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
+            "date": "2026-12-22"
           }
         },
         {
@@ -19629,12 +19718,14 @@
         },
         {
           "candidat": "jean-lassalle",
-          "precision": "Son programme 2022 veut interdire les projets éoliens que les maires n'ont pas validés et préférer le solaire et l'énergie de la mer, sans dire s'il faut arrêter l'éolien.",
-          "statut": "ambigu",
+          "option": "arreter",
+          "formulation": "Stopper l'éolien et interdire les projets non validés par les maires",
+          "precision": "Texte de son programme présidentiel de 2022, toujours en ligne sur la page d'accueil de son mouvement Résistons ! (page mise à jour le 23/03/2025) ; aucune déclaration plus récente ne le contredit.",
+          "statut": "position",
           "source": {
-            "nom": "Résistons ! (site de campagne de Jean Lassalle) — Le projet, programme de la présidentielle 2022 (page sans date ; programme PDF daté du 25/02/2022)",
+            "nom": "Résistons ! — page d'accueil, « Miser sur les énergies renouvelables »",
             "url": "https://resistons-france.fr/",
-            "date": "2022-02-25"
+            "date": "2025-03-23"
           }
         },
         {
@@ -20107,13 +20198,13 @@
         {
           "candidat": "olivier-becht",
           "option": "reduire",
-          "formulation": "Se passer des pesticides en dix ans avec un plan « Ambition Phyto Zéro »",
-          "precision": "« jamais au détriment de ceux qui produisent » ; il veut aussi supprimer la moitié des normes agricoles en deux ans.",
+          "formulation": "Se passer des pesticides d'ici 10 ans avec le plan « Ambition Phyto Zéro »",
+          "precision": "Aucun produit ne serait retiré sans solution qui garde la production, la qualité, le revenu des agriculteurs et des prix abordables.",
           "statut": "position",
           "source": {
-            "nom": "Site de campagne Becht 2027 — Journal du Tour de France, étape du 16 novembre (Meurthe-et-Moselle)",
-            "url": "https://becht2027.fr/tour-de-france/journal/etape-du-16-novembre-meurthe-et-moselle/",
-            "date": "2026-11-16"
+            "nom": "Site Becht 2027 — Projet France, partie 8 « Un nouveau modèle d'organisation de la République et des Libertés » (consulté le 22/12/2026)",
+            "url": "https://becht2027.fr/chapitre/partie-8/",
+            "date": "2026-12-22"
           }
         },
         {
@@ -21000,10 +21091,10 @@
         },
         {
           "candidat": "bruno-retailleau",
-          "precision": "En avril 2026, il juge la sortie du marché européen « une fausse piste » ; son parti veut des règles nationales favorables au nucléaire, sans dire s'il faut réformer le marché européen.",
+          "precision": "Il refuse de quitter le marché européen (avril 2026), mais ne dit pas s'il faut le garder tel quel ou le réformer ; l'ancienne raison s'appuyait sur la position de son parti, ce que les règles excluent.",
           "statut": "ambigu",
           "source": {
-            "nom": "Public Sénat — Marché européen de l'électricité : sortie ou réforme ? Les paradoxes de la normalisation du RN",
+            "nom": "Public Sénat — Marché européen de l’électricité : sortie ou réforme ?",
             "url": "https://www.publicsenat.fr/actualites/politique/marche-europeen-de-lelectricite-sortie-ou-reforme-les-paradoxes-de-la-normalisation-du-rn",
             "date": "2026-04-23"
           }
@@ -21245,13 +21336,13 @@
         {
           "candidat": "fabien-roussel",
           "option": "baisser",
-          "formulation": "Baisser les taxes sur l'essence : TVA à 5,5 % et fin des certificats d'énergie",
-          "precision": "Il propose aussi de plafonner le prix du gazole et du sans-plomb à 1,60 € le litre.",
+          "formulation": "Réduire les taxes sur l'essence et plafonner le litre à 1,60 €",
+          "precision": "Il veut aussi nationaliser TotalEnergies pour reprendre la main sur les prix.",
           "statut": "position",
           "source": {
-            "nom": "franceinfo — Prix des carburants : « J'appelle les Français à se mobiliser », demande Fabien Roussel",
-            "url": "https://www.franceinfo.fr/politique/prix-des-carburants-j-appelle-les-francais-a-se-mobiliser-comme-nous-avons-su-le-faire-en-2018-avec-les-gilets-jaunes-demande-fabien-roussel_8187953.html",
-            "date": "2026-09-11"
+            "nom": "Site de campagne Fabien Roussel 2027 — Actualités : invité de la matinale BFMTV-RMC",
+            "url": "https://www.fabienroussel2027.fr/posts",
+            "date": "2026-12-07"
           }
         },
         {
@@ -21420,6 +21511,40 @@
             "nom": "Connaissance des énergies (AFP) — La flambée des carburants bouscule Attal et Philippe dans la présidentielle",
             "url": "https://www.connaissancedesenergies.org/afp/la-campagne-dattal-et-de-philippe-percutee-par-la-crise-des-carburants-260922",
             "date": "2026-09-22"
+          }
+        },
+        {
+          "candidat": "nathalie-arthaud",
+          "precision": "Elle veut que TotalEnergies et Shell « rendent » ce qu'ils ont pris et que les salaires suivent les prix, sans dire s'il faut garder, baisser ou hausser les taxes.",
+          "statut": "ambigu",
+          "source": {
+            "nom": "Lutte ouvrière — Éditorial de Nathalie Arthaud : « Carburants, prix, budget : stop au racket ! »",
+            "url": "https://www.lutte-ouvriere.org/portail/editoriaux/carburants-prix-budget-stop-racket-197249.html",
+            "date": "2026-09-21"
+          }
+        },
+        {
+          "candidat": "florian-philippot",
+          "option": "baisser",
+          "formulation": "Baisser l'accise de 20 centimes par litre et la TVA sur les carburants à 5,5 %",
+          "precision": "Plan d'urgence énergétique de son parti Les Patriotes ; la baisse de TVA suppose selon lui de sortir de l'UE. Aucun financement indiqué.",
+          "statut": "position",
+          "source": {
+            "nom": "Les Patriotes — Plan d'urgence énergétique en 8 points",
+            "url": "https://les-patriotes.fr/pour-ladoption-immediate-dun-plan-durgence-energetique-en-france-en-8-points/",
+            "date": "2026-03-20"
+          }
+        },
+        {
+          "candidat": "selma-labib",
+          "option": "baisser",
+          "formulation": "Supprimer les taxes sur les carburants, remplacées par un impôt progressif",
+          "precision": "Elle veut supprimer ces taxes, pas seulement les baisser, et les remplacer par un impôt fortement progressif sur les revenus et les bénéfices des grandes entreprises.",
+          "statut": "position",
+          "source": {
+            "nom": "NPA-Révolutionnaires — Réponse de Selma Labib à Philippe Juvin",
+            "url": "https://npa-revolutionnaires.org/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances/",
+            "date": "2026-10-26"
           }
         }
       ],
@@ -21967,8 +22092,15 @@
         },
         {
           "candidat": "edouard-philippe",
-          "precision": "Rien sur le ZAN ; il propose un moratoire de cinq ans sur les normes de construction et des « zones d'accélération du logement ».",
-          "statut": "sans_position"
+          "option": "assouplir",
+          "formulation": "Sortir l'industrie de la règle « zéro artificialisation nette »",
+          "precision": "Il vise les terrains industriels ; Public Sénat (18/11/2026) résume son programme par « supprimer le ZAN », sans citation directe.",
+          "statut": "position",
+          "source": {
+            "nom": "Avec Édouard 2027 — Devant France Industrie",
+            "url": "https://www.edouardphilippe.fr/actualites/devant-france-industrie-edouard-philippe-veut-redonner-aux-industriels-un-cadre-stable-et-favorable",
+            "date": "2026-12-02"
+          }
         },
         {
           "candidat": "nicolas-dupont-aignan",
@@ -22320,8 +22452,15 @@
         },
         {
           "candidat": "david-lisnard",
-          "precision": "Rien sur les grandes réserves d'eau (« bassines ») dans son programme ni dans ses pages sur l'agriculture et l'écologie.",
-          "statut": "sans_position"
+          "option": "cas",
+          "formulation": "Oui aux bassines, si elles sont justifiées et décidées localement",
+          "precision": "Il veut une gestion de l'eau « fondée sur la subsidiarité ».",
+          "statut": "position",
+          "source": {
+            "nom": "Nouvelle Énergie — Programme Agriculture (consulté le 22/12/2026)",
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/agriculture/",
+            "date": "2026-12-22"
+          }
         },
         {
           "candidat": "raphael-glucksmann",
@@ -24547,14 +24686,12 @@
         },
         {
           "candidat": "francois-hollande",
-          "option": "non",
-          "formulation": "Contre la proportionnelle pour élire les députés",
-          "precision": "Déclaration d'octobre 2019, dans un projet de régime présidentiel qu'il ne reprend plus en 2026 ; rien de plus récent trouvé sur le mode de scrutin.",
-          "statut": "position",
+          "precision": "Il a signé le 8 février 2026 une tribune de 70 responsables (La Tribune Dimanche) pour la proportionnelle aux législatives, sans dire si elle serait complète ou partielle.",
+          "statut": "ambigu",
           "source": {
-            "nom": "Public Sénat — Hollande prône un « véritable régime présidentiel » sans Premier ministre",
-            "url": "https://www.publicsenat.fr/actualites/politique/hollande-prone-un-veritable-regime-presidentiel-sans-premier-ministre-146523",
-            "date": "2019-10-21"
+            "nom": "Maire info (quotidien de l'Association des maires de France) — Proportionnelle : des personnalités de la gauche et du bloc central demandent que le débat soit rouvert",
+            "url": "https://www.maire-info.com/elections/proportionnelle-personnalites-la-gauche-du-bloc-central-demandent-que-debat-soit-rouvert-article-30461",
+            "date": "2026-02-09"
           }
         },
         {
@@ -24732,24 +24869,25 @@
         {
           "candidat": "nicolas-dupont-aignan",
           "option": "contre",
-          "formulation": "Refuser l'aide à mourir, jugée contraire au rôle de la médecine",
+          "formulation": "Contre la légalisation de l'euthanasie et du suicide assisté",
+          "precision": "Il veut garantir l'accès aux soins palliatifs partout et s'en tenir à la loi Claeys-Leonetti.",
           "statut": "position",
           "source": {
-            "nom": "Sud Radio — « Aide à mourir : c'est de l'eugénisme », dénonce Nicolas Dupont-Aignan",
-            "url": "https://www.sudradio.fr/linvite-politique/aide-a-mourir-cest-de-leugenisme-on-liquidera-ceux-qui-coutent-trop-cher-denonce-nicolas-dupont-aignan",
-            "date": "2025-05-30"
+            "nom": "Debout la France — Projet Santé",
+            "url": "https://www.debout-la-france.fr/projet/sante/",
+            "date": "2026-12-18"
           }
         },
         {
           "candidat": "delphine-batho",
           "option": "pour",
-          "formulation": "Autoriser l'aide à mourir, qu'elle a votée en juillet 2026",
-          "precision": "Vote pour lors de la lecture définitive du 15 juillet 2026.",
+          "formulation": "A cosigné la proposition de loi créant une aide à mourir (2024)",
+          "precision": "A cosigné la proposition de loi n° 204 du 17 septembre 2024, qui crée une aide à mourir autorisée par la loi. Aucune déclaration plus récente trouvée.",
           "statut": "position",
           "source": {
-            "nom": "Assemblée nationale — Scrutin n°8280, aide à mourir (lecture définitive)",
-            "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8280",
-            "date": "2026-07-15"
+            "nom": "Assemblée nationale — Proposition de loi n° 204 relative à l'accompagnement des malades et de la fin de vie",
+            "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b0204_proposition-loi",
+            "date": "2024-09-17"
           }
         },
         {
@@ -24844,8 +24982,15 @@
         },
         {
           "candidat": "fabien-roussel",
-          "precision": "Une déclaration de juin 2026 est signalée par un site tiers, mais aucune page lisible de média ou du candidat ne la confirme.",
-          "statut": "sans_position"
+          "option": "pour",
+          "formulation": "Mettre à l'ordre du jour une loi pour légaliser l'euthanasie",
+          "precision": "Déclaration de la campagne de mars 2022 (« plutôt favorable », en cherchant le consensus le plus large) ; rien de plus récent trouvé qui la contredise.",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Fabien Roussel se dit « favorable » à l'euthanasie",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/fabien-roussel-se-dit-favorable-a-l-euthanasie-mais-veut-travailler-au-consensus-le-plus-large_5024106.html",
+            "date": "2022-03-18"
+          }
         },
         {
           "candidat": "christine-lagarde",
@@ -24891,18 +25036,39 @@
         },
         {
           "candidat": "elisabeth-borne",
-          "precision": "En 2022-2023, Première ministre, elle a lancé la convention citoyenne sans donner son avis ; seul un vote de députée est connu, ce qui ne compte pas comme déclaration.",
-          "statut": "sans_position"
+          "option": "pour",
+          "formulation": "A cosigné la proposition de loi créant une aide à mourir (2024)",
+          "precision": "A cosigné la proposition de loi n° 204 du 17 septembre 2024, qui crée une aide à mourir autorisée par la loi. Aucune déclaration plus récente trouvée.",
+          "statut": "position",
+          "source": {
+            "nom": "Assemblée nationale — Proposition de loi n° 204 relative à l'accompagnement des malades et de la fin de vie",
+            "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b0204_proposition-loi",
+            "date": "2024-09-17"
+          }
         },
         {
           "candidat": "eric-zemmour",
-          "precision": "Seul un site agrégateur lui prête une opposition, sans déclaration datée ni source primaire lisible.",
-          "statut": "sans_position"
+          "option": "contre",
+          "formulation": "Abroger la loi sur l'aide à mourir",
+          "precision": "Il promet de revenir sur la loi adoptée le 15 juillet 2026 pour investir plutôt dans le soin et le progrès médical.",
+          "statut": "position",
+          "source": {
+            "nom": "franceinfo — Les candidats hostiles à la loi sur la fin de vie vont-ils promettre de l'abroger ?",
+            "url": "https://www.franceinfo.fr/societe/euthanasie/presidentielle-2027-les-candidats-hostiles-a-la-loi-sur-la-fin-de-vie-vont-ils-promettre-de-l-abroger_8108582.html",
+            "date": "2026-07-17"
+          }
         },
         {
           "candidat": "francois-hollande",
-          "precision": "Seule trace : son engagement de 2012 sur « l'assistance médicalisée pour finir sa vie dans la dignité », hors période ; un vote de député ne compte pas comme déclaration.",
-          "statut": "sans_position"
+          "option": "pour",
+          "formulation": "A cosigné la proposition de loi créant une aide à mourir (2024)",
+          "precision": "A cosigné la proposition de loi n° 204 du 17 septembre 2024, qui crée une aide à mourir autorisée par la loi. Aucune déclaration plus récente trouvée.",
+          "statut": "position",
+          "source": {
+            "nom": "Assemblée nationale — Proposition de loi n° 204 relative à l'accompagnement des malades et de la fin de vie",
+            "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b0204_proposition-loi",
+            "date": "2024-09-17"
+          }
         },
         {
           "candidat": "mira-markovic",
@@ -24921,8 +25087,15 @@
         },
         {
           "candidat": "olivier-becht",
-          "precision": "Rien trouvé dans son site de campagne (refondations, actualités, journal du Tour de France) ni dans ses entretiens Sud Radio, ni par recherche web.",
-          "statut": "sans_position"
+          "option": "pour",
+          "formulation": "A cosigné la proposition de loi créant une aide à mourir (2024)",
+          "precision": "A cosigné la proposition de loi n° 204 du 17 septembre 2024, qui crée une aide à mourir autorisée par la loi. Aucune déclaration plus récente trouvée.",
+          "statut": "position",
+          "source": {
+            "nom": "Assemblée nationale — Proposition de loi n° 204 relative à l'accompagnement des malades et de la fin de vie",
+            "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b0204_proposition-loi",
+            "date": "2024-09-17"
+          }
         },
         {
           "candidat": "jean-lassalle",
@@ -25851,12 +26024,12 @@
         },
         {
           "candidat": "gabriel-attal",
-          "precision": "En mai 2025, Renaissance qu'il dirige proposait d'interdire le voile dans l'espace public aux moins de 15 ans ; en novembre 2026 il dit que porter le voile est le choix de chaque femme, et son programme n'en parle pas.",
+          "precision": "Le 9/12/2026, il défend la neutralité religieuse des élèves à l'école et refuse l'interdiction du voile dans tout l'espace public voulue par le RN, sans dire s'il faut l'interdire dans le sport ou les sorties scolaires ; l'option la plus proche est « à l'école publique seulement ».",
           "statut": "ambigu",
           "source": {
-            "nom": "franceinfo — Ce qu'il faut retenir de Gabriel Attal dans « L'Heure de vérité »",
-            "url": "https://www.franceinfo.fr/politique/gabriel-attal/primaire-racisme-referendums-ia-ce-qu-il-faut-retenir-de-l-interview-de-gabriel-attal-dans-l-emission-l-heure-de-verite-sur-france-2_8290544.html",
-            "date": "2026-11-19"
+            "nom": "Attal président — « La laïcité n'est ni de droite ni de gauche » : Gabriel Attal défend la loi de 1905",
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-laicite-loi-1905",
+            "date": "2026-12-09"
           }
         },
         {

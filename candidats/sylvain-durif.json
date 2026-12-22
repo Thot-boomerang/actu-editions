@@ -10,6 +10,170 @@
   "parrainages": null,
   "en_bref": "Sylvain Durif se fait connaître par des vidéos sur les réseaux sociaux, où il se présente comme le « Christ cosmique » ou le « Grand Monarque ». Il se présente sans parti. Il dit vouloir remplacer la République par « une monarchie absolue de droit divin », c'est-à-dire un roi qui tiendrait son pouvoir de Dieu. Il a annoncé sa candidature fin août 2026 dans une vidéo. Il doit encore réunir 500 signatures d'élus.",
   "bio": "Sylvain Durif est né en 1969. Avant de se lancer en politique, il se présentait comme médium et guérisseur, selon Sud Radio. Il s'est fait connaître en 2012 à Bugarach, un village de l'Aude, au moment de la rumeur sur la « fin du monde ». Il s'y présentait déjà comme le « Christ cosmique ». Peu d'informations publiques et vérifiées existent sur son parcours professionnel.\n\nEn 2014, il s'est présenté aux élections municipales à Arques, un village de l'Aude, où il a obtenu sept voix. Il avait ensuite annoncé sa candidature à la présidentielle de 2017, mais il n'avait pas obtenu les 500 signatures d'élus nécessaires pour se présenter.\n\nFin août 2026, il annonce dans une vidéo qu'il est candidat à la présidentielle de 2027. Il s'y présente comme « le Grand monarque, le Christ cosmique, le roi et le pape Pierre ». Il dit vouloir instaurer « une monarchie absolue de droit divin ». Aucun média de référence ne décrit à ce jour un programme détaillé.\n\nLe 18 novembre 2026, à Montauban (Tarn-et-Garonne), il a participé à une réunion publique avec le chanteur Francis Lalanne, lui aussi candidat, et l'humoriste Dieudonné. Il y a parlé d'une alliance entre eux trois en vue de la présidentielle. Comme tous les candidats, il doit réunir 500 signatures d'élus (les parrainages) pour pouvoir se présenter.",
+  "programme": [
+    {
+      "theme": "Économie et pouvoir d'achat",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "Supprimer la TVA et la CSG",
+          "detail": "Suppression de certaines taxes, comme la TVA et la CSG.",
+          "en_clair": "La TVA (taxe sur la valeur ajoutée) est un impôt compris dans le prix de presque tout ce qu'on achète. La CSG (contribution sociale généralisée) est prélevée sur les salaires, les pensions et d'autres revenus pour financer la Sécurité sociale. Il propose de les supprimer.",
+          "source": {
+            "nom": "Site de Sylvain Durif — Programme 2027 (consulté le 22/12/2026)",
+            "url": "https://www.sylvaindurif.com/programme",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Faire baisser les prix du quotidien",
+          "detail": "Limiter l'inflation et faire baisser les prix de l'électricité, de l'essence, des télécoms et des courses.",
+          "en_clair": "L'inflation, c'est la hausse générale des prix. Il veut la limiter et faire baisser les prix de l'électricité, de l'essence, du téléphone et d'internet, et des courses.",
+          "source": {
+            "nom": "Site de Sylvain Durif — Programme 2027 (consulté le 22/12/2026)",
+            "url": "https://www.sylvaindurif.com/programme",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Sécurité et justice",
+      "axe": "securite",
+      "propositions": [
+        {
+          "titre": "Remplacer à terme les prisons",
+          "detail": "Objectif à terme : plus de prisons, remplacées par des « centres de régénération » dans des « cités de lumière », sans fermeture du jour au lendemain.",
+          "en_clair": "Il fixe un objectif de long terme : ne plus avoir de prisons, mais des « centres de régénération ». Il ne prévoit pas de fermer les prisons du jour au lendemain.",
+          "source": {
+            "nom": "Site de Sylvain Durif — Programme 2027 (consulté le 22/12/2026)",
+            "url": "https://www.sylvaindurif.com/programme",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Immigration",
+      "axe": "autres",
+      "propositions": [
+        {
+          "titre": "Immigration choisie sur le modèle canadien",
+          "detail": "Ni « remigration » ni immigration subie : une immigration choisie, sur le modèle canadien, qui reconnaît le travail des immigrés.",
+          "en_clair": "Le Canada choisit une partie de ses immigrés selon des critères comme le métier, la langue ou les diplômes. Il propose de s'en inspirer, en refusant à la fois la « remigration » (le renvoi d'immigrés vers leur pays d'origine) et l'immigration non choisie.",
+          "source": {
+            "nom": "Site de Sylvain Durif — Programme 2027 (consulté le 22/12/2026)",
+            "url": "https://www.sylvaindurif.com/programme",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Écologie et énergie",
+      "axe": "ecologie",
+      "propositions": [
+        {
+          "titre": "Sortir de la viande et des abattoirs par paliers",
+          "detail": "Sortir progressivement de la viande et des abattoirs, par paliers, en respectant les traditions.",
+          "en_clair": "Les abattoirs sont les lieux où les animaux sont tués pour produire de la viande. Il propose d'en sortir peu à peu, par étapes, en respectant les traditions.",
+          "source": {
+            "nom": "Site de Sylvain Durif — Programme 2027 (consulté le 22/12/2026)",
+            "url": "https://www.sylvaindurif.com/programme",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Institutions et démocratie",
+      "axe": "autres",
+      "propositions": [
+        {
+          "titre": "Créer un « cercle des incorruptibles »",
+          "detail": "Sa première mesure serait de créer ce qu'il appelle le « cercle des incorruptibles », réunissant autour de lui des personnes jugées intègres.",
+          "en_clair": "Il présente comme sa toute première mesure la création d'un groupe de personnes présentées comme intègres, réunies autour de lui. Ce cercle n'existe pas aujourd'hui dans les institutions.",
+          "source": {
+            "nom": "Site de Sylvain Durif — Programme 2027 (consulté le 22/12/2026)",
+            "url": "https://www.sylvaindurif.com/programme",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Passer à une monarchie absolue de droit divin",
+          "detail": "Passer par étapes de la République à une « monarchie absolue de droit divin », un Conseil national de transition étant chargé d'organiser ce passage.",
+          "en_clair": "La France est une République : ses dirigeants sont élus. Dans une monarchie absolue de droit divin, un roi détient tous les pouvoirs, qu'il est censé tenir de Dieu. Il propose d'y passer par étapes.",
+          "source": {
+            "nom": "Site de Sylvain Durif — Programme 2027 (consulté le 22/12/2026)",
+            "url": "https://www.sylvaindurif.com/programme",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Europe",
+      "axe": "international",
+      "propositions": [
+        {
+          "titre": "Sortir de l'Union européenne et de l'OTAN",
+          "detail": "Sortir de l'Union européenne et de l'OTAN.",
+          "en_clair": "La France est membre de l'Union européenne (UE) et de l'OTAN (Organisation du traité de l'Atlantique Nord), une alliance militaire avec les États-Unis, le Canada et de nombreux pays européens. Il propose de quitter les deux.",
+          "source": {
+            "nom": "Site de Sylvain Durif — Programme 2027 (consulté le 22/12/2026)",
+            "url": "https://www.sylvaindurif.com/programme",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "International et défense",
+      "axe": "international",
+      "propositions": [
+        {
+          "titre": "Faire la paix avec la Russie",
+          "detail": "Faire la paix avec la Russie ; aucun jeune Français ne serait envoyé au front en Ukraine.",
+          "en_clair": "La Russie a envahi l'Ukraine en février 2022. Il propose de faire la paix avec la Russie et s'engage à n'envoyer aucun jeune Français combattre en Ukraine.",
+          "source": {
+            "nom": "Site de Sylvain Durif — Programme 2027 (consulté le 22/12/2026)",
+            "url": "https://www.sylvaindurif.com/programme",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Désarmer la planète",
+          "detail": "Un pacte de paix universel entre les États et le démantèlement de l'appareil militaire mondial.",
+          "en_clair": "Il propose un accord de paix entre tous les pays du monde et le démontage des armées de la planète.",
+          "source": {
+            "nom": "Site de Sylvain Durif — Programme 2027 (consulté le 22/12/2026)",
+            "url": "https://www.sylvaindurif.com/programme",
+            "date": "2026-12-22"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    }
+  ],
   "positions": [
     {
       "sujet": "Institutions",
@@ -100,6 +264,33 @@
       "nom": "Radio Totem — Francis Lalanne tient un meeting sous surveillance policière à Montauban",
       "url": "https://www.radiototem.net/du-jamais-vu-meme-du-temps-des-romains-francis-lalanne-tient-un-meeting-sous-surveillance-policiere-a-montauban",
       "date": "2026-11-19"
+    },
+    {
+      "nom": "Site de Sylvain Durif — Programme 2027 (consulté le 22/12/2026)",
+      "url": "https://www.sylvaindurif.com/programme",
+      "date": "2026-12-22"
+    }
+  ],
+  "axes": [
+    {
+      "axe": "international",
+      "resume": "Il propose de sortir de l'Union européenne et de l'OTAN, de faire la paix avec la Russie et de conclure un pacte de paix universel avec le démantèlement des armées du monde."
+    },
+    {
+      "axe": "economie_emploi",
+      "resume": "Il propose de supprimer certaines taxes, comme la TVA et la CSG, de limiter l'inflation et de faire baisser les prix de l'électricité, de l'essence, des télécoms et des courses."
+    },
+    {
+      "axe": "securite",
+      "resume": "Il propose, à terme, de remplacer les prisons par des « centres de régénération », sans fermeture du jour au lendemain."
+    },
+    {
+      "axe": "ecologie",
+      "resume": "Il propose de sortir progressivement de la viande et des abattoirs, par paliers, en respectant les traditions."
+    },
+    {
+      "axe": "autres",
+      "resume": "Il propose une immigration choisie sur le modèle canadien, la création d'un « cercle des incorruptibles » et le passage par étapes à une « monarchie absolue de droit divin »."
     }
   ],
   "positionnement": {
@@ -110,6 +301,6 @@
     "etiquette": "Non classé",
     "note": "Une seule source sur ses positions : pas d'estimation possible."
   },
-  "mis_a_jour": "2026-12-19T08:45:00+01:00",
+  "mis_a_jour": "2026-12-22T13:12:18+01:00",
   "photo_source": "Wikimedia Commons — fichier « Sylvain_Durif,_sur_une_aire_d'autoroute,_en_2013.png » (https://commons.wikimedia.org/wiki/File:Sylvain_Durif%2C_sur_une_aire_d%27autoroute%2C_en_2013.png)"
 }

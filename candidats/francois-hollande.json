@@ -52,6 +52,128 @@
       "fonction": "Député de la 1re circonscription de la Corrèze (groupe Socialistes et apparentés)"
     }
   ],
+  "programme": [
+    {
+      "theme": "Économie et pouvoir d'achat",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "Hausse du salaire net financée par la TVA et les grosses successions",
+          "detail": "Les cotisations prélevées sur les salaires baisseraient pour augmenter le salaire net. La mesure serait financée par une contribution sur une partie des grosses successions et par une hausse progressive du taux normal de TVA de 20 % à 24 %.",
+          "en_clair": "Le salaire net est ce qui reste sur la fiche de paie après les cotisations sociales. Il propose de baisser ces cotisations pour augmenter le net. En contrepartie, la TVA (la taxe incluse dans le prix de ce qu'on achète) passerait peu à peu de 20 % à 24 % sur la plupart des produits, et les gros héritages seraient davantage taxés.",
+          "source": {
+            "nom": "LCP — François Hollande propose la retraite à 63 ans",
+            "url": "https://lcp.fr/actualites/presidentielle-francois-hollande-propose-la-retraite-a-63-ans-et-dira-en-decembre-s-il",
+            "date": "2026-08-27"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "TVA à 0 % sur l'énergie et les produits de première nécessité",
+          "detail": "Sur l'énergie, carburants compris, et sur les produits de première nécessité, notamment alimentaires, le taux réduit de TVA de 5,5 % serait ramené à 0 %.",
+          "en_clair": "La TVA (taxe sur la valeur ajoutée) est un impôt inclus dans le prix de ce qu'on achète. Il propose de la supprimer sur l'énergie, y compris l'essence et le gazole, et sur les produits de base comme l'alimentation.",
+          "source": {
+            "nom": "LCP — François Hollande propose la retraite à 63 ans",
+            "url": "https://lcp.fr/actualites/presidentielle-francois-hollande-propose-la-retraite-a-63-ans-et-dira-en-decembre-s-il",
+            "date": "2026-08-27"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Taxer les gros héritages et les patrimoines de plus de 10 millions d'euros",
+          "detail": "Il prévoit de « mettre à contribution les gros héritages et les patrimoines supérieurs à 10 millions d'euros brut ». Il refuse en revanche la taxe Zucman.",
+          "en_clair": "Le patrimoine, c'est l'ensemble de ce que l'on possède (logements, placements, entreprises). Il propose de taxer davantage les très gros héritages et les patrimoines de plus de 10 millions d'euros. Il rejette la « taxe Zucman », un impôt minimum sur les très grandes fortunes proposé par l'économiste Gabriel Zucman.",
+          "source": {
+            "nom": "Euronews — François Hollande dévoile son plan pour la France dans un livre",
+            "url": "https://fr.euronews.com/2026/09/03/presidentielle-francois-hollande-devoile-son-plan-pour-la-france-dans-un-livre-sans-se-dec",
+            "date": "2026-09-03"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "30 % de salariés dans les conseils d'administration",
+          "detail": "Il propose de porter à 30 % la représentation des salariés dans les conseils d'administration des entreprises.",
+          "en_clair": "Le conseil d'administration est le groupe qui contrôle la direction d'une entreprise et vote les grandes décisions. Il propose que 30 % de ses membres soient des représentants des salariés.",
+          "source": {
+            "nom": "Euronews — François Hollande dévoile son plan pour la France dans un livre",
+            "url": "https://fr.euronews.com/2026/09/03/presidentielle-francois-hollande-devoile-son-plan-pour-la-france-dans-un-livre-sans-se-dec",
+            "date": "2026-09-03"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Travail et retraites",
+      "axe": "economie_emploi",
+      "propositions": [
+        {
+          "titre": "Âge légal autour de 63 ans, puis allonger la durée de cotisation",
+          "detail": "Partir de l'âge légal atteint au 1er janvier 2028, qu'il situe « aux alentours de 63 ans », puis allonger la durée de cotisation selon l'évolution de l'espérance de vie et de la démographie, par un mécanisme d'ajustement confié aux partenaires sociaux.",
+          "en_clair": "L'âge légal est l'âge à partir duquel on peut partir à la retraite. Il propose de garder celui de 2028, autour de 63 ans selon lui, puis d'augmenter peu à peu le nombre d'années de travail nécessaires. Ce réglage serait confié aux partenaires sociaux, c'est-à-dire aux syndicats et aux organisations patronales.",
+          "source": {
+            "nom": "LCP — François Hollande propose la retraite à 63 ans",
+            "url": "https://lcp.fr/actualites/presidentielle-francois-hollande-propose-la-retraite-a-63-ans-et-dira-en-decembre-s-il",
+            "date": "2026-08-27"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        },
+        {
+          "titre": "Limiter à 1 % par an la hausse des pensions pendant cinq ans",
+          "detail": "Il veut limiter à 1 % par an, pendant cinq ans, l'indexation des pensions, ce qui procurerait selon lui un gain équivalent à un report d'un an de l'âge de départ. Il veut aussi ajouter une part de capitalisation contrôlée par les partenaires sociaux.",
+          "en_clair": "Chaque année, les pensions de retraite sont augmentées pour suivre les prix : c'est l'indexation. Il propose de limiter cette hausse à 1 % par an pendant cinq ans. Il veut aussi qu'une partie des retraites soit financée par de l'épargne placée (la capitalisation), gérée sous le contrôle des syndicats et du patronat.",
+          "source": {
+            "nom": "LCP — François Hollande propose la retraite à 63 ans",
+            "url": "https://lcp.fr/actualites/presidentielle-francois-hollande-propose-la-retraite-a-63-ans-et-dira-en-decembre-s-il",
+            "date": "2026-08-27"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Éducation",
+      "axe": "services_publics",
+      "propositions": [
+        {
+          "titre": "Un chèque « entrée dans la vie » de 10 000 euros",
+          "detail": "Un chèque de 10 000 euros, baptisé « entrée dans la vie », serait versé aux jeunes qui effectuent le service civique.",
+          "en_clair": "Le service civique est un engagement volontaire de jeunes dans des missions d'intérêt général. Il propose de verser 10 000 euros aux jeunes qui l'ont accompli, pour les aider à démarrer dans la vie.",
+          "source": {
+            "nom": "Euronews — François Hollande dévoile son plan pour la France dans un livre",
+            "url": "https://fr.euronews.com/2026/09/03/presidentielle-francois-hollande-devoile-son-plan-pour-la-france-dans-un-livre-sans-se-dec",
+            "date": "2026-09-03"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    },
+    {
+      "theme": "Europe",
+      "axe": "international",
+      "propositions": [
+        {
+          "titre": "Une Europe à plusieurs vitesses",
+          "detail": "Il défend une Europe à plusieurs vitesses, avec un groupe restreint de six à huit États membres qui piloteraient la défense et les « industries d'avenir, du numérique et de l'intelligence artificielle ».",
+          "en_clair": "Une « Europe à plusieurs vitesses » veut dire que certains pays de l'Union européenne avancent ensemble plus vite que les autres sur certains sujets. Il propose qu'un petit groupe de six à huit pays mène la défense et les industries d'avenir comme le numérique et l'intelligence artificielle.",
+          "source": {
+            "nom": "Euronews — François Hollande dévoile son plan pour la France dans un livre",
+            "url": "https://fr.euronews.com/2026/09/03/presidentielle-francois-hollande-devoile-son-plan-pour-la-france-dans-un-livre-sans-se-dec",
+            "date": "2026-09-03"
+          },
+          "votes_verifies": false,
+          "votes_lies": []
+        }
+      ]
+    }
+  ],
   "positions": [
     {
       "sujet": "Retraites",
@@ -260,6 +382,25 @@
       "nom": "Le JDD — Victoire de Glucksmann à la primaire de la gauche : Hollande salue la « clarification d'une ligne »",
       "url": "https://www.lejdd.fr/politique/victoire-de-glucksmann-a-la-primaire-de-la-gauche-hollande-salue-la-clarification-dune-ligne-185817",
       "date": "2026-10-12"
+    },
+    {
+      "nom": "LCP — Unir. Nouveau monde, nouvelle gauche (livre-programme de François Hollande, Robert Laffont)",
+      "url": "https://lcp.fr/actualites/presidentielle-francois-hollande-propose-la-retraite-a-63-ans-et-dira-en-decembre-s-il",
+      "date": "2026-09-03"
+    }
+  ],
+  "axes": [
+    {
+      "axe": "economie_emploi",
+      "resume": "Il propose d'augmenter le salaire net en baissant les cotisations, en finançant la mesure par une hausse de la TVA de 20 % à 24 % et une contribution sur les gros héritages, et de ramener à 0 % la TVA sur l'énergie et les produits de première nécessité. Il veut garder un âge légal de retraite autour de 63 ans, allonger ensuite la durée de cotisation, limiter la hausse des pensions à 1 % par an pendant cinq ans et porter à 30 % la part des salariés dans les conseils d'administration."
+    },
+    {
+      "axe": "services_publics",
+      "resume": "Il propose un chèque « entrée dans la vie » de 10 000 euros pour les jeunes qui font un service civique."
+    },
+    {
+      "axe": "international",
+      "resume": "Il propose une Europe à plusieurs vitesses, où six à huit États piloteraient la défense et les industries d'avenir."
     }
   ],
   "positionnement": {
@@ -282,6 +423,6 @@
     "methode_etiquette": "publiee",
     "note": "Fourchette « centre gauche à gauche » : famille centre gauche, la plus proche de la note d'experts (3,5)."
   },
-  "mis_a_jour": "2026-12-15T08:54:50+01:00",
+  "mis_a_jour": "2026-12-22T13:12:18+01:00",
   "photo_source": "Wikimedia Commons — fichier « François_Hollande_-_Ceremony_of_Honour_for_Jacques_Delors_-_2024.jpg » (https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Hollande_-_Ceremony_of_Honour_for_Jacques_Delors_-_2024.jpg)"
 }
