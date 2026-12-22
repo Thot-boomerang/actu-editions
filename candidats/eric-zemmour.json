@@ -8,7 +8,7 @@
   "declare_le": "2026-11-10",
   "photo_url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/photos/eric-zemmour.jpg",
   "parrainages": null,
-  "en_bref": "Éric Zemmour, ancien journaliste et chroniqueur de télévision, préside Reconquête, un parti d'extrême droite qu'il a fondé en 2021. Il a fini quatrième de la présidentielle de 2022. Il a annoncé sa candidature le 10 novembre 2026 sur TF1. Il veut « deux millions d'immigrés en moins » en cinq ans et 280 milliards d'euros d'économies par an. Fin novembre, il disait avoir 300 à 350 promesses de signature d'élus, sur les 500 nécessaires.",
+  "en_bref": "Éric Zemmour, ancien journaliste et chroniqueur de télévision, préside Reconquête, un parti d'extrême droite qu'il a fondé en 2021. Il a fini quatrième de la présidentielle de 2022. Il a annoncé sa candidature le 10 novembre 2026 sur TF1. Il veut « deux millions d'immigrés en moins » en cinq ans. Fin novembre, il disait avoir 300 à 350 promesses de signature d'élus, sur les 500 nécessaires.",
   "bio": "Né le 31 août 1958 à Montreuil, diplômé de l'Institut d'études politiques de Paris en 1979, Éric Zemmour a fait carrière dans le journalisme politique : au *Quotidien de Paris* à partir de 1986, puis au *Figaro* à partir de 1996. Il devient un chroniqueur de télévision et de radio connu du grand public, notamment dans « On n'est pas couché » sur France 2 (2006-2011), sur RTL (2010-2019) et dans « Face à l'info » sur CNews (2019-2021). Il est aussi l'auteur d'essais, dont *Le Suicide français* (2014).\n\nEntré en politique en 2021, il fonde le parti **Reconquête** et se présente à la présidentielle de 2022, où il termine quatrième du premier tour avec 7,07 % des voix. Aux législatives de juin 2022, il est battu au premier tour dans le Var. Il n'a jamais exercé de mandat de parlementaire. Aux européennes de 2024, la liste Reconquête, conduite par Marion Maréchal (qui a quitté le parti ensuite), obtient 5,47 % et cinq élus, dont sa compagne Sarah Knafo, vice-présidente du parti.\n\nLe 17 septembre 2026, sur BFMTV, il annonce qu'il sera candidat en 2027, sans déclaration formelle. Il officialise sa candidature le 10 novembre 2026 sur TF1, avec pour objectif de « conserver une France française », et lance sa campagne à Toulon le 21 novembre. Il présente 2027 comme sa « dernière campagne » et décrit une « campagne d'un tandem » avec Sarah Knafo, qui la dirige. Il souhaite participer à une primaire de la droite, ce que refusent Gabriel Attal et Bruno Retailleau.\n\nIl a été condamné à plusieurs reprises, notamment pour provocation à la haine ou injure à caractère raciste. Il se dit « victime d'un harcèlement judiciaire » pour des « délits d'opinions ».",
   "parcours": [
     {
@@ -62,57 +62,6 @@
       "theme": "Économie et pouvoir d'achat",
       "axe": "economie_emploi",
       "propositions": [
-        {
-          "titre": "Réduire les dépenses publiques de 280 milliards d'euros par an",
-          "detail": "Plan qui atteindrait 280 milliards d'euros d'économies annuelles « dès 2032 », selon son propre chiffrage : la moitié pour financer des baisses d'impôts, l'autre moitié pour supprimer le déficit. Il cite notamment la suppression de plus d'une centaine d'agences de l'État, dont France Travail et l'Ademe (30 milliards selon lui), et de l'aide publique au développement (14 milliards).",
-          "en_clair": "Les dépenses publiques, c'est l'argent dépensé par l'État et les services publics. Il veut les réduire de 280 milliards d'euros par an dès 2032, selon son calcul. La moitié servirait à baisser les impôts, l'autre à supprimer le déficit.",
-          "source": {
-            "nom": "Le JDD — Entretien avec Éric Zemmour",
-            "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
-            "date": "2026-11-15"
-          },
-          "bilan_votes": {
-            "reponse": "en_partie",
-            "phrase": "Le sénateur de son parti a voté contre les budgets de l'État pour 2023 et 2024. Ces votes ne portaient pas sur une baisse chiffrée."
-          },
-          "votes_verifies": true,
-          "votes_lies": [
-            {
-              "qui": "groupe",
-              "groupe": "Reconquête (élus au Sénat)",
-              "institution": "Senat",
-              "date": "2023-12-12",
-              "texte": "Projet de loi de finances pour 2024 : vote sur l'ensemble",
-              "en_clair": "Le sénateur de son parti a voté contre l'ensemble du budget de l'État pour 2024. Le budget a été adopté.",
-              "scrutin": "Scrutin n° 98, session 2023-2024",
-              "vote": "contre",
-              "sens": "nuance",
-              "explication": "Vote sur l'ensemble du budget de l'État pour 2024, adopté par 191 voix contre 102. Le vote porte sur l'ensemble du budget et non sur un objectif chiffré de baisse des dépenses.",
-              "source": {
-                "nom": "Sénat — Scrutin n° 98 (session 2023-2024)",
-                "url": "https://www.senat.fr/scrutin-public/2023/scr2023-98.html",
-                "date": "2023-12-12"
-              }
-            },
-            {
-              "qui": "groupe",
-              "groupe": "Reconquête (élus au Sénat)",
-              "institution": "Senat",
-              "date": "2022-12-06",
-              "texte": "Projet de loi de finances pour 2023 : vote sur l'ensemble",
-              "en_clair": "Le sénateur de son parti a voté contre l'ensemble du budget de l'État pour 2023. Le budget a été adopté.",
-              "scrutin": "Scrutin n° 94, session 2022-2023",
-              "vote": "contre",
-              "sens": "nuance",
-              "explication": "Vote sur l'ensemble du budget de l'État pour 2023, adopté par 197 voix contre 108. Le vote porte sur l'ensemble du budget et non sur un objectif chiffré de baisse des dépenses.",
-              "source": {
-                "nom": "Sénat — Scrutin n° 94 (session 2022-2023)",
-                "url": "https://www.senat.fr/scrutin-public/2022/scr2022-94.html",
-                "date": "2022-12-06"
-              }
-            }
-          ]
-        },
         {
           "titre": "Supprimer la CSG sur les revenus d'activité",
           "detail": "Annoncée lors de son premier meeting de campagne, à Toulon : suppression de « la CSG pour tous les actifs de France ».",
@@ -175,108 +124,6 @@
       "theme": "Travail et retraites",
       "axe": "economie_emploi",
       "propositions": [
-        {
-          "titre": "Passer à la retraite par capitalisation",
-          "detail": "Il juge le système par répartition « condamné par la démographie » et propose un « plan de transition » pour en sortir.",
-          "en_clair": "Aujourd'hui, les retraites sont payées par les cotisations de ceux qui travaillent : c'est la répartition. Avec la capitalisation, chacun épargne pour sa propre retraite. Il veut passer à ce système, avec un « plan de transition ».",
-          "source": {
-            "nom": "Le JDD — Entretien avec Éric Zemmour",
-            "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
-            "date": "2026-11-15"
-          },
-          "bilan_votes": {
-            "reponse": "en_partie",
-            "phrase": "Un seul vote voisin : le sénateur de son parti a voté contre la réforme des retraites de 2023, qui ne parlait pas de capitalisation."
-          },
-          "votes_verifies": true,
-          "votes_lies": [
-            {
-              "qui": "groupe",
-              "groupe": "Reconquête (élus au Sénat)",
-              "institution": "Senat",
-              "date": "2023-03-16",
-              "texte": "Projet de loi de financement rectificative de la sécurité sociale pour 2023 (réforme des retraites) : texte de la commission mixte paritaire",
-              "en_clair": "Le sénateur de son parti a voté contre la réforme des retraites de 2023, qui repoussait l'âge de départ de 62 à 64 ans. Adoptée.",
-              "scrutin": "Scrutin n° 251, session 2022-2023",
-              "vote": "contre",
-              "sens": "nuance",
-              "explication": "La réforme des retraites de 2023 relevait l'âge légal de départ de 62 à 64 ans dans le système par répartition ; le texte a été adopté par 193 voix contre 114. Il ne portait pas sur la capitalisation.",
-              "source": {
-                "nom": "Sénat — Scrutin n° 251 (session 2022-2023)",
-                "url": "https://www.senat.fr/scrutin-public/2022/scr2022-251.html",
-                "date": "2023-03-16"
-              }
-            }
-          ]
-        },
-        {
-          "titre": "Limiter le RSA à trois ans et réserver aux Français les aides sociales non contributives",
-          "detail": "Mesures qu'il chiffre respectivement à 5 et 20 milliards d'euros d'économies, dans le cadre de son plan de réduction des dépenses.",
-          "en_clair": "Le RSA est une aide pour les personnes sans revenu suffisant. Il veut la limiter à trois ans, et réserver aux Français les aides versées sans avoir cotisé. Selon son calcul, cela économiserait 5 milliards d'euros pour la première mesure, 20 pour la seconde.",
-          "source": {
-            "nom": "Le JDD — Entretien avec Éric Zemmour",
-            "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
-            "date": "2026-11-15"
-          },
-          "bilan_votes": {
-            "reponse": "en_partie",
-            "phrase": "Aucun vote sur ces deux mesures. Le sénateur de son parti a voté contre, ou s'est abstenu, sur des textes voisins."
-          },
-          "votes_verifies": true,
-          "votes_lies": [
-            {
-              "qui": "groupe",
-              "groupe": "Reconquête (élus au Sénat)",
-              "institution": "Senat",
-              "date": "2023-12-19",
-              "texte": "Projet de loi pour contrôler l'immigration, améliorer l'intégration : texte de la commission mixte paritaire",
-              "en_clair": "Le sénateur de son parti a voté contre la loi immigration finale, qui imposait aux étrangers non européens cinq ans en France ou 30 mois de travail pour certaines aides.",
-              "scrutin": "Scrutin n° 109, session 2023-2024",
-              "vote": "contre",
-              "sens": "nuance",
-              "explication": "Le texte de CMP subordonnait notamment, pour les étrangers non européens, les prestations familiales et le droit au logement opposable à cinq ans de résidence ou trente mois d'activité ; il a été adopté par 214 voix contre 114. Il ne réservait pas ces aides aux Français.",
-              "source": {
-                "nom": "Sénat — Scrutin n° 109 (session 2023-2024)",
-                "url": "https://www.senat.fr/scrutin-public/2023/scr2023-109.html",
-                "date": "2023-12-19"
-              }
-            },
-            {
-              "qui": "groupe",
-              "groupe": "Reconquête (élus au Sénat)",
-              "institution": "Senat",
-              "date": "2023-11-14",
-              "texte": "Projet de loi pour contrôler l'immigration, améliorer l'intégration : vote sur l'ensemble en première lecture",
-              "en_clair": "Le sénateur de son parti s'est abstenu sur la loi immigration du Sénat, qui imposait cinq ans en France aux étrangers non européens pour certaines aides.",
-              "scrutin": "Scrutin n° 43, session 2023-2024",
-              "vote": "abstention",
-              "sens": "nuance",
-              "explication": "Le texte adopté par le Sénat subordonnait notamment les prestations familiales, l'allocation personnalisée d'autonomie et le droit au logement opposable à cinq ans de résidence pour les étrangers non européens ; adopté par 210 voix contre 115. Il ne réservait pas ces aides aux Français.",
-              "source": {
-                "nom": "Sénat — Scrutin n° 43 (session 2023-2024)",
-                "url": "https://www.senat.fr/scrutin-public/2023/scr2023-43.html",
-                "date": "2023-11-14"
-              }
-            },
-            {
-              "qui": "groupe",
-              "groupe": "Reconquête (élus au Sénat)",
-              "institution": "Senat",
-              "date": "2022-07-28",
-              "texte": "Projet de loi pouvoir d'achat : amendement n° 83 rectifié (Vincent Segouin) à l'article 5",
-              "en_clair": "Le sénateur de son parti s'est abstenu sur un amendement limitant la hausse du RSA à 3,5 % au lieu de 4 %. Rejeté.",
-              "scrutin": "Scrutin n° 129, session 2021-2022",
-              "vote": "abstention",
-              "sens": "nuance",
-              "explication": "L'amendement limitait à 3,5 % au lieu de 4 % la revalorisation anticipée du RSA et de l'allocation de solidarité spécifique au 1er juillet 2022 ; il a été rejeté (144 pour, 185 contre). Il portait sur le montant du RSA, non sur sa durée.",
-              "source": {
-                "nom": "Sénat — Scrutin n° 129 (session 2021-2022)",
-                "url": "https://www.senat.fr/scrutin-public/2021/scr2021-129.html",
-                "date": "2022-07-28"
-              }
-            }
-          ]
-        },
         {
           "titre": "Ne pas renouveler 800 000 emplois dans la fonction publique",
           "detail": "Sans licenciement, par non-remplacement de départs ; 2,2 millions d'emplois seraient « sanctuarisés » (enseignants, militaires, policiers, soignants).",
@@ -486,12 +333,12 @@
         },
         {
           "titre": "Organiser un référendum sur l'immigration",
-          "detail": "Selon lui, « seul un référendum » peut imposer ces mesures face au Conseil constitutionnel ; il propose aussi de bloquer les visas des dirigeants des pays qui refusent de reprendre leurs ressortissants.",
-          "en_clair": "Un référendum, c'est quand les électeurs décident eux-mêmes par un vote. Selon lui, « seul un référendum » peut imposer ses mesures sur l'immigration face au Conseil constitutionnel, qui vérifie que les lois respectent la Constitution.",
+          "detail": "Interrogé sur la constitutionnalité de ses mesures sur l'immigration, il a promis un référendum sur « la politique migratoire globalement », car « ce n'est pas à un juge » de « gouverner à la place du peuple ».",
+          "en_clair": "Un référendum, c'est quand les électeurs décident eux-mêmes par un vote. Il veut en organiser un sur sa politique d'immigration, car selon lui « ce n'est pas à un juge » de décider à la place des électeurs.",
           "source": {
-            "nom": "Le JDD — Entretien avec Éric Zemmour",
-            "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
-            "date": "2026-11-15"
+            "nom": "Sud Radio (AFP) — Éric Zemmour officialise sa candidature",
+            "url": "https://www.sudradio.fr/societe/eric-zemmour-annonce-sa-candidature-a-la-presidentielle-pour-conserver-une-france-francaise",
+            "date": "2026-11-10"
           },
           "bilan_votes": {
             "reponse": "en_partie",
@@ -536,74 +383,6 @@
       "theme": "Écologie et énergie",
       "axe": "ecologie",
       "propositions": [
-        {
-          "titre": "Supprimer le soutien public aux énergies intermittentes",
-          "detail": "Mesure qu'il chiffre à « près de 8 milliards » d'euros d'économies par an.",
-          "en_clair": "Les énergies intermittentes, comme l'éolien et le solaire, ne produisent pas en continu. Aujourd'hui, l'État les aide. Il veut supprimer ce soutien, ce qui économiserait « près de 8 milliards » d'euros par an selon lui.",
-          "source": {
-            "nom": "Le JDD — Entretien avec Éric Zemmour",
-            "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
-            "date": "2026-11-15"
-          },
-          "bilan_votes": {
-            "reponse": "en_partie",
-            "phrase": "Aucun vote sur cette aide. Au Parlement européen, ses élus ont voté contre ou se sont abstenus sur des textes pour plus d'énergies renouvelables."
-          },
-          "votes_verifies": true,
-          "votes_lies": [
-            {
-              "qui": "groupe",
-              "groupe": "Reconquête (élus au Parlement européen)",
-              "institution": "PE",
-              "date": "2023-09-12",
-              "texte": "Directive sur les énergies renouvelables (RED III, accord provisoire)",
-              "en_clair": "Au Parlement européen, ses élus ont voté contre une loi européenne visant 42,5 % d'énergies renouvelables dans l'Union en 2030. Adoptée.",
-              "scrutin": null,
-              "vote": "contre",
-              "sens": "nuance",
-              "explication": "La directive porte à 42,5 % la part des renouvelables dans la consommation d'énergie de l'UE en 2030 et accélère les autorisations ; adoptée par 470 voix contre 120. Elle couvre toutes les énergies renouvelables, pas seulement les énergies intermittentes, et ne porte pas directement sur leur soutien public.",
-              "source": {
-                "nom": "HowTheyVote.eu — Vote n° 157788",
-                "url": "https://howtheyvote.eu/votes/157788",
-                "date": "2023-09-12"
-              }
-            },
-            {
-              "qui": "groupe",
-              "groupe": "Reconquête (élus au Parlement européen)",
-              "institution": "PE",
-              "date": "2022-12-14",
-              "texte": "Modification des directives énergies renouvelables, performance énergétique des bâtiments et efficacité énergétique (REPowerEU)",
-              "en_clair": "Au Parlement européen, ses élus se sont abstenus sur un texte pour développer plus vite les énergies renouvelables. Adopté.",
-              "scrutin": null,
-              "vote": "abstention",
-              "sens": "nuance",
-              "explication": "Le texte visait à accélérer le déploiement des énergies renouvelables dans le cadre du plan REPowerEU ; il a été adopté par 407 voix contre 34 et 181 abstentions. Il ne porte pas spécifiquement sur le soutien public aux énergies intermittentes.",
-              "source": {
-                "nom": "HowTheyVote.eu — Vote n° 151046",
-                "url": "https://howtheyvote.eu/votes/151046",
-                "date": "2022-12-14"
-              }
-            },
-            {
-              "qui": "groupe",
-              "groupe": "Reconquête (élus au Parlement européen)",
-              "institution": "PE",
-              "date": "2022-02-15",
-              "texte": "Résolution sur une stratégie européenne pour les énergies renouvelables en mer",
-              "en_clair": "Au Parlement européen, ses élus ont voté contre une résolution, sans valeur de loi, pour développer les énergies renouvelables en mer, comme l'éolien. Adoptée.",
-              "scrutin": null,
-              "vote": "contre",
-              "sens": "nuance",
-              "explication": "La résolution soutenait le développement des énergies renouvelables en mer, dont l'éolien ; adoptée par 518 voix contre 88. Texte non contraignant, qui ne porte pas sur le soutien public national.",
-              "source": {
-                "nom": "HowTheyVote.eu — Vote n° 139867",
-                "url": "https://howtheyvote.eu/votes/139867",
-                "date": "2022-02-15"
-              }
-            }
-          ]
-        },
         {
           "titre": "Baisser les taxes sur l'électricité",
           "detail": "Mesure intégrée au simulateur de pouvoir d'achat de son site, sans montant détaillé.",
@@ -791,114 +570,6 @@
                 "nom": "HowTheyVote.eu — Vote n° 162202",
                 "url": "https://howtheyvote.eu/votes/162202",
                 "date": "2024-01-18"
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "theme": "International et défense",
-      "axe": "international",
-      "propositions": [
-        {
-          "titre": "Supprimer l'aide publique au développement",
-          "detail": "Mesure qu'il chiffre à 14 milliards d'euros, dans le cadre de son plan d'économies.",
-          "en_clair": "L'aide publique au développement, c'est l'argent que la France donne pour aider des pays en développement. Il veut la supprimer, ce qui économiserait 14 milliards d'euros selon lui.",
-          "source": {
-            "nom": "Le JDD — Entretien avec Éric Zemmour",
-            "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
-            "date": "2026-11-15"
-          },
-          "bilan_votes": {
-            "reponse": "en_partie",
-            "phrase": "Aucun vote sur l'aide française. Au Parlement européen, ses élus ont voté trois fois contre des textes sur l'aide européenne au développement."
-          },
-          "votes_verifies": true,
-          "votes_lies": [
-            {
-              "qui": "groupe",
-              "groupe": "Reconquête (élus au Parlement européen)",
-              "institution": "PE",
-              "date": "2026-11-25",
-              "texte": "Instrument « Europe dans le monde » (Global Europe) 2028-2034 : décision d'engager les négociations interinstitutionnelles",
-              "en_clair": "Au Parlement européen, ses élus ont voté contre l'ouverture des négociations sur le fonds d'action de l'Union dans le monde, aide au développement comprise. Adopté.",
-              "scrutin": null,
-              "vote": "contre",
-              "sens": "nuance",
-              "explication": "L'instrument finance l'action extérieure de l'UE, dont l'aide au développement, pour 2028-2034 ; le mandat de négociation a été adopté par 416 voix contre 233. Il s'agit de crédits européens, non de l'aide française.",
-              "source": {
-                "nom": "HowTheyVote.eu — Vote n° 200609",
-                "url": "https://howtheyvote.eu/votes/200609",
-                "date": "2026-11-25"
-              }
-            },
-            {
-              "qui": "groupe",
-              "groupe": "Reconquête (élus au Parlement européen)",
-              "institution": "PE",
-              "date": "2026-06-16",
-              "texte": "Résolution sur le renforcement de la coopération au développement pour traiter les migrations irrégulières et leurs causes",
-              "en_clair": "Au Parlement européen, ses élus ont voté contre une résolution, sans valeur de loi, pour plus d'aide aux pays d'où partent des migrants. Adoptée.",
-              "scrutin": null,
-              "vote": "contre",
-              "sens": "nuance",
-              "explication": "La résolution appelait à renforcer la coopération au développement avec les pays d'origine des migrations irrégulières ; adoptée par 344 voix contre 237. Texte non contraignant, de niveau européen.",
-              "source": {
-                "nom": "HowTheyVote.eu — Vote n° 194357",
-                "url": "https://howtheyvote.eu/votes/194357",
-                "date": "2026-06-16"
-              }
-            },
-            {
-              "qui": "groupe",
-              "groupe": "Reconquête (élus au Parlement européen)",
-              "institution": "PE",
-              "date": "2023-12-12",
-              "texte": "Résolution sur la mise en œuvre de l'instrument de voisinage, de coopération au développement et de coopération internationale (Europe dans le monde)",
-              "en_clair": "Au Parlement européen, ses élus ont voté contre une résolution, sans valeur de loi, qui jugeait l'aide européenne au développement trop faible. Adoptée.",
-              "scrutin": null,
-              "vote": "contre",
-              "sens": "nuance",
-              "explication": "La résolution jugeait insuffisants les financements de l'instrument européen d'aide au développement et d'action extérieure ; adoptée par 449 voix contre 81. Texte non contraignant, de niveau européen.",
-              "source": {
-                "nom": "HowTheyVote.eu — Vote n° 162183",
-                "url": "https://howtheyvote.eu/votes/162183",
-                "date": "2023-12-12"
-              }
-            }
-          ]
-        },
-        {
-          "titre": "Faire pression sur les pays d'origine par les visas",
-          "detail": "Bloquer les visas des dirigeants des pays qui refusent de reprendre leurs ressortissants visés par une obligation de quitter le territoire (OQTF), et envisager la saisie de leurs biens.",
-          "en_clair": "Certains pays refusent de reprendre leurs habitants que la France veut expulser (OQTF, l'ordre de quitter la France). Il bloquerait les visas de leurs dirigeants et envisagerait de saisir leurs biens.",
-          "source": {
-            "nom": "Le JDD — Entretien avec Éric Zemmour",
-            "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724",
-            "date": "2026-11-15"
-          },
-          "bilan_votes": {
-            "reponse": "en_partie",
-            "phrase": "Aucun vote sur les visas. Au Parlement européen, ses élus ont voté contre un texte commercial qui prévoit une pression voisine."
-          },
-          "votes_verifies": true,
-          "votes_lies": [
-            {
-              "qui": "groupe",
-              "groupe": "Reconquête (élus au Parlement européen)",
-              "institution": "PE",
-              "date": "2026-04-28",
-              "texte": "Règlement sur le système de préférences tarifaires généralisées (SPG)",
-              "en_clair": "Au Parlement européen, ses élus ont voté contre des avantages commerciaux pour les pays en développement, retirables s'ils ne reprennent pas leurs migrants. Adopté.",
-              "scrutin": null,
-              "vote": "contre",
-              "sens": "nuance",
-              "explication": "Le règlement maintient des préférences commerciales pour les pays en développement et permet de les retirer en cas de défaut de coopération sur la réadmission des migrants irréguliers ; adopté par 459 voix contre 127. Le levier est commercial et non lié aux visas.",
-              "source": {
-                "nom": "HowTheyVote.eu — Vote n° 190095",
-                "url": "https://howtheyvote.eu/votes/190095",
-                "date": "2026-04-28"
               }
             }
           ]
@@ -1263,12 +934,8 @@
   },
   "axes": [
     {
-      "axe": "international",
-      "resume": "Supprimer l'aide publique au développement et bloquer les visas des dirigeants des pays qui ne reprennent pas leurs ressortissants."
-    },
-    {
       "axe": "economie_emploi",
-      "resume": "Réduire les dépenses publiques de 280 milliards d'euros par an, supprimer la CSG sur les revenus d'activité et les droits de succession. Passer à la retraite par capitalisation, limiter le RSA à trois ans, réserver aux Français les aides non contributives et ne pas renouveler 800 000 emplois publics."
+      "resume": "Supprimer la CSG sur les revenus d'activité et les droits de succession. Ne pas renouveler 800 000 emplois publics."
     },
     {
       "axe": "services_publics",
@@ -1280,7 +947,7 @@
     },
     {
       "axe": "ecologie",
-      "resume": "Supprimer le soutien public aux énergies intermittentes."
+      "resume": "Baisser les taxes sur l'électricité."
     },
     {
       "axe": "autres",
