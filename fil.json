@@ -1,24 +1,215 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-21T19:35:17+01:00",
-  "fenetre_jours": 30,
+  "genere_le": "2026-12-22T06:37:45+01:00",
+  "fenetre_jours": null,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2026-12-22-eisenkot-trump",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 1,
+      "titre": "Israël : le Premier ministre Gadi Eisenkot reçu par Donald Trump en Floride",
+      "chapo": "Leur première rencontre est prévue mardi 22 décembre à Mar-a-Lago. L'Iran et Gaza sont à l'ordre du jour.",
+      "resume": "**Gadi Eisenkot doit rencontrer Donald Trump mardi 22 décembre** à Mar-a-Lago, en Floride, pour une visite éclair. C'est leur première rencontre depuis son entrée en fonctions le 10 décembre, selon France 24. Lui-même parle d'une réunion « très courte et ciblée ».\n\nCet ancien chef de l'armée a succédé à Benjamin Netanyahu. Selon Al Jazeera, il dirige un gouvernement minoritaire, soutenu par 58 députés (50 contre, 11 abstentions), après des élections en octobre sans majorité de 61 sièges.\n\nPremier sujet : l'Iran. Gadi Eisenkot dit vouloir empêcher Téhéran d'obtenir l'arme nucléaire. Donald Trump a déclaré, selon Al Jazeera, que le Premier ministre avait un point de vue « très similaire » au sien sur l'Iran.\n\nSur Gaza, France 24 écrit que Gadi Eisenkot veut poursuivre la guerre jusqu'à la fin du pouvoir du Hamas, et appliquer le **plan de paix de Donald Trump, actuellement suspendu**.\n\nEn Cisjordanie, il promet de sanctionner les colons violents tout en soutenant la colonisation, que le droit international juge illégale. Au moment de la rédaction, la rencontre n'a pas encore eu lieu.",
+      "pour_comprendre": "Donald Trump avait soutenu Benjamin Netanyahu pendant la campagne israélienne, selon France 24 et Al Jazeera. Cette rencontre montre **comment Washington et le nouveau gouvernement vont travailler ensemble**.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban",
+        "guerre-iran"
+      ],
+      "sources": [
+        {
+          "nom": "France 24 — Israël : Gadi Eisenkot va rencontrer Donald Trump pour la première fois à Mar-a-Lago",
+          "url": "https://www.france24.com/fr/moyen-orient/20261222-israel-gadi-eisenkot-va-rencontrer-donald-trump-mar-a-lago-etats-unis",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Al Jazeera — Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
+          "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week",
+          "date": "2026-12-14"
+        }
+      ],
+      "publie_le": "2026-12-22T00:00:00+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Mar-a-Lago, Palm Beach (Floride)",
+        "lat": 26.677,
+        "lon": -80.037,
+        "zoom": 9
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-22-0655",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-22-congres-puces-chine",
+      "rubrique": "monde",
+      "region": "Monde",
+      "importance": 2,
+      "titre": "Le Congrès américain restreint les exportations de puces vers la Chine",
+      "chapo": "Le texte, adopté à l'unanimité par la Chambre lundi 21 décembre, attend la signature de Donald Trump. Pékin promet une réponse « vigoureuse ».",
+      "resume": "Lundi 21 décembre, le Congrès américain a adopté un projet de loi qui **restreint les exportations de puces informatiques**, surtout les plus avancées, vers la Chine. Ces puces comptent beaucoup dans la course mondiale à l'intelligence artificielle.\n\nLe Sénat l'avait voté dimanche ; la Chambre des représentants l'a approuvé **à l'unanimité** lundi. Selon Le Figaro, le texte fait suite au scandale Nvidia.\n\nIl doit maintenant être promulgué par Donald Trump, qui dispose de dix jours, dimanches non compris. Il pourrait y opposer son veto, mais, selon franceinfo, l'ampleur de la majorité rend un veto risqué : le Congrès pourrait le contourner.\n\nLe texte s'oppose à la ligne de la Maison-Blanche. Selon Le Figaro, Donald Trump a dit à Xi Jinping la semaine dernière, en marge du G20 en Floride, que les États-Unis étaient « disposés à exporter davantage de puces vers la Chine ».\n\n**La Chine promet des « mesures vigoureuses »**, a dit un porte-parole de son ministère des Affaires étrangères, Guo Jiakun. La présidente de la Commission européenne, Ursula von der Leyen, regrette le texte, qui prévoit des contrôles à l'export y compris vers les partenaires proches des États-Unis.",
+      "pour_comprendre": "Les puces avancées servent à entraîner et faire tourner les systèmes d'intelligence artificielle. Les États-Unis ont une avance dans ce domaine et veulent la garder ; franceinfo évoque un risque de reprise du **conflit commercial** entre Washington et Pékin.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "chine-etats-unis-taiwan"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Le Congrès américain restreint l'exportation de puces informatiques, l'UE « regrette » cette décision et la Chine promet une réponse « vigoureuse »",
+          "url": "https://www.franceinfo.fr/monde/usa/le-congres-americain-restreint-l-exportation-de-puces-informatiques-l-ue-regrette-cette-decision-et-la-chine-promet-une-reponse-vigoureuse_8339198.html",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "Le Figaro (avec l'AFP) — Le Congrès américain restreint la vente de puces électroniques à Pékin et impose une ligne dure face à la Chine",
+          "url": "https://www.lefigaro.fr/flash-eco/le-congres-americain-adopte-des-restrictions-a-l-exportation-de-puces-avec-la-chine-dans-le-viseur-20261221",
+          "date": "2026-12-21"
+        }
+      ],
+      "publie_le": "2026-12-21T23:25:00+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Capitole, Washington",
+        "lat": 38.89,
+        "lon": -77.009,
+        "zoom": 9
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-22-0655",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-20-attentat-dejoue-lfi",
+      "rubrique": "campagne",
+      "importance": 1,
+      "titre": "Projet d'attentat déjoué : deux jeunes mis en examen, le siège de La France insoumise parmi les cibles",
+      "chapo": "Selon le parquet antiterroriste, les deux jeunes visaient le siège de La France insoumise, des mosquées et des synagogues. La polémique se poursuit sur l'information des partis menacés.",
+      "resume": "Deux jeunes de 17 et 18 ans, arrêtés le 18 novembre, ont été **mis en examen** pour un projet d'attentat. Selon franceinfo, l'un vit à Marseille, l'autre dans les Yvelines. Chez eux, les enquêteurs ont trouvé une imprimante 3D, un pistolet et de la ricine, un poison.\n\nLeurs cibles présumées : **le siège de La France insoumise (LFI), des mosquées et des synagogues**. Selon Le Monde, repris par LCP, le projet visant LFI consistait à envoyer au siège du parti des enveloppes contenant de la ricine.\n\nLe procureur national antiterroriste, Olivier Christen, dit que les suspects « se sont montrés des admirateurs des auteurs de violence de masse, de tuerie de masse ». Il précise qu'il n'y a eu ni repérage ni filature, et que le passage à l'acte « était envisageable à relativement court terme ».\n\nManuel Bompard, coordinateur de LFI, a jugé « stupéfiant » de ne pas avoir été « directement informé » du projet. Le député Éric Coquerel dit que l'avocat du parti **demandera à consulter le dossier**.\n\nLaurent Nuñez, ministre de l'Intérieur, répond qu'« on n'a pas à prévenir toutes les personnes qui ont été concernées », parce qu'elles étaient très nombreuses. Il estime qu'il n'y a pas lieu de renforcer la protection des sièges de partis ni des candidats, déjà **à un niveau très élevé** selon lui.",
+      "pour_comprendre": "Le Pnat est le parquet spécialisé dans les affaires de terrorisme. Une **mise en examen** n'est pas une condamnation : les deux suspects sont présumés innocents et la procédure ne fait que commencer.\n\nPar « nihilisme violent », Laurent Nuñez désigne de jeunes gens isolés, nourris de réseaux sociaux, qui adhèrent à des thèses prônant la violence. Selon lui, c'est une forme de terrorisme qui commence à apparaître en France.",
+      "citations": [
+        {
+          "texte": "était envisageable à relativement court terme",
+          "auteur": "Olivier Christen, procureur national antiterroriste",
+          "source": {
+            "nom": "franceinfo — Le passage à l'acte n'était pas « imminent » mais « envisageable à relativement court terme », dit le procureur national antiterroriste",
+            "url": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-le-passage-a-l-acte-n-etait-pas-imminent-mais-etait-envisageable-a-relativement-court-terme-dit-le-procureur-national-antiterroriste_8338257.html",
+            "date": "2026-12-21"
+          }
+        },
+        {
+          "texte": "Les individus se sont montrés des admirateurs des auteurs de violence de masse, de tuerie de masse",
+          "auteur": "Olivier Christen, procureur national antiterroriste",
+          "source": {
+            "nom": "franceinfo — Projet d'attentat déjoué : ce que l'on sait des deux jeunes suspects arrêtés",
+            "url": "https://www.franceinfo.fr/politique/projet-d-attentat-dejoue-ce-que-l-on-sait-des-deux-jeunes-suspects-arretes_8339108.html",
+            "date": "2026-12-21"
+          }
+        },
+        {
+          "texte": "Stupéfiant",
+          "auteur": "Manuel Bompard, coordinateur de La France insoumise",
+          "source": {
+            "nom": "LCP — Projet terroriste contre le siège de La France insoumise : quels dispositifs de protection pour nos responsables politiques ?",
+            "url": "https://lcp.fr/actualites/projet-terroriste-contre-le-siege-de-la-france-insoumise-quels-dispositifs-de-protection",
+            "date": "2026-12-21"
+          }
+        }
+      ],
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Projet d'attentat déjoué : ce que l'on sait des deux jeunes suspects arrêtés",
+          "url": "https://www.franceinfo.fr/politique/projet-d-attentat-dejoue-ce-que-l-on-sait-des-deux-jeunes-suspects-arretes_8339108.html",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "LCP — Projet terroriste contre le siège de La France insoumise : quels dispositifs de protection pour nos responsables politiques ?",
+          "url": "https://lcp.fr/actualites/projet-terroriste-contre-le-siege-de-la-france-insoumise-quels-dispositifs-de-protection",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "franceinfo — Le passage à l'acte n'était pas « imminent » mais « envisageable à relativement court terme », dit le procureur national antiterroriste",
+          "url": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-le-passage-a-l-acte-n-etait-pas-imminent-mais-etait-envisageable-a-relativement-court-terme-dit-le-procureur-national-antiterroriste_8338257.html",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "Le Figaro (avec l'AFP) — « Il y a eu un manque » : LFI accuse Laurent Nuñez de « minimiser » les menaces la visant",
+          "url": "https://www.lefigaro.fr/politique/projet-d-attaque-visant-elus-et-medias-il-y-a-eu-un-manque-lfi-accuse-laurent-nunez-de-minimiser-les-menaces-la-visant-20261221",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "franceinfo — Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir « à la mouvance du nihilisme violent »",
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-21T22:00:00+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-22-0655",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-22-onu-pollard-interim",
+      "rubrique": "monde",
+      "region": "Monde",
+      "importance": 1,
+      "titre": "ONU : Catherine Pollard recommandée pour diriger l'organisation par intérim",
+      "chapo": "Faute d'accord sur le successeur d'Antonio Guterres, le Conseil de sécurité propose une cheffe par intérim pour janvier et février 2027.",
+      "resume": "Lundi 21 décembre, le Conseil de sécurité de l'ONU a recommandé la diplomate **Catherine Pollard comme secrétaire générale par intérim**. Le président du Conseil, l'ambassadeur du Liberia Lewis Brown, l'a annoncé.\n\nSon intérim irait **du 1er janvier au 28 février 2027**. Le mandat d'Antonio Guterres s'achève le 31 décembre. L'Assemblée générale, qui compte 193 États membres, doit encore confirmer la nomination ; selon France 24, elle devrait suivre l'avis du Conseil.\n\nLa raison : le choix du successeur est bloqué. Un **onzième vote**, la semaine précédente, n'a désigné aucun vainqueur : les cinq membres permanents, qui ont un droit de veto (Chine, États-Unis, France, Royaume-Uni, Russie), ne s'accordent pas.\n\nNée en 1960 au Guyana, Catherine Pollard est secrétaire générale adjointe chargée de la gestion. Selon Lewis Brown, elle ne pourra pas être candidate au poste permanent.\n\nParmi les candidats sérieux à la succession figurent Rebeca Grynspan, Rafael Grossi et Lana Nusseibeh, selon France 24. Le poste doit revenir à une personnalité d'Amérique latine, et plusieurs membres du Conseil souhaitent que ce soit une femme, pour la première fois.",
+      "pour_comprendre": "Le secrétaire général dirige l'administration de l'ONU. Il est nommé par l'Assemblée générale, sur recommandation du Conseil de sécurité, où chacun des cinq membres permanents peut bloquer un nom avec son **droit de veto**.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "France 24 — Le Conseil de sécurité de l'ONU désigne Catherine Pollard pour prendre la direction par intérim",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261221-conseil-s%C3%A9curit%C3%A9-onu-d%C3%A9signe-catherine-pollard-pour-presidence-par-interim-guterres",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "franceinfo — La diplomate du Guyana Catherine Pollard recommandée par le Conseil de sécurité pour diriger l'ONU par intérim",
+          "url": "https://www.franceinfo.fr/monde/onu/la-diplomate-du-guyana-catherine-pollard-recommandee-par-le-conseil-de-securite-pour-diriger-l-onu-par-interim_8339192.html",
+          "date": "2026-12-21"
+        }
+      ],
+      "publie_le": "2026-12-21T21:30:00+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Siège de l'ONU, New York",
+        "lat": 40.749,
+        "lon": -73.968,
+        "zoom": 9
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-22-0655",
+      "partie": "monde"
+    },
     {
       "id": "2026-12-21-macron-liban-noel",
       "rubrique": "monde",
       "region": "Moyen-Orient",
       "importance": 2,
-      "titre": "Liban : Emmanuel Macron fête Noël avec les Casques bleus français, qui se préparent à partir",
-      "chapo": "Le chef de l'État s'est rendu lundi 21 décembre sur la base de Deir Kifa. Environ 700 militaires français sont déployés dans le sud du pays.",
-      "resume": "Emmanuel Macron s'est rendu **lundi 21 décembre sur la base de Deir Kifa**, dans le sud du Liban, pour fêter Noël avec les soldats français de la Finul, la force de l'ONU, selon franceinfo.\n\nEnviron **700 militaires français** y sont déployés. Selon franceinfo, ils seront amenés à se retirer prochainement : c'est le dernier Noël du président aux côtés des Casques bleus.\n\nLa visite suit de peu la manifestation du Hezbollah à Beyrouth, dimanche 20 décembre. Un homme a été tué par balle, le premier mort depuis le début de la contestation, le 1er décembre. Le Premier ministre libanais, Nawaf Salam, a appelé à l'unité.\n\nLe mandat de la Finul expire **le 31 décembre**. Une résolution de l'ONU adoptée vendredi 18 décembre l'autorise toutefois à poursuivre certaines missions jusqu'à sa liquidation fin 2027.\n\nLe Conseil de sécurité doit se retrouver fin mars pour décider de la suite.",
-      "pour_comprendre": "La **Finul** est la force de l'ONU déployée depuis 1978 dans le sud du Liban pour surveiller les hostilités avec Israël. Elle compte environ 7 500 membres venus de près de 50 pays. Washington et Israël veulent son retrait progressif. Emmanuel Macron fête chaque année Noël avec des troupes françaises à l'étranger ; son mandat s'achève en mai 2027.",
+      "titre": "Liban : Emmanuel Macron appelle à une « nouvelle mission multinationale » après la Finul",
+      "chapo": "Lundi 21 décembre, devant les Casques bleus français de Deir Kifa, le président veut éviter un « vide sécuritaire » quand la force de l'ONU partira, d'ici fin 2027.",
+      "resume": "Lundi 21 décembre, Emmanuel Macron a fêté Noël sur la base de **Deir Kifa**, dans le sud du Liban, avec des Casques bleus français de la Finul, la force de l'ONU. Environ 700 militaires français y sont déployés.\n\nIl a appelé au déploiement d'une **« nouvelle mission multinationale »** pour éviter un « vide sécuritaire » après le départ de la Finul. Il dit avancer sur cette idée avec ses « partenaires internationaux », sans donner de détails, selon franceinfo.\n\nLa Finul, qui compte des militaires d'une cinquantaine de nationalités, doit plier bagage d'ici la fin de 2027. Une résolution de l'ONU adoptée le 18 décembre lui laisse poursuivre certaines missions en 2027, mais franceinfo parle d'une solution provisoire.\n\nLe président a insisté sur le retrait des soldats israéliens du sud du Liban et sur le désarmement du Hezbollah, « condition d'une sécurité durable ». Ces mesures sont prévues par l'accord de juin entre Israël et le Liban, dont l'application patine : Israël lie son retrait au désarmement du Hezbollah, que celui-ci refuse.\n\nMardi 22 décembre, Emmanuel Macron doit déposer une gerbe en hommage aux soldats morts au Liban, puis être reçu à Beyrouth par le président Joseph Aoun avant de rentrer à Paris.",
+      "pour_comprendre": "La **Finul** est la force de l'ONU déployée depuis 1978 dans le sud du Liban pour surveiller les hostilités avec Israël. Elle compte environ 7 500 membres venus de près de 50 pays. Washington et Israël veulent son retrait progressif. Emmanuel Macron fête chaque année Noël avec des troupes françaises à l'étranger ; son mandat s'achève en mai 2027.",
       "citations": [],
       "candidats": [],
       "dossiers": [
         "israel-gaza-liban"
       ],
       "sources": [
+        {
+          "nom": "franceinfo — Au Liban, Emmanuel Macron appelle au déploiement d'une « nouvelle mission multinationale » après la Finul",
+          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_8339099.html",
+          "date": "2026-12-21"
+        },
         {
           "nom": "franceinfo — Les Casques bleus français se préparent à quitter le sud du Liban",
           "url": "https://www.franceinfo.fr/monde/proche-orient/liban/les-casques-bleus-francais-se-preparent-a-quitter-le-sud-du-liban_8338814.html",
@@ -30,12 +221,12 @@
           "date": "2026-12-20"
         },
         {
-          "nom": "Le Figaro (AFP) — Liban : le premier ministre appelle à l'unité après la mort d'un partisan du Hezbollah",
+          "nom": "Le Figaro (AFP) — Liban : le premier ministre appelle à l'unité après la mort d'un partisan du Hezbollah",
           "url": "https://www.lefigaro.fr/international/liban-le-premier-ministre-appelle-a-l-unite-apres-la-mort-d-un-partisan-du-hezbollah-20261220",
           "date": "2026-12-20"
         }
       ],
-      "publie_le": "2026-12-21T19:00:00+01:00",
+      "publie_le": "2026-12-21T21:18:00+01:00",
       "image": {
         "type": "photo",
         "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-21-macron-liban-noel.jpg",
@@ -46,17 +237,17 @@
         "cadrage": 0.17
       },
       "nouveau": false,
-      "edition_id": "2026-12-21-1955",
+      "edition_id": "2026-12-22-0655",
       "partie": "monde"
     },
     {
       "id": "2026-12-21-kessaci-ecologistes",
       "rubrique": "campagne",
-      "importance": 1,
+      "importance": 2,
       "titre": "Amine Kessaci quitte la direction des Écologistes après l'accord avec La France insoumise",
       "chapo": "Le militant marseillais anti-narcotrafic refuse l'alliance conclue par son parti avec Jean-Luc Mélenchon. La trésorière Samia Lakehal part aussi.",
-      "resume": "« Je préfère renoncer à une fonction que de renoncer à mes convictions. » Lundi 21 décembre, **Amine Kessaci a démissionné de son poste de porte-parole national** des Écologistes, sur le réseau X.\n\nIl refuse l'accord conclu par la patronne du parti, Marine Tondelier, avec La France insoumise pour la présidentielle. « Je respecte cette décision collective, mais je ne peux ni la partager ni l'incarner », écrit cet adjoint au maire de Marseille.\n\nIl avait été désigné co-porte-parole le 26 octobre avec 79 % des suffrages exprimés. Les adhérents du parti s'étaient prononcés à **67 % le 13 décembre** pour une coalition avec Jean-Luc Mélenchon, selon 20 Minutes.\n\nLa trésorière **Samia Lakehal quitte aussi** la direction, en disant ne plus reconnaître « les valeurs d'indépendance, de pluralisme et d'exigence démocratique » du parti.\n\nAmine Kessaci doit rencontrer Raphaël Glucksmann, candidat du PS et de Place publique, attendu à Marseille. Rien ne dit à ce stade que cette rencontre vaudra ralliement.",
-      "pour_comprendre": "Les Écologistes (ex-EELV) sont dirigés par Marine Tondelier. Amine Kessaci est devenu une figure de la lutte contre le narcotrafic après l'assassinat de deux de ses frères, en 2020 et en novembre 2025. Il vit sous protection policière. Il dit rester « un homme de gauche » et « profondément écologiste ».",
+      "resume": "« Je préfère renoncer à une fonction que de renoncer à mes convictions. » Lundi 21 décembre, **Amine Kessaci a démissionné de son poste de porte-parole national** des Écologistes, sur le réseau X.\n\nIl refuse l'accord conclu par la patronne du parti, Marine Tondelier, avec La France insoumise pour la présidentielle. « Je respecte cette décision collective, mais je ne peux ni la partager ni l'incarner », écrit cet adjoint au maire de Marseille.\n\nIl avait été désigné co-porte-parole le 26 octobre avec 79 % des suffrages exprimés. Les adhérents du parti s'étaient prononcés à **67 % le 13 décembre** pour une coalition avec Jean-Luc Mélenchon, selon 20 Minutes.\n\nLa trésorière **Samia Lakehal quitte aussi** la direction, en disant ne plus reconnaître « les valeurs d'indépendance, de pluralisme et d'exigence démocratique » du parti.\n\nAmine Kessaci doit rencontrer Raphaël Glucksmann, candidat du PS et de Place publique, attendu à Marseille. Rien ne dit à ce stade que cette rencontre vaudra ralliement.",
+      "pour_comprendre": "Les Écologistes (ex-EELV) sont dirigés par Marine Tondelier. Amine Kessaci est devenu une figure de la lutte contre le narcotrafic après l'assassinat de deux de ses frères, en 2020 et en novembre 2025. Il vit sous protection policière. Il dit rester « un homme de gauche » et « profondément écologiste ».",
       "citations": [
         {
           "texte": "Je préfère renoncer à une fonction que de renoncer à mes convictions",
@@ -76,7 +267,7 @@
       "dossiers": [],
       "sources": [
         {
-          "nom": "franceinfo — « Je préfère renoncer à une fonction qu'à mes convictions »",
+          "nom": "franceinfo — « Je préfère renoncer à une fonction qu'à mes convictions »",
           "url": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html",
           "date": "2026-12-21"
         },
@@ -87,8 +278,8 @@
         }
       ],
       "publie_le": "2026-12-21T17:44:09+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-21-1955",
+      "nouveau": false,
+      "edition_id": "2026-12-22-0655",
       "partie": "presidentielle"
     },
     {
@@ -134,11 +325,11 @@
       "id": "2026-12-21-soudan-nyala-drone",
       "rubrique": "monde",
       "region": "Afrique",
-      "importance": 1,
-      "titre": "Soudan : une frappe de drone fait au moins 43 morts à Nyala, selon MSF",
+      "importance": 2,
+      "titre": "Soudan : une frappe de drone fait au moins 43 morts à Nyala, selon MSF",
       "chapo": "Le Conseil de sécurité de l'ONU se réunit lundi sur la guerre, qui s'étend à l'État du Nil Bleu, sans cessez-le-feu en vue.",
       "resume": "Une frappe de drone a tué **au moins 43 civils** dans la région du Darfour-Sud, selon Médecins sans frontières. Elle a visé un terrain de football d'un camp de déplacés à Nyala, ville contrôlée par les paramilitaires des Forces de soutien rapide (FSR).\n\nLe groupe de défense des droits Emergency Lawyers attribue la frappe à **l'armée soudanaise**, rapporte Al Jazeera.\n\nSelon l'ONU, les combats s'étendent à l'**État du Nil Bleu**, les frappes de drones font des victimes civiles à travers le pays et les tensions avec l'Éthiopie voisine s'accentuent.\n\nLe Conseil de sécurité se réunit lundi 21 décembre. Les efforts pour obtenir un cessez-le-feu restent au point mort et la famine persiste dans certaines régions.\n\nAl Jazeera titre par ailleurs sur l'effondrement d'une mine d'or au Soudan qui a fait au moins 30 morts.",
-      "pour_comprendre": "Depuis 2023, l'armée soudanaise et les Forces de soutien rapide se disputent le pouvoir. Les bilans viennent d'ONG et de l'ONU : ils sont difficiles à vérifier sur place.",
+      "pour_comprendre": "Depuis 2023, l'armée soudanaise et les Forces de soutien rapide se disputent le pouvoir. Les bilans viennent d'ONG et de l'ONU : ils sont difficiles à vérifier sur place.",
       "citations": [],
       "candidats": [],
       "dossiers": [],
@@ -149,7 +340,7 @@
           "date": "2026-12-21"
         },
         {
-          "nom": "ONU Info — Conseil de sécurité : au Soudan, la guerre gagne du terrain",
+          "nom": "ONU Info — Conseil de sécurité : au Soudan, la guerre gagne du terrain",
           "url": "https://news.un.org/feed/view/fr/story/2026/12/1160047",
           "date": "2026-12-21"
         }
@@ -163,19 +354,19 @@
         "licence": "domaine public",
         "page": "https://commons.wikimedia.org/wiki/File:Darfur_IDPs_1_camp.jpg"
       },
-      "nouveau": true,
-      "edition_id": "2026-12-21-1955",
+      "nouveau": false,
+      "edition_id": "2026-12-22-0655",
       "partie": "monde"
     },
     {
       "id": "2026-12-21-serbie-explosion-usine",
       "rubrique": "monde",
       "region": "Europe",
-      "importance": 2,
-      "titre": "Serbie : après l'explosion d'une usine d'armement, des enquêteurs européens arrivent et le renseignement américain évoque la Russie",
+      "importance": 3,
+      "titre": "Serbie : après l'explosion d'une usine d'armement, des enquêteurs européens arrivent et le renseignement américain évoque la Russie",
       "chapo": "L'explosion du 12 décembre près de Belgrade a fait 16 morts. Une équipe d'Eurojust aide la justice serbe, tandis que Moscou nie toute implication.",
       "resume": "L'explosion survenue le **12 décembre** dans une usine de munitions de Barič, près de Belgrade, a fait **16 morts** et plus de 1 700 blessés, selon la BBC. Une équipe d'Eurojust, l'agence européenne de coopération judiciaire, doit arriver en Serbie lundi 21 décembre pour aider les procureurs serbes.\n\nLe New York Times cite des responsables américains selon lesquels le renseignement américain **soupçonne le service de renseignement militaire russe**. Moscou a déjà démenti. Une porte-parole russe s'est dite scandalisée par l'idée d'un lien russe, rapporte la BBC.\n\nLe journal écrit aussi que des usines serbes envoient discrètement des armes à des intermédiaires européens, pour l'Ukraine. Le gouvernement serbe n'a pas commenté ce reportage.\n\nLe procureur Branko Stamenkovic dit que **toutes les pistes restent ouvertes**. Le président par intérim, Aleksandar Čupić, indique que les procureurs ne sont entrés sur le site que jeudi. Un nouveau gouvernement doit être nommé cette semaine et une présidentielle se tient le week-end prochain.",
-      "pour_comprendre": "Plusieurs services de renseignement européens ont averti que la Russie préparait des attaques contre des usines d'armement qui approvisionnent l'Ukraine, selon la BBC. La cause de l'explosion de Barič n'est **pas établie** : les enquêteurs examinent le site et comparent avec d'autres sabotages et attaques de drones en Europe.",
+      "pour_comprendre": "Plusieurs services de renseignement européens ont averti que la Russie préparait des attaques contre des usines d'armement qui approvisionnent l'Ukraine, selon la BBC. La cause de l'explosion de Barič n'est **pas établie** : les enquêteurs examinent le site et comparent avec d'autres sabotages et attaques de drones en Europe.",
       "citations": [],
       "candidats": [],
       "dossiers": [
@@ -188,7 +379,7 @@
           "date": "2026-12-21"
         },
         {
-          "nom": "franceinfo — Explosions en Serbie : la Russie pointée du doigt",
+          "nom": "franceinfo — Explosions en Serbie : la Russie pointée du doigt",
           "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosions-en-serbie-la-russie-pointee-du-doigt_8338359.html",
           "date": "2026-12-21"
         }
@@ -203,7 +394,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:Students_preparing_donations_for_Baric_Port_of_Belgrade_2.jpg"
       },
       "nouveau": false,
-      "edition_id": "2026-12-21-1955",
+      "edition_id": "2026-12-22-0655",
       "partie": "monde"
     },
     {
@@ -232,6 +423,44 @@
       "publie_le": "2026-12-21T11:09:44+01:00",
       "nouveau": false,
       "edition_id": "2026-12-21-1155",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-20-dates-presidentielle-decision",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Dates de la présidentielle : des sénateurs centristes veulent aussi faciliter le vote à distance",
+      "chapo": "Le gouvernement doit encore choisir entre les 18 avril et 2 mai, ou les 11 et 25 avril. Le patron des sénateurs UDI propose d'avancer le scrutin et de permettre le vote à distance.",
+      "resume": "Laurent Nuñez, ministre de l'Intérieur, a annoncé dimanche 20 décembre que la décision sur les dates de l'élection présidentielle serait prise **dans les jours qui viennent**.\n\nLes dates actuellement prévues sont **le 18 avril pour le premier tour et le 2 mai pour le second**, au lendemain des défilés du 1er-Mai. Plusieurs candidats souhaitent les avancer aux 11 et 25 avril.\n\nMardi 15 décembre, à la demande d'Emmanuel Macron, le ministre a reçu les partis. Il a ensuite « rendu compte » au chef de l'État, qui « prend sa décision ». Selon lui, une majorité des partis demande d'avancer le scrutin.\n\nChaque option a ses limites, dit Laurent Nuñez. Avec les 11 et 25 avril, le temps entre le second tour et la passation de pouvoir serait plus long qu'avant : « On n'a jamais dépassé dix jours sur ces trois derniers scrutins présidentiels. » Un second tour le 2 mai serait « plus confortable » : une seule zone de vacances scolaires, contre deux le 25 avril.\n\nLe décret qui convoque les électeurs et fixe définitivement la date doit être publié **dix semaines avant le premier tour**.\n\nDimanche 20 décembre, Hervé Marseille, chef du groupe UDI au Sénat, a jugé sur RTL (Le Grand jury) qu'il serait judicieux d'**avancer les deux tours aux 11 et 25 avril**, selon 20 Minutes. Ces dates tombent pendant les vacances de printemps de la zone A, et la zone C serait en congés pour le premier tour.\n\nLes sénateurs centristes veulent donc plancher sur un **vote à distance**. Hervé Marseille évoque plutôt un scénario comme celui du Covid, avec une « double procuration », qu'une proposition de loi, « compliquée » à mettre en place.",
+      "pour_comprendre": "L'élection présidentielle se joue en deux tours, à deux semaines d'intervalle : le premier choisit les deux finalistes, le second désigne le président. Le mandat d'Emmanuel Macron s'achève le 14 mai 2027, quelle que soit la date du vote.",
+      "citations": [
+        {
+          "texte": "On n'a jamais dépassé dix jours sur ces trois derniers scrutins présidentiels",
+          "auteur": "Laurent Nuñez, ministre de l'Intérieur",
+          "source": {
+            "nom": "Le Figaro (avec l'AFP) — Dates de la présidentielle : « La décision sera prise dans les jours qui viennent », affirme Laurent Nuñez",
+            "url": "https://www.lefigaro.fr/elections/presidentielles/modalites/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-affirme-laurent-nunez-20261220",
+            "date": "2026-12-20"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec l'AFP) — Dates de la présidentielle : « La décision sera prise dans les jours qui viennent », affirme Laurent Nuñez",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/modalites/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-affirme-laurent-nunez-20261220",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "20 Minutes — Pourrons-nous voter pour la présidentielle depuis un lieu de vacances ?",
+          "url": "https://www.20minutes.fr/politique/4271373-20261221-presidentielle-2027-voter-lieu-vacances-senateurs-centristes-planchent-projet-loi",
+          "date": "2026-12-21"
+        }
+      ],
+      "publie_le": "2026-12-21T11:09:00+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-22-0655",
       "partie": "presidentielle"
     },
     {
@@ -340,8 +569,8 @@
       "importance": 2,
       "titre": "Marine Le Pen veut que la Cour de cassation se prononce avant l'examen de son pourvoi sur une possible inéligibilité",
       "chapo": "La candidate du Rassemblement national demande un avis préalable sur un point qui divise les juristes. Son pourvoi sera examiné le 4 mars 2027.",
-      "resume": "Marine Le Pen va demander à la Cour de cassation de rendre un **avis avant l'examen de son pourvoi**, selon l'éditorial politique de franceinfo, lundi 21 décembre. La question porte sur un point annexe, pas sur le fond de l'affaire des assistants d'eurodéputés du Front national.\n\nSi la Cour de cassation annulait sa condamnation en appel, la peine d'inéligibilité prononcée en première instance s'appliquerait-elle de nouveau en attendant un troisième procès ? Les juristes sont divisés, rapporte franceinfo.\n\nMarine Le Pen veut une réponse **avant le 4 mars**, pour pouvoir retirer son pourvoi si sa candidature était menacée, indique Public Sénat. Selon franceinfo, une telle demande doit en principe venir d'une autre institution judiciaire, pas du justiciable.\n\nLa Cour de cassation a jugé irrecevable mercredi 16 décembre la question prioritaire de constitutionnalité qu'elle avait posée. Le pourvoi sera examiné **le 4 mars 2027**, et la décision rendue environ quatre semaines plus tard, avant le premier tour.",
-      "pour_comprendre": "Marine Le Pen a été condamnée en appel en juillet 2026, dans l'affaire des assistants d'eurodéputés du FN, à trois ans de prison dont un an ferme aménageable, 100 000 euros d'amende et **45 mois d'inéligibilité**, dont 15 mois ferme. Son pourvoi en cassation suspend la peine : elle reste présumée innocente jusqu'à l'arrêt de la Cour de cassation.\n\nLa Cour de cassation ne rejuge pas les faits : elle vérifie que la loi a été bien appliquée. Elle peut rejeter le pourvoi, ce qui rend la condamnation définitive, ou casser l'arrêt, ce qui ouvre un nouveau procès en appel.",
+      "resume": "Marine Le Pen va demander à la Cour de cassation de rendre un **avis avant l'examen de son pourvoi**, selon l'éditorial politique de franceinfo, lundi 21 décembre. La question porte sur un point annexe, pas sur le fond de l'affaire des assistants d'eurodéputés du Front national.\n\nSi la Cour de cassation annulait sa condamnation en appel, la peine d'inéligibilité prononcée en première instance s'appliquerait-elle de nouveau en attendant un troisième procès ? Les juristes sont divisés, rapporte franceinfo.\n\nMarine Le Pen veut une réponse **avant le 4 mars**, pour pouvoir retirer son pourvoi si sa candidature était menacée, indique Public Sénat. Selon franceinfo, une telle demande doit en principe venir d'une autre institution judiciaire, pas du justiciable.\n\nLa Cour de cassation a jugé irrecevable mercredi 16 décembre la question prioritaire de constitutionnalité qu'elle avait posée. Le pourvoi sera examiné **le 4 mars 2027**, et la décision rendue environ quatre semaines plus tard, avant le premier tour.",
+      "pour_comprendre": "Marine Le Pen a été condamnée en appel en juillet 2026, dans l'affaire des assistants d'eurodéputés du FN, à trois ans de prison dont un an ferme aménageable, 100 000 euros d'amende et **45 mois d'inéligibilité**, dont 15 mois ferme. Son pourvoi en cassation suspend la peine : elle reste présumée innocente jusqu'à l'arrêt de la Cour de cassation.\n\nLa Cour de cassation ne rejuge pas les faits : elle vérifie que la loi a été bien appliquée. Elle peut rejeter le pourvoi, ce qui rend la condamnation définitive, ou casser l'arrêt, ce qui ouvre un nouveau procès en appel.",
       "citations": [],
       "candidats": [
         "marine-le-pen"
@@ -349,24 +578,54 @@
       "dossiers": [],
       "sources": [
         {
-          "nom": "franceinfo — Édito : le nouveau coup de pression de Marine Le Pen sur la justice",
+          "nom": "franceinfo — Édito : le nouveau coup de pression de Marine Le Pen sur la justice",
           "url": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-le-nouveau-coup-de-pression-de-marine-le-pen-sur-la-justice_8314701.html",
           "date": "2026-12-21"
         },
         {
-          "nom": "Public Sénat — Affaire des assistants parlementaires du FN : la Cour de cassation rejette la question prioritaire de constitutionnalité",
+          "nom": "Public Sénat — Affaire des assistants parlementaires du FN : la Cour de cassation rejette la question prioritaire de constitutionnalité",
           "url": "https://www.publicsenat.fr/actualites/politique/affaire-des-assistants-parlementaires-du-fn-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite",
           "date": "2026-12-16"
         },
         {
-          "nom": "franceinfo — Marine Le Pen peut-elle être écartée de la présidentielle 2027 ? Les scénarios qui attendent la candidate",
+          "nom": "franceinfo — Marine Le Pen peut-elle être écartée de la présidentielle 2027 ? Les scénarios qui attendent la candidate",
           "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/si-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-se-tient-le-4-mars-2027-que-peut-il-se-passer-pour-la-candidate-du-rn-a-la-presidentielle_8325306.html",
           "date": "2026-12-11"
         }
       ],
       "publie_le": "2026-12-21T09:02:48+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-21-1955",
+      "edition_id": "2026-12-22-0655",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-22-lisnard-assurance-maladie",
+      "rubrique": "programme",
+      "importance": 2,
+      "titre": "Assurance maladie : David Lisnard veut s'inspirer du modèle néerlandais",
+      "chapo": "Le candidat propose de laisser chacun choisir entre la Sécurité sociale et un assureur privé. Que fait-on aux Pays-Bas, et en quoi son projet diffère-t-il ?",
+      "resume": "David Lisnard, maire de Cannes et candidat à la présidentielle, veut **mettre la Sécurité sociale en concurrence** sur le modèle des Pays-Bas, selon son site de campagne cité par Public Sénat.\n\nSon idée : un panier de soins obligatoire qu'aucun organisme ne pourrait refuser de rembourser. Chacun garderait la Sécurité sociale, avec une complémentaire, ou choisirait une assurance maladie privée.\n\nAux Pays-Bas, depuis la réforme de 2006, l'État définit un panier de soins de base et chaque assuré le couvre auprès d'un assureur privé, qui doit accepter tout le monde. En 2026, la prime moyenne est de **1 884 euros par an**, soit 157 euros par mois, et une franchise annuelle de 385 euros s'ajoute, selon Public Sénat qui cite le gouvernement néerlandais.\n\nLe projet français diffère sur deux points, d'après Public Sénat : la prime serait liée aux revenus, et il ne prévoit pas de franchise. Selon l'OCDE, les dépenses de santé représentent 10 % du PIB aux Pays-Bas, contre 11,5 % en France.\n\nDavid Lisnard affirme que la concurrence évite le « double guichet », coûteux en frais de gestion. Brigitte Dormont, économiste de la santé, doute, auprès de l'AFP, de cet effet. Elle cite la Drees : les frais de gestion représentent **21 % des prestations** pour les complémentaires, contre 3 % pour la Sécurité sociale.\n\nUn reportage de franceinfo aux Pays-Bas rapporte que les patients interrogés se disent globalement satisfaits, malgré des cotisations élevées.",
+      "pour_comprendre": "En France, la Sécurité sociale rembourse environ 70 % des soins, et les complémentaires santé, des assureurs privés, 12,3 % (chiffres de la Drees cités par Public Sénat). Le projet de David Lisnard changerait **qui rembourse les soins de base**.",
+      "citations": [],
+      "candidats": [
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Public Sénat — Assurance-maladie : comment fonctionne le modèle néerlandais qui inspire David Lisnard ?",
+          "url": "https://www.publicsenat.fr/actualites/sante/assurance-maladie-comment-fonctionne-le-modele-neerlandais-qui-inspire-david-lisnard",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "franceinfo — « C'est cher mais ça fonctionne bien » : à la découverte du système néerlandais de sécurité sociale, vanté par David Lisnard",
+          "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-c-est-cher-mais-ca-fonctionne-bien-a-la-decouverte-du-systeme-neerlandais-de-securite-sociale-vante-par-david-lisnard_8314608.html",
+          "date": "2026-12-21"
+        }
+      ],
+      "publie_le": "2026-12-21T07:00:00+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-22-0655",
       "partie": "presidentielle"
     },
     {
@@ -429,10 +688,10 @@
       "id": "2026-12-21-sondage-harris-melenchon-lisnard",
       "rubrique": "sondage",
       "importance": 1,
-      "titre": "Sondage Toluna Harris Interactive : Marine Le Pen en tête, Mélenchon et Lisnard au coude à coude",
+      "titre": "Sondage Toluna Harris Interactive : Marine Le Pen en tête, Mélenchon et Lisnard au coude à coude",
       "chapo": "Publié dimanche 20 décembre pour M6, RTL et L'Express, ce sondage place Jean-Luc Mélenchon et David Lisnard à moins de deux points l'un de l'autre. Le détail des hypothèses testées n'est pas encore consulté.",
-      "resume": "**Marine Le Pen** recueillerait **31 à 32 %** des intentions de vote au premier tour, selon la configuration testée, d'après un sondage Toluna Harris Interactive pour M6, RTL et L'Express publié dimanche 20 décembre, rapporté par 20 Minutes.\n\nJean-Luc Mélenchon réunit **entre 18 et 19 %**, David Lisnard **entre 17 et 18 %**, selon les hypothèses. Les deux sont au coude à coude pour la deuxième place.\n\nQuand Édouard Philippe est testé comme candidat du bloc central, sans Gabriel Attal ni Bruno Retailleau, il recueille **8 %**. Raphaël Glucksmann recueille 10 %.\n\nSelon 20 Minutes, ces chiffres sont stables par rapport aux précédents sondages de l'institut. Le précédent, du 2 et 3 décembre, donnait 31 % à Marine Le Pen, 17 % à Jean-Luc Mélenchon et 16 % à David Lisnard.\n\nNous n'avons pas encore lu la notice : échantillon, dates de terrain et marge d'erreur seront ajoutés avec le sondage quand elle sera consultée. Un sondage est une photographie à un instant donné, pas une prévision.",
-      "pour_comprendre": "Un sondage d'intentions de vote interroge un échantillon de personnes sur leur choix « si le premier tour avait lieu dimanche prochain ». Les résultats changent selon les candidats testés : c'est pourquoi les instituts publient plusieurs hypothèses. Le premier tour est prévu le **18 avril 2027**, sauf changement de date.",
+      "resume": "**Marine Le Pen** recueillerait **31 à 32 %** des intentions de vote au premier tour, selon la configuration testée, d'après un sondage Toluna Harris Interactive pour M6, RTL et L'Express publié dimanche 20 décembre, rapporté par 20 Minutes.\n\nJean-Luc Mélenchon réunit **entre 18 et 19 %**, David Lisnard **entre 17 et 18 %**, selon les hypothèses. Les deux sont au coude à coude pour la deuxième place.\n\nQuand Édouard Philippe est testé comme candidat du bloc central, sans Gabriel Attal ni Bruno Retailleau, il recueille **8 %**. Raphaël Glucksmann recueille 10 %.\n\nSelon 20 Minutes, ces chiffres sont stables par rapport aux précédents sondages de l'institut. Le précédent, du 2 et 3 décembre, donnait 31 % à Marine Le Pen, 17 % à Jean-Luc Mélenchon et 16 % à David Lisnard.\n\nNous n'avons pas encore lu la notice : échantillon, dates de terrain et marge d'erreur seront ajoutés avec le sondage quand elle sera consultée. Un sondage est une photographie à un instant donné, pas une prévision.",
+      "pour_comprendre": "Un sondage d'intentions de vote interroge un échantillon de personnes sur leur choix « si le premier tour avait lieu dimanche prochain ». Les résultats changent selon les candidats testés : c'est pourquoi les instituts publient plusieurs hypothèses. Le premier tour est prévu le **18 avril 2027**, sauf changement de date.",
       "citations": [],
       "candidats": [
         "marine-le-pen",
@@ -444,30 +703,30 @@
       "dossiers": [],
       "sources": [
         {
-          "nom": "20 Minutes — Présidentielle 2027 : Philippe tacle LFI et le RN, Mélenchon et Lisnard toujours au coude à coude",
+          "nom": "20 Minutes — Présidentielle 2027 : Philippe tacle LFI et le RN, Mélenchon et Lisnard toujours au coude à coude",
           "url": "https://www.20minutes.fr/politique/4271182-20261220-presidentielle-2027-philippe-tacle-lfi-rn-melenchon-lisnard-toujours-coude-coude",
           "date": "2026-12-20"
         }
       ],
       "publie_le": "2026-12-20T21:04:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-21-1955",
+      "edition_id": "2026-12-22-0655",
       "partie": "presidentielle"
     },
     {
       "id": "2026-12-21-philippe-deux-machoires",
       "rubrique": "discours",
       "importance": 2,
-      "titre": "Édouard Philippe renvoie LFI et le RN dos à dos : « les deux mâchoires du même étau »",
-      "chapo": "Dans La Tribune Dimanche, le candidat d'Horizon répond aussi à David Lisnard, qui jugeait LFI « le plus dangereux et liberticide des extrémismes ».",
-      "resume": "« Ce sont les deux mâchoires d'un même étau. Entre ces deux mâchoires, il y a des Français. Et il y a la France. » Interrogé par La Tribune Dimanche, **Édouard Philippe met sur le même plan le RN et LFI**.\n\nSelon lui, les deux partis « ont des cultures, des propositions différentes, mais ils partagent la même volonté de casser l'Europe, de lâcher l'Ukraine, de remettre en question l'économie de marché ».\n\nIl était interrogé sur la sortie de David Lisnard, qui avait estimé la semaine précédente que LFI était « le plus dangereux et liberticide des extrémismes ». **L'ancien Premier ministre répond** : « Ce genre de hiérarchie exprime une ambiguïté vis-à-vis de l'extrême droite. »\n\nSur sa propre campagne, il dit : « J'ai trois mois pour démontrer ma capacité à rompre. » Dans le sondage Toluna Harris Interactive du 20 décembre, il recueille 8 % dans l'hypothèse où il est le candidat du bloc central.",
+      "titre": "Édouard Philippe renvoie LFI et le RN dos à dos : « les deux mâchoires du même étau »",
+      "chapo": "Dans La Tribune Dimanche, le candidat d'Horizon répond aussi à David Lisnard, qui jugeait LFI « le plus dangereux et liberticide des extrémismes ».",
+      "resume": "« Ce sont les deux mâchoires d'un même étau. Entre ces deux mâchoires, il y a des Français. Et il y a la France. » Interrogé par La Tribune Dimanche, **Édouard Philippe met sur le même plan le RN et LFI**.\n\nSelon lui, les deux partis « ont des cultures, des propositions différentes, mais ils partagent la même volonté de casser l'Europe, de lâcher l'Ukraine, de remettre en question l'économie de marché ».\n\nIl était interrogé sur la sortie de David Lisnard, qui avait estimé la semaine précédente que LFI était « le plus dangereux et liberticide des extrémismes ». **L'ancien Premier ministre répond** : « Ce genre de hiérarchie exprime une ambiguïté vis-à-vis de l'extrême droite. »\n\nSur sa propre campagne, il dit : « J'ai trois mois pour démontrer ma capacité à rompre. » Dans le sondage Toluna Harris Interactive du 20 décembre, il recueille 8 % dans l'hypothèse où il est le candidat du bloc central.",
       "pour_comprendre": "Édouard Philippe, ancien Premier ministre, est candidat à la présidentielle pour son parti, Horizon. David Lisnard, maire de Cannes, est lui aussi candidat. Les deux se disputent l'électorat de droite et du centre, ce qui explique cet échange public.",
       "citations": [
         {
           "texte": "Ce sont les deux mâchoires d'un même étau. Entre ces deux mâchoires, il y a des Français. Et il y a la France.",
           "auteur": "Édouard Philippe",
           "source": {
-            "nom": "20 Minutes — Présidentielle 2027 : Philippe tacle LFI et le RN (propos recueillis par La Tribune Dimanche)",
+            "nom": "20 Minutes — Présidentielle 2027 : Philippe tacle LFI et le RN (propos recueillis par La Tribune Dimanche)",
             "url": "https://www.20minutes.fr/politique/4271182-20261220-presidentielle-2027-philippe-tacle-lfi-rn-melenchon-lisnard-toujours-coude-coude",
             "date": "2026-12-20"
           }
@@ -480,14 +739,14 @@
       "dossiers": [],
       "sources": [
         {
-          "nom": "20 Minutes — Présidentielle 2027 : Philippe tacle LFI et le RN, Mélenchon et Lisnard toujours au coude à coude",
+          "nom": "20 Minutes — Présidentielle 2027 : Philippe tacle LFI et le RN, Mélenchon et Lisnard toujours au coude à coude",
           "url": "https://www.20minutes.fr/politique/4271182-20261220-presidentielle-2027-philippe-tacle-lfi-rn-melenchon-lisnard-toujours-coude-coude",
           "date": "2026-12-20"
         }
       ],
       "publie_le": "2026-12-20T21:04:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-21-1955",
+      "edition_id": "2026-12-22-0655",
       "partie": "presidentielle"
     },
     {
@@ -572,93 +831,6 @@
       "nouveau": false,
       "edition_id": "2026-12-21-0655",
       "partie": "monde"
-    },
-    {
-      "id": "2026-12-20-attentat-dejoue-lfi",
-      "rubrique": "campagne",
-      "importance": 2,
-      "titre": "Projet d'attentat déjoué : deux jeunes mis en examen, le siège de La France insoumise parmi les cibles",
-      "chapo": "Le procureur national antiterroriste précise lundi 21 décembre que le passage à l'acte n'était « pas imminent ». La France insoumise regrette de ne pas avoir été prévenue.",
-      "resume": "Deux jeunes de 17 et 18 ans ont été **mis en examen** pour « association de malfaiteurs terroriste ». Ils sont soupçonnés d'avoir élaboré un projet d'attaque contre des personnalités politiques et des médias. L'information, révélée par Le Monde et TF1-LCI, a été confirmée dimanche 20 décembre par le ministre de l'Intérieur, Laurent Nuñez.\n\nLundi 21 décembre sur franceinfo, le procureur national antiterroriste, Olivier Christen, précise que le passage à l'acte **n'était pas « imminent »** au moment de l'arrestation, le 18 novembre, mais « était envisageable à relativement court terme ». Il y avait « certains éléments de préparation », dit-il : des échanges entre les suspects et des objets en leur possession.\n\nDe la poudre de **ricine**, un poison, et une imprimante 3D ont été retrouvées lors des perquisitions, selon une source proche de l'enquête citée par franceinfo. Selon Le Monde, les suspects envisageaient d'envoyer des enveloppes contenant ce poison au siège de La France insoumise (LFI).\n\nPour le procureur, « il n'y a pas eu réellement de cible précise » : il n'y a eu ni repérage, ni filature, ni recherche d'adresses. Les suspects contestent l'idée d'un passage à l'acte, mais pas forcément les propos tenus entre eux.\n\nCôté LFI, le député Éric Coquerel dit que son parti n'a « pas pu assurer la sécurité » de son local et annonce que **l'avocat du parti demandera à consulter le dossier**. L'eurodéputée Manon Aubry reproche à Laurent Nuñez de minimiser les menaces. Le ministre répond qu'« on n'a pas à prévenir toutes les personnes qui ont été concernées » et ne voit pas de raison de relever le niveau de sécurité.",
-      "pour_comprendre": "Le Pnat est le parquet spécialisé dans les affaires de terrorisme. Une **mise en examen** n'est pas une condamnation : les deux suspects sont présumés innocents et la procédure ne fait que commencer.\n\nPar « nihilisme violent », Laurent Nuñez désigne de jeunes gens isolés, nourris de réseaux sociaux, qui adhèrent à des thèses prônant la violence. Selon lui, c'est une forme de terrorisme qui commence à apparaître en France.",
-      "citations": [
-        {
-          "texte": "était envisageable à relativement court terme",
-          "auteur": "Olivier Christen, procureur national antiterroriste",
-          "source": {
-            "nom": "franceinfo — Le passage à l'acte n'était pas « imminent » mais « envisageable à relativement court terme », dit le procureur national antiterroriste",
-            "url": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-le-passage-a-l-acte-n-etait-pas-imminent-mais-etait-envisageable-a-relativement-court-terme-dit-le-procureur-national-antiterroriste_8338257.html",
-            "date": "2026-12-21"
-          }
-        },
-        {
-          "texte": "On n'a pas à prévenir toutes les personnes qui ont été concernées",
-          "auteur": "Laurent Nuñez, ministre de l'Intérieur",
-          "source": {
-            "nom": "franceinfo — Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir « à la mouvance du nihilisme violent »",
-            "url": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html",
-            "date": "2026-12-20"
-          }
-        }
-      ],
-      "candidats": [
-        "jean-luc-melenchon"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — Le passage à l'acte n'était pas « imminent » mais « envisageable à relativement court terme », dit le procureur national antiterroriste",
-          "url": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-le-passage-a-l-acte-n-etait-pas-imminent-mais-etait-envisageable-a-relativement-court-terme-dit-le-procureur-national-antiterroriste_8338257.html",
-          "date": "2026-12-21"
-        },
-        {
-          "nom": "Le Figaro (avec l'AFP) — « Il y a eu un manque » : LFI accuse Laurent Nuñez de « minimiser » les menaces la visant",
-          "url": "https://www.lefigaro.fr/politique/projet-d-attaque-visant-elus-et-medias-il-y-a-eu-un-manque-lfi-accuse-laurent-nunez-de-minimiser-les-menaces-la-visant-20261221",
-          "date": "2026-12-21"
-        },
-        {
-          "nom": "franceinfo — Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir « à la mouvance du nihilisme violent »",
-          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html",
-          "date": "2026-12-20"
-        }
-      ],
-      "publie_le": "2026-12-20T17:20:36+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-21-1955",
-      "partie": "presidentielle"
-    },
-    {
-      "id": "2026-12-20-dates-presidentielle-decision",
-      "rubrique": "campagne",
-      "importance": 2,
-      "titre": "Dates de la présidentielle : le gouvernement tranchera « dans les jours qui viennent »",
-      "chapo": "Le ministre de l'Intérieur a indiqué dimanche 20 décembre que le président de la République allait choisir entre les 18 avril et 2 mai, ou les 11 et 25 avril.",
-      "resume": "Laurent Nuñez, ministre de l'Intérieur, a annoncé dimanche 20 décembre que la décision sur les dates de l'élection présidentielle serait prise **dans les jours qui viennent**.\n\nLes dates actuellement prévues sont **le 18 avril pour le premier tour et le 2 mai pour le second**, au lendemain des défilés du 1er-Mai. Plusieurs candidats souhaitent les avancer aux 11 et 25 avril.\n\nMardi 15 décembre, à la demande d'Emmanuel Macron, le ministre a reçu les partis. Il a ensuite « rendu compte » au chef de l'État, qui « prend sa décision ». Selon lui, une majorité des partis demande d'avancer le scrutin.\n\nChaque option a ses limites, dit Laurent Nuñez. Avec les 11 et 25 avril, le temps entre le second tour et la passation de pouvoir serait plus long qu'avant : « On n'a jamais dépassé dix jours sur ces trois derniers scrutins présidentiels. » Un second tour le 2 mai serait « plus confortable » : une seule zone de vacances scolaires, contre deux le 25 avril.\n\nLe décret qui convoque les électeurs et fixe définitivement la date doit être publié **dix semaines avant le premier tour**.",
-      "pour_comprendre": "L'élection présidentielle se joue en deux tours, à deux semaines d'intervalle : le premier choisit les deux finalistes, le second désigne le président. Le mandat d'Emmanuel Macron s'achève le 14 mai 2027, quelle que soit la date du vote.",
-      "citations": [
-        {
-          "texte": "On n'a jamais dépassé dix jours sur ces trois derniers scrutins présidentiels",
-          "auteur": "Laurent Nuñez, ministre de l'Intérieur",
-          "source": {
-            "nom": "Le Figaro (avec l'AFP) — Dates de la présidentielle : « La décision sera prise dans les jours qui viennent », affirme Laurent Nuñez",
-            "url": "https://www.lefigaro.fr/elections/presidentielles/modalites/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-affirme-laurent-nunez-20261220",
-            "date": "2026-12-20"
-          }
-        }
-      ],
-      "candidats": [],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "Le Figaro (avec l'AFP) — Dates de la présidentielle : « La décision sera prise dans les jours qui viennent », affirme Laurent Nuñez",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/modalites/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-affirme-laurent-nunez-20261220",
-          "date": "2026-12-20"
-        }
-      ],
-      "publie_le": "2026-12-20T14:11:30+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-21-1955",
-      "partie": "presidentielle"
     },
     {
       "id": "2026-12-20-pigasse-renonce",
@@ -1444,41 +1616,6 @@
         }
       ],
       "publie_le": "2026-12-19T04:28:00+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-19-1155",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-19-armes-israel-7-milliards",
-      "rubrique": "monde",
-      "region": "Moyen-Orient",
-      "importance": 2,
-      "titre": "Les États-Unis autorisent près de 7 milliards de dollars de ventes d'armes à Israël",
-      "chapo": "Le département d'État a confirmé treize ventes d'armes à quatre pays, dont Israël. Une sénatrice démocrate demande de faire marche arrière.",
-      "resume": "Vendredi 18 décembre, le gouvernement américain a autorisé la vente d'armes à Israël pour près de sept milliards de dollars, selon le New York Times et la sénatrice démocrate Jeanne Shaheen, citée par l'AFP. Le département d'État a confirmé dans un communiqué treize ventes à quatre pays pour 7,7 milliards de dollars au total, en citant Israël sans préciser le montant de chaque vente.\n\nD'après le New York Times, ces ventes incluent plusieurs dizaines de milliers de bombes et des missiles. Le département d'État décrit l'une d'elles comme un soutien essentiel à la reconstitution des stocks militaires d'Israël, après des années de défense contre le Hamas, le Hezbollah et d'autres menaces soutenues par l'Iran. L'armée israélienne continue de frapper presque quotidiennement la bande de Gaza, rappelle l'AFP.\n\nJeanne Shaheen estime que l'exécutif a « attendu » la toute fin de la session parlementaire pour annoncer ces ventes, ce qui complique une opposition des élus. Tout en saluant les signes que le nouveau gouvernement israélien adoptera une approche différente à l'égard de Gaza, de la Cisjordanie et de la sécurité régionale, elle juge la livraison de dizaines de milliers de kilos de bombes offensives « prématurée » et demande de faire immédiatement marche arrière (propos rapportés en français par l'AFP).",
-      "pour_comprendre": "Les ventes d'armes américaines à l'étranger sont autorisées par le département d'État. Des élus du Congrès peuvent s'y opposer, mais le temps leur manque quand l'annonce intervient en fin de session. Israël a un nouveau Premier ministre depuis le 10 décembre, Gadi Eisenkot, qui a succédé à Benyamin Nétanyahou.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "israel-gaza-liban",
-        "etats-unis-trump"
-      ],
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-19-armes-israel-7-milliards.jpg",
-        "legende": "Un chasseur F-15I de l'armée de l'air israélienne, en 2004 (photo d'illustration)",
-        "credit": "Photo : Tech. Sgt. Kevin Gruenwald / Wikimedia Commons",
-        "licence": "domaine public",
-        "page": "https://commons.wikimedia.org/wiki/File:F-15I_Ra%27am_refule.jpg"
-      },
-      "sources": [
-        {
-          "nom": "Le Figaro (AFP) — Les États-Unis autorisent près de 7 milliards de dollars de vente d'armes à Israël",
-          "url": "https://www.lefigaro.fr/conjoncture/les-etats-unis-autorisent-pres-de-7-milliards-de-dollars-de-vente-d-armes-a-israel-20261219",
-          "date": "2026-12-19"
-        }
-      ],
-      "publie_le": "2026-12-19T04:25:17+01:00",
       "nouveau": false,
       "edition_id": "2026-12-19-1155",
       "partie": "monde"
@@ -2967,18 +3104,19 @@
   ],
   "onglets": {
     "monde": [
+      "2026-12-22-eisenkot-trump",
+      "2026-12-22-congres-puces-chine",
+      "2026-12-22-onu-pollard-interim",
       "2026-12-21-macron-liban-noel",
       "2026-12-21-liban-port-beyrouth-arrestations",
       "2026-12-21-soudan-nyala-drone",
       "2026-12-21-serbie-explosion-usine",
       "2026-12-21-turquie-dink-enquete",
       "2026-12-21-ormuz-navires-touches",
-      "2026-12-21-barrot-gaza",
-      "2026-12-21-malaisie-barisan",
-      "2026-12-20-soudan-nyala-drones",
-      "2026-12-20-liban-hezbollah-rassemblement"
+      "2026-12-21-barrot-gaza"
     ],
     "monde/Moyen-Orient": [
+      "2026-12-22-eisenkot-trump",
       "2026-12-21-macron-liban-noel",
       "2026-12-21-liban-port-beyrouth-arrestations",
       "2026-12-21-ormuz-navires-touches",
@@ -2987,28 +3125,33 @@
       "2026-12-20-jordanie-executions",
       "2026-12-20-israel-manifestation-netanyahou",
       "2026-12-20-israel-barrot-visite",
-      "2026-12-19-gaza-eisenkot-hamas",
-      "2026-12-19-armes-israel-7-milliards"
+      "2026-12-19-gaza-eisenkot-hamas"
+    ],
+    "monde/Monde": [
+      "2026-12-22-congres-puces-chine",
+      "2026-12-22-onu-pollard-interim",
+      "2026-12-19-onu-secretaire-general",
+      "2026-12-14-g20-miami"
     ],
     "presidentielle": [
+      "2026-12-20-attentat-dejoue-lfi",
       "2026-12-21-kessaci-ecologistes",
       "2026-12-21-vote-a-distance-vacances",
+      "2026-12-20-dates-presidentielle-decision",
       "2026-12-21-le-pen-avis-cassation",
+      "2026-12-22-lisnard-assurance-maladie",
       "2026-12-21-textes-avant-presidentielle",
       "2026-12-21-sondage-harris-melenchon-lisnard",
       "2026-12-21-philippe-deux-machoires",
-      "2026-12-20-attentat-dejoue-lfi",
-      "2026-12-20-dates-presidentielle-decision",
-      "2026-12-20-pigasse-renonce",
-      "2026-12-20-beaune-demission"
+      "2026-12-20-pigasse-renonce"
     ],
     "presidentielle/campagne": [
+      "2026-12-20-attentat-dejoue-lfi",
       "2026-12-21-kessaci-ecologistes",
       "2026-12-21-vote-a-distance-vacances",
+      "2026-12-20-dates-presidentielle-decision",
       "2026-12-21-le-pen-avis-cassation",
       "2026-12-21-textes-avant-presidentielle",
-      "2026-12-20-attentat-dejoue-lfi",
-      "2026-12-20-dates-presidentielle-decision",
       "2026-12-20-pigasse-renonce",
       "2026-12-20-lisnard-bayrou",
       "2026-12-20-philippe-campagne-papa",
@@ -3029,6 +3172,12 @@
       "2026-12-18-pont-crimee-attaque",
       "2026-12-17-tiktok-amende-dsa",
       "2026-12-18-vox-perquisition"
+    ],
+    "presidentielle/programme": [
+      "2026-12-22-lisnard-assurance-maladie",
+      "2026-12-18-lisnard-ars",
+      "2026-12-18-villepin-brevet-presidentiel",
+      "2026-12-14-lisnard-programme"
     ],
     "monde/Asie": [
       "2026-12-21-malaisie-barisan",
@@ -3077,15 +3226,6 @@
       "2026-12-16-cuba-prisonniers",
       "2026-12-16-pretti-agent-inculpe",
       "2026-12-15-venezuela-grace"
-    ],
-    "monde/Monde": [
-      "2026-12-19-onu-secretaire-general",
-      "2026-12-14-g20-miami"
-    ],
-    "presidentielle/programme": [
-      "2026-12-18-lisnard-ars",
-      "2026-12-18-villepin-brevet-presidentiel",
-      "2026-12-14-lisnard-programme"
     ],
     "positif": [
       "2026-12-15-ukraine-echange-prisonniers"
