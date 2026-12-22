@@ -1,14 +1,159 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-22T06:37:45+01:00",
+  "genere_le": "2026-12-22T11:34:46+01:00",
   "fenetre_jours": null,
   "max_par_onglet": 10,
   "articles": [
     {
-      "id": "2026-12-22-eisenkot-trump",
+      "id": "2026-12-22-beyrouth-port-mandats",
+      "rubrique": "monde",
+      "importance": 2,
+      "titre": "Explosion du port de Beyrouth : des hauts gradés arrêtés, un ancien Premier ministre visé par un mandat",
+      "chapo": "Plus de six ans après la catastrophe de 2020, la justice libanaise frappe pour la première fois au sommet de l'État, dont l'ancien président Michel Aoun.",
+      "resume": "Lundi 21 décembre, le juge Tarek Bitar a fait **arrêter plusieurs hauts gradés** de l'armée et des forces de sécurité. Neuf sont détenus, dont l'ancien chef de l'armée Jean Kahwaji et l'ancien chef du renseignement Camille Daher, selon franceinfo.\n\nIl a lancé un **mandat d'arrêt** par contumace contre l'ancien Premier ministre Hassan Diab, qui serait à l'étranger d'après L'Orient-Le Jour. Trois anciens ministres sont aussi visés, dont Ali Hassan Khalil et Youssef Fenianos, déjà concernés par des décisions jamais exécutées.\n\nLe juge a aussi **engagé une procédure contre l'ancien président Michel Aoun** : son dossier va devant le Parlement, qui décidera de le renvoyer ou non devant une juridiction spéciale. C'est une première au Liban.\n\nSelon Tarek Bitar, l'explosion résulte d'« une accumulation d'erreurs » et non d'un complot. Le Premier ministre Nawaf Salam a salué sur X : « Nous franchissons une étape essentielle vers la vérité et la justice. »\n\nL'explosion du 4 août 2020 a fait plus de 200 morts et plus de 6 500 blessés, selon franceinfo.",
+      "pour_comprendre": "Le 4 août 2020, du nitrate d'ammonium stocké au port de Beyrouth a explosé. L'enquête a été freinée pendant des années par des pressions politiques. Le 14 décembre 2026, le juge avait déjà convoqué 30 personnes, dont Hassan Diab, selon Al Jazeera et l'AFP.",
+      "citations": [
+        {
+          "texte": "Nous franchissons une étape essentielle vers la vérité et la justice",
+          "auteur": "Nawaf Salam, Premier ministre libanais",
+          "source": {
+            "nom": "franceinfo — Plusieurs hauts responsables libanais visés par des mandats d'arrêt",
+            "url": "https://www.franceinfo.fr/monde/proche-orient/liban/explosions-a-beyrouth/plusieurs-hauts-responsables-libanais-dont-un-ancien-premier-ministre-vises-par-des-mandats-d-arret-apres-l-explosion-au-port-de-beyrouth_8339681.html",
+            "date": "2026-12-22"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Plusieurs hauts responsables libanais visés par des mandats d'arrêt après l'explosion au port de Beyrouth",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/explosions-a-beyrouth/plusieurs-hauts-responsables-libanais-dont-un-ancien-premier-ministre-vises-par-des-mandats-d-arret-apres-l-explosion-au-port-de-beyrouth_8339681.html",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Al Jazeera — Lebanon judge summons former PM, dozens others over Beirut port blast",
+          "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast",
+          "date": "2026-12-14"
+        }
+      ],
+      "publie_le": "2026-12-22T11:01:00+01:00",
+      "region": "Moyen-Orient",
+      "image": {
+        "type": "carte",
+        "lieu": "Port de Beyrouth, Liban",
+        "lat": 33.9,
+        "lon": 35.52,
+        "zoom": 10
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-22-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-21-kessaci-ecologistes",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Amine Kessaci quitte la direction des Écologistes après l'accord avec La France insoumise",
+      "chapo": "Le militant marseillais anti-narcotrafic refuse l'alliance conclue par son parti avec Jean-Luc Mélenchon. La trésorière Samia Lakehal part aussi.",
+      "resume": "« Je préfère renoncer à une fonction que de renoncer à mes convictions. » Lundi 21 décembre, **Amine Kessaci a démissionné de son poste de porte-parole national** des Écologistes, sur le réseau X.\n\nIl refuse l'accord conclu par la patronne du parti, Marine Tondelier, avec La France insoumise pour la présidentielle. « Je respecte cette décision collective, mais je ne peux ni la partager ni l'incarner », écrit cet adjoint au maire de Marseille.\n\nLes adhérents s'étaient prononcés à **67 % le 13 décembre** pour une coalition avec Jean-Luc Mélenchon. La trésorière **Samia Lakehal quitte aussi** la direction.\n\nIl met en avant son désaccord sur l'Europe et les orientations internationales des Insoumis, et plaide pour « une Europe fédérale, ambitieuse et écologiste », rapporte LCP.\n\nSelon les informations du Monde reprises par LCP, il doit accueillir **mardi 22 décembre Raphaël Glucksmann** dans les quartiers nord de Marseille. Yannick Jadot, qui soutient Raphaël Glucksmann, a salué sa décision. Un ralliement n'est pas annoncé.",
+      "pour_comprendre": "Les Écologistes (ex-EELV) sont dirigés par Marine Tondelier. Amine Kessaci est devenu une figure de la lutte contre le narcotrafic après l'assassinat de deux de ses frères, en 2020 et en novembre 2025. Il vit sous protection policière. Il dit rester « un homme de gauche » et « profondément écologiste ».",
+      "citations": [
+        {
+          "texte": "Je préfère renoncer à une fonction que de renoncer à mes convictions",
+          "auteur": "Amine Kessaci",
+          "source": {
+            "nom": "franceinfo — Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html",
+            "date": "2026-12-21"
+          }
+        }
+      ],
+      "candidats": [
+        "marine-tondelier",
+        "jean-luc-melenchon",
+        "raphael-glucksmann"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — « Je préfère renoncer à une fonction qu'à mes convictions »",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "20 Minutes — Face à l'alliance avec LFI, Amine Kessaci claque la porte des Écologistes",
+          "url": "https://www.20minutes.fr/politique/4271505-20261221-presidentielle-2027-amine-kessaci-quitte-fonctions-porte-parole-ecologistes-apres-accord-lfi",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "LCP — Après avoir claqué la porte des Écologistes, Amine Kessaci pourrait rallier la candidature de Raphaël Glucksmann",
+          "url": "https://lcp.fr/actualites/apres-avoir-claque-la-porte-des-ecologistes-amine-kessaci-pourrait-rallier-la",
+          "date": "2026-12-22"
+        }
+      ],
+      "publie_le": "2026-12-22T09:42:00+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-22-1155",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-21-macron-liban-noel",
       "rubrique": "monde",
       "region": "Moyen-Orient",
       "importance": 1,
+      "titre": "Liban : Emmanuel Macron rend hommage aux soldats français et rencontre Joseph Aoun",
+      "chapo": "Le président français a passé Noël avec les Casques bleus, puis déposé une gerbe à Deir Kifa. Il voit mardi le président libanais pour préparer l'après-Finul.",
+      "resume": "Lundi 21 décembre, Emmanuel Macron a fêté Noël avec les Casques bleus français de la Finul, la force de l'ONU au sud du Liban. Ils doivent **commencer à partir le 31 décembre**, mais garderont certaines missions jusqu'à fin 2027, selon franceinfo.\n\nMardi 22 décembre au matin, il a **déposé une gerbe à la base de Deir Kifa** en hommage aux soldats français tués au Liban.\n\nIl est attendu à Beyrouth pour s'entretenir avec le président Joseph Aoun, qui fait face à une contestation lancée début décembre par le Hezbollah, mouvement pro-iranien. Son retour à Paris est prévu en fin d'après-midi.\n\nLundi soir, il a appelé à une **« nouvelle mission multinationale »** pour succéder à la Finul, et au respect du cessez-le-feu : désarmement du Hezbollah, retrait d'Israël du sud du Liban. « Ce conflit régional est une impasse », a-t-il prévenu.",
+      "pour_comprendre": "La **Finul** est la force de l'ONU déployée depuis 1978 dans le sud du Liban pour surveiller les hostilités avec Israël. Elle compte environ 7 500 membres venus de près de 50 pays. Washington et Israël veulent son retrait progressif. Emmanuel Macron fête chaque année Noël avec des troupes françaises à l'étranger ; son mandat s'achève en mai 2027.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — DIRECT. Emmanuel Macron au Liban : hommage aux soldats français tués, avant une rencontre avec Joseph Aoun",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "franceinfo — Au Liban, Emmanuel Macron appelle au déploiement d'une « nouvelle mission multinationale » après la Finul",
+          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_8339099.html",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "franceinfo — Les Casques bleus français se préparent à quitter le sud du Liban",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/les-casques-bleus-francais-se-preparent-a-quitter-le-sud-du-liban_8338814.html",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "20 Minutes — Un dernier Noël de président au Liban auprès des troupes pour Macron",
+          "url": "https://www.20minutes.fr/politique/4271196-20261220-emmanuel-macron-passera-dernier-noel-president-aupres-troupes-liban",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-22T09:00:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-21-macron-liban-noel.jpg",
+        "legende": "Emmanuel Macron en août 2024 (photo d'archives)",
+        "credit": "Photo : Simon Dawson / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_August_2024.jpg",
+        "cadrage": 0.17
+      },
+      "nouveau": false,
+      "edition_id": "2026-12-22-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-22-eisenkot-trump",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
       "titre": "Israël : le Premier ministre Gadi Eisenkot reçu par Donald Trump en Floride",
       "chapo": "Leur première rencontre est prévue mardi 22 décembre à Mar-a-Lago. L'Iran et Gaza sont à l'ordre du jour.",
       "resume": "**Gadi Eisenkot doit rencontrer Donald Trump mardi 22 décembre** à Mar-a-Lago, en Floride, pour une visite éclair. C'est leur première rencontre depuis son entrée en fonctions le 10 décembre, selon France 24. Lui-même parle d'une réunion « très courte et ciblée ».\n\nCet ancien chef de l'armée a succédé à Benjamin Netanyahu. Selon Al Jazeera, il dirige un gouvernement minoritaire, soutenu par 58 députés (50 contre, 11 abstentions), après des élections en octobre sans majorité de 61 sièges.\n\nPremier sujet : l'Iran. Gadi Eisenkot dit vouloir empêcher Téhéran d'obtenir l'arme nucléaire. Donald Trump a déclaré, selon Al Jazeera, que le Premier ministre avait un point de vue « très similaire » au sien sur l'Iran.\n\nSur Gaza, France 24 écrit que Gadi Eisenkot veut poursuivre la guerre jusqu'à la fin du pouvoir du Hamas, et appliquer le **plan de paix de Donald Trump, actuellement suspendu**.\n\nEn Cisjordanie, il promet de sanctionner les colons violents tout en soutenant la colonisation, que le droit international juge illégale. Au moment de la rédaction, la rencontre n'a pas encore eu lieu.",
@@ -39,8 +184,8 @@
         "lon": -80.037,
         "zoom": 9
       },
-      "nouveau": true,
-      "edition_id": "2026-12-22-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-22-1155",
       "partie": "monde"
     },
     {
@@ -77,8 +222,8 @@
         "lon": -77.009,
         "zoom": 9
       },
-      "nouveau": true,
-      "edition_id": "2026-12-22-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-22-1155",
       "partie": "monde"
     },
     {
@@ -151,7 +296,7 @@
       ],
       "publie_le": "2026-12-21T22:00:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-22-0655",
+      "edition_id": "2026-12-22-1155",
       "partie": "presidentielle"
     },
     {
@@ -186,101 +331,9 @@
         "lon": -73.968,
         "zoom": 9
       },
-      "nouveau": true,
-      "edition_id": "2026-12-22-0655",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-21-macron-liban-noel",
-      "rubrique": "monde",
-      "region": "Moyen-Orient",
-      "importance": 2,
-      "titre": "Liban : Emmanuel Macron appelle à une « nouvelle mission multinationale » après la Finul",
-      "chapo": "Lundi 21 décembre, devant les Casques bleus français de Deir Kifa, le président veut éviter un « vide sécuritaire » quand la force de l'ONU partira, d'ici fin 2027.",
-      "resume": "Lundi 21 décembre, Emmanuel Macron a fêté Noël sur la base de **Deir Kifa**, dans le sud du Liban, avec des Casques bleus français de la Finul, la force de l'ONU. Environ 700 militaires français y sont déployés.\n\nIl a appelé au déploiement d'une **« nouvelle mission multinationale »** pour éviter un « vide sécuritaire » après le départ de la Finul. Il dit avancer sur cette idée avec ses « partenaires internationaux », sans donner de détails, selon franceinfo.\n\nLa Finul, qui compte des militaires d'une cinquantaine de nationalités, doit plier bagage d'ici la fin de 2027. Une résolution de l'ONU adoptée le 18 décembre lui laisse poursuivre certaines missions en 2027, mais franceinfo parle d'une solution provisoire.\n\nLe président a insisté sur le retrait des soldats israéliens du sud du Liban et sur le désarmement du Hezbollah, « condition d'une sécurité durable ». Ces mesures sont prévues par l'accord de juin entre Israël et le Liban, dont l'application patine : Israël lie son retrait au désarmement du Hezbollah, que celui-ci refuse.\n\nMardi 22 décembre, Emmanuel Macron doit déposer une gerbe en hommage aux soldats morts au Liban, puis être reçu à Beyrouth par le président Joseph Aoun avant de rentrer à Paris.",
-      "pour_comprendre": "La **Finul** est la force de l'ONU déployée depuis 1978 dans le sud du Liban pour surveiller les hostilités avec Israël. Elle compte environ 7 500 membres venus de près de 50 pays. Washington et Israël veulent son retrait progressif. Emmanuel Macron fête chaque année Noël avec des troupes françaises à l'étranger ; son mandat s'achève en mai 2027.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "israel-gaza-liban"
-      ],
-      "sources": [
-        {
-          "nom": "franceinfo — Au Liban, Emmanuel Macron appelle au déploiement d'une « nouvelle mission multinationale » après la Finul",
-          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_8339099.html",
-          "date": "2026-12-21"
-        },
-        {
-          "nom": "franceinfo — Les Casques bleus français se préparent à quitter le sud du Liban",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/les-casques-bleus-francais-se-preparent-a-quitter-le-sud-du-liban_8338814.html",
-          "date": "2026-12-21"
-        },
-        {
-          "nom": "20 Minutes — Un dernier Noël de président au Liban auprès des troupes pour Macron",
-          "url": "https://www.20minutes.fr/politique/4271196-20261220-emmanuel-macron-passera-dernier-noel-president-aupres-troupes-liban",
-          "date": "2026-12-20"
-        },
-        {
-          "nom": "Le Figaro (AFP) — Liban : le premier ministre appelle à l'unité après la mort d'un partisan du Hezbollah",
-          "url": "https://www.lefigaro.fr/international/liban-le-premier-ministre-appelle-a-l-unite-apres-la-mort-d-un-partisan-du-hezbollah-20261220",
-          "date": "2026-12-20"
-        }
-      ],
-      "publie_le": "2026-12-21T21:18:00+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-21-macron-liban-noel.jpg",
-        "legende": "Emmanuel Macron en août 2024 (photo d'archives)",
-        "credit": "Photo : Simon Dawson / Wikimedia Commons",
-        "licence": "CC BY 2.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_August_2024.jpg",
-        "cadrage": 0.17
-      },
       "nouveau": false,
-      "edition_id": "2026-12-22-0655",
+      "edition_id": "2026-12-22-1155",
       "partie": "monde"
-    },
-    {
-      "id": "2026-12-21-kessaci-ecologistes",
-      "rubrique": "campagne",
-      "importance": 2,
-      "titre": "Amine Kessaci quitte la direction des Écologistes après l'accord avec La France insoumise",
-      "chapo": "Le militant marseillais anti-narcotrafic refuse l'alliance conclue par son parti avec Jean-Luc Mélenchon. La trésorière Samia Lakehal part aussi.",
-      "resume": "« Je préfère renoncer à une fonction que de renoncer à mes convictions. » Lundi 21 décembre, **Amine Kessaci a démissionné de son poste de porte-parole national** des Écologistes, sur le réseau X.\n\nIl refuse l'accord conclu par la patronne du parti, Marine Tondelier, avec La France insoumise pour la présidentielle. « Je respecte cette décision collective, mais je ne peux ni la partager ni l'incarner », écrit cet adjoint au maire de Marseille.\n\nIl avait été désigné co-porte-parole le 26 octobre avec 79 % des suffrages exprimés. Les adhérents du parti s'étaient prononcés à **67 % le 13 décembre** pour une coalition avec Jean-Luc Mélenchon, selon 20 Minutes.\n\nLa trésorière **Samia Lakehal quitte aussi** la direction, en disant ne plus reconnaître « les valeurs d'indépendance, de pluralisme et d'exigence démocratique » du parti.\n\nAmine Kessaci doit rencontrer Raphaël Glucksmann, candidat du PS et de Place publique, attendu à Marseille. Rien ne dit à ce stade que cette rencontre vaudra ralliement.",
-      "pour_comprendre": "Les Écologistes (ex-EELV) sont dirigés par Marine Tondelier. Amine Kessaci est devenu une figure de la lutte contre le narcotrafic après l'assassinat de deux de ses frères, en 2020 et en novembre 2025. Il vit sous protection policière. Il dit rester « un homme de gauche » et « profondément écologiste ».",
-      "citations": [
-        {
-          "texte": "Je préfère renoncer à une fonction que de renoncer à mes convictions",
-          "auteur": "Amine Kessaci",
-          "source": {
-            "nom": "franceinfo — Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes",
-            "url": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html",
-            "date": "2026-12-21"
-          }
-        }
-      ],
-      "candidats": [
-        "marine-tondelier",
-        "jean-luc-melenchon",
-        "raphael-glucksmann"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — « Je préfère renoncer à une fonction qu'à mes convictions »",
-          "url": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html",
-          "date": "2026-12-21"
-        },
-        {
-          "nom": "20 Minutes — Face à l'alliance avec LFI, Amine Kessaci claque la porte des Écologistes",
-          "url": "https://www.20minutes.fr/politique/4271505-20261221-presidentielle-2027-amine-kessaci-quitte-fonctions-porte-parole-ecologistes-apres-accord-lfi",
-          "date": "2026-12-21"
-        }
-      ],
-      "publie_le": "2026-12-21T17:44:09+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-22-0655",
-      "partie": "presidentielle"
     },
     {
       "id": "2026-12-21-liban-port-beyrouth-arrestations",
@@ -355,7 +408,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:Darfur_IDPs_1_camp.jpg"
       },
       "nouveau": false,
-      "edition_id": "2026-12-22-0655",
+      "edition_id": "2026-12-22-1155",
       "partie": "monde"
     },
     {
@@ -460,7 +513,7 @@
       ],
       "publie_le": "2026-12-21T11:09:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-22-0655",
+      "edition_id": "2026-12-22-1155",
       "partie": "presidentielle"
     },
     {
@@ -595,7 +648,7 @@
       ],
       "publie_le": "2026-12-21T09:02:48+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-22-0655",
+      "edition_id": "2026-12-22-1155",
       "partie": "presidentielle"
     },
     {
@@ -624,8 +677,8 @@
         }
       ],
       "publie_le": "2026-12-21T07:00:00+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-22-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-22-1155",
       "partie": "presidentielle"
     },
     {
@@ -710,7 +763,7 @@
       ],
       "publie_le": "2026-12-20T21:04:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-22-0655",
+      "edition_id": "2026-12-22-1155",
       "partie": "presidentielle"
     },
     {
@@ -746,7 +799,7 @@
       ],
       "publie_le": "2026-12-20T21:04:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-22-0655",
+      "edition_id": "2026-12-22-1155",
       "partie": "presidentielle"
     },
     {
@@ -1441,39 +1494,6 @@
       "nouveau": false,
       "edition_id": "2026-12-19-1955",
       "partie": "presidentielle"
-    },
-    {
-      "id": "2026-12-19-gaza-eisenkot-hamas",
-      "rubrique": "monde",
-      "region": "Moyen-Orient",
-      "importance": 2,
-      "titre": "Gaza : le Hamas accuse Gadi Eisenkot de ne pas respecter le cessez-le-feu",
-      "chapo": "Le dirigeant israélien a exclu un retrait de l'armée de Gaza « dans un avenir proche ». Le Hamas dénonce un « mépris flagrant » de l'accord.",
-      "resume": "Vendredi 18 décembre, lors d'une visite près de Gaza, Gadi Eisenkot a estimé que l'objectif de démanteler les capacités militaires du Hamas et du Jihad islamique n'était pas atteint. Il a exclu un retrait israélien de la bande de Gaza dans un « avenir proche ».\n\nSamedi 19 décembre, Bassem Naïm, du bureau politique du Hamas, a dénoncé auprès de l'AFP un « mépris flagrant » de ce qui avait été convenu avec le Conseil de la paix. Le mouvement dit rester attaché à l'accord et réclame la mise en œuvre de ses dispositions, notamment le début de la reconstruction.\n\nSamedi, au moins cinq Palestiniens ont été tués, selon les secours et des sources hospitalières, d'après France 24. Depuis le début du cessez-le-feu, au moins 1 756 Palestiniens ont été tués, selon un décompte de l'AFP établi à partir des données du ministère de la Santé de Gaza. L'armée israélienne dénombre sept soldats et un intervenant civil tués sur la même période.",
-      "pour_comprendre": "L'accord de cessez-le-feu a été conclu en octobre 2025 sous l'égide des États-Unis. Il prévoit le désarmement du Hamas et la démilitarisation de Gaza, avec, selon la feuille de route du Conseil de la paix, un retrait progressif de l'armée israélienne. Israël et le Hamas s'accusent mutuellement de le violer, et les frappes israéliennes se poursuivent.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "israel-gaza-liban"
-      ],
-      "image": {
-        "type": "carte",
-        "lieu": "Bande de Gaza",
-        "lat": 31.45,
-        "lon": 34.4,
-        "zoom": 8
-      },
-      "sources": [
-        {
-          "nom": "France 24 — Gaza : le Hamas accuse Gadi Eisenkot de ne pas tenir ses engagements sur le cessez-le-feu",
-          "url": "https://www.france24.com/fr/moyen-orient/20261219-bande-de-gaza-le-hamas-accuse-gadi-eisenkot-de-ne-pas-tenir-ses-engagements-de-cessez-le-feu",
-          "date": "2026-12-19"
-        }
-      ],
-      "publie_le": "2026-12-19T13:45:00+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-19-1955",
-      "partie": "monde"
     },
     {
       "id": "2026-12-19-melenchon-medef-confidence",
@@ -3104,38 +3124,32 @@
   ],
   "onglets": {
     "monde": [
+      "2026-12-22-beyrouth-port-mandats",
+      "2026-12-21-macron-liban-noel",
       "2026-12-22-eisenkot-trump",
       "2026-12-22-congres-puces-chine",
       "2026-12-22-onu-pollard-interim",
-      "2026-12-21-macron-liban-noel",
       "2026-12-21-liban-port-beyrouth-arrestations",
       "2026-12-21-soudan-nyala-drone",
       "2026-12-21-serbie-explosion-usine",
       "2026-12-21-turquie-dink-enquete",
-      "2026-12-21-ormuz-navires-touches",
-      "2026-12-21-barrot-gaza"
+      "2026-12-21-ormuz-navires-touches"
     ],
     "monde/Moyen-Orient": [
-      "2026-12-22-eisenkot-trump",
+      "2026-12-22-beyrouth-port-mandats",
       "2026-12-21-macron-liban-noel",
+      "2026-12-22-eisenkot-trump",
       "2026-12-21-liban-port-beyrouth-arrestations",
       "2026-12-21-ormuz-navires-touches",
       "2026-12-21-barrot-gaza",
       "2026-12-20-liban-hezbollah-rassemblement",
       "2026-12-20-jordanie-executions",
       "2026-12-20-israel-manifestation-netanyahou",
-      "2026-12-20-israel-barrot-visite",
-      "2026-12-19-gaza-eisenkot-hamas"
-    ],
-    "monde/Monde": [
-      "2026-12-22-congres-puces-chine",
-      "2026-12-22-onu-pollard-interim",
-      "2026-12-19-onu-secretaire-general",
-      "2026-12-14-g20-miami"
+      "2026-12-20-israel-barrot-visite"
     ],
     "presidentielle": [
-      "2026-12-20-attentat-dejoue-lfi",
       "2026-12-21-kessaci-ecologistes",
+      "2026-12-20-attentat-dejoue-lfi",
       "2026-12-21-vote-a-distance-vacances",
       "2026-12-20-dates-presidentielle-decision",
       "2026-12-21-le-pen-avis-cassation",
@@ -3146,8 +3160,8 @@
       "2026-12-20-pigasse-renonce"
     ],
     "presidentielle/campagne": [
-      "2026-12-20-attentat-dejoue-lfi",
       "2026-12-21-kessaci-ecologistes",
+      "2026-12-20-attentat-dejoue-lfi",
       "2026-12-21-vote-a-distance-vacances",
       "2026-12-20-dates-presidentielle-decision",
       "2026-12-21-le-pen-avis-cassation",
@@ -3156,6 +3170,12 @@
       "2026-12-20-lisnard-bayrou",
       "2026-12-20-philippe-campagne-papa",
       "2026-12-19-lisnard-bayrou"
+    ],
+    "monde/Monde": [
+      "2026-12-22-congres-puces-chine",
+      "2026-12-22-onu-pollard-interim",
+      "2026-12-19-onu-secretaire-general",
+      "2026-12-14-g20-miami"
     ],
     "monde/Afrique": [
       "2026-12-21-soudan-nyala-drone",
