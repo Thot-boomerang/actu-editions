@@ -1,0 +1,544 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-1955",
+  "creneau": "1955",
+  "publie_le": "2026-12-23T19:40:00+01:00",
+  "titre_edition": "Le point du soir",
+  "notification": {
+    "titre": "Présidentielle avancée aux 11 et 25 avril",
+    "texte": "L'Élysée l'a annoncé mercredi. Le second tour ne tombera plus au lendemain du 1er-Mai.",
+    "presidentielle": "L'Élysée l'a annoncé mercredi. Le second tour ne tombera plus au lendemain du 1er-Mai.",
+    "monde": "Il est entré par la frontière orientale, côté Russie. L'armée ne dit pas si c'est un drone ou un missile."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-23-1955-1",
+      "rubrique": "presidentielle",
+      "titre": "Présidentielle avancée aux 11 et 25 avril",
+      "texte": "L'Élysée l'a annoncé mercredi. Le second tour ne tombera plus au lendemain du 1er-Mai.",
+      "article_id": "2026-12-20-dates-presidentielle-decision"
+    },
+    {
+      "id": "2026-12-23-1955-2",
+      "rubrique": "monde",
+      "titre": "La Finlande abat un objet sans pilote",
+      "texte": "Il est entré par la frontière orientale, côté Russie. L'armée ne dit pas si c'est un drone ou un missile.",
+      "article_id": "2026-12-23-finlande-objet-volant"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Présidentielle les 11 et 25 avril",
+      "texte": "L'Élysée avance le scrutin d'une semaine : premier tour le 11 avril, second tour le 25. Jean-Luc Mélenchon dénonce une « situation insupportable » ; la plupart des autres candidats l'avaient demandé.",
+      "article_id": "2026-12-20-dates-presidentielle-decision",
+      "date": "2026-12-23T16:00:00+01:00"
+    },
+    {
+      "titre": "Ukraine : 14 morts avant la trêve",
+      "texte": "Au moins 14 morts à Kiev, Zaporijjia et Dnipro, selon les autorités ukrainiennes. Mercredi soir, un incendie a touché le siège du CICR à Kiev. Le premier cessez-le-feu de 48 heures doit débuter.",
+      "article_id": "2026-12-23-ukraine-zaporijjia-ponts",
+      "date": "2026-12-23T19:12:00+01:00"
+    },
+    {
+      "titre": "Finlande : un objet sans pilote abattu",
+      "texte": "L'armée de l'air a détruit un engin entré par la frontière orientale, sans victime. Drone ou missile : on ne sait pas, et les militaires n'ont pas dit s'il venait de Russie, selon la BBC.",
+      "article_id": "2026-12-23-finlande-objet-volant",
+      "date": "2026-12-23T17:22:00+01:00"
+    },
+    {
+      "titre": "Budget 2027 : le RN saisit les Sages",
+      "texte": "Le Rassemblement national conteste des mesures des budgets adoptés le 18 décembre, dont la fiscalité des indemnités de licenciement. Le Conseil constitutionnel a un mois pour répondre.",
+      "article_id": "2026-12-23-budget-rn-conseil-constitutionnel",
+      "date": "2026-12-23T13:25:00+01:00"
+    },
+    {
+      "titre": "Iran : Trump sans « plan immédiat »",
+      "texte": "Après sa rencontre avec Gadi Eisenkot, Donald Trump dit n'avoir « pas de plan immédiat » d'action militaire en Iran, selon la BBC. Téhéran promet une riposte après une attaque en Irak.",
+      "article_id": "2026-12-23-iran-irak-trump",
+      "date": "2026-12-23T15:26:00+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-20-dates-presidentielle-decision",
+      "rubrique": "campagne",
+      "importance": 1,
+      "titre": "Présidentielle : le premier tour avancé au 11 avril, le second au 25 avril",
+      "chapo": "L'Élysée a annoncé mercredi 23 décembre que le scrutin aurait lieu une semaine plus tôt que prévu. Tous les candidats ou presque le réclamaient, Jean-Luc Mélenchon excepté.",
+      "resume": "Mercredi 23 décembre, dans un communiqué, l'Élysée a fixé la présidentielle aux **dimanches 11 et 25 avril 2027**, et non plus aux 18 avril et 2 mai.\n\nLe second tour ne tombera donc plus au lendemain des défilés du 1er-Mai. Les candidats s'en inquiétaient depuis des semaines, surtout après les violences du 17 octobre, rapporte franceinfo.\n\nLa **date limite des 500 parrainages** par candidat passe au 5 mars, comme l'inscription des électeurs sur les listes. Le décret de convocation doit paraître au plus tard le 31 janvier, selon LCP.\n\nJean-Luc Mélenchon dénonce sur X une « situation insupportable » et demande qui remboursera les salles de réunion déjà réservées. Son lieutenant Manuel Bompard réclame que le **plafond des dépenses de campagne** soit relevé.\n\nRaphaël Glucksmann « prend acte ». L'entourage d'Édouard Philippe salue une « bonne décision ». Bruno Retailleau juge que « mieux vaut tard que jamais ». Yoann Gillet, directeur adjoint de campagne de Marine Le Pen, dénonce « la naïveté et l'incompétence du gouvernement », selon 20 Minutes.\n\nCes dates chevauchent les vacances scolaires des trois zones, du 3 avril au 2 mai. Elles ne changent rien à la situation de Marine Le Pen : la Cour de cassation doit se prononcer fin mars ou début avril sur sa condamnation.",
+      "pour_comprendre": "L'élection se joue en deux tours, séparés de deux semaines : le premier désigne les deux finalistes, le second le président. La Constitution impose que le premier tour ait lieu **20 à 35 jours avant la fin du mandat** d'Emmanuel Macron, qui s'achève le 13 mai à minuit : seules deux dates étaient donc possibles, selon LCP.\n\nLes 500 parrainages sont des signatures d'élus, nécessaires pour se présenter.",
+      "citations": [
+        {
+          "texte": "Après nouvelle consultation des forces politiques, la date du dimanche 11 avril 2027 a été retenue pour l’organisation du premier tour de l’élection du président de la République et le 25 avril 2027 pour le second tour",
+          "auteur": "Élysée (communiqué)",
+          "source": {
+            "nom": "LCP — Présidentielle 2027 : les dates de l'élection avancées aux 11 et 25 avril, annonce l'Élysée",
+            "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee",
+            "date": "2026-12-23"
+          }
+        },
+        {
+          "texte": "situation insupportable",
+          "auteur": "Jean-Luc Mélenchon",
+          "source": {
+            "nom": "20 Minutes — Comment les candidats réagissent au changement de date de la présidentielle",
+            "url": "https://www.20minutes.fr/politique/4271904-20261223-presidentielle-2027-comment-candidats-reagissent-changement-date",
+            "date": "2026-12-23"
+          }
+        }
+      ],
+      "candidats": [
+        "jean-luc-melenchon",
+        "raphael-glucksmann",
+        "bruno-retailleau",
+        "edouard-philippe",
+        "marine-le-pen"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Les dates de l'élection présidentielle avancées d'une semaine, le scrutin aura lieu les 11 et 25 avril, annonce l'Elysée",
+          "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "LCP — Présidentielle 2027 : les dates de l'élection avancées aux 11 et 25 avril, annonce l'Élysée",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "20 Minutes — Présidentielle 2027 : le premier tour avance au 11 avril, le second aura lieu le 25 avril",
+          "url": "https://www.20minutes.fr/politique/4271881-20261223-presidentielle-2027-premier-tour-avance-11-avril-second-lieu-25-avril",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "20 Minutes — Comment les candidats réagissent au changement de date de la présidentielle",
+          "url": "https://www.20minutes.fr/politique/4271904-20261223-presidentielle-2027-comment-candidats-reagissent-changement-date",
+          "date": "2026-12-23"
+        }
+      ],
+      "publie_le": "2026-12-23T16:00:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-23-lisnard-pannier-runacher",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Au centre, des réserves sur David Lisnard : Agnès Pannier-Runacher évoque « beaucoup d'ambiguïté »",
+      "chapo": "Sur franceinfo, la députée EPR, proche de Gabriel Attal, juge flou le positionnement du maire de Cannes. Il répond à ceux qui « émettent des réserves » sur son projet.",
+      "resume": "« Quand il y a un flou, il y a un loup. » Mercredi 23 décembre sur franceinfo, **Agnès Pannier-Runacher**, députée EPR du Pas-de-Calais, a dit voir « beaucoup d'ambiguïté » dans le positionnement de David Lisnard.\n\n« C'est la droite de la droite, tout le monde l'a compris, mais on ne sait pas jusqu'où ça va », a-t-elle ajouté. Elle appelle de ses vœux « de vrais débats » entre Édouard Philippe, David Lisnard et Raphaël Glucksmann, et annonce que « le mois de janvier sera un mois de clarification » pour le camp central.\n\nGabriel Attal est selon elle « un bon candidat », mais il pâtit d'être « associé au président sortant ».\n\nDans Le Figaro, l'ancien ministre de l'Économie **Bruno Le Maire**, qui a renoncé à se présenter, se dit satisfait de voir émerger une offre sur l'autorité de l'État et la liberté donnée aux entreprises. Il évoque aussi « des interrogations profondes » sur les priorités de David Lisnard.\n\nMardi soir sur X, **David Lisnard a répondu** à ceux qui « regardent vers moi » que leur bilan est « précisément l'une des raisons d'être » de son projet. Le 13 décembre à Lyon, il avait dénoncé « les derniers tenants du système ».",
+      "pour_comprendre": "Édouard Philippe, Gabriel Attal et David Lisnard se disputent un même électorat, celui du centre et de la droite modérée. Les sondages peuvent classer ces candidats différemment selon les hypothèses testées : un sondage est une photographie du moment, pas un pronostic.",
+      "citations": [
+        {
+          "texte": "Quand il y a un flou, il y a un loup.",
+          "auteur": "Agnès Pannier-Runacher",
+          "source": {
+            "nom": "franceinfo — Budget, calendrier présidentiel, David Lisnard... Le « 8h30 franceinfo » d'Agnès Pannier-Runacher",
+            "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-calendrier-presidentiel-david-lisnard-le-8h30-franceinfo-d-agnes-pannier-runacher_8314635.html",
+            "date": "2026-12-23"
+          }
+        },
+        {
+          "texte": "C'est la droite de la droite, tout le monde l'a compris, mais on ne sait pas jusqu'où ça va",
+          "auteur": "Agnès Pannier-Runacher",
+          "source": {
+            "nom": "franceinfo — Budget, calendrier présidentiel, David Lisnard... Le « 8h30 franceinfo » d'Agnès Pannier-Runacher",
+            "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-calendrier-presidentiel-david-lisnard-le-8h30-franceinfo-d-agnes-pannier-runacher_8314635.html",
+            "date": "2026-12-23"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard",
+        "gabriel-attal",
+        "edouard-philippe",
+        "raphael-glucksmann",
+        "bruno-le-maire"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Budget, calendrier présidentiel, David Lisnard... Le « 8h30 franceinfo » d'Agnès Pannier-Runacher",
+          "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-calendrier-presidentiel-david-lisnard-le-8h30-franceinfo-d-agnes-pannier-runacher_8314635.html",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "Le Figaro — Présidentielle 2027 : David Lisnard dénonce « ceux qui, désormais regardent vers moi et perdent leur temps à émettre des réserves »",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-denonce-ceux-qui-desormais-regardent-vers-moi-et-perdent-leur-temps-a-emettre-des-reserves-20261223",
+          "date": "2026-12-23"
+        }
+      ],
+      "publie_le": "2026-12-23T10:09:41+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-23-glucksmann-ralliements-noel",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Raphaël Glucksmann enchaîne les ralliements avant la pause de Noël",
+      "chapo": "Après Bernard Cazeneuve le 18 décembre et Amine Kessaci le 22, le candidat soutenu par le Parti socialiste veut réduire l'écart avec les favoris dès la rentrée.",
+      "resume": "À Marseille, mardi 22 décembre, **Amine Kessaci a rallié Raphaël Glucksmann**. Cet élu engagé contre le narcotrafic avait annoncé la veille quitter Les Écologistes, dont il était l'un des porte-parole, en désaccord avec leur accord avec La France insoumise (LFI).\n\nLe **18 décembre, l'ancien Premier ministre socialiste Bernard Cazeneuve** avait déjà apporté son soutien à l'eurodéputé. « Je suis en soutien, en aide d'un candidat qui est sur la bonne orientation » et « que je veux voir gagner », a-t-il dit lors d'une conférence de presse commune.\n\nSelon franceinfo, la campagne a eu du mal à s'enclencher après la large victoire de Raphaël Glucksmann à la primaire du bloc socialiste, en octobre. L'une des chevilles ouvrières évoque « un flottement post-victoire ».\n\nSes soutiens voulaient aussi l'installer comme **le troisième homme de la campagne**, derrière Marine Le Pen et Jean-Luc Mélenchon et devant Édouard Philippe. Un cadre de l'équipe concède : « La stratégie d'être devant Edouard Philippe avant Noël a été payante, mais on n'avait pas anticipé David Lisnard. »",
+      "pour_comprendre": "Raphaël Glucksmann, eurodéputé, est le candidat du Parti socialiste (PS) et de Place publique. Les Écologistes, eux, ont conclu un accord avec La France insoumise pour soutenir Jean-Luc Mélenchon.",
+      "citations": [
+        {
+          "texte": "La stratégie d'être devant Edouard Philippe avant Noël a été payante, mais on n'avait pas anticipé David Lisnard",
+          "auteur": "un cadre de la campagne de Raphaël Glucksmann",
+          "source": {
+            "nom": "franceinfo — « La dynamique est de notre côté » : la campagne de Raphaël Glucksmann peut-elle décoller après les ralliements d'Amine Kessaci et Bernard Cazeneuve ?",
+            "url": "https://www.franceinfo.fr/elections/la-dynamique-est-de-notre-cote-la-campagne-de-raphael-glucksmann-peut-elle-decoller-apres-les-ralliements-d-amine-kessaci-et-bernard-cazeneuve_8340086.html",
+            "date": "2026-12-23"
+          }
+        }
+      ],
+      "candidats": [
+        "raphael-glucksmann",
+        "bernard-cazeneuve"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — « La dynamique est de notre côté » : la campagne de Raphaël Glucksmann peut-elle décoller après les ralliements d'Amine Kessaci et Bernard Cazeneuve ?",
+          "url": "https://www.franceinfo.fr/elections/la-dynamique-est-de-notre-cote-la-campagne-de-raphael-glucksmann-peut-elle-decoller-apres-les-ralliements-d-amine-kessaci-et-bernard-cazeneuve_8340086.html",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "LCP — À ses côtés à Marseille, Amine Kessaci annonce son ralliement à la candidature de Raphaël Glucksmann",
+          "url": "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael",
+          "date": "2026-12-22"
+        }
+      ],
+      "publie_le": "2026-12-23T05:57:28+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-23-melenchon-rsf-medias",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Reporters sans frontières accuse Jean-Luc Mélenchon d'avoir « déclaré la guerre aux médias »",
+      "chapo": "Dans une tribune, le directeur général de RSF dit avoir compté plus de 40 messages du candidat insoumis contre la presse en deux mois sur X.",
+      "resume": "Mardi 22 décembre, le directeur général de Reporters sans frontières (RSF), Thibaut Bruttin, écrit que Jean-Luc Mélenchon « a manifestement déclaré la guerre aux médias ». Il s'exprime dans une **tribune publiée sur le site du Figaro**.\n\nIl a recensé **plus de 40 messages en deux mois** consacrés aux médias sur le réseau social X. « Désormais, pas une semaine ne passe sans que Jean-Luc Mélenchon ne se fende d'un tweet sur les médias », écrit-il.\n\nCe qui l'inquiète, dit-il, c'est « leur accumulation », dans un contexte où « les reporters de terrain sont pris à partie et agressés dans les manifestations ». Il reconnaît que « la presse n'est pas intouchable et les figures politiques sont libres de la critiquer ».\n\nDébut décembre, interrogé devant des journalistes sur les médias qu'il cible nommément sur X, Jean-Luc Mélenchon avait parlé d'un « dialogue » : « Vous n'acceptez jamais d'être critiqués. Vous devenez une sorte d'autorité mais il n'y a pas d'autorité dans la République qu'on ne puisse critiquer. »\n\nThibaut Bruttin termine par une demande : « halte au feu ! ». À propos du candidat, il s'interroge : « Le tribun pense-t-il qu'il peut être élu non pas malgré les médias mais parce qu'il tape sur eux ? »",
+      "pour_comprendre": "RSF est une organisation non gouvernementale qui défend la liberté de la presse. Jean-Luc Mélenchon, fondateur de La France insoumise, est candidat à l'élection présidentielle de 2027.",
+      "citations": [
+        {
+          "texte": "Désormais, pas une semaine ne passe sans que Jean-Luc Mélenchon ne se fende d'un tweet sur les médias",
+          "auteur": "Thibaut Bruttin, directeur général de Reporters sans frontières",
+          "source": {
+            "nom": "franceinfo — Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a « déclaré la guerre aux médias »",
+            "url": "https://www.franceinfo.fr/politique/melenchon/le-directeur-general-de-reporters-sans-frontieres-estime-que-jean-luc-melenchon-a-declare-la-guerre-aux-medias_8340686.html",
+            "date": "2026-12-22"
+          }
+        }
+      ],
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a « déclaré la guerre aux médias »",
+          "url": "https://www.franceinfo.fr/politique/melenchon/le-directeur-general-de-reporters-sans-frontieres-estime-que-jean-luc-melenchon-a-declare-la-guerre-aux-medias_8340686.html",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "20 Minutes — Mélenchon a « déclaré la guerre aux médias », selon le patron de RSF",
+          "url": "https://www.20minutes.fr/politique/4271754-20261222-presidentielle-2027-melenchon-declare-guerre-media",
+          "date": "2026-12-22"
+        }
+      ],
+      "publie_le": "2026-12-22T22:00:16+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-23-budget-rn-conseil-constitutionnel",
+      "rubrique": "campagne",
+      "importance": 3,
+      "titre": "Budget 2027 : le RN saisit à son tour le Conseil constitutionnel",
+      "chapo": "Le Rassemblement national conteste des mesures du budget de l'État et de la Sécurité sociale, définitivement adoptés le 18 décembre. Le gouvernement, lui, durcit le gel des crédits avant l'élection.",
+      "resume": "Mercredi 23 décembre, le Conseil constitutionnel a fait savoir que le **Rassemblement national l'avait saisi** des budgets de l'État et de la Sécurité sociale. Les deux textes ont été adoptés définitivement vendredi 18 décembre, après plusieurs recours au 49.3.\n\nLes députés RN visent notamment le durcissement de la fiscalité des indemnités de licenciement et de rupture conventionnelle, avec un **plafond de 48 060 euros** exonéré d'impôt pour 2026. Son caractère rétroactif est critiqué jusque chez des soutiens du gouvernement, rapporte 20 Minutes.\n\nLes groupes de gauche et le Premier ministre, Sébastien Lecornu, ont déposé d'autres recours. Le RN n'avait pas voté les motions de censure de la gauche.\n\nLe Conseil dispose d'un mois pour répondre. Sur les textes budgétaires, il rend en général sa décision avant la fin de l'année, pour une entrée en vigueur au 1er janvier.\n\nAutre annonce : une circulaire de la direction du budget fait passer la **réserve de précaution** de 5,5 % à 6,5 % des crédits des ministères en 2027, soit 10,9 milliards d'euros, selon Bercy cité par LCP. Elle reporte aussi après l'élection « l'ensemble des engagements structurants ». Le président LFI de la commission des finances, Éric Coquerel, dénonce une « annonce en catimini ».",
+      "pour_comprendre": "Le 49.3 est un article de la Constitution qui permet au gouvernement de faire adopter un texte **sans vote**, sauf motion de censure. Le Conseil constitutionnel vérifie ensuite que les lois respectent la Constitution et peut en censurer des passages.\n\nUne « réserve de précaution » est une part des crédits gelée en début d'année, que le gouvernement peut dégeler ensuite.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Le RN saisit à son tour le Conseil constitutionnel sur le budget 2027",
+          "url": "https://www.20minutes.fr/politique/4271835-20261223-budgets-2027-rn-saisit-conseil-constitutionnel",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "LCP — Budget 2027 : le gouvernement renforce le gel des crédits des ministères avant l'élection présidentielle",
+          "url": "https://lcp.fr/actualites/budget-2027-le-gouvernement-renforce-le-gel-des-credits-des-ministeres-avant-l-election",
+          "date": "2026-12-23"
+        }
+      ],
+      "publie_le": "2026-12-23T13:25:00+01:00",
+      "nouveau": true
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-23-ukraine-zaporijjia-ponts",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Ukraine : au moins 14 morts dans les frappes russes, le siège du CICR à Kiev touché à quelques heures de la trêve de Noël",
+      "chapo": "Les frappes de la nuit sur Kiev, Zaporijjia et Dnipro ont fait au moins 14 morts, selon les autorités ukrainiennes. Mercredi soir, un incendie a touché le siège de la Croix-Rouge à Kiev.",
+      "resume": "Dans la nuit du mardi 22 au mercredi 23 décembre, des frappes russes ont fait **au moins 14 morts et deux douzaines de blessés** à Kiev, Zaporijjia et Dnipro, selon les autorités ukrainiennes citées par la BBC.\n\nÀ Zaporijjia, au moins sept personnes sont mortes, dont une mère et ses deux filles, quand un drone a touché un immeuble. À Kiev, au moins six personnes ont été tuées et 18 blessées, selon les autorités locales. **360 000 foyers** y ont été privés d'électricité.\n\nMercredi soir, une frappe russe a provoqué un **incendie au siège du Comité international de la Croix-Rouge** (CICR) à Kiev, a annoncé le ministre ukrainien des Affaires étrangères, Andriï Sybiha. Il n'a signalé aucune victime. Des journalistes de l'AFP ont vu le bâtiment en flammes, rapporte Le Figaro.\n\nL'Ukraine et la Russie démentent toutes deux viser des civils.\n\nLe premier des **trois cessez-le-feu de 48 heures** prévus pour les fêtes doit débuter mercredi soir. Lundi, des frappes de drones ukrainiens ont fermé un pont entre l'Ukraine occupée et la Crimée, a dit le gouverneur nommé par Moscou, Vladimir Saldo.",
+      "pour_comprendre": "Zaporijjia, sur le Dniepr, comptait 700 000 habitants avant la guerre et se trouve à une vingtaine de kilomètres des forces russes. Selon Le Figaro, les bombardements sur la ville ont été multipliés par cinq en un mois.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "Le Figaro (avec l'AFP) — Guerre en Ukraine : le siège du CICR à Kiev en flammes après une frappe russe",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-le-siege-du-cicr-a-kiev-en-flammes-apres-une-frappe-russe-20261223",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "franceinfo — En Ukraine, des frappes russes font six morts à Zaporijjia, des missiles balistiques ciblent Kiev avant la trêve de Noël",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-des-frappes-russes-font-six-morts-et-neuf-blesses-a-zaporijjia_8340653.html",
+          "date": "2026-12-22"
+        }
+      ],
+      "publie_le": "2026-12-23T19:12:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-23-ukraine-zaporijjia-ponts.jpg",
+        "legende": "Des ponts sur le Dniepr à Zaporijjia, en 2007 (photo d'illustration)",
+        "credit": "Photo : Mixabest / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Bridges_in_Zaporizhia_1024.jpg"
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-23-iran-irak-trump",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 1,
+      "titre": "Iran : riposte promise après une attaque en Irak ; Trump et Eisenkot disent n'avoir « pas de plan immédiat »",
+      "chapo": "Téhéran attribue aux États-Unis une attaque qui a fait quatre morts en Irak. À Mar-a-Lago, Donald Trump a reçu le nouveau Premier ministre israélien.",
+      "resume": "Mardi 22 décembre au soir, les Gardiens de la révolution, l'armée idéologique de l'Iran, ont promis une **« réponse décisive et sévère »** après une attaque en Irak. Elle a tué trois Iraniens et un commandant pro-iranien.\n\nTéhéran attribue l'attaque aux États-Unis et affirme que les morts étaient des « pèlerins iraniens ». Trois sources irakiennes ont dit à l'AFP que les trois Iraniens étaient des membres des Gardiens de la révolution.\n\nLe même jour, à Mar-a-Lago, en Floride, Donald Trump recevait **Gadi Eisenkot**, Premier ministre d'Israël depuis le 10 décembre, pour leur première rencontre. Sur l'Iran, le président américain a déclaré : « Nous n'avons pas de plan immédiat. Nous verrons ce qui va se passer. »\n\nSelon des médias israéliens cités par l'AFP, Gadi Eisenkot a dit à Donald Trump que l'Iran paierait **« un prix très lourd »** s'il utilisait des armes chimiques ou non conventionnelles.\n\nSur Gaza, le Premier ministre israélien s'est engagé à appliquer le plan de paix de Donald Trump, qui prévoit le désarmement du Hamas. Le président américain a dit qu'il soutiendrait Israël si le Hamas ne désarmait pas et que l'armée israélienne intervenait, rapporte la BBC.",
+      "pour_comprendre": "Le **28 février 2026**, les États-Unis et Israël ont attaqué l'Iran. Depuis l'effondrement d'un accord provisoire cet été, c'est « ni guerre ni paix », avec des attaques régulières. Gadi Eisenkot, ancien chef d'état-major, a pris la tête du gouvernement israélien après avoir évincé Benyamin Nétanyahou à la suite des élections d'octobre.",
+      "citations": [
+        {
+          "texte": "Nous n'avons pas de plan immédiat. Nous verrons ce qui va se passer",
+          "auteur": "Donald Trump",
+          "source": {
+            "nom": "Le Figaro (AFP) — Guerre en Iran : Donald Trump assure que les États-Unis et Israël n'ont « pas de plan immédiat »",
+            "url": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-assure-que-les-etats-unis-et-israel-n-ont-pas-de-plan-immediat-20261223",
+            "date": "2026-12-23"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-iran",
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (AFP) — L'Iran promet une « réponse décisive et sévère » après une attaque meurtrière en Irak",
+          "url": "https://www.lefigaro.fr/international/l-iran-promet-une-reponse-decisive-et-severe-apres-une-attaque-meurtriere-en-irak-20261223",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "Al Jazeera — Trump holds talks with Israel's Eisenkot on Iran, Gaza and Syria",
+          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "Le Figaro (AFP) — Guerre en Iran : Donald Trump assure que les États-Unis et Israël n'ont « pas de plan immédiat »",
+          "url": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-assure-que-les-etats-unis-et-israel-n-ont-pas-de-plan-immediat-20261223",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "BBC — No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "Le Figaro (AFP) — L'Iran paiera un « prix très lourd » s'il utilise des armes non conventionnelles, menace Gadi Eisenkot",
+          "url": "https://www.lefigaro.fr/international/l-iran-paiera-un-prix-tres-lourd-s-il-utilise-des-armes-non-conventionnelles-menace-gadi-eisenkot-20261223",
+          "date": "2026-12-23"
+        }
+      ],
+      "publie_le": "2026-12-23T08:27:55+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Irak",
+        "lat": 33.0,
+        "lon": 44.0,
+        "zoom": 5
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-23-finlande-objet-volant",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Finlande : l'armée abat un objet sans pilote entré par la frontière orientale",
+      "chapo": "Des F/A-18 ont détruit l'engin dans le centre du pays, sans faire de victime. Les autorités ne disent pas encore s'il s'agit d'un drone ou d'un missile, ni d'où il venait.",
+      "resume": "Mercredi 23 décembre, l'armée de l'air finlandaise a **abattu un engin sans pilote** entré dans l'espace aérien du pays par la frontière orientale. Il n'y a pas de victime.\n\nPris en chasse par des F/A-18 Hornet, l'objet a été détruit dans le centre du pays, dans une zone peu peuplée, près de Pihtipudas, à environ 440 kilomètres au nord d'Helsinki, selon la BBC. La zone a été bouclée.\n\n« Je ne peux pas confirmer s'il s'agissait d'un drone ou d'un missile mais c'était un objet sans pilote », a déclaré le chef de l'armée de l'air, Timo Herranen, cité par franceinfo, qui précise que l'engin est arrivé du sud-est.\n\nSelon la BBC, les responsables militaires ont refusé de dire s'il venait de Russie. Les garde-frontières sont en contact avec leurs homologues russes et doivent donner des précisions jeudi 24 décembre.\n\nLe président Alexander Stubb a salué une action « rapide et décisive » et déclaré, dans la traduction de franceinfo : « La guerre fait rage à proximité de nos frontières et nous en ressentons les effets. » La Suède a dit être prête à aider son voisin.",
+      "pour_comprendre": "La Finlande, membre de l'**OTAN** et soutien de l'Ukraine, partage une longue frontière terrestre avec la Russie.\n\nEn mars, des drones ont été retrouvés dans le sud-est du pays. Une enquête des garde-frontières a conclu qu'ils venaient d'Ukraine et avaient été déviés par le brouillage des signaux, selon la BBC. Cette fois, la BBC estime qu'il s'agit probablement de la première fois depuis la Seconde Guerre mondiale qu'un objet non identifié est abattu dans le ciel finlandais.",
+      "citations": [
+        {
+          "texte": "Je ne peux pas confirmer s'il s'agissait d'un drone ou d'un missile mais c'était un objet sans pilote",
+          "auteur": "Timo Herranen, chef de l'armée de l'air finlandaise",
+          "source": {
+            "nom": "franceinfo — « La guerre fait rage à proximité de nos frontières et nous en ressentons les effets » : un « objet volant » en provenance de Russie abattu en Finlande",
+            "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-guerre-fait-rage-a-proximite-de-nos-frontieres-et-nous-en-ressentons-les-effets-un-objet-volant-en-provenance-de-russie-abattu-en-finlande_8341748.html",
+            "date": "2026-12-23"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — « La guerre fait rage à proximité de nos frontières et nous en ressentons les effets » : un « objet volant » en provenance de Russie abattu en Finlande",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-guerre-fait-rage-a-proximite-de-nos-frontieres-et-nous-en-ressentons-les-effets-un-objet-volant-en-provenance-de-russie-abattu-en-finlande_8341748.html",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "BBC — Finland says unmanned object shot down after crossing eastern border with Russia",
+          "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro",
+          "date": "2026-12-23"
+        }
+      ],
+      "publie_le": "2026-12-23T17:22:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-23-finlande-objet-volant.jpg",
+        "legende": "Un F/A-18 Hornet de l'armée de l'air finlandaise en vol, en juin 2025 (photo d'illustration)",
+        "credit": "Photo : U.S. Air National Guard photo by Airman 1st Class Bridget Rossignol / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_(9124238).jpg",
+        "cadrage": 0.45
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-23-liban-hezbollah-routes",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Liban : des partisans du Hezbollah bloquent des routes de Beyrouth, dont celle de l'aéroport",
+      "chapo": "Ils protestent contre la décision du gouvernement de saisir la justice après la saisie d'explosifs du mouvement. L'armée est déployée pour les empêcher d'atteindre le centre-ville.",
+      "resume": "Mercredi 23 décembre, des partisans du Hezbollah ont **bloqué plusieurs grands axes de Beyrouth** et de la plaine de la Bekaa, à l'est, avec des pneus et des poubelles enflammés. La circulation dans la capitale est presque à l'arrêt, rapporte Al Jazeera.\n\nSelon l'agence libanaise ANI citée par France 24, **la route de l'aéroport** a été fermée par des blocs de béton. France 24 ne dit pas si le trafic aérien est touché.\n\nLe mouvement proteste contre la décision du gouvernement, prise début décembre, de confier au Conseil judiciaire, la plus haute juridiction libanaise pour les affaires de sécurité, le dossier d'une **cargaison d'explosifs saisie**. Le Hezbollah demande l'abandon du dossier et dit que ces explosifs visaient les forces israéliennes qui occupent le sud du pays.\n\nDimanche, son chef, Naïm Qassem, a promis que le mouvement irait « sans limites » tant que ses demandes ne seraient pas satisfaites, selon Al Jazeera. France 24 fait état d'un premier mort depuis le début des blocages, après des tirs sur des manifestants.\n\nUn sapin de Noël a été incendié dans la nuit place des Martyrs. Les organisateurs disent que c'était avant le début des manifestations. Le Premier ministre, Nawaf Salam, a condamné les blocages et l'incendie.",
+      "pour_comprendre": "Le Hezbollah est un mouvement politique et armé libanais, la seule formation non étatique armée du pays, selon France 24. Son désarmement figure parmi les mesures d'un accord conclu en juin entre Israël et le Liban, sous l'égide de l'administration Trump. Israël conditionne son retrait de zones du sud du Liban à ce désarmement.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Hezbollah supporters step up protests, block many roads in Lebanon's Beirut",
+          "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "France 24 — Liban : la mobilisation du Hezbollah s'intensifie, l'accès à l'aéroport de Beyrouth à nouveau bloqué",
+          "url": "https://www.france24.com/fr/moyen-orient/20261223-liban-mobilisation-hezbollah-intensifie-acc%C3%A8s-a%C3%A9roport-beyrouth-nouveau-bloqu%C3%A9",
+          "date": "2026-12-23"
+        }
+      ],
+      "publie_le": "2026-12-23T07:07:12+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-23-liban-hezbollah-routes.jpg",
+        "legende": "L'aéroport international Rafic Hariri de Beyrouth, en 2013 (photo d'illustration)",
+        "credit": "Photo : abdallahh from Montréal, Canada / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Beyrouth_-_Rafic_Hariri_Intl_Airport_(11264252864).jpg"
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-23-kenya-ebola-fin-epidemie",
+      "rubrique": "monde",
+      "region": "Afrique",
+      "importance": 2,
+      "positif": true,
+      "titre": "Ebola : le Kenya déclare l'épidémie terminée après 42 jours sans nouveau cas",
+      "chapo": "Le pays a compté neuf cas et deux morts depuis le 6 octobre. En République démocratique du Congo, d'où venait le premier malade, l'épidémie continue.",
+      "resume": "Mercredi 23 décembre, le ministère kényan de la Santé a annoncé que le pays était **exempt d'Ebola**, au terme des 42 jours de surveillance sans nouveau cas que demande l'Organisation mondiale de la santé (OMS).\n\nLe Kenya a compté **neuf cas et deux morts**, tous liés au premier malade : un homme d'affaires mort le 6 octobre, quelques jours après son arrivée à Nairobi depuis la RDC. Le dernier cas date du 19 octobre, le dernier patient est sorti de l'hôpital le 11 novembre.\n\nLe ministre de la Santé, Aden Duale, y voit le résultat d'un effort de soignants, d'agents communautaires, de laboratoires et d'équipes de dépistage aux frontières, qui ont contrôlé **plus de 87 000 voyageurs**.\n\nLa limite : en RDC, où l'épidémie a commencé en mai, au moins 6 800 personnes sont mortes, selon la BBC. L'OMS a dit début décembre que les combats dans l'est du pays « entravent activement » la riposte.\n\nLa souche en cause, Bundibugyo, n'a ni vaccin ni traitement approuvé ; des essais sont en cours. L'Ouganda a déclaré son épidémie terminée le 27 août, le Nigeria plus tôt en décembre.",
+      "pour_comprendre": "Selon l'OMS, une épidémie d'Ebola ne peut être déclarée terminée que 42 jours après la sortie du dernier patient guéri ou l'enterrement sécurisé de la dernière victime. Ce délai correspond à deux fois la durée maximale d'incubation de la maladie.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "rdc-est-ebola"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — Ebola virus: Kenya declares outbreak over after 42 days with no new cases",
+          "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "Al Jazeera — Kenya discharges last Ebola patient, awaits disease-free status",
+          "url": "https://www.aljazeera.com/news/2026/11/11/kenya-discharges-last-ebola-patient",
+          "date": "2026-11-11"
+        }
+      ],
+      "publie_le": "2026-12-23T10:34:19+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-23-kenya-ebola-fin-epidemie.jpg",
+        "legende": "Le terminal de l'aéroport international Jomo Kenyatta, à Nairobi, en 2025 (photo d'illustration)",
+        "credit": "Photo : Bahnfrend / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Jomo_Kenyatta_International_Airport_terminal_building%2C_2025_(03).jpg"
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-23-espagne-eurovision",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 3,
+      "titre": "L'Espagne boycotte l'Eurovision 2027 pour protester contre la participation d'Israël",
+      "chapo": "La télévision publique RTVE l'a annoncé mercredi 23 décembre, pour la deuxième année de suite. Trois pays au moins ont renoncé au concours de mai.",
+      "resume": "Mercredi 23 décembre, la télévision publique espagnole RTVE a annoncé que l'Espagne **ne participera pas à l'Eurovision 2027**, « en signe de protestation contre la participation d'Israël », dans le contexte de la guerre à Gaza.\n\nLa décision a été adoptée par **dix voix contre cinq** au sein de l'instance de RTVE. L'Espagne a déjà boycotté l'édition de 2026. Elle fait partie des cinq pays qui contribuent le plus au financement du concours, précise franceinfo.\n\nSelon Al Jazeera, c'est le troisième pays à se retirer de l'édition 2027, qui doit se tenir en Bulgarie en mai, après l'Irlande, en septembre, et les Pays-Bas, en octobre. L'Islande et la Slovénie, absentes en 2026, n'ont pas encore annoncé leur décision.\n\nAmnesty International Espagne a salué le choix de RTVE.",
+      "pour_comprendre": "L'Eurovision est un concours de chansons où chaque pays est représenté par un artiste choisi par sa télévision publique. Plusieurs de ces télévisions contestent la présence d'Israël depuis le début de la guerre à Gaza.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — L'Espagne va boycotter l'Eurovision pour la seconde année consécutive pour dénoncer la participation d'Israël",
+          "url": "https://www.franceinfo.fr/culture/musique/eurovision/l-espagne-va-boycotter-l-eurovision-pour-la-seconde-annee-consecutive-pour-denoncer-la-participation-d-israel_8341541.html",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "Al Jazeera — Spain withdraws from Eurovision over Gaza for second consecutive year",
+          "url": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year",
+          "date": "2026-12-23"
+        }
+      ],
+      "publie_le": "2026-12-23T14:58:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-23-espagne-eurovision.jpg",
+        "legende": "La scène de l'Eurovision, à Bâle, en mai 2025 (photo d'illustration)",
+        "credit": "Photo : MrSilesian / Wikimedia Commons",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Eurovision_Song_Contest_2025_Stage.jpg"
+      },
+      "nouveau": true
+    }
+  ]
+}
