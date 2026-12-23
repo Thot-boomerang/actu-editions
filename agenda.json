@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-18T10:09:11+01:00",
+  "mis_a_jour": "2026-12-23T16:36:11+01:00",
   "premier_tour": {
-    "date": "2027-04-18",
+    "date": "2027-04-11",
     "statut": "prevu",
     "sources": [
       {
-        "nom": "Service-Public.fr — Élection présidentielle de 2027 (mis à jour le 10 décembre 2026)",
-        "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=fr",
-        "date": "2026-12-10"
+        "nom": "franceinfo — Les dates de l'élection présidentielle avancées d'une semaine, le scrutin aura lieu les 11 et 25 avril, annonce l'Élysée",
+        "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html",
+        "date": "2026-12-23"
       },
       {
-        "nom": "franceinfo — La majorité des candidats ont plaidé pour un changement des dates de scrutin face au ministre de l'Intérieur",
-        "url": "https://www.franceinfo.fr/elections/la-majorite-des-candidats-a-l-election-presidentielle-ont-plaide-pour-un-changement-des-dates-de-scrutin-face-au-ministre-de-l-interieur_8331420.html",
-        "date": "2026-12-16"
+        "nom": "franceinfo — Direct : les dates de l'élection avancées d'une semaine, les réactions politiques",
+        "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-dates-de-l-election-avancees-d-une-semaine-suivez-les-reactions-politiques_8341616.html",
+        "date": "2026-12-23"
       }
     ]
   },
   "second_tour": {
-    "date": "2027-05-02",
+    "date": "2027-04-25",
     "statut": "prevu",
     "sources": [
       {
-        "nom": "Service-Public.fr — Élection présidentielle de 2027 (mis à jour le 10 décembre 2026)",
-        "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=fr",
-        "date": "2026-12-10"
+        "nom": "franceinfo — Les dates de l'élection présidentielle avancées d'une semaine, le scrutin aura lieu les 11 et 25 avril, annonce l'Élysée",
+        "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html",
+        "date": "2026-12-23"
       },
       {
-        "nom": "franceinfo — La majorité des candidats ont plaidé pour un changement des dates de scrutin face au ministre de l'Intérieur",
-        "url": "https://www.franceinfo.fr/elections/la-majorite-des-candidats-a-l-election-presidentielle-ont-plaide-pour-un-changement-des-dates-de-scrutin-face-au-ministre-de-l-interieur_8331420.html",
-        "date": "2026-12-16"
+        "nom": "franceinfo — Direct : les dates de l'élection avancées d'une semaine, les réactions politiques",
+        "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-dates-de-l-election-avancees-d-une-semaine-suivez-les-reactions-politiques_8341616.html",
+        "date": "2026-12-23"
       }
     ]
   },
@@ -480,15 +480,20 @@
       "date": "2027-01-01",
       "heure": null,
       "precision": "jour",
-      "titre": "Les élus peuvent envoyer leur parrainage par internet",
+      "titre": "Le parrainage par internet devient possible",
       "type": "officiel",
-      "texte": "À partir de ce jour, les maires et les autres élus peuvent transmettre leur parrainage au Conseil constitutionnel par internet, en plus du courrier. Il en faut 500 pour être candidat.",
+      "texte": "Les maires et les autres élus pourront transmettre leur parrainage par internet, en plus du courrier. La collecte s'ouvre le lendemain du décret attendu fin janvier. Il faut 500 parrainages pour être candidat.",
       "candidats": [],
       "sources": [
         {
           "nom": "Élysée — Compte rendu du Conseil des ministres du 9 décembre 2026",
           "url": "https://www.elysee.fr/emmanuel-macron/2026/12/09/compte-rendu-du-conseil-des-ministres-du-9-decembre-2026",
           "date": "2026-12-09"
+        },
+        {
+          "nom": "franceinfo — Direct : les dates de l'élection avancées d'une semaine, les réactions politiques",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-dates-de-l-election-avancees-d-une-semaine-suivez-les-reactions-politiques_8341616.html",
+          "date": "2026-12-23"
         }
       ]
     },
@@ -521,20 +526,20 @@
       "date": "2027-01-01",
       "heure": null,
       "precision": "a_confirmer",
-      "titre": "Le gouvernement doit trancher les dates du vote (janvier)",
+      "titre": "Le décret qui convoque les électeurs est attendu fin janvier",
       "type": "officiel",
-      "texte": "Le gouvernement doit dire si le vote reste aux 18 avril et 2 mai ou s'il est avancé aux 11 et 25 avril. Les dates ne seront officielles qu'avec le décret qui convoque les électeurs.",
+      "texte": "L'Élysée a annoncé le 23 décembre un vote les 11 et 25 avril. Les dates seront officielles avec ce décret. Le lendemain, les élus pourront commencer à envoyer leurs parrainages.",
       "candidats": [],
       "sources": [
         {
-          "nom": "franceinfo — La majorité des candidats ont plaidé pour un changement des dates de scrutin face au ministre de l'Intérieur",
-          "url": "https://www.franceinfo.fr/elections/la-majorite-des-candidats-a-l-election-presidentielle-ont-plaide-pour-un-changement-des-dates-de-scrutin-face-au-ministre-de-l-interieur_8331420.html",
-          "date": "2026-12-16"
+          "nom": "franceinfo — Direct : les dates de l'élection avancées d'une semaine, les réactions politiques",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-dates-de-l-election-avancees-d-une-semaine-suivez-les-reactions-politiques_8341616.html",
+          "date": "2026-12-23"
         },
         {
-          "nom": "franceinfo — Vers de nouvelles dates pour la présidentielle ? Pourquoi les partis reçus par Laurent Nuñez sont divisés",
-          "url": "https://www.franceinfo.fr/elections/vers-de-nouvelles-dates-pour-la-presidentielle-on-vous-explique-pourquoi-les-partis-recus-ce-mardi-par-laurent-nunez-sont-divises-sur-le-calendrier_8328471.html",
-          "date": "2026-12-15"
+          "nom": "franceinfo — Les dates de l'élection présidentielle avancées d'une semaine, le scrutin aura lieu les 11 et 25 avril, annonce l'Élysée",
+          "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html",
+          "date": "2026-12-23"
         }
       ]
     },
@@ -602,19 +607,68 @@
       ]
     },
     {
+      "id": "2027-03-16-arcom-equite-renforcee",
+      "date": "2027-03-01",
+      "heure": null,
+      "precision": "mois",
+      "titre": "Temps de parole : début de l'équité renforcée",
+      "type": "officiel",
+      "texte": "Temps de parole toujours proportionnel, mais à des heures d'écoute comparables. L'Arcom l'avait prévu le 16 mars pour un vote le 18 avril ; la nouvelle date n'est pas encore connue.",
+      "candidats": [],
+      "sources": [
+        {
+          "nom": "Arcom — Élection présidentielle 2027 : temps de parole (règles publiées pour un vote les 18 avril et 2 mai)",
+          "url": "https://www.arcom.fr/temps-parole/election/presidentielle/2027",
+          "date": "2026-11-19"
+        },
+        {
+          "nom": "franceinfo — Les dates de l'élection présidentielle avancées d'une semaine, le scrutin aura lieu les 11 et 25 avril, annonce l'Élysée",
+          "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "2027-04-05-arcom-egalite",
+      "date": "2027-03-01",
+      "heure": null,
+      "precision": "mois",
+      "titre": "Temps de parole : égalité stricte entre les candidats",
+      "type": "officiel",
+      "texte": "Tous les candidats auront droit au même temps de parole à la télé et à la radio. L'Arcom l'avait prévu le 5 avril pour un vote le 18 avril ; la nouvelle date n'est pas encore connue.",
+      "candidats": [],
+      "sources": [
+        {
+          "nom": "Arcom — Élection présidentielle 2027 : temps de parole (règles publiées pour un vote les 18 avril et 2 mai)",
+          "url": "https://www.arcom.fr/temps-parole/election/presidentielle/2027",
+          "date": "2026-11-19"
+        },
+        {
+          "nom": "franceinfo — Les dates de l'élection présidentielle avancées d'une semaine, le scrutin aura lieu les 11 et 25 avril, annonce l'Élysée",
+          "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "2027-03-12-fin-parrainages",
-      "date": "2027-03-12",
+      "date": "2027-03-05",
       "heure": "18:00",
       "precision": "a_confirmer",
       "titre": "Date limite d'envoi des 500 parrainages",
       "type": "officiel",
-      "texte": "Les parrainages des élus doivent arriver au Conseil constitutionnel avant cette heure : sans 500 signatures, pas de candidature. Cette date vaut pour un premier tour le 18 avril ; elle serait avancée si le vote l'est.",
+      "texte": "Les parrainages des élus doivent arriver au Conseil constitutionnel avant cette heure : sans 500 signatures, pas de candidature. La date a été avancée d'une semaine, comme le vote.",
       "candidats": [],
       "sources": [
         {
-          "nom": "Public Sénat — Présidentielle 2027 : quel est le dernier décompte des candidats déjà sur la ligne de départ ?",
-          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart",
-          "date": "2026-09-18"
+          "nom": "franceinfo — Les dates de l'élection présidentielle avancées d'une semaine, le scrutin aura lieu les 11 et 25 avril, annonce l'Élysée",
+          "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "franceinfo — Direct : les dates de l'élection avancées d'une semaine, les réactions politiques",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-dates-de-l-election-avancees-d-une-semaine-suivez-les-reactions-politiques_8341616.html",
+          "date": "2026-12-23"
         },
         {
           "nom": "LCP — Présidentielle 2027 : où en sont les candidats dans leur récolte des 500 parrainages ?",
@@ -624,80 +678,63 @@
       ]
     },
     {
-      "id": "2027-03-16-arcom-equite-renforcee",
-      "date": "2027-03-16",
+      "id": "2027-03-05-listes-electorales",
+      "date": "2027-03-05",
       "heure": null,
-      "precision": "a_confirmer",
-      "titre": "Temps de parole : début de l'équité renforcée",
+      "precision": "jour",
+      "titre": "Dernier jour pour s'inscrire sur les listes électorales",
       "type": "officiel",
-      "texte": "Les règles de l'Arcom se durcissent : temps de parole toujours proportionnel, mais à des heures d'écoute comparables pour chaque candidat. Date fixée pour un premier tour le 18 avril.",
+      "texte": "Pour voter les 11 et 25 avril, il faut être inscrit au plus tard ce jour-là. Cette date limite a été avancée avec celle du vote.",
       "candidats": [],
       "sources": [
         {
-          "nom": "Arcom — Élection présidentielle 2027 : temps de parole",
-          "url": "https://www.arcom.fr/temps-parole/election/presidentielle/2027",
-          "date": "2026-11-19"
-        }
-      ]
-    },
-    {
-      "id": "2027-04-05-arcom-egalite",
-      "date": "2027-04-05",
-      "heure": null,
-      "precision": "a_confirmer",
-      "titre": "Temps de parole : égalité stricte entre les candidats",
-      "type": "officiel",
-      "texte": "Jusqu'au 16 avril, tous les candidats ont droit au même temps de parole à la télévision et à la radio, selon les règles de l'Arcom. Date fixée pour un premier tour le 18 avril.",
-      "candidats": [],
-      "sources": [
-        {
-          "nom": "Arcom — Élection présidentielle 2027 : temps de parole",
-          "url": "https://www.arcom.fr/temps-parole/election/presidentielle/2027",
-          "date": "2026-11-19"
+          "nom": "franceinfo — Les dates de l'élection présidentielle avancées d'une semaine, le scrutin aura lieu les 11 et 25 avril, annonce l'Élysée",
+          "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html",
+          "date": "2026-12-23"
         }
       ]
     },
     {
       "id": "2027-04-18-premier-tour",
-      "date": "2027-04-18",
+      "date": "2027-04-11",
       "heure": null,
       "precision": "a_confirmer",
       "titre": "Premier tour de l'élection présidentielle (date prévue)",
       "type": "officiel",
-      "texte": "Le gouvernement a annoncé le premier tour pour le dimanche 18 avril. Ce n'est pas encore officiel : il pourrait être avancé au 11 avril. Le décret qui convoque les électeurs fixera la date.",
+      "texte": "L'Élysée a annoncé le 23 décembre que le premier tour aura lieu le dimanche 11 avril, une semaine plus tôt que prévu. La date sera officielle avec le décret attendu fin janvier.",
       "candidats": [],
       "sources": [
         {
-          "nom": "Service-Public.fr — Élection présidentielle de 2027 (mis à jour le 10 décembre 2026)",
-          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=fr",
-          "date": "2026-12-10"
+          "nom": "franceinfo — Les dates de l'élection présidentielle avancées d'une semaine, le scrutin aura lieu les 11 et 25 avril, annonce l'Élysée",
+          "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html",
+          "date": "2026-12-23"
         },
         {
-          "nom": "franceinfo — La majorité des candidats ont plaidé pour un changement des dates de scrutin face au ministre de l'Intérieur",
-          "url": "https://www.franceinfo.fr/elections/la-majorite-des-candidats-a-l-election-presidentielle-ont-plaide-pour-un-changement-des-dates-de-scrutin-face-au-ministre-de-l-interieur_8331420.html",
-          "date": "2026-12-16"
+          "nom": "franceinfo — Direct : les dates de l'élection avancées d'une semaine, les réactions politiques",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-dates-de-l-election-avancees-d-une-semaine-suivez-les-reactions-politiques_8341616.html",
+          "date": "2026-12-23"
         }
       ]
     },
     {
       "id": "2027-05-02-second-tour",
-      "date": "2027-05-02",
+      "date": "2027-04-25",
       "heure": null,
       "precision": "a_confirmer",
       "titre": "Second tour de l'élection présidentielle (date prévue)",
       "type": "officiel",
-      "texte": "Le second tour est annoncé pour le dimanche 2 mai, deux semaines après le premier. Il pourrait être avancé au 25 avril. La date deviendra officielle avec le décret de convocation.",
+      "texte": "Le second tour aura lieu le dimanche 25 avril, et non plus le 2 mai, lendemain du 1er-Mai. La date sera officielle avec le décret attendu fin janvier.",
       "candidats": [],
       "sources": [
         {
-          "nom": "Service-Public.fr — Élection présidentielle de 2027 (mis à jour le 10 décembre 2026)",
-          "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=fr",
-          "date": "2026-12-10"
+          "nom": "franceinfo — Les dates de l'élection présidentielle avancées d'une semaine, le scrutin aura lieu les 11 et 25 avril, annonce l'Élysée",
+          "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html",
+          "date": "2026-12-23"
         },
         {
-          "nom": "franceinfo — La majorité des candidats ont plaidé pour un changement des dates de scrutin face au ministre de l'Intérieur",
-          "url": "https://www.franceinfo.fr/elections/la-majorite-des-candidats-a-l-election-presidentielle-ont-plaide-pour-un-changement-des-dates-de-scrutin-face-au-ministre-de-l-interieur_8331420.html",
-          "date": "2026-12-16"
+          "nom": "franceinfo — Direct : les dates de l'élection avancées d'une semaine, les réactions politiques",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-dates-de-l-election-avancees-d-une-semaine-suivez-les-reactions-politiques_8341616.html",
+          "date": "2026-12-23"
         }
       ]
     },
