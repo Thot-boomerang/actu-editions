@@ -10940,7 +10940,7 @@
           "desert-medical"
         ]
       },
-      "boussole_approfondi": true
+      "boussole": true
     },
     {
       "id": "uniforme-ecole",
@@ -22402,7 +22402,7 @@
           "zan"
         ]
       },
-      "boussole_approfondi": true
+      "boussole": true
     },
     {
       "id": "reserves-eau",
