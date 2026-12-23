@@ -1,9 +1,237 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-22T19:35:42+01:00",
+  "genere_le": "2026-12-23T06:54:57+01:00",
   "fenetre_jours": null,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2026-12-23-glucksmann-ralliements-noel",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Raphaël Glucksmann enchaîne les ralliements avant la pause de Noël",
+      "chapo": "Après Bernard Cazeneuve le 18 décembre et Amine Kessaci le 22, le candidat soutenu par le Parti socialiste veut réduire l'écart avec les favoris dès la rentrée.",
+      "resume": "À Marseille, mardi 22 décembre, **Amine Kessaci a rallié Raphaël Glucksmann**. Cet élu engagé contre le narcotrafic avait annoncé la veille quitter Les Écologistes, dont il était l'un des porte-parole, en désaccord avec leur accord avec La France insoumise (LFI).\n\nLe **18 décembre, l'ancien Premier ministre socialiste Bernard Cazeneuve** avait déjà apporté son soutien à l'eurodéputé. « Je suis en soutien, en aide d'un candidat qui est sur la bonne orientation » et « que je veux voir gagner », a-t-il dit lors d'une conférence de presse commune.\n\nSelon franceinfo, la campagne a eu du mal à s'enclencher après la large victoire de Raphaël Glucksmann à la primaire du bloc socialiste, en octobre. L'une des chevilles ouvrières évoque « un flottement post-victoire ».\n\nSes soutiens voulaient aussi l'installer comme **le troisième homme de la campagne**, derrière Marine Le Pen et Jean-Luc Mélenchon et devant Édouard Philippe. Un cadre de l'équipe concède : « La stratégie d'être devant Edouard Philippe avant Noël a été payante, mais on n'avait pas anticipé David Lisnard. »",
+      "pour_comprendre": "Raphaël Glucksmann, eurodéputé, est le candidat du Parti socialiste (PS) et de Place publique. Les Écologistes, eux, ont conclu un accord avec La France insoumise pour soutenir Jean-Luc Mélenchon.",
+      "citations": [
+        {
+          "texte": "La stratégie d'être devant Edouard Philippe avant Noël a été payante, mais on n'avait pas anticipé David Lisnard",
+          "auteur": "un cadre de la campagne de Raphaël Glucksmann",
+          "source": {
+            "nom": "franceinfo — « La dynamique est de notre côté » : la campagne de Raphaël Glucksmann peut-elle décoller après les ralliements d'Amine Kessaci et Bernard Cazeneuve ?",
+            "url": "https://www.franceinfo.fr/elections/la-dynamique-est-de-notre-cote-la-campagne-de-raphael-glucksmann-peut-elle-decoller-apres-les-ralliements-d-amine-kessaci-et-bernard-cazeneuve_8340086.html",
+            "date": "2026-12-23"
+          }
+        }
+      ],
+      "candidats": [
+        "raphael-glucksmann",
+        "bernard-cazeneuve"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — « La dynamique est de notre côté » : la campagne de Raphaël Glucksmann peut-elle décoller après les ralliements d'Amine Kessaci et Bernard Cazeneuve ?",
+          "url": "https://www.franceinfo.fr/elections/la-dynamique-est-de-notre-cote-la-campagne-de-raphael-glucksmann-peut-elle-decoller-apres-les-ralliements-d-amine-kessaci-et-bernard-cazeneuve_8340086.html",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "LCP — À ses côtés à Marseille, Amine Kessaci annonce son ralliement à la candidature de Raphaël Glucksmann",
+          "url": "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael",
+          "date": "2026-12-22"
+        }
+      ],
+      "publie_le": "2026-12-23T05:57:28+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-23-0655",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-23-iran-irak-trump",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 1,
+      "titre": "Iran : Téhéran promet une riposte après une attaque en Irak, Trump dit n'avoir « pas de plan immédiat »",
+      "chapo": "Quatre personnes ont été tuées en Irak dans une attaque que l'Iran attribue aux États-Unis. Au même moment, Donald Trump recevait le nouveau Premier ministre israélien.",
+      "resume": "Mardi 22 décembre au soir, les Gardiens de la révolution, l'armée idéologique de l'Iran, ont promis une **« réponse décisive et sévère »** après une attaque en Irak. Elle a tué trois Iraniens et un commandant pro-iranien.\n\nTéhéran attribue l'attaque aux États-Unis et affirme que les morts étaient des « pèlerins iraniens ». Trois sources irakiennes ont dit à l'AFP que les trois Iraniens étaient des membres des Gardiens de la révolution.\n\nLe même jour, à Mar-a-Lago, en Floride, Donald Trump recevait **Gadi Eisenkot**, devenu Premier ministre d'Israël le 10 décembre. Interrogé sur l'Iran, il a déclaré : « Nous n'avons pas de plan immédiat. Nous verrons ce qui va se passer. »\n\nLe président américain a répété que l'Iran était « mal en point ». Selon Al Jazeera, il a aussi averti que Washington prendrait une décision si Téhéran ne capitulait pas, ou presque.\n\nToujours selon Al Jazeera, le prédécesseur d'Eisenkot, Benyamin Nétanyahou, avait poussé les deux hommes à mener de nouvelles frappes contre l'Iran.",
+      "pour_comprendre": "Le **28 février 2026**, les États-Unis et Israël ont attaqué l'Iran. Depuis l'effondrement d'un accord provisoire cet été, c'est « ni guerre ni paix », avec des attaques régulières. Gadi Eisenkot, ancien chef d'état-major, a pris la tête du gouvernement israélien après avoir évincé Benyamin Nétanyahou à la suite des élections d'octobre.",
+      "citations": [
+        {
+          "texte": "Nous n'avons pas de plan immédiat. Nous verrons ce qui va se passer",
+          "auteur": "Donald Trump",
+          "source": {
+            "nom": "Le Figaro (AFP) — Guerre en Iran : Donald Trump assure que les États-Unis et Israël n'ont « pas de plan immédiat »",
+            "url": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-assure-que-les-etats-unis-et-israel-n-ont-pas-de-plan-immediat-20261223",
+            "date": "2026-12-23"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-iran",
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (AFP) — L'Iran promet une « réponse décisive et sévère » après une attaque meurtrière en Irak",
+          "url": "https://www.lefigaro.fr/international/l-iran-promet-une-reponse-decisive-et-severe-apres-une-attaque-meurtriere-en-irak-20261223",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "Al Jazeera — Trump holds talks with Israel's Eisenkot on Iran, Gaza and Syria",
+          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "Le Figaro (AFP) — Guerre en Iran : Donald Trump assure que les États-Unis et Israël n'ont « pas de plan immédiat »",
+          "url": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-assure-que-les-etats-unis-et-israel-n-ont-pas-de-plan-immediat-20261223",
+          "date": "2026-12-23"
+        }
+      ],
+      "publie_le": "2026-12-23T04:27:42+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Irak",
+        "lat": 33.0,
+        "lon": 44.0,
+        "zoom": 5
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-23-0655",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-21-serbie-explosion-usine",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Serbie : des drones tirés sur ordre de Moscou seraient à l'origine de l'explosion, selon le New York Times",
+      "chapo": "Le quotidien américain cite des sources du renseignement occidental. L'explosion du 12 décembre a fait 20 morts ; Moscou dément.",
+      "resume": "Le bilan de l'explosion du **12 décembre** dans l'usine d'explosifs Prva Iskra, près de Belgrade, est passé de 16 à **20 morts**, a dit le ministre de l'Intérieur par intérim, Ivica Dacic, cité par la télévision publique RTS. Une personne est morte à l'hôpital et trois autres victimes ont été identifiées.\n\nMardi 22 décembre, le **New York Times** écrit que des drones pilotés sur ordre de la Russie semblent avoir causé les explosions, selon des sources du renseignement occidental. Les responsables cités disent ne pas savoir qui a mené l'attaque.\n\nL'explosion a touché une zone résidentielle, endommagé des centaines de maisons et forcé des milliers d'habitants à partir, selon Al Jazeera. Les autorités serbes, aidées par des procureurs européens, n'écartent **pas l'hypothèse d'un sabotage**.\n\nLe New York Times a écrit samedi que le renseignement américain attribue l'attaque au GRU, le renseignement militaire russe. Mardi 22 décembre, le porte-parole du Kremlin, Dmitri Peskov, a parlé d'« accusations complètement vides » et dit les « démentir catégoriquement ».\n\nLundi, le ministre russe de l'Économie, Maxime Rechetnikov, a dit à Belgrade que Moscou n'avait « aucun motif » et était prêt à participer à l'enquête.",
+      "pour_comprendre": "Plusieurs services de renseignement européens ont averti que la Russie préparait des attaques contre des usines d'armement qui approvisionnent l'Ukraine, selon la BBC. La cause de l'explosion de Barič n'est **pas établie** : les enquêteurs examinent le site et comparent avec d'autres sabotages et attaques de drones en Europe.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — European investigators to help Serbia establish cause of deadly explosion",
+          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "franceinfo — Explosions en Serbie : la Russie pointée du doigt",
+          "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosions-en-serbie-la-russie-pointee-du-doigt_8338359.html",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "Al Jazeera — Death toll in Serbia blasts rises to 20 as Russia denies involvement",
+          "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "franceinfo — Des drones tirés sur ordre de Moscou probablement à l'origine de l'explosion dans l'usine d'armement en Serbie, selon le « New York Times »",
+          "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/des-drones-tires-sur-ordre-de-moscou-probablement-a-l-origine-de-l-explosion-dans-l-usine-d-armement-en-serbie-selon-le-new-york-times_8340740.html",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Le Figaro — Corruption, jeux de pouvoir… L'ombre de la Russie derrière l'explosion meurtrière d'une usine de TNT en Serbie",
+          "url": "https://www.lefigaro.fr/international/corruption-jeux-de-pouvoir-l-ombre-de-la-russie-derriere-l-explosion-meurtriere-d-une-usine-de-tnt-en-serbie-20261222",
+          "date": "2026-12-22"
+        }
+      ],
+      "publie_le": "2026-12-22T23:14:15+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-21-serbie-explosion-usine.jpg",
+        "legende": "Des étudiants préparent des dons pour les habitants de Barič, au port de Belgrade, le 15 décembre",
+        "credit": "Photo : Emilija Knezevic / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Students_preparing_donations_for_Baric_Port_of_Belgrade_2.jpg"
+      },
+      "nouveau": false,
+      "edition_id": "2026-12-23-0655",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-23-ukraine-zaporijjia-ponts",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Ukraine : frappes russes meurtrières sur Zaporijjia à deux jours de la première trêve de Noël",
+      "chapo": "Au moins six personnes sont mortes dans la ville du sud, que Volodymyr Zelensky dit visée dans ses ponts. Des missiles balistiques ont aussi visé Kiev.",
+      "resume": "Mardi 22 décembre, des frappes russes ont fait **au moins six morts et neuf blessés à Zaporijjia**, dans le sud de l'Ukraine, selon les secours ukrainiens. « La Russie attaque Zaporijjia depuis près de trois heures », ont-ils écrit.\n\nLe maire de Kiev a annoncé que des missiles balistiques visaient la capitale, moins de 48 heures avant le premier des trois cessez-le-feu prévus pour les fêtes de fin d'année.\n\nVolodymyr Zelensky accuse Moscou de vouloir « détruire » tous les ponts de Zaporijjia pour la « couper » en deux. La ville, dit-il, « est l'enjeu le plus important aujourd'hui ».\n\nSelon Le Figaro, les bombardements ont été **multipliés par cinq le mois dernier**. Les forces russes sont à 20 kilomètres, 750 attaques ont été comptées en 24 heures, et un millier de drones ont visé les routes autour de la ville en deux semaines.\n\nDébut décembre, 25 personnes étaient mortes le même jour dans deux attaques contre deux bus, rappelle franceinfo. Le chef d'état-major russe, Valeri Guerassimov, a présenté à Vladimir Poutine un plan pour prendre la ville d'assaut dans les mois à venir.",
+      "pour_comprendre": "Zaporijjia, sur le Dniepr, comptait 700 000 habitants avant la guerre et se trouve près de la ligne de front. Russes et Ukrainiens ont prévu trois cessez-le-feu courts pour les fêtes, le premier à partir du 24 décembre.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — En Ukraine, des frappes russes font six morts à Zaporijjia, des missiles balistiques ciblent Kiev avant la trêve de Noël",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-des-frappes-russes-font-six-morts-et-neuf-blesses-a-zaporijjia_8340653.html",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Le Figaro — Ukraine : sous un déluge de bombes russes, Zaporijjia nouvelle cible de la guerre des ponts",
+          "url": "https://www.lefigaro.fr/international/ukraine-sous-un-deluge-de-bombes-russes-zaporijjia-nouvelle-cible-de-la-guerre-des-ponts-20261222",
+          "date": "2026-12-22"
+        }
+      ],
+      "publie_le": "2026-12-22T22:14:45+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-23-ukraine-zaporijjia-ponts.jpg",
+        "legende": "Des ponts sur le Dniepr à Zaporijjia, en 2007 (photo d'illustration)",
+        "credit": "Photo : Mixabest / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Bridges_in_Zaporizhia_1024.jpg"
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-23-0655",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-23-melenchon-rsf-medias",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Reporters sans frontières accuse Jean-Luc Mélenchon d'avoir « déclaré la guerre aux médias »",
+      "chapo": "Dans une tribune, le directeur général de RSF dit avoir compté plus de 40 messages du candidat insoumis contre la presse en deux mois sur X.",
+      "resume": "Mardi 22 décembre, le directeur général de Reporters sans frontières (RSF), Thibaut Bruttin, écrit que Jean-Luc Mélenchon « a manifestement déclaré la guerre aux médias ». Il s'exprime dans une **tribune publiée sur le site du Figaro**.\n\nIl a recensé **plus de 40 messages en deux mois** consacrés aux médias sur le réseau social X. « Désormais, pas une semaine ne passe sans que Jean-Luc Mélenchon ne se fende d'un tweet sur les médias », écrit-il.\n\nCe qui l'inquiète, dit-il, c'est « leur accumulation », dans un contexte où « les reporters de terrain sont pris à partie et agressés dans les manifestations ». Il reconnaît que « la presse n'est pas intouchable et les figures politiques sont libres de la critiquer ».\n\nDébut décembre, interrogé devant des journalistes sur les médias qu'il cible nommément sur X, Jean-Luc Mélenchon avait parlé d'un « dialogue » : « Vous n'acceptez jamais d'être critiqués. Vous devenez une sorte d'autorité mais il n'y a pas d'autorité dans la République qu'on ne puisse critiquer. »\n\nThibaut Bruttin termine par une demande : « halte au feu ! ». À propos du candidat, il s'interroge : « Le tribun pense-t-il qu'il peut être élu non pas malgré les médias mais parce qu'il tape sur eux ? »",
+      "pour_comprendre": "RSF est une organisation non gouvernementale qui défend la liberté de la presse. Jean-Luc Mélenchon, fondateur de La France insoumise, est candidat à l'élection présidentielle de 2027.",
+      "citations": [
+        {
+          "texte": "Désormais, pas une semaine ne passe sans que Jean-Luc Mélenchon ne se fende d'un tweet sur les médias",
+          "auteur": "Thibaut Bruttin, directeur général de Reporters sans frontières",
+          "source": {
+            "nom": "franceinfo — Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a « déclaré la guerre aux médias »",
+            "url": "https://www.franceinfo.fr/politique/melenchon/le-directeur-general-de-reporters-sans-frontieres-estime-que-jean-luc-melenchon-a-declare-la-guerre-aux-medias_8340686.html",
+            "date": "2026-12-22"
+          }
+        }
+      ],
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a « déclaré la guerre aux médias »",
+          "url": "https://www.franceinfo.fr/politique/melenchon/le-directeur-general-de-reporters-sans-frontieres-estime-que-jean-luc-melenchon-a-declare-la-guerre-aux-medias_8340686.html",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "20 Minutes — Mélenchon a « déclaré la guerre aux médias », selon le patron de RSF",
+          "url": "https://www.20minutes.fr/politique/4271754-20261222-presidentielle-2027-melenchon-declare-guerre-media",
+          "date": "2026-12-22"
+        }
+      ],
+      "publie_le": "2026-12-22T22:00:16+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-23-0655",
+      "partie": "presidentielle"
+    },
     {
       "id": "2026-12-22-cuba-exercices-militaires",
       "rubrique": "monde",
@@ -40,7 +268,7 @@
         "licence": "domaine public",
         "page": "https://commons.wikimedia.org/wiki/File:USS_Iwo_Jima_Conducts_Amphibious_Assault_Exercise_(9454512).jpg"
       },
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-22-1955",
       "partie": "monde"
     },
@@ -142,51 +370,7 @@
         "licence": "CC0",
         "page": "https://commons.wikimedia.org/wiki/File:%D0%A0%D1%96%D0%B7%D0%B4%D0%B2%D1%8F%D0%BD%D0%B8%D0%B9_%D1%8F%D1%80%D0%BC%D0%B0%D1%80%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%A1%D0%BE%D1%84%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D1%96%D0%B9_%D0%BF%D0%BB%D0%BE%D1%89%D1%96.jpg"
       },
-      "nouveau": true,
-      "edition_id": "2026-12-22-1955",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-21-serbie-explosion-usine",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 2,
-      "titre": "Serbie : l'explosion de l'usine d'armement fait 20 morts, Moscou nie toute implication",
-      "chapo": "Le bilan est passé de 16 à 20 morts. Le Kremlin dément les accusations du renseignement américain.",
-      "resume": "Le bilan de l'explosion du **12 décembre** dans l'usine d'explosifs Prva Iskra, près de Belgrade, est passé de 16 à **20 morts**, a dit le ministre de l'Intérieur par intérim, Ivica Dacic, cité par la télévision publique RTS. Une personne est morte à l'hôpital et trois autres victimes ont été identifiées.\n\nL'explosion a touché une zone résidentielle, endommagé des centaines de maisons et forcé des milliers d'habitants à partir, selon Al Jazeera. Les autorités serbes, aidées par des procureurs européens, n'écartent **pas l'hypothèse d'un sabotage**.\n\nLe New York Times a écrit samedi que le renseignement américain attribue l'attaque au GRU, le renseignement militaire russe. Mardi 22 décembre, le porte-parole du Kremlin, Dmitri Peskov, a parlé d'« accusations complètement vides » et dit les « démentir catégoriquement ».\n\nLundi, le ministre russe de l'Économie, Maxime Rechetnikov, a dit à Belgrade que Moscou n'avait « aucun motif » et était prêt à participer à l'enquête.",
-      "pour_comprendre": "Plusieurs services de renseignement européens ont averti que la Russie préparait des attaques contre des usines d'armement qui approvisionnent l'Ukraine, selon la BBC. La cause de l'explosion de Barič n'est **pas établie** : les enquêteurs examinent le site et comparent avec d'autres sabotages et attaques de drones en Europe.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "guerre-ukraine"
-      ],
-      "sources": [
-        {
-          "nom": "BBC — European investigators to help Serbia establish cause of deadly explosion",
-          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
-          "date": "2026-12-21"
-        },
-        {
-          "nom": "franceinfo — Explosions en Serbie : la Russie pointée du doigt",
-          "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosions-en-serbie-la-russie-pointee-du-doigt_8338359.html",
-          "date": "2026-12-21"
-        },
-        {
-          "nom": "Al Jazeera — Death toll in Serbia blasts rises to 20 as Russia denies involvement",
-          "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement",
-          "date": "2026-12-22"
-        }
-      ],
-      "publie_le": "2026-12-22T13:58:00+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-21-serbie-explosion-usine.jpg",
-        "legende": "Des étudiants préparent des dons pour les habitants de Barič, au port de Belgrade, le 15 décembre",
-        "credit": "Photo : Emilija Knezevic / Wikimedia Commons",
-        "licence": "CC BY 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Students_preparing_donations_for_Baric_Port_of_Belgrade_2.jpg"
-      },
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-22-1955",
       "partie": "monde"
     },
@@ -213,14 +397,14 @@
           "date": "2026-12-22"
         },
         {
-          "nom": "Le Figaro (avec l'AFP) — Dates de la présidentielle : « La décision sera prise dans les jours qui viennent », affirme Laurent Nuñez",
+          "nom": "Le Figaro (avec l'AFP) — Dates de la présidentielle : « La décision sera prise dans les jours qui viennent », affirme Laurent Nuñez",
           "url": "https://www.lefigaro.fr/elections/presidentielles/modalites/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-affirme-laurent-nunez-20261220",
           "date": "2026-12-20"
         }
       ],
       "publie_le": "2026-12-22T12:07:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-22-1955",
+      "edition_id": "2026-12-23-0655",
       "partie": "presidentielle"
     },
     {
@@ -398,6 +582,55 @@
       },
       "nouveau": false,
       "edition_id": "2026-12-22-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-23-macron-liban-finul",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Liban : Emmanuel Macron plaide pour prolonger la Finul avant son retrait",
+      "chapo": "En visite à Beyrouth, le président français demande de ne pas abandonner la force de l'ONU, qui doit commencer à se retirer le 31 décembre.",
+      "resume": "Lundi 21 décembre, Emmanuel Macron a rendu visite aux **Casques bleus français de la Finul**, sur la base de Deir Kifa, dans le sud du Liban, avec la ministre des Armées, Catherine Vautrin.\n\nMardi 22 décembre, après avoir été reçu à Beyrouth par le président libanais, Joseph Aoun, il a redit son soutien à la force. « Il ne faut pas abandonner la Finul », a-t-il plaidé avant de quitter le pays.\n\nLa Finul doit entamer un **retrait progressif à partir du 31 décembre**. « Il ne peut pas y avoir une armée étrangère seule dans le Sud-Liban », estime Emmanuel Macron.\n\nIl demande de « prolonger un peu la Finul », d'aider le Liban à « réengager des forces libanaises » et de « convaincre Israël de se retirer ».",
+      "pour_comprendre": "La Finul (Force intérimaire des Nations unies au Liban) réunit des Casques bleus déployés dans le sud du pays, près de la frontière avec Israël. Elle doit commencer à se retirer à la fin de l'année.",
+      "citations": [
+        {
+          "texte": "Il ne faut pas abandonner la Finul",
+          "auteur": "Emmanuel Macron",
+          "source": {
+            "nom": "franceinfo — Emmanuel Macron au Liban : « Il ne faut pas abandonner la Finul », lance le président français avant son départ",
+            "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html",
+            "date": "2026-12-22"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Emmanuel Macron au Liban : « Il ne faut pas abandonner la Finul », lance le président français avant son départ",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Le Figaro — Au Liban, le drôle de panachage d'Emmanuel Macron, arborant en même temps costume de ville et veste de treillis militaire",
+          "url": "https://www.lefigaro.fr/international/au-liban-le-drole-de-panachage-d-emmanuel-macron-arborant-en-meme-temps-costume-de-ville-et-veste-de-treillis-militaire-20261222",
+          "date": "2026-12-22"
+        }
+      ],
+      "publie_le": "2026-12-22T06:51:11+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-23-macron-liban-finul.jpg",
+        "legende": "Des Casques bleus de la Finul à la Journée des Casques bleus, au Liban, en 2013 (photo d'illustration)",
+        "credit": "Photo : Irish Defence Forces from Ireland / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:UNIFIL_(8878875794).jpg"
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-23-0655",
       "partie": "monde"
     },
     {
@@ -1239,46 +1472,6 @@
       "partie": "presidentielle"
     },
     {
-      "id": "2026-12-19-le-pen-banquet-colmar",
-      "rubrique": "campagne",
-      "importance": 1,
-      "titre": "À Colmar, Marine Le Pen réunit près de 2 000 personnes autour d'un banquet de Noël",
-      "chapo": "Pour le dernier grand rendez-vous de sa campagne avant la trêve de Noël, la candidate du RN a repris le format des banquets du Canon français, récemment au cœur d'une polémique.",
-      "resume": "Ils sont nombreux à monter sur les bancs, drapeau français à la main, quand Marine Le Pen ouvre le bal, rapporte franceinfo. Vendredi 18 décembre, à Colmar (Haut-Rhin), son parti avait réuni près de 2 000 participants autour de longues tablées. Au menu, une choucroute arrosée de vin et de bière, pour 20 euros.\n\nLa candidate du Rassemblement national a visé les opposants aux banquets du Canon français, accusés de véhiculer des idées d'extrême droite. La France insoumise avait tenté d'interdire l'un d'eux à Colmar, et d'autres rassemblements ont été marqués par des échauffourées avec des opposants. « Nous sommes en train de participer à une activité particulièrement subversive », a ironisé Marine Le Pen. Elle a ensuite jugé que ce rendez-vous était devenu « un acte de résistance à LFI, et un pied de nez, joyeux et pacifique, à ces fatwas imbéciles contre la fête et l'amitié ».\n\nUn participant, Gaëtan, qui porte sur son béret le nom du Canon français, se dit satisfait de voir la candidate s'en inspirer : « C'est l'ambiance, c'est la gastronomie, ce sont les traditions. » Une participante qui n'a jamais voté RN dit se retrouver dans le discours : « Les gens qui sont patriotes sont traités de fachos. » Selon franceinfo, la candidate doit désormais se faire discrète pendant les fêtes.",
-      "pour_comprendre": "Le **Canon français** organise des banquets présentés comme une célébration des traditions françaises ; ses détracteurs, dont La France insoumise (LFI), l'accusent de porter des idées d'extrême droite. Le **Rassemblement national** (RN) est le parti de Marine Le Pen, qui se présente à la présidentielle de 2027.",
-      "citations": [
-        {
-          "texte": "Dites-vous que c'est devenu en quelque sorte un acte de résistance à LFI, et un pied de nez, joyeux et pacifique, à ces fatwas imbéciles contre la fête et l'amitié.",
-          "auteur": "Marine Le Pen, à Colmar",
-          "source": {
-            "nom": "franceinfo — banquet de Noël à Colmar",
-            "url": "https://www.franceinfo.fr/politique/marine-le-pen/un-acte-de-resistance-a-lfi-a-colmar-marine-le-pen-organise-un-banquet-de-noel-aux-airs-de-canon-francais_8336232.html",
-            "date": "2026-12-19"
-          }
-        }
-      ],
-      "candidats": [
-        "marine-le-pen"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — « Un acte de résistance à LFI » : à Colmar, Marine Le Pen organise un banquet de Noël aux airs de Canon français",
-          "url": "https://www.franceinfo.fr/politique/marine-le-pen/un-acte-de-resistance-a-lfi-a-colmar-marine-le-pen-organise-un-banquet-de-noel-aux-airs-de-canon-francais_8336232.html",
-          "date": "2026-12-19"
-        },
-        {
-          "nom": "20 Minutes — Présidentielle 2027 : Marine Le Pen s'attaque à LFI et dénonce des « fatwas » contre les banquets (direct)",
-          "url": "https://www.20minutes.fr/politique/4271071-20261219-direct-presidentielle-2027-budgets-etat-secu-adoptes-repit-lecornu",
-          "date": "2026-12-19"
-        }
-      ],
-      "publie_le": "2026-12-19T08:39:55+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-19-1155",
-      "partie": "presidentielle"
-    },
-    {
       "id": "2026-12-19-refugies-somaliens-expulsion",
       "rubrique": "monde",
       "region": "Amériques",
@@ -1317,53 +1510,6 @@
       "nouveau": false,
       "edition_id": "2026-12-19-1155",
       "partie": "monde"
-    },
-    {
-      "id": "2026-12-18-budget-adoption-finale",
-      "rubrique": "campagne",
-      "importance": 2,
-      "titre": "Budget 2027 : les quatre dernières motions de censure rejetées, les textes sont adoptés",
-      "chapo": "Vendredi 18 décembre, l'Assemblée a écarté les dernières motions de censure de la gauche. Le RN n'a pas voté la censure : les budgets de l'État et de la Sécurité sociale pour 2027 sont définitivement adoptés.",
-      "resume": "Dans un hémicycle clairsemé, Sébastien Lecornu a gagné son pari. Vendredi 18 décembre au soir, les quatre dernières motions de censure ont été rejetées, sans qu'aucune dépasse 150 voix, alors qu'il en fallait 288 pour faire tomber le gouvernement, selon LCP. Le budget de l'État et celui de la Sécurité sociale sont donc définitivement adoptés ; le Conseil constitutionnel doit encore les examiner avant leur promulgation.\n\nLe gouvernement a eu recours sept fois au 49.3, et la gauche a déposé quatorze motions de censure. Le Rassemblement national, dont les députés étaient décisifs, avait fait savoir qu'il ne voterait pas la censure, ce que plusieurs élus de gauche lui ont reproché à la tribune. « Vous êtes la courroie de transmission du lepénisme », a lancé Hadrien Clouet (La France insoumise) au gouvernement. « Votre discours était une honte », a répondu le Premier ministre. Sébastien Lecornu a aussi regretté qu'aucun compromis n'ait été possible entre les camps, qu'il attribue à « l'ombre portée » de l'élection présidentielle et des législatives qui suivront probablement.\n\nLes textes comportent 58 milliards d'euros d'économies pour ramener le déficit public à 5 % du PIB en 2027, selon LCP et franceinfo. Côté ménages, franceinfo relève notamment : l'abattement fiscal de 10 % des retraités, plafonné à 1 000 euros par foyer au lieu de 4 439 ; le gel des aides au logement (APL) et de la prime d'activité, qu'un décret pourrait rétablir ; la hausse de 6,2 % à 9,2 % de la CSG sur les allocations-chômage. Toutes les pensions de retraite restent indexées sur l'inflation. En réponse au mouvement des lycéens et des étudiants, près de 1 000 enseignants seront recrutés en 2027 et 30 000 places créées dans l'enseignement supérieur dès la rentrée 2027.\n\nSébastien Lecornu a annoncé qu'il saisirait lui-même le Conseil constitutionnel sur une mesure très contestée, y compris dans son camp : l'impôt, avec effet rétroactif sur 2026, sur les indemnités de rupture conventionnelle ou de licenciement au-delà de 48 060 euros.",
-      "pour_comprendre": "Le **49.3** est un article de la Constitution qui permet au gouvernement de faire adopter un texte sans vote des députés. Les députés peuvent alors déposer une **motion de censure** : si la majorité absolue d'entre eux (288 sur 575) la vote, le gouvernement tombe. Depuis la dissolution de 2024, c'est la première fois que les deux budgets sont adoptés à temps, sans loi spéciale ni ordonnance, selon LCP. Ce sont des budgets « de transition » avant la présidentielle : le prochain président pourra les revoir.",
-      "citations": [
-        {
-          "texte": "Vous êtes la courroie de transmission du lepénisme",
-          "auteur": "Hadrien Clouet, député La France insoumise",
-          "source": {
-            "nom": "LCP — Budgets de l'État et de la Sécu : les deux textes définitivement adoptés",
-            "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-les-deux-textes-definitivement-adoptes-apres-le-rejet-d",
-            "date": "2026-12-18"
-          }
-        },
-        {
-          "texte": "Votre discours était une honte",
-          "auteur": "Sébastien Lecornu, Premier ministre",
-          "source": {
-            "nom": "LCP — Budgets de l'État et de la Sécu : les deux textes définitivement adoptés",
-            "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-les-deux-textes-definitivement-adoptes-apres-le-rejet-d",
-            "date": "2026-12-18"
-          }
-        }
-      ],
-      "candidats": [],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "LCP — Budgets de l'État et de la Sécu : les deux textes définitivement adoptés après le rejet d'ultimes motions de censure à l'Assemblée",
-          "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-les-deux-textes-definitivement-adoptes-apres-le-rejet-d",
-          "date": "2026-12-18"
-        },
-        {
-          "nom": "franceinfo — Voici les principales mesures qui vous concernent dans le budget 2027 adopté vendredi",
-          "url": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html",
-          "date": "2026-12-18"
-        }
-      ],
-      "publie_le": "2026-12-18T21:20:25+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-19-1155",
-      "partie": "presidentielle"
     },
     {
       "id": "2026-12-18-tiktok-amende-ue",
@@ -1793,43 +1939,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-18-vox-perquisition",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 2,
-      "titre": "Espagne : le parquet européen perquisitionne le siège de Vox, en pleine négociation pour entrer au gouvernement",
-      "chapo": "L'enquête vise des soupçons de fraude au budget de l'Union européenne. Vox dit être « pleinement disposé » à fournir les informations demandées.",
-      "resume": "Jeudi 17 décembre, le parquet européen a ordonné une perquisition au siège de Vox, à Madrid. Il enquête sur des soupçons de « fraude au détriment du budget général de l'Union européenne », de détournement de fonds publics et de faux. Il a aussi demandé la levée de l'immunité de l'eurodéputé Jorge Buxadé, figure de Vox au Parlement européen.\n\nLa perquisition a eu lieu le jour où Vox, troisième aux législatives derrière le Parti populaire (PP) et le Parti socialiste du Premier ministre sortant Pedro Sánchez, participait à une première réunion sur la passation de pouvoirs. Le parti négocie avec le PP pour former un gouvernement de coalition.\n\nVox se dit « pleinement disposé » à fournir toutes les informations et affiche « une sérénité absolue », tout en jugeant l'ampleur du dispositif surprenante. Il dénonce « une nouvelle tentative de persécution de Sánchez ». Aucune mise en cause formelle n'est annoncée à ce stade.",
-      "pour_comprendre": "Le **parquet européen**, installé à Luxembourg, enquête sur les fraudes qui touchent l'argent de l'Union européenne. Une perquisition n'est pas une condamnation : l'enquête ne fait que commencer.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — Le parquet européen perquisitionne le siège du parti d'extrême droite Vox",
-          "url": "https://www.franceinfo.fr/monde/espagne/le-parquet-europeen-ordonne-une-perquisition-au-siege-du-parti-d-extreme-droite-vox-en-pleines-negociations-pour-entrer-au-gouvernement-espagnol_8332881.html",
-          "date": "2026-12-17"
-        },
-        {
-          "nom": "BBC — Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry (titre)",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo",
-          "date": "2026-12-17"
-        }
-      ],
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-18-vox-perquisition.jpg",
-        "legende": "Le siège national de Vox, rue Bambú à Madrid, en janvier 2026",
-        "credit": "Photo : MaGrc / Wikimedia Commons",
-        "licence": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Sede_nacional_de_Vox%2C_en_Madrid_2.jpg"
-      },
-      "publie_le": "2026-12-17T12:00:27+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-18-0655",
-      "partie": "monde"
-    },
-    {
       "id": "2026-12-14-le-pen-cassation-qpc",
       "rubrique": "coulisses",
       "importance": 1,
@@ -1893,45 +2002,6 @@
       "nouveau": false,
       "edition_id": "2026-12-17-1955",
       "partie": "presidentielle"
-    },
-    {
-      "id": "2026-12-16-syrie-casques-bleus",
-      "rubrique": "monde",
-      "region": "Moyen-Orient",
-      "importance": 2,
-      "titre": "Syrie : quatre Casques bleus népalais tués par un tir d'artillerie israélien sur le Golan, Israël parle d'une erreur",
-      "chapo": "Selon l'ONU, quatre soldats de la paix du Népal sont morts et douze ont été blessés mercredi 16 décembre. L'armée israélienne dit avoir touché « par inadvertance » un site de l'ONU.",
-      "resume": "Quatre Casques bleus népalais de la Force des Nations unies chargée d'observer le dégagement (FNUOD) ont été tués mercredi 16 décembre quand leur position, près du mont Hermon, dans le sud de la Syrie, a été touchée par un tir d'artillerie israélien. Jean-Pierre Lacroix, chef des opérations de paix de l'ONU, a confirmé le bilan ; le secrétaire général António Guterres avait annoncé douze blessés. Un premier bilan faisait état de deux morts : il est passé à quatre, selon la BBC.\n\nL'armée israélienne affirme avoir frappé « par inadvertance » une installation de l'ONU et a annoncé une enquête ; le gouvernement israélien a exprimé son « profond regret » au Népal. Selon la chaîne publique israélienne Kan, citant des sources militaires, une batterie devait tirer un seul obus par-dessus la position pour un exercice, dans une zone dégagée du sud de la Syrie ; l'obus serait tombé trop court. Le Premier ministre népalais, Balendra Shah, a condamné une attaque « inacceptable ». Le gouvernement syrien a condamné ce qu'il décrit comme un « ciblage » d'une position de l'ONU. L'Union européenne a exprimé sa « pleine solidarité » avec l'ONU et le Népal.",
-      "pour_comprendre": "La FNUOD surveille depuis 1974 la zone tampon entre la Syrie et le plateau du Golan, que la plupart des Israéliens occupent depuis 1967. Après la chute de Bachar al-Assad il y a deux ans, l'armée israélienne a pénétré dans une partie de cette zone, ainsi que sur le mont Hermon. Les Casques bleus sont des soldats prêtés par des pays membres de l'ONU pour surveiller un cessez-le-feu ou une frontière.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "israel-gaza-liban"
-      ],
-      "sources": [
-        {
-          "nom": "BBC — Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
-          "date": "2026-12-16"
-        },
-        {
-          "nom": "RFI — Syrie : deux Casques bleus de l'ONU tués dans une frappe accidentelle d'Israël",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261216-syrie-des-membres-de-l-onu-tu%C3%A9s-dans-une-frappe-accidentelle-d-isra%C3%ABl",
-          "date": "2026-12-16"
-        }
-      ],
-      "publie_le": "2026-12-16T17:46:00+01:00",
-      "nouveau": false,
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-16-syrie-casques-bleus.jpg",
-        "legende": "Des Casques bleus népalais en patrouille en Ituri (RD Congo), en décembre 2021 (photo d'illustration)",
-        "credit": "Photo : MONUSCO Photos / Wikimedia Commons",
-        "licence": "CC BY-SA 2.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Gina%2C_Ituri_-_December_29%2C_2021%2C_Nepalese_Peacekeepers_launched_targeted_day_patrols_in_the_Gina_area_on_the_RN_27.jpg"
-      },
-      "edition_id": "2026-12-17-1955",
-      "partie": "monde"
     },
     {
       "id": "2026-12-15-ukraine-echange-prisonniers",
@@ -2080,45 +2150,6 @@
       "publie_le": "2026-12-16T03:32:11+01:00",
       "nouveau": false,
       "edition_id": "2026-12-16-1955",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-15-kallas-israel-reset",
-      "rubrique": "monde",
-      "region": "Moyen-Orient",
-      "importance": 2,
-      "titre": "Israël : Kaja Kallas, en visite, parle d'une occasion de « repartir sur de nouvelles bases » entre l'UE et le gouvernement Eisenkot",
-      "chapo": "La cheffe de la diplomatie européenne est le premier dignitaire étranger reçu depuis le changement de gouvernement. Le ministre israélien des Affaires étrangères reconnaît des critiques légitimes sur les violences de colons en Cisjordanie.",
-      "resume": "Mardi 15 décembre, Kaja Kallas, haute représentante de l'Union européenne pour les affaires étrangères, a déclaré à Jérusalem que le gouvernement israélien formé la semaine dernière « veut du changement » par rapport à la politique du précédent, et que c'était l'occasion de placer les relations entre l'UE et Israël sur de nouvelles bases, selon Al Jazeera. Elle se félicite des priorités annoncées par le nouveau Premier ministre, Gadi Eisenkot : mise en œuvre du plan de paix pour Gaza, lutte contre les violences de colons et rétablissement de liens diplomatiques avec certains États membres.\n\nLe ministre des Affaires étrangères, Yaïr Lapid, a répondu que l'UE « partage nos valeurs fondamentales ». Sur les violences de colons en Cisjordanie, il a dit : « Vous avez raison », reconnaissant que le gouvernement sortant n'en avait pas fait assez. Il a en revanche contesté l'accusation de génocide à Gaza et celle d'apartheid. Il n'a pas répondu, selon Al Jazeera, à d'autres demandes de Kaja Kallas : restitution des recettes fiscales palestiniennes, stabilité du Liban et de la Syrie. L'Union européenne veut aussi travailler à faire entrer plus d'aide à Gaza. Kaja Kallas a rencontré ensuite à Ramallah le Premier ministre palestinien Mohammad Mustafa et le vice-président Hussein al-Sheikh.",
-      "pour_comprendre": "Gadi Eisenkot a remplacé Benjamin Netanyahou à la tête du gouvernement israélien jeudi 10 décembre. Le précédent gouvernement avait suspendu en juin ses contacts avec Kaja Kallas, après des propos qu'on lui attribuait comparant le traitement des Palestiniens à l'apartheid sud-africain. L'**Union européenne** est le premier partenaire commercial d'Israël et lie les deux parties par un accord de coopération. Plusieurs pays occidentaux avaient pris des sanctions après les violences de colons en Cisjordanie.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "israel-gaza-liban"
-      ],
-      "sources": [
-        {
-          "nom": "Al Jazeera — EU and Israel to reset ties as Kallas says new government 'wants change'",
-          "url": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change",
-          "date": "2026-12-15"
-        },
-        {
-          "nom": "Le Monde — Kaja Kallas, en visite en Israël, demande que les Palestiniens « voient la différence sur le terrain »",
-          "url": "https://www.lemonde.fr/international/article/2026/12/15/le-nouveau-gouvernement-d-israel-promet-d-agir-contre-les-violences-des-colons-en-cisjordanie-occupee-un-phenomene-qui-nous-fait-honte-kaja-kallas-attend-des-actes_6821834_3211.html",
-          "date": "2026-12-15"
-        }
-      ],
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-15-kallas-israel-reset.jpg",
-        "legende": "Kaja Kallas, cheffe de la diplomatie de l'UE, à Bruxelles, le 4 novembre 2026",
-        "credit": "Photo : Claudio Centonze / Wikimedia Commons",
-        "licence": "CC BY 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Press_conference_by_Kaja_Kallas%2C_and_Marta_Kos%2C_European_Commissioner_for_Enlargement%2C_on_the_Enlargement_package_(P-070875-00-03).jpg"
-      },
-      "publie_le": "2026-12-15T17:12:40+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-15-1955",
       "partie": "monde"
     },
     {
@@ -2427,17 +2458,65 @@
     }
   ],
   "onglets": {
+    "presidentielle": [
+      "2026-12-23-glucksmann-ralliements-noel",
+      "2026-12-23-melenchon-rsf-medias",
+      "2026-12-21-kessaci-ecologistes",
+      "2026-12-20-dates-presidentielle-decision",
+      "2026-12-20-attentat-dejoue-lfi",
+      "2026-12-21-vote-a-distance-vacances",
+      "2026-12-21-le-pen-avis-cassation",
+      "2026-12-22-lisnard-assurance-maladie",
+      "2026-12-20-pigasse-renonce",
+      "2026-12-20-philippe-campagne-papa"
+    ],
+    "presidentielle/campagne": [
+      "2026-12-23-glucksmann-ralliements-noel",
+      "2026-12-23-melenchon-rsf-medias",
+      "2026-12-21-kessaci-ecologistes",
+      "2026-12-20-dates-presidentielle-decision",
+      "2026-12-20-attentat-dejoue-lfi",
+      "2026-12-21-vote-a-distance-vacances",
+      "2026-12-21-le-pen-avis-cassation",
+      "2026-12-20-pigasse-renonce",
+      "2026-12-20-philippe-campagne-papa",
+      "2026-12-19-lisnard-ambigu-attal"
+    ],
     "monde": [
+      "2026-12-23-iran-irak-trump",
+      "2026-12-21-serbie-explosion-usine",
+      "2026-12-23-ukraine-zaporijjia-ponts",
       "2026-12-22-cuba-exercices-militaires",
       "2026-12-22-ukraine-cessez-le-feu-fetes",
-      "2026-12-21-serbie-explosion-usine",
       "2026-12-22-beyrouth-port-mandats",
       "2026-12-21-macron-liban-noel",
+      "2026-12-23-macron-liban-finul",
       "2026-12-22-eisenkot-trump",
-      "2026-12-22-congres-puces-chine",
-      "2026-12-22-onu-pollard-interim",
+      "2026-12-22-congres-puces-chine"
+    ],
+    "monde/Moyen-Orient": [
+      "2026-12-23-iran-irak-trump",
+      "2026-12-22-beyrouth-port-mandats",
+      "2026-12-21-macron-liban-noel",
+      "2026-12-23-macron-liban-finul",
+      "2026-12-22-eisenkot-trump",
       "2026-12-21-liban-port-beyrouth-arrestations",
-      "2026-12-21-soudan-nyala-drone"
+      "2026-12-20-liban-hezbollah-rassemblement",
+      "2026-12-20-jordanie-executions",
+      "2026-12-20-israel-manifestation-netanyahou",
+      "2026-12-20-israel-barrot-visite"
+    ],
+    "monde/Europe": [
+      "2026-12-21-serbie-explosion-usine",
+      "2026-12-23-ukraine-zaporijjia-ponts",
+      "2026-12-22-ukraine-cessez-le-feu-fetes",
+      "2026-12-20-ukraine-pont-crimee",
+      "2026-12-20-serbie-usine-prva-iskra",
+      "2026-12-19-roumanie-navires-mer-noire",
+      "2026-12-18-tiktok-amende-ue",
+      "2026-12-18-lampedusa-naufrage",
+      "2026-12-18-pont-crimee-attaque",
+      "2026-12-17-tiktok-amende-dsa"
     ],
     "monde/Amériques": [
       "2026-12-22-cuba-exercices-militaires",
@@ -2447,57 +2526,9 @@
       "2026-12-17-trump-veto-epstein",
       "2026-12-14-bresil-deces-raoni"
     ],
-    "presidentielle": [
-      "2026-12-21-kessaci-ecologistes",
-      "2026-12-20-dates-presidentielle-decision",
-      "2026-12-20-attentat-dejoue-lfi",
-      "2026-12-21-vote-a-distance-vacances",
-      "2026-12-21-le-pen-avis-cassation",
-      "2026-12-22-lisnard-assurance-maladie",
-      "2026-12-20-pigasse-renonce",
-      "2026-12-20-philippe-campagne-papa",
-      "2026-12-19-lisnard-ambigu-attal",
-      "2026-12-19-le-pen-banquet-colmar"
-    ],
-    "presidentielle/campagne": [
-      "2026-12-21-kessaci-ecologistes",
-      "2026-12-20-dates-presidentielle-decision",
-      "2026-12-20-attentat-dejoue-lfi",
-      "2026-12-21-vote-a-distance-vacances",
-      "2026-12-21-le-pen-avis-cassation",
-      "2026-12-20-pigasse-renonce",
-      "2026-12-20-philippe-campagne-papa",
-      "2026-12-19-lisnard-ambigu-attal",
-      "2026-12-19-le-pen-banquet-colmar",
-      "2026-12-18-budget-adoption-finale"
-    ],
-    "monde/Europe": [
-      "2026-12-22-ukraine-cessez-le-feu-fetes",
-      "2026-12-21-serbie-explosion-usine",
-      "2026-12-20-ukraine-pont-crimee",
-      "2026-12-20-serbie-usine-prva-iskra",
-      "2026-12-19-roumanie-navires-mer-noire",
-      "2026-12-18-tiktok-amende-ue",
-      "2026-12-18-lampedusa-naufrage",
-      "2026-12-18-pont-crimee-attaque",
-      "2026-12-17-tiktok-amende-dsa",
-      "2026-12-18-vox-perquisition"
-    ],
     "positif": [
       "2026-12-22-ukraine-cessez-le-feu-fetes",
       "2026-12-15-ukraine-echange-prisonniers"
-    ],
-    "monde/Moyen-Orient": [
-      "2026-12-22-beyrouth-port-mandats",
-      "2026-12-21-macron-liban-noel",
-      "2026-12-22-eisenkot-trump",
-      "2026-12-21-liban-port-beyrouth-arrestations",
-      "2026-12-20-liban-hezbollah-rassemblement",
-      "2026-12-20-jordanie-executions",
-      "2026-12-20-israel-manifestation-netanyahou",
-      "2026-12-20-israel-barrot-visite",
-      "2026-12-16-syrie-casques-bleus",
-      "2026-12-15-kallas-israel-reset"
     ],
     "monde/Monde": [
       "2026-12-22-congres-puces-chine",

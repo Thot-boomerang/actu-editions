@@ -1,0 +1,361 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-0655",
+  "creneau": "0655",
+  "publie_le": "2026-12-23T06:40:00+01:00",
+  "titre_edition": "Le point du matin",
+  "notification": {
+    "titre": "L'Iran promet de répliquer après une attaque",
+    "texte": "Quatre morts en Irak, que Téhéran attribue aux États-Unis. Trump dit n'avoir « pas de plan immédiat ».",
+    "presidentielle": "Son directeur compte plus de 40 messages sur les médias en deux mois. Mélenchon parle d'un « dialogue ».",
+    "monde": "Quatre morts en Irak, que Téhéran attribue aux États-Unis. Trump dit n'avoir « pas de plan immédiat »."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-23-0655-1",
+      "rubrique": "monde",
+      "titre": "L'Iran promet de répliquer après une attaque",
+      "texte": "Quatre morts en Irak, que Téhéran attribue aux États-Unis. Trump dit n'avoir « pas de plan immédiat ».",
+      "article_id": "2026-12-23-iran-irak-trump"
+    },
+    {
+      "id": "2026-12-23-0655-2",
+      "rubrique": "presidentielle",
+      "titre": "RSF alerte sur les messages de Mélenchon",
+      "texte": "Son directeur compte plus de 40 messages sur les médias en deux mois. Mélenchon parle d'un « dialogue ».",
+      "article_id": "2026-12-23-melenchon-rsf-medias"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Iran : riposte promise après une attaque en Irak",
+      "texte": "Quatre morts en Irak dans une attaque que Téhéran attribue aux États-Unis. Les Gardiens de la révolution promettent une riposte. Trump dit n'avoir « pas de plan immédiat ».",
+      "article_id": "2026-12-23-iran-irak-trump",
+      "date": "2026-12-23T04:27:42+01:00"
+    },
+    {
+      "titre": "Glucksmann : deux ralliements en décembre",
+      "texte": "Bernard Cazeneuve (18 décembre) puis Amine Kessaci (22 décembre) soutiennent Raphaël Glucksmann, qui veut réduire l'écart avec les favoris des sondages dès la rentrée.",
+      "article_id": "2026-12-23-glucksmann-ralliements-noel",
+      "date": "2026-12-23T05:57:28+01:00"
+    },
+    {
+      "titre": "RSF critique les messages de Mélenchon sur la presse",
+      "texte": "Le directeur de Reporters sans frontières dit avoir compté plus de 40 messages de Jean-Luc Mélenchon sur les médias en deux mois sur X, et demande « halte au feu ».",
+      "article_id": "2026-12-23-melenchon-rsf-medias",
+      "date": "2026-12-22T22:00:16+01:00"
+    },
+    {
+      "titre": "Zaporijjia sous les frappes avant la trêve",
+      "texte": "Au moins six morts mardi 22 décembre à Zaporijjia. Zelensky accuse Moscou de vouloir détruire les ponts de la ville. Le premier cessez-le-feu de Noël est prévu à partir du 24 décembre.",
+      "article_id": "2026-12-23-ukraine-zaporijjia-ponts",
+      "date": "2026-12-22T22:14:45+01:00"
+    },
+    {
+      "titre": "Dates de la présidentielle : décision proche",
+      "texte": "Le gouvernement fera connaître « dans les prochains jours » s'il garde les 18 avril et 2 mai ou avance le scrutin aux 11 et 25 avril.",
+      "article_id": "2026-12-20-dates-presidentielle-decision",
+      "date": "2026-12-22T12:07:00+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-23-melenchon-rsf-medias",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Reporters sans frontières accuse Jean-Luc Mélenchon d'avoir « déclaré la guerre aux médias »",
+      "chapo": "Dans une tribune, le directeur général de RSF dit avoir compté plus de 40 messages du candidat insoumis contre la presse en deux mois sur X.",
+      "resume": "Mardi 22 décembre, le directeur général de Reporters sans frontières (RSF), Thibaut Bruttin, écrit que Jean-Luc Mélenchon « a manifestement déclaré la guerre aux médias ». Il s'exprime dans une **tribune publiée sur le site du Figaro**.\n\nIl a recensé **plus de 40 messages en deux mois** consacrés aux médias sur le réseau social X. « Désormais, pas une semaine ne passe sans que Jean-Luc Mélenchon ne se fende d'un tweet sur les médias », écrit-il.\n\nCe qui l'inquiète, dit-il, c'est « leur accumulation », dans un contexte où « les reporters de terrain sont pris à partie et agressés dans les manifestations ». Il reconnaît que « la presse n'est pas intouchable et les figures politiques sont libres de la critiquer ».\n\nDébut décembre, interrogé devant des journalistes sur les médias qu'il cible nommément sur X, Jean-Luc Mélenchon avait parlé d'un « dialogue » : « Vous n'acceptez jamais d'être critiqués. Vous devenez une sorte d'autorité mais il n'y a pas d'autorité dans la République qu'on ne puisse critiquer. »\n\nThibaut Bruttin termine par une demande : « halte au feu ! ». À propos du candidat, il s'interroge : « Le tribun pense-t-il qu'il peut être élu non pas malgré les médias mais parce qu'il tape sur eux ? »",
+      "pour_comprendre": "RSF est une organisation non gouvernementale qui défend la liberté de la presse. Jean-Luc Mélenchon, fondateur de La France insoumise, est candidat à l'élection présidentielle de 2027.",
+      "citations": [
+        {
+          "texte": "Désormais, pas une semaine ne passe sans que Jean-Luc Mélenchon ne se fende d'un tweet sur les médias",
+          "auteur": "Thibaut Bruttin, directeur général de Reporters sans frontières",
+          "source": {
+            "nom": "franceinfo — Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a « déclaré la guerre aux médias »",
+            "url": "https://www.franceinfo.fr/politique/melenchon/le-directeur-general-de-reporters-sans-frontieres-estime-que-jean-luc-melenchon-a-declare-la-guerre-aux-medias_8340686.html",
+            "date": "2026-12-22"
+          }
+        }
+      ],
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a « déclaré la guerre aux médias »",
+          "url": "https://www.franceinfo.fr/politique/melenchon/le-directeur-general-de-reporters-sans-frontieres-estime-que-jean-luc-melenchon-a-declare-la-guerre-aux-medias_8340686.html",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "20 Minutes — Mélenchon a « déclaré la guerre aux médias », selon le patron de RSF",
+          "url": "https://www.20minutes.fr/politique/4271754-20261222-presidentielle-2027-melenchon-declare-guerre-media",
+          "date": "2026-12-22"
+        }
+      ],
+      "publie_le": "2026-12-22T22:00:16+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-23-glucksmann-ralliements-noel",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Raphaël Glucksmann enchaîne les ralliements avant la pause de Noël",
+      "chapo": "Après Bernard Cazeneuve le 18 décembre et Amine Kessaci le 22, le candidat soutenu par le Parti socialiste veut réduire l'écart avec les favoris dès la rentrée.",
+      "resume": "À Marseille, mardi 22 décembre, **Amine Kessaci a rallié Raphaël Glucksmann**. Cet élu engagé contre le narcotrafic avait annoncé la veille quitter Les Écologistes, dont il était l'un des porte-parole, en désaccord avec leur accord avec La France insoumise (LFI).\n\nLe **18 décembre, l'ancien Premier ministre socialiste Bernard Cazeneuve** avait déjà apporté son soutien à l'eurodéputé. « Je suis en soutien, en aide d'un candidat qui est sur la bonne orientation » et « que je veux voir gagner », a-t-il dit lors d'une conférence de presse commune.\n\nSelon franceinfo, la campagne a eu du mal à s'enclencher après la large victoire de Raphaël Glucksmann à la primaire du bloc socialiste, en octobre. L'une des chevilles ouvrières évoque « un flottement post-victoire ».\n\nSes soutiens voulaient aussi l'installer comme **le troisième homme de la campagne**, derrière Marine Le Pen et Jean-Luc Mélenchon et devant Édouard Philippe. Un cadre de l'équipe concède : « La stratégie d'être devant Edouard Philippe avant Noël a été payante, mais on n'avait pas anticipé David Lisnard. »",
+      "pour_comprendre": "Raphaël Glucksmann, eurodéputé, est le candidat du Parti socialiste (PS) et de Place publique. Les Écologistes, eux, ont conclu un accord avec La France insoumise pour soutenir Jean-Luc Mélenchon.",
+      "citations": [
+        {
+          "texte": "La stratégie d'être devant Edouard Philippe avant Noël a été payante, mais on n'avait pas anticipé David Lisnard",
+          "auteur": "un cadre de la campagne de Raphaël Glucksmann",
+          "source": {
+            "nom": "franceinfo — « La dynamique est de notre côté » : la campagne de Raphaël Glucksmann peut-elle décoller après les ralliements d'Amine Kessaci et Bernard Cazeneuve ?",
+            "url": "https://www.franceinfo.fr/elections/la-dynamique-est-de-notre-cote-la-campagne-de-raphael-glucksmann-peut-elle-decoller-apres-les-ralliements-d-amine-kessaci-et-bernard-cazeneuve_8340086.html",
+            "date": "2026-12-23"
+          }
+        }
+      ],
+      "candidats": [
+        "raphael-glucksmann",
+        "bernard-cazeneuve"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — « La dynamique est de notre côté » : la campagne de Raphaël Glucksmann peut-elle décoller après les ralliements d'Amine Kessaci et Bernard Cazeneuve ?",
+          "url": "https://www.franceinfo.fr/elections/la-dynamique-est-de-notre-cote-la-campagne-de-raphael-glucksmann-peut-elle-decoller-apres-les-ralliements-d-amine-kessaci-et-bernard-cazeneuve_8340086.html",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "LCP — À ses côtés à Marseille, Amine Kessaci annonce son ralliement à la candidature de Raphaël Glucksmann",
+          "url": "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael",
+          "date": "2026-12-22"
+        }
+      ],
+      "publie_le": "2026-12-23T05:57:28+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-20-dates-presidentielle-decision",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Dates de la présidentielle : la décision sera connue « dans les prochains jours »",
+      "chapo": "Le porte-parole du gouvernement dit qu'il n'y a « pas de bonne date ». Le scrutin est prévu les 18 avril et 2 mai ; plusieurs candidats veulent l'avancer d'une semaine.",
+      "resume": "« Il n'y a pas de bonne date. » Mardi 22 décembre sur franceinfo, le porte-parole du gouvernement, Mathieu Lefèvre, a confirmé que le choix des dates **sera connu « dans les prochains jours »**.\n\nPour l'instant, le scrutin est fixé **aux 18 avril et 2 mai**. Le second tour tomberait au lendemain des manifestations du 1er-Mai, ce qui inquiète de nombreux responsables politiques.\n\nBruno Retailleau, David Lisnard, Édouard Philippe et Raphaël Glucksmann plaident pour **avancer les dates aux 11 et 25 avril**, rapporte LCP. La France insoumise y est hostile : Manuel Bompard n'est « pas à l'aise pour changer les règles du jeu alors que la partie a commencé ».\n\n« Il n'y a pas d'unanimité des forces politiques pour une ou pour l'autre date », a dit Mathieu Lefèvre. Le décret de convocation des électeurs n'est **pas encore publié** : le calendrier n'est donc pas définitif.\n\nDimanche 20 décembre, Laurent Nuñez, ministre de l'Intérieur, avait déjà annoncé une décision « dans les jours qui viennent ». Les sénateurs centristes veulent aussi plancher sur un vote à distance.",
+      "pour_comprendre": "L'élection présidentielle se joue en deux tours, à deux semaines d'intervalle : le premier choisit les deux finalistes, le second désigne le président. Le mandat d'Emmanuel Macron s'achève le 14 mai 2027, quelle que soit la date du vote.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "LCP — Les dates définitives de l'élection présidentielle connues « dans les prochains jours »",
+          "url": "https://lcp.fr/actualites/les-dates-definitives-de-l-election-presidentielle-connues-dans-les-prochains-jours",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "franceinfo — Direct présidentielle 2027 du 22 décembre",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Le Figaro (avec l'AFP) — Dates de la présidentielle : « La décision sera prise dans les jours qui viennent », affirme Laurent Nuñez",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/modalites/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-affirme-laurent-nunez-20261220",
+          "date": "2026-12-20"
+        }
+      ],
+      "publie_le": "2026-12-22T12:07:00+01:00",
+      "nouveau": false
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-23-iran-irak-trump",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 1,
+      "titre": "Iran : Téhéran promet une riposte après une attaque en Irak, Trump dit n'avoir « pas de plan immédiat »",
+      "chapo": "Quatre personnes ont été tuées en Irak dans une attaque que l'Iran attribue aux États-Unis. Au même moment, Donald Trump recevait le nouveau Premier ministre israélien.",
+      "resume": "Mardi 22 décembre au soir, les Gardiens de la révolution, l'armée idéologique de l'Iran, ont promis une **« réponse décisive et sévère »** après une attaque en Irak. Elle a tué trois Iraniens et un commandant pro-iranien.\n\nTéhéran attribue l'attaque aux États-Unis et affirme que les morts étaient des « pèlerins iraniens ». Trois sources irakiennes ont dit à l'AFP que les trois Iraniens étaient des membres des Gardiens de la révolution.\n\nLe même jour, à Mar-a-Lago, en Floride, Donald Trump recevait **Gadi Eisenkot**, devenu Premier ministre d'Israël le 10 décembre. Interrogé sur l'Iran, il a déclaré : « Nous n'avons pas de plan immédiat. Nous verrons ce qui va se passer. »\n\nLe président américain a répété que l'Iran était « mal en point ». Selon Al Jazeera, il a aussi averti que Washington prendrait une décision si Téhéran ne capitulait pas, ou presque.\n\nToujours selon Al Jazeera, le prédécesseur d'Eisenkot, Benyamin Nétanyahou, avait poussé les deux hommes à mener de nouvelles frappes contre l'Iran.",
+      "pour_comprendre": "Le **28 février 2026**, les États-Unis et Israël ont attaqué l'Iran. Depuis l'effondrement d'un accord provisoire cet été, c'est « ni guerre ni paix », avec des attaques régulières. Gadi Eisenkot, ancien chef d'état-major, a pris la tête du gouvernement israélien après avoir évincé Benyamin Nétanyahou à la suite des élections d'octobre.",
+      "citations": [
+        {
+          "texte": "Nous n'avons pas de plan immédiat. Nous verrons ce qui va se passer",
+          "auteur": "Donald Trump",
+          "source": {
+            "nom": "Le Figaro (AFP) — Guerre en Iran : Donald Trump assure que les États-Unis et Israël n'ont « pas de plan immédiat »",
+            "url": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-assure-que-les-etats-unis-et-israel-n-ont-pas-de-plan-immediat-20261223",
+            "date": "2026-12-23"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-iran",
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (AFP) — L'Iran promet une « réponse décisive et sévère » après une attaque meurtrière en Irak",
+          "url": "https://www.lefigaro.fr/international/l-iran-promet-une-reponse-decisive-et-severe-apres-une-attaque-meurtriere-en-irak-20261223",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "Al Jazeera — Trump holds talks with Israel's Eisenkot on Iran, Gaza and Syria",
+          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "Le Figaro (AFP) — Guerre en Iran : Donald Trump assure que les États-Unis et Israël n'ont « pas de plan immédiat »",
+          "url": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-assure-que-les-etats-unis-et-israel-n-ont-pas-de-plan-immediat-20261223",
+          "date": "2026-12-23"
+        }
+      ],
+      "publie_le": "2026-12-23T04:27:42+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Irak",
+        "lat": 33.0,
+        "lon": 44.0,
+        "zoom": 5
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-23-ukraine-zaporijjia-ponts",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Ukraine : frappes russes meurtrières sur Zaporijjia à deux jours de la première trêve de Noël",
+      "chapo": "Au moins six personnes sont mortes dans la ville du sud, que Volodymyr Zelensky dit visée dans ses ponts. Des missiles balistiques ont aussi visé Kiev.",
+      "resume": "Mardi 22 décembre, des frappes russes ont fait **au moins six morts et neuf blessés à Zaporijjia**, dans le sud de l'Ukraine, selon les secours ukrainiens. « La Russie attaque Zaporijjia depuis près de trois heures », ont-ils écrit.\n\nLe maire de Kiev a annoncé que des missiles balistiques visaient la capitale, moins de 48 heures avant le premier des trois cessez-le-feu prévus pour les fêtes de fin d'année.\n\nVolodymyr Zelensky accuse Moscou de vouloir « détruire » tous les ponts de Zaporijjia pour la « couper » en deux. La ville, dit-il, « est l'enjeu le plus important aujourd'hui ».\n\nSelon Le Figaro, les bombardements ont été **multipliés par cinq le mois dernier**. Les forces russes sont à 20 kilomètres, 750 attaques ont été comptées en 24 heures, et un millier de drones ont visé les routes autour de la ville en deux semaines.\n\nDébut décembre, 25 personnes étaient mortes le même jour dans deux attaques contre deux bus, rappelle franceinfo. Le chef d'état-major russe, Valeri Guerassimov, a présenté à Vladimir Poutine un plan pour prendre la ville d'assaut dans les mois à venir.",
+      "pour_comprendre": "Zaporijjia, sur le Dniepr, comptait 700 000 habitants avant la guerre et se trouve près de la ligne de front. Russes et Ukrainiens ont prévu trois cessez-le-feu courts pour les fêtes, le premier à partir du 24 décembre.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — En Ukraine, des frappes russes font six morts à Zaporijjia, des missiles balistiques ciblent Kiev avant la trêve de Noël",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-des-frappes-russes-font-six-morts-et-neuf-blesses-a-zaporijjia_8340653.html",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Le Figaro — Ukraine : sous un déluge de bombes russes, Zaporijjia nouvelle cible de la guerre des ponts",
+          "url": "https://www.lefigaro.fr/international/ukraine-sous-un-deluge-de-bombes-russes-zaporijjia-nouvelle-cible-de-la-guerre-des-ponts-20261222",
+          "date": "2026-12-22"
+        }
+      ],
+      "publie_le": "2026-12-22T22:14:45+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-23-ukraine-zaporijjia-ponts.jpg",
+        "legende": "Des ponts sur le Dniepr à Zaporijjia, en 2007 (photo d'illustration)",
+        "credit": "Photo : Mixabest / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Bridges_in_Zaporizhia_1024.jpg"
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-23-macron-liban-finul",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Liban : Emmanuel Macron plaide pour prolonger la Finul avant son retrait",
+      "chapo": "En visite à Beyrouth, le président français demande de ne pas abandonner la force de l'ONU, qui doit commencer à se retirer le 31 décembre.",
+      "resume": "Lundi 21 décembre, Emmanuel Macron a rendu visite aux **Casques bleus français de la Finul**, sur la base de Deir Kifa, dans le sud du Liban, avec la ministre des Armées, Catherine Vautrin.\n\nMardi 22 décembre, après avoir été reçu à Beyrouth par le président libanais, Joseph Aoun, il a redit son soutien à la force. « Il ne faut pas abandonner la Finul », a-t-il plaidé avant de quitter le pays.\n\nLa Finul doit entamer un **retrait progressif à partir du 31 décembre**. « Il ne peut pas y avoir une armée étrangère seule dans le Sud-Liban », estime Emmanuel Macron.\n\nIl demande de « prolonger un peu la Finul », d'aider le Liban à « réengager des forces libanaises » et de « convaincre Israël de se retirer ».",
+      "pour_comprendre": "La Finul (Force intérimaire des Nations unies au Liban) réunit des Casques bleus déployés dans le sud du pays, près de la frontière avec Israël. Elle doit commencer à se retirer à la fin de l'année.",
+      "citations": [
+        {
+          "texte": "Il ne faut pas abandonner la Finul",
+          "auteur": "Emmanuel Macron",
+          "source": {
+            "nom": "franceinfo — Emmanuel Macron au Liban : « Il ne faut pas abandonner la Finul », lance le président français avant son départ",
+            "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html",
+            "date": "2026-12-22"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Emmanuel Macron au Liban : « Il ne faut pas abandonner la Finul », lance le président français avant son départ",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Le Figaro — Au Liban, le drôle de panachage d'Emmanuel Macron, arborant en même temps costume de ville et veste de treillis militaire",
+          "url": "https://www.lefigaro.fr/international/au-liban-le-drole-de-panachage-d-emmanuel-macron-arborant-en-meme-temps-costume-de-ville-et-veste-de-treillis-militaire-20261222",
+          "date": "2026-12-22"
+        }
+      ],
+      "publie_le": "2026-12-22T06:51:11+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-23-macron-liban-finul.jpg",
+        "legende": "Des Casques bleus de la Finul à la Journée des Casques bleus, au Liban, en 2013 (photo d'illustration)",
+        "credit": "Photo : Irish Defence Forces from Ireland / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:UNIFIL_(8878875794).jpg"
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-21-serbie-explosion-usine",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Serbie : des drones tirés sur ordre de Moscou seraient à l'origine de l'explosion, selon le New York Times",
+      "chapo": "Le quotidien américain cite des sources du renseignement occidental. L'explosion du 12 décembre a fait 20 morts ; Moscou dément.",
+      "resume": "Le bilan de l'explosion du **12 décembre** dans l'usine d'explosifs Prva Iskra, près de Belgrade, est passé de 16 à **20 morts**, a dit le ministre de l'Intérieur par intérim, Ivica Dacic, cité par la télévision publique RTS. Une personne est morte à l'hôpital et trois autres victimes ont été identifiées.\n\nMardi 22 décembre, le **New York Times** écrit que des drones pilotés sur ordre de la Russie semblent avoir causé les explosions, selon des sources du renseignement occidental. Les responsables cités disent ne pas savoir qui a mené l'attaque.\n\nL'explosion a touché une zone résidentielle, endommagé des centaines de maisons et forcé des milliers d'habitants à partir, selon Al Jazeera. Les autorités serbes, aidées par des procureurs européens, n'écartent **pas l'hypothèse d'un sabotage**.\n\nLe New York Times a écrit samedi que le renseignement américain attribue l'attaque au GRU, le renseignement militaire russe. Mardi 22 décembre, le porte-parole du Kremlin, Dmitri Peskov, a parlé d'« accusations complètement vides » et dit les « démentir catégoriquement ».\n\nLundi, le ministre russe de l'Économie, Maxime Rechetnikov, a dit à Belgrade que Moscou n'avait « aucun motif » et était prêt à participer à l'enquête.",
+      "pour_comprendre": "Plusieurs services de renseignement européens ont averti que la Russie préparait des attaques contre des usines d'armement qui approvisionnent l'Ukraine, selon la BBC. La cause de l'explosion de Barič n'est **pas établie** : les enquêteurs examinent le site et comparent avec d'autres sabotages et attaques de drones en Europe.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — European investigators to help Serbia establish cause of deadly explosion",
+          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "franceinfo — Explosions en Serbie : la Russie pointée du doigt",
+          "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosions-en-serbie-la-russie-pointee-du-doigt_8338359.html",
+          "date": "2026-12-21"
+        },
+        {
+          "nom": "Al Jazeera — Death toll in Serbia blasts rises to 20 as Russia denies involvement",
+          "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "franceinfo — Des drones tirés sur ordre de Moscou probablement à l'origine de l'explosion dans l'usine d'armement en Serbie, selon le « New York Times »",
+          "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/des-drones-tires-sur-ordre-de-moscou-probablement-a-l-origine-de-l-explosion-dans-l-usine-d-armement-en-serbie-selon-le-new-york-times_8340740.html",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Le Figaro — Corruption, jeux de pouvoir… L'ombre de la Russie derrière l'explosion meurtrière d'une usine de TNT en Serbie",
+          "url": "https://www.lefigaro.fr/international/corruption-jeux-de-pouvoir-l-ombre-de-la-russie-derriere-l-explosion-meurtriere-d-une-usine-de-tnt-en-serbie-20261222",
+          "date": "2026-12-22"
+        }
+      ],
+      "publie_le": "2026-12-22T23:14:15+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-21-serbie-explosion-usine.jpg",
+        "legende": "Des étudiants préparent des dons pour les habitants de Barič, au port de Belgrade, le 15 décembre",
+        "credit": "Photo : Emilija Knezevic / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Students_preparing_donations_for_Baric_Port_of_Belgrade_2.jpg"
+      },
+      "nouveau": false
+    }
+  ]
+}
