@@ -1,9 +1,253 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-23T06:54:57+01:00",
+  "genere_le": "2026-12-23T11:50:56+01:00",
   "fenetre_jours": null,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2026-12-23-kenya-ebola-fin-epidemie",
+      "rubrique": "monde",
+      "region": "Afrique",
+      "importance": 2,
+      "positif": true,
+      "titre": "Ebola : le Kenya déclare l'épidémie terminée après 42 jours sans nouveau cas",
+      "chapo": "Le pays a compté neuf cas et deux morts depuis le 6 octobre. En République démocratique du Congo, d'où venait le premier malade, l'épidémie continue.",
+      "resume": "Mercredi 23 décembre, le ministère kényan de la Santé a annoncé que le pays était **exempt d'Ebola**, au terme des 42 jours de surveillance sans nouveau cas que demande l'Organisation mondiale de la santé (OMS).\n\nLe Kenya a compté **neuf cas et deux morts**, tous liés au premier malade : un homme d'affaires mort le 6 octobre, quelques jours après son arrivée à Nairobi depuis la RDC. Le dernier cas date du 19 octobre, le dernier patient est sorti de l'hôpital le 11 novembre.\n\nLe ministre de la Santé, Aden Duale, y voit le résultat d'un effort de soignants, d'agents communautaires, de laboratoires et d'équipes de dépistage aux frontières, qui ont contrôlé **plus de 87 000 voyageurs**.\n\nLa limite : en RDC, où l'épidémie a commencé en mai, au moins 6 800 personnes sont mortes, selon la BBC. L'OMS a dit début décembre que les combats dans l'est du pays « entravent activement » la riposte.\n\nLa souche en cause, Bundibugyo, n'a ni vaccin ni traitement approuvé ; des essais sont en cours. L'Ouganda a déclaré son épidémie terminée le 27 août, le Nigeria plus tôt en décembre.",
+      "pour_comprendre": "Selon l'OMS, une épidémie d'Ebola ne peut être déclarée terminée que 42 jours après la sortie du dernier patient guéri ou l'enterrement sécurisé de la dernière victime. Ce délai correspond à deux fois la durée maximale d'incubation de la maladie.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "rdc-est-ebola"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — Ebola virus: Kenya declares outbreak over after 42 days with no new cases",
+          "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "Al Jazeera — Kenya discharges last Ebola patient, awaits disease-free status",
+          "url": "https://www.aljazeera.com/news/2026/11/11/kenya-discharges-last-ebola-patient",
+          "date": "2026-11-11"
+        }
+      ],
+      "publie_le": "2026-12-23T10:34:19+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-23-kenya-ebola-fin-epidemie.jpg",
+        "legende": "Le terminal de l'aéroport international Jomo Kenyatta, à Nairobi, en 2025 (photo d'illustration)",
+        "credit": "Photo : Bahnfrend / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Jomo_Kenyatta_International_Airport_terminal_building%2C_2025_(03).jpg"
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-23-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-23-lisnard-pannier-runacher",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Au centre, des réserves sur David Lisnard : Agnès Pannier-Runacher évoque « beaucoup d'ambiguïté »",
+      "chapo": "Sur franceinfo, la députée EPR, proche de Gabriel Attal, juge flou le positionnement du maire de Cannes. Il répond à ceux qui « émettent des réserves » sur son projet.",
+      "resume": "« Quand il y a un flou, il y a un loup. » Mercredi 23 décembre sur franceinfo, **Agnès Pannier-Runacher**, députée EPR du Pas-de-Calais, a dit voir « beaucoup d'ambiguïté » dans le positionnement de David Lisnard.\n\n« C'est la droite de la droite, tout le monde l'a compris, mais on ne sait pas jusqu'où ça va », a-t-elle ajouté. Elle appelle de ses vœux « de vrais débats » entre Édouard Philippe, David Lisnard et Raphaël Glucksmann, et annonce que « le mois de janvier sera un mois de clarification » pour le camp central.\n\nGabriel Attal est selon elle « un bon candidat », mais il pâtit d'être « associé au président sortant ».\n\nDans Le Figaro, l'ancien ministre de l'Économie **Bruno Le Maire**, qui a renoncé à se présenter, se dit satisfait de voir émerger une offre sur l'autorité de l'État et la liberté donnée aux entreprises. Il évoque aussi « des interrogations profondes » sur les priorités de David Lisnard.\n\nMardi soir sur X, **David Lisnard a répondu** à ceux qui « regardent vers moi » que leur bilan est « précisément l'une des raisons d'être » de son projet. Le 13 décembre à Lyon, il avait dénoncé « les derniers tenants du système ».",
+      "pour_comprendre": "Édouard Philippe, Gabriel Attal et David Lisnard se disputent un même électorat, celui du centre et de la droite modérée. Les sondages peuvent classer ces candidats différemment selon les hypothèses testées : un sondage est une photographie du moment, pas un pronostic.",
+      "citations": [
+        {
+          "texte": "Quand il y a un flou, il y a un loup.",
+          "auteur": "Agnès Pannier-Runacher",
+          "source": {
+            "nom": "franceinfo — Budget, calendrier présidentiel, David Lisnard... Le « 8h30 franceinfo » d'Agnès Pannier-Runacher",
+            "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-calendrier-presidentiel-david-lisnard-le-8h30-franceinfo-d-agnes-pannier-runacher_8314635.html",
+            "date": "2026-12-23"
+          }
+        },
+        {
+          "texte": "C'est la droite de la droite, tout le monde l'a compris, mais on ne sait pas jusqu'où ça va",
+          "auteur": "Agnès Pannier-Runacher",
+          "source": {
+            "nom": "franceinfo — Budget, calendrier présidentiel, David Lisnard... Le « 8h30 franceinfo » d'Agnès Pannier-Runacher",
+            "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-calendrier-presidentiel-david-lisnard-le-8h30-franceinfo-d-agnes-pannier-runacher_8314635.html",
+            "date": "2026-12-23"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard",
+        "gabriel-attal",
+        "edouard-philippe",
+        "raphael-glucksmann",
+        "bruno-le-maire"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Budget, calendrier présidentiel, David Lisnard... Le « 8h30 franceinfo » d'Agnès Pannier-Runacher",
+          "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-calendrier-presidentiel-david-lisnard-le-8h30-franceinfo-d-agnes-pannier-runacher_8314635.html",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "Le Figaro — Présidentielle 2027 : David Lisnard dénonce « ceux qui, désormais regardent vers moi et perdent leur temps à émettre des réserves »",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-denonce-ceux-qui-desormais-regardent-vers-moi-et-perdent-leur-temps-a-emettre-des-reserves-20261223",
+          "date": "2026-12-23"
+        }
+      ],
+      "publie_le": "2026-12-23T10:09:41+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-23-1155",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-20-dates-presidentielle-decision",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Dates de la présidentielle : la décision sera connue « dans les prochains jours »",
+      "chapo": "Le porte-parole du gouvernement dit qu'il n'y a « pas de bonne date ». Le scrutin est prévu les 18 avril et 2 mai ; plusieurs candidats veulent l'avancer d'une semaine.",
+      "resume": "« Il n'y a pas de bonne date. » Mardi 22 décembre sur franceinfo, le porte-parole du gouvernement, Mathieu Lefèvre, a confirmé que le choix des dates **sera connu « dans les prochains jours »**.\n\nPour l'instant, le scrutin est fixé **aux 18 avril et 2 mai**. Le second tour tomberait au lendemain des manifestations du 1er-Mai, ce qui inquiète de nombreux responsables politiques.\n\nBruno Retailleau, David Lisnard, Édouard Philippe et Raphaël Glucksmann plaident pour **avancer les dates aux 11 et 25 avril**, rapporte LCP. La France insoumise y est hostile : Manuel Bompard n'est « pas à l'aise pour changer les règles du jeu alors que la partie a commencé ».\n\n« Il n'y a pas d'unanimité des forces politiques pour une ou pour l'autre date », a dit Mathieu Lefèvre. Le décret de convocation des électeurs n'est **pas encore publié** : le calendrier n'est donc pas définitif.\n\nDimanche 20 décembre, Laurent Nuñez, ministre de l'Intérieur, avait déjà annoncé une décision « dans les jours qui viennent ». Les sénateurs centristes veulent aussi plancher sur un vote à distance.\n\nMercredi 23 décembre sur franceinfo, la députée EPR Agnès Pannier-Runacher dit trouver « détestable que certaines personnalités politiques utilisent le 1er-Mai pour prendre en otage les Français ».",
+      "pour_comprendre": "L'élection présidentielle se joue en deux tours, à deux semaines d'intervalle : le premier choisit les deux finalistes, le second désigne le président. Le mandat d'Emmanuel Macron s'achève le 14 mai 2027, quelle que soit la date du vote.",
+      "citations": [
+        {
+          "texte": "détestable que certaines personnalités politiques utilisent le 1er-Mai pour prendre en otage les Français",
+          "auteur": "Agnès Pannier-Runacher",
+          "source": {
+            "nom": "franceinfo — Budget, calendrier présidentiel, David Lisnard... Le « 8h30 franceinfo » d'Agnès Pannier-Runacher",
+            "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-calendrier-presidentiel-david-lisnard-le-8h30-franceinfo-d-agnes-pannier-runacher_8314635.html",
+            "date": "2026-12-23"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "LCP — Les dates définitives de l'élection présidentielle connues « dans les prochains jours »",
+          "url": "https://lcp.fr/actualites/les-dates-definitives-de-l-election-presidentielle-connues-dans-les-prochains-jours",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "franceinfo — Direct présidentielle 2027 du 22 décembre",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html",
+          "date": "2026-12-22"
+        },
+        {
+          "nom": "Le Figaro (avec l'AFP) — Dates de la présidentielle : « La décision sera prise dans les jours qui viennent », affirme Laurent Nuñez",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/modalites/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-affirme-laurent-nunez-20261220",
+          "date": "2026-12-20"
+        },
+        {
+          "nom": "franceinfo — Budget, calendrier présidentiel, David Lisnard... Le « 8h30 franceinfo » d'Agnès Pannier-Runacher",
+          "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-calendrier-presidentiel-david-lisnard-le-8h30-franceinfo-d-agnes-pannier-runacher_8314635.html",
+          "date": "2026-12-23"
+        }
+      ],
+      "publie_le": "2026-12-23T10:09:41+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-23-1155",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-23-iran-irak-trump",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 1,
+      "titre": "Iran : riposte promise après une attaque en Irak ; Trump et Eisenkot disent n'avoir « pas de plan immédiat »",
+      "chapo": "Téhéran attribue aux États-Unis une attaque qui a fait quatre morts en Irak. À Mar-a-Lago, Donald Trump a reçu le nouveau Premier ministre israélien.",
+      "resume": "Mardi 22 décembre au soir, les Gardiens de la révolution, l'armée idéologique de l'Iran, ont promis une **« réponse décisive et sévère »** après une attaque en Irak. Elle a tué trois Iraniens et un commandant pro-iranien.\n\nTéhéran attribue l'attaque aux États-Unis et affirme que les morts étaient des « pèlerins iraniens ». Trois sources irakiennes ont dit à l'AFP que les trois Iraniens étaient des membres des Gardiens de la révolution.\n\nLe même jour, à Mar-a-Lago, en Floride, Donald Trump recevait **Gadi Eisenkot**, Premier ministre d'Israël depuis le 10 décembre, pour leur première rencontre. Sur l'Iran, le président américain a déclaré : « Nous n'avons pas de plan immédiat. Nous verrons ce qui va se passer. »\n\nSelon des médias israéliens cités par l'AFP, Gadi Eisenkot a dit à Donald Trump que l'Iran paierait **« un prix très lourd »** s'il utilisait des armes chimiques ou non conventionnelles.\n\nSur Gaza, le Premier ministre israélien s'est engagé à appliquer le plan de paix de Donald Trump, qui prévoit le désarmement du Hamas. Le président américain a dit qu'il soutiendrait Israël si le Hamas ne désarmait pas et que l'armée israélienne intervenait, rapporte la BBC.",
+      "pour_comprendre": "Le **28 février 2026**, les États-Unis et Israël ont attaqué l'Iran. Depuis l'effondrement d'un accord provisoire cet été, c'est « ni guerre ni paix », avec des attaques régulières. Gadi Eisenkot, ancien chef d'état-major, a pris la tête du gouvernement israélien après avoir évincé Benyamin Nétanyahou à la suite des élections d'octobre.",
+      "citations": [
+        {
+          "texte": "Nous n'avons pas de plan immédiat. Nous verrons ce qui va se passer",
+          "auteur": "Donald Trump",
+          "source": {
+            "nom": "Le Figaro (AFP) — Guerre en Iran : Donald Trump assure que les États-Unis et Israël n'ont « pas de plan immédiat »",
+            "url": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-assure-que-les-etats-unis-et-israel-n-ont-pas-de-plan-immediat-20261223",
+            "date": "2026-12-23"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-iran",
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (AFP) — L'Iran promet une « réponse décisive et sévère » après une attaque meurtrière en Irak",
+          "url": "https://www.lefigaro.fr/international/l-iran-promet-une-reponse-decisive-et-severe-apres-une-attaque-meurtriere-en-irak-20261223",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "Al Jazeera — Trump holds talks with Israel's Eisenkot on Iran, Gaza and Syria",
+          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "Le Figaro (AFP) — Guerre en Iran : Donald Trump assure que les États-Unis et Israël n'ont « pas de plan immédiat »",
+          "url": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-assure-que-les-etats-unis-et-israel-n-ont-pas-de-plan-immediat-20261223",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "BBC — No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "Le Figaro (AFP) — L'Iran paiera un « prix très lourd » s'il utilise des armes non conventionnelles, menace Gadi Eisenkot",
+          "url": "https://www.lefigaro.fr/international/l-iran-paiera-un-prix-tres-lourd-s-il-utilise-des-armes-non-conventionnelles-menace-gadi-eisenkot-20261223",
+          "date": "2026-12-23"
+        }
+      ],
+      "publie_le": "2026-12-23T08:27:55+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Irak",
+        "lat": 33.0,
+        "lon": 44.0,
+        "zoom": 5
+      },
+      "nouveau": false,
+      "edition_id": "2026-12-23-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-23-liban-hezbollah-routes",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Liban : des partisans du Hezbollah bloquent des routes de Beyrouth, dont celle de l'aéroport",
+      "chapo": "Ils protestent contre la décision du gouvernement de saisir la justice après la saisie d'explosifs du mouvement. L'armée est déployée pour les empêcher d'atteindre le centre-ville.",
+      "resume": "Mercredi 23 décembre, des partisans du Hezbollah ont **bloqué plusieurs grands axes de Beyrouth** et de la plaine de la Bekaa, à l'est, avec des pneus et des poubelles enflammés. La circulation dans la capitale est presque à l'arrêt, rapporte Al Jazeera.\n\nSelon l'agence libanaise ANI citée par France 24, **la route de l'aéroport** a été fermée par des blocs de béton. France 24 ne dit pas si le trafic aérien est touché.\n\nLe mouvement proteste contre la décision du gouvernement, prise début décembre, de confier au Conseil judiciaire, la plus haute juridiction libanaise pour les affaires de sécurité, le dossier d'une **cargaison d'explosifs saisie**. Le Hezbollah demande l'abandon du dossier et dit que ces explosifs visaient les forces israéliennes qui occupent le sud du pays.\n\nDimanche, son chef, Naïm Qassem, a promis que le mouvement irait « sans limites » tant que ses demandes ne seraient pas satisfaites, selon Al Jazeera. France 24 fait état d'un premier mort depuis le début des blocages, après des tirs sur des manifestants.\n\nUn sapin de Noël a été incendié dans la nuit place des Martyrs. Les organisateurs disent que c'était avant le début des manifestations. Le Premier ministre, Nawaf Salam, a condamné les blocages et l'incendie.",
+      "pour_comprendre": "Le Hezbollah est un mouvement politique et armé libanais, la seule formation non étatique armée du pays, selon France 24. Son désarmement figure parmi les mesures d'un accord conclu en juin entre Israël et le Liban, sous l'égide de l'administration Trump. Israël conditionne son retrait de zones du sud du Liban à ce désarmement.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Hezbollah supporters step up protests, block many roads in Lebanon's Beirut",
+          "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "France 24 — Liban : la mobilisation du Hezbollah s'intensifie, l'accès à l'aéroport de Beyrouth à nouveau bloqué",
+          "url": "https://www.france24.com/fr/moyen-orient/20261223-liban-mobilisation-hezbollah-intensifie-acc%C3%A8s-a%C3%A9roport-beyrouth-nouveau-bloqu%C3%A9",
+          "date": "2026-12-23"
+        }
+      ],
+      "publie_le": "2026-12-23T07:07:12+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-23-liban-hezbollah-routes.jpg",
+        "legende": "L'aéroport international Rafic Hariri de Beyrouth, en 2013 (photo d'illustration)",
+        "credit": "Photo : abdallahh from Montréal, Canada / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Beyrouth_-_Rafic_Hariri_Intl_Airport_(11264252864).jpg"
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-23-1155",
+      "partie": "monde"
+    },
     {
       "id": "2026-12-23-glucksmann-ralliements-noel",
       "rubrique": "campagne",
@@ -41,62 +285,52 @@
         }
       ],
       "publie_le": "2026-12-23T05:57:28+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-23-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-23-1155",
       "partie": "presidentielle"
     },
     {
-      "id": "2026-12-23-iran-irak-trump",
+      "id": "2026-12-23-ukraine-zaporijjia-ponts",
       "rubrique": "monde",
-      "region": "Moyen-Orient",
+      "region": "Europe",
       "importance": 1,
-      "titre": "Iran : Téhéran promet une riposte après une attaque en Irak, Trump dit n'avoir « pas de plan immédiat »",
-      "chapo": "Quatre personnes ont été tuées en Irak dans une attaque que l'Iran attribue aux États-Unis. Au même moment, Donald Trump recevait le nouveau Premier ministre israélien.",
-      "resume": "Mardi 22 décembre au soir, les Gardiens de la révolution, l'armée idéologique de l'Iran, ont promis une **« réponse décisive et sévère »** après une attaque en Irak. Elle a tué trois Iraniens et un commandant pro-iranien.\n\nTéhéran attribue l'attaque aux États-Unis et affirme que les morts étaient des « pèlerins iraniens ». Trois sources irakiennes ont dit à l'AFP que les trois Iraniens étaient des membres des Gardiens de la révolution.\n\nLe même jour, à Mar-a-Lago, en Floride, Donald Trump recevait **Gadi Eisenkot**, devenu Premier ministre d'Israël le 10 décembre. Interrogé sur l'Iran, il a déclaré : « Nous n'avons pas de plan immédiat. Nous verrons ce qui va se passer. »\n\nLe président américain a répété que l'Iran était « mal en point ». Selon Al Jazeera, il a aussi averti que Washington prendrait une décision si Téhéran ne capitulait pas, ou presque.\n\nToujours selon Al Jazeera, le prédécesseur d'Eisenkot, Benyamin Nétanyahou, avait poussé les deux hommes à mener de nouvelles frappes contre l'Iran.",
-      "pour_comprendre": "Le **28 février 2026**, les États-Unis et Israël ont attaqué l'Iran. Depuis l'effondrement d'un accord provisoire cet été, c'est « ni guerre ni paix », avec des attaques régulières. Gadi Eisenkot, ancien chef d'état-major, a pris la tête du gouvernement israélien après avoir évincé Benyamin Nétanyahou à la suite des élections d'octobre.",
-      "citations": [
-        {
-          "texte": "Nous n'avons pas de plan immédiat. Nous verrons ce qui va se passer",
-          "auteur": "Donald Trump",
-          "source": {
-            "nom": "Le Figaro (AFP) — Guerre en Iran : Donald Trump assure que les États-Unis et Israël n'ont « pas de plan immédiat »",
-            "url": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-assure-que-les-etats-unis-et-israel-n-ont-pas-de-plan-immediat-20261223",
-            "date": "2026-12-23"
-          }
-        }
-      ],
+      "titre": "Ukraine : frappes russes meurtrières sur Kiev, Zaporijjia et Dnipro, à la veille de la première trêve de Noël",
+      "chapo": "Au moins dix personnes sont mortes dans la nuit, selon les autorités ukrainiennes. Le premier de trois cessez-le-feu de 48 heures doit commencer mercredi soir.",
+      "resume": "Dans la nuit du mardi 22 au mercredi 23 décembre, des frappes russes ont fait **au moins dix morts et une vingtaine de blessés** à Kiev, Zaporijjia et Dnipro, selon les autorités ukrainiennes, rapporte la BBC.\n\nÀ Zaporijjia, au moins sept personnes sont mortes, dont une mère de 34 ans et ses deux filles de 11 et 13 ans, quand un drone a touché un immeuble d'habitation. L'attaque a duré près de trois heures.\n\nÀ Kiev, au moins une douzaine de missiles balistiques ont frappé la ville : deux morts et 18 blessés, selon les secours. D'après les autorités de la capitale, **360 000 foyers** ont été privés d'électricité.\n\nVolodymyr Zelensky parle de « cruauté insensée » de l'armée russe. L'Ukraine et la Russie démentent toutes deux viser des civils.\n\nLe premier des **trois cessez-le-feu de 48 heures** prévus pour les fêtes doit débuter mercredi soir. Lundi, des frappes de drones ukrainiens ont fermé un pont entre l'Ukraine occupée et la Crimée, a dit le gouverneur nommé par Moscou, Vladimir Saldo.",
+      "pour_comprendre": "Zaporijjia, sur le Dniepr, comptait 700 000 habitants avant la guerre et se trouve à une vingtaine de kilomètres des forces russes. Selon Le Figaro, les bombardements sur la ville ont été multipliés par cinq en un mois.",
+      "citations": [],
       "candidats": [],
       "dossiers": [
-        "guerre-iran",
-        "israel-gaza-liban"
+        "guerre-ukraine"
       ],
       "sources": [
         {
-          "nom": "Le Figaro (AFP) — L'Iran promet une « réponse décisive et sévère » après une attaque meurtrière en Irak",
-          "url": "https://www.lefigaro.fr/international/l-iran-promet-une-reponse-decisive-et-severe-apres-une-attaque-meurtriere-en-irak-20261223",
+          "nom": "BBC — Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
           "date": "2026-12-23"
         },
         {
-          "nom": "Al Jazeera — Trump holds talks with Israel's Eisenkot on Iran, Gaza and Syria",
-          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
-          "date": "2026-12-23"
+          "nom": "franceinfo — En Ukraine, des frappes russes font six morts à Zaporijjia, des missiles balistiques ciblent Kiev avant la trêve de Noël",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-des-frappes-russes-font-six-morts-et-neuf-blesses-a-zaporijjia_8340653.html",
+          "date": "2026-12-22"
         },
         {
-          "nom": "Le Figaro (AFP) — Guerre en Iran : Donald Trump assure que les États-Unis et Israël n'ont « pas de plan immédiat »",
-          "url": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-assure-que-les-etats-unis-et-israel-n-ont-pas-de-plan-immediat-20261223",
-          "date": "2026-12-23"
+          "nom": "Le Figaro — Ukraine : sous un déluge de bombes russes, Zaporijjia nouvelle cible de la guerre des ponts",
+          "url": "https://www.lefigaro.fr/international/ukraine-sous-un-deluge-de-bombes-russes-zaporijjia-nouvelle-cible-de-la-guerre-des-ponts-20261222",
+          "date": "2026-12-22"
         }
       ],
-      "publie_le": "2026-12-23T04:27:42+01:00",
+      "publie_le": "2026-12-23T04:54:52+01:00",
       "image": {
-        "type": "carte",
-        "lieu": "Irak",
-        "lat": 33.0,
-        "lon": 44.0,
-        "zoom": 5
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-23-ukraine-zaporijjia-ponts.jpg",
+        "legende": "Des ponts sur le Dniepr à Zaporijjia, en 2007 (photo d'illustration)",
+        "credit": "Photo : Mixabest / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Bridges_in_Zaporizhia_1024.jpg"
       },
-      "nouveau": true,
-      "edition_id": "2026-12-23-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-23-1155",
       "partie": "monde"
     },
     {
@@ -150,46 +384,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:Students_preparing_donations_for_Baric_Port_of_Belgrade_2.jpg"
       },
       "nouveau": false,
-      "edition_id": "2026-12-23-0655",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-23-ukraine-zaporijjia-ponts",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 2,
-      "titre": "Ukraine : frappes russes meurtrières sur Zaporijjia à deux jours de la première trêve de Noël",
-      "chapo": "Au moins six personnes sont mortes dans la ville du sud, que Volodymyr Zelensky dit visée dans ses ponts. Des missiles balistiques ont aussi visé Kiev.",
-      "resume": "Mardi 22 décembre, des frappes russes ont fait **au moins six morts et neuf blessés à Zaporijjia**, dans le sud de l'Ukraine, selon les secours ukrainiens. « La Russie attaque Zaporijjia depuis près de trois heures », ont-ils écrit.\n\nLe maire de Kiev a annoncé que des missiles balistiques visaient la capitale, moins de 48 heures avant le premier des trois cessez-le-feu prévus pour les fêtes de fin d'année.\n\nVolodymyr Zelensky accuse Moscou de vouloir « détruire » tous les ponts de Zaporijjia pour la « couper » en deux. La ville, dit-il, « est l'enjeu le plus important aujourd'hui ».\n\nSelon Le Figaro, les bombardements ont été **multipliés par cinq le mois dernier**. Les forces russes sont à 20 kilomètres, 750 attaques ont été comptées en 24 heures, et un millier de drones ont visé les routes autour de la ville en deux semaines.\n\nDébut décembre, 25 personnes étaient mortes le même jour dans deux attaques contre deux bus, rappelle franceinfo. Le chef d'état-major russe, Valeri Guerassimov, a présenté à Vladimir Poutine un plan pour prendre la ville d'assaut dans les mois à venir.",
-      "pour_comprendre": "Zaporijjia, sur le Dniepr, comptait 700 000 habitants avant la guerre et se trouve près de la ligne de front. Russes et Ukrainiens ont prévu trois cessez-le-feu courts pour les fêtes, le premier à partir du 24 décembre.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "guerre-ukraine"
-      ],
-      "sources": [
-        {
-          "nom": "franceinfo — En Ukraine, des frappes russes font six morts à Zaporijjia, des missiles balistiques ciblent Kiev avant la trêve de Noël",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-des-frappes-russes-font-six-morts-et-neuf-blesses-a-zaporijjia_8340653.html",
-          "date": "2026-12-22"
-        },
-        {
-          "nom": "Le Figaro — Ukraine : sous un déluge de bombes russes, Zaporijjia nouvelle cible de la guerre des ponts",
-          "url": "https://www.lefigaro.fr/international/ukraine-sous-un-deluge-de-bombes-russes-zaporijjia-nouvelle-cible-de-la-guerre-des-ponts-20261222",
-          "date": "2026-12-22"
-        }
-      ],
-      "publie_le": "2026-12-22T22:14:45+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-23-ukraine-zaporijjia-ponts.jpg",
-        "legende": "Des ponts sur le Dniepr à Zaporijjia, en 2007 (photo d'illustration)",
-        "credit": "Photo : Mixabest / Wikimedia Commons",
-        "licence": "domaine public",
-        "page": "https://commons.wikimedia.org/wiki/File:Bridges_in_Zaporizhia_1024.jpg"
-      },
-      "nouveau": true,
-      "edition_id": "2026-12-23-0655",
+      "edition_id": "2026-12-23-1155",
       "partie": "monde"
     },
     {
@@ -228,8 +423,8 @@
         }
       ],
       "publie_le": "2026-12-22T22:00:16+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-23-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-23-1155",
       "partie": "presidentielle"
     },
     {
@@ -373,39 +568,6 @@
       "nouveau": false,
       "edition_id": "2026-12-22-1955",
       "partie": "monde"
-    },
-    {
-      "id": "2026-12-20-dates-presidentielle-decision",
-      "rubrique": "campagne",
-      "importance": 2,
-      "titre": "Dates de la présidentielle : la décision sera connue « dans les prochains jours »",
-      "chapo": "Le porte-parole du gouvernement dit qu'il n'y a « pas de bonne date ». Le scrutin est prévu les 18 avril et 2 mai ; plusieurs candidats veulent l'avancer d'une semaine.",
-      "resume": "« Il n'y a pas de bonne date. » Mardi 22 décembre sur franceinfo, le porte-parole du gouvernement, Mathieu Lefèvre, a confirmé que le choix des dates **sera connu « dans les prochains jours »**.\n\nPour l'instant, le scrutin est fixé **aux 18 avril et 2 mai**. Le second tour tomberait au lendemain des manifestations du 1er-Mai, ce qui inquiète de nombreux responsables politiques.\n\nBruno Retailleau, David Lisnard, Édouard Philippe et Raphaël Glucksmann plaident pour **avancer les dates aux 11 et 25 avril**, rapporte LCP. La France insoumise y est hostile : Manuel Bompard n'est « pas à l'aise pour changer les règles du jeu alors que la partie a commencé ».\n\n« Il n'y a pas d'unanimité des forces politiques pour une ou pour l'autre date », a dit Mathieu Lefèvre. Le décret de convocation des électeurs n'est **pas encore publié** : le calendrier n'est donc pas définitif.\n\nDimanche 20 décembre, Laurent Nuñez, ministre de l'Intérieur, avait déjà annoncé une décision « dans les jours qui viennent ». Les sénateurs centristes veulent aussi plancher sur un vote à distance.",
-      "pour_comprendre": "L'élection présidentielle se joue en deux tours, à deux semaines d'intervalle : le premier choisit les deux finalistes, le second désigne le président. Le mandat d'Emmanuel Macron s'achève le 14 mai 2027, quelle que soit la date du vote.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "LCP — Les dates définitives de l'élection présidentielle connues « dans les prochains jours »",
-          "url": "https://lcp.fr/actualites/les-dates-definitives-de-l-election-presidentielle-connues-dans-les-prochains-jours",
-          "date": "2026-12-22"
-        },
-        {
-          "nom": "franceinfo — Direct présidentielle 2027 du 22 décembre",
-          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html",
-          "date": "2026-12-22"
-        },
-        {
-          "nom": "Le Figaro (avec l'AFP) — Dates de la présidentielle : « La décision sera prise dans les jours qui viennent », affirme Laurent Nuñez",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/modalites/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-affirme-laurent-nunez-20261220",
-          "date": "2026-12-20"
-        }
-      ],
-      "publie_le": "2026-12-22T12:07:00+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-23-0655",
-      "partie": "presidentielle"
     },
     {
       "id": "2026-12-22-beyrouth-port-mandats",
@@ -629,7 +791,7 @@
         "licence": "CC BY 2.0",
         "page": "https://commons.wikimedia.org/wiki/File:UNIFIL_(8878875794).jpg"
       },
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-23-0655",
       "partie": "monde"
     },
@@ -1185,45 +1347,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-20-israel-barrot-visite",
-      "rubrique": "monde",
-      "region": "Moyen-Orient",
-      "importance": 2,
-      "titre": "Jean-Noël Barrot en Israël pour relancer les relations avec le gouvernement Eisenkot",
-      "chapo": "Le ministre français des Affaires étrangères est à Jérusalem dimanche 20 décembre, première visite depuis l'arrivée du nouveau gouvernement. Les relations entre Paris et Tel-Aviv s'étaient dégradées.",
-      "resume": "Dimanche 20 décembre, **Jean-Noël Barrot devait rencontrer à Jérusalem** son homologue israélien, **Yaïr Lapid**, avant une déclaration à la presse, selon France 24. Le porte-parole de la diplomatie israélienne, Oren Marmorstein, l'a accueilli sur X d'un « Bienvenue en Israël ». L'issue des entretiens n'était pas connue au moment de cette édition.\n\nLes relations entre les deux pays s'étaient dégradées, notamment depuis la reconnaissance de l'État de Palestine par la France, en septembre 2025. Avant l'investiture du gouvernement de Gadi Eisenkot, Jean-Noël Barrot avait espéré un **« changement radical de cap »** par rapport à la politique de Benyamin Netanyahou. Emmanuel Macron s'est entretenu avec Gadi Eisenkot et lui a redit sa volonté de relancer la relation.\n\nLes sujets de friction restent nombreux. Le ministère français a jugé « préoccupante » l'approbation par Israël de **plus de 3 000 nouveaux logements en Cisjordanie**, et Paris a prévenu qu'il jugerait le nouveau gouvernement sur ses actes. La France fait aussi partie de douze pays qui ont annoncé leur intention de restreindre le commerce des produits issus des colonies ; les modalités restent à l'étude.",
-      "pour_comprendre": "Gadi Eisenkot est Premier ministre d'Israël depuis son investiture par la Knesset le 10 décembre ; il a succédé à Benyamin Netanyahou, qui conteste la légitimité de son gouvernement. Les colonies sont des localités israéliennes construites en Cisjordanie, territoire palestinien occupé ; la plupart des pays, dont la France, les jugent contraires au droit international.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "israel-gaza-liban"
-      ],
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-20-israel-barrot-visite.jpg",
-        "legende": "Jean-Noël Barrot, en février 2024, alors ministre délégué chargé de l'Europe (photo d'archives)",
-        "credit": "Photo : Aurore Martignoni / European Union, 2024 / EC - Audiovisual Service / Wikimedia Commons",
-        "licence": "CC BY 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Jean-No%C3%ABl_Barrot_-_2024.jpg"
-      },
-      "sources": [
-        {
-          "nom": "France 24 — Le chef de la diplomatie française en Israël pour tenter de relancer les relations bilatérales",
-          "url": "https://www.france24.com/fr/moyen-orient/20261220-le-chef-de-la-diplomatie-fran%C3%A7aise-barrot-en-israel-pour-tenter-de-relancer-les-relations-bilaterales-eisenkot-netanyahu",
-          "date": "2026-12-20"
-        },
-        {
-          "nom": "RFI — Israël : Jean-Noël Barrot en visite pour renouer des relations dégradées",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-jean-no%C3%ABl-barrot-en-visite-dans-l-%C3%A9tat-h%C3%A9breu-pour-renouer-des-relations-d%C3%A9grad%C3%A9es",
-          "date": "2026-12-20"
-        }
-      ],
-      "publie_le": "2026-12-20T06:30:00+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-20-1155",
-      "partie": "monde"
-    },
-    {
       "id": "2026-12-20-philippe-campagne-papa",
       "rubrique": "campagne",
       "importance": 3,
@@ -1438,38 +1561,6 @@
       "nouveau": false,
       "edition_id": "2026-12-19-1155",
       "partie": "monde"
-    },
-    {
-      "id": "2026-12-19-lisnard-ambigu-attal",
-      "rubrique": "campagne",
-      "importance": 2,
-      "titre": "Lisnard « extrêmement ambigu » selon la co-responsable du programme d'Attal, alors que sa percée se confirme",
-      "chapo": "Invitée de franceinfo samedi 19 décembre, Agnès Pannier-Runacher a attaqué le positionnement du maire de Cannes, que plusieurs médias décrivent en progression chez les électeurs de droite.",
-      "resume": "Agnès Pannier-Runacher, co-responsable du programme de Gabriel Attal, était l'invitée politique de franceinfo samedi 19 décembre à 7 h 40. Interrogée sur David Lisnard, elle a vivement critiqué ses propositions et dénoncé un positionnement qu'elle juge « extrêmement ambigu », selon franceinfo. Elle a aussi dit que le budget 2027, adopté vendredi, « n'apportera pas de réponse à la question du pouvoir d'achat » et que son camp veut baisser les charges sociales.\n\nDavid Lisnard, maire de Cannes depuis douze ans et fondateur du parti Nouvelle Énergie, a quitté Les Républicains en mars. Son programme prévoit de baisser les impôts, de supprimer 450 000 postes dans le secteur public et de permettre de choisir une assurance maladie privée. Il veut aussi mettre fin à l'acquisition automatique de la nationalité française par la naissance en France, selon Al Jazeera.\n\nDans un scénario de premier tour testé par OpinionWay, il serait passé de 10 % en novembre à 16 % en décembre, à la troisième place, deux points derrière Jean-Luc Mélenchon, d'après Al Jazeera, qui ne détaille pas ici le commanditaire ni l'échantillon. Un sondage est une photographie, pas un pronostic. Pour le politologue Bruno Cautrès, cité par la chaîne, la question est de savoir s'il maintiendra ce niveau quand son programme sera examiné de plus près.",
-      "pour_comprendre": "Gabriel Attal, ancien Premier ministre, est candidat à la présidentielle de 2027. **Nouvelle Énergie** est le parti de David Lisnard. Un sondage d'intentions de vote est une photographie à un instant donné ; ce score n'entre pas dans la moyenne du site tant que la notice du sondage n'a pas été lue.",
-      "citations": [],
-      "candidats": [
-        "david-lisnard",
-        "gabriel-attal",
-        "jean-luc-melenchon"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — « David Lisnard est un candidat extrêmement ambigu », lance Agnès Pannier-Runacher",
-          "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/david-lisnard-est-un-candidat-extremement-ambigu-lance-agnes-pannier-runacher-co-responsable-du-programme-de-gabriel-attal_8307888.html",
-          "date": "2026-12-19"
-        },
-        {
-          "nom": "Al Jazeera — Who is David Lisnard, the Cannes mayor shaking up French presidential race?",
-          "url": "https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race",
-          "date": "2026-12-19"
-        }
-      ],
-      "publie_le": "2026-12-19T09:33:55+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-19-1155",
-      "partie": "presidentielle"
     },
     {
       "id": "2026-12-19-refugies-somaliens-expulsion",
@@ -2458,44 +2549,55 @@
     }
   ],
   "onglets": {
-    "presidentielle": [
-      "2026-12-23-glucksmann-ralliements-noel",
-      "2026-12-23-melenchon-rsf-medias",
-      "2026-12-21-kessaci-ecologistes",
-      "2026-12-20-dates-presidentielle-decision",
-      "2026-12-20-attentat-dejoue-lfi",
-      "2026-12-21-vote-a-distance-vacances",
-      "2026-12-21-le-pen-avis-cassation",
-      "2026-12-22-lisnard-assurance-maladie",
-      "2026-12-20-pigasse-renonce",
-      "2026-12-20-philippe-campagne-papa"
-    ],
-    "presidentielle/campagne": [
-      "2026-12-23-glucksmann-ralliements-noel",
-      "2026-12-23-melenchon-rsf-medias",
-      "2026-12-21-kessaci-ecologistes",
-      "2026-12-20-dates-presidentielle-decision",
-      "2026-12-20-attentat-dejoue-lfi",
-      "2026-12-21-vote-a-distance-vacances",
-      "2026-12-21-le-pen-avis-cassation",
-      "2026-12-20-pigasse-renonce",
-      "2026-12-20-philippe-campagne-papa",
-      "2026-12-19-lisnard-ambigu-attal"
-    ],
     "monde": [
+      "2026-12-23-kenya-ebola-fin-epidemie",
       "2026-12-23-iran-irak-trump",
-      "2026-12-21-serbie-explosion-usine",
+      "2026-12-23-liban-hezbollah-routes",
       "2026-12-23-ukraine-zaporijjia-ponts",
+      "2026-12-21-serbie-explosion-usine",
       "2026-12-22-cuba-exercices-militaires",
       "2026-12-22-ukraine-cessez-le-feu-fetes",
       "2026-12-22-beyrouth-port-mandats",
       "2026-12-21-macron-liban-noel",
-      "2026-12-23-macron-liban-finul",
-      "2026-12-22-eisenkot-trump",
-      "2026-12-22-congres-puces-chine"
+      "2026-12-23-macron-liban-finul"
+    ],
+    "monde/Afrique": [
+      "2026-12-23-kenya-ebola-fin-epidemie",
+      "2026-12-21-soudan-nyala-drone",
+      "2026-12-20-soudan-nyala-drones"
+    ],
+    "positif": [
+      "2026-12-23-kenya-ebola-fin-epidemie",
+      "2026-12-22-ukraine-cessez-le-feu-fetes",
+      "2026-12-15-ukraine-echange-prisonniers"
+    ],
+    "presidentielle": [
+      "2026-12-23-lisnard-pannier-runacher",
+      "2026-12-20-dates-presidentielle-decision",
+      "2026-12-23-glucksmann-ralliements-noel",
+      "2026-12-23-melenchon-rsf-medias",
+      "2026-12-21-kessaci-ecologistes",
+      "2026-12-20-attentat-dejoue-lfi",
+      "2026-12-21-vote-a-distance-vacances",
+      "2026-12-21-le-pen-avis-cassation",
+      "2026-12-22-lisnard-assurance-maladie",
+      "2026-12-20-pigasse-renonce"
+    ],
+    "presidentielle/campagne": [
+      "2026-12-23-lisnard-pannier-runacher",
+      "2026-12-20-dates-presidentielle-decision",
+      "2026-12-23-glucksmann-ralliements-noel",
+      "2026-12-23-melenchon-rsf-medias",
+      "2026-12-21-kessaci-ecologistes",
+      "2026-12-20-attentat-dejoue-lfi",
+      "2026-12-21-vote-a-distance-vacances",
+      "2026-12-21-le-pen-avis-cassation",
+      "2026-12-20-pigasse-renonce",
+      "2026-12-20-philippe-campagne-papa"
     ],
     "monde/Moyen-Orient": [
       "2026-12-23-iran-irak-trump",
+      "2026-12-23-liban-hezbollah-routes",
       "2026-12-22-beyrouth-port-mandats",
       "2026-12-21-macron-liban-noel",
       "2026-12-23-macron-liban-finul",
@@ -2503,12 +2605,11 @@
       "2026-12-21-liban-port-beyrouth-arrestations",
       "2026-12-20-liban-hezbollah-rassemblement",
       "2026-12-20-jordanie-executions",
-      "2026-12-20-israel-manifestation-netanyahou",
-      "2026-12-20-israel-barrot-visite"
+      "2026-12-20-israel-manifestation-netanyahou"
     ],
     "monde/Europe": [
-      "2026-12-21-serbie-explosion-usine",
       "2026-12-23-ukraine-zaporijjia-ponts",
+      "2026-12-21-serbie-explosion-usine",
       "2026-12-22-ukraine-cessez-le-feu-fetes",
       "2026-12-20-ukraine-pont-crimee",
       "2026-12-20-serbie-usine-prva-iskra",
@@ -2526,18 +2627,10 @@
       "2026-12-17-trump-veto-epstein",
       "2026-12-14-bresil-deces-raoni"
     ],
-    "positif": [
-      "2026-12-22-ukraine-cessez-le-feu-fetes",
-      "2026-12-15-ukraine-echange-prisonniers"
-    ],
     "monde/Monde": [
       "2026-12-22-congres-puces-chine",
       "2026-12-22-onu-pollard-interim",
       "2026-12-14-g20-miami"
-    ],
-    "monde/Afrique": [
-      "2026-12-21-soudan-nyala-drone",
-      "2026-12-20-soudan-nyala-drones"
     ],
     "presidentielle/programme": [
       "2026-12-22-lisnard-assurance-maladie"
