@@ -1,9 +1,89 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-24T06:56:11+01:00",
+  "genere_le": "2026-12-24T11:28:15+01:00",
   "fenetre_jours": null,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2026-12-24-ukraine-treve-noel",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Ukraine : Zelensky propose de prolonger la trêve de Noël, Moscou dénonce des violations",
+      "chapo": "La trêve de 48 heures, entrée en vigueur mercredi soir, tient sous la contestation. Kyiv et cinq capitales européennes demandent un cessez-le-feu continu ; la Russie accuse l'Ukraine de l'avoir violée.",
+      "resume": "Jeudi 24 décembre, **Volodymyr Zelensky a proposé de prolonger « sans interruption »** le cessez-le-feu jusqu'au Noël orthodoxe, le 7 janvier, selon Le Figaro (avec l'AFP). Le président ukrainien dit qu'il serait « encore préférable de ne pas reprendre les hostilités ».\n\nLa France, l'Allemagne, le Royaume-Uni, l'Italie et la Pologne, avec les présidents de la Commission et du Conseil européen, demandent **un cessez-le-feu « complet et continu » du 24 décembre au 8 janvier**, sur terre, dans les airs et en mer.\n\nLa Russie accuse l'Ukraine de l'avoir violé. Son ministère de la Défense, cité par franceinfo, dit avoir recensé **346 violations** : tirs d'artillerie et frappes de drones contre ses positions. Ces chiffres n'ont pas été confirmés de source indépendante dans les articles consultés.\n\nLa trêve de 48 heures est entrée en vigueur mercredi 23 décembre au soir, jusqu'au vendredi 25. Elle suit une journée de frappes russes qui ont fait au moins 14 morts, selon les autorités ukrainiennes citées par la BBC.\n\nSelon Al Jazeera, Moscou avait refusé, avant la trêve, de la prolonger du 24 décembre au 8 janvier, comme Kyiv le demandait. Le Figaro parle de trois courtes trêves convenues entre les deux camps.",
+      "pour_comprendre": "Une trêve est un arrêt temporaire des combats, décidé par les deux camps. Celle-ci ne dure que 48 heures. La guerre a commencé avec l'invasion russe de l'Ukraine, en février 2022.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro — Ukraine : Zelensky propose de prolonger la trêve de Noël jusqu'à janvier, l'UE lui emboîte le pas",
+          "url": "https://www.lefigaro.fr/international/ukraine-zelensky-propose-de-prolonger-la-treve-de-noel-jusqu-a-janvier-l-ue-lui-emboite-le-pas-20261224",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "franceinfo — La Russie accuse l'Ukraine d'avoir violé la trêve de Noël",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/voldymyr-zelensky-propose-de-prolonger-la-treve-de-noel-en-ukraine-occasion-unique-pour-une-paix-plus-durable-juge-l-ue_8342582.html",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "BBC — Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "Al Jazeera — Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire",
+          "date": "2026-12-23"
+        }
+      ],
+      "publie_le": "2026-12-24T10:36:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-24-ukraine-treve-noel.jpg",
+        "legende": "La place de l'Indépendance (Maïdan), à Kyiv, en 2018 (photo d'illustration)",
+        "credit": "Photo : Juan Antonio Segal / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Maidan_Nezalezhnosti_view.jpg"
+      },
+      "nouveau": false,
+      "edition_id": "2026-12-24-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-24-le-pen-cassation-dates",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Marine Le Pen face à son « dilemme » : maintenir son pourvoi en cassation ou renoncer",
+      "chapo": "Le pourvoi de la candidate du RN est examiné le 4 mars, la veille de la clôture des parrainages. Son porte-parole parle d'un choix entre défendre son innocence et être candidate ; 20 Minutes écrit que les nouvelles dates n'y changent rien.",
+      "resume": "Jeudi 24 décembre, sur franceinfo, Andréa Kotarac, porte-parole de la campagne de Marine Le Pen, a parlé d'**« un dilemme qui est assez grave »** pour la candidate du Rassemblement national (RN, extrême droite).\n\nSelon lui, elle doit choisir entre deux droits : défendre son innocence en maintenant son pourvoi en cassation, ou être candidate. Il présente le choix ainsi : **retirer le pourvoi pour se présenter**, ou ne plus défendre son innocence.\n\nIl dit que les avocats de la candidate ont demandé à la Cour de cassation d'évaluer l'état de la jurisprudence, pour savoir si elle peut à la fois être candidate et défendre son innocence. Interrogé sur la date de la décision, il n'en donne pas.\n\nLe pourvoi est examiné **le 4 mars**, rappelle franceinfo. Selon 20 Minutes, la Cour de cassation doit rendre sa décision fin mars ou début avril. Si Marine Le Pen se désiste au plus tard le 4 mars, sa condamnation pour détournement de fonds publics devient définitive ; le site écrit que cela ne l'empêcherait pas de se présenter. Les deux récits ne décrivent pas le dilemme de la même façon.\n\nMercredi 23 décembre, Jean-Luc Mélenchon (La France insoumise, gauche radicale) a critiqué les nouvelles dates du scrutin, avancées d'une semaine : « Comment se fait-il que la nouvelle date de clôture de la collecte des parrainages soit celle du début du procès Le Pen ? » Les parrainages se closent le **5 mars**, selon 20 Minutes, qui juge que le changement de dates est sans effet sur sa candidature.",
+      "pour_comprendre": "Un pourvoi en cassation est un recours devant la plus haute juridiction judiciaire. Elle ne rejuge pas les faits : elle vérifie que le droit a été bien appliqué. Tant que le pourvoi est examiné, la condamnation n'est pas définitive.\n\nLe premier tour de la présidentielle aura lieu **le 11 avril 2027**, le second le 25 avril. Pour se présenter, un candidat doit réunir 500 parrainages d'élus.",
+      "citations": [],
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Présidentielle 2027 : \"On a un dilemme qui est assez grave\", estime Andréa Kotarac, porte-parole de la campagne de Marine Le Pen",
+          "url": "https://www.franceinfo.fr/politique/presidentielle-2027-on-a-un-dilemme-qui-est-assez-grave-estime-andrea-kotarac-porte-parole-de-la-campagne-de-marine-le-pen_8342552.html",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "20 Minutes — Quel impact ont les nouvelles dates de la présidentielle pour Le Pen ?",
+          "url": "https://www.20minutes.fr/politique/4271960-20261224-presidentielle-2027-nouvelles-dates-elles-consequence-decision-justice-marine-pen",
+          "date": "2026-12-24"
+        }
+      ],
+      "publie_le": "2026-12-24T09:41:00+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-24-1155",
+      "partie": "presidentielle"
+    },
     {
       "id": "2026-12-24-noel-dinde-candidats",
       "rubrique": "campagne",
@@ -57,8 +137,8 @@
         }
       ],
       "publie_le": "2026-12-24T06:02:00+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-24-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-24-1155",
       "partie": "presidentielle"
     },
     {
@@ -99,8 +179,8 @@
         "licence": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:Vista_de_Puno_y_el_Titicaca%2C_Per%C3%BA%2C_2015-08-01%2C_DD_53-54_PAN.JPG"
       },
-      "nouveau": true,
-      "edition_id": "2026-12-24-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-24-1155",
       "partie": "monde"
     },
     {
@@ -145,57 +225,8 @@
         "licence": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:Brickell_neighborhood_skyline_(60062p).jpg"
       },
-      "nouveau": true,
-      "edition_id": "2026-12-24-0655",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-24-ukraine-treve-noel",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 1,
-      "titre": "Ukraine : la trêve de Noël de 48 heures a commencé après une journée de frappes russes",
-      "chapo": "Négociée sous l'égide des États-Unis, elle doit durer jusqu'au vendredi 25 décembre. Kyiv et Moscou promettent de répondre à toute violation.",
-      "resume": "Mercredi 23 décembre au soir, **une trêve de 48 heures est entrée en vigueur** entre la Russie et l'Ukraine, jusqu'au vendredi 25 décembre, selon franceinfo. Elle a été négociée sous l'égide des États-Unis. C'est la première de trois trêves de 48 heures prévues, selon la BBC.\n\nElle succède à une journée de bombardements. Des frappes russes sur Kyiv, Zaporijjia et Dnipro ont fait **au moins 14 morts**, selon les autorités ukrainiennes citées par la BBC ; franceinfo en compte douze. Le ministre ukrainien des Affaires étrangères, Andriï Sybiga, dit que le siège du Comité international de la Croix-Rouge (CICR) à Kyiv a « subi de graves dommages », sans victime.\n\nLes deux camps promettent de riposter. Volodymyr Zelensky s'est engagé à « répondre » à une violation ; le Kremlin avait menacé d'une réplique « massive et immédiate ». Selon Al Jazeera, Moscou a refusé de prolonger la pause du 24 décembre au 8 janvier, comme Kyiv le demandait.\n\nDonald Trump a salué sur Truth Social « une avancée importante vers la PAIX » et dit s'attendre à ce que Kyiv et Moscou « respectent pleinement » la trêve, rapporte Le Figaro (traduction).\n\nLa cheffe de la diplomatie de l'UE a prévenu : « Le monde entier observera la manière dont la Russie respectera la trêve de Noël qu'elle a acceptée ». Les observateurs internationaux européens restent prudents sur la capacité de la Russie à la respecter, note franceinfo.",
-      "pour_comprendre": "Une trêve est un arrêt temporaire des combats, décidé par les deux camps. Celle-ci ne dure que 48 heures. La guerre a commencé avec l'invasion russe de l'Ukraine, en février 2022.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "guerre-ukraine"
-      ],
-      "sources": [
-        {
-          "nom": "franceinfo — La trêve de Noël entre la Russie et l'Ukraine a débuté après une ultime journée de bombardement",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html",
-          "date": "2026-12-23"
-        },
-        {
-          "nom": "BBC — Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
-          "date": "2026-12-23"
-        },
-        {
-          "nom": "Le Figaro — Guerre en Ukraine : Donald Trump dit s'attendre à ce que Kiev et Moscou « respectent pleinement » la trêve de Noël",
-          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-donald-trump-dit-s-attendre-a-ce-que-kiev-et-moscou-respectent-pleinement-la-treve-de-noel-20261224",
-          "date": "2026-12-24"
-        },
-        {
-          "nom": "Al Jazeera — Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire",
-          "date": "2026-12-23"
-        }
-      ],
-      "publie_le": "2026-12-23T23:29:00+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-24-ukraine-treve-noel.jpg",
-        "legende": "La place de l'Indépendance (Maïdan), à Kyiv, en 2018 (photo d'illustration)",
-        "credit": "Photo : Juan Antonio Segal / Wikimedia Commons",
-        "licence": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Maidan_Nezalezhnosti_view.jpg"
-      },
-      "nouveau": true,
-      "edition_id": "2026-12-24-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-24-1155",
       "partie": "monde"
     },
     {
@@ -232,8 +263,8 @@
         "page": "https://commons.wikimedia.org/wiki/File:Catherine_Pollard%2C_2025.jpg",
         "cadrage": 0.12
       },
-      "nouveau": true,
-      "edition_id": "2026-12-24-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-24-1155",
       "partie": "monde"
     },
     {
@@ -260,8 +291,8 @@
         }
       ],
       "publie_le": "2026-12-23T19:21:00+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-24-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-24-1155",
       "partie": "presidentielle"
     },
     {
@@ -700,8 +731,8 @@
         }
       ],
       "publie_le": "2026-12-23T08:20:01+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-24-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-24-1155",
       "partie": "presidentielle"
     },
     {
@@ -1438,34 +1469,6 @@
       "nouveau": false,
       "edition_id": "2026-12-22-1155",
       "partie": "monde"
-    },
-    {
-      "id": "2026-12-21-vote-a-distance-vacances",
-      "rubrique": "campagne",
-      "importance": 3,
-      "titre": "Présidentielle : les sénateurs centristes réfléchissent à un vote à distance si le scrutin tombe pendant les vacances",
-      "chapo": "Le groupe UDI du Sénat veut faciliter le vote des Français en vacances, si le scrutin était avancé aux 11 et 25 avril.",
-      "resume": "Hervé Marseille, président du groupe UDI au Sénat, a dit dimanche 20 décembre sur RTL, dans Le Grand jury, qu'un **projet de loi sur le vote à distance** était en préparation chez les sénateurs centristes.\n\nLes deux tours doivent normalement avoir lieu **les 18 avril et 2 mai**. Certains alertent sur un risque de débordements au second tour, au lendemain des manifestations du 1er-Mai. Hervé Marseille juge judicieux de les avancer aux 11 et 25 avril, ce qui est possible mais pas évident.\n\nCes dates tombent en plein pendant les vacances de printemps : la zone A est en congés aux deux dates, la zone C au premier tour, la zone B au second, précise 20 Minutes. Beaucoup de Français pourraient être loin de chez eux.\n\nSelon le sénateur, la solution ne passerait pas forcément par une proposition de loi, souvent « compliquée » à mettre en place. Il imagine plutôt, comme pendant le Covid, la possibilité d'une **double procuration**. Le gouvernement n'a pas encore tranché sur les dates.",
-      "pour_comprendre": "La date de l'élection est fixée par un **décret du gouvernement**, publié dix semaines avant le premier tour. Aujourd'hui, un électeur absent le jour du vote peut donner une **procuration** à un autre électeur ; la double procuration permettrait à une même personne d'en porter deux.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "20 Minutes — Pourrons-nous voter pour la présidentielle depuis un lieu de vacances ?",
-          "url": "https://www.20minutes.fr/politique/4271373-20261221-presidentielle-2027-voter-lieu-vacances-senateurs-centristes-planchent-projet-loi",
-          "date": "2026-12-21"
-        },
-        {
-          "nom": "Le Figaro (avec l'AFP) — Dates de la présidentielle : « La décision sera prise dans les jours qui viennent », affirme Laurent Nuñez",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/modalites/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-affirme-laurent-nunez-20261220",
-          "date": "2026-12-20"
-        }
-      ],
-      "publie_le": "2026-12-21T11:09:44+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-21-1155",
-      "partie": "presidentielle"
     },
     {
       "id": "2026-12-22-lisnard-assurance-maladie",
@@ -2769,7 +2772,32 @@
     }
   ],
   "onglets": {
+    "monde": [
+      "2026-12-24-ukraine-treve-noel",
+      "2026-12-24-el-nino-amerique-du-sud",
+      "2026-12-24-usa-chine-treve-commerciale",
+      "2026-12-24-onu-pollard-interim",
+      "2026-12-23-ukraine-zaporijjia-ponts",
+      "2026-12-23-finlande-objet-volant",
+      "2026-12-23-espagne-eurovision",
+      "2026-12-23-kenya-ebola-fin-epidemie",
+      "2026-12-23-iran-irak-trump",
+      "2026-12-23-liban-hezbollah-routes"
+    ],
+    "monde/Europe": [
+      "2026-12-24-ukraine-treve-noel",
+      "2026-12-23-ukraine-zaporijjia-ponts",
+      "2026-12-23-finlande-objet-volant",
+      "2026-12-23-espagne-eurovision",
+      "2026-12-21-serbie-explosion-usine",
+      "2026-12-22-ukraine-cessez-le-feu-fetes",
+      "2026-12-20-ukraine-pont-crimee",
+      "2026-12-20-serbie-usine-prva-iskra",
+      "2026-12-19-roumanie-navires-mer-noire",
+      "2026-12-18-tiktok-amende-ue"
+    ],
     "presidentielle": [
+      "2026-12-24-le-pen-cassation-dates",
       "2026-12-24-noel-dinde-candidats",
       "2026-12-24-procuration-vacances",
       "2026-12-20-dates-presidentielle-decision",
@@ -2778,10 +2806,10 @@
       "2026-12-24-ukraine-candidats-aide",
       "2026-12-23-glucksmann-ralliements-noel",
       "2026-12-23-melenchon-rsf-medias",
-      "2026-12-21-kessaci-ecologistes",
-      "2026-12-20-attentat-dejoue-lfi"
+      "2026-12-21-kessaci-ecologistes"
     ],
     "presidentielle/campagne": [
+      "2026-12-24-le-pen-cassation-dates",
       "2026-12-24-noel-dinde-candidats",
       "2026-12-24-procuration-vacances",
       "2026-12-20-dates-presidentielle-decision",
@@ -2790,20 +2818,7 @@
       "2026-12-23-glucksmann-ralliements-noel",
       "2026-12-23-melenchon-rsf-medias",
       "2026-12-21-kessaci-ecologistes",
-      "2026-12-20-attentat-dejoue-lfi",
-      "2026-12-21-vote-a-distance-vacances"
-    ],
-    "monde": [
-      "2026-12-24-el-nino-amerique-du-sud",
-      "2026-12-24-usa-chine-treve-commerciale",
-      "2026-12-24-ukraine-treve-noel",
-      "2026-12-24-onu-pollard-interim",
-      "2026-12-23-ukraine-zaporijjia-ponts",
-      "2026-12-23-finlande-objet-volant",
-      "2026-12-23-espagne-eurovision",
-      "2026-12-23-kenya-ebola-fin-epidemie",
-      "2026-12-23-iran-irak-trump",
-      "2026-12-23-liban-hezbollah-routes"
+      "2026-12-20-attentat-dejoue-lfi"
     ],
     "monde/Amériques": [
       "2026-12-24-el-nino-amerique-du-sud",
@@ -2826,18 +2841,6 @@
       "2026-12-23-kenya-ebola-fin-epidemie",
       "2026-12-22-ukraine-cessez-le-feu-fetes",
       "2026-12-15-ukraine-echange-prisonniers"
-    ],
-    "monde/Europe": [
-      "2026-12-24-ukraine-treve-noel",
-      "2026-12-23-ukraine-zaporijjia-ponts",
-      "2026-12-23-finlande-objet-volant",
-      "2026-12-23-espagne-eurovision",
-      "2026-12-21-serbie-explosion-usine",
-      "2026-12-22-ukraine-cessez-le-feu-fetes",
-      "2026-12-20-ukraine-pont-crimee",
-      "2026-12-20-serbie-usine-prva-iskra",
-      "2026-12-19-roumanie-navires-mer-noire",
-      "2026-12-18-tiktok-amende-ue"
     ],
     "monde/Afrique": [
       "2026-12-23-kenya-ebola-fin-epidemie",
