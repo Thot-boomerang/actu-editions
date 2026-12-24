@@ -1,9 +1,269 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-24T02:03:02+01:00",
+  "genere_le": "2026-12-24T06:56:11+01:00",
   "fenetre_jours": null,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2026-12-24-noel-dinde-candidats",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Noël : les candidats s'invitent à table, avec des jeux, une appli et une intelligence artificielle",
+      "chapo": "Carte postale, jeu des sept familles, bingo : plusieurs équipes de campagne ont préparé des outils pour les repas de fêtes. Les sondeurs interrogés doutent que Noël décide du vote.",
+      "resume": "Hubert, 55 ans, notaire à Angers, « tient à l'ordre » et trouve qu'Édouard Philippe « manque d'autorité ». Ce personnage caricatural est l'un des convives du jeu « À table ! », proposé dans **l'application de campagne du candidat d'Horizons** pour répondre aux proches pendant le repas.\n\nD'autres équipes ont fait de même. Celle de **Gabriel Attal** lance « dinde de Noël XXL » : des « dîners de Noël inversés » avec des électeurs d'un autre bord, un épisode de 5 à 7 minutes par jour entre Noël et le Nouvel An, une carte postale dans trois millions de boîtes aux lettres et une intelligence artificielle nommée Joël, selon LCP.\n\nRaphaël Glucksmann prépare un carnet de Noël avec questionnaires et bingo, selon Le Figaro cité par LCP. La France insoumise propose un « jeu des 7 familles » de 42 profils de proches, avec des arguments du programme de Jean-Luc Mélenchon, selon Public Sénat.\n\nC'est la **théorie de la dinde** : les repas de fin d'année, en famille, feraient les votes. Les sondeurs sont prudents. « Il n'y a pas de preuve que c'est le moment où le vote se fige », dit Mathieu Gallard (Ipsos BVA). Pour Jean-Daniel Lévy (Harris Interactive), « tout se jouera dans les deux ou trois dernières semaines de campagne ».\n\nSelon un sondage Toluna-Harris Interactive publié lundi 21 décembre, **plus d'un Français sur deux** compte parler de la campagne pendant les fêtes et 30 % veulent convaincre leurs proches, rapporte 20 Minutes, qui ne donne pas l'échantillon. Selon l'Ifop-Fiducial, 30 % des électeurs n'ont pas encore choisi.",
+      "pour_comprendre": "La « théorie de la dinde » dit que les repas de fin d'année décident du vote. Les sondeurs interrogés rappellent qu'aucune preuve ne l'établit. Le premier tour de la présidentielle aura lieu **dimanche 11 avril 2027**.",
+      "citations": [
+        {
+          "texte": "Il n'y a pas de preuve que c'est le moment où le vote se fige",
+          "auteur": "Mathieu Gallard (Ipsos BVA)",
+          "source": {
+            "nom": "20 Minutes — C'est quoi la « théorie de la dinde » sur le vote pour la présidentielle ?",
+            "url": "https://www.20minutes.fr/politique/4271496-20261224-presidentielle-2027-quoi-theorie-dinde-annonce-periode-noel-comme-decisive-vote",
+            "date": "2026-12-24"
+          }
+        },
+        {
+          "texte": "tout se jouera dans les deux ou trois dernières semaines de campagne",
+          "auteur": "Jean-Daniel Lévy (Harris Interactive)",
+          "source": {
+            "nom": "20 Minutes — C'est quoi la « théorie de la dinde » sur le vote pour la présidentielle ?",
+            "url": "https://www.20minutes.fr/politique/4271496-20261224-presidentielle-2027-quoi-theorie-dinde-annonce-periode-noel-comme-decisive-vote",
+            "date": "2026-12-24"
+          }
+        }
+      ],
+      "candidats": [
+        "gabriel-attal",
+        "edouard-philippe",
+        "raphael-glucksmann",
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — C'est quoi la « théorie de la dinde » sur le vote pour la présidentielle ?",
+          "url": "https://www.20minutes.fr/politique/4271496-20261224-presidentielle-2027-quoi-theorie-dinde-annonce-periode-noel-comme-decisive-vote",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "LCP — Attal, Philippe, Glucksmann, Mélenchon: comment ils veulent faire parler d'eux aux repas de Noël",
+          "url": "https://lcp.fr/actualites/attal-philippe-glucksmann-melenchon-comment-ils-veulent-faire-parler-d-eux-aux-repas-de",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Public Sénat — Repas de Noël : quand les candidats de la présidentielle s'immiscent entre la dinde et la bûche",
+          "url": "https://www.publicsenat.fr/actualites/politique/repas-de-noel-quand-les-candidats-de-la-presidentielle-simmiscent-entre-la-dinde-et-la-buche",
+          "date": "2026-12-18"
+        }
+      ],
+      "publie_le": "2026-12-24T06:02:00+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-24-0655",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-24-el-nino-amerique-du-sud",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 2,
+      "titre": "Pérou, Paraguay, Bolivie : El Niño provoque coulées de boue et inondations meurtrières",
+      "chapo": "Au Pérou, un glissement de terrain a fait au moins 54 morts et 60 disparus. En Bolivie, au moins 25 mineurs piégés par une crue ont été secourus.",
+      "resume": "Lundi 21 décembre, dans la région de Puno, au sud-est du Pérou, une coulée de boue et de pierres a détruit 19 maisons et 2 kilomètres de route, puis recouvert des véhicules, dont deux bus, selon la BBC. **Au moins 54 personnes sont mortes et 60 sont portées disparues**, d'après le dernier bilan des autorités régionales, mercredi.\n\nDes proches fouillent la boue à la pioche et à la pelle. Un vendeur de 54 ans, Juan Vasquez, raconte à l'AFP avoir sauté par la fenêtre de son bus dans la boue. La présidente Keiko Fujimori a renoncé à un voyage aux États-Unis pour diriger les secours.\n\nAu Paraguay, le président Pedro Alliana a déclaré mercredi **une catastrophe climatique nationale pour 120 jours**. Plus de 200 000 personnes ont dû quitter leur domicile ou risquent l'évacuation, dont environ 70 000 à Asunción, selon Al Jazeera, d'après l'agence nationale d'urgence.\n\nEn Bolivie, selon Le Figaro, **au moins 25 mineurs** piégés mardi dans une mine d'or de Mapiri, à environ 300 kilomètres de La Paz, ont été secourus. Al Jazeera évoquait mercredi 34 mineurs bloqués sous terre dans la mine de San Lorenzo de Luriacani, au nord de La Paz : les articles lus ne disent pas s'il s'agit du même site.\n\nL'El Niño de cette année est le plus fort depuis des décennies, voire des siècles, selon la BBC. Plus de 100 glissements de terrain ont eu lieu cette année dans les zones de montagne du Pérou ; l'un d'eux avait tué 25 personnes à Huancavelica la semaine dernière.",
+      "pour_comprendre": "El Niño est un phénomène climatique naturel : l'eau du Pacifique se réchauffe et les pluies changent. Il atteint en général son maximum en hiver dans l'hémisphère Nord ; Al Jazeera note que les fortes pluies arrivent avant ce pic.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "BBC — Peru landslide death toll jumps as rescue efforts continue",
+          "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "Al Jazeera — Record El Nino unleashes deadly South American floods ahead of holidays",
+          "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "Le Figaro — Bolivie : au moins 25 mineurs secourus après l'inondation d'une mine d'or",
+          "url": "https://www.lefigaro.fr/international/bolivie-au-moins-25-mineurs-secourus-apres-l-inondation-d-une-mine-d-or-20261224",
+          "date": "2026-12-24"
+        }
+      ],
+      "publie_le": "2026-12-24T04:45:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-24-el-nino-amerique-du-sud.jpg",
+        "legende": "Puno, dans les Andes péruviennes, en 2015 (photo d'illustration, région touchée par le glissement)",
+        "credit": "Photo : Diego Delso / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Vista_de_Puno_y_el_Titicaca%2C_Per%C3%BA%2C_2015-08-01%2C_DD_53-54_PAN.JPG"
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-24-0655",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-24-usa-chine-treve-commerciale",
+      "rubrique": "monde",
+      "region": "Monde",
+      "importance": 2,
+      "positif": true,
+      "titre": "Les États-Unis et la Chine prolongent de six mois leur trêve commerciale",
+      "chapo": "Elle devait prendre fin le 10 janvier ; elle court désormais jusqu'au 10 juillet 2027. Pékin a confirmé, mais les deux pays restent en désaccord sur la technologie.",
+      "resume": "Mercredi 23 décembre, le secrétaire américain au Trésor, Scott Bessent, et la représentante au Commerce, Jamieson Greer, ont annoncé **six mois de trêve supplémentaires** dans la guerre des droits de douane avec la Chine. Elle devait expirer le 10 janvier ; elle va jusqu'au 10 juillet, selon Le Figaro.\n\nPékin a confirmé. Le ministère chinois du Commerce dit que les deux parties travailleront ensemble à un développement stable de leurs liens économiques, selon la BBC. Il parle d'un « consensus important » entre les deux présidents lors de leur dernière rencontre, à Miami ce mois-ci (traduction).\n\nDonald Trump a confirmé la prolongation en Floride. Selon la BBC, il a dit qu'elle servirait les agriculteurs américains : Pékin s'était engagé à acheter davantage de produits agricoles américains.\n\nSous l'accord temporaire, Washington a ramené ses droits de douane cumulés de **145 % à 30 %** et Pékin les siens de 125 % à 10 %, selon Al Jazeera.\n\nLa limite : Donald Trump doit décider s'il promulgue une loi bipartisane qui durcirait les restrictions sur les exportations de puces électroniques américaines avancées. Pékin la critique, selon la BBC.",
+      "pour_comprendre": "Une trêve commerciale suspend des hausses de droits de douane, c'est-à-dire de taxes sur les produits importés. Elle ne règle pas les désaccords : elle les met en pause.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "chine-etats-unis-taiwan",
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — US and China agree to extend trade truce by six months",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "Le Figaro — La trêve sur les droits de douane entre Pékin et Washington prolongée jusqu'au 10 juillet",
+          "url": "https://www.lefigaro.fr/flash-eco/la-treve-sur-les-droits-de-douane-entre-pekin-et-washington-prolongee-jusqu-au-10-juillet-20261223",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "Al Jazeera — US and China extend trade truce by 6 months, Trump administration says",
+          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+          "date": "2026-12-24"
+        }
+      ],
+      "publie_le": "2026-12-23T23:29:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-24-usa-chine-treve-commerciale.jpg",
+        "legende": "Le quartier de Brickell, à Miami, en 2024 (photo d'illustration : Trump et Xi s'y sont rencontrés)",
+        "credit": "Photo : Rhododendrites / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Brickell_neighborhood_skyline_(60062p).jpg"
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-24-0655",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-24-ukraine-treve-noel",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Ukraine : la trêve de Noël de 48 heures a commencé après une journée de frappes russes",
+      "chapo": "Négociée sous l'égide des États-Unis, elle doit durer jusqu'au vendredi 25 décembre. Kyiv et Moscou promettent de répondre à toute violation.",
+      "resume": "Mercredi 23 décembre au soir, **une trêve de 48 heures est entrée en vigueur** entre la Russie et l'Ukraine, jusqu'au vendredi 25 décembre, selon franceinfo. Elle a été négociée sous l'égide des États-Unis. C'est la première de trois trêves de 48 heures prévues, selon la BBC.\n\nElle succède à une journée de bombardements. Des frappes russes sur Kyiv, Zaporijjia et Dnipro ont fait **au moins 14 morts**, selon les autorités ukrainiennes citées par la BBC ; franceinfo en compte douze. Le ministre ukrainien des Affaires étrangères, Andriï Sybiga, dit que le siège du Comité international de la Croix-Rouge (CICR) à Kyiv a « subi de graves dommages », sans victime.\n\nLes deux camps promettent de riposter. Volodymyr Zelensky s'est engagé à « répondre » à une violation ; le Kremlin avait menacé d'une réplique « massive et immédiate ». Selon Al Jazeera, Moscou a refusé de prolonger la pause du 24 décembre au 8 janvier, comme Kyiv le demandait.\n\nDonald Trump a salué sur Truth Social « une avancée importante vers la PAIX » et dit s'attendre à ce que Kyiv et Moscou « respectent pleinement » la trêve, rapporte Le Figaro (traduction).\n\nLa cheffe de la diplomatie de l'UE a prévenu : « Le monde entier observera la manière dont la Russie respectera la trêve de Noël qu'elle a acceptée ». Les observateurs internationaux européens restent prudents sur la capacité de la Russie à la respecter, note franceinfo.",
+      "pour_comprendre": "Une trêve est un arrêt temporaire des combats, décidé par les deux camps. Celle-ci ne dure que 48 heures. La guerre a commencé avec l'invasion russe de l'Ukraine, en février 2022.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — La trêve de Noël entre la Russie et l'Ukraine a débuté après une ultime journée de bombardement",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "BBC — Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "Le Figaro — Guerre en Ukraine : Donald Trump dit s'attendre à ce que Kiev et Moscou « respectent pleinement » la trêve de Noël",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-donald-trump-dit-s-attendre-a-ce-que-kiev-et-moscou-respectent-pleinement-la-treve-de-noel-20261224",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "Al Jazeera — Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire",
+          "date": "2026-12-23"
+        }
+      ],
+      "publie_le": "2026-12-23T23:29:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-24-ukraine-treve-noel.jpg",
+        "legende": "La place de l'Indépendance (Maïdan), à Kyiv, en 2018 (photo d'illustration)",
+        "credit": "Photo : Juan Antonio Segal / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Maidan_Nezalezhnosti_view.jpg"
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-24-0655",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-24-onu-pollard-interim",
+      "rubrique": "monde",
+      "region": "Monde",
+      "importance": 2,
+      "titre": "ONU : Catherine Pollard nommée secrétaire générale par intérim, faute d'accord sur un successeur à Guterres",
+      "chapo": "L'Assemblée générale a approuvé sa nomination mercredi 23 décembre, pour deux mois. C'est la première fois depuis 1961 que l'ONU ne choisit pas son secrétaire général à temps.",
+      "resume": "Mercredi 23 décembre, l'Assemblée générale des Nations unies a approuvé par acclamation **Catherine Pollard comme secrétaire générale par intérim**, du 1er janvier au 28 février, selon Al Jazeera. Le Conseil de sécurité l'avait proposée à l'unanimité.\n\nDiplomate guyanienne née en 1960 à Georgetown, elle est sous-secrétaire générale chargée de la gestion, de la stratégie, de la politique et de la conformité. Elle travaille à l'ONU depuis 1989. Elle sera **la première femme à diriger l'organisation**, même brièvement.\n\nLe mandat d'Antonio Guterres s'achève après dix ans. Onze tours de vote depuis juillet n'ont pas permis de lui trouver un successeur : aucun des sept derniers candidats n'a obtenu l'accord des cinq membres permanents du Conseil, disposant d'un droit de veto (Chine, France, Russie, Royaume-Uni, États-Unis).\n\nLe président de l'Assemblée générale, Khalilur Rahman, parle d'une mesure unique, qui ne crée pas de précédent. Catherine Pollard promet « consistency, stability and service » (cohérence, stabilité et service) pendant la transition.\n\nPour Le Figaro, cette solution temporaire « prolonge plus qu'elle ne résout le blocage du processus de désignation ».",
+      "pour_comprendre": "Le secrétaire général est nommé par l'Assemblée générale, sur recommandation du Conseil de sécurité, où chacun des cinq membres permanents peut opposer son veto. Selon Le Figaro, la Charte de l'ONU ne lui consacre qu'une phrase : le choix suit surtout la coutume.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+          "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "Le Figaro — Divisé sur la succession d'Antonio Guterres, le Conseil de sécurité de l'ONU nomme Catherine Pollard secrétaire générale par intérim",
+          "url": "https://www.lefigaro.fr/international/la-crise-reflete-l-epoque-dans-laquelle-nous-vivons-le-conseil-de-securite-de-l-onu-se-divise-sur-la-succession-d-antonio-guterres-20261221",
+          "date": "2026-12-23"
+        }
+      ],
+      "publie_le": "2026-12-23T21:50:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-24-onu-pollard-interim.jpg",
+        "legende": "Catherine Pollard, sous-secrétaire générale de l'ONU, à Vienne, le 1er octobre 2025",
+        "credit": "Photo : Dean Calma / IAEA / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Catherine_Pollard%2C_2025.jpg",
+        "cadrage": 0.12
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-24-0655",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-24-procuration-vacances",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Présidentielle les 11 et 25 avril : comment voter par procuration si l'on part en vacances",
+      "chapo": "Les deux tours tombent pendant les vacances de printemps. Dates limites, démarche en ligne, mandataire : ce que rapporte 20 Minutes, qui cite Service-Public.fr.",
+      "resume": "Dimanche 11 avril 2027, la **zone C (Paris, Toulouse, Montpellier)** sera en vacances depuis le 3 avril et la zone A (Lyon, Bordeaux, Grenoble) depuis la veille. Seule la zone B ne sera pas encore partie, selon 20 Minutes.\n\nDimanche 25 avril, la zone B (Lille, Marseille, Nantes, Strasbourg) sera en vacances depuis le 17 avril. La zone A aura son dernier jour de congé ; seule la zone C aura repris les cours, le 19 avril.\n\nPour voter par procuration, il faut l'établir **au plus tard le vendredi précédant le scrutin, à minuit** : le 9 avril pour le premier tour, le 23 avril pour le second. Une seule démarche suffit pour les deux tours si le mandataire est le même, précise 20 Minutes en citant Service-Public.fr.\n\nLa démarche se fait sur le site Maprocuration, avec FranceConnect. L'électeur reçoit une référence à présenter dans un commissariat ou une gendarmerie, avec une pièce d'identité. Avec une identité numérique certifiée France Identité, tout peut se faire en ligne. Aucun justificatif d'absence n'est demandé.\n\nLe mandataire peut être un parent, un ami ou un voisin, même inscrit dans une autre commune. Il ne peut détenir qu'**une seule procuration établie en France** et vote dans le bureau de l'électeur.\n\nDans un reportage de franceinfo, des habitants redoutent une abstention plus forte à cause des vacances. En 2022, le second tour était tombé pendant des congés scolaires et **72 % des électeurs avaient voté**, rappelle la chaîne.",
+      "pour_comprendre": "Une procuration permet à un électeur absent de faire voter à sa place une personne de confiance. Les dates des 11 et 25 avril ont été annoncées par l'Élysée mercredi 23 décembre : elles avancent le scrutin d'une semaine.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Vous serez en vacances ? Tout ce qu'il faut savoir pour voter par procuration aux nouvelles dates",
+          "url": "https://www.20minutes.fr/politique/4271907-20261223-presidentielle-2027-vacances-tout-faut-savoir-voter-procuration-nouvelles-dates",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "franceinfo — Les dates de l'élection présidentielle avancées : du RN à la gauche, les oppositions réagissent à la décision d'Emmanuel Macron",
+          "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-du-rn-a-la-gauche-les-oppositions-reagissent-a-la-decision-d-emmanuel-macron_8341976.html",
+          "date": "2026-12-23"
+        }
+      ],
+      "publie_le": "2026-12-23T19:21:00+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-24-0655",
+      "partie": "presidentielle"
+    },
     {
       "id": "2026-12-23-ukraine-zaporijjia-ponts",
       "rubrique": "monde",
@@ -94,7 +354,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_(9124238).jpg",
         "cadrage": 0.45
       },
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-23-1955",
       "partie": "monde"
     },
@@ -196,7 +456,7 @@
         "licence": "CC0",
         "page": "https://commons.wikimedia.org/wiki/File:Eurovision_Song_Contest_2025_Stage.jpg"
       },
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-23-1955",
       "partie": "monde"
     },
@@ -224,7 +484,7 @@
         }
       ],
       "publie_le": "2026-12-23T13:25:00+01:00",
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-23-1955",
       "partie": "presidentielle"
     },
@@ -384,6 +644,65 @@
       "nouveau": false,
       "edition_id": "2026-12-23-1955",
       "partie": "monde"
+    },
+    {
+      "id": "2026-12-24-ukraine-candidats-aide",
+      "rubrique": "programme",
+      "importance": 3,
+      "titre": "Aide à l'Ukraine : ce que disent les candidats, à la veille de la trêve de Noël",
+      "chapo": "LCP passe en revue les positions des principaux candidats. Les écarts portent sur l'argent, l'Otan et les conditions d'une paix.",
+      "resume": "**Marine Le Pen** veut mettre fin à l'aide financière à l'Ukraine dans les six mois après son éventuelle élection, selon Public Sénat. « Nous n'en avons plus les moyens », dit-elle, d'après LCP. Elle promet une aide matérielle ou humanitaire ponctuelle et s'oppose à l'entrée de l'Ukraine dans l'Otan.\n\nÉdouard Philippe, Gabriel Attal et Raphaël Glucksmann veulent tous mobiliser les **avoirs russes gelés en Europe**. Philippe juge que l'Ukraine a vocation à rejoindre l'Otan. Attal dit qu'une défaite ukrainienne aurait des effets pour les Français (prix du blé et du gaz, sécurité). Glucksmann plaide aussi pour un emprunt européen de 500 milliards d'euros pour le réarmement.\n\nBruno Retailleau veut **maintenir l'aide à son niveau actuel** : la paix ne se négociera que quand Vladimir Poutine « aura été convaincu que militairement il ne peut pas gagner ». David Lisnard se dit « intransigeant dans le soutien à l'Ukraine » mais exclut d'envoyer des troupes françaises. Dominique de Villepin propose une adhésion par étapes à l'Union européenne.\n\nDans leur accord, La France insoumise et les écologistes écrivent que la France continuera de soutenir l'Ukraine tant que la guerre d'agression durera. LFI fixe **trois lignes rouges** : missiles à longue portée, troupes au sol, adhésion à l'Union européenne, selon Public Sénat.\n\nLe 7 novembre, Jean-Luc Mélenchon avait évoqué « la population du Donbass, qui a le droit de savoir si elle veut être ukrainienne ou russe » ; LFI dément vouloir céder un territoire.\n\nPour Éric Zemmour, « l'Ukraine, ce n'est pas la guerre de la France ». LCP écrit qu'il veut maintenir les livraisons d'armes françaises ; Public Sénat rapportait en novembre qu'il voulait couper tout soutien. Les deux sources ne concordent pas.",
+      "pour_comprendre": "Les avoirs russes gelés sont des sommes de l'État russe immobilisées en Europe. Raphaël Glucksmann les chiffre à 210 milliards d'euros (LCI, 23 septembre, selon Public Sénat). Une trêve de 48 heures a commencé mercredi 23 décembre entre la Russie et l'Ukraine.",
+      "citations": [
+        {
+          "texte": "Nous n'en avons plus les moyens",
+          "auteur": "Marine Le Pen",
+          "source": {
+            "nom": "LCP — La France doit-elle continuer à aider l'Ukraine ? Ce qu'en pensent les candidats à la présidentielle",
+            "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+            "date": "2026-12-23"
+          }
+        },
+        {
+          "texte": "l'Ukraine, ce n'est pas la guerre de la France",
+          "auteur": "Éric Zemmour",
+          "source": {
+            "nom": "LCP — La France doit-elle continuer à aider l'Ukraine ? Ce qu'en pensent les candidats à la présidentielle",
+            "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+            "date": "2026-12-23"
+          }
+        }
+      ],
+      "candidats": [
+        "marine-le-pen",
+        "edouard-philippe",
+        "gabriel-attal",
+        "raphael-glucksmann",
+        "bruno-retailleau",
+        "david-lisnard",
+        "dominique-de-villepin",
+        "jean-luc-melenchon",
+        "eric-zemmour"
+      ],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "LCP — La France doit-elle continuer à aider l'Ukraine ? Ce qu'en pensent les candidats à la présidentielle",
+          "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "Public Sénat — Aide à l'Ukraine : que proposent les candidats à la présidentielle ?",
+          "url": "https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle",
+          "date": "2026-11-16"
+        }
+      ],
+      "publie_le": "2026-12-23T08:20:01+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-24-0655",
+      "partie": "presidentielle"
     },
     {
       "id": "2026-12-23-liban-hezbollah-routes",
@@ -1149,41 +1468,6 @@
       "partie": "presidentielle"
     },
     {
-      "id": "2026-12-21-le-pen-avis-cassation",
-      "rubrique": "campagne",
-      "importance": 2,
-      "titre": "Marine Le Pen veut que la Cour de cassation se prononce avant l'examen de son pourvoi sur une possible inéligibilité",
-      "chapo": "La candidate du Rassemblement national demande un avis préalable sur un point qui divise les juristes. Son pourvoi sera examiné le 4 mars 2027.",
-      "resume": "Marine Le Pen va demander à la Cour de cassation de rendre un **avis avant l'examen de son pourvoi**, selon l'éditorial politique de franceinfo, lundi 21 décembre. La question porte sur un point annexe, pas sur le fond de l'affaire des assistants d'eurodéputés du Front national.\n\nSi la Cour de cassation annulait sa condamnation en appel, la peine d'inéligibilité prononcée en première instance s'appliquerait-elle de nouveau en attendant un troisième procès ? Les juristes sont divisés, rapporte franceinfo.\n\nMarine Le Pen veut une réponse **avant le 4 mars**, pour pouvoir retirer son pourvoi si sa candidature était menacée, indique Public Sénat. Selon franceinfo, une telle demande doit en principe venir d'une autre institution judiciaire, pas du justiciable.\n\nLa Cour de cassation a jugé irrecevable mercredi 16 décembre la question prioritaire de constitutionnalité qu'elle avait posée. Le pourvoi sera examiné **le 4 mars 2027**, et la décision rendue environ quatre semaines plus tard, avant le premier tour.",
-      "pour_comprendre": "Marine Le Pen a été condamnée en appel en juillet 2026, dans l'affaire des assistants d'eurodéputés du FN, à trois ans de prison dont un an ferme aménageable, 100 000 euros d'amende et **45 mois d'inéligibilité**, dont 15 mois ferme. Son pourvoi en cassation suspend la peine : elle reste présumée innocente jusqu'à l'arrêt de la Cour de cassation.\n\nLa Cour de cassation ne rejuge pas les faits : elle vérifie que la loi a été bien appliquée. Elle peut rejeter le pourvoi, ce qui rend la condamnation définitive, ou casser l'arrêt, ce qui ouvre un nouveau procès en appel.",
-      "citations": [],
-      "candidats": [
-        "marine-le-pen"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — Édito : le nouveau coup de pression de Marine Le Pen sur la justice",
-          "url": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-le-nouveau-coup-de-pression-de-marine-le-pen-sur-la-justice_8314701.html",
-          "date": "2026-12-21"
-        },
-        {
-          "nom": "Public Sénat — Affaire des assistants parlementaires du FN : la Cour de cassation rejette la question prioritaire de constitutionnalité",
-          "url": "https://www.publicsenat.fr/actualites/politique/affaire-des-assistants-parlementaires-du-fn-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite",
-          "date": "2026-12-16"
-        },
-        {
-          "nom": "franceinfo — Marine Le Pen peut-elle être écartée de la présidentielle 2027 ? Les scénarios qui attendent la candidate",
-          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/si-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-se-tient-le-4-mars-2027-que-peut-il-se-passer-pour-la-candidate-du-rn-a-la-presidentielle_8325306.html",
-          "date": "2026-12-11"
-        }
-      ],
-      "publie_le": "2026-12-21T09:02:48+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-22-1955",
-      "partie": "presidentielle"
-    },
-    {
       "id": "2026-12-22-lisnard-assurance-maladie",
       "rubrique": "programme",
       "importance": 2,
@@ -1295,47 +1579,6 @@
       "nouveau": false,
       "edition_id": "2026-12-21-0655",
       "partie": "monde"
-    },
-    {
-      "id": "2026-12-20-pigasse-renonce",
-      "rubrique": "campagne",
-      "importance": 3,
-      "titre": "Matthieu Pigasse renonce à se présenter et prône une coalition de la gauche autour de Jean-Luc Mélenchon",
-      "chapo": "Le banquier et patron de presse, longtemps pressenti, a annoncé dimanche 20 décembre sur Sud Radio qu'il ne serait pas candidat. Il veut que la gauche s'unise derrière le candidat le mieux placé dans les sondages.",
-      "resume": "« Non, moi je ne suis pas candidat, et je ne vais pas ajouter une candidature à des candidatures, ou de la confusion à la confusion. » Dimanche 20 décembre, sur Sud Radio, **Matthieu Pigasse a mis fin** à une hypothèse qu'il entretenait depuis des mois.\n\nLe banquier d'affaires, propriétaire de Radio Nova et patron de presse engagé à gauche, avait gardé l'idée de sa propre candidature jusqu'à la rentrée de septembre, avant de se faire plus discret, rapporte franceinfo.\n\nIl plaide désormais pour une « coalition » à gauche. Selon lui, elle doit être « menée par celui qui est aujourd'hui en tête des sondages, en l'occurrence **Jean-Luc Mélenchon** », et « respecter les sensibilités, les différences de chacun ». Il estime que la gauche peut « gagner en étant unie ».\n\nSon rôle, dit-il : être « **un trait d'union au sein de la gauche** », et entre la gauche et les milieux économiques, car « il ne peut pas y avoir de partage des richesses sans création de richesses ». Interrogé sur un éventuel ministère ou Matignon en cas de victoire, il répond qu'il n'est pas « dans une bataille de places » : « On verra où chacun peut être le plus utile. »",
-      "pour_comprendre": "Matthieu Pigasse dirige le bureau parisien de la banque d'affaires Centerview Partners et possède plusieurs médias, dont Radio Nova. Il était classé « pressenti » : il n'avait jamais déclaré de candidature. Sa fiche passe donc au statut « retiré ».\n\nÀ gauche, Jean-Luc Mélenchon (La France insoumise) est soutenu par Les Écologistes depuis le 13 décembre ; Raphaël Glucksmann, lui, se présente séparément.",
-      "citations": [
-        {
-          "texte": "Non, moi je ne suis pas candidat, et je ne vais pas ajouter une candidature à des candidatures, ou de la confusion à la confusion.",
-          "auteur": "Matthieu Pigasse, banquier d'affaires",
-          "source": {
-            "nom": "franceinfo — Présidentielle 2027 : le banquier d'affaires Matthieu Pigasse prône une « coalition » autour de Jean-Luc Mélenchon",
-            "url": "https://www.franceinfo.fr/elections/presidentielle-2027-le-banquier-d-affaires-matthieu-pigasse-prone-une-coalition-autour-de-jean-luc-melenchon_8337375.html",
-            "date": "2026-12-20"
-          }
-        }
-      ],
-      "candidats": [
-        "matthieu-pigasse",
-        "jean-luc-melenchon"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — Présidentielle 2027 : le banquier d'affaires Matthieu Pigasse prône une « coalition » autour de Jean-Luc Mélenchon",
-          "url": "https://www.franceinfo.fr/elections/presidentielle-2027-le-banquier-d-affaires-matthieu-pigasse-prone-une-coalition-autour-de-jean-luc-melenchon_8337375.html",
-          "date": "2026-12-20"
-        },
-        {
-          "nom": "Le Monde — Présidentielle 2027 : Matthieu Pigasse renonce à se présenter et prône une « coalition » autour de Jean-Luc Mélenchon",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-autour-de-jean-luc-melenchon_6823731_823448.html",
-          "date": "2026-12-20"
-        }
-      ],
-      "publie_le": "2026-12-20T11:09:20+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-20-1955",
-      "partie": "presidentielle"
     },
     {
       "id": "2026-12-20-jordanie-executions",
@@ -1726,43 +1969,6 @@
         "page": "https://commons.wikimedia.org/wiki/File:TikTok_Headquarters.jpg"
       },
       "publie_le": "2026-12-18T17:00:00+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-18-1955",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-18-lampedusa-naufrage",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 2,
-      "titre": "Lampedusa : au moins 15 migrants, dont huit femmes et sept enfants, morts dans un naufrage",
-      "chapo": "Leur canot parti de Libye a heurté des rochers dans la nuit de jeudi à vendredi. 32 personnes ont été secourues, deux sont portées disparues.",
-      "resume": "Le canot pneumatique, parti de Zouara, en Libye, transportait 49 personnes. Il a heurté des rochers près de Cala Maluk, au sud de l'île italienne, vers 1 heure du matin vendredi 18 décembre. Les garde-côtes italiens ont secouru 32 personnes ; huit femmes et sept enfants sont morts, deux personnes manquent, selon Al Jazeera. Quatre rescapés ont reçu des soins.\n\nLes rescapés viennent d'Éthiopie, du Ghana, du Nigeria, du Soudan et de Somalie. L'un d'eux est tombé à l'eau pendant la traversée, selon leurs récits. Les circonstances exactes restent à établir. « C'est horrible de voir des enfants morts », a dit le maire de la commune, rapporte franceinfo.\n\nLe drame a eu lieu le jour de la Journée internationale des migrants. Selon l'Organisation internationale pour les migrations, plus de 1 200 personnes sont mortes ou ont disparu cette année sur la route de Méditerranée centrale.",
-      "pour_comprendre": "Lampedusa est plus proche de l'Afrique du Nord que du reste de l'Italie. La traversée depuis la Libye est l'une des plus dangereuses au monde. Le gouvernement de Giorgia Meloni a fait de la réduction de l'immigration irrégulière une priorité.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "Al Jazeera — Boat sinks off Italy's Lampedusa killing at least 15 migrants",
-          "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants",
-          "date": "2026-12-18"
-        },
-        {
-          "nom": "franceinfo — Huit femmes et sept enfants meurent dans un naufrage à Lampedusa après être partis de Libye",
-          "url": "https://www.franceinfo.fr/monde/europe/migrants/huit-femmes-et-sept-enfants-meurent-dans-un-naufrage-a-lampedusa-apres-etre-partis-de-libye_8335209.html",
-          "date": "2026-12-18"
-        }
-      ],
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-18-lampedusa-naufrage.jpg",
-        "legende": "L'île de Lampedusa, en Italie, en 2002 (photo d'illustration)",
-        "credit": "Photo : Luca Siragusa / Wikimedia Commons",
-        "licence": "CC BY 2.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Lampedusa_island.jpg"
-      },
-      "publie_le": "2026-12-18T16:06:22+01:00",
       "nouveau": false,
       "edition_id": "2026-12-18-1955",
       "partie": "monde"
@@ -2563,19 +2769,66 @@
     }
   ],
   "onglets": {
+    "presidentielle": [
+      "2026-12-24-noel-dinde-candidats",
+      "2026-12-24-procuration-vacances",
+      "2026-12-20-dates-presidentielle-decision",
+      "2026-12-23-budget-rn-conseil-constitutionnel",
+      "2026-12-23-lisnard-pannier-runacher",
+      "2026-12-24-ukraine-candidats-aide",
+      "2026-12-23-glucksmann-ralliements-noel",
+      "2026-12-23-melenchon-rsf-medias",
+      "2026-12-21-kessaci-ecologistes",
+      "2026-12-20-attentat-dejoue-lfi"
+    ],
+    "presidentielle/campagne": [
+      "2026-12-24-noel-dinde-candidats",
+      "2026-12-24-procuration-vacances",
+      "2026-12-20-dates-presidentielle-decision",
+      "2026-12-23-budget-rn-conseil-constitutionnel",
+      "2026-12-23-lisnard-pannier-runacher",
+      "2026-12-23-glucksmann-ralliements-noel",
+      "2026-12-23-melenchon-rsf-medias",
+      "2026-12-21-kessaci-ecologistes",
+      "2026-12-20-attentat-dejoue-lfi",
+      "2026-12-21-vote-a-distance-vacances"
+    ],
     "monde": [
+      "2026-12-24-el-nino-amerique-du-sud",
+      "2026-12-24-usa-chine-treve-commerciale",
+      "2026-12-24-ukraine-treve-noel",
+      "2026-12-24-onu-pollard-interim",
       "2026-12-23-ukraine-zaporijjia-ponts",
       "2026-12-23-finlande-objet-volant",
       "2026-12-23-espagne-eurovision",
       "2026-12-23-kenya-ebola-fin-epidemie",
       "2026-12-23-iran-irak-trump",
-      "2026-12-23-liban-hezbollah-routes",
-      "2026-12-21-serbie-explosion-usine",
+      "2026-12-23-liban-hezbollah-routes"
+    ],
+    "monde/Amériques": [
+      "2026-12-24-el-nino-amerique-du-sud",
       "2026-12-22-cuba-exercices-militaires",
+      "2026-12-20-cuba-trump-diaz-canel",
+      "2026-12-19-mangione-35-ans",
+      "2026-12-19-refugies-somaliens-expulsion",
+      "2026-12-17-trump-veto-epstein",
+      "2026-12-14-bresil-deces-raoni"
+    ],
+    "monde/Monde": [
+      "2026-12-24-usa-chine-treve-commerciale",
+      "2026-12-24-onu-pollard-interim",
+      "2026-12-22-congres-puces-chine",
+      "2026-12-22-onu-pollard-interim",
+      "2026-12-14-g20-miami"
+    ],
+    "positif": [
+      "2026-12-24-usa-chine-treve-commerciale",
+      "2026-12-23-kenya-ebola-fin-epidemie",
       "2026-12-22-ukraine-cessez-le-feu-fetes",
-      "2026-12-22-beyrouth-port-mandats"
+      "2026-12-15-ukraine-echange-prisonniers"
     ],
     "monde/Europe": [
+      "2026-12-24-ukraine-treve-noel",
       "2026-12-23-ukraine-zaporijjia-ponts",
       "2026-12-23-finlande-objet-volant",
       "2026-12-23-espagne-eurovision",
@@ -2584,42 +2837,12 @@
       "2026-12-20-ukraine-pont-crimee",
       "2026-12-20-serbie-usine-prva-iskra",
       "2026-12-19-roumanie-navires-mer-noire",
-      "2026-12-18-tiktok-amende-ue",
-      "2026-12-18-lampedusa-naufrage"
-    ],
-    "presidentielle": [
-      "2026-12-20-dates-presidentielle-decision",
-      "2026-12-23-budget-rn-conseil-constitutionnel",
-      "2026-12-23-lisnard-pannier-runacher",
-      "2026-12-23-glucksmann-ralliements-noel",
-      "2026-12-23-melenchon-rsf-medias",
-      "2026-12-21-kessaci-ecologistes",
-      "2026-12-20-attentat-dejoue-lfi",
-      "2026-12-21-vote-a-distance-vacances",
-      "2026-12-21-le-pen-avis-cassation",
-      "2026-12-22-lisnard-assurance-maladie"
-    ],
-    "presidentielle/campagne": [
-      "2026-12-20-dates-presidentielle-decision",
-      "2026-12-23-budget-rn-conseil-constitutionnel",
-      "2026-12-23-lisnard-pannier-runacher",
-      "2026-12-23-glucksmann-ralliements-noel",
-      "2026-12-23-melenchon-rsf-medias",
-      "2026-12-21-kessaci-ecologistes",
-      "2026-12-20-attentat-dejoue-lfi",
-      "2026-12-21-vote-a-distance-vacances",
-      "2026-12-21-le-pen-avis-cassation",
-      "2026-12-20-pigasse-renonce"
+      "2026-12-18-tiktok-amende-ue"
     ],
     "monde/Afrique": [
       "2026-12-23-kenya-ebola-fin-epidemie",
       "2026-12-21-soudan-nyala-drone",
       "2026-12-20-soudan-nyala-drones"
-    ],
-    "positif": [
-      "2026-12-23-kenya-ebola-fin-epidemie",
-      "2026-12-22-ukraine-cessez-le-feu-fetes",
-      "2026-12-15-ukraine-echange-prisonniers"
     ],
     "monde/Moyen-Orient": [
       "2026-12-23-iran-irak-trump",
@@ -2633,20 +2856,8 @@
       "2026-12-20-jordanie-executions",
       "2026-12-20-israel-manifestation-netanyahou"
     ],
-    "monde/Amériques": [
-      "2026-12-22-cuba-exercices-militaires",
-      "2026-12-20-cuba-trump-diaz-canel",
-      "2026-12-19-mangione-35-ans",
-      "2026-12-19-refugies-somaliens-expulsion",
-      "2026-12-17-trump-veto-epstein",
-      "2026-12-14-bresil-deces-raoni"
-    ],
-    "monde/Monde": [
-      "2026-12-22-congres-puces-chine",
-      "2026-12-22-onu-pollard-interim",
-      "2026-12-14-g20-miami"
-    ],
     "presidentielle/programme": [
+      "2026-12-24-ukraine-candidats-aide",
       "2026-12-22-lisnard-assurance-maladie"
     ],
     "monde/Asie": [
