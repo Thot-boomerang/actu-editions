@@ -1,0 +1,449 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-24-1955",
+  "creneau": "1955",
+  "publie_le": "2026-12-24T19:40:00+01:00",
+  "titre_edition": "Le point du soir",
+  "notification": {
+    "titre": "Macron presse l'Iran de cesser ses actions",
+    "texte": "Il parle d'actions hostiles contre la France. Téhéran rejette les accusations de cyberattaque.",
+    "presidentielle": "Entre 1,4 et 2 millions d'euros pour la campagne, selon un cadre du parti. Chiffres non vérifiés.",
+    "monde": "Il parle d'actions hostiles contre la France. Téhéran rejette les accusations de cyberattaque."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-24-1955-1",
+      "rubrique": "monde",
+      "titre": "Macron presse l'Iran de cesser ses actions",
+      "texte": "Il parle d'actions hostiles contre la France. Téhéran rejette les accusations de cyberattaque.",
+      "article_id": "2026-12-24-macron-iran-actions-hostiles"
+    },
+    {
+      "id": "2026-12-24-1955-2",
+      "rubrique": "presidentielle",
+      "titre": "LFI chiffre le coût du changement de dates",
+      "texte": "Entre 1,4 et 2 millions d'euros pour la campagne, selon un cadre du parti. Chiffres non vérifiés.",
+      "article_id": "2026-12-24-dates-surcout-jeunes"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Ukraine : Zelensky veut prolonger la trêve",
+      "texte": "Il propose un cessez-le-feu continu jusqu'au 7 janvier ; cinq pays européens et l'UE demandent la même chose jusqu'au 8. Moscou dit avoir relevé 346 violations de la trêve.",
+      "article_id": "2026-12-24-ukraine-treve-noel",
+      "date": "2026-12-24T10:36:00+01:00"
+    },
+    {
+      "titre": "Macron presse l'Iran de cesser ses actions",
+      "texte": "Après un appel avec le président iranien, Macron demande de faire cesser les « actions hostiles » contre la France. Téhéran rejette les accusations de cyberattaque.",
+      "article_id": "2026-12-24-macron-iran-actions-hostiles",
+      "date": "2026-12-24T14:43:13+01:00"
+    },
+    {
+      "titre": "Dates de la présidentielle : le surcoût de LFI",
+      "texte": "La France insoumise chiffre à 1,4 à 2 millions d'euros le surcoût des nouvelles dates (11 et 25 avril). Chiffres du parti, non vérifiés.",
+      "article_id": "2026-12-24-dates-surcout-jeunes",
+      "date": "2026-12-24T17:44:03+01:00"
+    },
+    {
+      "titre": "Le Pen : « un dilemme » avant la cassation",
+      "texte": "Le pourvoi est examiné le 4 mars, la veille de la clôture des parrainages. Son porte-parole évoque un choix entre défendre son innocence et être candidate.",
+      "article_id": "2026-12-24-le-pen-cassation-dates",
+      "date": "2026-12-24T09:41:00+01:00"
+    },
+    {
+      "titre": "Yémen : un sommet clé tombe près de Taëz",
+      "texte": "Les houthistes prennent le mont al-Arous. L'ONU dit qu'un million de personnes sont piégées par les combats à Taëz.",
+      "article_id": "2026-12-24-yemen-houthistes-taez",
+      "date": "2026-12-24T16:02:19+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-24-dates-surcout-jeunes",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Dates de la présidentielle avancées : la campagne de Mélenchon chiffre un surcoût, 20 Minutes évalue les jeunes concernés",
+      "chapo": "Des affiches et des tracts imprimés avec l'ancienne date, des salles à relouer : La France insoumise estime le surcoût à 1,4 à 2 millions d'euros. Autre effet : des jeunes qui atteignaient 18 ans juste avant l'ancien scrutin ne voteront pas au premier tour.",
+      "resume": "« 1,5 million d'affiches et 18 millions de tracts » ont déjà été imprimés avec l'ancienne date, selon La France insoumise. Jeudi 24 décembre, un cadre du parti a confié à France Télévisions que **le changement de dates coûterait 1,4 à 2 millions d'euros** à la campagne de Jean-Luc Mélenchon.\n\nSelon lui, les affiches et tracts représentent entre 600 000 euros et 1 million d'euros, et les déplacements de meetings entre 800 000 euros et 1 million. Ce sont les chiffres du parti : les articles consultés ne les confirment pas de source indépendante.\n\nMercredi 23 décembre, Manuel Bompard avait demandé que le plafond des dépenses de campagne soit relevé. Il est fixé par la loi à **16 851 000 euros** pour le premier tour. Le constitutionnaliste Benjamin Morel explique qu'il pourrait être modifié « par décret », une option que l'Élysée étudie, selon France Télévisions.\n\nAutre conséquence : des jeunes qui devaient avoir 18 ans la semaine précédant le vote ne pourront pas voter au premier tour. 20 Minutes estime, d'après les naissances de l'Insee en 2009, qu'ils sont **entre 15 000 et 16 000** par semaine d'écart.\n\nLe journal prévient que ce calcul est grossier : il ne tient pas compte de la nationalité ni des naturalisations. Il rappelle aussi qu'un jeune qui atteint 18 ans entre les deux tours peut voter au second.",
+      "pour_comprendre": "Pour voter, il faut avoir **au moins 18 ans la veille du scrutin**, au premier ou au second tour, et être inscrit sur les listes électorales. L'inscription est automatique pour les jeunes qui ont fait leur recensement citoyen à 16 ans.\n\nLe plafond des dépenses de campagne est la somme maximale qu'un candidat a le droit de dépenser.",
+      "citations": [],
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — La France insoumise estime que la modification des dates de la présidentielle engendrera un surcoût de « 1,4 à 2 millions d'euros »",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/la-france-insoumise-estime-que-la-modification-des-dates-de-la-presidentielle-engendra-un-surcout-de-1-4-a-2-millions-d-euros-pour-la-campagne-de-jean-luc-melenchon_8343149.html",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "20 Minutes — Près de 16.000 jeunes privés de vote à l'élection présidentielle 2027 ?",
+          "url": "https://www.20minutes.fr/politique/4271976-20261224-presidentielle-2027-changement-dates-pres-16-000-jeunes-prives-vote-verifie",
+          "date": "2026-12-24"
+        }
+      ],
+      "publie_le": "2026-12-24T17:44:03+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-24-le-pen-cassation-dates",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Marine Le Pen face à son « dilemme » : maintenir son pourvoi en cassation ou renoncer",
+      "chapo": "Le pourvoi de la candidate du RN est examiné le 4 mars, la veille de la clôture des parrainages. Son porte-parole parle d'un choix entre défendre son innocence et être candidate ; 20 Minutes écrit que les nouvelles dates n'y changent rien.",
+      "resume": "Jeudi 24 décembre, sur franceinfo, Andréa Kotarac, porte-parole de la campagne de Marine Le Pen, a parlé d'**« un dilemme qui est assez grave »** pour la candidate du Rassemblement national (RN, extrême droite).\n\nSelon lui, elle doit choisir entre deux droits : défendre son innocence en maintenant son pourvoi en cassation, ou être candidate. Il présente le choix ainsi : **retirer le pourvoi pour se présenter**, ou ne plus défendre son innocence.\n\nIl dit que les avocats de la candidate ont demandé à la Cour de cassation d'évaluer l'état de la jurisprudence, pour savoir si elle peut à la fois être candidate et défendre son innocence. Interrogé sur la date de la décision, il n'en donne pas.\n\nLe pourvoi est examiné **le 4 mars**, rappelle franceinfo. Selon 20 Minutes, la Cour de cassation doit rendre sa décision fin mars ou début avril. Si Marine Le Pen se désiste au plus tard le 4 mars, sa condamnation pour détournement de fonds publics devient définitive ; le site écrit que cela ne l'empêcherait pas de se présenter. Les deux récits ne décrivent pas le dilemme de la même façon.\n\nMercredi 23 décembre, Jean-Luc Mélenchon (La France insoumise, gauche radicale) a critiqué les nouvelles dates du scrutin, avancées d'une semaine : « Comment se fait-il que la nouvelle date de clôture de la collecte des parrainages soit celle du début du procès Le Pen ? » Les parrainages se closent le **5 mars**, selon 20 Minutes, qui juge que le changement de dates est sans effet sur sa candidature.",
+      "pour_comprendre": "Un pourvoi en cassation est un recours devant la plus haute juridiction judiciaire. Elle ne rejuge pas les faits : elle vérifie que le droit a été bien appliqué. Tant que le pourvoi est examiné, la condamnation n'est pas définitive.\n\nLe premier tour de la présidentielle aura lieu **le 11 avril 2027**, le second le 25 avril. Pour se présenter, un candidat doit réunir 500 parrainages d'élus.",
+      "citations": [],
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Présidentielle 2027 : \"On a un dilemme qui est assez grave\", estime Andréa Kotarac, porte-parole de la campagne de Marine Le Pen",
+          "url": "https://www.franceinfo.fr/politique/presidentielle-2027-on-a-un-dilemme-qui-est-assez-grave-estime-andrea-kotarac-porte-parole-de-la-campagne-de-marine-le-pen_8342552.html",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "20 Minutes — Quel impact ont les nouvelles dates de la présidentielle pour Le Pen ?",
+          "url": "https://www.20minutes.fr/politique/4271960-20261224-presidentielle-2027-nouvelles-dates-elles-consequence-decision-justice-marine-pen",
+          "date": "2026-12-24"
+        }
+      ],
+      "publie_le": "2026-12-24T09:41:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-24-noel-dinde-candidats",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Noël : les candidats s'invitent à table, avec des jeux, une appli et une intelligence artificielle",
+      "chapo": "Carte postale, jeu des sept familles, bingo : plusieurs équipes de campagne ont préparé des outils pour les repas de fêtes. Les sondeurs interrogés doutent que Noël décide du vote.",
+      "resume": "Hubert, 55 ans, notaire à Angers, « tient à l'ordre » et trouve qu'Édouard Philippe « manque d'autorité ». Ce personnage caricatural est l'un des convives du jeu « À table ! », proposé dans **l'application de campagne du candidat d'Horizons** pour répondre aux proches pendant le repas.\n\nD'autres équipes ont fait de même. Celle de **Gabriel Attal** lance « dinde de Noël XXL » : des « dîners de Noël inversés » avec des électeurs d'un autre bord, un épisode de 5 à 7 minutes par jour entre Noël et le Nouvel An, une carte postale dans trois millions de boîtes aux lettres et une intelligence artificielle nommée Joël, selon LCP.\n\nRaphaël Glucksmann prépare un carnet de Noël avec questionnaires et bingo, selon Le Figaro cité par LCP. La France insoumise propose un « jeu des 7 familles » de 42 profils de proches, avec des arguments du programme de Jean-Luc Mélenchon, selon Public Sénat.\n\nC'est la **théorie de la dinde** : les repas de fin d'année, en famille, feraient les votes. Les sondeurs sont prudents. « Il n'y a pas de preuve que c'est le moment où le vote se fige », dit Mathieu Gallard (Ipsos BVA). Pour Jean-Daniel Lévy (Harris Interactive), « tout se jouera dans les deux ou trois dernières semaines de campagne ».\n\nSelon un sondage Toluna-Harris Interactive publié lundi 21 décembre, **plus d'un Français sur deux** compte parler de la campagne pendant les fêtes et 30 % veulent convaincre leurs proches, rapporte 20 Minutes, qui ne donne pas l'échantillon. Selon l'Ifop-Fiducial, 30 % des électeurs n'ont pas encore choisi.",
+      "pour_comprendre": "La « théorie de la dinde » dit que les repas de fin d'année décident du vote. Les sondeurs interrogés rappellent qu'aucune preuve ne l'établit. Le premier tour de la présidentielle aura lieu **dimanche 11 avril 2027**.",
+      "citations": [
+        {
+          "texte": "Il n'y a pas de preuve que c'est le moment où le vote se fige",
+          "auteur": "Mathieu Gallard (Ipsos BVA)",
+          "source": {
+            "nom": "20 Minutes — C'est quoi la « théorie de la dinde » sur le vote pour la présidentielle ?",
+            "url": "https://www.20minutes.fr/politique/4271496-20261224-presidentielle-2027-quoi-theorie-dinde-annonce-periode-noel-comme-decisive-vote",
+            "date": "2026-12-24"
+          }
+        },
+        {
+          "texte": "tout se jouera dans les deux ou trois dernières semaines de campagne",
+          "auteur": "Jean-Daniel Lévy (Harris Interactive)",
+          "source": {
+            "nom": "20 Minutes — C'est quoi la « théorie de la dinde » sur le vote pour la présidentielle ?",
+            "url": "https://www.20minutes.fr/politique/4271496-20261224-presidentielle-2027-quoi-theorie-dinde-annonce-periode-noel-comme-decisive-vote",
+            "date": "2026-12-24"
+          }
+        }
+      ],
+      "candidats": [
+        "gabriel-attal",
+        "edouard-philippe",
+        "raphael-glucksmann",
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — C'est quoi la « théorie de la dinde » sur le vote pour la présidentielle ?",
+          "url": "https://www.20minutes.fr/politique/4271496-20261224-presidentielle-2027-quoi-theorie-dinde-annonce-periode-noel-comme-decisive-vote",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "LCP — Attal, Philippe, Glucksmann, Mélenchon: comment ils veulent faire parler d'eux aux repas de Noël",
+          "url": "https://lcp.fr/actualites/attal-philippe-glucksmann-melenchon-comment-ils-veulent-faire-parler-d-eux-aux-repas-de",
+          "date": "2026-12-18"
+        },
+        {
+          "nom": "Public Sénat — Repas de Noël : quand les candidats de la présidentielle s'immiscent entre la dinde et la bûche",
+          "url": "https://www.publicsenat.fr/actualites/politique/repas-de-noel-quand-les-candidats-de-la-presidentielle-simmiscent-entre-la-dinde-et-la-buche",
+          "date": "2026-12-18"
+        }
+      ],
+      "publie_le": "2026-12-24T06:02:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-24-procuration-vacances",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Présidentielle les 11 et 25 avril : comment voter par procuration si l'on part en vacances",
+      "chapo": "Les deux tours tombent pendant les vacances de printemps. Dates limites, démarche en ligne, mandataire : ce que rapporte 20 Minutes, qui cite Service-Public.fr.",
+      "resume": "Dimanche 11 avril 2027, la **zone C (Paris, Toulouse, Montpellier)** sera en vacances depuis le 3 avril et la zone A (Lyon, Bordeaux, Grenoble) depuis la veille. Seule la zone B ne sera pas encore partie, selon 20 Minutes.\n\nDimanche 25 avril, la zone B (Lille, Marseille, Nantes, Strasbourg) sera en vacances depuis le 17 avril. La zone A aura son dernier jour de congé ; seule la zone C aura repris les cours, le 19 avril.\n\nPour voter par procuration, il faut l'établir **au plus tard le vendredi précédant le scrutin, à minuit** : le 9 avril pour le premier tour, le 23 avril pour le second. Une seule démarche suffit pour les deux tours si le mandataire est le même, précise 20 Minutes en citant Service-Public.fr.\n\nLa démarche se fait sur le site Maprocuration, avec FranceConnect. L'électeur reçoit une référence à présenter dans un commissariat ou une gendarmerie, avec une pièce d'identité. Avec une identité numérique certifiée France Identité, tout peut se faire en ligne. Aucun justificatif d'absence n'est demandé.\n\nLe mandataire peut être un parent, un ami ou un voisin, même inscrit dans une autre commune. Il ne peut détenir qu'**une seule procuration établie en France** et vote dans le bureau de l'électeur.\n\nDans un reportage de franceinfo, des habitants redoutent une abstention plus forte à cause des vacances. En 2022, le second tour était tombé pendant des congés scolaires et **72 % des électeurs avaient voté**, rappelle la chaîne.",
+      "pour_comprendre": "Une procuration permet à un électeur absent de faire voter à sa place une personne de confiance. Les dates des 11 et 25 avril ont été annoncées par l'Élysée mercredi 23 décembre : elles avancent le scrutin d'une semaine.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Vous serez en vacances ? Tout ce qu'il faut savoir pour voter par procuration aux nouvelles dates",
+          "url": "https://www.20minutes.fr/politique/4271907-20261223-presidentielle-2027-vacances-tout-faut-savoir-voter-procuration-nouvelles-dates",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "franceinfo — Les dates de l'élection présidentielle avancées : du RN à la gauche, les oppositions réagissent à la décision d'Emmanuel Macron",
+          "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-du-rn-a-la-gauche-les-oppositions-reagissent-a-la-decision-d-emmanuel-macron_8341976.html",
+          "date": "2026-12-23"
+        }
+      ],
+      "publie_le": "2026-12-23T19:21:00+01:00",
+      "nouveau": false
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-24-ukraine-treve-noel",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Ukraine : Zelensky propose de prolonger la trêve de Noël, Moscou dénonce des violations",
+      "chapo": "La trêve de 48 heures, entrée en vigueur mercredi 23 décembre au soir, tient sous la contestation. Kyiv et cinq capitales européennes demandent un cessez-le-feu continu ; la Russie accuse l'Ukraine de l'avoir violée.",
+      "resume": "Jeudi 24 décembre, **Volodymyr Zelensky a proposé de prolonger « sans interruption »** le cessez-le-feu jusqu'au Noël orthodoxe, le 7 janvier, selon Le Figaro (avec l'AFP). Le président ukrainien dit qu'il serait « encore préférable de ne pas reprendre les hostilités ».\n\nLa France, l'Allemagne, le Royaume-Uni, l'Italie et la Pologne, avec les présidents de la Commission et du Conseil européen, demandent **un cessez-le-feu « complet et continu » du 24 décembre au 8 janvier**, sur terre, dans les airs et en mer.\n\nLa Russie accuse l'Ukraine de l'avoir violé. Son ministère de la Défense, cité par franceinfo, dit avoir recensé **346 violations** : tirs d'artillerie et frappes de drones contre ses positions. Ces chiffres n'ont pas été confirmés de source indépendante dans les articles consultés.\n\nLa trêve de 48 heures est entrée en vigueur mercredi 23 décembre au soir, jusqu'au vendredi 25. Elle suit une journée de frappes russes qui ont fait au moins 14 morts, selon les autorités ukrainiennes citées par la BBC.\n\nSelon Al Jazeera, Moscou avait refusé, avant la trêve, de la prolonger du 24 décembre au 8 janvier, comme Kyiv le demandait. Le Figaro parle de trois courtes trêves convenues entre les deux camps.",
+      "pour_comprendre": "Une trêve est un arrêt temporaire des combats, décidé par les deux camps. Celle-ci ne dure que 48 heures. La guerre a commencé avec l'invasion russe de l'Ukraine, en février 2022.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro — Ukraine : Zelensky propose de prolonger la trêve de Noël jusqu'à janvier, l'UE lui emboîte le pas",
+          "url": "https://www.lefigaro.fr/international/ukraine-zelensky-propose-de-prolonger-la-treve-de-noel-jusqu-a-janvier-l-ue-lui-emboite-le-pas-20261224",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "franceinfo — La Russie accuse l'Ukraine d'avoir violé la trêve de Noël",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/voldymyr-zelensky-propose-de-prolonger-la-treve-de-noel-en-ukraine-occasion-unique-pour-une-paix-plus-durable-juge-l-ue_8342582.html",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "BBC — Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "Al Jazeera — Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire",
+          "date": "2026-12-23"
+        }
+      ],
+      "publie_le": "2026-12-24T10:36:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-24-ukraine-treve-noel.jpg",
+        "legende": "La place de l'Indépendance (Maïdan), à Kyiv, en 2018 (photo d'illustration)",
+        "credit": "Photo : Juan Antonio Segal / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Maidan_Nezalezhnosti_view.jpg"
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-24-macron-iran-actions-hostiles",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 1,
+      "titre": "Macron demande à l'Iran de faire cesser ses « actions hostiles » contre la France ; Téhéran rejette les accusations",
+      "chapo": "Après un entretien téléphonique avec son homologue iranien, le président français a condamné des actions qu'il n'a pas détaillées. Paris accuse Téhéran d'une cyberattaque d'octobre ; l'Iran dit n'y être pour rien.",
+      "resume": "Jeudi 24 décembre, après un appel avec Massoud Pezeshkian, **Emmanuel Macron a demandé au président iranien de faire cesser** les « actions hostiles » de l'Iran contre la France. Il l'a écrit sur X : elles « contreviennent aux règles les plus élémentaires des relations entre États ».\n\nLe président français n'a pas dit à quels agissements il faisait référence. Paris avait attribué à une unité des Gardiens de la révolution, force armée iranienne, **la cyberattaque des 11 et 12 octobre** contre des contrôleurs de réfrigération dans environ 700 supermarchés. Selon les médias, elle avait causé entre une quinzaine et une vingtaine de départs de feu.\n\nSelon 20 Minutes, le parquet de Paris a requis des mandats d'arrêt internationaux contre deux responsables de cette unité. Des incidents similaires avaient été signalés début novembre dans au moins 11 autres pays européens, selon Le Figaro (avec l'AFP).\n\nDans un communiqué, la présidence iranienne dit rejeter « fermement » ces accusations, qu'elle juge « dénuées de tout fondement ». Elle indique que les deux dirigeants ont aussi parlé de leurs relations bilatérales.\n\nEmmanuel Macron dit avoir réaffirmé l'attachement de la France à **la poursuite des négociations** sous l'égide de médiateurs régionaux. Il cite la liberté de navigation dans le détroit d'Ormuz et la reprise des inspections de l'AIEA, l'agence nucléaire de l'ONU.",
+      "pour_comprendre": "Le détroit d'Ormuz est un passage maritime clé pour le pétrole. Sa **liberté de navigation** fait partie des points de la négociation évoqués par Emmanuel Macron.\n\nL'AIEA (Agence internationale de l'énergie atomique) contrôle les activités nucléaires des pays qui l'acceptent.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-iran"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec l'AFP) — Macron affirme avoir demandé au président iranien de cesser les « actions hostiles » contre la France, Téhéran réfute « fermement » ses accusations",
+          "url": "https://www.lefigaro.fr/international/emmanuel-macron-affirme-avoir-demande-au-president-iranien-massoud-pezeshkian-de-cesser-les-actions-hostiles-contre-la-france-20261224",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "20 Minutes — Le président iranien sommé d'arrêter les « actions hostiles » à la France",
+          "url": "https://www.20minutes.fr/monde/4272012-20261224-president-iranien-somme-cesser-actions-hostiles-contre-france-emmanuel-macron",
+          "date": "2026-12-24"
+        }
+      ],
+      "publie_le": "2026-12-24T14:43:13+01:00",
+      "nouveau": true,
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-24-macron-iran-actions-hostiles.jpg",
+        "legende": "Massoud Pezeshkian, président de l'Iran, lors d'un entretien en 2024",
+        "credit": "Photo : khamenei.ir / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Masoud_Pezeshkian_2024_(A)_(cropped).jpg",
+        "cadrage": 0.25
+      }
+    },
+    {
+      "id": "2026-12-24-yemen-houthistes-taez",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Yémen : les houthistes s'emparent d'un sommet qui domine Taëz, ville où l'ONU compte un million de personnes piégées",
+      "chapo": "La prise du mont al-Arous, point culminant du gouvernorat, renforce la pression sur la troisième ville du pays. Le secrétaire général de l'ONU alerte sur le sort des habitants, privés d'approvisionnements essentiels.",
+      "resume": "« Les bombardements se poursuivent depuis ce matin », dit à l'AFP Noha, 42 ans, habitante de Taëz. Jeudi 24 décembre, **les houthistes se sont emparés du mont al-Arous**, qui surplombe la ville, selon Le Figaro (avec l'AFP).\n\nLes rebelles disent avoir « sécurisé » le sommet mercredi soir. Quatre responsables du gouvernement yéménite, soutenu par Riyad, ont confirmé à l'AFP la perte de ce sommet de quelque 3 000 mètres. L'un d'eux craint un déplacement des combats vers le centre-ville.\n\nAntónio Guterres, secrétaire général de l'ONU, écrit que **« un million de personnes »** sont prises au piège des combats à Taëz et privées d'approvisionnements essentiels. Les houthistes démentent bloquer l'acheminement de vivres et de fournitures médicales.\n\nDe violents combats ont repris il y a une dizaine de jours aux abords de la ville. Depuis juillet, plus de 400 000 personnes ont fui leur foyer, dont plus de la moitié le gouvernorat de Taëz, selon l'Organisation internationale pour les migrations.\n\nLe Monde et TV5Monde rapportent également la prise du sommet.",
+      "pour_comprendre": "Les **houthistes** sont des rebelles qui tiennent Sanaa, la capitale du Yémen, depuis 2014. Le gouvernement reconnu, soutenu par l'Arabie saoudite, siège à Aden, dans le sud.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec l'AFP) — Yémen : les houthistes s'emparent d'un sommet surplombant la ville stratégique de Taëz",
+          "url": "https://www.lefigaro.fr/international/yemen-les-houthistes-s-emparent-d-un-sommet-surplombant-la-ville-strategique-de-taez-20261224",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "Le Monde — Au Yémen, les houthistes s'emparent du mont Al-Arous, surplombant la ville-clé de Taëz (titre ; article réservé aux abonnés)",
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/au-yemen-les-houthistes-s-emparent-du-mont-al-arous-surplombant-la-ville-cle-de-taez_6825118_3210.html",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "TV5Monde — Yémen : les Houthis s'emparent d'un sommet surplombant la ville clé de Taëz",
+          "url": "https://information.tv5monde.com/international/yemen-les-houthis-semparent-dun-sommet-surplombant-la-ville-cle-de-taez-2850294",
+          "date": "2026-12-24"
+        }
+      ],
+      "publie_le": "2026-12-24T16:02:19+01:00",
+      "nouveau": true,
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-24-yemen-houthistes-taez.jpg",
+        "legende": "La forteresse du Caire, à Taëz, au Yémen, photographiée en 2006 ou 2007 (photo d'illustration)",
+        "credit": "Photo : ai@ce / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Taizz_flicr02.jpg"
+      }
+    },
+    {
+      "id": "2026-12-24-pakistan-attentat-funerailles",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 2,
+      "titre": "Pakistan : un attentat-suicide pendant des funérailles fait au moins 27 morts dans le nord-ouest",
+      "chapo": "L'explosion a visé l'enterrement d'un membre d'un comité de paix local, près de la frontière afghane. Personne n'a revendiqué l'attaque ; les talibans pakistanais disent n'y être pour rien.",
+      "resume": "« Alors que nous venions de terminer la prière funéraire, il y a eu une explosion soudaine, qui a causé d'énormes dégâts », raconte Inam Khan Afradi, un témoin cité par 20 Minutes. Jeudi 24 décembre, à Bar Qambar Khel, un kamikaze s'est fait exploser au milieu de l'assistance.\n\nLe bilan provisoire est de **27 morts et 37 blessés**, selon un porte-parole du gouvernement provincial. Six blessés seraient dans un état critique. Le Monde et TV5Monde donnent le même bilan d'au moins 27 morts.\n\nSelon un responsable de la police locale, resté anonyme, la cérémonie visait un membre d'un comité de paix chargé de négocier avec les combattants de la région. Il avait été tué la veille avec le policier chargé de sa protection.\n\n**Aucun groupe n'a revendiqué l'attaque.** Le TTP, les talibans pakistanais, nie toute implication. Le ministre de l'Intérieur, Mohsin Naqvi, a condamné ceux qui ont fait exploser une bombe pendant une prière funéraire.\n\nLa province, frontalière de l'Afghanistan, est en état d'urgence depuis octobre. Islamabad et Kaboul sont en guerre ouverte depuis fin février, avec des centaines de morts et des dizaines de milliers de déplacés selon l'ONU.",
+      "pour_comprendre": "Le **TTP** est un mouvement armé pakistanais, distinct des talibans au pouvoir en Afghanistan. Le Pakistan accuse l'Afghanistan de l'héberger, ce que Kaboul rejette.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Pakistan : ce que l'on sait de l'attentat-suicide qui a fait au moins 27 morts",
+          "url": "https://www.20minutes.fr/monde/4272009-20261224-pakistan-sait-attentat-suicide-fait-moins-27-morts",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "Le Monde — Au Pakistan, un attentat-suicide fait au moins 27 morts dans le nord-est (titre ; article réservé aux abonnés)",
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/au-pakistan-un-attentat-suicide-fait-au-moins-27-morts-dans-le-nord-est_6825082_3210.html",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "TV5Monde — Attentat-suicide dans le nord-ouest du Pakistan : au moins 27 morts",
+          "url": "https://information.tv5monde.com/international/attentat-suicide-dans-le-nord-ouest-du-pakistan-au-moins-27-morts-2850267",
+          "date": "2026-12-24"
+        }
+      ],
+      "publie_le": "2026-12-24T13:53:00+01:00",
+      "nouveau": true,
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-24-pakistan-attentat-funerailles.jpg",
+        "legende": "Le centre de Peshawar, capitale de la province, en 2018 (photo d'illustration)",
+        "credit": "Photo : Mohammed Ahmed Arsalan Khan / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:City_center_Peshawar_city.jpg",
+        "cadrage": 0.5
+      }
+    },
+    {
+      "id": "2026-12-24-usa-chine-treve-commerciale",
+      "rubrique": "monde",
+      "region": "Monde",
+      "importance": 2,
+      "positif": true,
+      "titre": "Les États-Unis et la Chine prolongent de six mois leur trêve commerciale",
+      "chapo": "Elle devait prendre fin le 10 janvier ; elle court désormais jusqu'au 10 juillet 2027. Pékin a confirmé, mais les deux pays restent en désaccord sur la technologie.",
+      "resume": "Mercredi 23 décembre, le secrétaire américain au Trésor, Scott Bessent, et la représentante au Commerce, Jamieson Greer, ont annoncé **six mois de trêve supplémentaires** dans la guerre des droits de douane avec la Chine. Elle devait expirer le 10 janvier ; elle va jusqu'au 10 juillet, selon Le Figaro.\n\nPékin a confirmé. Le ministère chinois du Commerce dit que les deux parties travailleront ensemble à un développement stable de leurs liens économiques, selon la BBC. Il parle d'un « consensus important » entre les deux présidents lors de leur dernière rencontre, à Miami ce mois-ci (traduction).\n\nDonald Trump a confirmé la prolongation en Floride. Selon la BBC, il a dit qu'elle servirait les agriculteurs américains : Pékin s'était engagé à acheter davantage de produits agricoles américains.\n\nSous l'accord temporaire, Washington a ramené ses droits de douane cumulés de **145 % à 30 %** et Pékin les siens de 125 % à 10 %, selon Al Jazeera.\n\nLa limite : Donald Trump doit décider s'il promulgue une loi bipartisane qui durcirait les restrictions sur les exportations de puces électroniques américaines avancées. Pékin la critique, selon la BBC.",
+      "pour_comprendre": "Une trêve commerciale suspend des hausses de droits de douane, c'est-à-dire de taxes sur les produits importés. Elle ne règle pas les désaccords : elle les met en pause.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "chine-etats-unis-taiwan",
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — US and China agree to extend trade truce by six months",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "Le Figaro — La trêve sur les droits de douane entre Pékin et Washington prolongée jusqu'au 10 juillet",
+          "url": "https://www.lefigaro.fr/flash-eco/la-treve-sur-les-droits-de-douane-entre-pekin-et-washington-prolongee-jusqu-au-10-juillet-20261223",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "Al Jazeera — US and China extend trade truce by 6 months, Trump administration says",
+          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+          "date": "2026-12-24"
+        }
+      ],
+      "publie_le": "2026-12-23T23:29:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-24-usa-chine-treve-commerciale.jpg",
+        "legende": "Le quartier de Brickell, à Miami, en 2024 (photo d'illustration : Trump et Xi s'y sont rencontrés)",
+        "credit": "Photo : Rhododendrites / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Brickell_neighborhood_skyline_(60062p).jpg"
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-24-onu-pollard-interim",
+      "rubrique": "monde",
+      "region": "Monde",
+      "importance": 2,
+      "titre": "ONU : Catherine Pollard nommée secrétaire générale par intérim, faute d'accord sur un successeur à Guterres",
+      "chapo": "L'Assemblée générale a approuvé sa nomination mercredi 23 décembre, pour deux mois. C'est la première fois depuis 1961 que l'ONU ne choisit pas son secrétaire général à temps.",
+      "resume": "Mercredi 23 décembre, l'Assemblée générale des Nations unies a approuvé par acclamation **Catherine Pollard comme secrétaire générale par intérim**, du 1er janvier au 28 février, selon Al Jazeera. Le Conseil de sécurité l'avait proposée à l'unanimité.\n\nDiplomate guyanienne née en 1960 à Georgetown, elle est sous-secrétaire générale chargée de la gestion, de la stratégie, de la politique et de la conformité. Elle travaille à l'ONU depuis 1989. Elle sera **la première femme à diriger l'organisation**, même brièvement.\n\nLe mandat d'Antonio Guterres s'achève après dix ans. Onze tours de vote depuis juillet n'ont pas permis de lui trouver un successeur : aucun des sept derniers candidats n'a obtenu l'accord des cinq membres permanents du Conseil, disposant d'un droit de veto (Chine, France, Russie, Royaume-Uni, États-Unis).\n\nLe président de l'Assemblée générale, Khalilur Rahman, parle d'une mesure unique, qui ne crée pas de précédent. Catherine Pollard promet « consistency, stability and service » (cohérence, stabilité et service) pendant la transition.\n\nPour Le Figaro, cette solution temporaire « prolonge plus qu'elle ne résout le blocage du processus de désignation ».",
+      "pour_comprendre": "Le secrétaire général est nommé par l'Assemblée générale, sur recommandation du Conseil de sécurité, où chacun des cinq membres permanents peut opposer son veto. Selon Le Figaro, la Charte de l'ONU ne lui consacre qu'une phrase : le choix suit surtout la coutume.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+          "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock",
+          "date": "2026-12-23"
+        },
+        {
+          "nom": "Le Figaro — Divisé sur la succession d'Antonio Guterres, le Conseil de sécurité de l'ONU nomme Catherine Pollard secrétaire générale par intérim",
+          "url": "https://www.lefigaro.fr/international/la-crise-reflete-l-epoque-dans-laquelle-nous-vivons-le-conseil-de-securite-de-l-onu-se-divise-sur-la-succession-d-antonio-guterres-20261221",
+          "date": "2026-12-23"
+        }
+      ],
+      "publie_le": "2026-12-23T21:50:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-24-onu-pollard-interim.jpg",
+        "legende": "Catherine Pollard, sous-secrétaire générale de l'ONU, à Vienne, le 1er octobre 2025",
+        "credit": "Photo : Dean Calma / IAEA / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Catherine_Pollard%2C_2025.jpg",
+        "cadrage": 0.12
+      },
+      "nouveau": false
+    }
+  ]
+}

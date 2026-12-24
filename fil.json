@@ -1,9 +1,164 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-24T16:15:11+01:00",
+  "genere_le": "2026-12-24T19:47:38+01:00",
   "fenetre_jours": null,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2026-12-24-dates-surcout-jeunes",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Dates de la présidentielle avancées : la campagne de Mélenchon chiffre un surcoût, 20 Minutes évalue les jeunes concernés",
+      "chapo": "Des affiches et des tracts imprimés avec l'ancienne date, des salles à relouer : La France insoumise estime le surcoût à 1,4 à 2 millions d'euros. Autre effet : des jeunes qui atteignaient 18 ans juste avant l'ancien scrutin ne voteront pas au premier tour.",
+      "resume": "« 1,5 million d'affiches et 18 millions de tracts » ont déjà été imprimés avec l'ancienne date, selon La France insoumise. Jeudi 24 décembre, un cadre du parti a confié à France Télévisions que **le changement de dates coûterait 1,4 à 2 millions d'euros** à la campagne de Jean-Luc Mélenchon.\n\nSelon lui, les affiches et tracts représentent entre 600 000 euros et 1 million d'euros, et les déplacements de meetings entre 800 000 euros et 1 million. Ce sont les chiffres du parti : les articles consultés ne les confirment pas de source indépendante.\n\nMercredi 23 décembre, Manuel Bompard avait demandé que le plafond des dépenses de campagne soit relevé. Il est fixé par la loi à **16 851 000 euros** pour le premier tour. Le constitutionnaliste Benjamin Morel explique qu'il pourrait être modifié « par décret », une option que l'Élysée étudie, selon France Télévisions.\n\nAutre conséquence : des jeunes qui devaient avoir 18 ans la semaine précédant le vote ne pourront pas voter au premier tour. 20 Minutes estime, d'après les naissances de l'Insee en 2009, qu'ils sont **entre 15 000 et 16 000** par semaine d'écart.\n\nLe journal prévient que ce calcul est grossier : il ne tient pas compte de la nationalité ni des naturalisations. Il rappelle aussi qu'un jeune qui atteint 18 ans entre les deux tours peut voter au second.",
+      "pour_comprendre": "Pour voter, il faut avoir **au moins 18 ans la veille du scrutin**, au premier ou au second tour, et être inscrit sur les listes électorales. L'inscription est automatique pour les jeunes qui ont fait leur recensement citoyen à 16 ans.\n\nLe plafond des dépenses de campagne est la somme maximale qu'un candidat a le droit de dépenser.",
+      "citations": [],
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — La France insoumise estime que la modification des dates de la présidentielle engendrera un surcoût de « 1,4 à 2 millions d'euros »",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/la-france-insoumise-estime-que-la-modification-des-dates-de-la-presidentielle-engendra-un-surcout-de-1-4-a-2-millions-d-euros-pour-la-campagne-de-jean-luc-melenchon_8343149.html",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "20 Minutes — Près de 16.000 jeunes privés de vote à l'élection présidentielle 2027 ?",
+          "url": "https://www.20minutes.fr/politique/4271976-20261224-presidentielle-2027-changement-dates-pres-16-000-jeunes-prives-vote-verifie",
+          "date": "2026-12-24"
+        }
+      ],
+      "publie_le": "2026-12-24T17:44:03+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-24-1955",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-24-yemen-houthistes-taez",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Yémen : les houthistes s'emparent d'un sommet qui domine Taëz, ville où l'ONU compte un million de personnes piégées",
+      "chapo": "La prise du mont al-Arous, point culminant du gouvernorat, renforce la pression sur la troisième ville du pays. Le secrétaire général de l'ONU alerte sur le sort des habitants, privés d'approvisionnements essentiels.",
+      "resume": "« Les bombardements se poursuivent depuis ce matin », dit à l'AFP Noha, 42 ans, habitante de Taëz. Jeudi 24 décembre, **les houthistes se sont emparés du mont al-Arous**, qui surplombe la ville, selon Le Figaro (avec l'AFP).\n\nLes rebelles disent avoir « sécurisé » le sommet mercredi soir. Quatre responsables du gouvernement yéménite, soutenu par Riyad, ont confirmé à l'AFP la perte de ce sommet de quelque 3 000 mètres. L'un d'eux craint un déplacement des combats vers le centre-ville.\n\nAntónio Guterres, secrétaire général de l'ONU, écrit que **« un million de personnes »** sont prises au piège des combats à Taëz et privées d'approvisionnements essentiels. Les houthistes démentent bloquer l'acheminement de vivres et de fournitures médicales.\n\nDe violents combats ont repris il y a une dizaine de jours aux abords de la ville. Depuis juillet, plus de 400 000 personnes ont fui leur foyer, dont plus de la moitié le gouvernorat de Taëz, selon l'Organisation internationale pour les migrations.\n\nLe Monde et TV5Monde rapportent également la prise du sommet.",
+      "pour_comprendre": "Les **houthistes** sont des rebelles qui tiennent Sanaa, la capitale du Yémen, depuis 2014. Le gouvernement reconnu, soutenu par l'Arabie saoudite, siège à Aden, dans le sud.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec l'AFP) — Yémen : les houthistes s'emparent d'un sommet surplombant la ville stratégique de Taëz",
+          "url": "https://www.lefigaro.fr/international/yemen-les-houthistes-s-emparent-d-un-sommet-surplombant-la-ville-strategique-de-taez-20261224",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "Le Monde — Au Yémen, les houthistes s'emparent du mont Al-Arous, surplombant la ville-clé de Taëz (titre ; article réservé aux abonnés)",
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/au-yemen-les-houthistes-s-emparent-du-mont-al-arous-surplombant-la-ville-cle-de-taez_6825118_3210.html",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "TV5Monde — Yémen : les Houthis s'emparent d'un sommet surplombant la ville clé de Taëz",
+          "url": "https://information.tv5monde.com/international/yemen-les-houthis-semparent-dun-sommet-surplombant-la-ville-cle-de-taez-2850294",
+          "date": "2026-12-24"
+        }
+      ],
+      "publie_le": "2026-12-24T16:02:19+01:00",
+      "nouveau": true,
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-24-yemen-houthistes-taez.jpg",
+        "legende": "La forteresse du Caire, à Taëz, au Yémen, photographiée en 2006 ou 2007 (photo d'illustration)",
+        "credit": "Photo : ai@ce / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Taizz_flicr02.jpg"
+      },
+      "edition_id": "2026-12-24-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-24-macron-iran-actions-hostiles",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 1,
+      "titre": "Macron demande à l'Iran de faire cesser ses « actions hostiles » contre la France ; Téhéran rejette les accusations",
+      "chapo": "Après un entretien téléphonique avec son homologue iranien, le président français a condamné des actions qu'il n'a pas détaillées. Paris accuse Téhéran d'une cyberattaque d'octobre ; l'Iran dit n'y être pour rien.",
+      "resume": "Jeudi 24 décembre, après un appel avec Massoud Pezeshkian, **Emmanuel Macron a demandé au président iranien de faire cesser** les « actions hostiles » de l'Iran contre la France. Il l'a écrit sur X : elles « contreviennent aux règles les plus élémentaires des relations entre États ».\n\nLe président français n'a pas dit à quels agissements il faisait référence. Paris avait attribué à une unité des Gardiens de la révolution, force armée iranienne, **la cyberattaque des 11 et 12 octobre** contre des contrôleurs de réfrigération dans environ 700 supermarchés. Selon les médias, elle avait causé entre une quinzaine et une vingtaine de départs de feu.\n\nSelon 20 Minutes, le parquet de Paris a requis des mandats d'arrêt internationaux contre deux responsables de cette unité. Des incidents similaires avaient été signalés début novembre dans au moins 11 autres pays européens, selon Le Figaro (avec l'AFP).\n\nDans un communiqué, la présidence iranienne dit rejeter « fermement » ces accusations, qu'elle juge « dénuées de tout fondement ». Elle indique que les deux dirigeants ont aussi parlé de leurs relations bilatérales.\n\nEmmanuel Macron dit avoir réaffirmé l'attachement de la France à **la poursuite des négociations** sous l'égide de médiateurs régionaux. Il cite la liberté de navigation dans le détroit d'Ormuz et la reprise des inspections de l'AIEA, l'agence nucléaire de l'ONU.",
+      "pour_comprendre": "Le détroit d'Ormuz est un passage maritime clé pour le pétrole. Sa **liberté de navigation** fait partie des points de la négociation évoqués par Emmanuel Macron.\n\nL'AIEA (Agence internationale de l'énergie atomique) contrôle les activités nucléaires des pays qui l'acceptent.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-iran"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec l'AFP) — Macron affirme avoir demandé au président iranien de cesser les « actions hostiles » contre la France, Téhéran réfute « fermement » ses accusations",
+          "url": "https://www.lefigaro.fr/international/emmanuel-macron-affirme-avoir-demande-au-president-iranien-massoud-pezeshkian-de-cesser-les-actions-hostiles-contre-la-france-20261224",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "20 Minutes — Le président iranien sommé d'arrêter les « actions hostiles » à la France",
+          "url": "https://www.20minutes.fr/monde/4272012-20261224-president-iranien-somme-cesser-actions-hostiles-contre-france-emmanuel-macron",
+          "date": "2026-12-24"
+        }
+      ],
+      "publie_le": "2026-12-24T14:43:13+01:00",
+      "nouveau": true,
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-24-macron-iran-actions-hostiles.jpg",
+        "legende": "Massoud Pezeshkian, président de l'Iran, lors d'un entretien en 2024",
+        "credit": "Photo : khamenei.ir / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Masoud_Pezeshkian_2024_(A)_(cropped).jpg",
+        "cadrage": 0.25
+      },
+      "edition_id": "2026-12-24-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-24-pakistan-attentat-funerailles",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 2,
+      "titre": "Pakistan : un attentat-suicide pendant des funérailles fait au moins 27 morts dans le nord-ouest",
+      "chapo": "L'explosion a visé l'enterrement d'un membre d'un comité de paix local, près de la frontière afghane. Personne n'a revendiqué l'attaque ; les talibans pakistanais disent n'y être pour rien.",
+      "resume": "« Alors que nous venions de terminer la prière funéraire, il y a eu une explosion soudaine, qui a causé d'énormes dégâts », raconte Inam Khan Afradi, un témoin cité par 20 Minutes. Jeudi 24 décembre, à Bar Qambar Khel, un kamikaze s'est fait exploser au milieu de l'assistance.\n\nLe bilan provisoire est de **27 morts et 37 blessés**, selon un porte-parole du gouvernement provincial. Six blessés seraient dans un état critique. Le Monde et TV5Monde donnent le même bilan d'au moins 27 morts.\n\nSelon un responsable de la police locale, resté anonyme, la cérémonie visait un membre d'un comité de paix chargé de négocier avec les combattants de la région. Il avait été tué la veille avec le policier chargé de sa protection.\n\n**Aucun groupe n'a revendiqué l'attaque.** Le TTP, les talibans pakistanais, nie toute implication. Le ministre de l'Intérieur, Mohsin Naqvi, a condamné ceux qui ont fait exploser une bombe pendant une prière funéraire.\n\nLa province, frontalière de l'Afghanistan, est en état d'urgence depuis octobre. Islamabad et Kaboul sont en guerre ouverte depuis fin février, avec des centaines de morts et des dizaines de milliers de déplacés selon l'ONU.",
+      "pour_comprendre": "Le **TTP** est un mouvement armé pakistanais, distinct des talibans au pouvoir en Afghanistan. Le Pakistan accuse l'Afghanistan de l'héberger, ce que Kaboul rejette.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Pakistan : ce que l'on sait de l'attentat-suicide qui a fait au moins 27 morts",
+          "url": "https://www.20minutes.fr/monde/4272009-20261224-pakistan-sait-attentat-suicide-fait-moins-27-morts",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "Le Monde — Au Pakistan, un attentat-suicide fait au moins 27 morts dans le nord-est (titre ; article réservé aux abonnés)",
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/au-pakistan-un-attentat-suicide-fait-au-moins-27-morts-dans-le-nord-est_6825082_3210.html",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "TV5Monde — Attentat-suicide dans le nord-ouest du Pakistan : au moins 27 morts",
+          "url": "https://information.tv5monde.com/international/attentat-suicide-dans-le-nord-ouest-du-pakistan-au-moins-27-morts-2850267",
+          "date": "2026-12-24"
+        }
+      ],
+      "publie_le": "2026-12-24T13:53:00+01:00",
+      "nouveau": true,
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-24-pakistan-attentat-funerailles.jpg",
+        "legende": "Le centre de Peshawar, capitale de la province, en 2018 (photo d'illustration)",
+        "credit": "Photo : Mohammed Ahmed Arsalan Khan / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:City_center_Peshawar_city.jpg",
+        "cadrage": 0.5
+      },
+      "edition_id": "2026-12-24-1955",
+      "partie": "monde"
+    },
     {
       "id": "2026-12-24-ukraine-treve-noel",
       "rubrique": "monde",
@@ -50,7 +205,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:Maidan_Nezalezhnosti_view.jpg"
       },
       "nouveau": false,
-      "edition_id": "2026-12-24-1155",
+      "edition_id": "2026-12-24-1955",
       "partie": "monde"
     },
     {
@@ -80,8 +235,8 @@
         }
       ],
       "publie_le": "2026-12-24T09:41:00+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-24-1155",
+      "nouveau": false,
+      "edition_id": "2026-12-24-1955",
       "partie": "presidentielle"
     },
     {
@@ -138,7 +293,7 @@
       ],
       "publie_le": "2026-12-24T06:02:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-24-1155",
+      "edition_id": "2026-12-24-1955",
       "partie": "presidentielle"
     },
     {
@@ -226,7 +381,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:Brickell_neighborhood_skyline_(60062p).jpg"
       },
       "nouveau": false,
-      "edition_id": "2026-12-24-1155",
+      "edition_id": "2026-12-24-1955",
       "partie": "monde"
     },
     {
@@ -264,7 +419,7 @@
         "cadrage": 0.12
       },
       "nouveau": false,
-      "edition_id": "2026-12-24-1155",
+      "edition_id": "2026-12-24-1955",
       "partie": "monde"
     },
     {
@@ -292,7 +447,7 @@
       ],
       "publie_le": "2026-12-23T19:21:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-24-1155",
+      "edition_id": "2026-12-24-1955",
       "partie": "presidentielle"
     },
     {
@@ -1101,84 +1256,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-20-attentat-dejoue-lfi",
-      "rubrique": "campagne",
-      "importance": 2,
-      "titre": "Projet d'attentat déjoué : deux jeunes mis en examen, le siège de La France insoumise parmi les cibles",
-      "chapo": "Selon le parquet antiterroriste, les deux jeunes visaient le siège de La France insoumise, des mosquées et des synagogues. La polémique se poursuit sur l'information des partis menacés.",
-      "resume": "Deux jeunes de 17 et 18 ans, arrêtés le 18 novembre, ont été **mis en examen** pour un projet d'attentat. Selon franceinfo, l'un vit à Marseille, l'autre dans les Yvelines. Chez eux, les enquêteurs ont trouvé une imprimante 3D, un pistolet et de la ricine, un poison.\n\nLeurs cibles présumées : **le siège de La France insoumise (LFI), des mosquées et des synagogues**. Selon Le Monde, repris par LCP, le projet visant LFI consistait à envoyer au siège du parti des enveloppes contenant de la ricine.\n\nLe procureur national antiterroriste, Olivier Christen, dit que les suspects « se sont montrés des admirateurs des auteurs de violence de masse, de tuerie de masse ». Il précise qu'il n'y a eu ni repérage ni filature, et que le passage à l'acte « était envisageable à relativement court terme ».\n\nManuel Bompard, coordinateur de LFI, a jugé « stupéfiant » de ne pas avoir été « directement informé » du projet. Le député Éric Coquerel dit que l'avocat du parti **demandera à consulter le dossier**.\n\nLaurent Nuñez, ministre de l'Intérieur, répond qu'« on n'a pas à prévenir toutes les personnes qui ont été concernées », parce qu'elles étaient très nombreuses. Il estime qu'il n'y a pas lieu de renforcer la protection des sièges de partis ni des candidats, déjà **à un niveau très élevé** selon lui.\n\nMardi 22 décembre, Laurent Nuñez a envoyé une note aux préfets : **« aucun déplacement, aucune réunion politique »** ne doit être empêché pendant la campagne, avec « une attention toute particulière » aux permanences et aux sièges de campagne, rapporte franceinfo.\n\nLa présidente du groupe RN au Sénat, Edwige Diaz, y voit « la démonstration que le ministre de l'Intérieur et le gouvernement n'ont pas été à la hauteur ». Elle dit ne pas avoir plus d'informations sur des élus de son parti qui auraient été ciblés.",
-      "pour_comprendre": "Le Pnat est le parquet spécialisé dans les affaires de terrorisme. Une **mise en examen** n'est pas une condamnation : les deux suspects sont présumés innocents et la procédure ne fait que commencer.\n\nPar « nihilisme violent », Laurent Nuñez désigne de jeunes gens isolés, nourris de réseaux sociaux, qui adhèrent à des thèses prônant la violence. Selon lui, c'est une forme de terrorisme qui commence à apparaître en France.",
-      "citations": [
-        {
-          "texte": "était envisageable à relativement court terme",
-          "auteur": "Olivier Christen, procureur national antiterroriste",
-          "source": {
-            "nom": "franceinfo — Le passage à l'acte n'était pas « imminent » mais « envisageable à relativement court terme », dit le procureur national antiterroriste",
-            "url": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-le-passage-a-l-acte-n-etait-pas-imminent-mais-etait-envisageable-a-relativement-court-terme-dit-le-procureur-national-antiterroriste_8338257.html",
-            "date": "2026-12-21"
-          }
-        },
-        {
-          "texte": "Les individus se sont montrés des admirateurs des auteurs de violence de masse, de tuerie de masse",
-          "auteur": "Olivier Christen, procureur national antiterroriste",
-          "source": {
-            "nom": "franceinfo — Projet d'attentat déjoué : ce que l'on sait des deux jeunes suspects arrêtés",
-            "url": "https://www.franceinfo.fr/politique/projet-d-attentat-dejoue-ce-que-l-on-sait-des-deux-jeunes-suspects-arretes_8339108.html",
-            "date": "2026-12-21"
-          }
-        },
-        {
-          "texte": "Stupéfiant",
-          "auteur": "Manuel Bompard, coordinateur de La France insoumise",
-          "source": {
-            "nom": "LCP — Projet terroriste contre le siège de La France insoumise : quels dispositifs de protection pour nos responsables politiques ?",
-            "url": "https://lcp.fr/actualites/projet-terroriste-contre-le-siege-de-la-france-insoumise-quels-dispositifs-de-protection",
-            "date": "2026-12-21"
-          }
-        }
-      ],
-      "candidats": [
-        "jean-luc-melenchon"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — Projet d'attentat déjoué : ce que l'on sait des deux jeunes suspects arrêtés",
-          "url": "https://www.franceinfo.fr/politique/projet-d-attentat-dejoue-ce-que-l-on-sait-des-deux-jeunes-suspects-arretes_8339108.html",
-          "date": "2026-12-21"
-        },
-        {
-          "nom": "LCP — Projet terroriste contre le siège de La France insoumise : quels dispositifs de protection pour nos responsables politiques ?",
-          "url": "https://lcp.fr/actualites/projet-terroriste-contre-le-siege-de-la-france-insoumise-quels-dispositifs-de-protection",
-          "date": "2026-12-21"
-        },
-        {
-          "nom": "franceinfo — Le passage à l'acte n'était pas « imminent » mais « envisageable à relativement court terme », dit le procureur national antiterroriste",
-          "url": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-le-passage-a-l-acte-n-etait-pas-imminent-mais-etait-envisageable-a-relativement-court-terme-dit-le-procureur-national-antiterroriste_8338257.html",
-          "date": "2026-12-21"
-        },
-        {
-          "nom": "Le Figaro (avec l'AFP) — « Il y a eu un manque » : LFI accuse Laurent Nuñez de « minimiser » les menaces la visant",
-          "url": "https://www.lefigaro.fr/politique/projet-d-attaque-visant-elus-et-medias-il-y-a-eu-un-manque-lfi-accuse-laurent-nunez-de-minimiser-les-menaces-la-visant-20261221",
-          "date": "2026-12-21"
-        },
-        {
-          "nom": "franceinfo — Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir « à la mouvance du nihilisme violent »",
-          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html",
-          "date": "2026-12-20"
-        },
-        {
-          "nom": "franceinfo — Direct présidentielle 2027 : Laurent Nuñez demande aux préfets qu'aucun déplacement ne soit empêché",
-          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html",
-          "date": "2026-12-22"
-        }
-      ],
-      "publie_le": "2026-12-22T10:20:00+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-22-1955",
-      "partie": "presidentielle"
-    },
-    {
       "id": "2026-12-21-macron-liban-noel",
       "rubrique": "monde",
       "region": "Moyen-Orient",
@@ -1584,43 +1661,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-20-jordanie-executions",
-      "rubrique": "monde",
-      "region": "Moyen-Orient",
-      "importance": 2,
-      "titre": "Jordanie : neuf condamnés pour terrorisme pendus, dont les auteurs de l'attaque d'une église",
-      "chapo": "C'est la plus importante vague d'exécutions dans le pays depuis 2017. L'Union européenne regrette ces exécutions et demande le retour d'un moratoire.",
-      "resume": "À l'aube, dimanche 20 décembre, la Jordanie a **pendu neuf personnes** condamnées pour « terrorisme », à la prison de Swaqa, au sud d'Amman. Le porte-parole du gouvernement, Mohammed al-Momani, a annoncé que leurs condamnations étaient devenues définitives.\n\nTrois d'entre elles, deux frères et un proche, avaient été condamnées pour **l'attaque d'une église grecque orthodoxe à Karak**, le 23 octobre. Des hommes armés avaient ouvert le feu pendant des obsèques : dix morts et 25 blessés, selon franceinfo. Arrêtés trois jours après, ils avaient été condamnés à mort en novembre, d'après la BBC.\n\nLes six autres exécutés avaient été condamnés pour des faits de terrorisme dans d'autres affaires, que nos sources ne détaillent pas. La BBC et franceinfo parlent de la plus importante vague d'exécutions depuis mars 2017, où quinze personnes avaient été pendues.\n\nL'Union européenne juge ces exécutions profondément regrettables. Elle estime que les auteurs d'actes terroristes doivent être jugés, mais que la peine de mort ne peut se justifier, même pour les crimes les plus graves, et demande un moratoire.\n\nOn ignore encore pourquoi les assaillants ont choisi cette église, selon la BBC. Karak abrite une communauté chrétienne importante dans ce pays à majorité musulmane.",
-      "pour_comprendre": "Un moratoire sur la peine de mort est une pause : l'État continue de prononcer des condamnations mais n'exécute personne. L'Union européenne s'oppose à la peine de mort en toutes circonstances et le dit à ses partenaires.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — Neuf personnes exécutées en Jordanie, dont les auteurs de l'attaque d'une église",
-          "url": "https://www.franceinfo.fr/monde/moyen-orient/neuf-personnes-executees-en-jordanie-dont-les-auteurs-de-l-attaque-d-une-eglise_8337201.html",
-          "date": "2026-12-20"
-        },
-        {
-          "nom": "BBC — Jordan executes three men over deadly church shooting",
-          "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo",
-          "date": "2026-12-20"
-        }
-      ],
-      "publie_le": "2026-12-20T10:49:00+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-20-jordanie-executions.jpg",
-        "legende": "Le château de Karak, en Jordanie, en 2023 (photo d'archives)",
-        "credit": "Photo : Petar Milošević / Wikimedia Commons",
-        "licence": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Karak_Castle%2C_Jordan_(%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D9%84%D9%83%D8%B1%D9%83).jpg"
-      },
-      "nouveau": false,
-      "edition_id": "2026-12-20-1955",
-      "partie": "monde"
-    },
-    {
       "id": "2026-12-20-ukraine-pont-crimee",
       "rubrique": "monde",
       "region": "Europe",
@@ -1667,61 +1707,6 @@
       "publie_le": "2026-12-20T08:08:00+01:00",
       "nouveau": false,
       "edition_id": "2026-12-21-0655",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-20-israel-manifestation-netanyahou",
-      "rubrique": "monde",
-      "region": "Moyen-Orient",
-      "importance": 1,
-      "titre": "Israël : une manifestation de partisans de Netanyahou tourne à l'affrontement à Tel-Aviv, 43 policiers blessés",
-      "chapo": "Samedi 19 décembre, plus de 8 000 personnes ont répondu à l'appel de l'ancien Premier ministre contre le nouveau gouvernement de Gadi Eisenkot. Le bilan de la police a été revu à la hausse : 43 policiers blessés, 45 interpellations.",
-      "resume": "Des pierres, des engins pyrotechniques, des incendies sur une autoroute : samedi 19 décembre au soir à Tel-Aviv, la manifestation de partisans de Benyamin Netanyahou a dégénéré. Correction : un premier bilan faisait état de 29 policiers blessés et de plus de 20 interpellations ; la police a ensuite annoncé **43 policiers blessés et 45 personnes interpellées**, selon franceinfo.\n\nElle parle de « centaines » d'émeutiers qui ont bloqué l'un des principaux axes routiers de la ville. Selon des journalistes de l'AFP, **plus de 8 000 personnes** s'étaient rassemblées. La BBC rapporte que la police a utilisé des canons à eau et des gaz lacrymogènes.\n\nBenyamin Netanyahou, évincé du pouvoir après un vote de la Knesset, le Parlement israélien, avait promis de rejoindre ses partisans. Il s'est finalement exprimé par message vidéo, depuis un bâtiment voisin. Il **conteste la légitimité du gouvernement de Gadi Eisenkot**, investi le 10 décembre avec le soutien de députés arabes israéliens. « Nous nous battrons [...] dans les rues et partout ailleurs pour notre identité et notre existence même », a-t-il déclaré, selon l'AFP.\n\nLe nouveau ministre de la Sécurité intérieure, Yair Golan, accuse Netanyahou d'attiser « la haine, la violence et le chaos », selon la BBC (traduction). Netanyahou répond en le traitant de « ministre fasciste » (traduction, d'après le quotidien Haaretz cité par la BBC).\n\nGadi Eisenkot a appelé au calme ; dimanche 20 décembre, en Conseil des ministres, il a demandé à l'opposition d'« agir de manière responsable » (franceinfo) ; il dit que le droit de manifester est fondamental, mais que s'en prendre à des citoyens, juifs ou arabes, est inacceptable (traduction).\n\nSelon la BBC, des manifestants ont aussi retenu le président de la Knesset, **Matan Kahana**, pendant environ quatre heures dans un bâtiment avant que la police ne l'évacue, d'après des médias locaux. La semaine précédente, des rassemblements avaient donné lieu à des violences contre des citoyens arabes d'Israël, que Gadi Eisenkot avait condamnées.",
-      "pour_comprendre": "Benyamin Netanyahou a dirigé le gouvernement israélien pendant 19 ans au total depuis 1996. Gadi Eisenkot lui a succédé après un vote de la Knesset : sa coalition compte sur le soutien de partis et de députés arabes israéliens, ce que Netanyahou et ses partisans contestent. Les citoyens arabes d'Israël représentent environ un cinquième de la population.",
-      "citations": [
-        {
-          "texte": "dans les rues et partout ailleurs pour notre identité et notre existence même",
-          "auteur": "Benyamin Netanyahou, ancien Premier ministre israélien",
-          "source": {
-            "nom": "Le Figaro avec AFP — Israël : une manifestation pro-Netanyahou dégénère, 29 policiers blessés",
-            "url": "https://www.lefigaro.fr/international/israel-une-manifestation-pro-netanyahou-degenere-29-policiers-blesses-20261220",
-            "date": "2026-12-20"
-          }
-        }
-      ],
-      "candidats": [],
-      "dossiers": [
-        "israel-gaza-liban"
-      ],
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-20-israel-manifestation-netanyahou.jpg",
-        "legende": "Gadi Eisenkot, nouveau Premier ministre d'Israël, en juin 2026",
-        "credit": "Photo : Yahav Trudler / Wikimedia Commons",
-        "licence": "CC BY-SA 3.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped2).jpg",
-        "cadrage": 0.08
-      },
-      "sources": [
-        {
-          "nom": "franceinfo — Une manifestation pro-Nétanyahou dégénère en Israël, 43 policiers blessés",
-          "url": "https://www.franceinfo.fr/monde/israel/une-manifestation-pro-netanyahou-degenere-en-israel-29-policiers-blesses_8337204.html",
-          "date": "2026-12-20"
-        },
-        {
-          "nom": "Le Figaro avec AFP — Israël : une manifestation pro-Netanyahou dégénère, 29 policiers blessés",
-          "url": "https://www.lefigaro.fr/international/israel-une-manifestation-pro-netanyahou-degenere-29-policiers-blesses-20261220",
-          "date": "2026-12-20"
-        },
-        {
-          "nom": "BBC — Police officers injured as Israel anti-government protests turn violent",
-          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
-          "date": "2026-12-20"
-        }
-      ],
-      "publie_le": "2026-12-20T07:24:41+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-20-1155",
       "partie": "monde"
     },
     {
@@ -2772,17 +2757,60 @@
     }
   ],
   "onglets": {
+    "presidentielle": [
+      "2026-12-24-dates-surcout-jeunes",
+      "2026-12-24-le-pen-cassation-dates",
+      "2026-12-24-noel-dinde-candidats",
+      "2026-12-24-procuration-vacances",
+      "2026-12-20-dates-presidentielle-decision",
+      "2026-12-23-budget-rn-conseil-constitutionnel",
+      "2026-12-23-lisnard-pannier-runacher",
+      "2026-12-24-ukraine-candidats-aide",
+      "2026-12-23-glucksmann-ralliements-noel",
+      "2026-12-23-melenchon-rsf-medias"
+    ],
+    "presidentielle/campagne": [
+      "2026-12-24-dates-surcout-jeunes",
+      "2026-12-24-le-pen-cassation-dates",
+      "2026-12-24-noel-dinde-candidats",
+      "2026-12-24-procuration-vacances",
+      "2026-12-20-dates-presidentielle-decision",
+      "2026-12-23-budget-rn-conseil-constitutionnel",
+      "2026-12-23-lisnard-pannier-runacher",
+      "2026-12-23-glucksmann-ralliements-noel",
+      "2026-12-23-melenchon-rsf-medias",
+      "2026-12-21-kessaci-ecologistes"
+    ],
     "monde": [
+      "2026-12-24-yemen-houthistes-taez",
+      "2026-12-24-macron-iran-actions-hostiles",
+      "2026-12-24-pakistan-attentat-funerailles",
       "2026-12-24-ukraine-treve-noel",
       "2026-12-24-el-nino-amerique-du-sud",
       "2026-12-24-usa-chine-treve-commerciale",
       "2026-12-24-onu-pollard-interim",
       "2026-12-23-ukraine-zaporijjia-ponts",
       "2026-12-23-finlande-objet-volant",
-      "2026-12-23-espagne-eurovision",
-      "2026-12-23-kenya-ebola-fin-epidemie",
+      "2026-12-23-espagne-eurovision"
+    ],
+    "monde/Moyen-Orient": [
+      "2026-12-24-yemen-houthistes-taez",
+      "2026-12-24-macron-iran-actions-hostiles",
       "2026-12-23-iran-irak-trump",
-      "2026-12-23-liban-hezbollah-routes"
+      "2026-12-23-liban-hezbollah-routes",
+      "2026-12-22-beyrouth-port-mandats",
+      "2026-12-21-macron-liban-noel",
+      "2026-12-23-macron-liban-finul",
+      "2026-12-22-eisenkot-trump",
+      "2026-12-21-liban-port-beyrouth-arrestations",
+      "2026-12-20-liban-hezbollah-rassemblement"
+    ],
+    "monde/Asie": [
+      "2026-12-24-pakistan-attentat-funerailles",
+      "2026-12-18-duterte-destituee",
+      "2026-12-18-inde-mine-charbon",
+      "2026-12-18-sydney-rapport-bondi",
+      "2026-12-16-ue-inde-accord-libre-echange"
     ],
     "monde/Europe": [
       "2026-12-24-ukraine-treve-noel",
@@ -2795,30 +2823,6 @@
       "2026-12-20-serbie-usine-prva-iskra",
       "2026-12-19-roumanie-navires-mer-noire",
       "2026-12-18-tiktok-amende-ue"
-    ],
-    "presidentielle": [
-      "2026-12-24-le-pen-cassation-dates",
-      "2026-12-24-noel-dinde-candidats",
-      "2026-12-24-procuration-vacances",
-      "2026-12-20-dates-presidentielle-decision",
-      "2026-12-23-budget-rn-conseil-constitutionnel",
-      "2026-12-23-lisnard-pannier-runacher",
-      "2026-12-24-ukraine-candidats-aide",
-      "2026-12-23-glucksmann-ralliements-noel",
-      "2026-12-23-melenchon-rsf-medias",
-      "2026-12-21-kessaci-ecologistes"
-    ],
-    "presidentielle/campagne": [
-      "2026-12-24-le-pen-cassation-dates",
-      "2026-12-24-noel-dinde-candidats",
-      "2026-12-24-procuration-vacances",
-      "2026-12-20-dates-presidentielle-decision",
-      "2026-12-23-budget-rn-conseil-constitutionnel",
-      "2026-12-23-lisnard-pannier-runacher",
-      "2026-12-23-glucksmann-ralliements-noel",
-      "2026-12-23-melenchon-rsf-medias",
-      "2026-12-21-kessaci-ecologistes",
-      "2026-12-20-attentat-dejoue-lfi"
     ],
     "monde/Amériques": [
       "2026-12-24-el-nino-amerique-du-sud",
@@ -2847,27 +2851,9 @@
       "2026-12-21-soudan-nyala-drone",
       "2026-12-20-soudan-nyala-drones"
     ],
-    "monde/Moyen-Orient": [
-      "2026-12-23-iran-irak-trump",
-      "2026-12-23-liban-hezbollah-routes",
-      "2026-12-22-beyrouth-port-mandats",
-      "2026-12-21-macron-liban-noel",
-      "2026-12-23-macron-liban-finul",
-      "2026-12-22-eisenkot-trump",
-      "2026-12-21-liban-port-beyrouth-arrestations",
-      "2026-12-20-liban-hezbollah-rassemblement",
-      "2026-12-20-jordanie-executions",
-      "2026-12-20-israel-manifestation-netanyahou"
-    ],
     "presidentielle/programme": [
       "2026-12-24-ukraine-candidats-aide",
       "2026-12-22-lisnard-assurance-maladie"
-    ],
-    "monde/Asie": [
-      "2026-12-18-duterte-destituee",
-      "2026-12-18-inde-mine-charbon",
-      "2026-12-18-sydney-rapport-bondi",
-      "2026-12-16-ue-inde-accord-libre-echange"
     ],
     "presidentielle/discours": [
       "2026-12-18-glucksmann-president-democrate",
