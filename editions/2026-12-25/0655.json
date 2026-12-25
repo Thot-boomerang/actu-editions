@@ -1,0 +1,340 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-0655",
+  "creneau": "0655",
+  "publie_le": "2026-12-25T06:40:00+01:00",
+  "titre_edition": "Le point du matin",
+  "notification": {
+    "titre": "Trump évoque une intervention à Cuba",
+    "texte": "Il dit qu'il décidera dans les prochaines semaines. Les États-Unis font pression sur l'île.",
+    "presidentielle": null,
+    "monde": "Il dit qu'il décidera dans les prochaines semaines. Les États-Unis font pression sur l'île."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-25-0655-1",
+      "rubrique": "monde",
+      "titre": "Trump évoque une intervention à Cuba",
+      "texte": "Il dit qu'il décidera dans les prochaines semaines. Les États-Unis font pression sur l'île.",
+      "article_id": "2026-12-25-cuba-trump-intervention"
+    },
+    {
+      "id": "2026-12-25-0655-2",
+      "rubrique": "monde",
+      "titre": "La trêve de Noël tient en Ukraine",
+      "texte": "Globalement respectée, malgré des accusations de violations. Fin le 25 décembre au soir.",
+      "article_id": "2026-12-24-ukraine-treve-noel"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Ukraine : la trêve de Noël tient globalement",
+      "texte": "Le cessez-le-feu de 48 heures est globalement respecté, malgré des attaques de drones et des accusations de violations des deux côtés. Il expire vendredi 25 décembre à 22 h 01, heure de Paris.",
+      "article_id": "2026-12-24-ukraine-treve-noel",
+      "date": "2026-12-25T04:16:00+01:00"
+    },
+    {
+      "titre": "Cuba : Trump décidera « dans les prochaines semaines »",
+      "texte": "Le président américain évoque une éventuelle intervention militaire et n'exclut pas un changement de régime. Trinidad-et-Tobago abaisse ses relations diplomatiques avec La Havane.",
+      "article_id": "2026-12-25-cuba-trump-intervention",
+      "date": "2026-12-24T20:34:00+01:00"
+    },
+    {
+      "titre": "Lisieux : un suspect en détention provisoire",
+      "texte": "Un homme de 33 ans est soupçonné d'une agression raciste contre des enfants le 15 décembre. Procès fixé au 15 février. Mélenchon et Tondelier ont dénoncé les faits.",
+      "article_id": "2026-12-25-lisieux-reactions",
+      "date": "2026-12-24T22:21:00+01:00"
+    },
+    {
+      "titre": "Lisnard et les HLM des familles de délinquants",
+      "texte": "Le candidat de Nouvelle énergie confirme, dans un live du 22 décembre, vouloir retirer leur logement social aux familles qui hébergent un délinquant.",
+      "article_id": "2026-12-25-lisnard-hlm-delinquants",
+      "date": "2026-12-24T14:03:00+01:00"
+    },
+    {
+      "titre": "Puces : Trump ne mettra pas son veto",
+      "texte": "La loi qui maintient au moins 18 mois l'interdiction d'exporter les puces Blackwell de Nvidia vers la Chine a été votée sans voix contre à la Chambre. Pékin menace de représailles.",
+      "article_id": "2026-12-25-puces-chine-loi-trump",
+      "date": "2026-12-24T20:23:00+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-25-lisieux-reactions",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Agression raciste de Lisieux : un suspect en détention provisoire, Mélenchon et Tondelier réagissent",
+      "chapo": "Un homme de 33 ans est soupçonné d'avoir insulté des enfants noirs et tenté de les renverser en voiture. Il sera jugé le 15 février ; le candidat de La France insoumise et la dirigeante des Écologistes ont dénoncé les faits.",
+      "resume": "« Il a dit qu'il allait me retrouver », a raconté l'un des enfants à Libération, selon Le Figaro. Le 15 décembre, à Lisieux (Calvados), un automobiliste a d'abord eu une altercation avec un adolescent de 16 ans, qu'il a tenté de renverser, d'après la famille.\n\nRejoint par ses frères de 5 et 11 ans et par son oncle, l'adolescent a été visé une seconde fois. Le conducteur a touché le plus jeune des frères avec sa voiture, qui est tombé, puis il a pris la fuite. Selon l'oncle, il a proféré des insultes racistes, mimé un singe et menacé de mort.\n\nLe suspect, 33 ans, a été **placé en détention provisoire le 18 décembre**, a confirmé la procureure de Lisieux, Élise Bayet, à l'AFP.\n\nIl est aussi mis en cause pour des menaces de mort racistes contre un couple le 17 novembre, et poursuivi pour apologie publique de crime ou délit après un autocollant à croix gammée collé début décembre. Sans antécédent judiciaire, il fait l'objet d'une expertise psychiatrique. **Procès fixé au 15 février** devant le tribunal correctionnel de Lisieux. Il reste présumé innocent tant qu'il n'est pas jugé.\n\nJeudi 24 décembre, des responsables politiques ont réagi. Jean-Luc Mélenchon, candidat de La France insoumise : « Honte aux propagandistes de haine et aux médias qui les banalisent chaque jour dans le débat public ». Marine Tondelier, secrétaire nationale des Écologistes : « Après l'attentat de Trappes, la recrudescence des violences racistes doit provoquer un sursaut collectif ».\n\nLa mère des enfants avait regretté l'absence de soutien public du maire de Lisieux, Sébastien Leclerc (Les Républicains). Il répond sur Facebook avoir contacté la famille « en toute discrétion » et affirme que « le racisme, la haine et les discriminations n'ont pas leur place à Lisieux ». **Un rassemblement est prévu le 7 janvier à 18 heures.**",
+      "pour_comprendre": "La **détention provisoire** garde en prison une personne soupçonnée avant son procès. Elle n'est pas une condamnation : le suspect est présumé innocent jusqu'au jugement.\n\nL'attentat de Trappes (Yvelines) est une attaque raciste de fin octobre 2026, qui avait donné lieu à une enquête du parquet antiterroriste.",
+      "citations": [
+        {
+          "texte": "Honte aux propagandistes de haine et aux médias qui les banalisent chaque jour dans le débat public",
+          "auteur": "Jean-Luc Mélenchon",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Ce que l'on sait de l'agression raciste d'enfants à Lisieux",
+            "url": "https://www.lefigaro.fr/faits-divers/imitation-de-singe-menaces-de-mort-suspecte-incarcere-ce-que-l-on-sait-de-l-agression-raciste-d-enfants-a-lisieux-20261224",
+            "date": "2026-12-24"
+          }
+        },
+        {
+          "texte": "Après l'attentat de Trappes, la recrudescence des violences racistes doit provoquer un sursaut collectif",
+          "auteur": "Marine Tondelier",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Ce que l'on sait de l'agression raciste d'enfants à Lisieux",
+            "url": "https://www.lefigaro.fr/faits-divers/imitation-de-singe-menaces-de-mort-suspecte-incarcere-ce-que-l-on-sait-de-l-agression-raciste-d-enfants-a-lisieux-20261224",
+            "date": "2026-12-24"
+          }
+        }
+      ],
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Imitation de singe, menaces de mort, suspecté incarcéré… Ce que l'on sait de l'agression raciste d'enfants à Lisieux",
+          "url": "https://www.lefigaro.fr/faits-divers/imitation-de-singe-menaces-de-mort-suspecte-incarcere-ce-que-l-on-sait-de-l-agression-raciste-d-enfants-a-lisieux-20261224",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "Le Monde — Agression raciste à Lisieux : un homme en détention provisoire, soupçonné d'avoir voulu percuter trois enfants noirs avec sa voiture (titre seul lu ; faits tirés du Figaro)",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/24/agression-raciste-a-lisieux-un-homme-en-detention-provisoire-soupconne-d-avoir-voulu-percuter-trois-enfants-noirs-avec-sa-voiture_6825093_3224.html",
+          "date": "2026-12-24"
+        }
+      ],
+      "publie_le": "2026-12-24T22:21:00+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-25-lisnard-hlm-delinquants",
+      "rubrique": "programme",
+      "importance": 2,
+      "titre": "Lisnard confirme vouloir retirer leur HLM aux familles qui hébergent un délinquant",
+      "chapo": "Le candidat de Nouvelle énergie, maire de Cannes, a répondu « Oui, c'est vrai » dans un live sur YouTube. L'idée a déjà été discutée : à Nice, un bailleur social a lancé des procédures dès 2022.",
+      "resume": "Dans un live diffusé sur sa chaîne YouTube, **David Lisnard a confirmé** qu'il veut retirer leur logement social aux familles qui hébergent un délinquant, rapporte 20 Minutes. L'émission date de mardi 22 décembre.\n\nIl répondait à des « fake news » sur ses propositions. À l'affirmation « vous voulez retirer leur HLM aux familles qui hébergent un délinquant », il a dit : « Oui, c'est vrai ».\n\nIl cible « les trafiquants, les récidivistes, ceux qui agressent les autres ». Il présente la mesure comme « une mesure sociale » : « La société n'a pas à subventionner ceux qui détruisent la société ».\n\nSelon 20 Minutes, il veut aussi **supprimer les quotas de HLM** dans les communes de plus de 3 500 habitants, une mesure que le journal rapproche d'une proposition de Marine Le Pen.\n\nL'idée n'est pas nouvelle. En novembre 2024, Public Sénat rappelait que David Lisnard, alors président de l'Association des maires de France, voulait que les maires puissent expulser les dealers des logements sociaux ; le gouvernement ne semblait pas prêt à reprendre la proposition.\n\nEn février 2022, le bailleur Côte d'Azur Habitat avait engagé 72 procédures d'expulsion visant des familles comptant des délinquants, en accord avec le parquet de Nice.",
+      "pour_comprendre": "Un **logement social (HLM)** est loué par un organisme appelé bailleur social, à un loyer encadré. Une expulsion passe actuellement par une procédure : en 2022, la ministre du Logement d'alors, Emmanuelle Wargon, parlait d'une « procédure graduée », avec dialogue et médiation avant le recours à la justice.\n\nAucune source consultée ne précise comment Lisnard ferait appliquer sa mesure à l'échelle nationale.",
+      "citations": [
+        {
+          "texte": "La société n'a pas à subventionner ceux qui détruisent la société",
+          "auteur": "David Lisnard",
+          "source": {
+            "nom": "20 Minutes — Lisnard confirme vouloir expulser de leur HLM les familles de délinquants",
+            "url": "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants",
+            "date": "2026-12-24"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Lisnard confirme vouloir expulser de leur HLM les familles de délinquants",
+          "url": "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "Public Sénat — Expulsion des dealers des logements sociaux : « A titre personnel, tout ce qui nous permettra d'apporter de la tranquillité va nécessairement dans le bon sens », estime Othman Nasrou",
+          "url": "https://www.publicsenat.fr/actualites/politique/expulsion-des-dealers-des-logements-sociaux-a-titre-personnel-tout-ce-qui-nous-permettra-dapporter-de-la-tranquillite-va-necessairement-dans-le-bon-sens-estime-othman-nasrou",
+          "date": "2024-11-20"
+        },
+        {
+          "nom": "Public Sénat — HLM : Emmanuelle Wargon « favorable » aux procédures d'expulsion contre les familles « qui créent des difficultés très importantes »",
+          "url": "https://www.publicsenat.fr/actualites/politique/hlm-emmanuelle-wargon-favorable-aux-procedures-d-expulsion-contre-les-familles-qui",
+          "date": "2022-02-08"
+        }
+      ],
+      "publie_le": "2026-12-24T14:03:00+01:00",
+      "nouveau": true
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-24-ukraine-treve-noel",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Ukraine : la trêve de Noël tient globalement, malgré des attaques de drones et des accusations de violations",
+      "chapo": "Le cessez-le-feu de 48 heures, en vigueur depuis le mercredi 23 décembre au soir, est globalement respecté, mais reste fragile. Kyiv et Moscou s'accusent de violations ; il doit prendre fin le vendredi 25 décembre au soir.",
+      "resume": "« Je veux rentrer à la maison pour voir ma fille grandir en personne, pas à travers un écran de téléphone. » Ce soldat ukrainien surnommé « Stef » a parlé à franceinfo d'une trêve qui, selon le reportage, **fait du bien au moral des troupes**. À Tchernihiv, une mère a préparé un repas de Noël pour ses filles ; leur père est au front.\n\nSelon la BBC, le président Volodymyr Zelensky dit qu'il n'y a pas eu de frappe aérienne russe majeure, mais des « morts et des blessés » à cause de drones, d'obus et de tirs d'armes légères. L'armée ukrainienne a compté **99 attaques russes en 24 heures**.\n\nVladimir Poutine a parlé de « violations mineures » sans conséquence significative. Moscou avait annoncé 346 violations ukrainiennes dans la nuit du mercredi 23 au jeudi 24 décembre. Deux gouverneurs russes font état de trois morts par drones, sans que l'on sache si c'était avant la trêve (BBC). Ces chiffres ne sont pas confirmés de source indépendante.\n\nLa trêve a débuté mercredi 23 décembre à 21 h GMT et expire **vendredi 25 décembre à 21 h 01 GMT** (22 h 01 à Paris). Les États-Unis ont négocié trois trêves courtes : Noël, le Nouvel An et le Noël orthodoxe du 7 janvier, selon la BBC.\n\nLe 24 décembre, Zelensky a proposé de la prolonger sans interruption jusqu'au 7 janvier, et la France, l'Allemagne, le Royaume-Uni, l'Italie, la Pologne et les institutions européennes demandent un cessez-le-feu continu jusqu'au 8 janvier (Le Figaro, 24 décembre). Le pape Léon XIV a prié pour « la paix de Noël » lors de la messe au Vatican, sans citer de conflit.",
+      "pour_comprendre": "Une trêve est un arrêt temporaire des combats, décidé par les deux camps. Celle-ci ne dure que 48 heures et n'est pas un accord de paix : la Russie contrôle environ 20 % du territoire ukrainien, d'après la BBC, depuis son invasion de février 2022. Les violations sont dénoncées par chaque camp.",
+      "citations": [
+        {
+          "texte": "Je veux rentrer à la maison pour voir ma fille grandir en personne, pas à travers un écran de téléphone.",
+          "auteur": "Soldat ukrainien surnommé « Stef »",
+          "source": {
+            "nom": "franceinfo — Guerre en Ukraine : un Noël particulier sur le front",
+            "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-noel-particulier-sur-le-front_8343383.html",
+            "date": "2026-12-24"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "franceinfo — Guerre en Ukraine : un Noël particulier sur le front",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-noel-particulier-sur-le-front_8343383.html",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "Le Figaro — Ukraine : Zelensky propose de prolonger la trêve de Noël jusqu'à janvier, l'UE lui emboîte le pas",
+          "url": "https://www.lefigaro.fr/international/ukraine-zelensky-propose-de-prolonger-la-treve-de-noel-jusqu-a-janvier-l-ue-lui-emboite-le-pas-20261224",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "franceinfo — La Russie accuse l'Ukraine d'avoir violé la trêve de Noël",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/voldymyr-zelensky-propose-de-prolonger-la-treve-de-noel-en-ukraine-occasion-unique-pour-une-paix-plus-durable-juge-l-ue_8342582.html",
+          "date": "2026-12-24"
+        }
+      ],
+      "publie_le": "2026-12-25T05:16:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-24-ukraine-treve-noel.jpg",
+        "legende": "La place de l'Indépendance (Maïdan), à Kyiv, en 2018 (photo d'illustration)",
+        "credit": "Photo : Juan Antonio Segal / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Maidan_Nezalezhnosti_view.jpg"
+      },
+      "nouveau": false,
+      "positif": true
+    },
+    {
+      "id": "2026-12-25-cuba-trump-intervention",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 1,
+      "titre": "Cuba : Trump dit qu'il décidera « dans les prochaines semaines » d'une éventuelle intervention militaire",
+      "chapo": "Le président américain n'exclut pas un changement de régime à La Havane. Trinidad-et-Tobago, de son côté, abaisse ses relations diplomatiques avec Cuba.",
+      "resume": "« On ne sait pas, mais au cours des prochaines semaines on déterminera cela. » Jeudi 24 décembre, **Donald Trump a dit à NBC News** qu'il déciderait d'une éventuelle intervention militaire contre Cuba, selon franceinfo.\n\nPlus tard, devant des journalistes à Mar-a-Lago (Floride), il a qualifié Cuba d'« État failli » dans un « état très affaibli », selon Al Jazeera. Il dit que le secrétaire d'État, Marco Rubio, parle « beaucoup » aux Cubains. Interrogé sur un changement de régime : « On verra ce qui se passe ».\n\nLes craintes ont grandi depuis l'annonce par le Commandement Sud américain d'**exercices maritimes et amphibies dans les Caraïbes**, y compris près de Cuba et de la base de Guantánamo, rapporte Al Jazeera. Washington accentue sa pression depuis la capture du président vénézuélien Nicolás Maduro, début 2026, selon franceinfo.\n\nLa diplomate cubaine à Washington, Lianys Torres Rivera, a déclaré à Al Jazeera que Cuba « n'est pas une menace » pour les États-Unis et reste ouverte au dialogue. L'ONU alerte sur une « urgence de carburant » qui pèse sur les hôpitaux cubains, dans un pays touché par des coupures de courant.\n\nJeudi 24 décembre aussi, **Trinidad-et-Tobago a abaissé ses relations diplomatiques avec Cuba** « avec effet immédiat », sans rompre les relations consulaires. Le ministère cubain des Affaires étrangères dénonce une « soumission totale » à la politique américaine.",
+      "pour_comprendre": "Cuba est une île des Caraïbes dirigée par un parti unique, sous embargo américain depuis des décennies. Le Venezuela, son allié et fournisseur de pétrole, a perdu son président Nicolás Maduro, capturé par les États-Unis début 2026 selon franceinfo.\n\nUn **changement de régime** désigne le renversement d'un gouvernement par une pression extérieure.",
+      "citations": [
+        {
+          "texte": "On ne sait pas, mais au cours des prochaines semaines on déterminera cela",
+          "auteur": "Donald Trump",
+          "source": {
+            "nom": "franceinfo — Donald Trump affirme qu'il décidera dans les « prochaines semaines » d'une éventuelle intervention militaire contre Cuba",
+            "url": "https://www.franceinfo.fr/monde/cuba/donald-trump-affirme-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-cuba_8343401.html",
+            "date": "2026-12-24"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela",
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Donald Trump affirme qu'il décidera dans les « prochaines semaines » d'une éventuelle intervention militaire contre Cuba",
+          "url": "https://www.franceinfo.fr/monde/cuba/donald-trump-affirme-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-cuba_8343401.html",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "Al Jazeera — Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+          "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Al Jazeera — Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+          "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount",
+          "date": "2026-12-25"
+        }
+      ],
+      "publie_le": "2026-12-24T20:34:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-25-cuba-trump-intervention.jpg",
+        "legende": "L'avenue du Malecón, à La Havane, en 2017 (photo d'illustration)",
+        "credit": "Photo : Ezarate / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:AvMalecon-LaHabanaCuba-04735.jpg"
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-25-puces-chine-loi-trump",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 2,
+      "titre": "Puces électroniques : Trump va promulguer une loi qui limite les ventes à la Chine, Pékin menace de représailles",
+      "chapo": "Le Congrès a adopté la loi à l'unanimité au Sénat et sans voix contre à la Chambre. Trump dit qu'il ne mettra pas son veto ; l'ambassade de Chine promet des « contre-mesures résolues ».",
+      "resume": "« Je ne vais pas mettre de veto », a dit Donald Trump à NBC News, selon Al Jazeera : il signera **la loi sur la modernisation du contrôle des exportations de 2026** dès qu'elle lui parviendra. Il pense que les relations avec la Chine resteront « bonnes ».\n\nLe texte a été adopté **à l'unanimité par le Sénat**, dimanche 20 décembre, puis par la Chambre des représentants **par 331 voix contre 0**, lundi 21 décembre. Il maintient pendant au moins 18 mois l'interdiction d'exporter vers la Chine les puces Blackwell de Nvidia et les processeurs aussi puissants, et impose de suivre où vont les puces exportées.\n\nL'ambassade de Chine à Washington a répété à Reuters que Pékin « répondra par des contre-mesures résolues » si la loi est promulguée, et accuse Washington de « politiser » le commerce et la technologie. Le yuan s'est affaibli face au dollar, selon Reuters cité par Al Jazeera.\n\nJeudi 24 décembre, le ministère chinois du Commerce a aussi publié son rapport annuel sur le respect par les États-Unis des règles de l'Organisation mondiale du commerce : il accuse Washington d'abus de droits de douane et de contrôles des exportations.\n\nLes deux pays viennent par ailleurs de prolonger de six mois, jusqu'au 10 juillet, leur trêve commerciale.",
+      "pour_comprendre": "Les **puces avancées** font fonctionner l'intelligence artificielle. Les États-Unis en limitent la vente à la Chine, qui y voit une arme économique. Une loi votée par le Congrès devient applicable quand le président la signe ; il peut aussi mettre son veto.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "chine-etats-unis-taiwan"
+      ],
+      "sources": [
+        {
+          "nom": "Al Jazeera — China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Le Monde — Donald Trump ne mettra pas son veto à la loi restreignant les exportations de puces informatiques (titre seul lu)",
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-s-abstient-de-mettre-son-veto-a-la-loi-restreignant-les-exportations-de-puces-informatiques_6825125_3210.html",
+          "date": "2026-12-24"
+        }
+      ],
+      "publie_le": "2026-12-24T20:23:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-25-puces-chine-loi-trump.jpg",
+        "legende": "Des puces sur une plaque de silicium (« wafer »), photographiée en 2024 (photo d'illustration)",
+        "credit": "Photo : Retro-Computing Society of Rhode Island / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:V11-wafer-dc328.jpg"
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-25-venezuela-seisme-bilan",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 2,
+      "titre": "Venezuela : une étude estime à 34 800 le nombre de morts du double séisme de juin, contre 6 500 au bilan officiel",
+      "chapo": "Un cabinet privé a simulé 5 000 fois la catastrophe du 24 juin. Les autorités n'ont jamais compté les disparus.",
+      "resume": "Le double séisme du 24 juin au Venezuela a fait **34 800 morts selon une étude du consultant privé Anova**, partagée jeudi 24 décembre avec l'AFP. Le bilan officiel est de **6 500 morts**.\n\nLes autorités n'ont jamais comptabilisé un nombre inconnu de disparus, précise franceinfo.\n\nAnova a simulé 5 000 fois le séisme pour établir les résultats les plus probables. L'économiste en chef du cabinet, Omar Zambrano, a précisé à l'AFP que 34 800 est « l'estimation centrale issue de 5 000 simulations » : ce n'est pas le seul chiffre possible.\n\nIl s'agit d'une **estimation statistique**, pas d'un décompte de victimes identifiées. Les deux chiffres ne reposent pas sur la même méthode et ne sont pas confirmés l'un par l'autre.",
+      "pour_comprendre": "Une **étude probabiliste** calcule, par simulation informatique, le nombre de morts le plus probable à partir des caractéristiques du séisme et des bâtiments. Elle ne remplace pas un comptage sur le terrain.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Au Venezuela, le double séisme de juin a fait 34 800 morts, selon une étude probabiliste",
+          "url": "https://www.franceinfo.fr/monde/venezuela/au-venezuela-le-double-seisme-de-juin-a-fait-34-800-morts-selon-une-etude-probabiliste_8343359.html",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "RFI — Séismes au Venezuela : une étude estime à 34 800 le nombre de victimes, loin du bilan officiel (titre seul lu)",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261224-s%C3%A9ismes-au-venezuela-une-%C3%A9tude-estime-%C3%A0-34-800-le-nombre-de-victimes-loin-du-bilan-officiel",
+          "date": "2026-12-24"
+        }
+      ],
+      "publie_le": "2026-12-24T19:14:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-25-venezuela-seisme-bilan.jpg",
+        "legende": "Vue de Caracas, la capitale du Venezuela, en 2014 (photo d'illustration)",
+        "credit": "Photo : Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Caracas_3.jpg"
+      },
+      "nouveau": true
+    }
+  ]
+}
