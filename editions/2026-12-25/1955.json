@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-1955",
+  "creneau": "1955",
+  "publie_le": "2026-12-25T19:40:00+01:00",
+  "titre_edition": "Le point du soir",
+  "notification": {
+    "titre": "Un missile russe abattu en Finlande",
+    "texte": "Selon Helsinki, l'engin abattu le 23 décembre était un missile russe chargé d'explosifs.",
+    "presidentielle": "Il n'a pas dit s'il sera candidat en 2027. Il avait promis des décisions à la fin de janvier.",
+    "monde": "Selon Helsinki, l'engin abattu le 23 décembre était un missile russe chargé d'explosifs."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-25-1955-1",
+      "rubrique": "monde",
+      "titre": "Un missile russe abattu en Finlande",
+      "texte": "Selon Helsinki, l'engin abattu le 23 décembre était un missile russe chargé d'explosifs.",
+      "article_id": "2026-12-25-finlande-missile-russe"
+    },
+    {
+      "id": "2026-12-25-1955-2",
+      "rubrique": "presidentielle",
+      "titre": "Hollande publie une vidéo aux airs de clip",
+      "texte": "Il n'a pas dit s'il sera candidat en 2027. Il avait promis des décisions à la fin de janvier.",
+      "article_id": "2026-12-25-hollande-video-noel"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Finlande : un missile russe abattu",
+      "texte": "L'engin abattu le 23 décembre était « très probablement » un missile de croisière russe chargé d'explosifs, dit le président finlandais. Helsinki a convoqué l'ambassadeur de Russie ; l'OTAN dénonce un incident dangereux.",
+      "article_id": "2026-12-25-finlande-missile-russe",
+      "date": "2026-12-25T13:43:00+01:00"
+    },
+    {
+      "titre": "Hollande relaie une vidéo de Noël",
+      "texte": "François Hollande a partagé une vidéo faite avec l'IA, qui parodie « Retour vers le futur » et finit sur « En 2027, travaillons ensemble pour un meilleur futur ». Il ne s'est pas déclaré candidat.",
+      "article_id": "2026-12-25-hollande-video-noel",
+      "date": "2026-12-25T14:52:00+01:00"
+    },
+    {
+      "titre": "Ukraine : la trêve de Noël tient globalement",
+      "texte": "Le cessez-le-feu de 48 heures est globalement respecté, mais Moscou accuse Kyiv de 3 210 violations en 24 heures, sans confirmation indépendante. Il expire vendredi 25 décembre à 22 h 01, heure de Paris.",
+      "article_id": "2026-12-24-ukraine-treve-noel",
+      "date": "2026-12-25T11:00:00+01:00"
+    },
+    {
+      "titre": "Lisnard et les HLM des familles de délinquants",
+      "texte": "Le candidat de Nouvelle énergie confirme, dans un live du 22 décembre, vouloir retirer leur logement social aux familles qui hébergent un délinquant.",
+      "article_id": "2026-12-25-lisnard-hlm-delinquants",
+      "date": "2026-12-24T14:03:00+01:00"
+    },
+    {
+      "titre": "Ormuz : des navires chinois autorisés, dit l'Iran",
+      "texte": "Le président du Parlement iranien affirme avoir facilité le passage de navires chinois dans le détroit d'Ormuz malgré le blocus américain. Déclaration iranienne, non confirmée de façon indépendante.",
+      "article_id": "2026-12-25-ormuz-navires-chinois",
+      "date": "2026-12-25T15:57:00+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-25-hollande-video-noel",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "François Hollande relaie une vidéo de Noël qui ressemble à un clip de campagne",
+      "chapo": "Réalisée avec l'intelligence artificielle, elle parodie « Retour vers le futur ». L'ancien président, qui ne s'est pas déclaré candidat, y écrit : « En 2027, travaillons ensemble pour un meilleur futur ! »",
+      "resume": "Vendredi 25 décembre, François Hollande a **relayé sur ses réseaux une vidéo de Noël** d'une minute trente, réalisée avec l'intelligence artificielle et inspirée de la saga « Retour vers le futur », selon franceinfo et 20 Minutes.\n\nOn y voit l'ancien président (2012-2017), actuellement député de Corrèze, prendre le volant d'une voiture futuriste dans Paris, traverser une faille spatio-temporelle ponctuée de 49.3 et de déclarations de Marine Le Pen et de Jean-Luc Mélenchon, puis atterrir à l'Élysée en mai 2017.\n\nIl s'adresse à son double : « Bonjour François, je viens de 2026 et la situation est critique ». Puis : « Les extrêmes sont aux portes du pouvoir, les gens sont dans la rue et le monde est au bord du chaos ».\n\nPubliée jeudi 24 décembre au soir sur un compte baptisé « Un meilleur futur », elle est accompagnée de ce message de Hollande : « Merci pour ce voyage. En 2027, travaillons ensemble pour un meilleur futur ! Joyeux Noël à toutes et tous ». **Il ne s'est pas déclaré candidat.**\n\nMi-décembre à Sarcelles, il avait dit que « des décisions » seraient à prendre **à la fin de janvier**, rapporte franceinfo. Sur BFMTV, il avait aussi promis de ne pas entraver Raphaël Glucksmann si celui-ci peut arriver au second tour.",
+      "pour_comprendre": "François Hollande a été président de la République de 2012 à 2017. Il est député de Corrèze et figure dans notre liste des candidats **pressentis** : il n'a pas annoncé de candidature à la présidentielle de 2027.\n\n« Retour vers le futur » est une série de films américains où un jeune homme voyage dans le temps à bord d'une voiture. La vidéo en reprend les codes.",
+      "citations": [
+        {
+          "texte": "Bonjour François, je viens de 2026 et la situation est critique",
+          "auteur": "François Hollande (dans sa vidéo)",
+          "source": {
+            "nom": "franceinfo — « Je viens de 2026 et la situation est critique »",
+            "url": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html",
+            "date": "2026-12-25"
+          }
+        },
+        {
+          "texte": "Merci pour ce voyage. En 2027, travaillons ensemble pour un meilleur futur ! Joyeux Noël à toutes et tous",
+          "auteur": "François Hollande",
+          "source": {
+            "nom": "20 Minutes — Et si la vidéo de vœux de François Hollande était un clip de campagne ?",
+            "url": "https://www.20minutes.fr/politique/4272098-20261225-retour-meilleur-futur-si-video-voeux-francois-hollande-clip-campagne",
+            "date": "2026-12-25"
+          }
+        }
+      ],
+      "candidats": [
+        "francois-hollande",
+        "raphael-glucksmann"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — « Je viens de 2026 et la situation est critique » : François Hollande partage une vidéo de vœux aux allures de clip de campagne",
+          "url": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "20 Minutes — Et si la vidéo de vœux de François Hollande était un clip de campagne ?",
+          "url": "https://www.20minutes.fr/politique/4272098-20261225-retour-meilleur-futur-si-video-voeux-francois-hollande-clip-campagne",
+          "date": "2026-12-25"
+        }
+      ],
+      "publie_le": "2026-12-25T14:52:00+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-25-lisnard-hlm-delinquants",
+      "rubrique": "programme",
+      "importance": 2,
+      "titre": "Lisnard confirme vouloir retirer leur HLM aux familles qui hébergent un délinquant",
+      "chapo": "Le candidat de Nouvelle énergie, maire de Cannes, a répondu « Oui, c'est vrai » dans un live sur YouTube. L'idée a déjà été discutée : à Nice, un bailleur social a lancé des procédures dès 2022.",
+      "resume": "Dans un live diffusé sur sa chaîne YouTube, **David Lisnard a confirmé** qu'il veut retirer leur logement social aux familles qui hébergent un délinquant, rapporte 20 Minutes. L'émission date de mardi 22 décembre.\n\nIl répondait à des « fake news » sur ses propositions. À l'affirmation « vous voulez retirer leur HLM aux familles qui hébergent un délinquant », il a dit : « Oui, c'est vrai ».\n\nIl cible « les trafiquants, les récidivistes, ceux qui agressent les autres ». Il présente la mesure comme « une mesure sociale » : « La société n'a pas à subventionner ceux qui détruisent la société ».\n\nSelon 20 Minutes, il veut aussi **supprimer les quotas de HLM** dans les communes de plus de 3 500 habitants, une mesure que le journal rapproche d'une proposition de Marine Le Pen.\n\nL'idée n'est pas nouvelle. En novembre 2024, Public Sénat rappelait que David Lisnard, alors président de l'Association des maires de France, voulait que les maires puissent expulser les dealers des logements sociaux ; le gouvernement ne semblait pas prêt à reprendre la proposition.\n\nEn février 2022, le bailleur Côte d'Azur Habitat avait engagé 72 procédures d'expulsion visant des familles comptant des délinquants, en accord avec le parquet de Nice.",
+      "pour_comprendre": "Un **logement social (HLM)** est loué par un organisme appelé bailleur social, à un loyer encadré. Une expulsion passe actuellement par une procédure : en 2022, la ministre du Logement d'alors, Emmanuelle Wargon, parlait d'une « procédure graduée », avec dialogue et médiation avant le recours à la justice.\n\nAucune source consultée ne précise comment Lisnard ferait appliquer sa mesure à l'échelle nationale.",
+      "citations": [
+        {
+          "texte": "La société n'a pas à subventionner ceux qui détruisent la société",
+          "auteur": "David Lisnard",
+          "source": {
+            "nom": "20 Minutes — Lisnard confirme vouloir expulser de leur HLM les familles de délinquants",
+            "url": "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants",
+            "date": "2026-12-24"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Lisnard confirme vouloir expulser de leur HLM les familles de délinquants",
+          "url": "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "Public Sénat — Expulsion des dealers des logements sociaux : « A titre personnel, tout ce qui nous permettra d'apporter de la tranquillité va nécessairement dans le bon sens », estime Othman Nasrou",
+          "url": "https://www.publicsenat.fr/actualites/politique/expulsion-des-dealers-des-logements-sociaux-a-titre-personnel-tout-ce-qui-nous-permettra-dapporter-de-la-tranquillite-va-necessairement-dans-le-bon-sens-estime-othman-nasrou",
+          "date": "2024-11-20"
+        },
+        {
+          "nom": "Public Sénat — HLM : Emmanuelle Wargon « favorable » aux procédures d'expulsion contre les familles « qui créent des difficultés très importantes »",
+          "url": "https://www.publicsenat.fr/actualites/politique/hlm-emmanuelle-wargon-favorable-aux-procedures-d-expulsion-contre-les-familles-qui",
+          "date": "2022-02-08"
+        }
+      ],
+      "publie_le": "2026-12-24T14:03:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-25-lisieux-reactions",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Agression raciste de Lisieux : un suspect en détention provisoire, Mélenchon et Tondelier réagissent",
+      "chapo": "Un homme de 33 ans est soupçonné d'avoir insulté des enfants noirs et tenté de les renverser en voiture. Il sera jugé le 15 février ; le candidat de La France insoumise et la dirigeante des Écologistes ont dénoncé les faits.",
+      "resume": "« Il a dit qu'il allait me retrouver », a raconté l'un des enfants à Libération, selon Le Figaro. Le 15 décembre, à Lisieux (Calvados), un automobiliste a d'abord eu une altercation avec un adolescent de 16 ans, qu'il a tenté de renverser, d'après la famille.\n\nRejoint par ses frères de 5 et 11 ans et par son oncle, l'adolescent a été visé une seconde fois. Le conducteur a touché le plus jeune des frères avec sa voiture, qui est tombé, puis il a pris la fuite. Selon l'oncle, il a proféré des insultes racistes, mimé un singe et menacé de mort.\n\nLe suspect, 33 ans, a été **placé en détention provisoire le 18 décembre**, a confirmé la procureure de Lisieux, Élise Bayet, à l'AFP.\n\nIl est aussi mis en cause pour des menaces de mort racistes contre un couple le 17 novembre, et poursuivi pour apologie publique de crime ou délit après un autocollant à croix gammée collé début décembre. Sans antécédent, il fait l'objet d'une expertise psychiatrique. **Procès fixé au 15 février** devant le tribunal correctionnel de Lisieux. Il reste présumé innocent tant qu'il n'est pas jugé.\n\nJeudi 24 décembre, des responsables politiques ont réagi. Jean-Luc Mélenchon, candidat de La France insoumise : « Honte aux propagandistes de haine et aux médias qui les banalisent chaque jour dans le débat public ». Marine Tondelier, secrétaire nationale des Écologistes : « Après l'attentat de Trappes, la recrudescence des violences racistes doit provoquer un sursaut collectif ».\n\nLa mère des enfants avait regretté l'absence de soutien public du maire de Lisieux, Sébastien Leclerc (Les Républicains). Il répond sur Facebook avoir contacté la famille « en toute discrétion » et affirme que « le racisme, la haine et les discriminations n'ont pas leur place à Lisieux ». **Un rassemblement est prévu le 7 janvier à 18 heures.**",
+      "pour_comprendre": "La **détention provisoire** garde en prison une personne soupçonnée avant son procès. Elle n'est pas une condamnation : le suspect est présumé innocent jusqu'au jugement.\n\nL'attentat de Trappes (Yvelines) est une attaque raciste de fin octobre 2026, qui avait donné lieu à une enquête du parquet antiterroriste.",
+      "citations": [
+        {
+          "texte": "Honte aux propagandistes de haine et aux médias qui les banalisent chaque jour dans le débat public",
+          "auteur": "Jean-Luc Mélenchon",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Ce que l'on sait de l'agression raciste d'enfants à Lisieux",
+            "url": "https://www.lefigaro.fr/faits-divers/imitation-de-singe-menaces-de-mort-suspecte-incarcere-ce-que-l-on-sait-de-l-agression-raciste-d-enfants-a-lisieux-20261224",
+            "date": "2026-12-24"
+          }
+        },
+        {
+          "texte": "Après l'attentat de Trappes, la recrudescence des violences racistes doit provoquer un sursaut collectif",
+          "auteur": "Marine Tondelier",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Ce que l'on sait de l'agression raciste d'enfants à Lisieux",
+            "url": "https://www.lefigaro.fr/faits-divers/imitation-de-singe-menaces-de-mort-suspecte-incarcere-ce-que-l-on-sait-de-l-agression-raciste-d-enfants-a-lisieux-20261224",
+            "date": "2026-12-24"
+          }
+        }
+      ],
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Imitation de singe, menaces de mort, suspecté incarcéré… Ce que l'on sait de l'agression raciste d'enfants à Lisieux",
+          "url": "https://www.lefigaro.fr/faits-divers/imitation-de-singe-menaces-de-mort-suspecte-incarcere-ce-que-l-on-sait-de-l-agression-raciste-d-enfants-a-lisieux-20261224",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "Le Monde — Agression raciste à Lisieux : un homme en détention provisoire, soupçonné d'avoir voulu percuter trois enfants noirs avec sa voiture (titre seul lu ; faits tirés du Figaro)",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/24/agression-raciste-a-lisieux-un-homme-en-detention-provisoire-soupconne-d-avoir-voulu-percuter-trois-enfants-noirs-avec-sa-voiture_6825093_3224.html",
+          "date": "2026-12-24"
+        }
+      ],
+      "publie_le": "2026-12-24T22:21:00+01:00",
+      "nouveau": false
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-25-finlande-missile-russe",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Finlande : l'engin abattu le 23 décembre était « probablement » un missile russe chargé d'explosifs",
+      "chapo": "Le président finlandais ne voit aucun signe d'un acte délibéré contre son pays. Helsinki a convoqué l'ambassadeur de Russie ; l'OTAN et l'Union européenne dénoncent un « incident dangereux ».",
+      "resume": "Vendredi 25 décembre, le président finlandais Alexander Stubb a annoncé que l'engin abattu mercredi 23 décembre dans le centre du pays était **« très probablement un missile de croisière russe Kh-101 »**, chargé d'explosifs. Une enquête est en cours.\n\nMercredi 23 décembre, un objet sans pilote avait franchi la frontière orientale à 11 h 18, heure finlandaise. Des F/A-18 Hornet l'ont suivi pendant trente-cinq minutes avant de l'abattre, à une vingtaine de kilomètres au nord-est de Pihtipudas. Il n'y a pas eu de victime.\n\nSelon Alexander Stubb, rien ne permet de penser, « à ce stade », à un acte délibéré visant la Finlande, qui « ne fait face à aucune menace militaire directe ». Il juge l'incident « très grave et exceptionnel ».\n\nLa ministre des Affaires étrangères, Elina Valtonen, a **convoqué l'ambassadeur de Russie** vendredi 25 décembre. Le Premier ministre, Petteri Orpo, dit n'avoir reçu **aucune réponse de Moscou** ; le Kremlin avait déclaré jeudi 24 décembre ne pas vouloir commenter avant la fin d'une enquête, selon l'AFP.\n\nLe secrétaire général de l'OTAN, Mark Rutte, parle d'un « nouvel incident dangereux résultant de la guerre menée par la Russie contre l'Ukraine ». La cheffe de la diplomatie européenne, Kaja Kallas, dénonce une « nouvelle provocation irresponsable ». La France condamne « avec la plus grande fermeté » cette violation de l'espace aérien finlandais.",
+      "pour_comprendre": "Un **missile de croisière** est un missile qui vole à basse altitude jusqu'à sa cible. La Finlande, membre de l'OTAN, partage une frontière avec la Russie. Selon un spécialiste interrogé par la télévision finlandaise Yle, cité par franceinfo, c'est la première fois depuis la Seconde Guerre mondiale qu'un objet est abattu dans son espace aérien.\n\nLe Figaro note que l'OTAN et l'Europe réagissent avec prudence : il est difficile de prouver l'intention de Moscou à chaque incident.",
+      "citations": [
+        {
+          "texte": "L'objet qui a violé notre espace aérien le mercredi 23 décembre était très probablement un missile de croisière russe Kh-101 et contenait des explosifs",
+          "auteur": "Alexander Stubb, président de la Finlande",
+          "source": {
+            "nom": "20 Minutes (avec AFP) — L'engin volant abattu en Finlande serait « probablement » un missile russe",
+            "url": "https://www.20minutes.fr/monde/4272099-20261225-engin-volant-abattu-finlande-probablement-missile-russe-charge-explosifs-selon-helsinki",
+            "date": "2026-12-25"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Ce que l'on sait de l'engin volant abattu en Finlande",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ce-que-l-on-sait-de-l-engin-volant-abattu-en-finlande-decrit-comme-etant-tres-probablement-un-missile-de-croisiere-russe-transportant-des-explosifs_8344322.html",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "20 Minutes (avec AFP) — L'engin volant abattu en Finlande serait « probablement » un missile russe",
+          "url": "https://www.20minutes.fr/monde/4272099-20261225-engin-volant-abattu-finlande-probablement-missile-russe-charge-explosifs-selon-helsinki",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Le Figaro — Missile russe intercepté en Finlande : l'Otan et l'Europe dénoncent, mais réagissent avec prudence (début lu)",
+          "url": "https://www.lefigaro.fr/international/missile-russe-intercepte-en-finlande-l-otan-et-l-europe-denoncent-mais-reagissent-avec-prudence-20261225",
+          "date": "2026-12-25"
+        }
+      ],
+      "publie_le": "2026-12-25T13:43:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-25-finlande-missile-russe.jpg",
+        "legende": "Un F/A-18 Hornet de l'armée de l'air finlandaise en vol, en 2025 (photo d'illustration)",
+        "credit": "Photo : U.S. Air National Guard photo by Airman 1st Class Bridget Rossignol / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_(9124237).jpg",
+        "cadrage": 0.5
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-24-ukraine-treve-noel",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Ukraine : la trêve de Noël tient globalement, malgré des attaques de drones et des accusations de violations",
+      "chapo": "Le cessez-le-feu de 48 heures, en vigueur depuis le mercredi 23 décembre au soir, est globalement respecté, mais reste fragile. Moscou et Kyiv s'accusent de violations ; il doit prendre fin le vendredi 25 décembre au soir.",
+      "resume": "« Je veux rentrer à la maison pour voir ma fille grandir en personne, pas à travers un écran de téléphone. » Ce soldat ukrainien surnommé « Stef » a parlé à franceinfo d'une trêve qui, selon le reportage, **fait du bien au moral des troupes**. À Tchernihiv, une mère a préparé un repas de Noël pour ses filles ; leur père est au front.\n\nSelon la BBC, le président Volodymyr Zelensky dit qu'il n'y a pas eu de frappe aérienne russe majeure, mais des « morts et des blessés » à cause de drones, d'obus et de tirs d'armes légères. L'armée ukrainienne a compté **99 attaques russes en 24 heures**.\n\nVladimir Poutine a parlé de « violations mineures » sans conséquence significative. Moscou avait annoncé 346 violations ukrainiennes dans la nuit du mercredi 23 au jeudi 24 décembre. Deux gouverneurs russes font état de trois morts par drones, sans que l'on sache si c'était avant la trêve (BBC). Ces chiffres ne sont pas confirmés de source indépendante.\n\nVendredi 25 décembre, le ministère russe de la Défense a accusé l'Ukraine d'avoir violé la trêve **3 210 fois en 24 heures**, en affirmant que ses propres troupes l'avaient respectée strictement (BBC). À Zaporijjia, le responsable régional Ivan Fedorov compte 516 frappes russes sur 47 localités et quatre blessés. Ces chiffres ne sont confirmés par aucune source indépendante.\n\nLa trêve a débuté mercredi 23 décembre à 21 h GMT et expire **vendredi 25 décembre à 21 h 01 GMT** (22 h 01 à Paris). Les États-Unis ont négocié trois trêves courtes : Noël, le Nouvel An et le Noël orthodoxe du 7 janvier, selon la BBC.\n\nLe 24 décembre, Zelensky a proposé de la prolonger sans interruption jusqu'au 7 janvier, et la France, l'Allemagne, le Royaume-Uni, l'Italie, la Pologne et les institutions européennes demandent un cessez-le-feu continu jusqu'au 8 janvier (Le Figaro, 24 décembre). Le pape Léon XIV a prié pour « la paix de Noël » lors de la messe au Vatican, sans citer de conflit.",
+      "pour_comprendre": "Une trêve est un arrêt temporaire des combats, décidé par les deux camps. Celle-ci ne dure que 48 heures et n'est pas un accord de paix : la Russie contrôle environ 20 % du territoire ukrainien, d'après la BBC, depuis son invasion de février 2022. Les violations sont dénoncées par chaque camp.",
+      "citations": [
+        {
+          "texte": "Je veux rentrer à la maison pour voir ma fille grandir en personne, pas à travers un écran de téléphone.",
+          "auteur": "Soldat ukrainien surnommé « Stef »",
+          "source": {
+            "nom": "franceinfo — Guerre en Ukraine : un Noël particulier sur le front",
+            "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-noel-particulier-sur-le-front_8343383.html",
+            "date": "2026-12-24"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "franceinfo — Guerre en Ukraine : un Noël particulier sur le front",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-noel-particulier-sur-le-front_8343383.html",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "Le Figaro — Ukraine : Zelensky propose de prolonger la trêve de Noël jusqu'à janvier, l'UE lui emboîte le pas",
+          "url": "https://www.lefigaro.fr/international/ukraine-zelensky-propose-de-prolonger-la-treve-de-noel-jusqu-a-janvier-l-ue-lui-emboite-le-pas-20261224",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "franceinfo — La Russie accuse l'Ukraine d'avoir violé la trêve de Noël",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/voldymyr-zelensky-propose-de-prolonger-la-treve-de-noel-en-ukraine-occasion-unique-pour-une-paix-plus-durable-juge-l-ue_8342582.html",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "franceinfo — En Ukraine, la trêve de Noël menacée",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-la-treve-de-noel-menacee_8344100.html",
+          "date": "2026-12-25"
+        }
+      ],
+      "publie_le": "2026-12-25T11:00:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-24-ukraine-treve-noel.jpg",
+        "legende": "La place de l'Indépendance (Maïdan), à Kyiv, en 2018 (photo d'illustration)",
+        "credit": "Photo : Juan Antonio Segal / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Maidan_Nezalezhnosti_view.jpg"
+      },
+      "positif": true,
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-25-cuba-trump-intervention",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 2,
+      "titre": "Cuba : Trump dit qu'il décidera « dans les prochaines semaines » d'une éventuelle intervention militaire",
+      "chapo": "Le président américain n'exclut pas un changement de régime à La Havane. Trinité-et-Tobago a rompu ses relations avec Cuba, et la Chine demande à Washington de cesser ses menaces.",
+      "resume": "« On ne sait pas, mais au cours des prochaines semaines on déterminera cela. » Jeudi 24 décembre, **Donald Trump a dit à NBC News** qu'il déciderait d'une éventuelle intervention militaire contre Cuba, selon franceinfo.\n\nPlus tard, devant des journalistes à Mar-a-Lago (Floride), il a qualifié Cuba d'« État failli » dans un « état très affaibli », selon Al Jazeera. Il dit que le secrétaire d'État, Marco Rubio, parle « beaucoup » aux Cubains. Interrogé sur un changement de régime : « On verra ce qui se passe ».\n\nLes craintes ont grandi depuis l'annonce par le Commandement Sud américain d'**exercices maritimes et amphibies dans les Caraïbes**, y compris près de Cuba et de la base de Guantánamo, rapporte Al Jazeera. Washington accentue sa pression depuis la capture du président vénézuélien Nicolás Maduro, début 2026, selon franceinfo.\n\nLa diplomate cubaine à Washington, Lianys Torres Rivera, a déclaré à Al Jazeera que Cuba « n'est pas une menace » pour les États-Unis et reste ouverte au dialogue. L'ONU alerte sur une « urgence de carburant » qui pèse sur les hôpitaux cubains, dans un pays touché par des coupures de courant.\n\nJeudi 24 décembre aussi, **Trinité-et-Tobago a rompu ses relations diplomatiques avec Cuba**, selon franceinfo et France 24 ; Al Jazeera parle d'un abaissement des relations. Le ministère cubain dénonce une « soumission totale » à la politique américaine. La Colombie avait fait de même à la mi-décembre.\n\nVendredi 25 décembre, Guo Jiakun, porte-parole du ministère chinois des Affaires étrangères, a demandé aux États-Unis de « cesser immédiatement leurs menaces de recours à la force contre Cuba » (France 24). **La Chine** dit qu'elle soutiendra Cuba dans la défense de sa souveraineté.",
+      "pour_comprendre": "Cuba est une île des Caraïbes dirigée par un parti unique, sous embargo américain depuis des décennies. Le Venezuela, son allié et fournisseur de pétrole, a perdu son président Nicolás Maduro, capturé par les États-Unis début 2026 selon franceinfo.\n\nUn **changement de régime** désigne le renversement d'un gouvernement par une pression extérieure.",
+      "citations": [
+        {
+          "texte": "On ne sait pas, mais au cours des prochaines semaines on déterminera cela",
+          "auteur": "Donald Trump",
+          "source": {
+            "nom": "franceinfo — Donald Trump affirme qu'il décidera dans les « prochaines semaines » d'une éventuelle intervention militaire contre Cuba",
+            "url": "https://www.franceinfo.fr/monde/cuba/donald-trump-affirme-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-cuba_8343401.html",
+            "date": "2026-12-24"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela",
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Donald Trump affirme qu'il décidera dans les « prochaines semaines » d'une éventuelle intervention militaire contre Cuba",
+          "url": "https://www.franceinfo.fr/monde/cuba/donald-trump-affirme-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-cuba_8343401.html",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "Al Jazeera — Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+          "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Al Jazeera — Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+          "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "France 24 — Cuba : la Chine met en garde Washington contre toute intervention militaire",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261225-cuba-la-chine-met-en-garde-washington-contre-toute-intervention-m",
+          "date": "2026-12-25"
+        }
+      ],
+      "publie_le": "2026-12-25T11:00:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-25-cuba-trump-intervention.jpg",
+        "legende": "L'avenue du Malecón, à La Havane, en 2017 (photo d'illustration)",
+        "credit": "Photo : Ezarate / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:AvMalecon-LaHabanaCuba-04735.jpg"
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-25-ormuz-navires-chinois",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Ormuz : l'Iran dit avoir facilité le passage de navires chinois malgré le blocus américain",
+      "chapo": "Le président du Parlement iranien affirme que Téhéran a pris des « mesures spéciales » pour les bateaux de Pékin. Il parle d'une relation stratégique avec la Chine.",
+      "resume": "Le président du Parlement iranien, Mohammad Bagher Ghalibaf, a affirmé vendredi 25 décembre que l'Iran a **permis à des navires chinois de franchir le détroit d'Ormuz** malgré le blocus naval américain, rapportent les médias d'État iraniens.\n\nDans un entretien à des médias chinois en Iran, il dit : « Nous avons pris des mesures spéciales pour faciliter leur passage et leur permettre de franchir le détroit d'Ormuz en toute sécurité ». Il dirige aussi la délégation iranienne chargée des négociations avec Washington.\n\nDepuis le début de la guerre, fin février, l'Iran a **fortement restreint le trafic** dans ce détroit, où passe habituellement environ un cinquième des exportations mondiales de pétrole et de gaz naturel liquéfié. Téhéran impose des itinéraires autorisés et veut instaurer des droits de passage.\n\nEn riposte, les États-Unis ont imposé un blocus des ports iraniens et annoncé une série de sanctions économiques.\n\nMohammad Bagher Ghalibaf insiste sur la dimension stratégique du lien avec Pékin : « Nous partageons avec la Chine des intérêts, des amis et des ennemis communs ». Les articles lus ne rapportent pas de réaction de Washington ni de Pékin.",
+      "pour_comprendre": "Le **détroit d'Ormuz** est un passage maritime étroit entre l'Iran et la péninsule arabique, par lequel sortent une grande partie du pétrole et du gaz du Golfe. Un **blocus** consiste à empêcher des navires d'entrer dans des ports ou d'en sortir. La déclaration vient d'un responsable iranien et n'est pas confirmée de façon indépendante dans les sources lues.",
+      "citations": [
+        {
+          "texte": "Nous avons pris des mesures spéciales pour faciliter leur passage et leur permettre de franchir le détroit d'Ormuz en toute sécurité",
+          "auteur": "Mohammad Bagher Ghalibaf, président du Parlement iranien",
+          "source": {
+            "nom": "franceinfo — L'Iran affirme avoir autorisé le passage de navires chinois par le détroit d'Ormuz",
+            "url": "https://www.franceinfo.fr/monde/iran/crise-dans-le-detroit-d-ormuz/l-iran-affirme-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_8344418.html",
+            "date": "2026-12-25"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-iran",
+        "chine-etats-unis-taiwan"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — L'Iran affirme avoir autorisé le passage de navires chinois par le détroit d'Ormuz, malgré le blocus américain",
+          "url": "https://www.franceinfo.fr/monde/iran/crise-dans-le-detroit-d-ormuz/l-iran-affirme-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_8344418.html",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Guerre en Iran : Téhéran dit avoir autorisé le passage de navires chinois par Ormuz",
+          "url": "https://www.lefigaro.fr/international/guerre-en-iran-teheran-dit-avoir-autorise-le-passage-de-navires-chinois-par-ormuz-malgre-le-blocus-americain-20261225",
+          "date": "2026-12-25"
+        }
+      ],
+      "publie_le": "2026-12-25T15:57:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-25-ormuz-navires-chinois.jpg",
+        "legende": "Le détroit d'Ormuz, vu d'avion en mars 2020 (photo d'illustration)",
+        "credit": "Photo : Richard Weil / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_from_35%2C000_Feet.jpg",
+        "cadrage": 0.75
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-25-kinshasa-inondations",
+      "rubrique": "monde",
+      "region": "Afrique",
+      "importance": 2,
+      "titre": "RD Congo : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
+      "chapo": "Deux nuits de pluies ont fait déborder des rivières et effondré des bâtiments dans l'ouest de la capitale congolaise, selon le gouvernement. Des relogements et des travaux d'urgence sont annoncés.",
+      "resume": "Au moins **115 morts et 12 disparus** : c'est le bilan annoncé dans la nuit du jeudi 24 au vendredi 25 décembre par Patrick Muyaya, porte-parole du gouvernement congolais, sur le réseau X (France 24, avec l'AFP).\n\nLe gouverneur de Kinshasa, Daniel Bumba, détaille deux épisodes : **34 morts** lors des pluies de la nuit du lundi 21 au mardi 22 décembre, puis **81 morts** la nuit du mercredi 23 au jeudi 24 décembre.\n\nLes pluies ont frappé « essentiellement l'ouest de la ville », une zone vallonnée. Rivières sorties de leur lit, bâtiments effondrés : les quartiers pauvres et très peuplés des périphéries, aux maisons précaires et aux rues non goudronnées, sont les plus exposés.\n\nPatrick Muyaya a annoncé le **relogement des sinistrés** et des travaux d'infrastructure urgents. Selon France 24, les caniveaux mal entretenus et bouchés par les déchets, l'urbanisation désordonnée de cette ville d'environ 17 millions d'habitants et le réchauffement climatique sont cités parmi les causes.\n\nEn avril 2025, des pluies diluviennes avaient déjà fait une trentaine de morts à Kinshasa et provoqué la colère d'habitants contre le gouvernement.",
+      "pour_comprendre": "Kinshasa, capitale de la République démocratique du Congo, est l'une des plus grandes villes d'Afrique. Beaucoup d'habitants vivent dans des quartiers bâtis sur des pentes ou au bord de rivières, sans réseau d'évacuation des eaux suffisant. Un glissement de terrain survient quand un sol détrempé se détache d'une pente.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "France 24 — RD Congo : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
+          "url": "https://www.france24.com/fr/afrique/20261225-rd-congo-au-moins-115-morts-12-disparus-apr%C3%A8s-pluies-diluviennes-kinshasa-rechauffement-climatique",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Le Monde — RDC : au moins 115 morts et 12 disparus à Kinshasa à la suite des pluies diluviennes (titre et résumé en accès libre)",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-a-la-suite-des-pluies-diluviennes_6825246_3212.html",
+          "date": "2026-12-25"
+        }
+      ],
+      "publie_le": "2026-12-25T11:06:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-25-kinshasa-inondations.jpg",
+        "legende": "Une rue inondée de Kinshasa, en décembre 2025 (photo d'illustration)",
+        "credit": "Photo : Ntera / Wikimedia Commons",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Inondationn.jpg",
+        "cadrage": 0.5
+      },
+      "nouveau": false
+    }
+  ]
+}
