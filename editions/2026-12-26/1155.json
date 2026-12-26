@@ -1,0 +1,493 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-1155",
+  "creneau": "1155",
+  "publie_le": "2026-12-26T11:40:00+01:00",
+  "titre_edition": "Le point de midi",
+  "notification": {
+    "titre": "Boko Haram tue 56 soldats au Tchad",
+    "texte": "L'armée tchadienne annonce aussi avoir tué plus de 200 djihadistes lors d'une attaque jeudi 24 décembre.",
+    "presidentielle": null,
+    "monde": "L'armée tchadienne annonce aussi avoir tué plus de 200 djihadistes lors d'une attaque jeudi 24 décembre."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-26-1155-1",
+      "rubrique": "monde",
+      "titre": "Boko Haram tue 56 soldats au Tchad",
+      "texte": "L'armée tchadienne annonce aussi avoir tué plus de 200 djihadistes lors d'une attaque jeudi 24 décembre.",
+      "article_id": "2026-12-26-tchad-boko-haram"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Tchad : 56 soldats tués par Boko Haram",
+      "texte": "L'armée tchadienne annonce 56 militaires tués et 145 blessés jeudi 24 décembre près du lac Tchad. Elle dit avoir tué plus de 200 djihadistes.",
+      "article_id": "2026-12-26-tchad-boko-haram",
+      "date": "2026-12-25"
+    },
+    {
+      "titre": "Ukraine : Kyiv frappée après la trêve",
+      "texte": "Des missiles russes ont frappé Kyiv peu après la fin de la trêve de Noël, vendredi 25 décembre à 23 h. L'eau a été coupée dans une grande partie de la ville.",
+      "article_id": "2026-12-26-ukraine-fin-treve",
+      "date": "2026-12-25T23:12:00+01:00"
+    },
+    {
+      "titre": "Finlande : le missile russe confirmé",
+      "texte": "Le missile abattu mercredi 23 décembre est « très probablement » un missile de croisière russe Kh-101. Helsinki a convoqué l'ambassadeur de Russie.",
+      "article_id": "2026-12-25-finlande-missile-russe",
+      "date": "2026-12-25T22:51:00+01:00"
+    },
+    {
+      "titre": "Riner sépare deux hommes dans la rue",
+      "texte": "Une vidéo montre Teddy Riner, candidat à la présidentielle, interrompre une bagarre à Saint-Ouen. Il tient samedi 26 décembre son premier meeting, en Guadeloupe.",
+      "article_id": "2026-12-26-riner-saint-ouen-guadeloupe",
+      "date": "2026-12-25T17:32:00+01:00"
+    },
+    {
+      "titre": "Hollande relaie une vidéo de Noël",
+      "texte": "François Hollande a partagé une vidéo de vœux aux allures de clip de campagne, vendredi 25 décembre.",
+      "article_id": "2026-12-25-hollande-video-noel",
+      "date": "2026-12-25T14:52:00+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-26-riner-saint-ouen-guadeloupe",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Teddy Riner sépare deux hommes dans la rue à Saint-Ouen, avant son premier meeting en Guadeloupe",
+      "chapo": "Une vidéo montre le judoka, candidat à la présidentielle, s'interposer dans une bagarre. Il confirme la scène et se rend samedi 26 décembre en Guadeloupe pour son premier meeting.",
+      "resume": "« Calme-toi. » Vendredi 25 décembre, une vidéo publiée par le blogueur Aqababe montre **Teddy Riner séparer deux hommes** qui se battent dans une rue de Saint-Ouen (Seine-Saint-Denis). Le judoka en ceinture un, l'emmène à l'écart, puis demande : « C'est bon les gars ? », rapportent Le Figaro et 20 Minutes.\n\nSelon le blogueur, les deux hommes lui étaient inconnus. Des internautes ont évoqué une mise en scène ; **le candidat a confirmé que la séquence était réelle**, sur X : « Je ne savais pas que j'étais filmé. »\n\nIl ajoute : « on n'assiste pas à la violence sans rien faire : on calme le jeu, on s'interpose quand il le faut ». Et fixe son cap : « apaiser, réconcilier, rassembler les Français ».\n\nTeddy Riner revient dans la campagne après plusieurs semaines de silence, selon Le Figaro. Il est attendu en Guadeloupe **samedi 26 décembre**, pour son premier meeting. Son slogan : « La France qu'on veut ».",
+      "pour_comprendre": "Teddy Riner, quintuple champion olympique de judo, s'est déclaré candidat à la présidentielle de 2027. Le premier tour aura lieu le 11 avril 2027, le second le 25 avril, selon l'Élysée.",
+      "citations": [
+        {
+          "texte": "Dans mes valeurs, dans mon éducation, sur le tatami comme dans la vie de tous les jours, on n'assiste pas à la violence sans rien faire : on calme le jeu, on s'interpose quand il le faut",
+          "auteur": "Teddy Riner, candidat à la présidentielle, sur X",
+          "source": {
+            "nom": "Le Figaro — « C'est bon les gars ? » : Teddy Riner s'interpose en pleine rue à Saint-Ouen pour stopper une bagarre",
+            "url": "https://www.lefigaro.fr/elections/presidentielles/c-est-bon-les-gars-teddy-riner-s-interpose-en-pleine-rue-a-saint-ouen-pour-stopper-une-bagarre-20261225",
+            "date": "2026-12-25"
+          }
+        }
+      ],
+      "candidats": [
+        "teddy-riner"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro — « C'est bon les gars ? » : Teddy Riner s'interpose en pleine rue à Saint-Ouen pour stopper une bagarre",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/c-est-bon-les-gars-teddy-riner-s-interpose-en-pleine-rue-a-saint-ouen-pour-stopper-une-bagarre-20261225",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "20 Minutes — Teddy Riner s'interpose dans une bagarre de rue à Saint-Ouen",
+          "url": "https://www.20minutes.fr/arts-stars/insolite/4272110-20261225-savais-filme-teddy-riner-interpose-bagarre-rue-saint-ouen",
+          "date": "2026-12-25"
+        }
+      ],
+      "publie_le": "2026-12-25T17:32:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-25-hollande-video-noel",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "François Hollande relaie une vidéo de Noël qui ressemble à un clip de campagne",
+      "chapo": "Réalisée avec l'intelligence artificielle, elle parodie « Retour vers le futur ». L'ancien président, qui ne s'est pas déclaré candidat, y écrit : « En 2027, travaillons ensemble pour un meilleur futur ! »",
+      "resume": "Vendredi 25 décembre, François Hollande a **relayé sur ses réseaux une vidéo de Noël** d'une minute trente, réalisée avec l'intelligence artificielle et inspirée de la saga « Retour vers le futur », selon franceinfo et 20 Minutes.\n\nOn y voit l'ancien président (2012-2017), actuellement député de Corrèze, prendre le volant d'une voiture futuriste dans Paris, traverser une faille spatio-temporelle ponctuée de 49.3 et de déclarations de Marine Le Pen et de Jean-Luc Mélenchon, puis atterrir à l'Élysée en mai 2017.\n\nIl s'adresse à son double : « Bonjour François, je viens de 2026 et la situation est critique ». Puis : « Les extrêmes sont aux portes du pouvoir, les gens sont dans la rue et le monde est au bord du chaos ».\n\nPubliée jeudi 24 décembre au soir sur un compte baptisé « Un meilleur futur », elle est accompagnée de ce message de Hollande : « Merci pour ce voyage. En 2027, travaillons ensemble pour un meilleur futur ! Joyeux Noël à toutes et tous ». **Il ne s'est pas déclaré candidat.**\n\nMi-décembre à Sarcelles, il avait dit que « des décisions » seraient à prendre **à la fin de janvier**, rapporte franceinfo. Sur BFMTV, il avait aussi promis de ne pas entraver Raphaël Glucksmann si celui-ci peut arriver au second tour.",
+      "pour_comprendre": "François Hollande a été président de la République de 2012 à 2017. Il est député de Corrèze et figure dans notre liste des candidats **pressentis** : il n'a pas annoncé de candidature à la présidentielle de 2027.\n\n« Retour vers le futur » est une série de films américains où un jeune homme voyage dans le temps à bord d'une voiture. La vidéo en reprend les codes.",
+      "citations": [
+        {
+          "texte": "Bonjour François, je viens de 2026 et la situation est critique",
+          "auteur": "François Hollande (dans sa vidéo)",
+          "source": {
+            "nom": "franceinfo — « Je viens de 2026 et la situation est critique »",
+            "url": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html",
+            "date": "2026-12-25"
+          }
+        },
+        {
+          "texte": "Merci pour ce voyage. En 2027, travaillons ensemble pour un meilleur futur ! Joyeux Noël à toutes et tous",
+          "auteur": "François Hollande",
+          "source": {
+            "nom": "20 Minutes — Et si la vidéo de vœux de François Hollande était un clip de campagne ?",
+            "url": "https://www.20minutes.fr/politique/4272098-20261225-retour-meilleur-futur-si-video-voeux-francois-hollande-clip-campagne",
+            "date": "2026-12-25"
+          }
+        }
+      ],
+      "candidats": [
+        "francois-hollande",
+        "raphael-glucksmann"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — « Je viens de 2026 et la situation est critique » : François Hollande partage une vidéo de vœux aux allures de clip de campagne",
+          "url": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "20 Minutes — Et si la vidéo de vœux de François Hollande était un clip de campagne ?",
+          "url": "https://www.20minutes.fr/politique/4272098-20261225-retour-meilleur-futur-si-video-voeux-francois-hollande-clip-campagne",
+          "date": "2026-12-25"
+        }
+      ],
+      "publie_le": "2026-12-25T14:52:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-25-lisnard-hlm-delinquants",
+      "rubrique": "programme",
+      "importance": 2,
+      "titre": "Lisnard confirme vouloir retirer leur HLM aux familles qui hébergent un délinquant",
+      "chapo": "Le candidat de Nouvelle énergie, maire de Cannes, a répondu « Oui, c'est vrai » dans un live sur YouTube. L'idée a déjà été discutée : à Nice, un bailleur social a lancé des procédures dès 2022.",
+      "resume": "Dans un live diffusé sur sa chaîne YouTube, **David Lisnard a confirmé** qu'il veut retirer leur logement social aux familles qui hébergent un délinquant, rapporte 20 Minutes. L'émission date de mardi 22 décembre.\n\nIl répondait à des « fake news » sur ses propositions. À l'affirmation « vous voulez retirer leur HLM aux familles qui hébergent un délinquant », il a dit : « Oui, c'est vrai ».\n\nIl cible « les trafiquants, les récidivistes, ceux qui agressent les autres ». Il présente la mesure comme « une mesure sociale » : « La société n'a pas à subventionner ceux qui détruisent la société ».\n\nSelon 20 Minutes, il veut aussi **supprimer les quotas de HLM** dans les communes de plus de 3 500 habitants, une mesure que le journal rapproche d'une proposition de Marine Le Pen.\n\nL'idée n'est pas nouvelle. En novembre 2024, Public Sénat rappelait que David Lisnard, alors président de l'Association des maires de France, voulait que les maires puissent expulser les dealers des logements sociaux ; le gouvernement ne semblait pas prêt à reprendre la proposition.\n\nEn février 2022, le bailleur Côte d'Azur Habitat avait engagé 72 procédures d'expulsion visant des familles comptant des délinquants, en accord avec le parquet de Nice.",
+      "pour_comprendre": "Un **logement social (HLM)** est loué par un organisme appelé bailleur social, à un loyer encadré. Une expulsion passe actuellement par une procédure : en 2022, la ministre du Logement d'alors, Emmanuelle Wargon, parlait d'une « procédure graduée », avec dialogue et médiation avant le recours à la justice.\n\nAucune source consultée ne précise comment Lisnard ferait appliquer sa mesure à l'échelle nationale.",
+      "citations": [
+        {
+          "texte": "La société n'a pas à subventionner ceux qui détruisent la société",
+          "auteur": "David Lisnard",
+          "source": {
+            "nom": "20 Minutes — Lisnard confirme vouloir expulser de leur HLM les familles de délinquants",
+            "url": "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants",
+            "date": "2026-12-24"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Lisnard confirme vouloir expulser de leur HLM les familles de délinquants",
+          "url": "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "Public Sénat — Expulsion des dealers des logements sociaux : « A titre personnel, tout ce qui nous permettra d'apporter de la tranquillité va nécessairement dans le bon sens », estime Othman Nasrou",
+          "url": "https://www.publicsenat.fr/actualites/politique/expulsion-des-dealers-des-logements-sociaux-a-titre-personnel-tout-ce-qui-nous-permettra-dapporter-de-la-tranquillite-va-necessairement-dans-le-bon-sens-estime-othman-nasrou",
+          "date": "2024-11-20"
+        },
+        {
+          "nom": "Public Sénat — HLM : Emmanuelle Wargon « favorable » aux procédures d'expulsion contre les familles « qui créent des difficultés très importantes »",
+          "url": "https://www.publicsenat.fr/actualites/politique/hlm-emmanuelle-wargon-favorable-aux-procedures-d-expulsion-contre-les-familles-qui",
+          "date": "2022-02-08"
+        }
+      ],
+      "publie_le": "2026-12-24T14:03:00+01:00",
+      "nouveau": false
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-26-ukraine-fin-treve",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Ukraine : des missiles russes frappent Kyiv une heure après la fin de la trêve de Noël",
+      "chapo": "Le cessez-le-feu de 48 heures a pris fin vendredi 25 décembre à 23 h 01, heure de Kyiv. Peu après, des missiles balistiques ont visé la capitale ukrainienne ; Moscou avait refusé de prolonger la trêve.",
+      "resume": "Dans la nuit du vendredi 25 au samedi 26 décembre, **des missiles balistiques russes ont visé Kyiv**, un peu plus d'une heure après l'expiration de la trêve de Noël, à 23 h 01 heure de Kyiv (21 h 01 GMT). Des journalistes de l'AFP ont entendu au moins deux déflagrations.\n\nLe maire, Vitali Klitschko, a appelé les habitants à se mettre à l'abri et dit qu'une installation d'infrastructure avait été touchée. Selon l'administration militaire de la ville, citée par la BBC, **au moins 11 personnes sont blessées** et un immeuble de cinq étages est endommagé dans le quartier de Desnianski.\n\nL'eau est coupée sur toute la rive gauche du Dniepr et chez une partie des habitants de la rive droite, a précisé le maire. Il n'a pas dit combien de personnes sont touchées. Selon la BBC, de nombreux Kyiviens ont passé la nuit dans les stations de métro.\n\nPendant les 48 heures de trêve, **aucune frappe massive n'a été signalée**, mais chaque camp accuse l'autre de violations. Le ministère russe de la Défense dit en avoir compté 3 556 côté ukrainien ; les autorités de la région de Donetsk font état de deux morts dans des frappes russes. Aucun de ces chiffres n'est confirmé de façon indépendante.\n\nKyiv et ses partenaires européens demandaient une prolongation ; **Moscou a refusé**. Deux autres trêves de 48 heures sont prévues, pour le Nouvel An et pour le Noël orthodoxe du 7 janvier ; les sources ne donnent pas toutes les mêmes dates de début.",
+      "pour_comprendre": "La trêve de Noël est la première de trois pauses de 48 heures négociées avec les États-Unis pour les fêtes de fin d'année. Selon Al Jazeera, Moscou l'avait acceptée le 14 décembre, à la demande, d'après plusieurs informations, de Donald Trump, et l'avait liée au respect de la trêve par l'Ukraine.\n\nLa Russie occupe environ **20 % du territoire ukrainien**, et les négociations américaines pour une paix durable avancent peu, selon Al Jazeera et la BBC.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Kiev : des explosions une heure après la fin de la trêve de Noël entre la Russie et l'Ukraine",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-fin-de-la-treve-de-noel-apres-48-heures-de-calme-relatif-sur-le-front-20261225",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "BBC — Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Al Jazeera — Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-25T23:12:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-ukraine-fin-treve.jpg",
+        "legende": "Le clocher de la Laure des Grottes, à Kyiv, de nuit, en 2014 (photo d'illustration)",
+        "credit": "Photo : Benoît Prieur / Wikimedia Commons",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Great_Lavra_Belltower_at_night_(Kyiv)_2014.jpg",
+        "cadrage": 0.3
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-25-finlande-missile-russe",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Finlande : après le missile russe abattu, un avion militaire russe soupçonné d'avoir violé l'espace aérien",
+      "chapo": "Le président finlandais ne voit aucun signe d'un acte délibéré contre son pays. Helsinki a convoqué l'ambassadeur de Russie ; l'OTAN et l'Union européenne dénoncent un « incident dangereux ».",
+      "resume": "Vendredi 25 décembre, le président finlandais Alexander Stubb a annoncé que l'engin abattu mercredi 23 décembre dans le centre du pays était **« très probablement un missile de croisière russe Kh-101 »**, chargé d'explosifs. Une enquête est en cours.\n\nMercredi 23 décembre, un objet sans pilote avait franchi la frontière orientale à 11 h 18, heure finlandaise. Des F/A-18 Hornet l'ont suivi pendant trente-cinq minutes avant de l'abattre, à une vingtaine de kilomètres au nord-est de Pihtipudas. Il n'y a pas eu de victime.\n\nSelon Alexander Stubb, rien ne permet de penser, « à ce stade », à un acte délibéré visant la Finlande, qui « ne fait face à aucune menace militaire directe ». Il juge l'incident « très grave et exceptionnel ».\n\nLa ministre des Affaires étrangères, Elina Valtonen, a **convoqué l'ambassadeur de Russie** vendredi 25 décembre. Le Premier ministre, Petteri Orpo, dit n'avoir reçu **aucune réponse de Moscou** ; le Kremlin avait déclaré jeudi 24 décembre ne pas vouloir commenter avant la fin d'une enquête, selon l'AFP.\n\nLe secrétaire général de l'OTAN, Mark Rutte, parle d'un « nouvel incident dangereux résultant de la guerre menée par la Russie contre l'Ukraine ». La cheffe de la diplomatie européenne, Kaja Kallas, dénonce une « nouvelle provocation irresponsable ». La France condamne « avec la plus grande fermeté » cette violation de l'espace aérien finlandais.\n\nVendredi 25 décembre au soir, **la Finlande a signalé une nouvelle violation présumée** de son espace aérien : un avion militaire russe, détecté au large de Porvoo, dans le golfe de Finlande. Le ministre de la Défense, Antti Häkkänen, annonce une enquête confiée aux gardes-frontières.",
+      "pour_comprendre": "Un **missile de croisière** est un missile qui vole à basse altitude jusqu'à sa cible. La Finlande, membre de l'OTAN, partage une frontière avec la Russie. Selon un spécialiste interrogé par la télévision finlandaise Yle, cité par franceinfo, c'est la première fois depuis la Seconde Guerre mondiale qu'un objet est abattu dans son espace aérien.\n\nLe Figaro note que l'OTAN et l'Europe réagissent avec prudence : il est difficile de prouver l'intention de Moscou à chaque incident.",
+      "citations": [
+        {
+          "texte": "L'objet qui a violé notre espace aérien le mercredi 23 décembre était très probablement un missile de croisière russe Kh-101 et contenait des explosifs",
+          "auteur": "Alexander Stubb, président de la Finlande",
+          "source": {
+            "nom": "20 Minutes (avec AFP) — L'engin volant abattu en Finlande serait « probablement » un missile russe",
+            "url": "https://www.20minutes.fr/monde/4272099-20261225-engin-volant-abattu-finlande-probablement-missile-russe-charge-explosifs-selon-helsinki",
+            "date": "2026-12-25"
+          }
+        },
+        {
+          "texte": "Nous prenons très au sérieux cette violation présumée de notre territoire et une enquête a été immédiatement ouverte",
+          "auteur": "Antti Häkkänen, ministre finlandais de la Défense",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Un avion militaire russe soupçonné d'avoir violé l'espace aérien finlandais le soir de Noël",
+            "url": "https://www.lefigaro.fr/international/un-avion-militaire-russe-soupconne-d-avoir-viole-l-espace-aerien-finlandais-le-soir-de-noel-deux-jours-apres-un-premier-incident-20261225",
+            "date": "2026-12-25"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Ce que l'on sait de l'engin volant abattu en Finlande",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ce-que-l-on-sait-de-l-engin-volant-abattu-en-finlande-decrit-comme-etant-tres-probablement-un-missile-de-croisiere-russe-transportant-des-explosifs_8344322.html",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "20 Minutes (avec AFP) — L'engin volant abattu en Finlande serait « probablement » un missile russe",
+          "url": "https://www.20minutes.fr/monde/4272099-20261225-engin-volant-abattu-finlande-probablement-missile-russe-charge-explosifs-selon-helsinki",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Le Figaro — Missile russe intercepté en Finlande : l'Otan et l'Europe dénoncent, mais réagissent avec prudence (début lu)",
+          "url": "https://www.lefigaro.fr/international/missile-russe-intercepte-en-finlande-l-otan-et-l-europe-denoncent-mais-reagissent-avec-prudence-20261225",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Un avion militaire russe soupçonné d'avoir violé l'espace aérien finlandais le soir de Noël",
+          "url": "https://www.lefigaro.fr/international/un-avion-militaire-russe-soupconne-d-avoir-viole-l-espace-aerien-finlandais-le-soir-de-noel-deux-jours-apres-un-premier-incident-20261225",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "BBC — Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+          "date": "2026-12-25"
+        }
+      ],
+      "publie_le": "2026-12-25T22:51:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-25-finlande-missile-russe.jpg",
+        "legende": "Un F/A-18 Hornet de l'armée de l'air finlandaise en vol, en 2025 (photo d'illustration)",
+        "credit": "Photo : U.S. Air National Guard photo by Airman 1st Class Bridget Rossignol / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_(9124237).jpg",
+        "cadrage": 0.5
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-26-tchad-boko-haram",
+      "rubrique": "monde",
+      "region": "Afrique",
+      "importance": 2,
+      "titre": "Tchad : 56 militaires tués dans une attaque de Boko Haram près du lac Tchad",
+      "chapo": "L'armée tchadienne annonce un lourd bilan après cinq heures de combats près de la frontière avec le Niger. Elle dit avoir tué plus de 200 djihadistes.",
+      "resume": "**56 militaires tchadiens ont été tués** et 145 blessés jeudi 24 décembre, lors d'une attaque de Boko Haram contre une patrouille dans la région du lac Tchad, près de la frontière avec le Niger, selon l'armée.\n\nLe porte-parole de l'armée, le général Chanane Issakha Acheikh, a donné ce bilan vendredi 25 décembre au soir, à la télévision nationale. Un premier communiqué avait mentionné des pertes sans les chiffrer.\n\nLes combats ont duré près de cinq heures. L'armée affirme avoir tué **plus de 200 djihadistes**, dont quatre chefs, et en avoir blessé 79. Ces chiffres sont ceux de l'armée tchadienne : les articles consultés ne les recoupent pas avec une source indépendante.\n\nParmi les blessés figure le commandant de la zone. Emmanuel Macron a condamné l'attaque et exprimé la solidarité de la France avec le peuple tchadien ; la Commission de l'Union africaine appelle à une réponse régionale renforcée.\n\nEn mai, une attaque de Boko Haram contre la base de Barka Tolorom avait fait 23 morts parmi les soldats tchadiens, selon l'armée, rappelle la BBC.",
+      "pour_comprendre": "Le **lac Tchad** est bordé par le Nigeria, le Tchad, le Niger et le Cameroun. Boko Haram, un groupe djihadiste né au Nigeria, y mène depuis plus de dix ans une insurrection, avec une dissidence affiliée à l'État islamique (Iswap).\n\nUne force multinationale (Nigeria, Tchad, Cameroun, Bénin) a été créée en 2015 contre ces groupes. Le Niger l'a quittée en mars 2025.",
+      "citations": [
+        {
+          "texte": "Nous déplorons 56 martyrs tombés sur le champ d’honneur et 145 blessés dont trois graves",
+          "auteur": "Général Chanane Issakha Acheikh, porte-parole de l'armée tchadienne",
+          "source": {
+            "nom": "20 Minutes — Au Tchad, 56 soldats perdent la vie dans une attaque de Boko Haram",
+            "url": "https://www.20minutes.fr/monde/4272137-20261226-tchad-attaque-boko-haram-fait-56-morts-145-blesses-rangs-armee",
+            "date": "2026-12-26"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Au Tchad, 56 soldats perdent la vie dans une attaque de Boko Haram",
+          "url": "https://www.20minutes.fr/monde/4272137-20261226-tchad-attaque-boko-haram-fait-56-morts-145-blesses-rangs-armee",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "BBC — Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "Al Jazeera — Chad says 56 soldiers killed in Boko Haram attack",
+          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-26T09:34:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-tchad-boko-haram.jpg",
+        "legende": "Des soldats tchadiens et le drapeau du Tchad, à N'Djamena, en 2024 (photo d'illustration)",
+        "credit": "Photo : U.S. Army SETAF-AF by Maj. Edward McBride / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:US_and_Chad_forces_conduct_military_medical_exercise_in_N%27Djamena_(8495330).jpg",
+        "cadrage": 0.8
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-25-cuba-trump-intervention",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 2,
+      "titre": "Cuba : Trump dit qu'il décidera « dans les prochaines semaines » d'une éventuelle intervention militaire",
+      "chapo": "Le président américain n'exclut pas un changement de régime à La Havane. Trinité-et-Tobago a rompu ses relations avec Cuba, et la Chine demande à Washington de cesser ses menaces.",
+      "resume": "« On ne sait pas, mais au cours des prochaines semaines on déterminera cela. » Jeudi 24 décembre, **Donald Trump a dit à NBC News** qu'il déciderait d'une éventuelle intervention militaire contre Cuba, selon franceinfo.\n\nPlus tard, devant des journalistes à Mar-a-Lago (Floride), il a qualifié Cuba d'« État failli » dans un « état très affaibli », selon Al Jazeera. Il dit que le secrétaire d'État, Marco Rubio, parle « beaucoup » aux Cubains. Interrogé sur un changement de régime : « On verra ce qui se passe ».\n\nLes craintes ont grandi depuis l'annonce par le Commandement Sud américain d'**exercices maritimes et amphibies dans les Caraïbes**, y compris près de Cuba et de la base de Guantánamo, rapporte Al Jazeera. Washington accentue sa pression depuis la capture du président vénézuélien Nicolás Maduro, début 2026, selon franceinfo.\n\nLa diplomate cubaine à Washington, Lianys Torres Rivera, a déclaré à Al Jazeera que Cuba « n'est pas une menace » pour les États-Unis et reste ouverte au dialogue. L'ONU alerte sur une « urgence de carburant » qui pèse sur les hôpitaux cubains, dans un pays touché par des coupures de courant.\n\nJeudi 24 décembre aussi, **Trinité-et-Tobago a rompu ses relations diplomatiques avec Cuba**, selon franceinfo et France 24 ; Al Jazeera parle d'un abaissement des relations. Le ministère cubain dénonce une « soumission totale » à la politique américaine. La Colombie avait fait de même à la mi-décembre.\n\nVendredi 25 décembre, Guo Jiakun, porte-parole du ministère chinois des Affaires étrangères, a demandé aux États-Unis de « cesser immédiatement leurs menaces de recours à la force contre Cuba » (France 24). **La Chine** dit qu'elle soutiendra Cuba dans la défense de sa souveraineté.",
+      "pour_comprendre": "Cuba est une île des Caraïbes dirigée par un parti unique, sous embargo américain depuis des décennies. Le Venezuela, son allié et fournisseur de pétrole, a perdu son président Nicolás Maduro, capturé par les États-Unis début 2026 selon franceinfo.\n\nUn **changement de régime** désigne le renversement d'un gouvernement par une pression extérieure.",
+      "citations": [
+        {
+          "texte": "On ne sait pas, mais au cours des prochaines semaines on déterminera cela",
+          "auteur": "Donald Trump",
+          "source": {
+            "nom": "franceinfo — Donald Trump affirme qu'il décidera dans les « prochaines semaines » d'une éventuelle intervention militaire contre Cuba",
+            "url": "https://www.franceinfo.fr/monde/cuba/donald-trump-affirme-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-cuba_8343401.html",
+            "date": "2026-12-24"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela",
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Donald Trump affirme qu'il décidera dans les « prochaines semaines » d'une éventuelle intervention militaire contre Cuba",
+          "url": "https://www.franceinfo.fr/monde/cuba/donald-trump-affirme-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-cuba_8343401.html",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "Al Jazeera — Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+          "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Al Jazeera — Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+          "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "France 24 — Cuba : la Chine met en garde Washington contre toute intervention militaire",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261225-cuba-la-chine-met-en-garde-washington-contre-toute-intervention-m",
+          "date": "2026-12-25"
+        }
+      ],
+      "publie_le": "2026-12-25T11:00:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-25-cuba-trump-intervention.jpg",
+        "legende": "L'avenue du Malecón, à La Havane, en 2017 (photo d'illustration)",
+        "credit": "Photo : Ezarate / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:AvMalecon-LaHabanaCuba-04735.jpg"
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-26-el-nino-bilans",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 2,
+      "titre": "El Niño : 28 morts au Paraguay, 17 en Équateur, les bilans s'alourdissent en Amérique du Sud",
+      "chapo": "Le fleuve Paraguay a dépassé à Asunción un record de 1983, et des pluies sont encore attendues. En Équateur, des glissements de terrain ont fait au moins 17 morts dans la province d'Esmeraldas.",
+      "resume": "Au Paraguay, **28 personnes sont mortes depuis le 8 décembre**, dont 13 directement à cause de la tempête de ce jour-là et 15 de façon indirecte (noyade, électrocution, effondrement), a indiqué à l'AFP Manuel Rodríguez, commandant des Forces militaires chargé des secours.\n\nJeudi 24 décembre à 21 h, heure locale, le fleuve Paraguay a atteint **9,02 mètres à Asunción**, un centimètre de plus que le précédent record, de mai 1983. Plus de 45 600 familles sont touchées et 56 355 personnes sont hébergées dans la capitale.\n\nLe président Pedro Alliana a décrété mercredi 23 décembre l'état de « catastrophe climatique ». De nouvelles pluies sont attendues samedi 26 et dimanche 27 décembre, puis le premier week-end de janvier.\n\nEn Équateur, de fortes pluies ont provoqué inondations et glissements de terrain dans la province d'Esmeraldas : **au moins 17 morts**, selon le ministre Roberto Luque. Le maire élu de la ville d'Esmeraldas parle d'une situation qui « dépasse les capacités locales ».\n\nAu Pérou, franceinfo compte au moins 86 morts dans deux coulées de boue.",
+      "pour_comprendre": "**El Niño** est un réchauffement de l'eau dans une partie du Pacifique, qui modifie la météo dans de nombreuses régions du monde. Selon l'Organisation météorologique mondiale, citée par Al Jazeera, celui de cette année est le plus fort depuis le début des relevés modernes, en 1950.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Au moins 28 morts au Paraguay dans des inondations provoquées par le phénomène El Niño",
+          "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-28-morts-au-paraguay-dans-des-inondations-provoquees-par-le-phenomene-el-nino_8344538.html",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Crue record du fleuve Paraguay à Asunción, le bilan des intempéries liées à El Niño s'alourdit à 28 morts",
+          "url": "https://www.lefigaro.fr/international/crue-record-du-fleuve-paraguay-a-asuncion-le-bilan-des-intemperies-liees-a-el-nino-s-alourdit-a-28-morts-20261225",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Al Jazeera — 17 dead in Ecuador after El Nino-linked floods and landslides",
+          "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-25T22:11:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-el-nino-bilans.jpg",
+        "legende": "L'avenue Costanera, à Asunción, au Paraguay, en 2016 (photo d'illustration)",
+        "credit": "Photo : Iamlatin / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Costanera_jose_asuncion_flores.jpg",
+        "cadrage": 0.35
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-26-bresil-incendie-retraite",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 3,
+      "titre": "Brésil : au moins 14 morts dans l'incendie d'une maison de retraite",
+      "chapo": "Le feu s'est déclaré le soir de Noël à Porto Belo, dans le sud du pays. Une enquête doit établir ses causes.",
+      "resume": "Un incendie a fait **au moins 14 morts et huit blessés** vendredi 25 décembre dans une maison de retraite de Porto Belo, ville portuaire d'environ 32 000 habitants de l'État de Santa Catarina, selon les autorités locales.\n\nLes pompiers militaires de l'État sont intervenus à 19 h 24, heure locale. Ils ont d'abord fait état de 13 morts et de sept personnes sauvées, puis annoncé que le feu était sous contrôle. Le bâtiment présente encore un risque d'effondrement, selon la chaîne Globo citée par Al Jazeera.\n\nLa ville a décrété **sept jours de deuil**. Les victimes n'ont pas été identifiées officiellement ; un porte-parole des pompiers juge « fortement probable » qu'elles soient âgées, selon l'AFP. D'après O Globo, cité par la BBC, toutes l'étaient.\n\nLe gouvernement de l'État a annoncé une enquête, notamment médico-légale, pour déterminer les causes de l'incendie et d'éventuelles responsabilités.",
+      "pour_comprendre": null,
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Au Brésil, au moins 14 morts dans l'incendie d'une maison de retraite",
+          "url": "https://www.franceinfo.fr/monde/bresil/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_8345045.html",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "BBC — At least 14 elderly killed in retirement home fire in southern Brazil",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "Al Jazeera — At least 14 people killed in retirement home fire in southern Brazil",
+          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-26T10:32:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-bresil-incendie-retraite.jpg",
+        "legende": "La baie de Porto Belo, dans l'État de Santa Catarina, en 2015",
+        "credit": "Photo : Otávio Nogueira from Fortaleza, BR / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Porto_Belo_(20462068814).jpg",
+        "cadrage": 0.5
+      },
+      "nouveau": true
+    }
+  ]
+}

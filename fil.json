@@ -1,9 +1,105 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-26T06:41:29+01:00",
+  "genere_le": "2026-12-26T11:39:28+01:00",
   "fenetre_jours": null,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2026-12-26-bresil-incendie-retraite",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 3,
+      "titre": "Brésil : au moins 14 morts dans l'incendie d'une maison de retraite",
+      "chapo": "Le feu s'est déclaré le soir de Noël à Porto Belo, dans le sud du pays. Une enquête doit établir ses causes.",
+      "resume": "Un incendie a fait **au moins 14 morts et huit blessés** vendredi 25 décembre dans une maison de retraite de Porto Belo, ville portuaire d'environ 32 000 habitants de l'État de Santa Catarina, selon les autorités locales.\n\nLes pompiers militaires de l'État sont intervenus à 19 h 24, heure locale. Ils ont d'abord fait état de 13 morts et de sept personnes sauvées, puis annoncé que le feu était sous contrôle. Le bâtiment présente encore un risque d'effondrement, selon la chaîne Globo citée par Al Jazeera.\n\nLa ville a décrété **sept jours de deuil**. Les victimes n'ont pas été identifiées officiellement ; un porte-parole des pompiers juge « fortement probable » qu'elles soient âgées, selon l'AFP. D'après O Globo, cité par la BBC, toutes l'étaient.\n\nLe gouvernement de l'État a annoncé une enquête, notamment médico-légale, pour déterminer les causes de l'incendie et d'éventuelles responsabilités.",
+      "pour_comprendre": null,
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Au Brésil, au moins 14 morts dans l'incendie d'une maison de retraite",
+          "url": "https://www.franceinfo.fr/monde/bresil/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_8345045.html",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "BBC — At least 14 elderly killed in retirement home fire in southern Brazil",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "Al Jazeera — At least 14 people killed in retirement home fire in southern Brazil",
+          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-26T10:32:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-bresil-incendie-retraite.jpg",
+        "legende": "La baie de Porto Belo, dans l'État de Santa Catarina, en 2015",
+        "credit": "Photo : Otávio Nogueira from Fortaleza, BR / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Porto_Belo_(20462068814).jpg",
+        "cadrage": 0.5
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-26-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-26-tchad-boko-haram",
+      "rubrique": "monde",
+      "region": "Afrique",
+      "importance": 2,
+      "titre": "Tchad : 56 militaires tués dans une attaque de Boko Haram près du lac Tchad",
+      "chapo": "L'armée tchadienne annonce un lourd bilan après cinq heures de combats près de la frontière avec le Niger. Elle dit avoir tué plus de 200 djihadistes.",
+      "resume": "**56 militaires tchadiens ont été tués** et 145 blessés jeudi 24 décembre, lors d'une attaque de Boko Haram contre une patrouille dans la région du lac Tchad, près de la frontière avec le Niger, selon l'armée.\n\nLe porte-parole de l'armée, le général Chanane Issakha Acheikh, a donné ce bilan vendredi 25 décembre au soir, à la télévision nationale. Un premier communiqué avait mentionné des pertes sans les chiffrer.\n\nLes combats ont duré près de cinq heures. L'armée affirme avoir tué **plus de 200 djihadistes**, dont quatre chefs, et en avoir blessé 79. Ces chiffres sont ceux de l'armée tchadienne : les articles consultés ne les recoupent pas avec une source indépendante.\n\nParmi les blessés figure le commandant de la zone. Emmanuel Macron a condamné l'attaque et exprimé la solidarité de la France avec le peuple tchadien ; la Commission de l'Union africaine appelle à une réponse régionale renforcée.\n\nEn mai, une attaque de Boko Haram contre la base de Barka Tolorom avait fait 23 morts parmi les soldats tchadiens, selon l'armée, rappelle la BBC.",
+      "pour_comprendre": "Le **lac Tchad** est bordé par le Nigeria, le Tchad, le Niger et le Cameroun. Boko Haram, un groupe djihadiste né au Nigeria, y mène depuis plus de dix ans une insurrection, avec une dissidence affiliée à l'État islamique (Iswap).\n\nUne force multinationale (Nigeria, Tchad, Cameroun, Bénin) a été créée en 2015 contre ces groupes. Le Niger l'a quittée en mars 2025.",
+      "citations": [
+        {
+          "texte": "Nous déplorons 56 martyrs tombés sur le champ d’honneur et 145 blessés dont trois graves",
+          "auteur": "Général Chanane Issakha Acheikh, porte-parole de l'armée tchadienne",
+          "source": {
+            "nom": "20 Minutes — Au Tchad, 56 soldats perdent la vie dans une attaque de Boko Haram",
+            "url": "https://www.20minutes.fr/monde/4272137-20261226-tchad-attaque-boko-haram-fait-56-morts-145-blesses-rangs-armee",
+            "date": "2026-12-26"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Au Tchad, 56 soldats perdent la vie dans une attaque de Boko Haram",
+          "url": "https://www.20minutes.fr/monde/4272137-20261226-tchad-attaque-boko-haram-fait-56-morts-145-blesses-rangs-armee",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "BBC — Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "Al Jazeera — Chad says 56 soldiers killed in Boko Haram attack",
+          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-26T09:34:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-tchad-boko-haram.jpg",
+        "legende": "Des soldats tchadiens et le drapeau du Tchad, à N'Djamena, en 2024 (photo d'illustration)",
+        "credit": "Photo : U.S. Army SETAF-AF by Maj. Edward McBride / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:US_and_Chad_forces_conduct_military_medical_exercise_in_N%27Djamena_(8495330).jpg",
+        "cadrage": 0.8
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-26-1155",
+      "partie": "monde"
+    },
     {
       "id": "2026-12-26-ukraine-fin-treve",
       "rubrique": "monde",
@@ -13,17 +109,7 @@
       "chapo": "Le cessez-le-feu de 48 heures a pris fin vendredi 25 décembre à 23 h 01, heure de Kyiv. Peu après, des missiles balistiques ont visé la capitale ukrainienne ; Moscou avait refusé de prolonger la trêve.",
       "resume": "Dans la nuit du vendredi 25 au samedi 26 décembre, **des missiles balistiques russes ont visé Kyiv**, un peu plus d'une heure après l'expiration de la trêve de Noël, à 23 h 01 heure de Kyiv (21 h 01 GMT). Des journalistes de l'AFP ont entendu au moins deux déflagrations.\n\nLe maire, Vitali Klitschko, a appelé les habitants à se mettre à l'abri et dit qu'une installation d'infrastructure avait été touchée. Selon l'administration militaire de la ville, citée par la BBC, **au moins 11 personnes sont blessées** et un immeuble de cinq étages est endommagé dans le quartier de Desnianski.\n\nL'eau est coupée sur toute la rive gauche du Dniepr et chez une partie des habitants de la rive droite, a précisé le maire. Il n'a pas dit combien de personnes sont touchées. Selon la BBC, de nombreux Kyiviens ont passé la nuit dans les stations de métro.\n\nPendant les 48 heures de trêve, **aucune frappe massive n'a été signalée**, mais chaque camp accuse l'autre de violations. Le ministère russe de la Défense dit en avoir compté 3 556 côté ukrainien ; les autorités de la région de Donetsk font état de deux morts dans des frappes russes. Aucun de ces chiffres n'est confirmé de façon indépendante.\n\nKyiv et ses partenaires européens demandaient une prolongation ; **Moscou a refusé**. Deux autres trêves de 48 heures sont prévues, pour le Nouvel An et pour le Noël orthodoxe du 7 janvier ; les sources ne donnent pas toutes les mêmes dates de début.",
       "pour_comprendre": "La trêve de Noël est la première de trois pauses de 48 heures négociées avec les États-Unis pour les fêtes de fin d'année. Selon Al Jazeera, Moscou l'avait acceptée le 14 décembre, à la demande, d'après plusieurs informations, de Donald Trump, et l'avait liée au respect de la trêve par l'Ukraine.\n\nLa Russie occupe environ **20 % du territoire ukrainien**, et les négociations américaines pour une paix durable avancent peu, selon Al Jazeera et la BBC.",
-      "citations": [
-        {
-          "texte": "Explosions à Kiev. La capitale est la cible d'attaques balistiques. Restez à l'abri !",
-          "auteur": "Vitali Klitschko, maire de Kyiv, sur Telegram",
-          "source": {
-            "nom": "Le Figaro (avec AFP) — Kiev : des explosions une heure après la fin de la trêve de Noël entre la Russie et l'Ukraine",
-            "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-fin-de-la-treve-de-noel-apres-48-heures-de-calme-relatif-sur-le-front-20261225",
-            "date": "2026-12-25"
-          }
-        }
-      ],
+      "citations": [],
       "candidats": [],
       "dossiers": [
         "guerre-ukraine"
@@ -55,8 +141,8 @@
         "page": "https://commons.wikimedia.org/wiki/File:Great_Lavra_Belltower_at_night_(Kyiv)_2014.jpg",
         "cadrage": 0.3
       },
-      "nouveau": true,
-      "edition_id": "2026-12-26-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-26-1155",
       "partie": "monde"
     },
     {
@@ -130,7 +216,7 @@
         "cadrage": 0.5
       },
       "nouveau": false,
-      "edition_id": "2026-12-26-0655",
+      "edition_id": "2026-12-26-1155",
       "partie": "monde"
     },
     {
@@ -172,8 +258,8 @@
         "page": "https://commons.wikimedia.org/wiki/File:Costanera_jose_asuncion_flores.jpg",
         "cadrage": 0.35
       },
-      "nouveau": true,
-      "edition_id": "2026-12-26-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-26-1155",
       "partie": "monde"
     },
     {
@@ -212,8 +298,8 @@
         }
       ],
       "publie_le": "2026-12-25T17:32:00+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-26-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-26-1155",
       "partie": "presidentielle"
     },
     {
@@ -314,7 +400,7 @@
       ],
       "publie_le": "2026-12-25T14:52:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-26-0655",
+      "edition_id": "2026-12-26-1155",
       "partie": "presidentielle"
     },
     {
@@ -412,7 +498,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:AvMalecon-LaHabanaCuba-04735.jpg"
       },
       "nouveau": false,
-      "edition_id": "2026-12-26-0655",
+      "edition_id": "2026-12-26-1155",
       "partie": "monde"
     },
     {
@@ -761,7 +847,7 @@
       ],
       "publie_le": "2026-12-24T14:03:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-26-0655",
+      "edition_id": "2026-12-26-1155",
       "partie": "presidentielle"
     },
     {
@@ -2833,43 +2919,6 @@
       "partie": "presidentielle"
     },
     {
-      "id": "2026-12-14-bresil-deces-raoni",
-      "rubrique": "monde",
-      "region": "Amériques",
-      "importance": 3,
-      "titre": "Brésil : mort du chef indigène Raoni, défenseur emblématique de l'Amazonie",
-      "chapo": "Le cacique kayapo Raoni Metuktire est mort lundi 14 décembre à 94 ans, a annoncé le ministre brésilien des Peuples indigènes.",
-      "resume": "Selon Le Figaro (AFP), le ministre brésilien chargé des peuples indigènes a annoncé la mort de Raoni Metuktire sur Instagram. Chef du peuple kayapo, il s'était fait connaître dans les années 1970 en militant contre la construction d'une route transamazonienne sous la dictature militaire (1964-1985).\n\nSon Institut avait révélé en septembre qu'il souffrait d'un cancer de l'appareil digestif et recevait des soins palliatifs à domicile ; il avait ensuite été hospitalisé dans le Mato Grosso pour une infection pulmonaire. Il avait participé en avril au Campement Terre Libre, la plus grande mobilisation indigène du Brésil, qui réunit chaque année à Brasilia des milliers de personnes.",
-      "pour_comprendre": "Raoni a effectué sa première tournée internationale en 1989, après avoir reçu le chanteur britannique Sting en Amazonie, ce qui a contribué à sa renommée mondiale. Il est resté une figure de la défense de la forêt amazonienne, menacée selon l'AFP par le changement climatique, la pollution des rivières et la déforestation.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "Le Figaro (AFP) — Brésil : décès du chef indigène Raoni, défenseur emblématique de l'Amazonie",
-          "url": "https://www.lefigaro.fr/international/bresil-deces-du-chef-indigene-raoni-defenseur-emblematique-de-l-amazonie-20261214",
-          "date": "2026-12-14"
-        },
-        {
-          "nom": "France 24 — Le chef Raoni, fervent défenseur de l'Amazonie au Brésil, est décédé",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261214-raoni-l-embl%C3%A9matique-chef-indig%C3%A8ne-br%C3%A9silien-est-d%C3%A9c%C3%A9d%C3%A9",
-          "date": "2026-12-14"
-        }
-      ],
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-14-bresil-deces-raoni.jpg",
-        "legende": "Raoni Metuktire à Paris, le 4 mai 2010",
-        "credit": "Photo : Nicolas Richoffer / Wikimedia Commons",
-        "licence": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Raoni_Metuktire_2010.jpg"
-      },
-      "publie_le": "2026-12-14T19:25:45+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-14-2000",
-      "partie": "monde"
-    },
-    {
       "id": "2026-12-14-budget-secu-49-3",
       "rubrique": "coulisses",
       "importance": 1,
@@ -3099,6 +3148,8 @@
   ],
   "onglets": {
     "monde": [
+      "2026-12-26-bresil-incendie-retraite",
+      "2026-12-26-tchad-boko-haram",
       "2026-12-26-ukraine-fin-treve",
       "2026-12-25-finlande-missile-russe",
       "2026-12-26-el-nino-bilans",
@@ -3106,9 +3157,26 @@
       "2026-12-25-kinshasa-inondations",
       "2026-12-25-cuba-trump-intervention",
       "2026-12-24-ukraine-treve-noel",
-      "2026-12-25-puces-chine-loi-trump",
+      "2026-12-25-puces-chine-loi-trump"
+    ],
+    "monde/Amériques": [
+      "2026-12-26-bresil-incendie-retraite",
+      "2026-12-26-el-nino-bilans",
+      "2026-12-25-cuba-trump-intervention",
       "2026-12-25-venezuela-seisme-bilan",
-      "2026-12-24-yemen-houthistes-taez"
+      "2026-12-24-el-nino-amerique-du-sud",
+      "2026-12-22-cuba-exercices-militaires",
+      "2026-12-20-cuba-trump-diaz-canel",
+      "2026-12-19-mangione-35-ans",
+      "2026-12-19-refugies-somaliens-expulsion",
+      "2026-12-17-trump-veto-epstein"
+    ],
+    "monde/Afrique": [
+      "2026-12-26-tchad-boko-haram",
+      "2026-12-25-kinshasa-inondations",
+      "2026-12-23-kenya-ebola-fin-epidemie",
+      "2026-12-21-soudan-nyala-drone",
+      "2026-12-20-soudan-nyala-drones"
     ],
     "monde/Europe": [
       "2026-12-26-ukraine-fin-treve",
@@ -3121,18 +3189,6 @@
       "2026-12-22-ukraine-cessez-le-feu-fetes",
       "2026-12-20-ukraine-pont-crimee",
       "2026-12-20-serbie-usine-prva-iskra"
-    ],
-    "monde/Amériques": [
-      "2026-12-26-el-nino-bilans",
-      "2026-12-25-cuba-trump-intervention",
-      "2026-12-25-venezuela-seisme-bilan",
-      "2026-12-24-el-nino-amerique-du-sud",
-      "2026-12-22-cuba-exercices-militaires",
-      "2026-12-20-cuba-trump-diaz-canel",
-      "2026-12-19-mangione-35-ans",
-      "2026-12-19-refugies-somaliens-expulsion",
-      "2026-12-17-trump-veto-epstein",
-      "2026-12-14-bresil-deces-raoni"
     ],
     "presidentielle": [
       "2026-12-26-riner-saint-ouen-guadeloupe",
@@ -3169,12 +3225,6 @@
       "2026-12-23-macron-liban-finul",
       "2026-12-22-eisenkot-trump",
       "2026-12-21-liban-port-beyrouth-arrestations"
-    ],
-    "monde/Afrique": [
-      "2026-12-25-kinshasa-inondations",
-      "2026-12-23-kenya-ebola-fin-epidemie",
-      "2026-12-21-soudan-nyala-drone",
-      "2026-12-20-soudan-nyala-drones"
     ],
     "positif": [
       "2026-12-24-ukraine-treve-noel",
