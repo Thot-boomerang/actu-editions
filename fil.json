@@ -1,9 +1,221 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-25T19:39:56+01:00",
+  "genere_le": "2026-12-26T06:41:29+01:00",
   "fenetre_jours": null,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2026-12-26-ukraine-fin-treve",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Ukraine : des missiles russes frappent Kyiv une heure après la fin de la trêve de Noël",
+      "chapo": "Le cessez-le-feu de 48 heures a pris fin vendredi 25 décembre à 23 h 01, heure de Kyiv. Peu après, des missiles balistiques ont visé la capitale ukrainienne ; Moscou avait refusé de prolonger la trêve.",
+      "resume": "Dans la nuit du vendredi 25 au samedi 26 décembre, **des missiles balistiques russes ont visé Kyiv**, un peu plus d'une heure après l'expiration de la trêve de Noël, à 23 h 01 heure de Kyiv (21 h 01 GMT). Des journalistes de l'AFP ont entendu au moins deux déflagrations.\n\nLe maire, Vitali Klitschko, a appelé les habitants à se mettre à l'abri et dit qu'une installation d'infrastructure avait été touchée. Selon l'administration militaire de la ville, citée par la BBC, **au moins 11 personnes sont blessées** et un immeuble de cinq étages est endommagé dans le quartier de Desnianski.\n\nL'eau est coupée sur toute la rive gauche du Dniepr et chez une partie des habitants de la rive droite, a précisé le maire. Il n'a pas dit combien de personnes sont touchées. Selon la BBC, de nombreux Kyiviens ont passé la nuit dans les stations de métro.\n\nPendant les 48 heures de trêve, **aucune frappe massive n'a été signalée**, mais chaque camp accuse l'autre de violations. Le ministère russe de la Défense dit en avoir compté 3 556 côté ukrainien ; les autorités de la région de Donetsk font état de deux morts dans des frappes russes. Aucun de ces chiffres n'est confirmé de façon indépendante.\n\nKyiv et ses partenaires européens demandaient une prolongation ; **Moscou a refusé**. Deux autres trêves de 48 heures sont prévues, pour le Nouvel An et pour le Noël orthodoxe du 7 janvier ; les sources ne donnent pas toutes les mêmes dates de début.",
+      "pour_comprendre": "La trêve de Noël est la première de trois pauses de 48 heures négociées avec les États-Unis pour les fêtes de fin d'année. Selon Al Jazeera, Moscou l'avait acceptée le 14 décembre, à la demande, d'après plusieurs informations, de Donald Trump, et l'avait liée au respect de la trêve par l'Ukraine.\n\nLa Russie occupe environ **20 % du territoire ukrainien**, et les négociations américaines pour une paix durable avancent peu, selon Al Jazeera et la BBC.",
+      "citations": [
+        {
+          "texte": "Explosions à Kiev. La capitale est la cible d'attaques balistiques. Restez à l'abri !",
+          "auteur": "Vitali Klitschko, maire de Kyiv, sur Telegram",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Kiev : des explosions une heure après la fin de la trêve de Noël entre la Russie et l'Ukraine",
+            "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-fin-de-la-treve-de-noel-apres-48-heures-de-calme-relatif-sur-le-front-20261225",
+            "date": "2026-12-25"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Kiev : des explosions une heure après la fin de la trêve de Noël entre la Russie et l'Ukraine",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-fin-de-la-treve-de-noel-apres-48-heures-de-calme-relatif-sur-le-front-20261225",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "BBC — Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Al Jazeera — Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-25T23:12:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-ukraine-fin-treve.jpg",
+        "legende": "Le clocher de la Laure des Grottes, à Kyiv, de nuit, en 2014 (photo d'illustration)",
+        "credit": "Photo : Benoît Prieur / Wikimedia Commons",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Great_Lavra_Belltower_at_night_(Kyiv)_2014.jpg",
+        "cadrage": 0.3
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-26-0655",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-25-finlande-missile-russe",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Finlande : après le missile russe abattu, un avion militaire russe soupçonné d'avoir violé l'espace aérien",
+      "chapo": "Le président finlandais ne voit aucun signe d'un acte délibéré contre son pays. Helsinki a convoqué l'ambassadeur de Russie ; l'OTAN et l'Union européenne dénoncent un « incident dangereux ».",
+      "resume": "Vendredi 25 décembre, le président finlandais Alexander Stubb a annoncé que l'engin abattu mercredi 23 décembre dans le centre du pays était **« très probablement un missile de croisière russe Kh-101 »**, chargé d'explosifs. Une enquête est en cours.\n\nMercredi 23 décembre, un objet sans pilote avait franchi la frontière orientale à 11 h 18, heure finlandaise. Des F/A-18 Hornet l'ont suivi pendant trente-cinq minutes avant de l'abattre, à une vingtaine de kilomètres au nord-est de Pihtipudas. Il n'y a pas eu de victime.\n\nSelon Alexander Stubb, rien ne permet de penser, « à ce stade », à un acte délibéré visant la Finlande, qui « ne fait face à aucune menace militaire directe ». Il juge l'incident « très grave et exceptionnel ».\n\nLa ministre des Affaires étrangères, Elina Valtonen, a **convoqué l'ambassadeur de Russie** vendredi 25 décembre. Le Premier ministre, Petteri Orpo, dit n'avoir reçu **aucune réponse de Moscou** ; le Kremlin avait déclaré jeudi 24 décembre ne pas vouloir commenter avant la fin d'une enquête, selon l'AFP.\n\nLe secrétaire général de l'OTAN, Mark Rutte, parle d'un « nouvel incident dangereux résultant de la guerre menée par la Russie contre l'Ukraine ». La cheffe de la diplomatie européenne, Kaja Kallas, dénonce une « nouvelle provocation irresponsable ». La France condamne « avec la plus grande fermeté » cette violation de l'espace aérien finlandais.\n\nVendredi 25 décembre au soir, **la Finlande a signalé une nouvelle violation présumée** de son espace aérien : un avion militaire russe, détecté au large de Porvoo, dans le golfe de Finlande. Le ministre de la Défense, Antti Häkkänen, annonce une enquête confiée aux gardes-frontières.",
+      "pour_comprendre": "Un **missile de croisière** est un missile qui vole à basse altitude jusqu'à sa cible. La Finlande, membre de l'OTAN, partage une frontière avec la Russie. Selon un spécialiste interrogé par la télévision finlandaise Yle, cité par franceinfo, c'est la première fois depuis la Seconde Guerre mondiale qu'un objet est abattu dans son espace aérien.\n\nLe Figaro note que l'OTAN et l'Europe réagissent avec prudence : il est difficile de prouver l'intention de Moscou à chaque incident.",
+      "citations": [
+        {
+          "texte": "L'objet qui a violé notre espace aérien le mercredi 23 décembre était très probablement un missile de croisière russe Kh-101 et contenait des explosifs",
+          "auteur": "Alexander Stubb, président de la Finlande",
+          "source": {
+            "nom": "20 Minutes (avec AFP) — L'engin volant abattu en Finlande serait « probablement » un missile russe",
+            "url": "https://www.20minutes.fr/monde/4272099-20261225-engin-volant-abattu-finlande-probablement-missile-russe-charge-explosifs-selon-helsinki",
+            "date": "2026-12-25"
+          }
+        },
+        {
+          "texte": "Nous prenons très au sérieux cette violation présumée de notre territoire et une enquête a été immédiatement ouverte",
+          "auteur": "Antti Häkkänen, ministre finlandais de la Défense",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Un avion militaire russe soupçonné d'avoir violé l'espace aérien finlandais le soir de Noël",
+            "url": "https://www.lefigaro.fr/international/un-avion-militaire-russe-soupconne-d-avoir-viole-l-espace-aerien-finlandais-le-soir-de-noel-deux-jours-apres-un-premier-incident-20261225",
+            "date": "2026-12-25"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Ce que l'on sait de l'engin volant abattu en Finlande",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ce-que-l-on-sait-de-l-engin-volant-abattu-en-finlande-decrit-comme-etant-tres-probablement-un-missile-de-croisiere-russe-transportant-des-explosifs_8344322.html",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "20 Minutes (avec AFP) — L'engin volant abattu en Finlande serait « probablement » un missile russe",
+          "url": "https://www.20minutes.fr/monde/4272099-20261225-engin-volant-abattu-finlande-probablement-missile-russe-charge-explosifs-selon-helsinki",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Le Figaro — Missile russe intercepté en Finlande : l'Otan et l'Europe dénoncent, mais réagissent avec prudence (début lu)",
+          "url": "https://www.lefigaro.fr/international/missile-russe-intercepte-en-finlande-l-otan-et-l-europe-denoncent-mais-reagissent-avec-prudence-20261225",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Un avion militaire russe soupçonné d'avoir violé l'espace aérien finlandais le soir de Noël",
+          "url": "https://www.lefigaro.fr/international/un-avion-militaire-russe-soupconne-d-avoir-viole-l-espace-aerien-finlandais-le-soir-de-noel-deux-jours-apres-un-premier-incident-20261225",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "BBC — Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+          "date": "2026-12-25"
+        }
+      ],
+      "publie_le": "2026-12-25T22:51:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-25-finlande-missile-russe.jpg",
+        "legende": "Un F/A-18 Hornet de l'armée de l'air finlandaise en vol, en 2025 (photo d'illustration)",
+        "credit": "Photo : U.S. Air National Guard photo by Airman 1st Class Bridget Rossignol / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_(9124237).jpg",
+        "cadrage": 0.5
+      },
+      "nouveau": false,
+      "edition_id": "2026-12-26-0655",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-26-el-nino-bilans",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 2,
+      "titre": "El Niño : 28 morts au Paraguay, 17 en Équateur, les bilans s'alourdissent en Amérique du Sud",
+      "chapo": "Le fleuve Paraguay a dépassé à Asunción un record de 1983, et des pluies sont encore attendues. En Équateur, des glissements de terrain ont fait au moins 17 morts dans la province d'Esmeraldas.",
+      "resume": "Au Paraguay, **28 personnes sont mortes depuis le 8 décembre**, dont 13 directement à cause de la tempête de ce jour-là et 15 de façon indirecte (noyade, électrocution, effondrement), a indiqué à l'AFP Manuel Rodríguez, commandant des Forces militaires chargé des secours.\n\nJeudi 24 décembre à 21 h, heure locale, le fleuve Paraguay a atteint **9,02 mètres à Asunción**, un centimètre de plus que le précédent record, de mai 1983. Plus de 45 600 familles sont touchées et 56 355 personnes sont hébergées dans la capitale.\n\nLe président Pedro Alliana a décrété mercredi 23 décembre l'état de « catastrophe climatique ». De nouvelles pluies sont attendues samedi 26 et dimanche 27 décembre, puis le premier week-end de janvier.\n\nEn Équateur, de fortes pluies ont provoqué inondations et glissements de terrain dans la province d'Esmeraldas : **au moins 17 morts**, selon le ministre Roberto Luque. Le maire élu de la ville d'Esmeraldas parle d'une situation qui « dépasse les capacités locales ».\n\nAu Pérou, franceinfo compte au moins 86 morts dans deux coulées de boue.",
+      "pour_comprendre": "**El Niño** est un réchauffement de l'eau dans une partie du Pacifique, qui modifie la météo dans de nombreuses régions du monde. Selon l'Organisation météorologique mondiale, citée par Al Jazeera, celui de cette année est le plus fort depuis le début des relevés modernes, en 1950.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Au moins 28 morts au Paraguay dans des inondations provoquées par le phénomène El Niño",
+          "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-28-morts-au-paraguay-dans-des-inondations-provoquees-par-le-phenomene-el-nino_8344538.html",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Crue record du fleuve Paraguay à Asunción, le bilan des intempéries liées à El Niño s'alourdit à 28 morts",
+          "url": "https://www.lefigaro.fr/international/crue-record-du-fleuve-paraguay-a-asuncion-le-bilan-des-intemperies-liees-a-el-nino-s-alourdit-a-28-morts-20261225",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Al Jazeera — 17 dead in Ecuador after El Nino-linked floods and landslides",
+          "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-25T22:11:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-el-nino-bilans.jpg",
+        "legende": "L'avenue Costanera, à Asunción, au Paraguay, en 2016 (photo d'illustration)",
+        "credit": "Photo : Iamlatin / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Costanera_jose_asuncion_flores.jpg",
+        "cadrage": 0.35
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-26-0655",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-26-riner-saint-ouen-guadeloupe",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Teddy Riner sépare deux hommes dans la rue à Saint-Ouen, avant son premier meeting en Guadeloupe",
+      "chapo": "Une vidéo montre le judoka, candidat à la présidentielle, s'interposer dans une bagarre. Il confirme la scène et se rend samedi 26 décembre en Guadeloupe pour son premier meeting.",
+      "resume": "« Calme-toi. » Vendredi 25 décembre, une vidéo publiée par le blogueur Aqababe montre **Teddy Riner séparer deux hommes** qui se battent dans une rue de Saint-Ouen (Seine-Saint-Denis). Le judoka en ceinture un, l'emmène à l'écart, puis demande : « C'est bon les gars ? », rapportent Le Figaro et 20 Minutes.\n\nSelon le blogueur, les deux hommes lui étaient inconnus. Des internautes ont évoqué une mise en scène ; **le candidat a confirmé que la séquence était réelle**, sur X : « Je ne savais pas que j'étais filmé. »\n\nIl ajoute : « on n'assiste pas à la violence sans rien faire : on calme le jeu, on s'interpose quand il le faut ». Et fixe son cap : « apaiser, réconcilier, rassembler les Français ».\n\nTeddy Riner revient dans la campagne après plusieurs semaines de silence, selon Le Figaro. Il est attendu en Guadeloupe **samedi 26 décembre**, pour son premier meeting. Son slogan : « La France qu'on veut ».",
+      "pour_comprendre": "Teddy Riner, quintuple champion olympique de judo, s'est déclaré candidat à la présidentielle de 2027. Le premier tour aura lieu le 11 avril 2027, le second le 25 avril, selon l'Élysée.",
+      "citations": [
+        {
+          "texte": "Dans mes valeurs, dans mon éducation, sur le tatami comme dans la vie de tous les jours, on n'assiste pas à la violence sans rien faire : on calme le jeu, on s'interpose quand il le faut",
+          "auteur": "Teddy Riner, candidat à la présidentielle, sur X",
+          "source": {
+            "nom": "Le Figaro — « C'est bon les gars ? » : Teddy Riner s'interpose en pleine rue à Saint-Ouen pour stopper une bagarre",
+            "url": "https://www.lefigaro.fr/elections/presidentielles/c-est-bon-les-gars-teddy-riner-s-interpose-en-pleine-rue-a-saint-ouen-pour-stopper-une-bagarre-20261225",
+            "date": "2026-12-25"
+          }
+        }
+      ],
+      "candidats": [
+        "teddy-riner"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro — « C'est bon les gars ? » : Teddy Riner s'interpose en pleine rue à Saint-Ouen pour stopper une bagarre",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/c-est-bon-les-gars-teddy-riner-s-interpose-en-pleine-rue-a-saint-ouen-pour-stopper-une-bagarre-20261225",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "20 Minutes — Teddy Riner s'interpose dans une bagarre de rue à Saint-Ouen",
+          "url": "https://www.20minutes.fr/arts-stars/insolite/4272110-20261225-savais-filme-teddy-riner-interpose-bagarre-rue-saint-ouen",
+          "date": "2026-12-25"
+        }
+      ],
+      "publie_le": "2026-12-25T17:32:00+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-26-0655",
+      "partie": "presidentielle"
+    },
     {
       "id": "2026-12-25-ormuz-navires-chinois",
       "rubrique": "monde",
@@ -51,8 +263,8 @@
         "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_from_35%2C000_Feet.jpg",
         "cadrage": 0.75
       },
-      "nouveau": true,
-      "edition_id": "2026-12-25-1955",
+      "nouveau": false,
+      "edition_id": "2026-12-26-0655",
       "partie": "monde"
     },
     {
@@ -101,64 +313,9 @@
         }
       ],
       "publie_le": "2026-12-25T14:52:00+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-25-1955",
+      "nouveau": false,
+      "edition_id": "2026-12-26-0655",
       "partie": "presidentielle"
-    },
-    {
-      "id": "2026-12-25-finlande-missile-russe",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 1,
-      "titre": "Finlande : l'engin abattu le 23 décembre était « probablement » un missile russe chargé d'explosifs",
-      "chapo": "Le président finlandais ne voit aucun signe d'un acte délibéré contre son pays. Helsinki a convoqué l'ambassadeur de Russie ; l'OTAN et l'Union européenne dénoncent un « incident dangereux ».",
-      "resume": "Vendredi 25 décembre, le président finlandais Alexander Stubb a annoncé que l'engin abattu mercredi 23 décembre dans le centre du pays était **« très probablement un missile de croisière russe Kh-101 »**, chargé d'explosifs. Une enquête est en cours.\n\nMercredi 23 décembre, un objet sans pilote avait franchi la frontière orientale à 11 h 18, heure finlandaise. Des F/A-18 Hornet l'ont suivi pendant trente-cinq minutes avant de l'abattre, à une vingtaine de kilomètres au nord-est de Pihtipudas. Il n'y a pas eu de victime.\n\nSelon Alexander Stubb, rien ne permet de penser, « à ce stade », à un acte délibéré visant la Finlande, qui « ne fait face à aucune menace militaire directe ». Il juge l'incident « très grave et exceptionnel ».\n\nLa ministre des Affaires étrangères, Elina Valtonen, a **convoqué l'ambassadeur de Russie** vendredi 25 décembre. Le Premier ministre, Petteri Orpo, dit n'avoir reçu **aucune réponse de Moscou** ; le Kremlin avait déclaré jeudi 24 décembre ne pas vouloir commenter avant la fin d'une enquête, selon l'AFP.\n\nLe secrétaire général de l'OTAN, Mark Rutte, parle d'un « nouvel incident dangereux résultant de la guerre menée par la Russie contre l'Ukraine ». La cheffe de la diplomatie européenne, Kaja Kallas, dénonce une « nouvelle provocation irresponsable ». La France condamne « avec la plus grande fermeté » cette violation de l'espace aérien finlandais.",
-      "pour_comprendre": "Un **missile de croisière** est un missile qui vole à basse altitude jusqu'à sa cible. La Finlande, membre de l'OTAN, partage une frontière avec la Russie. Selon un spécialiste interrogé par la télévision finlandaise Yle, cité par franceinfo, c'est la première fois depuis la Seconde Guerre mondiale qu'un objet est abattu dans son espace aérien.\n\nLe Figaro note que l'OTAN et l'Europe réagissent avec prudence : il est difficile de prouver l'intention de Moscou à chaque incident.",
-      "citations": [
-        {
-          "texte": "L'objet qui a violé notre espace aérien le mercredi 23 décembre était très probablement un missile de croisière russe Kh-101 et contenait des explosifs",
-          "auteur": "Alexander Stubb, président de la Finlande",
-          "source": {
-            "nom": "20 Minutes (avec AFP) — L'engin volant abattu en Finlande serait « probablement » un missile russe",
-            "url": "https://www.20minutes.fr/monde/4272099-20261225-engin-volant-abattu-finlande-probablement-missile-russe-charge-explosifs-selon-helsinki",
-            "date": "2026-12-25"
-          }
-        }
-      ],
-      "candidats": [],
-      "dossiers": [
-        "guerre-ukraine"
-      ],
-      "sources": [
-        {
-          "nom": "franceinfo — Ce que l'on sait de l'engin volant abattu en Finlande",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ce-que-l-on-sait-de-l-engin-volant-abattu-en-finlande-decrit-comme-etant-tres-probablement-un-missile-de-croisiere-russe-transportant-des-explosifs_8344322.html",
-          "date": "2026-12-25"
-        },
-        {
-          "nom": "20 Minutes (avec AFP) — L'engin volant abattu en Finlande serait « probablement » un missile russe",
-          "url": "https://www.20minutes.fr/monde/4272099-20261225-engin-volant-abattu-finlande-probablement-missile-russe-charge-explosifs-selon-helsinki",
-          "date": "2026-12-25"
-        },
-        {
-          "nom": "Le Figaro — Missile russe intercepté en Finlande : l'Otan et l'Europe dénoncent, mais réagissent avec prudence (début lu)",
-          "url": "https://www.lefigaro.fr/international/missile-russe-intercepte-en-finlande-l-otan-et-l-europe-denoncent-mais-reagissent-avec-prudence-20261225",
-          "date": "2026-12-25"
-        }
-      ],
-      "publie_le": "2026-12-25T13:43:00+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-25-finlande-missile-russe.jpg",
-        "legende": "Un F/A-18 Hornet de l'armée de l'air finlandaise en vol, en 2025 (photo d'illustration)",
-        "credit": "Photo : U.S. Air National Guard photo by Airman 1st Class Bridget Rossignol / Wikimedia Commons",
-        "licence": "domaine public",
-        "page": "https://commons.wikimedia.org/wiki/File:Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_(9124237).jpg",
-        "cadrage": 0.5
-      },
-      "nouveau": true,
-      "edition_id": "2026-12-25-1955",
-      "partie": "monde"
     },
     {
       "id": "2026-12-25-kinshasa-inondations",
@@ -195,7 +352,7 @@
         "cadrage": 0.5
       },
       "nouveau": false,
-      "edition_id": "2026-12-25-1955",
+      "edition_id": "2026-12-26-0655",
       "partie": "monde"
     },
     {
@@ -255,7 +412,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:AvMalecon-LaHabanaCuba-04735.jpg"
       },
       "nouveau": false,
-      "edition_id": "2026-12-25-1955",
+      "edition_id": "2026-12-26-0655",
       "partie": "monde"
     },
     {
@@ -604,7 +761,7 @@
       ],
       "publie_le": "2026-12-24T14:03:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-25-1955",
+      "edition_id": "2026-12-26-0655",
       "partie": "presidentielle"
     },
     {
@@ -1372,47 +1529,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-23-glucksmann-ralliements-noel",
-      "rubrique": "campagne",
-      "importance": 2,
-      "titre": "Raphaël Glucksmann enchaîne les ralliements avant la pause de Noël",
-      "chapo": "Après Bernard Cazeneuve le 18 décembre et Amine Kessaci le 22, le candidat soutenu par le Parti socialiste veut réduire l'écart avec les favoris dès la rentrée.",
-      "resume": "À Marseille, mardi 22 décembre, **Amine Kessaci a rallié Raphaël Glucksmann**. Cet élu engagé contre le narcotrafic avait annoncé la veille quitter Les Écologistes, dont il était l'un des porte-parole, en désaccord avec leur accord avec La France insoumise (LFI).\n\nLe **18 décembre, l'ancien Premier ministre socialiste Bernard Cazeneuve** avait déjà apporté son soutien à l'eurodéputé. « Je suis en soutien, en aide d'un candidat qui est sur la bonne orientation » et « que je veux voir gagner », a-t-il dit lors d'une conférence de presse commune.\n\nSelon franceinfo, la campagne a eu du mal à s'enclencher après la large victoire de Raphaël Glucksmann à la primaire du bloc socialiste, en octobre. L'une des chevilles ouvrières évoque « un flottement post-victoire ».\n\nSes soutiens voulaient aussi l'installer comme **le troisième homme de la campagne**, derrière Marine Le Pen et Jean-Luc Mélenchon et devant Édouard Philippe. Un cadre de l'équipe concède : « La stratégie d'être devant Edouard Philippe avant Noël a été payante, mais on n'avait pas anticipé David Lisnard. »",
-      "pour_comprendre": "Raphaël Glucksmann, eurodéputé, est le candidat du Parti socialiste (PS) et de Place publique. Les Écologistes, eux, ont conclu un accord avec La France insoumise pour soutenir Jean-Luc Mélenchon.",
-      "citations": [
-        {
-          "texte": "La stratégie d'être devant Edouard Philippe avant Noël a été payante, mais on n'avait pas anticipé David Lisnard",
-          "auteur": "un cadre de la campagne de Raphaël Glucksmann",
-          "source": {
-            "nom": "franceinfo — « La dynamique est de notre côté » : la campagne de Raphaël Glucksmann peut-elle décoller après les ralliements d'Amine Kessaci et Bernard Cazeneuve ?",
-            "url": "https://www.franceinfo.fr/elections/la-dynamique-est-de-notre-cote-la-campagne-de-raphael-glucksmann-peut-elle-decoller-apres-les-ralliements-d-amine-kessaci-et-bernard-cazeneuve_8340086.html",
-            "date": "2026-12-23"
-          }
-        }
-      ],
-      "candidats": [
-        "raphael-glucksmann",
-        "bernard-cazeneuve"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — « La dynamique est de notre côté » : la campagne de Raphaël Glucksmann peut-elle décoller après les ralliements d'Amine Kessaci et Bernard Cazeneuve ?",
-          "url": "https://www.franceinfo.fr/elections/la-dynamique-est-de-notre-cote-la-campagne-de-raphael-glucksmann-peut-elle-decoller-apres-les-ralliements-d-amine-kessaci-et-bernard-cazeneuve_8340086.html",
-          "date": "2026-12-23"
-        },
-        {
-          "nom": "LCP — À ses côtés à Marseille, Amine Kessaci annonce son ralliement à la candidature de Raphaël Glucksmann",
-          "url": "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael",
-          "date": "2026-12-22"
-        }
-      ],
-      "publie_le": "2026-12-23T05:57:28+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-23-1955",
-      "partie": "presidentielle"
-    },
-    {
       "id": "2026-12-21-serbie-explosion-usine",
       "rubrique": "monde",
       "region": "Europe",
@@ -2107,55 +2223,6 @@
       "publie_le": "2026-12-19T21:14:39+01:00",
       "nouveau": false,
       "edition_id": "2026-12-20-1155",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-19-roumanie-navires-mer-noire",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 1,
-      "titre": "Mer Noire : la Roumanie accuse la Russie d'avoir frappé trois cargos avec des drones",
-      "chapo": "Trois navires marchands ont été touchés vendredi 18 décembre près du port roumain de Sulina. Le capitaine de l'un d'eux reste porté disparu. Moscou nie viser les navires marchands.",
-      "resume": "Un cargo en feu, un capitaine que son second a vu se jeter à l'eau pour fuir les flammes, et toujours pas de nouvelles de lui : c'est ce que rapporte la BBC sur le navire le plus touché, l'Oris Sofi, dont le capitaine est turc. Trois cargos ont été frappés vendredi 18 décembre par des drones, près de Sulina, dans l'ouest de la mer Noire, à proximité de la frontière ukrainienne.\n\nSamedi 19 décembre, le président roumain Nicusor Dan a désigné la Russie : « Il n'y a absolument aucun doute : il s'agit d'une agression russe contre des navires commerciaux », a-t-il dit, disant disposer de « preuves scientifiques issues de l'examen des débris de drone ». D'après la BBC, il situe le départ des drones en Crimée. Samedi 19 décembre, un F-16 roumain a abattu un drone dans l'espace aérien du pays.\n\nEmmanuel Macron et le président du Conseil européen, Antonio Costa, ont condamné les attaques. Selon la BBC, dix-huit navires marchands ont été touchés dans la zone ces derniers temps. La Russie dit ne pas viser les navires marchands ; elle affirme cibler ceux qui livrent des armes à l'Ukraine, selon la BBC.",
-      "pour_comprendre": "La mer Noire est la route par laquelle l'Ukraine exporte ses céréales et son huile de tournesol. La Roumanie, qui partage 614 km de frontière avec l'Ukraine, est membre de l'Otan, l'alliance militaire occidentale. Jusqu'ici, Bucarest hésitait à accuser Moscou directement ; l'Otan a renforcé sa surveillance de la zone depuis octobre, selon la BBC. Vendredi 18 décembre, huit pays, dont la France, le Royaume-Uni et l'Allemagne, ont demandé un cessez-le-feu pour le trafic maritime en mer Noire.",
-      "citations": [
-        {
-          "texte": "Il n'y a absolument aucun doute : il s'agit d'une agression russe contre des navires commerciaux",
-          "auteur": "Nicusor Dan, président de la Roumanie",
-          "source": {
-            "nom": "franceinfo — Trois navires marchands attaqués par des drones en mer Noire, la Roumanie accuse Moscou",
-            "url": "https://www.franceinfo.fr/monde/europe/trois-navires-marchands-attaques-par-des-drones-en-mer-noire-la-roumanie-accuse-moscou_8336589.html",
-            "date": "2026-12-19"
-          }
-        }
-      ],
-      "candidats": [],
-      "dossiers": [
-        "guerre-ukraine"
-      ],
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-19-roumanie-navires-mer-noire.jpg",
-        "legende": "Le Danube à Sulina, port roumain à l'embouchure du fleuve sur la mer Noire, en 2012 (photo d'archives)",
-        "credit": "Photo : Nenea hartia / Wikimedia Commons",
-        "licence": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Danube_in_Sulina%2C_Romania.12.jpg"
-      },
-      "sources": [
-        {
-          "nom": "franceinfo — Trois navires marchands attaqués par des drones en mer Noire, la Roumanie accuse Moscou",
-          "url": "https://www.franceinfo.fr/monde/europe/trois-navires-marchands-attaques-par-des-drones-en-mer-noire-la-roumanie-accuse-moscou_8336589.html",
-          "date": "2026-12-19"
-        },
-        {
-          "nom": "BBC — Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
-          "date": "2026-12-19"
-        }
-      ],
-      "publie_le": "2026-12-19T15:46:43+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-19-1955",
       "partie": "monde"
     },
     {
@@ -3032,16 +3099,64 @@
   ],
   "onglets": {
     "monde": [
-      "2026-12-25-ormuz-navires-chinois",
+      "2026-12-26-ukraine-fin-treve",
       "2026-12-25-finlande-missile-russe",
+      "2026-12-26-el-nino-bilans",
+      "2026-12-25-ormuz-navires-chinois",
       "2026-12-25-kinshasa-inondations",
       "2026-12-25-cuba-trump-intervention",
       "2026-12-24-ukraine-treve-noel",
       "2026-12-25-puces-chine-loi-trump",
       "2026-12-25-venezuela-seisme-bilan",
-      "2026-12-24-yemen-houthistes-taez",
-      "2026-12-24-macron-iran-actions-hostiles",
-      "2026-12-24-pakistan-attentat-funerailles"
+      "2026-12-24-yemen-houthistes-taez"
+    ],
+    "monde/Europe": [
+      "2026-12-26-ukraine-fin-treve",
+      "2026-12-25-finlande-missile-russe",
+      "2026-12-24-ukraine-treve-noel",
+      "2026-12-23-ukraine-zaporijjia-ponts",
+      "2026-12-23-finlande-objet-volant",
+      "2026-12-23-espagne-eurovision",
+      "2026-12-21-serbie-explosion-usine",
+      "2026-12-22-ukraine-cessez-le-feu-fetes",
+      "2026-12-20-ukraine-pont-crimee",
+      "2026-12-20-serbie-usine-prva-iskra"
+    ],
+    "monde/Amériques": [
+      "2026-12-26-el-nino-bilans",
+      "2026-12-25-cuba-trump-intervention",
+      "2026-12-25-venezuela-seisme-bilan",
+      "2026-12-24-el-nino-amerique-du-sud",
+      "2026-12-22-cuba-exercices-militaires",
+      "2026-12-20-cuba-trump-diaz-canel",
+      "2026-12-19-mangione-35-ans",
+      "2026-12-19-refugies-somaliens-expulsion",
+      "2026-12-17-trump-veto-epstein",
+      "2026-12-14-bresil-deces-raoni"
+    ],
+    "presidentielle": [
+      "2026-12-26-riner-saint-ouen-guadeloupe",
+      "2026-12-25-hollande-video-noel",
+      "2026-12-25-lisieux-reactions",
+      "2026-12-24-dates-surcout-jeunes",
+      "2026-12-25-lisnard-hlm-delinquants",
+      "2026-12-24-le-pen-cassation-dates",
+      "2026-12-24-noel-dinde-candidats",
+      "2026-12-24-procuration-vacances",
+      "2026-12-20-dates-presidentielle-decision",
+      "2026-12-23-budget-rn-conseil-constitutionnel"
+    ],
+    "presidentielle/campagne": [
+      "2026-12-26-riner-saint-ouen-guadeloupe",
+      "2026-12-25-hollande-video-noel",
+      "2026-12-25-lisieux-reactions",
+      "2026-12-24-dates-surcout-jeunes",
+      "2026-12-24-le-pen-cassation-dates",
+      "2026-12-24-noel-dinde-candidats",
+      "2026-12-24-procuration-vacances",
+      "2026-12-20-dates-presidentielle-decision",
+      "2026-12-23-budget-rn-conseil-constitutionnel",
+      "2026-12-23-lisnard-pannier-runacher"
     ],
     "monde/Moyen-Orient": [
       "2026-12-25-ormuz-navires-chinois",
@@ -3055,58 +3170,11 @@
       "2026-12-22-eisenkot-trump",
       "2026-12-21-liban-port-beyrouth-arrestations"
     ],
-    "presidentielle": [
-      "2026-12-25-hollande-video-noel",
-      "2026-12-25-lisieux-reactions",
-      "2026-12-24-dates-surcout-jeunes",
-      "2026-12-25-lisnard-hlm-delinquants",
-      "2026-12-24-le-pen-cassation-dates",
-      "2026-12-24-noel-dinde-candidats",
-      "2026-12-24-procuration-vacances",
-      "2026-12-20-dates-presidentielle-decision",
-      "2026-12-23-budget-rn-conseil-constitutionnel",
-      "2026-12-23-lisnard-pannier-runacher"
-    ],
-    "presidentielle/campagne": [
-      "2026-12-25-hollande-video-noel",
-      "2026-12-25-lisieux-reactions",
-      "2026-12-24-dates-surcout-jeunes",
-      "2026-12-24-le-pen-cassation-dates",
-      "2026-12-24-noel-dinde-candidats",
-      "2026-12-24-procuration-vacances",
-      "2026-12-20-dates-presidentielle-decision",
-      "2026-12-23-budget-rn-conseil-constitutionnel",
-      "2026-12-23-lisnard-pannier-runacher",
-      "2026-12-23-glucksmann-ralliements-noel"
-    ],
-    "monde/Europe": [
-      "2026-12-25-finlande-missile-russe",
-      "2026-12-24-ukraine-treve-noel",
-      "2026-12-23-ukraine-zaporijjia-ponts",
-      "2026-12-23-finlande-objet-volant",
-      "2026-12-23-espagne-eurovision",
-      "2026-12-21-serbie-explosion-usine",
-      "2026-12-22-ukraine-cessez-le-feu-fetes",
-      "2026-12-20-ukraine-pont-crimee",
-      "2026-12-20-serbie-usine-prva-iskra",
-      "2026-12-19-roumanie-navires-mer-noire"
-    ],
     "monde/Afrique": [
       "2026-12-25-kinshasa-inondations",
       "2026-12-23-kenya-ebola-fin-epidemie",
       "2026-12-21-soudan-nyala-drone",
       "2026-12-20-soudan-nyala-drones"
-    ],
-    "monde/Amériques": [
-      "2026-12-25-cuba-trump-intervention",
-      "2026-12-25-venezuela-seisme-bilan",
-      "2026-12-24-el-nino-amerique-du-sud",
-      "2026-12-22-cuba-exercices-militaires",
-      "2026-12-20-cuba-trump-diaz-canel",
-      "2026-12-19-mangione-35-ans",
-      "2026-12-19-refugies-somaliens-expulsion",
-      "2026-12-17-trump-veto-epstein",
-      "2026-12-14-bresil-deces-raoni"
     ],
     "positif": [
       "2026-12-24-ukraine-treve-noel",

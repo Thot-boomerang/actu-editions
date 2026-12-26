@@ -1,0 +1,503 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-0655",
+  "creneau": "0655",
+  "publie_le": "2026-12-26T06:40:00+01:00",
+  "titre_edition": "Le point du matin",
+  "notification": {
+    "titre": "Kyiv visée par des missiles après la trêve",
+    "texte": "Des missiles russes ont frappé la capitale ukrainienne juste après la fin du cessez-le-feu de Noël.",
+    "presidentielle": "Le champion de judo, candidat à la présidentielle, est attendu en Guadeloupe samedi 26 décembre.",
+    "monde": "Des missiles russes ont frappé la capitale ukrainienne juste après la fin du cessez-le-feu de Noël."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-26-0655-1",
+      "rubrique": "monde",
+      "titre": "Kyiv visée par des missiles après la trêve",
+      "texte": "Des missiles russes ont frappé la capitale ukrainienne juste après la fin du cessez-le-feu de Noël.",
+      "article_id": "2026-12-26-ukraine-fin-treve"
+    },
+    {
+      "id": "2026-12-26-0655-2",
+      "rubrique": "presidentielle",
+      "titre": "Riner tient son premier meeting",
+      "texte": "Le champion de judo, candidat à la présidentielle, est attendu en Guadeloupe samedi 26 décembre.",
+      "article_id": "2026-12-26-riner-saint-ouen-guadeloupe"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Ukraine : Kyiv frappée après la trêve",
+      "texte": "Des missiles balistiques russes ont visé Kyiv une heure après la fin de la trêve de Noël. Au moins 11 blessés, eau coupée sur la rive gauche. Moscou avait refusé de prolonger le cessez-le-feu.",
+      "article_id": "2026-12-26-ukraine-fin-treve",
+      "date": "2026-12-25T23:12:00+01:00"
+    },
+    {
+      "titre": "Riner sépare deux hommes dans la rue",
+      "texte": "Le candidat Teddy Riner confirme la vidéo où il s'interpose dans une bagarre à Saint-Ouen. Il tient son premier meeting en Guadeloupe samedi 26 décembre.",
+      "article_id": "2026-12-26-riner-saint-ouen-guadeloupe",
+      "date": "2026-12-25T17:32:00+01:00"
+    },
+    {
+      "titre": "Finlande : un avion russe soupçonné",
+      "texte": "Deux jours après le missile abattu, Helsinki soupçonne un avion militaire russe d'avoir violé son espace aérien au large de Porvoo, vendredi 25 décembre au soir. Une enquête est ouverte.",
+      "article_id": "2026-12-25-finlande-missile-russe",
+      "date": "2026-12-25T22:51:00+01:00"
+    },
+    {
+      "titre": "Hollande relaie une vidéo de Noël",
+      "texte": "François Hollande a partagé une vidéo faite avec l'IA, qui finit sur « En 2027, travaillons ensemble pour un meilleur futur ». Il ne s'est pas déclaré candidat.",
+      "article_id": "2026-12-25-hollande-video-noel",
+      "date": "2026-12-25T14:52:00+01:00"
+    },
+    {
+      "titre": "El Niño : des bilans qui s'alourdissent",
+      "texte": "28 morts au Paraguay, où le fleuve bat un record de 1983, et au moins 17 en Équateur. Au Pérou, franceinfo compte au moins 86 morts dans deux coulées de boue.",
+      "article_id": "2026-12-26-el-nino-bilans",
+      "date": "2026-12-25T22:11:00+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-26-riner-saint-ouen-guadeloupe",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Teddy Riner sépare deux hommes dans la rue à Saint-Ouen, avant son premier meeting en Guadeloupe",
+      "chapo": "Une vidéo montre le judoka, candidat à la présidentielle, s'interposer dans une bagarre. Il confirme la scène et se rend samedi 26 décembre en Guadeloupe pour son premier meeting.",
+      "resume": "« Calme-toi. » Vendredi 25 décembre, une vidéo publiée par le blogueur Aqababe montre **Teddy Riner séparer deux hommes** qui se battent dans une rue de Saint-Ouen (Seine-Saint-Denis). Le judoka en ceinture un, l'emmène à l'écart, puis demande : « C'est bon les gars ? », rapportent Le Figaro et 20 Minutes.\n\nSelon le blogueur, les deux hommes lui étaient inconnus. Des internautes ont évoqué une mise en scène ; **le candidat a confirmé que la séquence était réelle**, sur X : « Je ne savais pas que j'étais filmé. »\n\nIl ajoute : « on n'assiste pas à la violence sans rien faire : on calme le jeu, on s'interpose quand il le faut ». Et fixe son cap : « apaiser, réconcilier, rassembler les Français ».\n\nTeddy Riner revient dans la campagne après plusieurs semaines de silence, selon Le Figaro. Il est attendu en Guadeloupe **samedi 26 décembre**, pour son premier meeting. Son slogan : « La France qu'on veut ».",
+      "pour_comprendre": "Teddy Riner, quintuple champion olympique de judo, s'est déclaré candidat à la présidentielle de 2027. Le premier tour aura lieu le 11 avril 2027, le second le 25 avril, selon l'Élysée.",
+      "citations": [
+        {
+          "texte": "Dans mes valeurs, dans mon éducation, sur le tatami comme dans la vie de tous les jours, on n'assiste pas à la violence sans rien faire : on calme le jeu, on s'interpose quand il le faut",
+          "auteur": "Teddy Riner, candidat à la présidentielle, sur X",
+          "source": {
+            "nom": "Le Figaro — « C'est bon les gars ? » : Teddy Riner s'interpose en pleine rue à Saint-Ouen pour stopper une bagarre",
+            "url": "https://www.lefigaro.fr/elections/presidentielles/c-est-bon-les-gars-teddy-riner-s-interpose-en-pleine-rue-a-saint-ouen-pour-stopper-une-bagarre-20261225",
+            "date": "2026-12-25"
+          }
+        }
+      ],
+      "candidats": [
+        "teddy-riner"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro — « C'est bon les gars ? » : Teddy Riner s'interpose en pleine rue à Saint-Ouen pour stopper une bagarre",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/c-est-bon-les-gars-teddy-riner-s-interpose-en-pleine-rue-a-saint-ouen-pour-stopper-une-bagarre-20261225",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "20 Minutes — Teddy Riner s'interpose dans une bagarre de rue à Saint-Ouen",
+          "url": "https://www.20minutes.fr/arts-stars/insolite/4272110-20261225-savais-filme-teddy-riner-interpose-bagarre-rue-saint-ouen",
+          "date": "2026-12-25"
+        }
+      ],
+      "publie_le": "2026-12-25T17:32:00+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-25-hollande-video-noel",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "François Hollande relaie une vidéo de Noël qui ressemble à un clip de campagne",
+      "chapo": "Réalisée avec l'intelligence artificielle, elle parodie « Retour vers le futur ». L'ancien président, qui ne s'est pas déclaré candidat, y écrit : « En 2027, travaillons ensemble pour un meilleur futur ! »",
+      "resume": "Vendredi 25 décembre, François Hollande a **relayé sur ses réseaux une vidéo de Noël** d'une minute trente, réalisée avec l'intelligence artificielle et inspirée de la saga « Retour vers le futur », selon franceinfo et 20 Minutes.\n\nOn y voit l'ancien président (2012-2017), actuellement député de Corrèze, prendre le volant d'une voiture futuriste dans Paris, traverser une faille spatio-temporelle ponctuée de 49.3 et de déclarations de Marine Le Pen et de Jean-Luc Mélenchon, puis atterrir à l'Élysée en mai 2017.\n\nIl s'adresse à son double : « Bonjour François, je viens de 2026 et la situation est critique ». Puis : « Les extrêmes sont aux portes du pouvoir, les gens sont dans la rue et le monde est au bord du chaos ».\n\nPubliée jeudi 24 décembre au soir sur un compte baptisé « Un meilleur futur », elle est accompagnée de ce message de Hollande : « Merci pour ce voyage. En 2027, travaillons ensemble pour un meilleur futur ! Joyeux Noël à toutes et tous ». **Il ne s'est pas déclaré candidat.**\n\nMi-décembre à Sarcelles, il avait dit que « des décisions » seraient à prendre **à la fin de janvier**, rapporte franceinfo. Sur BFMTV, il avait aussi promis de ne pas entraver Raphaël Glucksmann si celui-ci peut arriver au second tour.",
+      "pour_comprendre": "François Hollande a été président de la République de 2012 à 2017. Il est député de Corrèze et figure dans notre liste des candidats **pressentis** : il n'a pas annoncé de candidature à la présidentielle de 2027.\n\n« Retour vers le futur » est une série de films américains où un jeune homme voyage dans le temps à bord d'une voiture. La vidéo en reprend les codes.",
+      "citations": [
+        {
+          "texte": "Bonjour François, je viens de 2026 et la situation est critique",
+          "auteur": "François Hollande (dans sa vidéo)",
+          "source": {
+            "nom": "franceinfo — « Je viens de 2026 et la situation est critique »",
+            "url": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html",
+            "date": "2026-12-25"
+          }
+        },
+        {
+          "texte": "Merci pour ce voyage. En 2027, travaillons ensemble pour un meilleur futur ! Joyeux Noël à toutes et tous",
+          "auteur": "François Hollande",
+          "source": {
+            "nom": "20 Minutes — Et si la vidéo de vœux de François Hollande était un clip de campagne ?",
+            "url": "https://www.20minutes.fr/politique/4272098-20261225-retour-meilleur-futur-si-video-voeux-francois-hollande-clip-campagne",
+            "date": "2026-12-25"
+          }
+        }
+      ],
+      "candidats": [
+        "francois-hollande",
+        "raphael-glucksmann"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — « Je viens de 2026 et la situation est critique » : François Hollande partage une vidéo de vœux aux allures de clip de campagne",
+          "url": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "20 Minutes — Et si la vidéo de vœux de François Hollande était un clip de campagne ?",
+          "url": "https://www.20minutes.fr/politique/4272098-20261225-retour-meilleur-futur-si-video-voeux-francois-hollande-clip-campagne",
+          "date": "2026-12-25"
+        }
+      ],
+      "publie_le": "2026-12-25T14:52:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-25-lisnard-hlm-delinquants",
+      "rubrique": "programme",
+      "importance": 2,
+      "titre": "Lisnard confirme vouloir retirer leur HLM aux familles qui hébergent un délinquant",
+      "chapo": "Le candidat de Nouvelle énergie, maire de Cannes, a répondu « Oui, c'est vrai » dans un live sur YouTube. L'idée a déjà été discutée : à Nice, un bailleur social a lancé des procédures dès 2022.",
+      "resume": "Dans un live diffusé sur sa chaîne YouTube, **David Lisnard a confirmé** qu'il veut retirer leur logement social aux familles qui hébergent un délinquant, rapporte 20 Minutes. L'émission date de mardi 22 décembre.\n\nIl répondait à des « fake news » sur ses propositions. À l'affirmation « vous voulez retirer leur HLM aux familles qui hébergent un délinquant », il a dit : « Oui, c'est vrai ».\n\nIl cible « les trafiquants, les récidivistes, ceux qui agressent les autres ». Il présente la mesure comme « une mesure sociale » : « La société n'a pas à subventionner ceux qui détruisent la société ».\n\nSelon 20 Minutes, il veut aussi **supprimer les quotas de HLM** dans les communes de plus de 3 500 habitants, une mesure que le journal rapproche d'une proposition de Marine Le Pen.\n\nL'idée n'est pas nouvelle. En novembre 2024, Public Sénat rappelait que David Lisnard, alors président de l'Association des maires de France, voulait que les maires puissent expulser les dealers des logements sociaux ; le gouvernement ne semblait pas prêt à reprendre la proposition.\n\nEn février 2022, le bailleur Côte d'Azur Habitat avait engagé 72 procédures d'expulsion visant des familles comptant des délinquants, en accord avec le parquet de Nice.",
+      "pour_comprendre": "Un **logement social (HLM)** est loué par un organisme appelé bailleur social, à un loyer encadré. Une expulsion passe actuellement par une procédure : en 2022, la ministre du Logement d'alors, Emmanuelle Wargon, parlait d'une « procédure graduée », avec dialogue et médiation avant le recours à la justice.\n\nAucune source consultée ne précise comment Lisnard ferait appliquer sa mesure à l'échelle nationale.",
+      "citations": [
+        {
+          "texte": "La société n'a pas à subventionner ceux qui détruisent la société",
+          "auteur": "David Lisnard",
+          "source": {
+            "nom": "20 Minutes — Lisnard confirme vouloir expulser de leur HLM les familles de délinquants",
+            "url": "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants",
+            "date": "2026-12-24"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Lisnard confirme vouloir expulser de leur HLM les familles de délinquants",
+          "url": "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "Public Sénat — Expulsion des dealers des logements sociaux : « A titre personnel, tout ce qui nous permettra d'apporter de la tranquillité va nécessairement dans le bon sens », estime Othman Nasrou",
+          "url": "https://www.publicsenat.fr/actualites/politique/expulsion-des-dealers-des-logements-sociaux-a-titre-personnel-tout-ce-qui-nous-permettra-dapporter-de-la-tranquillite-va-necessairement-dans-le-bon-sens-estime-othman-nasrou",
+          "date": "2024-11-20"
+        },
+        {
+          "nom": "Public Sénat — HLM : Emmanuelle Wargon « favorable » aux procédures d'expulsion contre les familles « qui créent des difficultés très importantes »",
+          "url": "https://www.publicsenat.fr/actualites/politique/hlm-emmanuelle-wargon-favorable-aux-procedures-d-expulsion-contre-les-familles-qui",
+          "date": "2022-02-08"
+        }
+      ],
+      "publie_le": "2026-12-24T14:03:00+01:00",
+      "nouveau": false
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-26-ukraine-fin-treve",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Ukraine : des missiles russes frappent Kyiv une heure après la fin de la trêve de Noël",
+      "chapo": "Le cessez-le-feu de 48 heures a pris fin vendredi 25 décembre à 23 h 01, heure de Kyiv. Peu après, des missiles balistiques ont visé la capitale ukrainienne ; Moscou avait refusé de prolonger la trêve.",
+      "resume": "Dans la nuit du vendredi 25 au samedi 26 décembre, **des missiles balistiques russes ont visé Kyiv**, un peu plus d'une heure après l'expiration de la trêve de Noël, à 23 h 01 heure de Kyiv (21 h 01 GMT). Des journalistes de l'AFP ont entendu au moins deux déflagrations.\n\nLe maire, Vitali Klitschko, a appelé les habitants à se mettre à l'abri et dit qu'une installation d'infrastructure avait été touchée. Selon l'administration militaire de la ville, citée par la BBC, **au moins 11 personnes sont blessées** et un immeuble de cinq étages est endommagé dans le quartier de Desnianski.\n\nL'eau est coupée sur toute la rive gauche du Dniepr et chez une partie des habitants de la rive droite, a précisé le maire. Il n'a pas dit combien de personnes sont touchées. Selon la BBC, de nombreux Kyiviens ont passé la nuit dans les stations de métro.\n\nPendant les 48 heures de trêve, **aucune frappe massive n'a été signalée**, mais chaque camp accuse l'autre de violations. Le ministère russe de la Défense dit en avoir compté 3 556 côté ukrainien ; les autorités de la région de Donetsk font état de deux morts dans des frappes russes. Aucun de ces chiffres n'est confirmé de façon indépendante.\n\nKyiv et ses partenaires européens demandaient une prolongation ; **Moscou a refusé**. Deux autres trêves de 48 heures sont prévues, pour le Nouvel An et pour le Noël orthodoxe du 7 janvier ; les sources ne donnent pas toutes les mêmes dates de début.",
+      "pour_comprendre": "La trêve de Noël est la première de trois pauses de 48 heures négociées avec les États-Unis pour les fêtes de fin d'année. Selon Al Jazeera, Moscou l'avait acceptée le 14 décembre, à la demande, d'après plusieurs informations, de Donald Trump, et l'avait liée au respect de la trêve par l'Ukraine.\n\nLa Russie occupe environ **20 % du territoire ukrainien**, et les négociations américaines pour une paix durable avancent peu, selon Al Jazeera et la BBC.",
+      "citations": [
+        {
+          "texte": "Explosions à Kiev. La capitale est la cible d'attaques balistiques. Restez à l'abri !",
+          "auteur": "Vitali Klitschko, maire de Kyiv, sur Telegram",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Kiev : des explosions une heure après la fin de la trêve de Noël entre la Russie et l'Ukraine",
+            "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-fin-de-la-treve-de-noel-apres-48-heures-de-calme-relatif-sur-le-front-20261225",
+            "date": "2026-12-25"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Kiev : des explosions une heure après la fin de la trêve de Noël entre la Russie et l'Ukraine",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-fin-de-la-treve-de-noel-apres-48-heures-de-calme-relatif-sur-le-front-20261225",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "BBC — Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Al Jazeera — Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-25T23:12:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-ukraine-fin-treve.jpg",
+        "legende": "Le clocher de la Laure des Grottes, à Kyiv, de nuit, en 2014 (photo d'illustration)",
+        "credit": "Photo : Benoît Prieur / Wikimedia Commons",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Great_Lavra_Belltower_at_night_(Kyiv)_2014.jpg",
+        "cadrage": 0.3
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-25-finlande-missile-russe",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Finlande : après le missile russe abattu, un avion militaire russe soupçonné d'avoir violé l'espace aérien",
+      "chapo": "Le président finlandais ne voit aucun signe d'un acte délibéré contre son pays. Helsinki a convoqué l'ambassadeur de Russie ; l'OTAN et l'Union européenne dénoncent un « incident dangereux ».",
+      "resume": "Vendredi 25 décembre, le président finlandais Alexander Stubb a annoncé que l'engin abattu mercredi 23 décembre dans le centre du pays était **« très probablement un missile de croisière russe Kh-101 »**, chargé d'explosifs. Une enquête est en cours.\n\nMercredi 23 décembre, un objet sans pilote avait franchi la frontière orientale à 11 h 18, heure finlandaise. Des F/A-18 Hornet l'ont suivi pendant trente-cinq minutes avant de l'abattre, à une vingtaine de kilomètres au nord-est de Pihtipudas. Il n'y a pas eu de victime.\n\nSelon Alexander Stubb, rien ne permet de penser, « à ce stade », à un acte délibéré visant la Finlande, qui « ne fait face à aucune menace militaire directe ». Il juge l'incident « très grave et exceptionnel ».\n\nLa ministre des Affaires étrangères, Elina Valtonen, a **convoqué l'ambassadeur de Russie** vendredi 25 décembre. Le Premier ministre, Petteri Orpo, dit n'avoir reçu **aucune réponse de Moscou** ; le Kremlin avait déclaré jeudi 24 décembre ne pas vouloir commenter avant la fin d'une enquête, selon l'AFP.\n\nLe secrétaire général de l'OTAN, Mark Rutte, parle d'un « nouvel incident dangereux résultant de la guerre menée par la Russie contre l'Ukraine ». La cheffe de la diplomatie européenne, Kaja Kallas, dénonce une « nouvelle provocation irresponsable ». La France condamne « avec la plus grande fermeté » cette violation de l'espace aérien finlandais.\n\nVendredi 25 décembre au soir, **la Finlande a signalé une nouvelle violation présumée** de son espace aérien : un avion militaire russe, détecté au large de Porvoo, dans le golfe de Finlande. Le ministre de la Défense, Antti Häkkänen, annonce une enquête confiée aux gardes-frontières.",
+      "pour_comprendre": "Un **missile de croisière** est un missile qui vole à basse altitude jusqu'à sa cible. La Finlande, membre de l'OTAN, partage une frontière avec la Russie. Selon un spécialiste interrogé par la télévision finlandaise Yle, cité par franceinfo, c'est la première fois depuis la Seconde Guerre mondiale qu'un objet est abattu dans son espace aérien.\n\nLe Figaro note que l'OTAN et l'Europe réagissent avec prudence : il est difficile de prouver l'intention de Moscou à chaque incident.",
+      "citations": [
+        {
+          "texte": "L'objet qui a violé notre espace aérien le mercredi 23 décembre était très probablement un missile de croisière russe Kh-101 et contenait des explosifs",
+          "auteur": "Alexander Stubb, président de la Finlande",
+          "source": {
+            "nom": "20 Minutes (avec AFP) — L'engin volant abattu en Finlande serait « probablement » un missile russe",
+            "url": "https://www.20minutes.fr/monde/4272099-20261225-engin-volant-abattu-finlande-probablement-missile-russe-charge-explosifs-selon-helsinki",
+            "date": "2026-12-25"
+          }
+        },
+        {
+          "texte": "Nous prenons très au sérieux cette violation présumée de notre territoire et une enquête a été immédiatement ouverte",
+          "auteur": "Antti Häkkänen, ministre finlandais de la Défense",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Un avion militaire russe soupçonné d'avoir violé l'espace aérien finlandais le soir de Noël",
+            "url": "https://www.lefigaro.fr/international/un-avion-militaire-russe-soupconne-d-avoir-viole-l-espace-aerien-finlandais-le-soir-de-noel-deux-jours-apres-un-premier-incident-20261225",
+            "date": "2026-12-25"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Ce que l'on sait de l'engin volant abattu en Finlande",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ce-que-l-on-sait-de-l-engin-volant-abattu-en-finlande-decrit-comme-etant-tres-probablement-un-missile-de-croisiere-russe-transportant-des-explosifs_8344322.html",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "20 Minutes (avec AFP) — L'engin volant abattu en Finlande serait « probablement » un missile russe",
+          "url": "https://www.20minutes.fr/monde/4272099-20261225-engin-volant-abattu-finlande-probablement-missile-russe-charge-explosifs-selon-helsinki",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Le Figaro — Missile russe intercepté en Finlande : l'Otan et l'Europe dénoncent, mais réagissent avec prudence (début lu)",
+          "url": "https://www.lefigaro.fr/international/missile-russe-intercepte-en-finlande-l-otan-et-l-europe-denoncent-mais-reagissent-avec-prudence-20261225",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Un avion militaire russe soupçonné d'avoir violé l'espace aérien finlandais le soir de Noël",
+          "url": "https://www.lefigaro.fr/international/un-avion-militaire-russe-soupconne-d-avoir-viole-l-espace-aerien-finlandais-le-soir-de-noel-deux-jours-apres-un-premier-incident-20261225",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "BBC — Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+          "date": "2026-12-25"
+        }
+      ],
+      "publie_le": "2026-12-25T22:51:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-25-finlande-missile-russe.jpg",
+        "legende": "Un F/A-18 Hornet de l'armée de l'air finlandaise en vol, en 2025 (photo d'illustration)",
+        "credit": "Photo : U.S. Air National Guard photo by Airman 1st Class Bridget Rossignol / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Finnish_Air_Force_F-A-18_Hornet_at_Atlantic_Trident_25_(9124237).jpg",
+        "cadrage": 0.5
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-26-el-nino-bilans",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 2,
+      "titre": "El Niño : 28 morts au Paraguay, 17 en Équateur, les bilans s'alourdissent en Amérique du Sud",
+      "chapo": "Le fleuve Paraguay a dépassé à Asunción un record de 1983, et des pluies sont encore attendues. En Équateur, des glissements de terrain ont fait au moins 17 morts dans la province d'Esmeraldas.",
+      "resume": "Au Paraguay, **28 personnes sont mortes depuis le 8 décembre**, dont 13 directement à cause de la tempête de ce jour-là et 15 de façon indirecte (noyade, électrocution, effondrement), a indiqué à l'AFP Manuel Rodríguez, commandant des Forces militaires chargé des secours.\n\nJeudi 24 décembre à 21 h, heure locale, le fleuve Paraguay a atteint **9,02 mètres à Asunción**, un centimètre de plus que le précédent record, de mai 1983. Plus de 45 600 familles sont touchées et 56 355 personnes sont hébergées dans la capitale.\n\nLe président Pedro Alliana a décrété mercredi 23 décembre l'état de « catastrophe climatique ». De nouvelles pluies sont attendues samedi 26 et dimanche 27 décembre, puis le premier week-end de janvier.\n\nEn Équateur, de fortes pluies ont provoqué inondations et glissements de terrain dans la province d'Esmeraldas : **au moins 17 morts**, selon le ministre Roberto Luque. Le maire élu de la ville d'Esmeraldas parle d'une situation qui « dépasse les capacités locales ».\n\nAu Pérou, franceinfo compte au moins 86 morts dans deux coulées de boue.",
+      "pour_comprendre": "**El Niño** est un réchauffement de l'eau dans une partie du Pacifique, qui modifie la météo dans de nombreuses régions du monde. Selon l'Organisation météorologique mondiale, citée par Al Jazeera, celui de cette année est le plus fort depuis le début des relevés modernes, en 1950.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Au moins 28 morts au Paraguay dans des inondations provoquées par le phénomène El Niño",
+          "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-28-morts-au-paraguay-dans-des-inondations-provoquees-par-le-phenomene-el-nino_8344538.html",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Crue record du fleuve Paraguay à Asunción, le bilan des intempéries liées à El Niño s'alourdit à 28 morts",
+          "url": "https://www.lefigaro.fr/international/crue-record-du-fleuve-paraguay-a-asuncion-le-bilan-des-intemperies-liees-a-el-nino-s-alourdit-a-28-morts-20261225",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Al Jazeera — 17 dead in Ecuador after El Nino-linked floods and landslides",
+          "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-25T22:11:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-el-nino-bilans.jpg",
+        "legende": "L'avenue Costanera, à Asunción, au Paraguay, en 2016 (photo d'illustration)",
+        "credit": "Photo : Iamlatin / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Costanera_jose_asuncion_flores.jpg",
+        "cadrage": 0.35
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-25-cuba-trump-intervention",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 2,
+      "titre": "Cuba : Trump dit qu'il décidera « dans les prochaines semaines » d'une éventuelle intervention militaire",
+      "chapo": "Le président américain n'exclut pas un changement de régime à La Havane. Trinité-et-Tobago a rompu ses relations avec Cuba, et la Chine demande à Washington de cesser ses menaces.",
+      "resume": "« On ne sait pas, mais au cours des prochaines semaines on déterminera cela. » Jeudi 24 décembre, **Donald Trump a dit à NBC News** qu'il déciderait d'une éventuelle intervention militaire contre Cuba, selon franceinfo.\n\nPlus tard, devant des journalistes à Mar-a-Lago (Floride), il a qualifié Cuba d'« État failli » dans un « état très affaibli », selon Al Jazeera. Il dit que le secrétaire d'État, Marco Rubio, parle « beaucoup » aux Cubains. Interrogé sur un changement de régime : « On verra ce qui se passe ».\n\nLes craintes ont grandi depuis l'annonce par le Commandement Sud américain d'**exercices maritimes et amphibies dans les Caraïbes**, y compris près de Cuba et de la base de Guantánamo, rapporte Al Jazeera. Washington accentue sa pression depuis la capture du président vénézuélien Nicolás Maduro, début 2026, selon franceinfo.\n\nLa diplomate cubaine à Washington, Lianys Torres Rivera, a déclaré à Al Jazeera que Cuba « n'est pas une menace » pour les États-Unis et reste ouverte au dialogue. L'ONU alerte sur une « urgence de carburant » qui pèse sur les hôpitaux cubains, dans un pays touché par des coupures de courant.\n\nJeudi 24 décembre aussi, **Trinité-et-Tobago a rompu ses relations diplomatiques avec Cuba**, selon franceinfo et France 24 ; Al Jazeera parle d'un abaissement des relations. Le ministère cubain dénonce une « soumission totale » à la politique américaine. La Colombie avait fait de même à la mi-décembre.\n\nVendredi 25 décembre, Guo Jiakun, porte-parole du ministère chinois des Affaires étrangères, a demandé aux États-Unis de « cesser immédiatement leurs menaces de recours à la force contre Cuba » (France 24). **La Chine** dit qu'elle soutiendra Cuba dans la défense de sa souveraineté.",
+      "pour_comprendre": "Cuba est une île des Caraïbes dirigée par un parti unique, sous embargo américain depuis des décennies. Le Venezuela, son allié et fournisseur de pétrole, a perdu son président Nicolás Maduro, capturé par les États-Unis début 2026 selon franceinfo.\n\nUn **changement de régime** désigne le renversement d'un gouvernement par une pression extérieure.",
+      "citations": [
+        {
+          "texte": "On ne sait pas, mais au cours des prochaines semaines on déterminera cela",
+          "auteur": "Donald Trump",
+          "source": {
+            "nom": "franceinfo — Donald Trump affirme qu'il décidera dans les « prochaines semaines » d'une éventuelle intervention militaire contre Cuba",
+            "url": "https://www.franceinfo.fr/monde/cuba/donald-trump-affirme-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-cuba_8343401.html",
+            "date": "2026-12-24"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela",
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Donald Trump affirme qu'il décidera dans les « prochaines semaines » d'une éventuelle intervention militaire contre Cuba",
+          "url": "https://www.franceinfo.fr/monde/cuba/donald-trump-affirme-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-cuba_8343401.html",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "Al Jazeera — Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+          "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Al Jazeera — Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+          "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "France 24 — Cuba : la Chine met en garde Washington contre toute intervention militaire",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261225-cuba-la-chine-met-en-garde-washington-contre-toute-intervention-m",
+          "date": "2026-12-25"
+        }
+      ],
+      "publie_le": "2026-12-25T11:00:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-25-cuba-trump-intervention.jpg",
+        "legende": "L'avenue du Malecón, à La Havane, en 2017 (photo d'illustration)",
+        "credit": "Photo : Ezarate / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:AvMalecon-LaHabanaCuba-04735.jpg"
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-25-ormuz-navires-chinois",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Ormuz : l'Iran dit avoir facilité le passage de navires chinois malgré le blocus américain",
+      "chapo": "Le président du Parlement iranien affirme que Téhéran a pris des « mesures spéciales » pour les bateaux de Pékin. Il parle d'une relation stratégique avec la Chine.",
+      "resume": "Le président du Parlement iranien, Mohammad Bagher Ghalibaf, a affirmé vendredi 25 décembre que l'Iran a **permis à des navires chinois de franchir le détroit d'Ormuz** malgré le blocus naval américain, rapportent les médias d'État iraniens.\n\nDans un entretien à des médias chinois en Iran, il dit : « Nous avons pris des mesures spéciales pour faciliter leur passage et leur permettre de franchir le détroit d'Ormuz en toute sécurité ». Il dirige aussi la délégation iranienne chargée des négociations avec Washington.\n\nDepuis le début de la guerre, fin février, l'Iran a **fortement restreint le trafic** dans ce détroit, où passe habituellement environ un cinquième des exportations mondiales de pétrole et de gaz naturel liquéfié. Téhéran impose des itinéraires autorisés et veut instaurer des droits de passage.\n\nEn riposte, les États-Unis ont imposé un blocus des ports iraniens et annoncé une série de sanctions économiques.\n\nMohammad Bagher Ghalibaf insiste sur la dimension stratégique du lien avec Pékin : « Nous partageons avec la Chine des intérêts, des amis et des ennemis communs ». Les articles lus ne rapportent pas de réaction de Washington ni de Pékin.",
+      "pour_comprendre": "Le **détroit d'Ormuz** est un passage maritime étroit entre l'Iran et la péninsule arabique, par lequel sortent une grande partie du pétrole et du gaz du Golfe. Un **blocus** consiste à empêcher des navires d'entrer dans des ports ou d'en sortir. La déclaration vient d'un responsable iranien et n'est pas confirmée de façon indépendante dans les sources lues.",
+      "citations": [
+        {
+          "texte": "Nous avons pris des mesures spéciales pour faciliter leur passage et leur permettre de franchir le détroit d'Ormuz en toute sécurité",
+          "auteur": "Mohammad Bagher Ghalibaf, président du Parlement iranien",
+          "source": {
+            "nom": "franceinfo — L'Iran affirme avoir autorisé le passage de navires chinois par le détroit d'Ormuz",
+            "url": "https://www.franceinfo.fr/monde/iran/crise-dans-le-detroit-d-ormuz/l-iran-affirme-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_8344418.html",
+            "date": "2026-12-25"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-iran",
+        "chine-etats-unis-taiwan"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — L'Iran affirme avoir autorisé le passage de navires chinois par le détroit d'Ormuz, malgré le blocus américain",
+          "url": "https://www.franceinfo.fr/monde/iran/crise-dans-le-detroit-d-ormuz/l-iran-affirme-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_8344418.html",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Guerre en Iran : Téhéran dit avoir autorisé le passage de navires chinois par Ormuz",
+          "url": "https://www.lefigaro.fr/international/guerre-en-iran-teheran-dit-avoir-autorise-le-passage-de-navires-chinois-par-ormuz-malgre-le-blocus-americain-20261225",
+          "date": "2026-12-25"
+        }
+      ],
+      "publie_le": "2026-12-25T15:57:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-25-ormuz-navires-chinois.jpg",
+        "legende": "Le détroit d'Ormuz, vu d'avion en mars 2020 (photo d'illustration)",
+        "credit": "Photo : Richard Weil / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_from_35%2C000_Feet.jpg",
+        "cadrage": 0.75
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-25-kinshasa-inondations",
+      "rubrique": "monde",
+      "region": "Afrique",
+      "importance": 2,
+      "titre": "RD Congo : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
+      "chapo": "Deux nuits de pluies ont fait déborder des rivières et effondré des bâtiments dans l'ouest de la capitale congolaise, selon le gouvernement. Des relogements et des travaux d'urgence sont annoncés.",
+      "resume": "Au moins **115 morts et 12 disparus** : c'est le bilan annoncé dans la nuit du jeudi 24 au vendredi 25 décembre par Patrick Muyaya, porte-parole du gouvernement congolais, sur le réseau X (France 24, avec l'AFP).\n\nLe gouverneur de Kinshasa, Daniel Bumba, détaille deux épisodes : **34 morts** lors des pluies de la nuit du lundi 21 au mardi 22 décembre, puis **81 morts** la nuit du mercredi 23 au jeudi 24 décembre.\n\nLes pluies ont frappé « essentiellement l'ouest de la ville », une zone vallonnée. Rivières sorties de leur lit, bâtiments effondrés : les quartiers pauvres et très peuplés des périphéries, aux maisons précaires et aux rues non goudronnées, sont les plus exposés.\n\nPatrick Muyaya a annoncé le **relogement des sinistrés** et des travaux d'infrastructure urgents. Selon France 24, les caniveaux mal entretenus et bouchés par les déchets, l'urbanisation désordonnée de cette ville d'environ 17 millions d'habitants et le réchauffement climatique sont cités parmi les causes.\n\nEn avril 2025, des pluies diluviennes avaient déjà fait une trentaine de morts à Kinshasa et provoqué la colère d'habitants contre le gouvernement.",
+      "pour_comprendre": "Kinshasa, capitale de la République démocratique du Congo, est l'une des plus grandes villes d'Afrique. Beaucoup d'habitants vivent dans des quartiers bâtis sur des pentes ou au bord de rivières, sans réseau d'évacuation des eaux suffisant. Un glissement de terrain survient quand un sol détrempé se détache d'une pente.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "France 24 — RD Congo : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
+          "url": "https://www.france24.com/fr/afrique/20261225-rd-congo-au-moins-115-morts-12-disparus-apr%C3%A8s-pluies-diluviennes-kinshasa-rechauffement-climatique",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Le Monde — RDC : au moins 115 morts et 12 disparus à Kinshasa à la suite des pluies diluviennes (titre et résumé en accès libre)",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-a-la-suite-des-pluies-diluviennes_6825246_3212.html",
+          "date": "2026-12-25"
+        }
+      ],
+      "publie_le": "2026-12-25T11:06:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-25-kinshasa-inondations.jpg",
+        "legende": "Une rue inondée de Kinshasa, en décembre 2025 (photo d'illustration)",
+        "credit": "Photo : Ntera / Wikimedia Commons",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Inondationn.jpg",
+        "cadrage": 0.5
+      },
+      "nouveau": false
+    }
+  ]
+}
