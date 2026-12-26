@@ -1,9 +1,241 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-26T11:39:28+01:00",
+  "genere_le": "2026-12-26T19:45:28+01:00",
   "fenetre_jours": null,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2026-12-26-russie-conscription-2027",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 3,
+      "titre": "Russie : Vladimir Poutine ordonne l'appel de 286 000 conscrits en 2027",
+      "chapo": "Le décret, signé vendredi 25 décembre, prévoit 25 000 appelés de plus qu'en 2026, mais moins qu'en 2025.",
+      "resume": "**286 000 Russes de 18 à 30 ans seront appelés sous les drapeaux** du 1er janvier au 31 décembre 2027, prévoit un décret signé vendredi 25 décembre par Vladimir Poutine, rapporte Le Figaro. Ils devront faire un service militaire obligatoire d'un an.\n\nC'est une hausse de près de 10 % : le contingent fixé pour 2026 était de 261 000 hommes. Il reste inférieur à celui de 2025, où 295 000 jeunes avaient été appelés.\n\nDepuis le 1er janvier 2026, les convocations peuvent arriver toute l'année. Les conscrits ne rejoignent en revanche leur unité que du 1er avril au 15 juillet ou du 1er octobre au 31 décembre, sauf exceptions. L'âge limite est passé de 27 à 30 ans le 1er janvier 2024.\n\nLe décret ne vise que les Russes qui ne font pas partie de la réserve. L'armée russe affirme que les appelés restent en Russie. Le 8 mars 2022, Vladimir Poutine avait assuré qu'ils ne participeraient pas aux combats en Ukraine ; le lendemain, le ministère russe de la Défense reconnaissait que des conscrits y avaient été envoyés.",
+      "pour_comprendre": "Le service militaire est obligatoire en Russie. Les conscrits sont des jeunes appelés pour un an, à ne pas confondre avec les réservistes, des hommes qui ont déjà fait leur service. Les quelque 300 000 hommes mobilisés à l'automne 2022 pour la guerre en Ukraine étaient des réservistes.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro — Russie : Vladimir Poutine ordonne l'appel sous les drapeaux de 286.000 hommes en 2027",
+          "url": "https://www.lefigaro.fr/international/russie-vladimir-poutine-ordonne-l-appel-sous-les-drapeaux-de-286-000-hommes-en-2027-20261226",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "Le Monde — En direct, guerre en Ukraine : Vladimir Poutine prévoit d'incorporer 286 000 hommes dans l'armée russe en 2027",
+          "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-volodymyr-zelensky-met-en-garde-contre-de-nouvelles-frappes-russes-avant-le-nouvel-an_6823647_3210.html",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-26T18:23:39+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-russie-conscription-2027.jpg",
+        "legende": "Un équipage de char russe à la répétition du défilé de la Victoire, à Moscou, en 2012 (photo d'illustration)",
+        "credit": "Photo : Vyacheslav Argenberg / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Moscow_2012_Victory_Day_Parade_Rehearsal%2C_T-90_tank_crew%2C_Russia.jpg",
+        "cadrage": 0.35
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-26-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-26-glucksmann-hollande-videos-ia",
+      "rubrique": "campagne",
+      "importance": 3,
+      "titre": "Vidéo IA contre vidéo IA : des soutiens de Raphaël Glucksmann répondent à celle de François Hollande",
+      "chapo": "Une courte vidéo fabriquée avec l'intelligence artificielle montre Hollande en panne et Glucksmann au volant. Elle a été vue environ 30 000 fois, selon Le Figaro.",
+      "resume": "Le 24 décembre, François Hollande a partagé une vidéo faite avec l'intelligence artificielle, où il voyage dans le temps au volant d'une DeLorean, comme dans « Retour vers le futur ». **Samedi 26 décembre, des soutiens de Raphaël Glucksmann y répondent** par une vidéo du même genre, rapporte Le Figaro.\n\nOn y voit Hollande sur la bande d'arrêt d'urgence, pendant que Glucksmann le dépasse au volant d'une Renault. Le slogan final : « Il peut gagner ». Le compte X à l'origine de la vidéo, nommé Léonblumfan, est décrit par Le Figaro comme un très petit compte ; elle a été vue environ 30 000 fois.\n\nLe même compte a publié plusieurs vidéos depuis début décembre. Dans l'une, Glucksmann prend les traits d'un personnage de la saga « Harry Potter » face à Marine Le Pen.\n\nFrançois Hollande, ancien président, **ne s'est pas déclaré candidat**. Selon franceinfo, il avait dit à la mi-décembre à Sarcelles que des décisions seraient prises à la fin de janvier.",
+      "pour_comprendre": "Raphaël Glucksmann, député européen et cofondateur de Place publique, est candidat. Il a gagné le 11 octobre 2026 la primaire « Choisir 2027 », organisée avec le Parti socialiste.\n\nFrançois Hollande, président de la République de 2012 à 2017 et député de la Corrèze, figure parmi les candidats pressentis : il n'a pas annoncé de candidature.",
+      "citations": [],
+      "candidats": [
+        "raphael-glucksmann",
+        "francois-hollande",
+        "marine-le-pen"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro — Vidéo IA contre vidéo IA, les soutiens de Raphaël Glucksmann répondent à ceux de François Hollande",
+          "url": "https://www.lefigaro.fr/flash-actu/video-ia-contre-video-ia-les-soutiens-de-raphael-glucksmann-repondent-a-ceux-de-francois-hollande-20261226",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "franceinfo — « Je viens de 2026 et la situation est critique » : François Hollande partage une vidéo de vœux aux allures de clip de campagne",
+          "url": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html",
+          "date": "2026-12-25"
+        }
+      ],
+      "publie_le": "2026-12-26T17:53:39+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-26-1955",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-26-nigeria-bousculade-bauchi",
+      "rubrique": "monde",
+      "region": "Afrique",
+      "importance": 2,
+      "titre": "Nigeria : au moins 20 morts dans une bousculade à Bauchi lors d'une distribution de cadeaux de Noël",
+      "chapo": "C'est la deuxième bousculade meurtrière en deux jours, après celle de Calabar, vendredi 25 décembre.",
+      "resume": "Samedi 26 décembre, à Bauchi, dans le nord du Nigeria, **au moins 20 personnes sont mortes** dans une bousculade à la Government House (siège du gouvernement de l'État), pendant une distribution de cadeaux de Noël. Le chiffre vient du gouverneur, Bala Mohammed ; l'antenne nigériane d'Amnesty International donne le même. Le Monde et la BBC titrent sur 21 morts.\n\nLa foule a forcé le portail principal. Le gouverneur dit que la plupart des personnes présentes étaient des chrétiennes ; la distribution a été suspendue. La police, qui parle de milliers de personnes, a ouvert une enquête.\n\nVendredi 25 décembre, à Calabar, dans le sud, **19 personnes sont mortes** et 12 ont été blessées pendant l'attente d'une distribution de riz de Noël. L'opposant Peter Obi a parlé d'une « honte nationale » (traduction).\n\nAmnesty compte au moins **180 morts** dans des bousculades lors de distributions de nourriture au Nigeria depuis 2023, sans les victimes de Bauchi. Selon Reuters, ces drames surviennent dans un pays où 63 % des habitants vivent dans la pauvreté.",
+      "pour_comprendre": "Depuis 2019, l'État de Bauchi, à majorité musulmane et avec une minorité chrétienne importante, offre de la nourriture et des cadeaux aux chrétiens à Noël pour favoriser l'harmonie entre religions.\n\nEn décembre 2024, 35 enfants étaient morts dans une bousculade lors d'une fête de Noël à Ibadan.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Al Jazeera (Reuters) — At least 20 dead as Nigeria suffers second Christmas crush in two days",
+          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "Le Monde — Au Nigeria, un nouveau mouvement de foule lors d'une distribution de cadeaux fait au moins 21 morts",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/26/au-nigeria-un-nouveau-mouvement-de-foule-lors-d-une-distribution-de-cadeaux-fait-au-moins-21-morts_6825513_3212.html",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-26T16:47:00+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Bauchi, nord du Nigeria",
+        "lat": 10.31,
+        "lon": 9.84,
+        "zoom": 6
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-26-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-26-liban-hezbollah-aeroport",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 1,
+      "titre": "Liban : le Hezbollah bloque les routes de l'aéroport de Beyrouth après la trêve de Noël",
+      "chapo": "Des partisans du mouvement proche de l'Iran contestent la décision du gouvernement de renvoyer devant une juridiction d'exception l'affaire d'une demi-tonne d'explosifs saisie. Les vols ne sont pas touchés pour l'instant.",
+      "resume": "Pneus en flammes, camions de terre et de décombres en travers de la chaussée : samedi 26 décembre, des partisans du Hezbollah **ont bloqué toutes les routes menant à l'aéroport** de Beyrouth, selon un communiqué des organisateurs de la contestation. Des voyageurs ont rejoint l'aéroport ou en sont repartis à pied, valise à la main, rapportent franceinfo et 20 Minutes.\n\nSelon la chaîne Al-Manar, affiliée au mouvement, les gravats viendraient des frappes aériennes israéliennes qui ont visé son fief de la banlieue sud de Beyrouth au printemps.\n\nLa colère part d'une décision du gouvernement : porter l'affaire de **la saisie d'une demi-tonne d'explosifs** du Hezbollah devant la plus haute juridiction pénale d'exception du Liban. Le mouvement affirme que cette cargaison était destinée à sa lutte contre Israël, dont les forces occupent toujours une partie du sud du pays.\n\nLa contestation a commencé début décembre ; les partisans du Hezbollah avaient déjà bloqué plusieurs fois les principales artères de la capitale. Elle avait été suspendue pour Noël. Selon 20 Minutes, les vols n'étaient pas affectés le 26 décembre.\n\nVendredi 25 décembre, le président libanais Joseph Aoun avait appelé le Hezbollah à « privilégier la raison sur la logique de la force ». Il se dit **ouvert au dialogue**, à condition qu'il se déroule « sans conditions préalables », mais juge les décisions du gouvernement « irrévocables ».",
+      "pour_comprendre": "Le Hezbollah est un mouvement chiite libanais proche du régime iranien. Il est à la fois présent dans la vie politique du Liban et armé.\n\nLe Liban et Israël sont en conflit : les forces israéliennes occupent toujours une partie du sud du pays. C'est dans ce contexte que le gouvernement libanais traite la saisie d'explosifs que le mouvement dit destinés à sa lutte contre Israël.",
+      "citations": [
+        {
+          "texte": "Ce qui se passe dans les rues est inacceptable",
+          "auteur": "Joseph Aoun, président du Liban, vendredi 25 décembre",
+          "source": {
+            "nom": "franceinfo — Après une trêve à Noël, le Hezbollah bloque les accès à l'aéroport de Beyrouth",
+            "url": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html",
+            "date": "2026-12-26"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Après une trêve à Noël, le Hezbollah bloque les accès à l'aéroport de Beyrouth",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "20 Minutes — L'aéroport de Beyrouth à nouveau bloqué par le Hezbollah",
+          "url": "https://www.20minutes.fr/monde/4272154-20261226-liban-apres-treve-noel-hezbollah-bloque-nouveau-aeroport-beyrouth",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-26T16:37:35+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-liban-hezbollah-aeroport.jpg",
+        "legende": "Un Airbus A320 de la compagnie libanaise MEA à l'aéroport de Beyrouth, en 2013 (photo d'illustration)",
+        "credit": "Photo : abdallahh from Montréal, Canada / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Airbus_A320_of_Middle_East_Airlines_at_Beirut_Rafic_Hariri_International_Airport.jpg"
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-26-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-26-bangladesh-hasina-retour",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 2,
+      "titre": "Bangladesh : tensions avant le retour annoncé de l'ex-Première ministre Sheikh Hasina",
+      "chapo": "Condamnée à mort par contumace, elle promet de rentrer d'Inde. Ses partisans manifestent, ses adversaires se rassemblent à la frontière.",
+      "resume": "**Sheikh Hasina**, 79 ans, renversée en août 2024 après un soulèvement mené par des étudiants, a promis de rentrer au Bangladesh après plus de deux ans d'exil en Inde. Elle a déclaré qu'une condamnation à mort ne l'effrayait pas, rapporte Al Jazeera.\n\nSelon cette source, la Ligue Awami, son parti interdit, dit qu'elle tentera d'entrer par voie terrestre **lundi 28 décembre**. RFI et France 24 parlent, dans leurs titres du samedi 26 décembre, d'un retour « hypothétique ».\n\nLe parti a appelé à un « lockdown » de 48 heures, samedi 26 et dimanche 27 décembre, avec rassemblements et cortèges. La police a compté environ **15 000 personnes à Faridpur** ; des manifestants ont lancé des cocktails Molotov, brûlé des pneus et vandalisé des péages.\n\nAu moins **26 personnes sont mortes** dans des affrontements entre factions rivales depuis novembre, selon la police et des organisations de défense des droits humains. Des milliers de partisans de la Ligue Awami ont été arrêtés.\n\nEn 2025, un tribunal bangladais l'a condamnée à mort par pendaison, par contumace, pour crimes contre l'humanité, à cause de la répression des manifestations. Elle nie les faits. Dacca affirme qu'elle ne peut revenir que par extradition de l'Inde ; New Delhi répond que le retour d'une citoyenne relève de ses relations avec son gouvernement.",
+      "pour_comprendre": "Sheikh Hasina a dirigé le Bangladesh avant d'être chassée du pouvoir en août 2024. Depuis, elle vit en Inde.\n\nSes adversaires, notamment des partisans du BNP (Parti nationaliste du Bangladesh) et du Parti national des citoyens, se sont rassemblés à la frontière pour s'opposer à ses partisans, selon Al Jazeera.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+          "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "RFI — Bangladesh : violences avant le retour hypothétique de l'ex-Première ministre déchue Sheikh Hasina",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261226-bangladesh-violences-avant-le-retour-hypoth%C3%A9tique-de-l-ex-premi%C3%A8re-ministre-d%C3%A9chue-sheikh-hasina",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-26T16:25:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-bangladesh-hasina-retour.jpg",
+        "legende": "Le Parlement du Bangladesh, à Dacca, en 2014 (photo d'illustration)",
+        "credit": "Photo : Nahid Sultan & Saiful Aopu / Wikimedia Commons",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:National_Assembly_of_Bangladesh_(06).jpg",
+        "cadrage": 0.65
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-26-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-26-riyad-missile-houthi",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Arabie saoudite : deux femmes tuées à Riyad par des débris d'un missile houthi intercepté",
+      "chapo": "La Défense civile saoudienne compte aussi 24 blessés. C'est la première attaque meurtrière dans la capitale depuis octobre.",
+      "resume": "Samedi 26 décembre, **deux femmes ont été tuées à Riyad**, l'une égyptienne et l'autre syrienne, par la chute de débris, après l'interception d'un missile tiré par les Houthis du Yémen. La Défense civile saoudienne compte aussi **24 blessés**, dont huit Saoudiens, et des dégâts matériels.\n\nSelon Le Figaro, qui reprend l'AFP, c'est la première attaque meurtrière dans la capitale saoudienne depuis la frappe du mouvement contre l'aéroport en octobre, qui avait fait 14 morts.\n\nLes Houthis disent de leur côté avoir visé deux centrales électriques de Riyad, rapporte Al Jazeera. Leur porte-parole militaire, Yahya Saree, a averti qu'ils continueraient tant que l'Arabie saoudite n'aurait pas cessé ses attaques au Yémen ni levé les restrictions sur les ports qu'ils contrôlent.\n\nAu Yémen, les combats se sont intensifiés. Selon un porte-parole du gouvernement yéménite, cité par Al Jazeera, une attaque houthie contre une école de Taïz qui abritait des déplacés a fait **sept morts et 60 blessés**. Les agences de l'ONU estiment que la reprise des combats a déplacé environ 440 000 personnes.",
+      "pour_comprendre": "Les Houthis sont un mouvement yéménite proche de l'Iran. Ils contrôlent Sanaa, la capitale du Yémen, depuis 2014, et combattent le gouvernement reconnu par la communauté internationale, que soutient l'Arabie saoudite.\n\nUne trêve conclue en avril 2022 avait apporté un calme relatif ; les combats ont repris en juillet, selon Al Jazeera.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Arabie saoudite : deux femmes tuées et 24 personnes blessées à Riyad suite à l'interception d'un missile houthi",
+          "url": "https://www.lefigaro.fr/flash-actu/arabie-saoudite-deux-femmes-tuees-et-24-personnes-blessees-a-riyad-suite-a-l-interception-d-un-missile-houthi-20261226",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "Al Jazeera — Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+          "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-26T16:02:15+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-riyad-missile-houthi.jpg",
+        "legende": "L'horizon de Riyad, en Arabie saoudite, en 2018 (photo d'illustration)",
+        "credit": "Photo : B.alotaby / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg"
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-26-1955",
+      "partie": "monde"
+    },
     {
       "id": "2026-12-26-bresil-incendie-retraite",
       "rubrique": "monde",
@@ -43,7 +275,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:Porto_Belo_(20462068814).jpg",
         "cadrage": 0.5
       },
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-26-1155",
       "partie": "monde"
     },
@@ -96,7 +328,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:US_and_Chad_forces_conduct_military_medical_exercise_in_N%27Djamena_(8495330).jpg",
         "cadrage": 0.8
       },
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-26-1155",
       "partie": "monde"
     },
@@ -142,7 +374,7 @@
         "cadrage": 0.3
       },
       "nouveau": false,
-      "edition_id": "2026-12-26-1155",
+      "edition_id": "2026-12-26-1955",
       "partie": "monde"
     },
     {
@@ -223,7 +455,7 @@
       "id": "2026-12-26-el-nino-bilans",
       "rubrique": "monde",
       "region": "Amériques",
-      "importance": 2,
+      "importance": 3,
       "titre": "El Niño : 28 morts au Paraguay, 17 en Équateur, les bilans s'alourdissent en Amérique du Sud",
       "chapo": "Le fleuve Paraguay a dépassé à Asunción un record de 1983, et des pluies sont encore attendues. En Équateur, des glissements de terrain ont fait au moins 17 morts dans la province d'Esmeraldas.",
       "resume": "Au Paraguay, **28 personnes sont mortes depuis le 8 décembre**, dont 13 directement à cause de la tempête de ce jour-là et 15 de façon indirecte (noyade, électrocution, effondrement), a indiqué à l'AFP Manuel Rodríguez, commandant des Forces militaires chargé des secours.\n\nJeudi 24 décembre à 21 h, heure locale, le fleuve Paraguay a atteint **9,02 mètres à Asunción**, un centimètre de plus que le précédent record, de mai 1983. Plus de 45 600 familles sont touchées et 56 355 personnes sont hébergées dans la capitale.\n\nLe président Pedro Alliana a décrété mercredi 23 décembre l'état de « catastrophe climatique ». De nouvelles pluies sont attendues samedi 26 et dimanche 27 décembre, puis le premier week-end de janvier.\n\nEn Équateur, de fortes pluies ont provoqué inondations et glissements de terrain dans la province d'Esmeraldas : **au moins 17 morts**, selon le ministre Roberto Luque. Le maire élu de la ville d'Esmeraldas parle d'une situation qui « dépasse les capacités locales ».\n\nAu Pérou, franceinfo compte au moins 86 morts dans deux coulées de boue.",
@@ -259,7 +491,7 @@
         "cadrage": 0.35
       },
       "nouveau": false,
-      "edition_id": "2026-12-26-1155",
+      "edition_id": "2026-12-26-1955",
       "partie": "monde"
     },
     {
@@ -299,7 +531,7 @@
       ],
       "publie_le": "2026-12-25T17:32:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-26-1155",
+      "edition_id": "2026-12-26-1955",
       "partie": "presidentielle"
     },
     {
@@ -498,7 +730,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:AvMalecon-LaHabanaCuba-04735.jpg"
       },
       "nouveau": false,
-      "edition_id": "2026-12-26-1155",
+      "edition_id": "2026-12-26-1955",
       "partie": "monde"
     },
     {
@@ -808,7 +1040,7 @@
     {
       "id": "2026-12-25-lisnard-hlm-delinquants",
       "rubrique": "programme",
-      "importance": 2,
+      "importance": 3,
       "titre": "Lisnard confirme vouloir retirer leur HLM aux familles qui hébergent un délinquant",
       "chapo": "Le candidat de Nouvelle énergie, maire de Cannes, a répondu « Oui, c'est vrai » dans un live sur YouTube. L'idée a déjà été discutée : à Nice, un bailleur social a lancé des procédures dès 2022.",
       "resume": "Dans un live diffusé sur sa chaîne YouTube, **David Lisnard a confirmé** qu'il veut retirer leur logement social aux familles qui hébergent un délinquant, rapporte 20 Minutes. L'émission date de mardi 22 décembre.\n\nIl répondait à des « fake news » sur ses propositions. À l'affirmation « vous voulez retirer leur HLM aux familles qui hébergent un délinquant », il a dit : « Oui, c'est vrai ».\n\nIl cible « les trafiquants, les récidivistes, ceux qui agressent les autres ». Il présente la mesure comme « une mesure sociale » : « La société n'a pas à subventionner ceux qui détruisent la société ».\n\nSelon 20 Minutes, il veut aussi **supprimer les quotas de HLM** dans les communes de plus de 3 500 habitants, une mesure que le journal rapproche d'une proposition de Marine Le Pen.\n\nL'idée n'est pas nouvelle. En novembre 2024, Public Sénat rappelait que David Lisnard, alors président de l'Association des maires de France, voulait que les maires puissent expulser les dealers des logements sociaux ; le gouvernement ne semblait pas prêt à reprendre la proposition.\n\nEn février 2022, le bailleur Côte d'Azur Habitat avait engagé 72 procédures d'expulsion visant des familles comptant des délinquants, en accord avec le parquet de Nice.",
@@ -847,7 +1079,7 @@
       ],
       "publie_le": "2026-12-24T14:03:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-26-1155",
+      "edition_id": "2026-12-26-1955",
       "partie": "presidentielle"
     },
     {
@@ -1400,59 +1632,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-23-lisnard-pannier-runacher",
-      "rubrique": "campagne",
-      "importance": 2,
-      "titre": "Au centre, des réserves sur David Lisnard : Agnès Pannier-Runacher évoque « beaucoup d'ambiguïté »",
-      "chapo": "Sur franceinfo, la députée EPR, proche de Gabriel Attal, juge flou le positionnement du maire de Cannes. Il répond à ceux qui « émettent des réserves » sur son projet.",
-      "resume": "« Quand il y a un flou, il y a un loup. » Mercredi 23 décembre sur franceinfo, **Agnès Pannier-Runacher**, députée EPR du Pas-de-Calais, a dit voir « beaucoup d'ambiguïté » dans le positionnement de David Lisnard.\n\n« C'est la droite de la droite, tout le monde l'a compris, mais on ne sait pas jusqu'où ça va », a-t-elle ajouté. Elle appelle de ses vœux « de vrais débats » entre Édouard Philippe, David Lisnard et Raphaël Glucksmann, et annonce que « le mois de janvier sera un mois de clarification » pour le camp central.\n\nGabriel Attal est selon elle « un bon candidat », mais il pâtit d'être « associé au président sortant ».\n\nDans Le Figaro, l'ancien ministre de l'Économie **Bruno Le Maire**, qui a renoncé à se présenter, se dit satisfait de voir émerger une offre sur l'autorité de l'État et la liberté donnée aux entreprises. Il évoque aussi « des interrogations profondes » sur les priorités de David Lisnard.\n\nMardi 22 décembre au soir sur X, **David Lisnard a répondu** à ceux qui « regardent vers moi » que leur bilan est « précisément l'une des raisons d'être » de son projet. Le 13 décembre à Lyon, il avait dénoncé « les derniers tenants du système ».",
-      "pour_comprendre": "Édouard Philippe, Gabriel Attal et David Lisnard se disputent un même électorat, celui du centre et de la droite modérée. Les sondages peuvent classer ces candidats différemment selon les hypothèses testées : un sondage est une photographie du moment, pas un pronostic.",
-      "citations": [
-        {
-          "texte": "Quand il y a un flou, il y a un loup.",
-          "auteur": "Agnès Pannier-Runacher",
-          "source": {
-            "nom": "franceinfo — Budget, calendrier présidentiel, David Lisnard... Le « 8h30 franceinfo » d'Agnès Pannier-Runacher",
-            "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-calendrier-presidentiel-david-lisnard-le-8h30-franceinfo-d-agnes-pannier-runacher_8314635.html",
-            "date": "2026-12-23"
-          }
-        },
-        {
-          "texte": "C'est la droite de la droite, tout le monde l'a compris, mais on ne sait pas jusqu'où ça va",
-          "auteur": "Agnès Pannier-Runacher",
-          "source": {
-            "nom": "franceinfo — Budget, calendrier présidentiel, David Lisnard... Le « 8h30 franceinfo » d'Agnès Pannier-Runacher",
-            "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-calendrier-presidentiel-david-lisnard-le-8h30-franceinfo-d-agnes-pannier-runacher_8314635.html",
-            "date": "2026-12-23"
-          }
-        }
-      ],
-      "candidats": [
-        "david-lisnard",
-        "gabriel-attal",
-        "edouard-philippe",
-        "raphael-glucksmann",
-        "bruno-le-maire"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — Budget, calendrier présidentiel, David Lisnard... Le « 8h30 franceinfo » d'Agnès Pannier-Runacher",
-          "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-calendrier-presidentiel-david-lisnard-le-8h30-franceinfo-d-agnes-pannier-runacher_8314635.html",
-          "date": "2026-12-23"
-        },
-        {
-          "nom": "Le Figaro — Présidentielle 2027 : David Lisnard dénonce « ceux qui, désormais regardent vers moi et perdent leur temps à émettre des réserves »",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-denonce-ceux-qui-desormais-regardent-vers-moi-et-perdent-leur-temps-a-emettre-des-reserves-20261223",
-          "date": "2026-12-23"
-        }
-      ],
-      "publie_le": "2026-12-23T10:09:41+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-23-1955",
-      "partie": "presidentielle"
-    },
-    {
       "id": "2026-12-23-iran-irak-trump",
       "rubrique": "monde",
       "region": "Moyen-Orient",
@@ -1912,47 +2091,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-22-eisenkot-trump",
-      "rubrique": "monde",
-      "region": "Moyen-Orient",
-      "importance": 2,
-      "titre": "Israël : le Premier ministre Gadi Eisenkot reçu par Donald Trump en Floride",
-      "chapo": "Leur première rencontre est prévue mardi 22 décembre à Mar-a-Lago. L'Iran et Gaza sont à l'ordre du jour.",
-      "resume": "**Gadi Eisenkot doit rencontrer Donald Trump mardi 22 décembre** à Mar-a-Lago, en Floride, pour une visite éclair. C'est leur première rencontre depuis son entrée en fonctions le 10 décembre, selon France 24. Lui-même parle d'une réunion « très courte et ciblée ».\n\nCet ancien chef de l'armée a succédé à Benjamin Netanyahu. Selon Al Jazeera, il dirige un gouvernement minoritaire, soutenu par 58 députés (50 contre, 11 abstentions), après des élections en octobre sans majorité de 61 sièges.\n\nPremier sujet : l'Iran. Gadi Eisenkot dit vouloir empêcher Téhéran d'obtenir l'arme nucléaire. Donald Trump a déclaré, selon Al Jazeera, que le Premier ministre avait un point de vue « très similaire » au sien sur l'Iran.\n\nSur Gaza, France 24 écrit que Gadi Eisenkot veut poursuivre la guerre jusqu'à la fin du pouvoir du Hamas, et appliquer le **plan de paix de Donald Trump, actuellement suspendu**.\n\nEn Cisjordanie, il promet de sanctionner les colons violents tout en soutenant la colonisation, que le droit international juge illégale. Au moment de la rédaction, la rencontre n'a pas encore eu lieu.",
-      "pour_comprendre": "Donald Trump avait soutenu Benjamin Netanyahu pendant la campagne israélienne, selon France 24 et Al Jazeera. Cette rencontre montre **comment Washington et le nouveau gouvernement vont travailler ensemble**.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "israel-gaza-liban",
-        "guerre-iran"
-      ],
-      "sources": [
-        {
-          "nom": "France 24 — Israël : Gadi Eisenkot va rencontrer Donald Trump pour la première fois à Mar-a-Lago",
-          "url": "https://www.france24.com/fr/moyen-orient/20261222-israel-gadi-eisenkot-va-rencontrer-donald-trump-mar-a-lago-etats-unis",
-          "date": "2026-12-22"
-        },
-        {
-          "nom": "Al Jazeera — Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
-          "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week",
-          "date": "2026-12-14"
-        }
-      ],
-      "publie_le": "2026-12-22T00:00:00+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-22-eisenkot-trump.jpg",
-        "legende": "Gadi Eisenkot en novembre 2022 (photo d'archives)",
-        "credit": "Photo : Ronen Horesh / Wikimedia Commons",
-        "licence": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_(R_H_3639).jpg",
-        "cadrage": 0.12
-      },
-      "nouveau": false,
-      "edition_id": "2026-12-22-1955",
-      "partie": "monde"
-    },
-    {
       "id": "2026-12-22-congres-puces-chine",
       "rubrique": "monde",
       "region": "Monde",
@@ -2026,45 +2164,6 @@
       },
       "nouveau": false,
       "edition_id": "2026-12-22-1155",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-21-liban-port-beyrouth-arrestations",
-      "rubrique": "monde",
-      "region": "Moyen-Orient",
-      "importance": 1,
-      "titre": "Liban : explosion du port de Beyrouth, procédure inédite contre l'ancien président Michel Aoun",
-      "chapo": "Après l'arrestation d'anciens hauts gradés, le juge Tarek Bitar demande au Parlement de dire si Michel Aoun doit être jugé, six ans après la catastrophe.",
-      "resume": "Le juge **Tarek Bitar**, qui dirige l'enquête sur l'explosion du port de Beyrouth, a émis lundi 21 décembre des mandats d'arrêt contre cinq anciens responsables militaires, selon Al Jazeera. Quatre ont été placés en détention : l'ancien chef de l'armée **Jean Kahwaji**, l'ancien chef du renseignement de l'armée Camille Daher et les anciens généraux de brigade Joudat Oueidat et Ghassan Gharzeddine.\n\nLe juge a aussi lancé une **procédure contre l'ancien président Michel Aoun** : il demande au Parlement de dire s'il est responsable de la catastrophe et s'il doit être jugé par une juridiction spéciale, une première dans l'histoire du Liban, selon France 24.\n\nDes mandats d'arrêt par défaut visent l'ancien Premier ministre **Hassan Diab** et trois anciens ministres. Le 14 décembre, 30 personnes avaient reçu des citations à comparaître.\n\nLe juge a convoqué 30 personnes, dont, selon la presse, l'ancien Premier ministre Hassan Diab. L'explosion de 2 750 tonnes de nitrate d'ammonium mal stockées, le 4 août 2020, a fait au moins 220 morts et 6 500 blessés.",
-      "pour_comprendre": "Pendant des années, les responsables politiques et militaires libanais ont échappé aux poursuites dans cette affaire : recours en série, immunité parlementaire invoquée, juges écartés. Toute action judiciaire contre eux est souvent lue au Liban comme une manœuvre politique. Une arrestation n'est pas une condamnation : les personnes visées sont présumées innocentes.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "israel-gaza-liban"
-      ],
-      "sources": [
-        {
-          "nom": "Al Jazeera — Probe into Beirut blast arrests former military officials",
-          "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast",
-          "date": "2026-12-21"
-        },
-        {
-          "nom": "France 24 — Explosion au port de Beyrouth : procédure contre l'ex-président Aoun",
-          "url": "https://www.france24.com/fr/moyen-orient/20261221-explosion-port-beyrouth-ex-chef-arm%C3%A9e-plusieurs-responsables-militaires-arr%C3%AAt%C3%A9s",
-          "date": "2026-12-21"
-        }
-      ],
-      "publie_le": "2026-12-21T16:57:00+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-21-liban-port-beyrouth-arrestations.jpg",
-        "legende": "Le port de Beyrouth le 15 août 2020, onze jours après l'explosion",
-        "credit": "Photo : HJP11 / Wikimedia Commons",
-        "licence": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Port_of_Beirut_15-8-2020.jpg"
-      },
-      "nouveau": false,
-      "edition_id": "2026-12-21-1955",
       "partie": "monde"
     },
     {
@@ -2220,45 +2319,6 @@
       "publie_le": "2026-12-20T08:08:00+01:00",
       "nouveau": false,
       "edition_id": "2026-12-21-0655",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-20-serbie-usine-prva-iskra",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 2,
-      "titre": "Serbie : l'enquête sur l'usine d'explosifs de Barič s'internationalise, Moscou est mis en cause par la presse américaine",
-      "chapo": "Selon le New York Times, les renseignements américains attribuent les explosions du 12 décembre au GRU russe. La Russie dément ; Belgrade ne ferme aucune piste et demande de l'aide à l'étranger.",
-      "resume": "**Seize morts, plus de 1 700 blessés, 6 000 personnes déplacées** : l'explosion en chaîne de l'usine Prva Iskra, à Barič, à une trentaine de kilomètres de Belgrade, a dévasté la petite ville le samedi 12 décembre. Le feu n'a été éteint que mercredi 16 décembre, et les secours fouillent encore les décombres ; 48 personnes ont été extraites des gravats, selon le ministère serbe de l'Intérieur cité par la BBC.\n\nSamedi 19 décembre, après une réunion du Conseil de sécurité nationale, le président par intérim, Aleksandar Čupić, a annoncé que l'enquête allait être **« internationalisée »** et qu'une aide d'experts étrangers serait demandée, à la demande du parquet. Les procureurs serbes ne sont entrés sur le site que jeudi 17 décembre et n'écartent aucune cause.\n\nLe même jour, le New York Times a écrit, en citant des responsables américains non nommés et un haut responsable du renseignement d'un pays allié, que les services américains pensent que **le GRU, le renseignement militaire russe, est responsable**. D'après le journal, des usines serbes expédient discrètement des armes vers des intermédiaires européens pour l'Ukraine.\n\nUne source serbe citée par le journal dit que seize tonnes de pentolite, un explosif militaire, devaient quitter l'usine deux jours plus tard ; leur destination n'était pas connue, mais le transport devait être assuré par une entreprise tchèque qui exporte des munitions vers l'Ukraine (Le Figaro). Ni Washington, ni Belgrade, ni Moscou n'avaient commenté auprès du journal.\n\nLa porte-parole de la diplomatie russe, Maria Zakharova, a ensuite dénoncé des spéculations sans fondement et dit son indignation devant l'idée d'un « lien russe ». À ce stade, **aucune cause officielle n'a été établie**.",
-      "pour_comprendre": "La Serbie n'est ni dans l'Union européenne ni dans l'Otan, et n'a pas adopté de sanctions contre la Russie ; Moscou et Belgrade sont traditionnellement proches. Le pays traverse une transition politique : le président Aleksandar Vučić a démissionné fin septembre après des manifestations étudiantes, son parti a perdu les législatives d'octobre et une élection présidentielle est prévue le 27 décembre, selon Le Figaro. Une attribution à Moscou n'est pour l'instant qu'une information de presse fondée sur des sources anonymes : aucune enquête officielle ne l'a confirmée.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "guerre-ukraine"
-      ],
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-20-serbie-usine-prva-iskra.jpg",
-        "legende": "L'usine d'explosifs Prva Iskra à Barič, en 2015, avant les explosions du 12 décembre 2026",
-        "credit": "Photo : Bjoertvedt / Wikimedia Commons",
-        "licence": "CC BY 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Explosives_factory_Prva_Iskra_in_Bari%C4%8D_2015.jpg"
-      },
-      "sources": [
-        {
-          "nom": "BBC — Serbia seeks international help to investigate factory explosion",
-          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
-          "date": "2026-12-20"
-        },
-        {
-          "nom": "Le Figaro — Les renseignements américains attribuent à la Russie les explosions dans une usine d'armement en Serbie",
-          "url": "https://www.lefigaro.fr/international/les-renseignements-americains-attribuent-a-la-russie-les-explosions-dans-une-usine-d-armement-en-serbie-qui-ont-fait-16-morts-et-1700-blesses-20261219",
-          "date": "2026-12-19"
-        }
-      ],
-      "publie_le": "2026-12-20T03:00:00+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-20-1155",
       "partie": "monde"
     },
     {
@@ -3148,16 +3208,81 @@
   ],
   "onglets": {
     "monde": [
+      "2026-12-26-russie-conscription-2027",
+      "2026-12-26-nigeria-bousculade-bauchi",
+      "2026-12-26-liban-hezbollah-aeroport",
+      "2026-12-26-bangladesh-hasina-retour",
+      "2026-12-26-riyad-missile-houthi",
       "2026-12-26-bresil-incendie-retraite",
       "2026-12-26-tchad-boko-haram",
       "2026-12-26-ukraine-fin-treve",
       "2026-12-25-finlande-missile-russe",
-      "2026-12-26-el-nino-bilans",
-      "2026-12-25-ormuz-navires-chinois",
-      "2026-12-25-kinshasa-inondations",
-      "2026-12-25-cuba-trump-intervention",
+      "2026-12-26-el-nino-bilans"
+    ],
+    "monde/Europe": [
+      "2026-12-26-russie-conscription-2027",
+      "2026-12-26-ukraine-fin-treve",
+      "2026-12-25-finlande-missile-russe",
       "2026-12-24-ukraine-treve-noel",
-      "2026-12-25-puces-chine-loi-trump"
+      "2026-12-23-ukraine-zaporijjia-ponts",
+      "2026-12-23-finlande-objet-volant",
+      "2026-12-23-espagne-eurovision",
+      "2026-12-21-serbie-explosion-usine",
+      "2026-12-22-ukraine-cessez-le-feu-fetes",
+      "2026-12-20-ukraine-pont-crimee"
+    ],
+    "presidentielle": [
+      "2026-12-26-glucksmann-hollande-videos-ia",
+      "2026-12-26-riner-saint-ouen-guadeloupe",
+      "2026-12-25-hollande-video-noel",
+      "2026-12-25-lisieux-reactions",
+      "2026-12-24-dates-surcout-jeunes",
+      "2026-12-25-lisnard-hlm-delinquants",
+      "2026-12-24-le-pen-cassation-dates",
+      "2026-12-24-noel-dinde-candidats",
+      "2026-12-24-procuration-vacances",
+      "2026-12-20-dates-presidentielle-decision"
+    ],
+    "presidentielle/campagne": [
+      "2026-12-26-glucksmann-hollande-videos-ia",
+      "2026-12-26-riner-saint-ouen-guadeloupe",
+      "2026-12-25-hollande-video-noel",
+      "2026-12-25-lisieux-reactions",
+      "2026-12-24-dates-surcout-jeunes",
+      "2026-12-24-le-pen-cassation-dates",
+      "2026-12-24-noel-dinde-candidats",
+      "2026-12-24-procuration-vacances",
+      "2026-12-20-dates-presidentielle-decision",
+      "2026-12-23-budget-rn-conseil-constitutionnel"
+    ],
+    "monde/Afrique": [
+      "2026-12-26-nigeria-bousculade-bauchi",
+      "2026-12-26-tchad-boko-haram",
+      "2026-12-25-kinshasa-inondations",
+      "2026-12-23-kenya-ebola-fin-epidemie",
+      "2026-12-21-soudan-nyala-drone",
+      "2026-12-20-soudan-nyala-drones"
+    ],
+    "monde/Moyen-Orient": [
+      "2026-12-26-liban-hezbollah-aeroport",
+      "2026-12-26-riyad-missile-houthi",
+      "2026-12-25-ormuz-navires-chinois",
+      "2026-12-24-yemen-houthistes-taez",
+      "2026-12-24-macron-iran-actions-hostiles",
+      "2026-12-23-iran-irak-trump",
+      "2026-12-23-liban-hezbollah-routes",
+      "2026-12-22-beyrouth-port-mandats",
+      "2026-12-21-macron-liban-noel",
+      "2026-12-23-macron-liban-finul"
+    ],
+    "monde/Asie": [
+      "2026-12-26-bangladesh-hasina-retour",
+      "2026-12-25-puces-chine-loi-trump",
+      "2026-12-24-pakistan-attentat-funerailles",
+      "2026-12-18-duterte-destituee",
+      "2026-12-18-inde-mine-charbon",
+      "2026-12-18-sydney-rapport-bondi",
+      "2026-12-16-ue-inde-accord-libre-echange"
     ],
     "monde/Amériques": [
       "2026-12-26-bresil-incendie-retraite",
@@ -3171,75 +3296,12 @@
       "2026-12-19-refugies-somaliens-expulsion",
       "2026-12-17-trump-veto-epstein"
     ],
-    "monde/Afrique": [
-      "2026-12-26-tchad-boko-haram",
-      "2026-12-25-kinshasa-inondations",
-      "2026-12-23-kenya-ebola-fin-epidemie",
-      "2026-12-21-soudan-nyala-drone",
-      "2026-12-20-soudan-nyala-drones"
-    ],
-    "monde/Europe": [
-      "2026-12-26-ukraine-fin-treve",
-      "2026-12-25-finlande-missile-russe",
-      "2026-12-24-ukraine-treve-noel",
-      "2026-12-23-ukraine-zaporijjia-ponts",
-      "2026-12-23-finlande-objet-volant",
-      "2026-12-23-espagne-eurovision",
-      "2026-12-21-serbie-explosion-usine",
-      "2026-12-22-ukraine-cessez-le-feu-fetes",
-      "2026-12-20-ukraine-pont-crimee",
-      "2026-12-20-serbie-usine-prva-iskra"
-    ],
-    "presidentielle": [
-      "2026-12-26-riner-saint-ouen-guadeloupe",
-      "2026-12-25-hollande-video-noel",
-      "2026-12-25-lisieux-reactions",
-      "2026-12-24-dates-surcout-jeunes",
-      "2026-12-25-lisnard-hlm-delinquants",
-      "2026-12-24-le-pen-cassation-dates",
-      "2026-12-24-noel-dinde-candidats",
-      "2026-12-24-procuration-vacances",
-      "2026-12-20-dates-presidentielle-decision",
-      "2026-12-23-budget-rn-conseil-constitutionnel"
-    ],
-    "presidentielle/campagne": [
-      "2026-12-26-riner-saint-ouen-guadeloupe",
-      "2026-12-25-hollande-video-noel",
-      "2026-12-25-lisieux-reactions",
-      "2026-12-24-dates-surcout-jeunes",
-      "2026-12-24-le-pen-cassation-dates",
-      "2026-12-24-noel-dinde-candidats",
-      "2026-12-24-procuration-vacances",
-      "2026-12-20-dates-presidentielle-decision",
-      "2026-12-23-budget-rn-conseil-constitutionnel",
-      "2026-12-23-lisnard-pannier-runacher"
-    ],
-    "monde/Moyen-Orient": [
-      "2026-12-25-ormuz-navires-chinois",
-      "2026-12-24-yemen-houthistes-taez",
-      "2026-12-24-macron-iran-actions-hostiles",
-      "2026-12-23-iran-irak-trump",
-      "2026-12-23-liban-hezbollah-routes",
-      "2026-12-22-beyrouth-port-mandats",
-      "2026-12-21-macron-liban-noel",
-      "2026-12-23-macron-liban-finul",
-      "2026-12-22-eisenkot-trump",
-      "2026-12-21-liban-port-beyrouth-arrestations"
-    ],
     "positif": [
       "2026-12-24-ukraine-treve-noel",
       "2026-12-24-usa-chine-treve-commerciale",
       "2026-12-23-kenya-ebola-fin-epidemie",
       "2026-12-22-ukraine-cessez-le-feu-fetes",
       "2026-12-15-ukraine-echange-prisonniers"
-    ],
-    "monde/Asie": [
-      "2026-12-25-puces-chine-loi-trump",
-      "2026-12-24-pakistan-attentat-funerailles",
-      "2026-12-18-duterte-destituee",
-      "2026-12-18-inde-mine-charbon",
-      "2026-12-18-sydney-rapport-bondi",
-      "2026-12-16-ue-inde-accord-libre-echange"
     ],
     "presidentielle/programme": [
       "2026-12-25-lisnard-hlm-delinquants",

@@ -1,0 +1,508 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-1955",
+  "creneau": "1955",
+  "publie_le": "2026-12-26T19:45:00+01:00",
+  "titre_edition": "Le point du soir",
+  "notification": {
+    "titre": "Le Hezbollah bloque l'aéroport de Beyrouth",
+    "texte": "Ses partisans protestent contre une décision du gouvernement libanais. Les vols ne sont pas touchés.",
+    "presidentielle": null,
+    "monde": "Ses partisans protestent contre une décision du gouvernement libanais. Les vols ne sont pas touchés."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-26-1955-1",
+      "rubrique": "monde",
+      "titre": "Le Hezbollah bloque l'aéroport de Beyrouth",
+      "texte": "Ses partisans protestent contre une décision du gouvernement libanais. Les vols ne sont pas touchés.",
+      "article_id": "2026-12-26-liban-hezbollah-aeroport"
+    },
+    {
+      "id": "2026-12-26-1955-2",
+      "rubrique": "monde",
+      "titre": "Hasina promet de rentrer au Bangladesh",
+      "texte": "L'ex-Première ministre, condamnée à mort, veut revenir d'Inde. Des violences éclatent avant son retour.",
+      "article_id": "2026-12-26-bangladesh-hasina-retour"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Liban : le Hezbollah bloque l'aéroport",
+      "texte": "Samedi 26 décembre, des partisans du mouvement ont fermé les routes vers l'aéroport de Beyrouth pour protester contre le renvoi d'une affaire d'explosifs devant une juridiction d'exception. Les vols n'étaient pas touchés.",
+      "article_id": "2026-12-26-liban-hezbollah-aeroport",
+      "date": "2026-12-26"
+    },
+    {
+      "titre": "Ukraine : Kyiv frappée après la trêve",
+      "texte": "Des missiles russes ont frappé Kyiv peu après la fin de la trêve de Noël, vendredi 25 décembre à 23 h. L'eau a été coupée dans une grande partie de la ville.",
+      "article_id": "2026-12-26-ukraine-fin-treve",
+      "date": "2026-12-25T23:12:00+01:00"
+    },
+    {
+      "titre": "Bangladesh : tensions avant le retour de Hasina",
+      "texte": "L'ex-Première ministre, condamnée à mort par contumace, promet de rentrer d'Inde, lundi 28 décembre selon la Ligue Awami. Au moins 26 morts dans des affrontements depuis novembre.",
+      "article_id": "2026-12-26-bangladesh-hasina-retour",
+      "date": "2026-12-26"
+    },
+    {
+      "titre": "Vidéos IA : Glucksmann répond à Hollande",
+      "texte": "Des soutiens de Raphaël Glucksmann ont publié une vidéo faite par IA qui répond à celle de François Hollande, partagée le 24 décembre. Hollande ne s'est pas déclaré candidat.",
+      "article_id": "2026-12-26-glucksmann-hollande-videos-ia",
+      "date": "2026-12-26T17:53:00+01:00"
+    },
+    {
+      "titre": "Riner sépare deux hommes dans la rue",
+      "texte": "Une vidéo montre Teddy Riner, candidat à la présidentielle, interrompre une bagarre à Saint-Ouen. Il tient samedi 26 décembre son premier meeting, en Guadeloupe.",
+      "article_id": "2026-12-26-riner-saint-ouen-guadeloupe",
+      "date": "2026-12-25T17:32:00+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-26-riner-saint-ouen-guadeloupe",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Teddy Riner sépare deux hommes dans la rue à Saint-Ouen, avant son premier meeting en Guadeloupe",
+      "chapo": "Une vidéo montre le judoka, candidat à la présidentielle, s'interposer dans une bagarre. Il confirme la scène et se rend samedi 26 décembre en Guadeloupe pour son premier meeting.",
+      "resume": "« Calme-toi. » Vendredi 25 décembre, une vidéo publiée par le blogueur Aqababe montre **Teddy Riner séparer deux hommes** qui se battent dans une rue de Saint-Ouen (Seine-Saint-Denis). Le judoka en ceinture un, l'emmène à l'écart, puis demande : « C'est bon les gars ? », rapportent Le Figaro et 20 Minutes.\n\nSelon le blogueur, les deux hommes lui étaient inconnus. Des internautes ont évoqué une mise en scène ; **le candidat a confirmé que la séquence était réelle**, sur X : « Je ne savais pas que j'étais filmé. »\n\nIl ajoute : « on n'assiste pas à la violence sans rien faire : on calme le jeu, on s'interpose quand il le faut ». Et fixe son cap : « apaiser, réconcilier, rassembler les Français ».\n\nTeddy Riner revient dans la campagne après plusieurs semaines de silence, selon Le Figaro. Il est attendu en Guadeloupe **samedi 26 décembre**, pour son premier meeting. Son slogan : « La France qu'on veut ».",
+      "pour_comprendre": "Teddy Riner, quintuple champion olympique de judo, s'est déclaré candidat à la présidentielle de 2027. Le premier tour aura lieu le 11 avril 2027, le second le 25 avril, selon l'Élysée.",
+      "citations": [
+        {
+          "texte": "Dans mes valeurs, dans mon éducation, sur le tatami comme dans la vie de tous les jours, on n'assiste pas à la violence sans rien faire : on calme le jeu, on s'interpose quand il le faut",
+          "auteur": "Teddy Riner, candidat à la présidentielle, sur X",
+          "source": {
+            "nom": "Le Figaro — « C'est bon les gars ? » : Teddy Riner s'interpose en pleine rue à Saint-Ouen pour stopper une bagarre",
+            "url": "https://www.lefigaro.fr/elections/presidentielles/c-est-bon-les-gars-teddy-riner-s-interpose-en-pleine-rue-a-saint-ouen-pour-stopper-une-bagarre-20261225",
+            "date": "2026-12-25"
+          }
+        }
+      ],
+      "candidats": [
+        "teddy-riner"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro — « C'est bon les gars ? » : Teddy Riner s'interpose en pleine rue à Saint-Ouen pour stopper une bagarre",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/c-est-bon-les-gars-teddy-riner-s-interpose-en-pleine-rue-a-saint-ouen-pour-stopper-une-bagarre-20261225",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "20 Minutes — Teddy Riner s'interpose dans une bagarre de rue à Saint-Ouen",
+          "url": "https://www.20minutes.fr/arts-stars/insolite/4272110-20261225-savais-filme-teddy-riner-interpose-bagarre-rue-saint-ouen",
+          "date": "2026-12-25"
+        }
+      ],
+      "publie_le": "2026-12-25T17:32:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-26-glucksmann-hollande-videos-ia",
+      "rubrique": "campagne",
+      "importance": 3,
+      "titre": "Vidéo IA contre vidéo IA : des soutiens de Raphaël Glucksmann répondent à celle de François Hollande",
+      "chapo": "Une courte vidéo fabriquée avec l'intelligence artificielle montre Hollande en panne et Glucksmann au volant. Elle a été vue environ 30 000 fois, selon Le Figaro.",
+      "resume": "Le 24 décembre, François Hollande a partagé une vidéo faite avec l'intelligence artificielle, où il voyage dans le temps au volant d'une DeLorean, comme dans « Retour vers le futur ». **Samedi 26 décembre, des soutiens de Raphaël Glucksmann y répondent** par une vidéo du même genre, rapporte Le Figaro.\n\nOn y voit Hollande sur la bande d'arrêt d'urgence, pendant que Glucksmann le dépasse au volant d'une Renault. Le slogan final : « Il peut gagner ». Le compte X à l'origine de la vidéo, nommé Léonblumfan, est décrit par Le Figaro comme un très petit compte ; elle a été vue environ 30 000 fois.\n\nLe même compte a publié plusieurs vidéos depuis début décembre. Dans l'une, Glucksmann prend les traits d'un personnage de la saga « Harry Potter » face à Marine Le Pen.\n\nFrançois Hollande, ancien président, **ne s'est pas déclaré candidat**. Selon franceinfo, il avait dit à la mi-décembre à Sarcelles que des décisions seraient prises à la fin de janvier.",
+      "pour_comprendre": "Raphaël Glucksmann, député européen et cofondateur de Place publique, est candidat. Il a gagné le 11 octobre 2026 la primaire « Choisir 2027 », organisée avec le Parti socialiste.\n\nFrançois Hollande, président de la République de 2012 à 2017 et député de la Corrèze, figure parmi les candidats pressentis : il n'a pas annoncé de candidature.",
+      "citations": [],
+      "candidats": [
+        "raphael-glucksmann",
+        "francois-hollande",
+        "marine-le-pen"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro — Vidéo IA contre vidéo IA, les soutiens de Raphaël Glucksmann répondent à ceux de François Hollande",
+          "url": "https://www.lefigaro.fr/flash-actu/video-ia-contre-video-ia-les-soutiens-de-raphael-glucksmann-repondent-a-ceux-de-francois-hollande-20261226",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "franceinfo — « Je viens de 2026 et la situation est critique » : François Hollande partage une vidéo de vœux aux allures de clip de campagne",
+          "url": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html",
+          "date": "2026-12-25"
+        }
+      ],
+      "publie_le": "2026-12-26T17:53:39+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-25-lisnard-hlm-delinquants",
+      "rubrique": "programme",
+      "importance": 3,
+      "titre": "Lisnard confirme vouloir retirer leur HLM aux familles qui hébergent un délinquant",
+      "chapo": "Le candidat de Nouvelle énergie, maire de Cannes, a répondu « Oui, c'est vrai » dans un live sur YouTube. L'idée a déjà été discutée : à Nice, un bailleur social a lancé des procédures dès 2022.",
+      "resume": "Dans un live diffusé sur sa chaîne YouTube, **David Lisnard a confirmé** qu'il veut retirer leur logement social aux familles qui hébergent un délinquant, rapporte 20 Minutes. L'émission date de mardi 22 décembre.\n\nIl répondait à des « fake news » sur ses propositions. À l'affirmation « vous voulez retirer leur HLM aux familles qui hébergent un délinquant », il a dit : « Oui, c'est vrai ».\n\nIl cible « les trafiquants, les récidivistes, ceux qui agressent les autres ». Il présente la mesure comme « une mesure sociale » : « La société n'a pas à subventionner ceux qui détruisent la société ».\n\nSelon 20 Minutes, il veut aussi **supprimer les quotas de HLM** dans les communes de plus de 3 500 habitants, une mesure que le journal rapproche d'une proposition de Marine Le Pen.\n\nL'idée n'est pas nouvelle. En novembre 2024, Public Sénat rappelait que David Lisnard, alors président de l'Association des maires de France, voulait que les maires puissent expulser les dealers des logements sociaux ; le gouvernement ne semblait pas prêt à reprendre la proposition.\n\nEn février 2022, le bailleur Côte d'Azur Habitat avait engagé 72 procédures d'expulsion visant des familles comptant des délinquants, en accord avec le parquet de Nice.",
+      "pour_comprendre": "Un **logement social (HLM)** est loué par un organisme appelé bailleur social, à un loyer encadré. Une expulsion passe actuellement par une procédure : en 2022, la ministre du Logement d'alors, Emmanuelle Wargon, parlait d'une « procédure graduée », avec dialogue et médiation avant le recours à la justice.\n\nAucune source consultée ne précise comment Lisnard ferait appliquer sa mesure à l'échelle nationale.",
+      "citations": [
+        {
+          "texte": "La société n'a pas à subventionner ceux qui détruisent la société",
+          "auteur": "David Lisnard",
+          "source": {
+            "nom": "20 Minutes — Lisnard confirme vouloir expulser de leur HLM les familles de délinquants",
+            "url": "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants",
+            "date": "2026-12-24"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Lisnard confirme vouloir expulser de leur HLM les familles de délinquants",
+          "url": "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "Public Sénat — Expulsion des dealers des logements sociaux : « A titre personnel, tout ce qui nous permettra d'apporter de la tranquillité va nécessairement dans le bon sens », estime Othman Nasrou",
+          "url": "https://www.publicsenat.fr/actualites/politique/expulsion-des-dealers-des-logements-sociaux-a-titre-personnel-tout-ce-qui-nous-permettra-dapporter-de-la-tranquillite-va-necessairement-dans-le-bon-sens-estime-othman-nasrou",
+          "date": "2024-11-20"
+        },
+        {
+          "nom": "Public Sénat — HLM : Emmanuelle Wargon « favorable » aux procédures d'expulsion contre les familles « qui créent des difficultés très importantes »",
+          "url": "https://www.publicsenat.fr/actualites/politique/hlm-emmanuelle-wargon-favorable-aux-procedures-d-expulsion-contre-les-familles-qui",
+          "date": "2022-02-08"
+        }
+      ],
+      "publie_le": "2026-12-24T14:03:00+01:00",
+      "nouveau": false
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-26-ukraine-fin-treve",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Ukraine : des missiles russes frappent Kyiv une heure après la fin de la trêve de Noël",
+      "chapo": "Le cessez-le-feu de 48 heures a pris fin vendredi 25 décembre à 23 h 01, heure de Kyiv. Peu après, des missiles balistiques ont visé la capitale ukrainienne ; Moscou avait refusé de prolonger la trêve.",
+      "resume": "Dans la nuit du vendredi 25 au samedi 26 décembre, **des missiles balistiques russes ont visé Kyiv**, un peu plus d'une heure après l'expiration de la trêve de Noël, à 23 h 01 heure de Kyiv (21 h 01 GMT). Des journalistes de l'AFP ont entendu au moins deux déflagrations.\n\nLe maire, Vitali Klitschko, a appelé les habitants à se mettre à l'abri et dit qu'une installation d'infrastructure avait été touchée. Selon l'administration militaire de la ville, citée par la BBC, **au moins 11 personnes sont blessées** et un immeuble de cinq étages est endommagé dans le quartier de Desnianski.\n\nL'eau est coupée sur toute la rive gauche du Dniepr et chez une partie des habitants de la rive droite, a précisé le maire. Il n'a pas dit combien de personnes sont touchées. Selon la BBC, de nombreux Kyiviens ont passé la nuit dans les stations de métro.\n\nPendant les 48 heures de trêve, **aucune frappe massive n'a été signalée**, mais chaque camp accuse l'autre de violations. Le ministère russe de la Défense dit en avoir compté 3 556 côté ukrainien ; les autorités de la région de Donetsk font état de deux morts dans des frappes russes. Aucun de ces chiffres n'est confirmé de façon indépendante.\n\nKyiv et ses partenaires européens demandaient une prolongation ; **Moscou a refusé**. Deux autres trêves de 48 heures sont prévues, pour le Nouvel An et pour le Noël orthodoxe du 7 janvier ; les sources ne donnent pas toutes les mêmes dates de début.",
+      "pour_comprendre": "La trêve de Noël est la première de trois pauses de 48 heures négociées avec les États-Unis pour les fêtes de fin d'année. Selon Al Jazeera, Moscou l'avait acceptée le 14 décembre, à la demande, d'après plusieurs informations, de Donald Trump, et l'avait liée au respect de la trêve par l'Ukraine.\n\nLa Russie occupe environ **20 % du territoire ukrainien**, et les négociations américaines pour une paix durable avancent peu, selon Al Jazeera et la BBC.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Kiev : des explosions une heure après la fin de la trêve de Noël entre la Russie et l'Ukraine",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-fin-de-la-treve-de-noel-apres-48-heures-de-calme-relatif-sur-le-front-20261225",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "BBC — Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Al Jazeera — Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-25T23:12:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-ukraine-fin-treve.jpg",
+        "legende": "Le clocher de la Laure des Grottes, à Kyiv, de nuit, en 2014 (photo d'illustration)",
+        "credit": "Photo : Benoît Prieur / Wikimedia Commons",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Great_Lavra_Belltower_at_night_(Kyiv)_2014.jpg",
+        "cadrage": 0.3
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-26-liban-hezbollah-aeroport",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 1,
+      "titre": "Liban : le Hezbollah bloque les routes de l'aéroport de Beyrouth après la trêve de Noël",
+      "chapo": "Des partisans du mouvement proche de l'Iran contestent la décision du gouvernement de renvoyer devant une juridiction d'exception l'affaire d'une demi-tonne d'explosifs saisie. Les vols ne sont pas touchés pour l'instant.",
+      "resume": "Pneus en flammes, camions de terre et de décombres en travers de la chaussée : samedi 26 décembre, des partisans du Hezbollah **ont bloqué toutes les routes menant à l'aéroport** de Beyrouth, selon un communiqué des organisateurs de la contestation. Des voyageurs ont rejoint l'aéroport ou en sont repartis à pied, valise à la main, rapportent franceinfo et 20 Minutes.\n\nSelon la chaîne Al-Manar, affiliée au mouvement, les gravats viendraient des frappes aériennes israéliennes qui ont visé son fief de la banlieue sud de Beyrouth au printemps.\n\nLa colère part d'une décision du gouvernement : porter l'affaire de **la saisie d'une demi-tonne d'explosifs** du Hezbollah devant la plus haute juridiction pénale d'exception du Liban. Le mouvement affirme que cette cargaison était destinée à sa lutte contre Israël, dont les forces occupent toujours une partie du sud du pays.\n\nLa contestation a commencé début décembre ; les partisans du Hezbollah avaient déjà bloqué plusieurs fois les principales artères de la capitale. Elle avait été suspendue pour Noël. Selon 20 Minutes, les vols n'étaient pas affectés le 26 décembre.\n\nVendredi 25 décembre, le président libanais Joseph Aoun avait appelé le Hezbollah à « privilégier la raison sur la logique de la force ». Il se dit **ouvert au dialogue**, à condition qu'il se déroule « sans conditions préalables », mais juge les décisions du gouvernement « irrévocables ».",
+      "pour_comprendre": "Le Hezbollah est un mouvement chiite libanais proche du régime iranien. Il est à la fois présent dans la vie politique du Liban et armé.\n\nLe Liban et Israël sont en conflit : les forces israéliennes occupent toujours une partie du sud du pays. C'est dans ce contexte que le gouvernement libanais traite la saisie d'explosifs que le mouvement dit destinés à sa lutte contre Israël.",
+      "citations": [
+        {
+          "texte": "Ce qui se passe dans les rues est inacceptable",
+          "auteur": "Joseph Aoun, président du Liban, vendredi 25 décembre",
+          "source": {
+            "nom": "franceinfo — Après une trêve à Noël, le Hezbollah bloque les accès à l'aéroport de Beyrouth",
+            "url": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html",
+            "date": "2026-12-26"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Après une trêve à Noël, le Hezbollah bloque les accès à l'aéroport de Beyrouth",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "20 Minutes — L'aéroport de Beyrouth à nouveau bloqué par le Hezbollah",
+          "url": "https://www.20minutes.fr/monde/4272154-20261226-liban-apres-treve-noel-hezbollah-bloque-nouveau-aeroport-beyrouth",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-26T16:37:35+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-liban-hezbollah-aeroport.jpg",
+        "legende": "Un Airbus A320 de la compagnie libanaise MEA à l'aéroport de Beyrouth, en 2013 (photo d'illustration)",
+        "credit": "Photo : abdallahh from Montréal, Canada / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Airbus_A320_of_Middle_East_Airlines_at_Beirut_Rafic_Hariri_International_Airport.jpg"
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-26-bangladesh-hasina-retour",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 2,
+      "titre": "Bangladesh : tensions avant le retour annoncé de l'ex-Première ministre Sheikh Hasina",
+      "chapo": "Condamnée à mort par contumace, elle promet de rentrer d'Inde. Ses partisans manifestent, ses adversaires se rassemblent à la frontière.",
+      "resume": "**Sheikh Hasina**, 79 ans, renversée en août 2024 après un soulèvement mené par des étudiants, a promis de rentrer au Bangladesh après plus de deux ans d'exil en Inde. Elle a déclaré qu'une condamnation à mort ne l'effrayait pas, rapporte Al Jazeera.\n\nSelon cette source, la Ligue Awami, son parti interdit, dit qu'elle tentera d'entrer par voie terrestre **lundi 28 décembre**. RFI et France 24 parlent, dans leurs titres du samedi 26 décembre, d'un retour « hypothétique ».\n\nLe parti a appelé à un « lockdown » de 48 heures, samedi 26 et dimanche 27 décembre, avec rassemblements et cortèges. La police a compté environ **15 000 personnes à Faridpur** ; des manifestants ont lancé des cocktails Molotov, brûlé des pneus et vandalisé des péages.\n\nAu moins **26 personnes sont mortes** dans des affrontements entre factions rivales depuis novembre, selon la police et des organisations de défense des droits humains. Des milliers de partisans de la Ligue Awami ont été arrêtés.\n\nEn 2025, un tribunal bangladais l'a condamnée à mort par pendaison, par contumace, pour crimes contre l'humanité, à cause de la répression des manifestations. Elle nie les faits. Dacca affirme qu'elle ne peut revenir que par extradition de l'Inde ; New Delhi répond que le retour d'une citoyenne relève de ses relations avec son gouvernement.",
+      "pour_comprendre": "Sheikh Hasina a dirigé le Bangladesh avant d'être chassée du pouvoir en août 2024. Depuis, elle vit en Inde.\n\nSes adversaires, notamment des partisans du BNP (Parti nationaliste du Bangladesh) et du Parti national des citoyens, se sont rassemblés à la frontière pour s'opposer à ses partisans, selon Al Jazeera.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+          "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "RFI — Bangladesh : violences avant le retour hypothétique de l'ex-Première ministre déchue Sheikh Hasina",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261226-bangladesh-violences-avant-le-retour-hypoth%C3%A9tique-de-l-ex-premi%C3%A8re-ministre-d%C3%A9chue-sheikh-hasina",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-26T16:25:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-bangladesh-hasina-retour.jpg",
+        "legende": "Le Parlement du Bangladesh, à Dacca, en 2014 (photo d'illustration)",
+        "credit": "Photo : Nahid Sultan & Saiful Aopu / Wikimedia Commons",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:National_Assembly_of_Bangladesh_(06).jpg",
+        "cadrage": 0.65
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-26-riyad-missile-houthi",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Arabie saoudite : deux femmes tuées à Riyad par des débris d'un missile houthi intercepté",
+      "chapo": "La Défense civile saoudienne compte aussi 24 blessés. C'est la première attaque meurtrière dans la capitale depuis octobre.",
+      "resume": "Samedi 26 décembre, **deux femmes ont été tuées à Riyad**, l'une égyptienne et l'autre syrienne, par la chute de débris, après l'interception d'un missile tiré par les Houthis du Yémen. La Défense civile saoudienne compte aussi **24 blessés**, dont huit Saoudiens, et des dégâts matériels.\n\nSelon Le Figaro, qui reprend l'AFP, c'est la première attaque meurtrière dans la capitale saoudienne depuis la frappe du mouvement contre l'aéroport en octobre, qui avait fait 14 morts.\n\nLes Houthis disent de leur côté avoir visé deux centrales électriques de Riyad, rapporte Al Jazeera. Leur porte-parole militaire, Yahya Saree, a averti qu'ils continueraient tant que l'Arabie saoudite n'aurait pas cessé ses attaques au Yémen ni levé les restrictions sur les ports qu'ils contrôlent.\n\nAu Yémen, les combats se sont intensifiés. Selon un porte-parole du gouvernement yéménite, cité par Al Jazeera, une attaque houthie contre une école de Taïz qui abritait des déplacés a fait **sept morts et 60 blessés**. Les agences de l'ONU estiment que la reprise des combats a déplacé environ 440 000 personnes.",
+      "pour_comprendre": "Les Houthis sont un mouvement yéménite proche de l'Iran. Ils contrôlent Sanaa, la capitale du Yémen, depuis 2014, et combattent le gouvernement reconnu par la communauté internationale, que soutient l'Arabie saoudite.\n\nUne trêve conclue en avril 2022 avait apporté un calme relatif ; les combats ont repris en juillet, selon Al Jazeera.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Arabie saoudite : deux femmes tuées et 24 personnes blessées à Riyad suite à l'interception d'un missile houthi",
+          "url": "https://www.lefigaro.fr/flash-actu/arabie-saoudite-deux-femmes-tuees-et-24-personnes-blessees-a-riyad-suite-a-l-interception-d-un-missile-houthi-20261226",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "Al Jazeera — Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+          "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-26T16:02:15+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-riyad-missile-houthi.jpg",
+        "legende": "L'horizon de Riyad, en Arabie saoudite, en 2018 (photo d'illustration)",
+        "credit": "Photo : B.alotaby / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg"
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-25-cuba-trump-intervention",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 2,
+      "titre": "Cuba : Trump dit qu'il décidera « dans les prochaines semaines » d'une éventuelle intervention militaire",
+      "chapo": "Le président américain n'exclut pas un changement de régime à La Havane. Trinité-et-Tobago a rompu ses relations avec Cuba, et la Chine demande à Washington de cesser ses menaces.",
+      "resume": "« On ne sait pas, mais au cours des prochaines semaines on déterminera cela. » Jeudi 24 décembre, **Donald Trump a dit à NBC News** qu'il déciderait d'une éventuelle intervention militaire contre Cuba, selon franceinfo.\n\nPlus tard, devant des journalistes à Mar-a-Lago (Floride), il a qualifié Cuba d'« État failli » dans un « état très affaibli », selon Al Jazeera. Il dit que le secrétaire d'État, Marco Rubio, parle « beaucoup » aux Cubains. Interrogé sur un changement de régime : « On verra ce qui se passe ».\n\nLes craintes ont grandi depuis l'annonce par le Commandement Sud américain d'**exercices maritimes et amphibies dans les Caraïbes**, y compris près de Cuba et de la base de Guantánamo, rapporte Al Jazeera. Washington accentue sa pression depuis la capture du président vénézuélien Nicolás Maduro, début 2026, selon franceinfo.\n\nLa diplomate cubaine à Washington, Lianys Torres Rivera, a déclaré à Al Jazeera que Cuba « n'est pas une menace » pour les États-Unis et reste ouverte au dialogue. L'ONU alerte sur une « urgence de carburant » qui pèse sur les hôpitaux cubains, dans un pays touché par des coupures de courant.\n\nJeudi 24 décembre aussi, **Trinité-et-Tobago a rompu ses relations diplomatiques avec Cuba**, selon franceinfo et France 24 ; Al Jazeera parle d'un abaissement des relations. Le ministère cubain dénonce une « soumission totale » à la politique américaine. La Colombie avait fait de même à la mi-décembre.\n\nVendredi 25 décembre, Guo Jiakun, porte-parole du ministère chinois des Affaires étrangères, a demandé aux États-Unis de « cesser immédiatement leurs menaces de recours à la force contre Cuba » (France 24). **La Chine** dit qu'elle soutiendra Cuba dans la défense de sa souveraineté.",
+      "pour_comprendre": "Cuba est une île des Caraïbes dirigée par un parti unique, sous embargo américain depuis des décennies. Le Venezuela, son allié et fournisseur de pétrole, a perdu son président Nicolás Maduro, capturé par les États-Unis début 2026 selon franceinfo.\n\nUn **changement de régime** désigne le renversement d'un gouvernement par une pression extérieure.",
+      "citations": [
+        {
+          "texte": "On ne sait pas, mais au cours des prochaines semaines on déterminera cela",
+          "auteur": "Donald Trump",
+          "source": {
+            "nom": "franceinfo — Donald Trump affirme qu'il décidera dans les « prochaines semaines » d'une éventuelle intervention militaire contre Cuba",
+            "url": "https://www.franceinfo.fr/monde/cuba/donald-trump-affirme-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-cuba_8343401.html",
+            "date": "2026-12-24"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela",
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Donald Trump affirme qu'il décidera dans les « prochaines semaines » d'une éventuelle intervention militaire contre Cuba",
+          "url": "https://www.franceinfo.fr/monde/cuba/donald-trump-affirme-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-cuba_8343401.html",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "Al Jazeera — Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+          "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Al Jazeera — Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+          "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "France 24 — Cuba : la Chine met en garde Washington contre toute intervention militaire",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261225-cuba-la-chine-met-en-garde-washington-contre-toute-intervention-m",
+          "date": "2026-12-25"
+        }
+      ],
+      "publie_le": "2026-12-25T11:00:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-25-cuba-trump-intervention.jpg",
+        "legende": "L'avenue du Malecón, à La Havane, en 2017 (photo d'illustration)",
+        "credit": "Photo : Ezarate / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:AvMalecon-LaHabanaCuba-04735.jpg"
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-26-nigeria-bousculade-bauchi",
+      "rubrique": "monde",
+      "region": "Afrique",
+      "importance": 2,
+      "titre": "Nigeria : au moins 20 morts dans une bousculade à Bauchi lors d'une distribution de cadeaux de Noël",
+      "chapo": "C'est la deuxième bousculade meurtrière en deux jours, après celle de Calabar, vendredi 25 décembre.",
+      "resume": "Samedi 26 décembre, à Bauchi, dans le nord du Nigeria, **au moins 20 personnes sont mortes** dans une bousculade à la Government House (siège du gouvernement de l'État), pendant une distribution de cadeaux de Noël. Le chiffre vient du gouverneur, Bala Mohammed ; l'antenne nigériane d'Amnesty International donne le même. Le Monde et la BBC titrent sur 21 morts.\n\nLa foule a forcé le portail principal. Le gouverneur dit que la plupart des personnes présentes étaient des chrétiennes ; la distribution a été suspendue. La police, qui parle de milliers de personnes, a ouvert une enquête.\n\nVendredi 25 décembre, à Calabar, dans le sud, **19 personnes sont mortes** et 12 ont été blessées pendant l'attente d'une distribution de riz de Noël. L'opposant Peter Obi a parlé d'une « honte nationale » (traduction).\n\nAmnesty compte au moins **180 morts** dans des bousculades lors de distributions de nourriture au Nigeria depuis 2023, sans les victimes de Bauchi. Selon Reuters, ces drames surviennent dans un pays où 63 % des habitants vivent dans la pauvreté.",
+      "pour_comprendre": "Depuis 2019, l'État de Bauchi, à majorité musulmane et avec une minorité chrétienne importante, offre de la nourriture et des cadeaux aux chrétiens à Noël pour favoriser l'harmonie entre religions.\n\nEn décembre 2024, 35 enfants étaient morts dans une bousculade lors d'une fête de Noël à Ibadan.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Al Jazeera (Reuters) — At least 20 dead as Nigeria suffers second Christmas crush in two days",
+          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "Le Monde — Au Nigeria, un nouveau mouvement de foule lors d'une distribution de cadeaux fait au moins 21 morts",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/26/au-nigeria-un-nouveau-mouvement-de-foule-lors-d-une-distribution-de-cadeaux-fait-au-moins-21-morts_6825513_3212.html",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-26T16:47:00+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Bauchi, nord du Nigeria",
+        "lat": 10.31,
+        "lon": 9.84,
+        "zoom": 6
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-26-russie-conscription-2027",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 3,
+      "titre": "Russie : Vladimir Poutine ordonne l'appel de 286 000 conscrits en 2027",
+      "chapo": "Le décret, signé vendredi 25 décembre, prévoit 25 000 appelés de plus qu'en 2026, mais moins qu'en 2025.",
+      "resume": "**286 000 Russes de 18 à 30 ans seront appelés sous les drapeaux** du 1er janvier au 31 décembre 2027, prévoit un décret signé vendredi 25 décembre par Vladimir Poutine, rapporte Le Figaro. Ils devront faire un service militaire obligatoire d'un an.\n\nC'est une hausse de près de 10 % : le contingent fixé pour 2026 était de 261 000 hommes. Il reste inférieur à celui de 2025, où 295 000 jeunes avaient été appelés.\n\nDepuis le 1er janvier 2026, les convocations peuvent arriver toute l'année. Les conscrits ne rejoignent en revanche leur unité que du 1er avril au 15 juillet ou du 1er octobre au 31 décembre, sauf exceptions. L'âge limite est passé de 27 à 30 ans le 1er janvier 2024.\n\nLe décret ne vise que les Russes qui ne font pas partie de la réserve. L'armée russe affirme que les appelés restent en Russie. Le 8 mars 2022, Vladimir Poutine avait assuré qu'ils ne participeraient pas aux combats en Ukraine ; le lendemain, le ministère russe de la Défense reconnaissait que des conscrits y avaient été envoyés.",
+      "pour_comprendre": "Le service militaire est obligatoire en Russie. Les conscrits sont des jeunes appelés pour un an, à ne pas confondre avec les réservistes, des hommes qui ont déjà fait leur service. Les quelque 300 000 hommes mobilisés à l'automne 2022 pour la guerre en Ukraine étaient des réservistes.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro — Russie : Vladimir Poutine ordonne l'appel sous les drapeaux de 286.000 hommes en 2027",
+          "url": "https://www.lefigaro.fr/international/russie-vladimir-poutine-ordonne-l-appel-sous-les-drapeaux-de-286-000-hommes-en-2027-20261226",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "Le Monde — En direct, guerre en Ukraine : Vladimir Poutine prévoit d'incorporer 286 000 hommes dans l'armée russe en 2027",
+          "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-volodymyr-zelensky-met-en-garde-contre-de-nouvelles-frappes-russes-avant-le-nouvel-an_6823647_3210.html",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-26T18:23:39+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-russie-conscription-2027.jpg",
+        "legende": "Un équipage de char russe à la répétition du défilé de la Victoire, à Moscou, en 2012 (photo d'illustration)",
+        "credit": "Photo : Vyacheslav Argenberg / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Moscow_2012_Victory_Day_Parade_Rehearsal%2C_T-90_tank_crew%2C_Russia.jpg",
+        "cadrage": 0.35
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-26-el-nino-bilans",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 3,
+      "titre": "El Niño : 28 morts au Paraguay, 17 en Équateur, les bilans s'alourdissent en Amérique du Sud",
+      "chapo": "Le fleuve Paraguay a dépassé à Asunción un record de 1983, et des pluies sont encore attendues. En Équateur, des glissements de terrain ont fait au moins 17 morts dans la province d'Esmeraldas.",
+      "resume": "Au Paraguay, **28 personnes sont mortes depuis le 8 décembre**, dont 13 directement à cause de la tempête de ce jour-là et 15 de façon indirecte (noyade, électrocution, effondrement), a indiqué à l'AFP Manuel Rodríguez, commandant des Forces militaires chargé des secours.\n\nJeudi 24 décembre à 21 h, heure locale, le fleuve Paraguay a atteint **9,02 mètres à Asunción**, un centimètre de plus que le précédent record, de mai 1983. Plus de 45 600 familles sont touchées et 56 355 personnes sont hébergées dans la capitale.\n\nLe président Pedro Alliana a décrété mercredi 23 décembre l'état de « catastrophe climatique ». De nouvelles pluies sont attendues samedi 26 et dimanche 27 décembre, puis le premier week-end de janvier.\n\nEn Équateur, de fortes pluies ont provoqué inondations et glissements de terrain dans la province d'Esmeraldas : **au moins 17 morts**, selon le ministre Roberto Luque. Le maire élu de la ville d'Esmeraldas parle d'une situation qui « dépasse les capacités locales ».\n\nAu Pérou, franceinfo compte au moins 86 morts dans deux coulées de boue.",
+      "pour_comprendre": "**El Niño** est un réchauffement de l'eau dans une partie du Pacifique, qui modifie la météo dans de nombreuses régions du monde. Selon l'Organisation météorologique mondiale, citée par Al Jazeera, celui de cette année est le plus fort depuis le début des relevés modernes, en 1950.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Au moins 28 morts au Paraguay dans des inondations provoquées par le phénomène El Niño",
+          "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-28-morts-au-paraguay-dans-des-inondations-provoquees-par-le-phenomene-el-nino_8344538.html",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Crue record du fleuve Paraguay à Asunción, le bilan des intempéries liées à El Niño s'alourdit à 28 morts",
+          "url": "https://www.lefigaro.fr/international/crue-record-du-fleuve-paraguay-a-asuncion-le-bilan-des-intemperies-liees-a-el-nino-s-alourdit-a-28-morts-20261225",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Al Jazeera — 17 dead in Ecuador after El Nino-linked floods and landslides",
+          "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-25T22:11:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-el-nino-bilans.jpg",
+        "legende": "L'avenue Costanera, à Asunción, au Paraguay, en 2016 (photo d'illustration)",
+        "credit": "Photo : Iamlatin / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Costanera_jose_asuncion_flores.jpg",
+        "cadrage": 0.35
+      },
+      "nouveau": false
+    }
+  ]
+}
