@@ -1,0 +1,401 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-0655",
+  "creneau": "0655",
+  "publie_le": "2026-12-27T06:50:00+01:00",
+  "titre_edition": "Le point du matin",
+  "notification": {
+    "titre": "Le chef militaire du Hezbollah est tué",
+    "texte": "Israël a frappé près de Beyrouth. Le Hezbollah confirme la mort de son chef militaire.",
+    "presidentielle": "Le judoka candidat a parlé à plus de 400 personnes en Guadeloupe. Il promet un plan de l'eau.",
+    "monde": "Israël a frappé près de Beyrouth. Le Hezbollah confirme la mort de son chef militaire."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-27-0655-1",
+      "rubrique": "monde",
+      "titre": "Le chef militaire du Hezbollah est tué",
+      "texte": "Israël a frappé près de Beyrouth. Le Hezbollah confirme la mort de son chef militaire.",
+      "article_id": "2026-12-27-liban-frappe-chef-hezbollah"
+    },
+    {
+      "id": "2026-12-27-0655-2",
+      "rubrique": "presidentielle",
+      "titre": "Riner tient son premier meeting",
+      "texte": "Le judoka candidat a parlé à plus de 400 personnes en Guadeloupe. Il promet un plan de l'eau.",
+      "article_id": "2026-12-27-riner-meeting-guadeloupe"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Liban : le chef militaire du Hezbollah tué",
+      "texte": "Israël a frappé samedi 26 décembre au sud de Beyrouth. Le Hezbollah a confirmé dimanche 27 décembre la mort de son chef militaire. C'est la frappe la plus proche de la capitale depuis l'arrivée de Gadi Eisenkot.",
+      "article_id": "2026-12-27-liban-frappe-chef-hezbollah",
+      "date": "2026-12-27T06:03:20+01:00"
+    },
+    {
+      "titre": "Riner tient son premier meeting",
+      "texte": "Samedi 26 décembre aux Abymes (Guadeloupe), le candidat a réuni plus de 400 personnes selon l'AFP. Il propose un plan de l'eau sur cinq ans. Il reste sous 2 % dans les sondages.",
+      "article_id": "2026-12-27-riner-meeting-guadeloupe",
+      "date": "2026-12-27T06:08:25+01:00"
+    },
+    {
+      "titre": "OSCE : accord sur quatre présidences",
+      "texte": "Les 57 pays ont approuvé samedi 26 décembre la Norvège (2027), l'Azerbaïdjan, l'Autriche et l'Arménie. L'accord sera adopté le 31 décembre si personne ne s'y oppose.",
+      "article_id": "2026-12-27-osce-presidences-accord",
+      "date": "2026-12-26T22:22:36+01:00"
+    },
+    {
+      "titre": "Israël : heurts à Tel-Aviv",
+      "texte": "Des milliers de personnes ont manifesté samedi 26 décembre à l'appel de Benyamin Nétanyahou contre le gouvernement Eisenkot. Des policiers ont été blessés ; les bilans varient selon les sources.",
+      "article_id": "2026-12-27-israel-manifestation-netanyahou",
+      "date": "2026-12-26T21:07:12+01:00"
+    },
+    {
+      "titre": "Vidéos IA : Glucksmann répond à Hollande",
+      "texte": "Des soutiens de Raphaël Glucksmann ont publié samedi 26 décembre une vidéo faite par IA qui répond à celle de François Hollande, partagée le 24 décembre. Hollande ne s'est pas déclaré candidat.",
+      "article_id": "2026-12-26-glucksmann-hollande-videos-ia",
+      "date": "2026-12-26T17:53:39+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-27-riner-meeting-guadeloupe",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Teddy Riner tient son premier meeting en Guadeloupe et promet un plan de l'eau sur cinq ans",
+      "chapo": "Samedi 26 décembre, le judoka candidat à la présidentielle s'est adressé à plus de 400 personnes aux Abymes. Il a défendu sa candidature, après des débuts de campagne difficiles.",
+      "resume": "Samedi 26 décembre, aux Abymes, en Guadeloupe, **Teddy Riner a tenu son premier meeting de campagne**. Selon l'AFP, repris par Le Figaro, plus de 400 personnes étaient présentes. Il a commencé son discours par quelques mots en créole.\n\nIl a promis « une France qui n'oublie aucun de ses territoires et encore moins les territoires ultramarins », puis a répondu aux critiques sur ses débuts de campagne. Il a aussi dénoncé les fausses informations qui le visent.\n\nSur l'eau, il propose **un plan de l'eau sur cinq ans dès le début du quinquennat**, selon Outre-mer La 1ère. Il le décrit comme un partenariat entre l'État et des entreprises françaises, sous maîtrise publique. Il a évoqué plus de 2 500 fuites en attente de réparation et des coupures qui dépassent parfois 40 jours de suite.\n\nIl a aussi parlé du chlordécone, un pesticide utilisé autrefois dans les bananeraies : il veut un accompagnement renforcé des familles qui demandent une indemnisation, avec un interlocuteur dans chaque commune.\n\nSelon Le Figaro, le judoka reste **sous la barre des 2 % d'intentions de vote** dans les sondages. Il avait remis en cause l'aide à l'Ukraine, qui ne serait « pas notre guerre » selon lui, et a restructuré son équipe après plusieurs départs.",
+      "pour_comprendre": "Teddy Riner, champion olympique de judo, s'est déclaré candidat à la présidentielle début novembre 2026. Sa famille est originaire de Guadeloupe, un archipel des Antilles françaises où l'accès à l'eau potable et le coût de la vie sont des sujets de tension.\n\nUn **premier meeting** est un test : il montre si un candidat sait rassembler du monde et organiser une campagne. Celui-ci a eu lieu à un peu moins de quatre mois du premier tour.",
+      "citations": [],
+      "candidats": [
+        "teddy-riner"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — En Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting",
+          "url": "https://www.lefigaro.fr/politique/en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting-20261227",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "Outre-mer La 1ère — Présidentielle 2027 : Teddy Riner relance sa campagne en Guadeloupe et fait de l'eau sa priorité pour le territoire",
+          "url": "https://la1ere.franceinfo.fr/guadeloupe/presidentielle-2027-teddy-riner-relance-sa-campagne-en-guadeloupeet-fait-de-l-eau-sa-priorite-pour-le-territoire-1770959.html",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-27T06:08:25+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-26-glucksmann-hollande-videos-ia",
+      "rubrique": "campagne",
+      "importance": 3,
+      "titre": "Vidéo IA contre vidéo IA : des soutiens de Raphaël Glucksmann répondent à celle de François Hollande",
+      "chapo": "Une courte vidéo fabriquée avec l'intelligence artificielle montre Hollande en panne et Glucksmann au volant. Elle a été vue environ 30 000 fois, selon Le Figaro.",
+      "resume": "Le 24 décembre, François Hollande a partagé une vidéo faite avec l'intelligence artificielle, où il voyage dans le temps au volant d'une DeLorean, comme dans « Retour vers le futur ». **Samedi 26 décembre, des soutiens de Raphaël Glucksmann y répondent** par une vidéo du même genre, rapporte Le Figaro.\n\nOn y voit Hollande sur la bande d'arrêt d'urgence, pendant que Glucksmann le dépasse au volant d'une Renault. Le slogan final : « Il peut gagner ». Le compte X à l'origine de la vidéo, nommé Léonblumfan, est décrit par Le Figaro comme un très petit compte ; elle a été vue environ 30 000 fois.\n\nLe même compte a publié plusieurs vidéos depuis début décembre. Dans l'une, Glucksmann prend les traits d'un personnage de la saga « Harry Potter » face à Marine Le Pen.\n\nFrançois Hollande, ancien président, **ne s'est pas déclaré candidat**. Selon franceinfo, il avait dit à la mi-décembre à Sarcelles que des décisions seraient prises à la fin de janvier.",
+      "pour_comprendre": "Raphaël Glucksmann, député européen et cofondateur de Place publique, est candidat. Il a gagné le 11 octobre 2026 la primaire « Choisir 2027 », organisée avec le Parti socialiste.\n\nFrançois Hollande, président de la République de 2012 à 2017 et député de la Corrèze, figure parmi les candidats pressentis : il n'a pas annoncé de candidature.",
+      "citations": [],
+      "candidats": [
+        "raphael-glucksmann",
+        "francois-hollande",
+        "marine-le-pen"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro — Vidéo IA contre vidéo IA, les soutiens de Raphaël Glucksmann répondent à ceux de François Hollande",
+          "url": "https://www.lefigaro.fr/flash-actu/video-ia-contre-video-ia-les-soutiens-de-raphael-glucksmann-repondent-a-ceux-de-francois-hollande-20261226",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "franceinfo — « Je viens de 2026 et la situation est critique » : François Hollande partage une vidéo de vœux aux allures de clip de campagne",
+          "url": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html",
+          "date": "2026-12-25"
+        }
+      ],
+      "publie_le": "2026-12-26T17:53:39+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-25-lisnard-hlm-delinquants",
+      "rubrique": "programme",
+      "importance": 3,
+      "titre": "Lisnard confirme vouloir retirer leur HLM aux familles qui hébergent un délinquant",
+      "chapo": "Le candidat de Nouvelle énergie, maire de Cannes, a répondu « Oui, c'est vrai » dans un live sur YouTube. L'idée a déjà été discutée : à Nice, un bailleur social a lancé des procédures dès 2022.",
+      "resume": "Dans un live diffusé sur sa chaîne YouTube, **David Lisnard a confirmé** qu'il veut retirer leur logement social aux familles qui hébergent un délinquant, rapporte 20 Minutes. L'émission date de mardi 22 décembre.\n\nIl répondait à des « fake news » sur ses propositions. À l'affirmation « vous voulez retirer leur HLM aux familles qui hébergent un délinquant », il a dit : « Oui, c'est vrai ».\n\nIl cible « les trafiquants, les récidivistes, ceux qui agressent les autres ». Il présente la mesure comme « une mesure sociale » : « La société n'a pas à subventionner ceux qui détruisent la société ».\n\nSelon 20 Minutes, il veut aussi **supprimer les quotas de HLM** dans les communes de plus de 3 500 habitants, une mesure que le journal rapproche d'une proposition de Marine Le Pen.\n\nL'idée n'est pas nouvelle. En novembre 2024, Public Sénat rappelait que David Lisnard, alors président de l'Association des maires de France, voulait que les maires puissent expulser les dealers des logements sociaux ; le gouvernement ne semblait pas prêt à reprendre la proposition.\n\nEn février 2022, le bailleur Côte d'Azur Habitat avait engagé 72 procédures d'expulsion visant des familles comptant des délinquants, en accord avec le parquet de Nice.",
+      "pour_comprendre": "Un **logement social (HLM)** est loué par un organisme appelé bailleur social, à un loyer encadré. Une expulsion passe actuellement par une procédure : en 2022, la ministre du Logement d'alors, Emmanuelle Wargon, parlait d'une « procédure graduée », avec dialogue et médiation avant le recours à la justice.\n\nAucune source consultée ne précise comment Lisnard ferait appliquer sa mesure à l'échelle nationale.",
+      "citations": [
+        {
+          "texte": "La société n'a pas à subventionner ceux qui détruisent la société",
+          "auteur": "David Lisnard",
+          "source": {
+            "nom": "20 Minutes — Lisnard confirme vouloir expulser de leur HLM les familles de délinquants",
+            "url": "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants",
+            "date": "2026-12-24"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Lisnard confirme vouloir expulser de leur HLM les familles de délinquants",
+          "url": "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants",
+          "date": "2026-12-24"
+        },
+        {
+          "nom": "Public Sénat — Expulsion des dealers des logements sociaux : « A titre personnel, tout ce qui nous permettra d'apporter de la tranquillité va nécessairement dans le bon sens », estime Othman Nasrou",
+          "url": "https://www.publicsenat.fr/actualites/politique/expulsion-des-dealers-des-logements-sociaux-a-titre-personnel-tout-ce-qui-nous-permettra-dapporter-de-la-tranquillite-va-necessairement-dans-le-bon-sens-estime-othman-nasrou",
+          "date": "2024-11-20"
+        },
+        {
+          "nom": "Public Sénat — HLM : Emmanuelle Wargon « favorable » aux procédures d'expulsion contre les familles « qui créent des difficultés très importantes »",
+          "url": "https://www.publicsenat.fr/actualites/politique/hlm-emmanuelle-wargon-favorable-aux-procedures-d-expulsion-contre-les-familles-qui",
+          "date": "2022-02-08"
+        }
+      ],
+      "publie_le": "2026-12-24T14:03:00+01:00",
+      "nouveau": false
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-27-liban-frappe-chef-hezbollah",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 1,
+      "titre": "Liban : le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne près de Beyrouth",
+      "chapo": "Israël a visé samedi 26 décembre, au sud de Beyrouth, le commandant militaire du mouvement. C'est sa frappe la plus proche de la capitale libanaise depuis l'arrivée au pouvoir de Gadi Eisenkot.",
+      "resume": "Samedi 26 décembre au soir, **une frappe israélienne a touché un appartement de Dohat al-Hoss**, juste au sud de Beyrouth. Un journaliste de l'AFP a vu de la fumée s'échapper de la façade éventrée d'un immeuble.\n\nL'armée israélienne a dit avoir visé Bilal Abou Issa, qu'elle présente comme le chef d'état-major du Hezbollah, « afin d'éliminer une menace immédiate ». Dimanche 27 décembre, **le Hezbollah a confirmé la mort de son chef militaire**. Son communiqué le nomme Mohammed Ali Charaf, dit « Hajj Abou Issa » : les noms donnés par les deux camps diffèrent.\n\nSelon le Hezbollah, il avait rejoint ses rangs au milieu des années 1980 et pris la tête de sa branche militaire en 2025. Ses funérailles sont prévues dimanche 27 décembre dans l'après-midi, dans le sud de Beyrouth. Le mouvement dit en tirer « une détermination et une force renouvelées ».\n\nC'est, d'après Israël, le troisième chef militaire du Hezbollah tué depuis octobre 2023. C'est la première frappe aussi près de la capitale depuis l'arrivée de Gadi Eisenkot au poste de Premier ministre israélien : **la plus proche de Beyrouth** depuis lors ; la précédente remontait au 14 juin.\n\nLe même jour, Israël a dit avoir tué à Gaza Shakib al-Awiwi, présenté comme le chef du quartier général du Hamas en Cisjordanie. Les secours de Gaza font état de 11 morts dans des frappes israéliennes le 26 décembre, dont un enfant de 12 ans ; l'armée israélienne dit n'avoir pas connaissance d'un incident à Jabalia, où l'enfant aurait été tué.",
+      "pour_comprendre": "Le Hezbollah est un mouvement chiite libanais armé et soutenu par l'Iran. Il a ouvert un front contre Israël en octobre 2023, en soutien au Hamas. Un cessez-le-feu avait été conclu en novembre 2024, puis les combats ont repris en mars 2026.\n\nIsraël, le Liban et les États-Unis ont convenu en juin d'un cadre de cessez-le-feu : **désarmement du Hezbollah** et retrait progressif des troupes israéliennes du sud du Liban. Le Hezbollah le rejette ; Israël occupe encore des dizaines de villages.\n\nSelon le ministère libanais de la Santé, au moins 4 390 personnes ont été tuées au Liban par des attaques israéliennes depuis mars, sans distinction entre civils et combattants.\n\nUne chercheuse du centre Stimson, interrogée par la BBC, rappelle que l'Iran avait promis de répondre à toute attaque visant des responsables du Hezbollah ; on ne sait pas s'il le fera.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne à Beyrouth",
+          "url": "https://www.lefigaro.fr/international/le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne-au-sud-de-beyrouth-20261227",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "BBC — Hezbollah's top military commander killed in Israeli air strike",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-27T06:03:20+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-liban-frappe-chef-hezbollah.jpg",
+        "legende": "Des immeubles de Beyrouth, au Liban, en 2019 (photo d'illustration)",
+        "credit": "Photo : Laura C Ellis / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Beirut_skyline_from_O_Monot_hotel.jpg"
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-26-ukraine-fin-treve",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Ukraine : des missiles russes frappent Kyiv une heure après la fin de la trêve de Noël",
+      "chapo": "Le cessez-le-feu de 48 heures a pris fin vendredi 25 décembre à 23 h 01, heure de Kyiv. Peu après, des missiles balistiques ont visé la capitale ukrainienne ; Moscou avait refusé de prolonger la trêve.",
+      "resume": "Dans la nuit du vendredi 25 au samedi 26 décembre, **des missiles balistiques russes ont visé Kyiv**, un peu plus d'une heure après l'expiration de la trêve de Noël, à 23 h 01 heure de Kyiv (21 h 01 GMT). Des journalistes de l'AFP ont entendu au moins deux déflagrations.\n\nLe maire, Vitali Klitschko, a appelé les habitants à se mettre à l'abri et dit qu'une installation d'infrastructure avait été touchée. Selon l'administration militaire de la ville, citée par la BBC, **au moins 11 personnes sont blessées** et un immeuble de cinq étages est endommagé dans le quartier de Desnianski.\n\nL'eau est coupée sur toute la rive gauche du Dniepr et chez une partie des habitants de la rive droite, a précisé le maire. Il n'a pas dit combien de personnes sont touchées. Selon la BBC, de nombreux Kyiviens ont passé la nuit dans les stations de métro.\n\nPendant les 48 heures de trêve, **aucune frappe massive n'a été signalée**, mais chaque camp accuse l'autre de violations. Le ministère russe de la Défense dit en avoir compté 3 556 côté ukrainien ; les autorités de la région de Donetsk font état de deux morts dans des frappes russes. Aucun de ces chiffres n'est confirmé de façon indépendante.\n\nKyiv et ses partenaires européens demandaient une prolongation ; **Moscou a refusé**. Deux autres trêves de 48 heures sont prévues, pour le Nouvel An et pour le Noël orthodoxe du 7 janvier ; les sources ne donnent pas toutes les mêmes dates de début.",
+      "pour_comprendre": "La trêve de Noël est la première de trois pauses de 48 heures négociées avec les États-Unis pour les fêtes de fin d'année. Selon Al Jazeera, Moscou l'avait acceptée le 14 décembre, à la demande, d'après plusieurs informations, de Donald Trump, et l'avait liée au respect de la trêve par l'Ukraine.\n\nLa Russie occupe environ **20 % du territoire ukrainien**, et les négociations américaines pour une paix durable avancent peu, selon Al Jazeera et la BBC.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Kiev : des explosions une heure après la fin de la trêve de Noël entre la Russie et l'Ukraine",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-fin-de-la-treve-de-noel-apres-48-heures-de-calme-relatif-sur-le-front-20261225",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "BBC — Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Al Jazeera — Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-25T23:12:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-ukraine-fin-treve.jpg",
+        "legende": "Le clocher de la Laure des Grottes, à Kyiv, de nuit, en 2014 (photo d'illustration)",
+        "credit": "Photo : Benoît Prieur / Wikimedia Commons",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Great_Lavra_Belltower_at_night_(Kyiv)_2014.jpg",
+        "cadrage": 0.3
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-27-israel-manifestation-netanyahou",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Israël : des heurts avec la police à Tel-Aviv lors d'une nouvelle manifestation contre le gouvernement Eisenkot",
+      "chapo": "Samedi 26 décembre, plusieurs milliers de personnes ont répondu à l'appel de Benyamin Nétanyahou, désormais chef de l'opposition. Des policiers ont été blessés ; les bilans diffèrent selon les sources.",
+      "resume": "Samedi 26 décembre au soir, **plusieurs milliers de personnes se sont rassemblées à Tel-Aviv** à l'appel de Benyamin Nétanyahou, pour protester contre le gouvernement de Gadi Eisenkot. La police a déployé plus de 2 000 agents.\n\nDes manifestants ont franchi les barrières de sécurité et bloqué un axe routier majeur. Selon la police, ils ont lancé des engins pyrotechniques et allumé des feux ; un canon à eau a été utilisé. **Le bilan des policiers blessés varie** : 13 selon franceinfo, 31 selon Al Jazeera, qui ajoute 29 arrestations.\n\nBenyamin Nétanyahou s'est adressé à la foule par vidéo : il a dit, selon franceinfo, que ses partisans continueraient le combat. Selon Al Jazeera, il a aussi demandé de ne lever la main sur personne et de ne pas scander « mort aux Arabes ». Les ministres sortants Bezalel Smotrich et Itamar Ben-Gvir étaient présents, selon des médias israéliens cités par Al Jazeera.\n\nGadi Eisenkot a qualifié les intimidations de « menace directe et immédiate pour la stabilité de notre société » (traduction). Il réunit **dimanche 27 décembre un Conseil de sécurité nationale extraordinaire** sur la violence et les appels à la haine, selon Al Jazeera.\n\nLa manifestation précédente, le 19 décembre, avait réuni plus de 8 000 personnes et dégénéré : 43 policiers blessés et 45 arrestations, selon la police.",
+      "pour_comprendre": "Gadi Eisenkot est Premier ministre depuis le 10 décembre 2026. Son gouvernement minoritaire a obtenu la confiance de la Knesset, le Parlement israélien, par 58 voix contre 50, avec le soutien de députés arabes israéliens.\n\nBenyamin Nétanyahou, au pouvoir pendant 19 ans depuis 1996, conteste la légitimité de ce gouvernement et multiplie les appels à manifester. Les citoyens arabes d'Israël, environ **un habitant sur cinq**, disent avoir reçu des menaces ces dernières semaines.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l'appel de Benyamin Nétanyahou",
+          "url": "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "Al Jazeera — Netanyahu rallies thousands against Israel's new government in Tel Aviv",
+          "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-26T21:07:12+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Tel-Aviv, Israël",
+        "lat": 32.0853,
+        "lon": 34.7818,
+        "zoom": 9
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-27-osce-presidences-accord",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "positif": true,
+      "titre": "OSCE : les 57 pays s'accordent sur les présidences des quatre prochaines années",
+      "chapo": "Réunis à Vienne samedi 26 décembre, les États membres ont approuvé un calendrier qui évite une paralysie de l'organisation. L'accord doit encore passer une procédure de silence de cinq jours.",
+      "resume": "Samedi 26 décembre, à Vienne, le Conseil permanent de l'OSCE a approuvé **les présidences des quatre prochaines années** : la Norvège en 2027, l'Azerbaïdjan en 2028, l'Autriche en 2029 et l'Arménie en 2030. Le ministre suisse des Affaires étrangères, Ignazio Cassis, l'a annoncé sur X.\n\nLe texte est soumis à une « procédure de silence » de cinq jours : **il sera adopté le 31 décembre** si aucun des 57 pays membres ne s'y oppose. Le mandat de la Suisse prend fin ce mois-ci.\n\nLes États n'avaient pas réussi à s'entendre en novembre, ni début décembre à Lugano. Selon Al Jazeera, la Géorgie bloquait : elle s'est ralliée le 26 décembre après avoir obtenu un groupe de travail sur une rotation alphabétique des futures présidences. La Russie aurait soutenu le paquet, selon la même source.\n\nL'accord est donc **provisoire tant que le délai n'est pas écoulé**. Une chercheuse citée par Al Jazeera juge que l'organisation reste en « mode survie » (traduction).",
+      "pour_comprendre": "L'Organisation pour la sécurité et la coopération en Europe (OSCE) compte 57 pays. C'est l'un des rares forums où la Russie siège aux côtés de l'Ukraine et des pays occidentaux. Ses décisions se prennent **par consensus** : un seul pays peut tout bloquer.\n\nChaque année, un pays en assure la présidence. Sans successeur à la Suisse, l'organisation risquait de se retrouver sans direction au 1er janvier.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "20 Minutes — Un accord trouvé sur les prochaines présidences de l'OSCE",
+          "url": "https://www.20minutes.fr/monde/4272167-20261226-suisse-annonce-accord-trouve-prochaines-presidences-osce",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "Al Jazeera — How Europe's security organisation narrowly avoided a breakdown",
+          "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-26T22:22:36+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-osce-presidences-accord.jpg",
+        "legende": "Le siège de l'OSCE, au palais de la Hofburg, à Vienne, en 2014",
+        "credit": "Photo : Ank Kumar / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:OSCE_Headquarters_at_The_Hofburg%2C_Vienna_(_Ank_Kumar%2C_Infosys)_02.jpg",
+        "cadrage": 0.25
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-27-cameroun-bousculade-tiakola",
+      "rubrique": "monde",
+      "region": "Afrique",
+      "importance": 2,
+      "titre": "Cameroun : au moins neuf morts dans une bousculade avant un concert du rappeur Tiakola à Yaoundé",
+      "chapo": "Samedi 26 décembre au soir, des milliers de spectateurs, surtout très jeunes, tentaient d'entrer dans un stade militaire. Aucun bilan officiel n'est encore publié.",
+      "resume": "Samedi 26 décembre au soir, **au moins neuf personnes sont mortes dans une bousculade** à l'entrée du stade militaire de Ngoa-Ekellé, à Yaoundé, où le rappeur français Tiakola devait se produire. Ce bilan vient de la radio publique CRTV ; selon la BBC, RFI en compte au moins huit.\n\nUn médecin légiste de l'hôpital central a dit à la CRTV : « Nous avons déjà reçu neuf corps. Des jeunes filles. » La BBC écrit que la plupart des victimes seraient de jeunes femmes.\n\nLes premières bousculades ont commencé vers 19 h, selon un employé de l'organisation cité par l'AFP. Il dit que 15 000 personnes étaient attendues et que ce nombre a été dépassé. Kendra Medong, 18 ans, raconte : « Il y avait les filles asthmatiques qui s'évanouissaient de partout. Certaines suffoquaient. »\n\nLe ministre de l'Administration territoriale, Paul Atanga Nji, a confirmé lors d'un point presse nocturne « des bousculades à l'entrée ». **Il n'a pas donné de bilan.** Une réunion de crise s'est tenue dans la nuit.\n\nSelon des spectateurs interrogés par l'AFP, le chanteur n'est pas monté sur scène après les premières parties. Son concert d'Abidjan, le 20 décembre, avait été interrompu après des débordements dans la foule.",
+      "pour_comprendre": "Tiakola, de son vrai nom William Mundala, a 27 ans. Ce rappeur et chanteur français a grandi en Seine-Saint-Denis. Le concert de Yaoundé était le cinquième d'une tournée africaine de huit villes.\n\nUne **bousculade de foule** survient quand beaucoup de gens se pressent vers une même entrée : ceux qui tombent ne peuvent plus se relever. Les causes de celle-ci n'étaient pas établies à la publication des sources.",
+      "citations": [
+        {
+          "texte": "Il y avait les filles asthmatiques qui s'évanouissaient de partout. Certaines suffoquaient.",
+          "auteur": "Kendra Medong, spectatrice de 18 ans",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Cameroun : au moins neuf morts dans une bousculade avant un concert du rappeur Tiakola",
+            "url": "https://www.lefigaro.fr/flash-actu/cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola-20261227",
+            "date": "2026-12-27"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Cameroun : au moins neuf morts dans une bousculade avant un concert du rappeur Tiakola",
+          "url": "https://www.lefigaro.fr/flash-actu/cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola-20261227",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "BBC — People killed in crush at Cameroon stadium before Tiakola concert",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-27T05:27:18+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Yaoundé, Cameroun",
+        "lat": 3.848,
+        "lon": 11.5021,
+        "zoom": 9
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-26-bangladesh-hasina-retour",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 2,
+      "titre": "Bangladesh : tensions avant le retour annoncé de l'ex-Première ministre Sheikh Hasina",
+      "chapo": "Condamnée à mort par contumace, elle promet de rentrer d'Inde. Ses partisans manifestent, ses adversaires se rassemblent à la frontière.",
+      "resume": "**Sheikh Hasina**, 79 ans, renversée en août 2024 après un soulèvement mené par des étudiants, a promis de rentrer au Bangladesh après plus de deux ans d'exil en Inde. Elle a déclaré qu'une condamnation à mort ne l'effrayait pas, rapporte Al Jazeera.\n\nSelon cette source, la Ligue Awami, son parti interdit, dit qu'elle tentera d'entrer par voie terrestre **lundi 28 décembre**. RFI et France 24 parlent, dans leurs titres du samedi 26 décembre, d'un retour « hypothétique ».\n\nLe parti a appelé à un « lockdown » de 48 heures, samedi 26 et dimanche 27 décembre, avec rassemblements et cortèges. La police a compté environ **15 000 personnes à Faridpur** ; des manifestants ont lancé des cocktails Molotov, brûlé des pneus et vandalisé des péages.\n\nAu moins **26 personnes sont mortes** dans des affrontements entre factions rivales depuis novembre, selon la police et des organisations de défense des droits humains. Des milliers de partisans de la Ligue Awami ont été arrêtés.\n\nEn 2025, un tribunal bangladais l'a condamnée à mort par pendaison, par contumace, pour crimes contre l'humanité, à cause de la répression des manifestations. Elle nie les faits. Dacca affirme qu'elle ne peut revenir que par extradition de l'Inde ; New Delhi répond que le retour d'une citoyenne relève de ses relations avec son gouvernement.",
+      "pour_comprendre": "Sheikh Hasina a dirigé le Bangladesh avant d'être chassée du pouvoir en août 2024. Depuis, elle vit en Inde.\n\nSes adversaires, notamment des partisans du BNP (Parti nationaliste du Bangladesh) et du Parti national des citoyens, se sont rassemblés à la frontière pour s'opposer à ses partisans, selon Al Jazeera.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+          "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "RFI — Bangladesh : violences avant le retour hypothétique de l'ex-Première ministre déchue Sheikh Hasina",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261226-bangladesh-violences-avant-le-retour-hypoth%C3%A9tique-de-l-ex-premi%C3%A8re-ministre-d%C3%A9chue-sheikh-hasina",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-26T16:25:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-bangladesh-hasina-retour.jpg",
+        "legende": "Le Parlement du Bangladesh, à Dacca, en 2014 (photo d'illustration)",
+        "credit": "Photo : Nahid Sultan & Saiful Aopu / Wikimedia Commons",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:National_Assembly_of_Bangladesh_(06).jpg",
+        "cadrage": 0.65
+      },
+      "nouveau": false
+    }
+  ]
+}
