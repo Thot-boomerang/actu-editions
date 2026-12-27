@@ -1,10 +1,18 @@
 {
   "schema_version": 1,
-  "mis_a_jour": "2026-12-19T09:35:00+01:00",
+  "mis_a_jour": "2026-12-27T11:30:00+01:00",
   "banque": {
     "chemin": "quiz/banque.json",
     "nb_questions": 54,
-    "mis_a_jour": "2026-12-20T11:40:00+01:00"
+    "mis_a_jour": "2026-12-27T11:30:00+01:00"
   },
-  "semaines": []
+  "semaines": [
+    {
+      "id": "2026-12-27",
+      "chemin": "quiz/semaines/2026-12-27.json",
+      "titre": "Le quiz du 27 décembre",
+      "publie_le": "2026-12-27T11:30:00+01:00",
+      "nb_questions": 10
+    }
+  ]
 }

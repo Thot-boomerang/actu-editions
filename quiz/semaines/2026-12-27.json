@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27",
+  "titre": "Le quiz du 27 décembre",
+  "publie_le": "2026-12-27T11:30:00+01:00",
+  "questions": [
+    {
+      "id": "qp-centrales-80-ans",
+      "type": "qui_propose",
+      "axe": "ecologie",
+      "sujet": "Nucléaire",
+      "question": "Qui veut faire durer les centrales nucléaires 80 ans et commander 8 réacteurs de plus si les 6 premiers avancent bien ?",
+      "choix": [
+        "fabien-roussel",
+        "eric-zemmour",
+        "jean-luc-melenchon",
+        "bruno-retailleau"
+      ],
+      "reponse": "bruno-retailleau",
+      "explication": "Bruno Retailleau veut prolonger les centrales à 80 ans et commander huit EPR2 de plus si les six premiers avancent. Jean-Luc Mélenchon veut fermer les centrales au plus tard à 60 ans, Fabien Roussel construire 20 centrales, Éric Zemmour 14 réacteurs.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "bruno-retailleau",
+        "axe": "ecologie"
+      },
+      "sources": [
+        {
+          "nom": "franceinfo — Que proposent les candidats à la présidentielle sur le nucléaire ?",
+          "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/construire-de-nouveaux-reacteurs-prolonger-la-duree-de-vie-des-centrales-que-proposent-les-candidats-a-la-presidentielle-sur-le-nucleaire_8318088.html",
+          "date": "2026-12-08"
+        }
+      ],
+      "mis_a_jour": "2026-12-27"
+    },
+    {
+      "id": "qp-medecin-une-semaine-par-an",
+      "type": "qui_propose",
+      "axe": "services_publics",
+      "sujet": "Déserts médicaux",
+      "question": "Qui veut que chaque médecin aille travailler une semaine par an là où il manque des médecins ?",
+      "choix": [
+        "natacha-polony",
+        "edouard-philippe",
+        "david-lisnard",
+        "antoine-mikolajczak"
+      ],
+      "reponse": "edouard-philippe",
+      "explication": "Édouard Philippe veut que chaque médecin exerce une semaine par an dans une zone qui en manque. Antoine Mikolajczak veut lier leur installation aux besoins des territoires, David Lisnard garder leur liberté avec des aides, Natacha Polony un service obligatoire de trois ans.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "edouard-philippe",
+        "axe": "services_publics"
+      },
+      "sources": [
+        {
+          "nom": "Avec Édouard 2027 — programme",
+          "url": "https://www.edouardphilippe.fr/programme",
+          "date": "2026-11-30"
+        }
+      ],
+      "mis_a_jour": "2026-12-27"
+    },
+    {
+      "id": "qp-retraite-60-62-premier-emploi",
+      "type": "qui_propose",
+      "axe": "economie_emploi",
+      "sujet": "Retraites",
+      "question": "Qui veut un départ à la retraite entre 60 et 62 ans, selon l'âge auquel on a eu son premier emploi stable ?",
+      "choix": [
+        "dominique-de-villepin",
+        "marine-le-pen",
+        "fabien-roussel",
+        "edouard-philippe"
+      ],
+      "reponse": "marine-le-pen",
+      "explication": "Marine Le Pen propose 60 ans pour un premier emploi stable avant 20 ans, jusqu'à 62 ans à partir de 23 ans. Fabien Roussel veut abroger la réforme des 64 ans pour revenir à 60 ans, Édouard Philippe passer à 65 ans, et Dominique de Villepin créer une retraite par points, soumise à référendum en 2028.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "marine-le-pen",
+        "axe": "economie_emploi"
+      },
+      "sources": [
+        {
+          "nom": "France 24 — Réforme des retraites de Marine Le Pen : départ à 60 ou 62 ans, capitalisation",
+          "url": "https://www.france24.com/fr/france/20261117-france-presidentielle-2027-reforme-des-retraites-marine-le-pen-depart-a-60-ou-62-ans-capitalisation-conditions-durcies",
+          "date": "2026-11-17"
+        }
+      ],
+      "mis_a_jour": "2026-12-19"
+    },
+    {
+      "id": "qp-sortie-nucleaire-2060",
+      "type": "qui_propose",
+      "axe": "ecologie",
+      "sujet": "Nucléaire",
+      "question": "Qui veut fermer peu à peu les centrales nucléaires, pour n'avoir que des énergies renouvelables en 2060 au plus tard ?",
+      "choix": [
+        "fabien-roussel",
+        "edouard-philippe",
+        "jean-luc-melenchon",
+        "dominique-de-villepin"
+      ],
+      "reponse": "jean-luc-melenchon",
+      "explication": "Jean-Luc Mélenchon veut fermer les centrales peu à peu, sans nouveaux réacteurs, pour 100 % d'énergies renouvelables au plus tard en 2060. Fabien Roussel et Édouard Philippe veulent au contraire construire de nouveaux réacteurs, et Dominique de Villepin poursuivre les 6 réacteurs déjà prévus.",
+      "difficulte": "facile",
+      "candidat_lien": {
+        "candidat": "jean-luc-melenchon",
+        "axe": "ecologie"
+      },
+      "sources": [
+        {
+          "nom": "LCP — Ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+          "date": "2026-11-06"
+        }
+      ],
+      "mis_a_jour": "2026-12-19"
+    },
+    {
+      "id": "qp-abroger-legitime-defense-police",
+      "type": "qui_propose",
+      "axe": "securite",
+      "sujet": "Police",
+      "question": "Qui refuse une « présomption de légitime défense » pour les policiers et gendarmes qui se servent de leur arme ?",
+      "choix": [
+        "eric-zemmour",
+        "nicolas-dupont-aignan",
+        "jean-luc-melenchon",
+        "marine-le-pen"
+      ],
+      "reponse": "jean-luc-melenchon",
+      "explication": "Jean-Luc Mélenchon refuse la proposition de loi qui crée cette présomption, adoptée en première lecture par l'Assemblée nationale le 7 juillet 2026 : son programme la qualifie de « permis de tuer XXL ». Marine Le Pen, Éric Zemmour et Nicolas Dupont-Aignan veulent au contraire l'instaurer.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "jean-luc-melenchon",
+        "axe": "securite"
+      },
+      "sources": [
+        {
+          "nom": "Mélenchon 2027 — L'Avenir en commun, « Libertés publiques et sûreté »",
+          "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+          "date": "2026-11-06"
+        },
+        {
+          "nom": "Datan — Scrutin n° 7987 (17e législature) : présomption de légitime défense des forces de l'ordre, première lecture",
+          "url": "https://datan.fr/votes/legislature-17/vote_7987",
+          "date": "2026-07-07"
+        }
+      ],
+      "mis_a_jour": "2026-12-19"
+    },
+    {
+      "id": "qp-400000-postes-fonctionnaires",
+      "type": "qui_propose",
+      "axe": "economie_emploi",
+      "sujet": "Dépenses publiques",
+      "question": "Qui propose de supprimer 400 000 postes de fonctionnaires pour réduire la dette ?",
+      "choix": [
+        "david-lisnard",
+        "eric-zemmour",
+        "gabriel-attal",
+        "edouard-philippe"
+      ],
+      "reponse": "david-lisnard",
+      "explication": "Le programme du parti de David Lisnard prévoit 400 000 postes de fonctionnaires en moins. Édouard Philippe parle de 250 000 postes en cinq ans, Éric Zemmour de 800 000 et Gabriel Attal de 100 000.",
+      "difficulte": "difficile",
+      "candidat_lien": {
+        "candidat": "david-lisnard",
+        "axe": "economie_emploi"
+      },
+      "sources": [
+        {
+          "nom": "franceinfo — Invité de « L'Heure de vérité », David Lisnard va défendre son projet libéral",
+          "url": "https://www.franceinfo.fr/elections/ca-sera-un-bon-juge-de-paix-invite-de-l-heure-de-verite-david-lisnard-va-defendre-son-projet-liberal-face-aux-critiques-de-ses-adversaires_8318157.html",
+          "date": "2026-12-10"
+        }
+      ],
+      "mis_a_jour": "2026-12-19"
+    },
+    {
+      "id": "qp-votations-annuelles",
+      "type": "qui_propose",
+      "axe": "autres",
+      "sujet": "Institutions",
+      "question": "Qui veut que les Français votent chaque année sur de grandes orientations, sans référendum lancé par les citoyens ?",
+      "choix": [
+        "dominique-de-villepin",
+        "nicolas-dupont-aignan",
+        "edouard-philippe",
+        "david-lisnard"
+      ],
+      "reponse": "edouard-philippe",
+      "explication": "Édouard Philippe propose des « votations » annuelles sur de grandes orientations, dont le Parlement tiendrait compte. David Lisnard, Nicolas Dupont-Aignan et Dominique de Villepin veulent un référendum que les citoyens pourraient lancer eux-mêmes.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "edouard-philippe",
+        "axe": "autres"
+      },
+      "sources": [
+        {
+          "nom": "LCP — Philippe veut des « votations annuelles »",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les",
+          "date": "2026-12-11"
+        }
+      ],
+      "mis_a_jour": "2026-12-19"
+    },
+    {
+      "id": "qp-100000-places-prison",
+      "type": "qui_propose",
+      "axe": "securite",
+      "sujet": "Prisons",
+      "question": "Qui veut construire 100 000 places de prison en préfabriqué et recruter 40 000 surveillants ?",
+      "choix": [
+        "edouard-philippe",
+        "nicolas-dupont-aignan",
+        "david-lisnard",
+        "eric-zemmour"
+      ],
+      "reponse": "eric-zemmour",
+      "explication": "Éric Zemmour veut 100 000 places de prison construites en préfabriqué et 40 000 surveillants. David Lisnard en promet 20 000, Édouard Philippe 30 000 et Nicolas Dupont-Aignan 40 000.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "eric-zemmour",
+        "axe": "securite"
+      },
+      "sources": [
+        {
+          "nom": "franceinfo — Éric Zemmour veut supprimer 800 000 postes",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
+          "date": "2026-11-12"
+        }
+      ],
+      "mis_a_jour": "2026-12-19"
+    },
+    {
+      "id": "qp-supprimer-age-legal-retraite",
+      "type": "qui_propose",
+      "axe": "economie_emploi",
+      "sujet": "Retraites",
+      "question": "Qui veut supprimer l'âge légal de départ à la retraite, pour ne compter que les années de cotisation ?",
+      "choix": [
+        "david-lisnard",
+        "fabien-roussel",
+        "nicolas-dupont-aignan",
+        "gabriel-attal"
+      ],
+      "reponse": "gabriel-attal",
+      "explication": "Gabriel Attal veut supprimer l'âge légal : seule compterait la durée de cotisation. Fabien Roussel vise 60 ans, Nicolas Dupont-Aignan garder 62 ans et 9 mois, David Lisnard passer à 65 ans.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "gabriel-attal",
+        "axe": "economie_emploi"
+      },
+      "sources": [
+        {
+          "nom": "Attal président — programme, travail",
+          "url": "https://attalpresident.fr/programme/thematiques/travail",
+          "date": "2026-12-12"
+        }
+      ],
+      "mis_a_jour": "2026-12-19"
+    },
+    {
+      "id": "qp-etats-unis-d-europe",
+      "type": "qui_propose",
+      "axe": "international",
+      "sujet": "Union européenne",
+      "question": "Qui veut une Europe fédérale sur l'économie, construite autour de huit à dix pays volontaires ?",
+      "choix": [
+        "eric-zemmour",
+        "nicolas-dupont-aignan",
+        "gabriel-attal",
+        "david-lisnard"
+      ],
+      "reponse": "gabriel-attal",
+      "explication": "Gabriel Attal veut une Europe fédérale sur l'économie, autour de huit à dix pays. David Lisnard veut redéfinir les compétences de l'UE sans fédéralisme, Éric Zemmour faire primer la loi française, Nicolas Dupont-Aignan dissoudre l'UE.",
+      "difficulte": "moyen",
+      "candidat_lien": {
+        "candidat": "gabriel-attal",
+        "axe": "international"
+      },
+      "sources": [
+        {
+          "nom": "franceinfo — Ce qu'il faut retenir de Gabriel Attal dans « L'Heure de vérité »",
+          "url": "https://www.franceinfo.fr/politique/gabriel-attal/primaire-racisme-referendums-ia-ce-qu-il-faut-retenir-de-l-interview-de-gabriel-attal-dans-l-emission-l-heure-de-verite-sur-france-2_8290544.html",
+          "date": "2026-11-19"
+        }
+      ],
+      "mis_a_jour": "2026-12-19"
+    }
+  ]
+}

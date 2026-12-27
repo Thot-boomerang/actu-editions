@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-27T06:45:04+01:00",
+  "genere_le": "2026-12-27T11:46:05+01:00",
   "fenetre_jours": null,
   "max_par_onglet": 10,
   "articles": [
@@ -10,8 +10,8 @@
       "importance": 2,
       "titre": "Teddy Riner tient son premier meeting en Guadeloupe et promet un plan de l'eau sur cinq ans",
       "chapo": "Samedi 26 décembre, le judoka candidat à la présidentielle s'est adressé à plus de 400 personnes aux Abymes. Il a défendu sa candidature, après des débuts de campagne difficiles.",
-      "resume": "Samedi 26 décembre, aux Abymes, en Guadeloupe, **Teddy Riner a tenu son premier meeting de campagne**. Selon l'AFP, repris par Le Figaro, plus de 400 personnes étaient présentes. Il a commencé son discours par quelques mots en créole.\n\nIl a promis « une France qui n'oublie aucun de ses territoires et encore moins les territoires ultramarins », puis a répondu aux critiques sur ses débuts de campagne. Il a aussi dénoncé les fausses informations qui le visent.\n\nSur l'eau, il propose **un plan de l'eau sur cinq ans dès le début du quinquennat**, selon Outre-mer La 1ère. Il le décrit comme un partenariat entre l'État et des entreprises françaises, sous maîtrise publique. Il a évoqué plus de 2 500 fuites en attente de réparation et des coupures qui dépassent parfois 40 jours de suite.\n\nIl a aussi parlé du chlordécone, un pesticide utilisé autrefois dans les bananeraies : il veut un accompagnement renforcé des familles qui demandent une indemnisation, avec un interlocuteur dans chaque commune.\n\nSelon Le Figaro, le judoka reste **sous la barre des 2 % d'intentions de vote** dans les sondages. Il avait remis en cause l'aide à l'Ukraine, qui ne serait « pas notre guerre » selon lui, et a restructuré son équipe après plusieurs départs.",
-      "pour_comprendre": "Teddy Riner, champion olympique de judo, s'est déclaré candidat à la présidentielle début novembre 2026. Sa famille est originaire de Guadeloupe, un archipel des Antilles françaises où l'accès à l'eau potable et le coût de la vie sont des sujets de tension.\n\nUn **premier meeting** est un test : il montre si un candidat sait rassembler du monde et organiser une campagne. Celui-ci a eu lieu à un peu moins de quatre mois du premier tour.",
+      "resume": "Samedi 26 décembre, aux Abymes, en Guadeloupe, **Teddy Riner a tenu son premier meeting de campagne** devant plus de 400 personnes, selon l'AFP reprise par Le Figaro et selon 20 Minutes. Il a commencé son discours par quelques mots en créole.\n\nSur les critiques visant sa candidature, il a lancé : « Est-ce que je dois m'excuser d'être noir, sportif et d'avoir réussi ? », rapporte 20 Minutes. Ce sont les applaudissements les plus nourris de la soirée, d'après le journal.\n\nIl a promis « une France qui n'oublie aucun de ses territoires et encore moins les territoires ultramarins ». Sur l'eau, il propose **un plan de l'eau sur cinq ans dès le début du quinquennat**, selon Outre-mer La 1ère : un partenariat entre l'État et des entreprises françaises, sous maîtrise publique.\n\nDans la salle, les avis sont partagés. Lucilla Edgard, 60 ans, se dit « encore plus » convaincue. Diandra Chatelard, 27 ans, n'a pas choisi son candidat et aurait aimé qu'il aille « un peu plus en profondeur » sur ses propositions.\n\nLe candidat est **sous la barre des 2 % d'intentions de vote** dans les sondages, selon 20 Minutes et Le Figaro. Il poursuit sa campagne lundi 28 décembre en Martinique, puis mardi 29 décembre en Guyane.",
+      "pour_comprendre": "Teddy Riner, champion olympique de judo, s'est déclaré candidat à la présidentielle début novembre 2026. Sa famille est originaire de Guadeloupe, un archipel des Antilles françaises où l'accès à l'eau potable et le coût de la vie sont des sujets de tension.\n\nUn **premier meeting** est un test : il montre si un candidat sait rassembler du monde et organiser une campagne. Celui-ci a eu lieu à moins de quatre mois du premier tour, prévu le **11 avril 2027**. Pour se présenter, il faut réunir **500 parrainages** d'élus.",
       "citations": [],
       "candidats": [
         "teddy-riner"
@@ -27,11 +27,16 @@
           "nom": "Outre-mer La 1ère — Présidentielle 2027 : Teddy Riner relance sa campagne en Guadeloupe et fait de l'eau sa priorité pour le territoire",
           "url": "https://la1ere.franceinfo.fr/guadeloupe/presidentielle-2027-teddy-riner-relance-sa-campagne-en-guadeloupeet-fait-de-l-eau-sa-priorite-pour-le-territoire-1770959.html",
           "date": "2026-12-27"
+        },
+        {
+          "nom": "20 Minutes — Teddy Riner défend son parcours et relance sa campagne en Guadeloupe",
+          "url": "https://www.20minutes.fr/politique/4272189-20261227-presidentielle-2027-dois-excuser-etre-noir-sportif-avoir-reussi-interroge-riner-guadeloupe",
+          "date": "2026-12-27"
         }
       ],
-      "publie_le": "2026-12-27T06:08:25+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-27-0655",
+      "publie_le": "2026-12-27T10:48:00+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-27-1155",
       "partie": "presidentielle"
     },
     {
@@ -40,8 +45,8 @@
       "region": "Moyen-Orient",
       "importance": 1,
       "titre": "Liban : le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne près de Beyrouth",
-      "chapo": "Israël a visé samedi 26 décembre, au sud de Beyrouth, le commandant militaire du mouvement. C'est sa frappe la plus proche de la capitale libanaise depuis l'arrivée au pouvoir de Gadi Eisenkot.",
-      "resume": "Samedi 26 décembre au soir, **une frappe israélienne a touché un appartement de Dohat al-Hoss**, juste au sud de Beyrouth. Un journaliste de l'AFP a vu de la fumée s'échapper de la façade éventrée d'un immeuble.\n\nL'armée israélienne a dit avoir visé Bilal Abou Issa, qu'elle présente comme le chef d'état-major du Hezbollah, « afin d'éliminer une menace immédiate ». Dimanche 27 décembre, **le Hezbollah a confirmé la mort de son chef militaire**. Son communiqué le nomme Mohammed Ali Charaf, dit « Hajj Abou Issa » : les noms donnés par les deux camps diffèrent.\n\nSelon le Hezbollah, il avait rejoint ses rangs au milieu des années 1980 et pris la tête de sa branche militaire en 2025. Ses funérailles sont prévues dimanche 27 décembre dans l'après-midi, dans le sud de Beyrouth. Le mouvement dit en tirer « une détermination et une force renouvelées ».\n\nC'est, d'après Israël, le troisième chef militaire du Hezbollah tué depuis octobre 2023. C'est la première frappe aussi près de la capitale depuis l'arrivée de Gadi Eisenkot au poste de Premier ministre israélien : **la plus proche de Beyrouth** depuis lors ; la précédente remontait au 14 juin.\n\nLe même jour, Israël a dit avoir tué à Gaza Shakib al-Awiwi, présenté comme le chef du quartier général du Hamas en Cisjordanie. Les secours de Gaza font état de 11 morts dans des frappes israéliennes le 26 décembre, dont un enfant de 12 ans ; l'armée israélienne dit n'avoir pas connaissance d'un incident à Jabalia, où l'enfant aurait été tué.",
+      "chapo": "Israël a tué samedi 26 décembre, au sud de Beyrouth, le chef militaire du Hezbollah. Dimanche 27 décembre, il a frappé l'est du pays ; le président libanais dénonce une « dangereuse escalade ».",
+      "resume": "Samedi 26 décembre au soir, **une frappe israélienne a touché un appartement de Dohat al-Hoss**, juste au sud de Beyrouth. Un journaliste de l'AFP a vu de la fumée s'échapper de la façade éventrée d'un immeuble.\n\nL'armée israélienne a dit avoir visé Bilal Abou Issa, qu'elle présente comme le chef d'état-major du Hezbollah, « afin d'éliminer une menace immédiate ». Dimanche 27 décembre, **le Hezbollah a confirmé la mort de son chef militaire**. Son communiqué le nomme Mohammed Ali Charaf, dit « Hajj Abou Issa » : les noms donnés par les deux camps diffèrent.\n\nSelon le Hezbollah, il avait rejoint ses rangs au milieu des années 1980 et pris la tête de sa branche militaire en 2025. Ses funérailles sont prévues dimanche 27 décembre dans l'après-midi, dans le sud de Beyrouth. Le mouvement dit en tirer « une détermination et une force renouvelées ».\n\nC'est, d'après Israël, le troisième chef militaire du Hezbollah tué depuis octobre 2023. C'est la première frappe aussi près de la capitale depuis l'arrivée de Gadi Eisenkot au poste de Premier ministre israélien : **la plus proche de Beyrouth** depuis lors ; la précédente remontait au 14 juin.\n\nDimanche 27 décembre, **l'armée israélienne a frappé le village de Nabi Chit**, dans l'est du Liban, près de la frontière syrienne, après un ordre d'évacuation : le premier de ce type depuis septembre, selon franceinfo et l'agence libanaise ANI. Beyrouth y voit une violation de l'accord avec Israël, et le président libanais dénonce une « dangereuse escalade », selon Le Figaro (avec l'AFP).\n\nLe Hezbollah a aussi levé le blocage des routes vers l'aéroport de Beyrouth, selon Le Figaro et franceinfo. Ses partisans manifestaient depuis le 1er décembre contre la volonté du gouvernement de désarmer le mouvement. Les vols doivent reprendre dimanche 27 décembre, selon la BBC.\n\nLe même jour, Israël a dit avoir tué à Gaza Shakib al-Awiwi, présenté comme le chef du quartier général du Hamas en Cisjordanie. Les secours de Gaza font état de 11 morts dans des frappes israéliennes le 26 décembre, dont un enfant de 12 ans ; l'armée israélienne dit n'avoir pas connaissance d'un incident à Jabalia, où l'enfant aurait été tué.",
       "pour_comprendre": "Le Hezbollah est un mouvement chiite libanais armé et soutenu par l'Iran. Il a ouvert un front contre Israël en octobre 2023, en soutien au Hamas. Un cessez-le-feu avait été conclu en novembre 2024, puis les combats ont repris en mars 2026.\n\nIsraël, le Liban et les États-Unis ont convenu en juin d'un cadre de cessez-le-feu : **désarmement du Hezbollah** et retrait progressif des troupes israéliennes du sud du Liban. Le Hezbollah le rejette ; Israël occupe encore des dizaines de villages.\n\nSelon le ministère libanais de la Santé, au moins 4 390 personnes ont été tuées au Liban par des attaques israéliennes depuis mars, sans distinction entre civils et combattants.\n\nUne chercheuse du centre Stimson, interrogée par la BBC, rappelle que l'Iran avait promis de répondre à toute attaque visant des responsables du Hezbollah ; on ne sait pas s'il le fera.",
       "citations": [],
       "candidats": [],
@@ -58,9 +63,19 @@
           "nom": "BBC — Hezbollah's top military commander killed in Israeli air strike",
           "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
           "date": "2026-12-27"
+        },
+        {
+          "nom": "Al Jazeera — Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "franceinfo — L'armée israélienne frappe un village de l'est du Liban après un ordre d'évacuation",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/l-armee-israelienne-ordonne-l-evacuation-d-un-secteur-de-l-est-du-liban_8345822.html",
+          "date": "2026-12-27"
         }
       ],
-      "publie_le": "2026-12-27T06:03:20+01:00",
+      "publie_le": "2026-12-27T10:38:26+01:00",
       "image": {
         "type": "photo",
         "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-liban-frappe-chef-hezbollah.jpg",
@@ -69,8 +84,88 @@
         "licence": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:Beirut_skyline_from_O_Monot_hotel.jpg"
       },
+      "nouveau": false,
+      "edition_id": "2026-12-27-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-27-serbie-presidentielle",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Serbie : premier tour de l'élection présidentielle, le candidat du mouvement étudiant favori",
+      "chapo": "Environ 6,4 millions d'électeurs votent dimanche 27 décembre. Le scrutin suit de deux semaines des explosions meurtrières dans une usine d'armement.",
+      "resume": "Dimanche 27 décembre, **environ 6,4 millions de Serbes sont appelés aux urnes** pour le premier tour de l'élection présidentielle, selon France 24.\n\nLe favori est **Radomir Saicic, 65 ans, professeur de chimie**, candidat de la Liste étudiante, selon franceinfo. Chrétien orthodoxe pratiquant, il a fait des études postdoctorales en France et se présente comme le candidat « contre la mafia ». Selon franceinfo, aucun concurrent sérieux ne semble pouvoir lui disputer la victoire.\n\nLe scrutin a lieu parce que **l'ancien président Aleksandar Vucic a écourté son mandat** pour briguer le poste de Premier ministre, sans succès, rapporte franceinfo. La Liste étudiante a obtenu la majorité absolue des sièges aux législatives du 25 octobre.\n\nLe 12 décembre, des explosions encore inexpliquées dans une usine d'armement ont fait au moins 20 morts et des centaines de blessés, selon franceinfo. Elles pèsent sur le climat du vote.",
+      "pour_comprendre": "La Serbie est un pays des Balkans. La Liste étudiante est issue du mouvement de contestation mené par des étudiants, qui a duré deux ans selon franceinfo.\n\nLe **premier tour** a lieu dimanche 27 décembre. Les résultats officiels ne sont pas encore connus à l'heure où cette édition est écrite.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — En Serbie, le mouvement étudiant favori de la présidentielle dans un pays encore marqué par les explosions meurtrières dans une usine",
+          "url": "https://www.franceinfo.fr/monde/europe/en-serbie-le-mouvement-etudiant-favori-de-la-presidentielle-dans-un-pays-encore-marque-par-les-explosions-meurtrieres-dans-une-usine_8345288.html",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "France 24 — Présidentielles en Serbie : 6.4 millions de Serbes appelés aux urnes",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-pr%C3%A9sidentielles-en-serbie-6-4-millions-de-serbes-appel%C3%A9s-aux-urnes",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-27T08:43:53+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Belgrade, Serbie",
+        "lat": 44.8,
+        "lon": 20.46,
+        "zoom": 6
+      },
       "nouveau": true,
-      "edition_id": "2026-12-27-0655",
+      "edition_id": "2026-12-27-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-27-cuba-pression-americaine",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 2,
+      "titre": "Cuba : avions ravitailleurs et navire de guerre américains près de l'île, La Havane dit qu'elle ne se rendra pas",
+      "chapo": "Les États-Unis renforcent leur présence militaire près de Cuba, déjà soumise à un blocus pétrolier. Donald Trump dit qu'il décidera « au cours des prochaines semaines » d'une éventuelle opération.",
+      "resume": "Au moins **22 avions ravitailleurs américains** ont rejoint des bases de Floride, à Tampa et à Jacksonville, selon une analyse de l'AFP des données publiques de suivi des vols. Ces données ne montrent pas forcément tous les déplacements de l'armée.\n\nEn mer, des passagers d'un bateau de croisière ont filmé jeudi 24 décembre l'USS Hershel « Woody » Williams, à environ 12 kilomètres des côtes cubaines, selon la BBC. Le commandement militaire américain pour l'Amérique latine (Southcom) parle d'exercices d'entraînement maritimes et amphibies, notamment près de Guantánamo.\n\nDonald Trump a dit jeudi 24 décembre qu'il déciderait **« au cours des prochaines semaines »** d'une éventuelle opération militaire. Plusieurs médias affirment que l'armée américaine a préparé des plans ; Southcom refuse de les commenter.\n\nSamedi 26 décembre, le président cubain Miguel Díaz-Canel a écrit, selon le quotidien officiel Granma : « il n'y aura ni reddition, ni surprise ». L'ambassadeur américain à l'ONU, Mike Waltz, a de son côté jugé le régime cubain « plus isolé diplomatiquement que jamais ».\n\nCuba subit depuis janvier un **blocus pétrolier américain** quasi total, qui provoque des coupures de courant et des pénuries, selon la BBC.",
+      "pour_comprendre": "Cuba est une île communiste des Caraïbes, à 145 kilomètres de la Floride. Les États-Unis y appliquent un embargo depuis des décennies et ont durci leurs sanctions en 2026.\n\nL'approvisionnement en pétrole de l'île dépendait beaucoup du Venezuela. Il s'est tari après la capture du président vénézuélien Nicolás Maduro par les États-Unis en janvier, selon la BBC.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Les Etats-Unis déploient des avions près de Cuba, le président cubain avertit que le pays ne se rendra pas en cas d'agression américaine",
+          "url": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-deploient-des-avions-pres-de-cuba-le-president-cubain-avertit-que-le-pays-ne-se-rendra-pas-en-cas-d-agression-americaine_8345774.html",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "BBC — US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "20 Minutes — Avions, navire de guerre… Que préparent les États-Unis près de Cuba ?",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4272190-20261227-navire-guerre-preparent-etats-unis-pres-cuba",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-27T07:41:52+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-cuba-pression-americaine.jpg",
+        "legende": "Le quartier du Vedado, à La Havane (Cuba), en 2018 (photo d'illustration)",
+        "credit": "Photo : Flickr User: Kuhnmi / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg"
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-27-1155",
       "partie": "monde"
     },
     {
@@ -115,7 +210,7 @@
         "lon": 11.5021,
         "zoom": 9
       },
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-27-0655",
       "partie": "monde"
     },
@@ -156,8 +251,8 @@
         "page": "https://commons.wikimedia.org/wiki/File:OSCE_Headquarters_at_The_Hofburg%2C_Vienna_(_Ank_Kumar%2C_Infosys)_02.jpg",
         "cadrage": 0.25
       },
-      "nouveau": true,
-      "edition_id": "2026-12-27-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-27-1155",
       "partie": "monde"
     },
     {
@@ -194,7 +289,7 @@
         "lon": 34.7818,
         "zoom": 9
       },
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-27-0655",
       "partie": "monde"
     },
@@ -267,7 +362,7 @@
       ],
       "publie_le": "2026-12-26T17:53:39+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-27-0655",
+      "edition_id": "2026-12-27-1155",
       "partie": "presidentielle"
     },
     {
@@ -390,7 +485,7 @@
         "cadrage": 0.65
       },
       "nouveau": false,
-      "edition_id": "2026-12-27-0655",
+      "edition_id": "2026-12-27-1155",
       "partie": "monde"
     },
     {
@@ -568,7 +663,7 @@
         "cadrage": 0.3
       },
       "nouveau": false,
-      "edition_id": "2026-12-27-0655",
+      "edition_id": "2026-12-27-1155",
       "partie": "monde"
     },
     {
@@ -1273,7 +1368,7 @@
       ],
       "publie_le": "2026-12-24T14:03:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-27-0655",
+      "edition_id": "2026-12-27-1155",
       "partie": "presidentielle"
     },
     {
@@ -2661,50 +2756,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-17-trump-veto-epstein",
-      "rubrique": "monde",
-      "region": "Amériques",
-      "importance": 1,
-      "titre": "Affaire Epstein : le Congrès annule le veto de Donald Trump, la loi entre en vigueur",
-      "chapo": "Après la Chambre, le Sénat a lui aussi passé outre au veto du président jeudi 17 décembre. Le ministère de la Justice peut désormais être poursuivi s'il garde des documents.",
-      "resume": "Jeudi 17 décembre, le Congrès américain a annulé le veto de Donald Trump sur la loi de transparence du dossier Epstein, selon la BBC. La Chambre des représentants a voté 415 voix contre 5 (les cinq opposants sont républicains) ; au Sénat, 98 sénateurs ont voté pour et un seul, le républicain Tommy Tuberville, contre. C'est le premier veto annulé du second mandat de Donald Trump, et la loi est entrée en vigueur aussitôt.\n\nLe texte permet aux victimes, aux élus du Congrès et aux États de poursuivre le ministère de la Justice pour des documents qu'ils jugent retenus ou caviardés illégalement. Donald Trump avait opposé son veto mercredi 16 décembre, en disant que la loi risquait de dévoiler l'identité de victimes et d'exposer des responsables à des poursuites.\n\nDonald Trump a jugé le vote « pas surprenant ». Le ministre de la Justice, Todd Blanche, a dit que le ministère devrait contester certaines parties de la loi devant les tribunaux. Peu après l'adoption, trois survivantes ont déposé une plainte pour demander plus de protection de leur vie privée avant toute nouvelle publication, et une autre victime a poursuivi le ministère pour obtenir des documents jamais publiés, selon la BBC.",
-      "pour_comprendre": "Aux États-Unis, le président peut refuser de signer une loi : c'est le **veto**. Le Congrès peut l'annuler en revotant le texte à la majorité des deux tiers dans la **Chambre des représentants** et dans le **Sénat**. Jeffrey Epstein, condamné pour crimes sexuels, est mort en prison en 2019.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "etats-unis-trump"
-      ],
-      "sources": [
-        {
-          "nom": "BBC — Epstein files bill becomes law after Congress overrides Trump veto",
-          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-          "date": "2026-12-17"
-        },
-        {
-          "nom": "France 24 — Loi Epstein : le Sénat parvient à son tour à passer outre le veto de Trump",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261217-loi-de-transparence-epstein-le-congr%C3%A8s-am%C3%A9ricain-parvient-%C3%A0-outrepasser-le-veto-de-trump",
-          "date": "2026-12-17"
-        },
-        {
-          "nom": "BBC — What's in the new Epstein bill and why is Trump trying to block it?",
-          "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro",
-          "date": "2026-12-17"
-        }
-      ],
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-17-trump-veto-epstein.jpg",
-        "legende": "Le Capitole, siège du Congrès américain, à Washington, en 2013",
-        "credit": "Photo : Martin Falbisoner / Wikimedia Commons",
-        "licence": "CC BY-SA 3.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg"
-      },
-      "publie_le": "2026-12-17T22:03:15+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-18-0655",
-      "partie": "monde"
-    },
-    {
       "id": "2026-12-17-bayrou-relaxe-appel",
       "rubrique": "coulisses",
       "importance": 3,
@@ -3251,15 +3302,15 @@
     ],
     "monde": [
       "2026-12-27-liban-frappe-chef-hezbollah",
+      "2026-12-27-serbie-presidentielle",
+      "2026-12-27-cuba-pression-americaine",
       "2026-12-27-cameroun-bousculade-tiakola",
       "2026-12-27-osce-presidences-accord",
       "2026-12-27-israel-manifestation-netanyahou",
       "2026-12-26-russie-conscription-2027",
       "2026-12-26-nigeria-bousculade-bauchi",
       "2026-12-26-liban-hezbollah-aeroport",
-      "2026-12-26-bangladesh-hasina-retour",
-      "2026-12-26-riyad-missile-houthi",
-      "2026-12-26-bresil-incendie-retraite"
+      "2026-12-26-bangladesh-hasina-retour"
     ],
     "monde/Moyen-Orient": [
       "2026-12-27-liban-frappe-chef-hezbollah",
@@ -3273,16 +3324,8 @@
       "2026-12-23-liban-hezbollah-routes",
       "2026-12-22-beyrouth-port-mandats"
     ],
-    "monde/Afrique": [
-      "2026-12-27-cameroun-bousculade-tiakola",
-      "2026-12-26-nigeria-bousculade-bauchi",
-      "2026-12-26-tchad-boko-haram",
-      "2026-12-25-kinshasa-inondations",
-      "2026-12-23-kenya-ebola-fin-epidemie",
-      "2026-12-21-soudan-nyala-drone",
-      "2026-12-20-soudan-nyala-drones"
-    ],
     "monde/Europe": [
+      "2026-12-27-serbie-presidentielle",
       "2026-12-27-osce-presidences-accord",
       "2026-12-26-russie-conscription-2027",
       "2026-12-26-ukraine-fin-treve",
@@ -3291,8 +3334,28 @@
       "2026-12-23-ukraine-zaporijjia-ponts",
       "2026-12-23-finlande-objet-volant",
       "2026-12-23-espagne-eurovision",
-      "2026-12-21-serbie-explosion-usine",
-      "2026-12-22-ukraine-cessez-le-feu-fetes"
+      "2026-12-21-serbie-explosion-usine"
+    ],
+    "monde/Amériques": [
+      "2026-12-27-cuba-pression-americaine",
+      "2026-12-26-bresil-incendie-retraite",
+      "2026-12-26-el-nino-bilans",
+      "2026-12-25-cuba-trump-intervention",
+      "2026-12-25-venezuela-seisme-bilan",
+      "2026-12-24-el-nino-amerique-du-sud",
+      "2026-12-22-cuba-exercices-militaires",
+      "2026-12-20-cuba-trump-diaz-canel",
+      "2026-12-19-mangione-35-ans",
+      "2026-12-19-refugies-somaliens-expulsion"
+    ],
+    "monde/Afrique": [
+      "2026-12-27-cameroun-bousculade-tiakola",
+      "2026-12-26-nigeria-bousculade-bauchi",
+      "2026-12-26-tchad-boko-haram",
+      "2026-12-25-kinshasa-inondations",
+      "2026-12-23-kenya-ebola-fin-epidemie",
+      "2026-12-21-soudan-nyala-drone",
+      "2026-12-20-soudan-nyala-drones"
     ],
     "positif": [
       "2026-12-27-osce-presidences-accord",
@@ -3310,18 +3373,6 @@
       "2026-12-18-inde-mine-charbon",
       "2026-12-18-sydney-rapport-bondi",
       "2026-12-16-ue-inde-accord-libre-echange"
-    ],
-    "monde/Amériques": [
-      "2026-12-26-bresil-incendie-retraite",
-      "2026-12-26-el-nino-bilans",
-      "2026-12-25-cuba-trump-intervention",
-      "2026-12-25-venezuela-seisme-bilan",
-      "2026-12-24-el-nino-amerique-du-sud",
-      "2026-12-22-cuba-exercices-militaires",
-      "2026-12-20-cuba-trump-diaz-canel",
-      "2026-12-19-mangione-35-ans",
-      "2026-12-19-refugies-somaliens-expulsion",
-      "2026-12-17-trump-veto-epstein"
     ],
     "presidentielle/programme": [
       "2026-12-25-lisnard-hlm-delinquants",
