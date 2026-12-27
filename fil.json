@@ -1,9 +1,96 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-27T14:05:03+01:00",
+  "genere_le": "2026-12-27T19:31:08+01:00",
   "fenetre_jours": null,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2026-12-27-cameroun-bousculade-tiakola",
+      "rubrique": "monde",
+      "region": "Afrique",
+      "importance": 2,
+      "titre": "Cameroun : 21 morts dans une bousculade avant un concert du rappeur français Tiakola",
+      "chapo": "Des milliers de spectateurs, très jeunes pour la plupart, tentaient d'entrer dans un stade de Yaoundé. Le rappeur annule le reste de sa tournée africaine.",
+      "resume": "Samedi 26 décembre au soir, des milliers de spectateurs se pressent à l'entrée du stade militaire de Yaoundé, la capitale du Cameroun, où le rappeur français Tiakola doit se produire. Selon des témoins cités par la BBC, **les gens ont ignoré la consigne de faire la queue** et se sont poussés pour entrer.\n\nDimanche 27 décembre, les services du Premier ministre, Joseph Dion Ngute, annoncent **21 morts et 31 blessés**. Un premier bilan de la radio publique CRTV, dans la nuit, faisait état d'au moins neuf morts. Selon les mêmes services, la vie des blessés n'est pas en danger ; certains ont déjà quitté l'hôpital.\n\nPlus de monde que prévu serait venu : environ 15 000 personnes étaient attendues, a rapporté l'AFP en citant un employé de l'organisation. Les victimes seraient surtout de jeunes femmes, selon la BBC. Le rappeur n'est pas monté sur scène après les premières parties.\n\nLe ministre de l'Administration territoriale, Paul Atanga Nji, parle de « bousculades à l'entrée ». **Tiakola annule le reste de sa tournée africaine**. Il se dit « profondément bouleversé » avec son équipe, dans un communiqué publié dimanche 27 décembre.",
+      "pour_comprendre": "Tiakola, 27 ans, est un rappeur et chanteur français. Le concert de Yaoundé devait être la cinquième date d'une tournée de huit villes africaines pour son album « WpointM ».\n\nLe 20 décembre, son concert à Abidjan, en Côte d'Ivoire, avait déjà été interrompu après des débordements dans la foule, rapporte franceinfo.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Au moins 21 morts et 31 blessés au Cameroun dans une bousculade avant un concert du rappeur Tiakola",
+          "url": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "Le Figaro (AFP) — Cameroun : une bousculade avant un concert du rappeur français Tiakola fait 21 morts",
+          "url": "https://www.lefigaro.fr/flash-actu/cameroun-le-bilan-d-une-bousculade-avant-un-concert-du-rappeur-francais-tiakola-s-alourdit-a-21-morts-et-31-blesses-20261227",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "BBC — More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-27T16:07:45+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-cameroun-bousculade-tiakola.jpg",
+        "legende": "Le stade Ahmadou-Ahidjo, à Yaoundé, en 2020 (photo d'illustration)",
+        "credit": "Photo : Pare Didier / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Stade_Ahmadou_Ahidjo%2C_Mfandena%2C_Yaound%C3%A9.jpg"
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-27-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-27-glucksmann-menace-russe",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Glucksmann met en garde contre les candidats qui « soumettront » la France à Poutine",
+      "chapo": "Après des incidents aériens en Finlande, le candidat de Place publique vise, sans les nommer, ceux qu'il juge trop proches de Moscou. Les Écologistes demandent à l'Europe de renforcer son réarmement.",
+      "resume": "« Alors que la guerre menace, la France ne peut pas se donner à des candidats qui la soumettront à Poutine. » Dimanche 27 décembre, sur X, **Raphaël Glucksmann a mis en garde** contre ces candidats à la présidentielle.\n\nIl ne nomme personne. Pour franceinfo et 20 Minutes, il fait allusion à Marine Le Pen et à Jean-Luc Mélenchon, que leurs opposants accusent régulièrement de complaisance envers le Kremlin. Ces deux sources ne rapportent pas de réaction de leur part.\n\nIl réagit à des incidents en Finlande. Un avion militaire russe est soupçonné d'avoir violé l'espace aérien finlandais **vendredi 25 décembre au soir**, au large de Porvoo. Mercredi 23 décembre, un objet a été abattu dans le centre du pays : « très probablement » un missile de croisière russe chargé d'explosifs, selon Helsinki.\n\nDans un communiqué, **Les Écologistes appellent l'Europe à renforcer son réarmement**. Ils proposent « la création d'un commandement militaire intégré européen sous la tutelle du Conseil de l'Union ».\n\nLe parti de Marine Tondelier s'est rallié à Jean-Luc Mélenchon. Leur accord de coalition de mi-décembre prévoit « une sortie graduelle » de l'Otan, en commençant par son commandement intégré.",
+      "pour_comprendre": "Raphaël Glucksmann, député européen et cofondateur de Place publique, est candidat à la présidentielle. Les Écologistes, le parti de Marine Tondelier, soutiennent Jean-Luc Mélenchon depuis leur accord de coalition de mi-décembre.\n\nL'accord entre les deux partis prévoit de sortir d'abord du **commandement intégré** de l'Otan, puis de quitter l'organisation peu à peu, à mesure que la France bâtit avec ses partenaires européens des capacités de défense autonomes.",
+      "citations": [
+        {
+          "texte": "Alors que la guerre menace, la France ne peut pas se donner à des candidats qui la soumettront à Poutine.",
+          "auteur": "Raphaël Glucksmann",
+          "source": {
+            "nom": "franceinfo — Raphaël Glucksmann met en garde contre les candidats qui veulent « soumettre » la France à Poutine",
+            "url": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html",
+            "date": "2026-12-27"
+          }
+        }
+      ],
+      "candidats": [
+        "raphael-glucksmann",
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "marine-tondelier"
+      ],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Raphaël Glucksmann met en garde contre les candidats qui veulent « soumettre » la France à Poutine",
+          "url": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "20 Minutes — La mise en garde de Glucksmann et des Écologistes contre la Russie",
+          "url": "https://www.20minutes.fr/politique/4272213-20261227-menace-pese-europe-glucksmann-ecologistes-mettent-garde-contre-russie",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-27T15:46:34+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-27-1955",
+      "partie": "presidentielle"
+    },
     {
       "id": "2026-12-27-riner-meeting-guadeloupe",
       "rubrique": "campagne",
@@ -36,7 +123,7 @@
       ],
       "publie_le": "2026-12-27T10:48:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-27-1155",
+      "edition_id": "2026-12-27-1955",
       "partie": "presidentielle"
     },
     {
@@ -85,7 +172,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:Beirut_skyline_from_O_Monot_hotel.jpg"
       },
       "nouveau": false,
-      "edition_id": "2026-12-27-1155",
+      "edition_id": "2026-12-27-1955",
       "partie": "monde"
     },
     {
@@ -120,8 +207,8 @@
         "lon": 20.46,
         "zoom": 6
       },
-      "nouveau": true,
-      "edition_id": "2026-12-27-1155",
+      "nouveau": false,
+      "edition_id": "2026-12-27-1955",
       "partie": "monde"
     },
     {
@@ -164,54 +251,8 @@
         "licence": "CC BY 2.0",
         "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg"
       },
-      "nouveau": true,
-      "edition_id": "2026-12-27-1155",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-27-cameroun-bousculade-tiakola",
-      "rubrique": "monde",
-      "region": "Afrique",
-      "importance": 2,
-      "titre": "Cameroun : au moins neuf morts dans une bousculade avant un concert du rappeur Tiakola à Yaoundé",
-      "chapo": "Samedi 26 décembre au soir, des milliers de spectateurs, surtout très jeunes, tentaient d'entrer dans un stade militaire. Aucun bilan officiel n'est encore publié.",
-      "resume": "Samedi 26 décembre au soir, **au moins neuf personnes sont mortes dans une bousculade** à l'entrée du stade militaire de Ngoa-Ekellé, à Yaoundé, où le rappeur français Tiakola devait se produire. Ce bilan vient de la radio publique CRTV ; selon la BBC, RFI en compte au moins huit.\n\nUn médecin légiste de l'hôpital central a dit à la CRTV : « Nous avons déjà reçu neuf corps. Des jeunes filles. » La BBC écrit que la plupart des victimes seraient de jeunes femmes.\n\nLes premières bousculades ont commencé vers 19 h, selon un employé de l'organisation cité par l'AFP. Il dit que 15 000 personnes étaient attendues et que ce nombre a été dépassé. Kendra Medong, 18 ans, raconte : « Il y avait les filles asthmatiques qui s'évanouissaient de partout. Certaines suffoquaient. »\n\nLe ministre de l'Administration territoriale, Paul Atanga Nji, a confirmé lors d'un point presse nocturne « des bousculades à l'entrée ». **Il n'a pas donné de bilan.** Une réunion de crise s'est tenue dans la nuit.\n\nSelon des spectateurs interrogés par l'AFP, le chanteur n'est pas monté sur scène après les premières parties. Son concert d'Abidjan, le 20 décembre, avait été interrompu après des débordements dans la foule.",
-      "pour_comprendre": "Tiakola, de son vrai nom William Mundala, a 27 ans. Ce rappeur et chanteur français a grandi en Seine-Saint-Denis. Le concert de Yaoundé était le cinquième d'une tournée africaine de huit villes.\n\nUne **bousculade de foule** survient quand beaucoup de gens se pressent vers une même entrée : ceux qui tombent ne peuvent plus se relever. Les causes de celle-ci n'étaient pas établies à la publication des sources.",
-      "citations": [
-        {
-          "texte": "Il y avait les filles asthmatiques qui s'évanouissaient de partout. Certaines suffoquaient.",
-          "auteur": "Kendra Medong, spectatrice de 18 ans",
-          "source": {
-            "nom": "Le Figaro (avec AFP) — Cameroun : au moins neuf morts dans une bousculade avant un concert du rappeur Tiakola",
-            "url": "https://www.lefigaro.fr/flash-actu/cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola-20261227",
-            "date": "2026-12-27"
-          }
-        }
-      ],
-      "candidats": [],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "Le Figaro (avec AFP) — Cameroun : au moins neuf morts dans une bousculade avant un concert du rappeur Tiakola",
-          "url": "https://www.lefigaro.fr/flash-actu/cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola-20261227",
-          "date": "2026-12-27"
-        },
-        {
-          "nom": "BBC — People killed in crush at Cameroon stadium before Tiakola concert",
-          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
-          "date": "2026-12-27"
-        }
-      ],
-      "publie_le": "2026-12-27T05:27:18+01:00",
-      "image": {
-        "type": "carte",
-        "lieu": "Yaoundé, Cameroun",
-        "lat": 3.848,
-        "lon": 11.5021,
-        "zoom": 9
-      },
       "nouveau": false,
-      "edition_id": "2026-12-27-0655",
+      "edition_id": "2026-12-27-1955",
       "partie": "monde"
     },
     {
@@ -252,7 +293,7 @@
         "cadrage": 0.25
       },
       "nouveau": false,
-      "edition_id": "2026-12-27-1155",
+      "edition_id": "2026-12-27-1955",
       "partie": "monde"
     },
     {
@@ -362,7 +403,7 @@
       ],
       "publie_le": "2026-12-26T17:53:39+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-27-1155",
+      "edition_id": "2026-12-27-1955",
       "partie": "presidentielle"
     },
     {
@@ -663,7 +704,7 @@
         "cadrage": 0.3
       },
       "nouveau": false,
-      "edition_id": "2026-12-27-1155",
+      "edition_id": "2026-12-27-1955",
       "partie": "monde"
     },
     {
@@ -1749,69 +1790,6 @@
       "nouveau": false,
       "edition_id": "2026-12-23-1955",
       "partie": "monde"
-    },
-    {
-      "id": "2026-12-20-dates-presidentielle-decision",
-      "rubrique": "campagne",
-      "importance": 1,
-      "titre": "Présidentielle : le premier tour avancé au 11 avril, le second au 25 avril",
-      "chapo": "L'Élysée a annoncé mercredi 23 décembre que le scrutin aurait lieu une semaine plus tôt que prévu. Tous les candidats ou presque le réclamaient, Jean-Luc Mélenchon excepté.",
-      "resume": "Mercredi 23 décembre, dans un communiqué, l'Élysée a fixé la présidentielle aux **dimanches 11 et 25 avril 2027**, et non plus aux 18 avril et 2 mai.\n\nLe second tour ne tombera donc plus au lendemain des défilés du 1er-Mai. Les candidats s'en inquiétaient depuis des semaines, surtout après les violences du 17 octobre, rapporte franceinfo.\n\nLa **date limite des 500 parrainages** par candidat passe au 5 mars, comme l'inscription des électeurs sur les listes. Le décret de convocation doit paraître au plus tard le 31 janvier, selon LCP.\n\nJean-Luc Mélenchon dénonce sur X une « situation insupportable » et demande qui remboursera les salles de réunion déjà réservées. Son lieutenant Manuel Bompard réclame que le **plafond des dépenses de campagne** soit relevé.\n\nRaphaël Glucksmann « prend acte ». L'entourage d'Édouard Philippe salue une « bonne décision ». Bruno Retailleau juge que « mieux vaut tard que jamais ». Yoann Gillet, directeur adjoint de campagne de Marine Le Pen, dénonce « la naïveté et l'incompétence du gouvernement », selon 20 Minutes.\n\nCes dates chevauchent les vacances scolaires des trois zones, du 3 avril au 2 mai. Elles ne changent rien à la situation de Marine Le Pen : la Cour de cassation doit se prononcer fin mars ou début avril sur sa condamnation.",
-      "pour_comprendre": "L'élection se joue en deux tours, séparés de deux semaines : le premier désigne les deux finalistes, le second le président. La Constitution impose que le premier tour ait lieu **20 à 35 jours avant la fin du mandat** d'Emmanuel Macron, qui s'achève le 13 mai à minuit : seules deux dates étaient donc possibles, selon LCP.\n\nLes 500 parrainages sont des signatures d'élus, nécessaires pour se présenter.",
-      "citations": [
-        {
-          "texte": "Après nouvelle consultation des forces politiques, la date du dimanche 11 avril 2027 a été retenue pour l’organisation du premier tour de l’élection du président de la République et le 25 avril 2027 pour le second tour",
-          "auteur": "Élysée (communiqué)",
-          "source": {
-            "nom": "LCP — Présidentielle 2027 : les dates de l'élection avancées aux 11 et 25 avril, annonce l'Élysée",
-            "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee",
-            "date": "2026-12-23"
-          }
-        },
-        {
-          "texte": "situation insupportable",
-          "auteur": "Jean-Luc Mélenchon",
-          "source": {
-            "nom": "20 Minutes — Comment les candidats réagissent au changement de date de la présidentielle",
-            "url": "https://www.20minutes.fr/politique/4271904-20261223-presidentielle-2027-comment-candidats-reagissent-changement-date",
-            "date": "2026-12-23"
-          }
-        }
-      ],
-      "candidats": [
-        "jean-luc-melenchon",
-        "raphael-glucksmann",
-        "bruno-retailleau",
-        "edouard-philippe",
-        "marine-le-pen"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — Les dates de l'élection présidentielle avancées d'une semaine, le scrutin aura lieu les 11 et 25 avril, annonce l'Elysée",
-          "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html",
-          "date": "2026-12-23"
-        },
-        {
-          "nom": "LCP — Présidentielle 2027 : les dates de l'élection avancées aux 11 et 25 avril, annonce l'Élysée",
-          "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee",
-          "date": "2026-12-23"
-        },
-        {
-          "nom": "20 Minutes — Présidentielle 2027 : le premier tour avance au 11 avril, le second aura lieu le 25 avril",
-          "url": "https://www.20minutes.fr/politique/4271881-20261223-presidentielle-2027-premier-tour-avance-11-avril-second-lieu-25-avril",
-          "date": "2026-12-23"
-        },
-        {
-          "nom": "20 Minutes — Comment les candidats réagissent au changement de date de la présidentielle",
-          "url": "https://www.20minutes.fr/politique/4271904-20261223-presidentielle-2027-comment-candidats-reagissent-changement-date",
-          "date": "2026-12-23"
-        }
-      ],
-      "publie_le": "2026-12-23T16:00:00+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-23-1955",
-      "partie": "presidentielle"
     },
     {
       "id": "2026-12-23-espagne-eurovision",
@@ -3276,7 +3254,29 @@
     }
   ],
   "onglets": {
+    "monde": [
+      "2026-12-27-cameroun-bousculade-tiakola",
+      "2026-12-27-liban-frappe-chef-hezbollah",
+      "2026-12-27-serbie-presidentielle",
+      "2026-12-27-cuba-pression-americaine",
+      "2026-12-27-osce-presidences-accord",
+      "2026-12-27-israel-manifestation-netanyahou",
+      "2026-12-26-russie-conscription-2027",
+      "2026-12-26-nigeria-bousculade-bauchi",
+      "2026-12-26-liban-hezbollah-aeroport",
+      "2026-12-26-bangladesh-hasina-retour"
+    ],
+    "monde/Afrique": [
+      "2026-12-27-cameroun-bousculade-tiakola",
+      "2026-12-26-nigeria-bousculade-bauchi",
+      "2026-12-26-tchad-boko-haram",
+      "2026-12-25-kinshasa-inondations",
+      "2026-12-23-kenya-ebola-fin-epidemie",
+      "2026-12-21-soudan-nyala-drone",
+      "2026-12-20-soudan-nyala-drones"
+    ],
     "presidentielle": [
+      "2026-12-27-glucksmann-menace-russe",
       "2026-12-27-riner-meeting-guadeloupe",
       "2026-12-26-glucksmann-hollande-videos-ia",
       "2026-12-26-riner-saint-ouen-guadeloupe",
@@ -3285,10 +3285,10 @@
       "2026-12-24-dates-surcout-jeunes",
       "2026-12-25-lisnard-hlm-delinquants",
       "2026-12-24-le-pen-cassation-dates",
-      "2026-12-24-noel-dinde-candidats",
-      "2026-12-24-procuration-vacances"
+      "2026-12-24-noel-dinde-candidats"
     ],
     "presidentielle/campagne": [
+      "2026-12-27-glucksmann-menace-russe",
       "2026-12-27-riner-meeting-guadeloupe",
       "2026-12-26-glucksmann-hollande-videos-ia",
       "2026-12-26-riner-saint-ouen-guadeloupe",
@@ -3297,20 +3297,7 @@
       "2026-12-24-dates-surcout-jeunes",
       "2026-12-24-le-pen-cassation-dates",
       "2026-12-24-noel-dinde-candidats",
-      "2026-12-24-procuration-vacances",
-      "2026-12-20-dates-presidentielle-decision"
-    ],
-    "monde": [
-      "2026-12-27-liban-frappe-chef-hezbollah",
-      "2026-12-27-serbie-presidentielle",
-      "2026-12-27-cuba-pression-americaine",
-      "2026-12-27-cameroun-bousculade-tiakola",
-      "2026-12-27-osce-presidences-accord",
-      "2026-12-27-israel-manifestation-netanyahou",
-      "2026-12-26-russie-conscription-2027",
-      "2026-12-26-nigeria-bousculade-bauchi",
-      "2026-12-26-liban-hezbollah-aeroport",
-      "2026-12-26-bangladesh-hasina-retour"
+      "2026-12-24-procuration-vacances"
     ],
     "monde/Moyen-Orient": [
       "2026-12-27-liban-frappe-chef-hezbollah",
@@ -3347,15 +3334,6 @@
       "2026-12-20-cuba-trump-diaz-canel",
       "2026-12-19-mangione-35-ans",
       "2026-12-19-refugies-somaliens-expulsion"
-    ],
-    "monde/Afrique": [
-      "2026-12-27-cameroun-bousculade-tiakola",
-      "2026-12-26-nigeria-bousculade-bauchi",
-      "2026-12-26-tchad-boko-haram",
-      "2026-12-25-kinshasa-inondations",
-      "2026-12-23-kenya-ebola-fin-epidemie",
-      "2026-12-21-soudan-nyala-drone",
-      "2026-12-20-soudan-nyala-drones"
     ],
     "positif": [
       "2026-12-27-osce-presidences-accord",

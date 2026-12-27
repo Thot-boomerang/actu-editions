@@ -1,0 +1,416 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-1955",
+  "creneau": "1955",
+  "publie_le": "2026-12-27T19:40:00+01:00",
+  "titre_edition": "Le point du soir",
+  "notification": {
+    "titre": "Bousculade mortelle avant un concert",
+    "texte": "21 morts à Yaoundé, au Cameroun, avant un concert du rappeur Tiakola. Le bilan vient du gouvernement.",
+    "presidentielle": "Le candidat dit que la France ne doit pas être soumise à Poutine. Il ne cite aucun nom.",
+    "monde": "21 morts à Yaoundé, au Cameroun, avant un concert du rappeur Tiakola. Le bilan vient du gouvernement."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-27-1955-1",
+      "rubrique": "monde",
+      "titre": "Bousculade mortelle avant un concert",
+      "texte": "21 morts à Yaoundé, au Cameroun, avant un concert du rappeur Tiakola. Le bilan vient du gouvernement.",
+      "article_id": "2026-12-27-cameroun-bousculade-tiakola"
+    },
+    {
+      "id": "2026-12-27-1955-2",
+      "rubrique": "presidentielle",
+      "titre": "Glucksmann alerte sur la menace russe",
+      "texte": "Le candidat dit que la France ne doit pas être soumise à Poutine. Il ne cite aucun nom.",
+      "article_id": "2026-12-27-glucksmann-menace-russe"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Cameroun : 21 morts avant un concert",
+      "texte": "Samedi 26 décembre, une bousculade à l'entrée du stade militaire de Yaoundé a fait 21 morts et 31 blessés, selon le gouvernement. Le rappeur Tiakola annule sa tournée africaine.",
+      "article_id": "2026-12-27-cameroun-bousculade-tiakola",
+      "date": "2026-12-27T16:07:45+01:00"
+    },
+    {
+      "titre": "Glucksmann alerte sur la menace russe",
+      "texte": "Après des incidents aériens en Finlande, il dit que la France ne doit pas se donner à des candidats qui la soumettraient à Poutine. Les Écologistes veulent un réarmement européen renforcé.",
+      "article_id": "2026-12-27-glucksmann-menace-russe",
+      "date": "2026-12-27T15:46:34+01:00"
+    },
+    {
+      "titre": "Liban : l'est du pays frappé",
+      "texte": "Après la mort du chef militaire du Hezbollah samedi 26 décembre, Israël a frappé la Bekaa dimanche 27 décembre. Le président libanais dénonce une « dangereuse escalade ».",
+      "article_id": "2026-12-27-liban-frappe-chef-hezbollah",
+      "date": "2026-12-27T10:38:26+01:00"
+    },
+    {
+      "titre": "Cuba : pression militaire américaine",
+      "texte": "Au moins 22 avions ravitailleurs américains sont en Floride et un navire de guerre croise près de Cuba. Donald Trump déciderait d'une éventuelle opération « au cours des prochaines semaines ».",
+      "article_id": "2026-12-27-cuba-pression-americaine",
+      "date": "2026-12-27T07:41:52+01:00"
+    },
+    {
+      "titre": "Riner tient son premier meeting",
+      "texte": "Samedi 26 décembre aux Abymes (Guadeloupe), le candidat a réuni plus de 400 personnes. Il propose un plan de l'eau sur cinq ans. Il reste sous 2 % dans les sondages.",
+      "article_id": "2026-12-27-riner-meeting-guadeloupe",
+      "date": "2026-12-27T10:48:00+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-27-glucksmann-menace-russe",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Glucksmann met en garde contre les candidats qui « soumettront » la France à Poutine",
+      "chapo": "Après des incidents aériens en Finlande, le candidat de Place publique vise, sans les nommer, ceux qu'il juge trop proches de Moscou. Les Écologistes demandent à l'Europe de renforcer son réarmement.",
+      "resume": "« Alors que la guerre menace, la France ne peut pas se donner à des candidats qui la soumettront à Poutine. » Dimanche 27 décembre, sur X, **Raphaël Glucksmann a mis en garde** contre ces candidats à la présidentielle.\n\nIl ne nomme personne. Pour franceinfo et 20 Minutes, il fait allusion à Marine Le Pen et à Jean-Luc Mélenchon, que leurs opposants accusent régulièrement de complaisance envers le Kremlin. Ces deux sources ne rapportent pas de réaction de leur part.\n\nIl réagit à des incidents en Finlande. Un avion militaire russe est soupçonné d'avoir violé l'espace aérien finlandais **vendredi 25 décembre au soir**, au large de Porvoo. Mercredi 23 décembre, un objet a été abattu dans le centre du pays : « très probablement » un missile de croisière russe chargé d'explosifs, selon Helsinki.\n\nDans un communiqué, **Les Écologistes appellent l'Europe à renforcer son réarmement**. Ils proposent « la création d'un commandement militaire intégré européen sous la tutelle du Conseil de l'Union ».\n\nLe parti de Marine Tondelier s'est rallié à Jean-Luc Mélenchon. Leur accord de coalition de mi-décembre prévoit « une sortie graduelle » de l'Otan, en commençant par son commandement intégré.",
+      "pour_comprendre": "Raphaël Glucksmann, député européen et cofondateur de Place publique, est candidat à la présidentielle. Les Écologistes, le parti de Marine Tondelier, soutiennent Jean-Luc Mélenchon depuis leur accord de coalition de mi-décembre.\n\nL'accord entre les deux partis prévoit de sortir d'abord du **commandement intégré** de l'Otan, puis de quitter l'organisation peu à peu, à mesure que la France bâtit avec ses partenaires européens des capacités de défense autonomes.",
+      "citations": [
+        {
+          "texte": "Alors que la guerre menace, la France ne peut pas se donner à des candidats qui la soumettront à Poutine.",
+          "auteur": "Raphaël Glucksmann",
+          "source": {
+            "nom": "franceinfo — Raphaël Glucksmann met en garde contre les candidats qui veulent « soumettre » la France à Poutine",
+            "url": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html",
+            "date": "2026-12-27"
+          }
+        }
+      ],
+      "candidats": [
+        "raphael-glucksmann",
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "marine-tondelier"
+      ],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Raphaël Glucksmann met en garde contre les candidats qui veulent « soumettre » la France à Poutine",
+          "url": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "20 Minutes — La mise en garde de Glucksmann et des Écologistes contre la Russie",
+          "url": "https://www.20minutes.fr/politique/4272213-20261227-menace-pese-europe-glucksmann-ecologistes-mettent-garde-contre-russie",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-27T15:46:34+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-27-riner-meeting-guadeloupe",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Teddy Riner tient son premier meeting en Guadeloupe et promet un plan de l'eau sur cinq ans",
+      "chapo": "Samedi 26 décembre, le judoka candidat à la présidentielle s'est adressé à plus de 400 personnes aux Abymes. Il a défendu sa candidature, après des débuts de campagne difficiles.",
+      "resume": "Samedi 26 décembre, aux Abymes, en Guadeloupe, **Teddy Riner a tenu son premier meeting de campagne** devant plus de 400 personnes, selon l'AFP reprise par Le Figaro et selon 20 Minutes. Il a commencé son discours par quelques mots en créole.\n\nSur les critiques visant sa candidature, il a lancé : « Est-ce que je dois m'excuser d'être noir, sportif et d'avoir réussi ? », rapporte 20 Minutes. Ce sont les applaudissements les plus nourris de la soirée, d'après le journal.\n\nIl a promis « une France qui n'oublie aucun de ses territoires et encore moins les territoires ultramarins ». Sur l'eau, il propose **un plan de l'eau sur cinq ans dès le début du quinquennat**, selon Outre-mer La 1ère : un partenariat entre l'État et des entreprises françaises, sous maîtrise publique.\n\nDans la salle, les avis sont partagés. Lucilla Edgard, 60 ans, se dit « encore plus » convaincue. Diandra Chatelard, 27 ans, n'a pas choisi son candidat et aurait aimé qu'il aille « un peu plus en profondeur » sur ses propositions.\n\nLe candidat est **sous la barre des 2 % d'intentions de vote** dans les sondages, selon 20 Minutes et Le Figaro. Il poursuit sa campagne lundi 28 décembre en Martinique, puis mardi 29 décembre en Guyane.",
+      "pour_comprendre": "Teddy Riner, champion olympique de judo, s'est déclaré candidat à la présidentielle début novembre 2026. Sa famille est originaire de Guadeloupe, un archipel des Antilles françaises où l'accès à l'eau potable et le coût de la vie sont des sujets de tension.\n\nUn **premier meeting** est un test : il montre si un candidat sait rassembler du monde et organiser une campagne. Celui-ci a eu lieu à moins de quatre mois du premier tour, prévu le **11 avril 2027**. Pour se présenter, il faut réunir **500 parrainages** d'élus.",
+      "citations": [],
+      "candidats": [
+        "teddy-riner"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — En Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting",
+          "url": "https://www.lefigaro.fr/politique/en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting-20261227",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "Outre-mer La 1ère — Présidentielle 2027 : Teddy Riner relance sa campagne en Guadeloupe et fait de l'eau sa priorité pour le territoire",
+          "url": "https://la1ere.franceinfo.fr/guadeloupe/presidentielle-2027-teddy-riner-relance-sa-campagne-en-guadeloupeet-fait-de-l-eau-sa-priorite-pour-le-territoire-1770959.html",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "20 Minutes — Teddy Riner défend son parcours et relance sa campagne en Guadeloupe",
+          "url": "https://www.20minutes.fr/politique/4272189-20261227-presidentielle-2027-dois-excuser-etre-noir-sportif-avoir-reussi-interroge-riner-guadeloupe",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-27T10:48:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-26-glucksmann-hollande-videos-ia",
+      "rubrique": "campagne",
+      "importance": 3,
+      "titre": "Vidéo IA contre vidéo IA : des soutiens de Raphaël Glucksmann répondent à celle de François Hollande",
+      "chapo": "Une courte vidéo fabriquée avec l'intelligence artificielle montre Hollande en panne et Glucksmann au volant. Elle a été vue environ 30 000 fois, selon Le Figaro.",
+      "resume": "Vendredi 25 décembre, François Hollande a partagé une vidéo faite avec l'intelligence artificielle, où il voyage dans le temps au volant d'une DeLorean, comme dans « Retour vers le futur ». **Samedi 26 décembre, des soutiens de Raphaël Glucksmann y répondent** par une vidéo du même genre, rapporte Le Figaro.\n\nOn y voit Hollande sur la bande d'arrêt d'urgence, pendant que Glucksmann le dépasse au volant d'une Renault. Le slogan final : « Il peut gagner ». Le compte X à l'origine de la vidéo, nommé Léonblumfan, est décrit par Le Figaro comme un très petit compte ; elle a été vue environ 30 000 fois.\n\nLe même compte a publié plusieurs vidéos depuis début décembre. Dans l'une, Glucksmann prend les traits d'un personnage de la saga « Harry Potter » face à Marine Le Pen.\n\nFrançois Hollande, ancien président, **ne s'est pas déclaré candidat**. Selon franceinfo, il avait dit à la mi-décembre à Sarcelles que des décisions seraient prises à la fin de janvier.",
+      "pour_comprendre": "Raphaël Glucksmann, député européen et cofondateur de Place publique, est candidat. Il a gagné le 11 octobre 2026 la primaire « Choisir 2027 », organisée avec le Parti socialiste.\n\nFrançois Hollande, président de la République de 2012 à 2017 et député de la Corrèze, figure parmi les candidats pressentis : il n'a pas annoncé de candidature.",
+      "citations": [],
+      "candidats": [
+        "raphael-glucksmann",
+        "francois-hollande",
+        "marine-le-pen"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro — Vidéo IA contre vidéo IA, les soutiens de Raphaël Glucksmann répondent à ceux de François Hollande",
+          "url": "https://www.lefigaro.fr/flash-actu/video-ia-contre-video-ia-les-soutiens-de-raphael-glucksmann-repondent-a-ceux-de-francois-hollande-20261226",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "franceinfo — « Je viens de 2026 et la situation est critique » : François Hollande partage une vidéo de vœux aux allures de clip de campagne",
+          "url": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html",
+          "date": "2026-12-25"
+        }
+      ],
+      "publie_le": "2026-12-26T17:53:39+01:00",
+      "nouveau": false
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-27-liban-frappe-chef-hezbollah",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 1,
+      "titre": "Liban : le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne près de Beyrouth",
+      "chapo": "Israël a tué samedi 26 décembre, au sud de Beyrouth, le chef militaire du Hezbollah. Dimanche 27 décembre, il a frappé l'est du pays ; le président libanais dénonce une « dangereuse escalade ».",
+      "resume": "Samedi 26 décembre au soir, **une frappe israélienne a touché un appartement de Dohat al-Hoss**, juste au sud de Beyrouth. Un journaliste de l'AFP a vu de la fumée s'échapper de la façade éventrée d'un immeuble.\n\nL'armée israélienne a dit avoir visé Bilal Abou Issa, qu'elle présente comme le chef d'état-major du Hezbollah, « afin d'éliminer une menace immédiate ». Dimanche 27 décembre, **le Hezbollah a confirmé la mort de son chef militaire**. Son communiqué le nomme Mohammed Ali Charaf, dit « Hajj Abou Issa » : c'est le même homme, connu sous son nom de guerre.\n\nSelon le Hezbollah, il avait rejoint ses rangs au milieu des années 1980 et pris la tête de sa branche militaire en 2025. Ses funérailles sont prévues dimanche 27 décembre dans l'après-midi, dans le sud de Beyrouth. Le mouvement dit en tirer « une détermination et une force renouvelées ».\n\nC'est, d'après Israël, le troisième chef militaire du Hezbollah tué depuis octobre 2023. C'est **la première frappe aussi près de Beyrouth** depuis que Gadi Eisenkot est Premier ministre d'Israël ; la précédente remontait au 14 juin.\n\nDimanche 27 décembre, **l'armée israélienne a frappé le village de Nabi Chit**, dans l'est du Liban, près de la frontière syrienne, après un ordre d'évacuation : le premier de ce type depuis septembre, selon franceinfo et l'agence libanaise ANI. Beyrouth y voit une violation de l'accord avec Israël, et le président libanais dénonce une « dangereuse escalade », selon Le Figaro (avec l'AFP).\n\nLe Hezbollah a aussi levé le blocage des routes vers l'aéroport de Beyrouth, selon franceinfo ; il parle d'une suspension, pour que ses partisans assistent aux funérailles, selon Al Jazeera. Ses partisans manifestaient depuis le 1er décembre contre la volonté du gouvernement de désarmer le mouvement. Les vols doivent reprendre dimanche 27 décembre, selon la BBC.\n\nSamedi 26 décembre, Israël a aussi tué à Gaza Shakib al-Awiwi, présenté comme le chef du quartier général du Hamas en Cisjordanie. Les secours de Gaza font état de 11 morts dans des frappes israéliennes le 26 décembre, dont un enfant de 12 ans ; l'armée israélienne dit n'avoir pas connaissance d'un incident à Jabalia, où l'enfant aurait été tué.",
+      "pour_comprendre": "Le Hezbollah est un mouvement chiite libanais armé et soutenu par l'Iran. Il a ouvert un front contre Israël en octobre 2023, en soutien au Hamas. Un cessez-le-feu avait été conclu en novembre 2024, puis les combats ont repris en mars 2026.\n\nIsraël, le Liban et les États-Unis ont convenu en juin d'un cadre de cessez-le-feu : **désarmement du Hezbollah** et retrait progressif des troupes israéliennes du sud du Liban. Le Hezbollah le rejette ; Israël occupe encore des dizaines de villages.\n\nSelon le ministère libanais de la Santé, au moins 4 390 personnes ont été tuées au Liban par des attaques israéliennes depuis mars, sans distinction entre civils et combattants.\n\nUne chercheuse du centre Stimson, interrogée par la BBC, rappelle que l'Iran avait promis de répondre à toute attaque visant des responsables du Hezbollah ; on ne sait pas s'il le fera.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne à Beyrouth",
+          "url": "https://www.lefigaro.fr/international/le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne-au-sud-de-beyrouth-20261227",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "BBC — Hezbollah's top military commander killed in Israeli air strike",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "Al Jazeera — Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "franceinfo — L'armée israélienne frappe un village de l'est du Liban après un ordre d'évacuation",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/l-armee-israelienne-ordonne-l-evacuation-d-un-secteur-de-l-est-du-liban_8345822.html",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-27T10:38:26+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-liban-frappe-chef-hezbollah.jpg",
+        "legende": "Des immeubles de Beyrouth, au Liban, en 2019 (photo d'illustration)",
+        "credit": "Photo : Laura C Ellis / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Beirut_skyline_from_O_Monot_hotel.jpg"
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-26-ukraine-fin-treve",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Ukraine : des missiles russes frappent Kyiv une heure après la fin de la trêve de Noël",
+      "chapo": "Le cessez-le-feu de 48 heures a pris fin vendredi 25 décembre à 23 h 01, heure de Kyiv. Peu après, des missiles balistiques ont visé la capitale ukrainienne ; Moscou avait refusé de prolonger la trêve.",
+      "resume": "Dans la nuit du vendredi 25 au samedi 26 décembre, **des missiles balistiques russes ont visé Kyiv**, un peu plus d'une heure après l'expiration de la trêve de Noël, à 23 h 01 heure de Kyiv (21 h 01 GMT). Des journalistes de l'AFP ont entendu au moins deux déflagrations.\n\nLe maire, Vitali Klitschko, a appelé les habitants à se mettre à l'abri et dit qu'une installation d'infrastructure avait été touchée. Selon l'administration militaire de la ville, citée par la BBC, **au moins 11 personnes sont blessées** et un immeuble de cinq étages est endommagé dans le quartier de Desnianski.\n\nL'eau est coupée sur toute la rive gauche du Dniepr et chez une partie des habitants de la rive droite, a précisé le maire. Il n'a pas dit combien de personnes sont touchées. Selon la BBC, de nombreux Kyiviens ont passé la nuit dans les stations de métro.\n\nPendant les 48 heures de trêve, **aucune frappe massive n'a été signalée**, mais chaque camp accuse l'autre de violations. Le ministère russe de la Défense dit en avoir compté 3 556 côté ukrainien ; les autorités de la région de Donetsk font état de deux morts dans des frappes russes. Aucun de ces chiffres n'est confirmé de façon indépendante.\n\nKyiv et ses partenaires européens demandaient une prolongation ; **Moscou a refusé**. Deux autres trêves de 48 heures sont prévues, pour le Nouvel An et pour le Noël orthodoxe du 7 janvier ; les sources ne donnent pas toutes les mêmes dates de début.",
+      "pour_comprendre": "La trêve de Noël est la première de trois pauses de 48 heures négociées avec les États-Unis pour les fêtes de fin d'année. Selon Al Jazeera, Moscou l'avait acceptée le 14 décembre, à la demande, d'après plusieurs informations, de Donald Trump, et l'avait liée au respect de la trêve par l'Ukraine.\n\nLa Russie occupe environ **20 % du territoire ukrainien**, et les négociations américaines pour une paix durable avancent peu, selon Al Jazeera et la BBC.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Kiev : des explosions une heure après la fin de la trêve de Noël entre la Russie et l'Ukraine",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-fin-de-la-treve-de-noel-apres-48-heures-de-calme-relatif-sur-le-front-20261225",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "BBC — Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Al Jazeera — Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-25T23:12:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-ukraine-fin-treve.jpg",
+        "legende": "Le clocher de la Laure des Grottes, à Kyiv, de nuit, en 2014 (photo d'illustration)",
+        "credit": "Photo : Benoît Prieur / Wikimedia Commons",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Great_Lavra_Belltower_at_night_(Kyiv)_2014.jpg",
+        "cadrage": 0.3
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-27-cameroun-bousculade-tiakola",
+      "rubrique": "monde",
+      "region": "Afrique",
+      "importance": 2,
+      "titre": "Cameroun : 21 morts dans une bousculade avant un concert du rappeur français Tiakola",
+      "chapo": "Des milliers de spectateurs, très jeunes pour la plupart, tentaient d'entrer dans un stade de Yaoundé. Le rappeur annule le reste de sa tournée africaine.",
+      "resume": "Samedi 26 décembre au soir, des milliers de spectateurs se pressent à l'entrée du stade militaire de Yaoundé, la capitale du Cameroun, où le rappeur français Tiakola doit se produire. Selon des témoins cités par la BBC, **les gens ont ignoré la consigne de faire la queue** et se sont poussés pour entrer.\n\nDimanche 27 décembre, les services du Premier ministre, Joseph Dion Ngute, annoncent **21 morts et 31 blessés**. Un premier bilan de la radio publique CRTV, dans la nuit, faisait état d'au moins neuf morts. Selon les mêmes services, la vie des blessés n'est pas en danger ; certains ont déjà quitté l'hôpital.\n\nPlus de monde que prévu serait venu : environ 15 000 personnes étaient attendues, a rapporté l'AFP en citant un employé de l'organisation. Les victimes seraient surtout de jeunes femmes, selon la BBC. Le rappeur n'est pas monté sur scène après les premières parties.\n\nLe ministre de l'Administration territoriale, Paul Atanga Nji, parle de « bousculades à l'entrée ». **Tiakola annule le reste de sa tournée africaine**. Il se dit « profondément bouleversé » avec son équipe, dans un communiqué publié dimanche 27 décembre.",
+      "pour_comprendre": "Tiakola, 27 ans, est un rappeur et chanteur français. Le concert de Yaoundé devait être la cinquième date d'une tournée de huit villes africaines pour son album « WpointM ».\n\nLe 20 décembre, son concert à Abidjan, en Côte d'Ivoire, avait déjà été interrompu après des débordements dans la foule, rapporte franceinfo.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Au moins 21 morts et 31 blessés au Cameroun dans une bousculade avant un concert du rappeur Tiakola",
+          "url": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "Le Figaro (AFP) — Cameroun : une bousculade avant un concert du rappeur français Tiakola fait 21 morts",
+          "url": "https://www.lefigaro.fr/flash-actu/cameroun-le-bilan-d-une-bousculade-avant-un-concert-du-rappeur-francais-tiakola-s-alourdit-a-21-morts-et-31-blesses-20261227",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "BBC — More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-27T16:07:45+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-cameroun-bousculade-tiakola.jpg",
+        "legende": "Le stade Ahmadou-Ahidjo, à Yaoundé, en 2020 (photo d'illustration)",
+        "credit": "Photo : Pare Didier / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Stade_Ahmadou_Ahidjo%2C_Mfandena%2C_Yaound%C3%A9.jpg"
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-27-cuba-pression-americaine",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 2,
+      "titre": "Cuba : avions ravitailleurs et navire de guerre américains près de l'île, La Havane dit qu'elle ne se rendra pas",
+      "chapo": "Les États-Unis renforcent leur présence militaire près de Cuba, déjà soumise à un blocus pétrolier. Donald Trump dit qu'il décidera « au cours des prochaines semaines » d'une éventuelle opération.",
+      "resume": "Au moins **22 avions ravitailleurs américains** ont rejoint des bases de Floride, à Tampa et à Jacksonville, selon une analyse de l'AFP des données publiques de suivi des vols. Ces données ne montrent pas forcément tous les déplacements de l'armée.\n\nEn mer, des passagers d'un bateau de croisière ont filmé jeudi 24 décembre l'USS Hershel « Woody » Williams, à environ 12 kilomètres des côtes cubaines, selon la BBC. Le commandement militaire américain pour l'Amérique latine (Southcom) parle d'exercices d'entraînement maritimes et amphibies, notamment près de Guantánamo.\n\nDonald Trump a dit jeudi 24 décembre qu'il déciderait **« au cours des prochaines semaines »** d'une éventuelle opération militaire. Plusieurs médias affirment que l'armée américaine a préparé des plans ; Southcom refuse de les commenter.\n\nSamedi 26 décembre, le président cubain Miguel Díaz-Canel a écrit, selon le quotidien officiel Granma : « il n'y aura ni reddition, ni surprise ». L'ambassadeur américain à l'ONU, Mike Waltz, a de son côté jugé le régime cubain « plus isolé diplomatiquement que jamais ».\n\nCuba subit depuis janvier un **blocus pétrolier américain** quasi total, qui provoque des coupures de courant et des pénuries, selon la BBC.",
+      "pour_comprendre": "Cuba est une île communiste des Caraïbes, à 145 kilomètres de la Floride. Les États-Unis y appliquent un embargo depuis des décennies et ont durci leurs sanctions en 2026.\n\nL'approvisionnement en pétrole de l'île dépendait beaucoup du Venezuela. Il s'est tari après la capture du président vénézuélien Nicolás Maduro par les États-Unis en janvier, selon la BBC.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Les Etats-Unis déploient des avions près de Cuba, le président cubain avertit que le pays ne se rendra pas en cas d'agression américaine",
+          "url": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-deploient-des-avions-pres-de-cuba-le-president-cubain-avertit-que-le-pays-ne-se-rendra-pas-en-cas-d-agression-americaine_8345774.html",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "BBC — US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "20 Minutes — Avions, navire de guerre… Que préparent les États-Unis près de Cuba ?",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4272190-20261227-navire-guerre-preparent-etats-unis-pres-cuba",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-27T07:41:52+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-cuba-pression-americaine.jpg",
+        "legende": "Le quartier du Vedado, à La Havane (Cuba), en 2018 (photo d'illustration)",
+        "credit": "Photo : Flickr User: Kuhnmi / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg"
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-27-serbie-presidentielle",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Serbie : premier tour de l'élection présidentielle, le candidat du mouvement étudiant favori",
+      "chapo": "Environ 6,4 millions d'électeurs votent dimanche 27 décembre. Le scrutin suit de deux semaines des explosions meurtrières dans une usine d'armement.",
+      "resume": "Dimanche 27 décembre, **environ 6,4 millions de Serbes sont appelés aux urnes** pour le premier tour de l'élection présidentielle, selon France 24.\n\nLe favori est **Radomir Saicic, 65 ans, professeur de chimie**, candidat de la Liste étudiante, selon franceinfo. Chrétien orthodoxe pratiquant, il a fait des études postdoctorales en France et se présente comme le candidat « contre la mafia ». Selon franceinfo, aucun concurrent sérieux ne semble pouvoir lui disputer la victoire.\n\nLe scrutin a lieu parce que **l'ancien président Aleksandar Vucic a écourté son mandat** pour briguer le poste de Premier ministre, sans succès, rapporte franceinfo. La Liste étudiante a obtenu la majorité absolue des sièges aux législatives du 25 octobre.\n\nLe 12 décembre, des explosions encore inexpliquées dans une usine d'armement ont fait au moins 20 morts et des centaines de blessés, selon franceinfo. Elles pèsent sur le climat du vote.",
+      "pour_comprendre": "La Serbie est un pays des Balkans. La Liste étudiante est issue du mouvement de contestation mené par des étudiants, qui a duré deux ans selon franceinfo.\n\nLe **premier tour** a lieu dimanche 27 décembre. Les résultats officiels ne sont pas encore connus à l'heure où cette édition est écrite.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — En Serbie, le mouvement étudiant favori de la présidentielle dans un pays encore marqué par les explosions meurtrières dans une usine",
+          "url": "https://www.franceinfo.fr/monde/europe/en-serbie-le-mouvement-etudiant-favori-de-la-presidentielle-dans-un-pays-encore-marque-par-les-explosions-meurtrieres-dans-une-usine_8345288.html",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "France 24 — Présidentielles en Serbie : 6.4 millions de Serbes appelés aux urnes",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-pr%C3%A9sidentielles-en-serbie-6-4-millions-de-serbes-appel%C3%A9s-aux-urnes",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-27T08:43:53+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Belgrade, Serbie",
+        "lat": 44.8,
+        "lon": 20.46,
+        "zoom": 6
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-27-osce-presidences-accord",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "positif": true,
+      "titre": "OSCE : les 57 pays s'accordent sur les présidences des quatre prochaines années",
+      "chapo": "Réunis à Vienne samedi 26 décembre, les États membres ont approuvé un calendrier qui évite une paralysie de l'organisation. L'accord doit encore passer une procédure de silence de cinq jours.",
+      "resume": "Samedi 26 décembre, à Vienne, le Conseil permanent de l'OSCE a approuvé **les présidences des quatre prochaines années** : la Norvège en 2027, l'Azerbaïdjan en 2028, l'Autriche en 2029 et l'Arménie en 2030. Le ministre suisse des Affaires étrangères, Ignazio Cassis, l'a annoncé sur X.\n\nLe texte est soumis à une « procédure de silence » de cinq jours : **il sera adopté le 31 décembre** si aucun des 57 pays membres ne s'y oppose. Le mandat de la Suisse prend fin le 31 décembre.\n\nLes États n'avaient pas réussi à s'entendre en novembre, ni début décembre à Lugano. Selon Al Jazeera, la Géorgie bloquait : elle s'est ralliée le 26 décembre après avoir obtenu un groupe de travail sur une rotation alphabétique des futures présidences. La Russie aurait soutenu le paquet, selon la même source.\n\nL'accord est donc **provisoire tant que le délai n'est pas écoulé**. Une chercheuse citée par Al Jazeera juge que l'organisation reste en « mode survie » (traduction).",
+      "pour_comprendre": "L'Organisation pour la sécurité et la coopération en Europe (OSCE) compte 57 pays. C'est l'un des rares forums où la Russie siège aux côtés de l'Ukraine et des pays occidentaux. Ses décisions se prennent **par consensus** : un seul pays peut tout bloquer.\n\nChaque année, un pays en assure la présidence. Sans successeur à la Suisse, l'organisation risquait de se retrouver sans direction au 1er janvier.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "20 Minutes — Un accord trouvé sur les prochaines présidences de l'OSCE",
+          "url": "https://www.20minutes.fr/monde/4272167-20261226-suisse-annonce-accord-trouve-prochaines-presidences-osce",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "Al Jazeera — How Europe's security organisation narrowly avoided a breakdown",
+          "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-26T22:22:36+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-osce-presidences-accord.jpg",
+        "legende": "Le siège de l'OSCE, au palais de la Hofburg, à Vienne, en 2014",
+        "credit": "Photo : Ank Kumar / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:OSCE_Headquarters_at_The_Hofburg%2C_Vienna_(_Ank_Kumar%2C_Infosys)_02.jpg",
+        "cadrage": 0.25
+      },
+      "nouveau": false
+    }
+  ]
+}
