@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-gf-sondages-produit-appel",
+  "titre": "Les sondages politiques, produit d'appel d'une industrie",
+  "chapo": "Ils rythment la campagne, mais ils rapportent très peu à ceux qui les fabriquent. Pourquoi des entreprises privées, qui vivent surtout d'études de marché, tiennent-elles tant à mesurer nos intentions de vote ? Il faut suivre l'argent.",
+  "publie_le": "2026-12-27T10:00:00+01:00",
+  "minutes": 5,
+  "image": {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-gf-sondages-produit-appel-0.jpg",
+    "legende": "Un kiosque à journaux sur les Champs-Élysées, à Paris, en 2007. Journaux, radios et télévisions sont les premiers clients visibles des sondages politiques, et leur meilleure publicité.",
+    "credit": "Photo : Burgermac from Pornichet, France / Wikimedia Commons",
+    "licence": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2007_news_kiosk_Paris_1406808950.jpg",
+    "cadrage": 0.6
+  },
+  "blocs": [
+    {
+      "type": "texte",
+      "texte": "Des pneus. Du chocolat. Des croquettes pour chat. Pendant plusieurs semaines, Luc Bronner, grand reporter au *Monde*, a rempli des centaines de questionnaires en ligne, sous de fausses identités, pour une enquête parue en novembre 2021. Entre deux marques de voiture, on lui demandait parfois autre chose : pour qui voterait-il à la présidentielle ?"
+    },
+    {
+      "type": "texte",
+      "texte": "Il l'a raconté sous serment, le 12 mars 2025, devant une commission d'enquête de l'Assemblée nationale. Les sondeurs se font appeler « instituts », dit-il, « et c'est leur liberté, mais ce sont d'abord des entreprises de marketing ». Leur métier : tester des messages commerciaux, des emballages, des stratégies de vente."
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-gf-sondages-produit-appel-1.jpg",
+      "legende": "Un rayon de nourriture pour chats, dans un supermarché britannique (photo d'illustration). Les études sur ce genre de produits font vivre les instituts, bien plus que la politique.",
+      "credit": "Photo : Springnuts / Wikimedia Commons",
+      "licence": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Comedic_Wet_Cat_Food_sign_in_an_ASDA_supermarket.jpg",
+      "cadrage": 0.5
+    },
+    {
+      "type": "intertitre",
+      "texte": "Le petit bout du métier"
+    },
+    {
+      "type": "texte",
+      "texte": "Le lendemain, dans la même commission, Jean Gaeremynck donne un ordre de grandeur. Il préside la Commission des sondages, l'organisme public qui contrôle ces enquêtes. Les études économiques et commerciales, explique-t-il, représentent **90 à 95 % de l'activité** des instituts."
+    },
+    {
+      "type": "texte",
+      "texte": "La politique occupe le reste, et parfois presque rien. Chez CSA (l'institut, pas l'ancien gendarme de l'audiovisuel), elle pèse 0,3 % du chiffre d'affaires, c'est-à-dire des ventes, indique son PDG, Yves Del Frate. Alexandre Dézé, professeur de science politique à Montpellier, avance une fourchette de 1 à 5 % pour les sondages politiques."
+    },
+    {
+      "type": "texte",
+      "texte": "Ces sondages ne valent pas une fortune. Selon une dépêche de l'AFP du 9 février 2026, les instituts disent facturer en moyenne 10 000 à 15 000 euros un sondage local, souvent réalisé au téléphone. C'est trois fois plus que pour une enquête nationale en ligne. Une simple division place donc celle-ci **autour de 3 000 à 5 000 euros**."
+    },
+    {
+      "type": "visuel",
+      "genre": "graphique",
+      "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-gf-sondages-produit-appel-2.png",
+      "largeur": 1080,
+      "hauteur": 1160,
+      "alt": "Trois barres : études commerciales et économiques, 90 à 95 % de l'activité des instituts ; sondages politiques, 1 à 5 % du chiffre d'affaires ; études politiques chez CSA, 0,3 % du chiffre d'affaires.",
+      "legende": "Les intentions de vote font les titres, pas les revenus. Ces trois chiffres viennent de trois personnes et ne mesurent pas exactement la même chose : ils donnent une échelle.",
+      "sources": [
+        {
+          "nom": "Assemblée nationale : audition de la Commission des sondages, compte rendu n° 22",
+          "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/ceelec/l17ceelec2425022_compte-rendu.pdf",
+          "date": "2025-03-13"
+        },
+        {
+          "nom": "Assemblée nationale : audition de Luc Bronner et d'Alexandre Dézé, compte rendu n° 21",
+          "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/ceelec/l17ceelec2425021_compte-rendu.pdf",
+          "date": "2025-03-12"
+        },
+        {
+          "nom": "Assemblée nationale : table ronde des instituts de sondage, compte rendu n° 25",
+          "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/ceelec/l17ceelec2425025_compte-rendu.pdf",
+          "date": "2025-03-26"
+        }
+      ]
+    },
+    {
+      "type": "texte",
+      "texte": "Pourquoi s'y accrocher, alors ? Parce que les sondages politiques « constituent une vitrine pour les instituts », répond Jean Gaeremynck. Alexandre Dézé le dit plus crûment : « L'essentiel est que leurs résultats circulent pour capter d'autres clients. »"
+    },
+    {
+      "type": "citation",
+      "texte": "Les médias payant en général très peu les instituts de sondage, ceux-ci recherchent davantage une visibilité qu'une rémunération immédiate.",
+      "auteur": "Luc Bronner, grand reporter au Monde, devant la commission d'enquête",
+      "source": {
+        "nom": "Assemblée nationale : audition de Luc Bronner et d'Alexandre Dézé, compte rendu n° 21",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/ceelec/l17ceelec2425021_compte-rendu.pdf",
+        "date": "2025-03-12"
+      }
+    },
+    {
+      "type": "intertitre",
+      "texte": "Un nom sur la vitrine"
+    },
+    {
+      "type": "texte",
+      "texte": "D'autres veulent aussi leur nom sur la vitrine. La plupart de ces sondages ont un sponsor, affirme Luc Bronner : une entreprise de téléphonie, de logiciels ou de sécurité, qui paie pour être citée avec le résultat."
+    },
+    {
+      "type": "texte",
+      "texte": "Regardons un cas. Le 1er décembre 2026, une enquête sur la présidentielle est signée « Ifop-Fiducial », pour LCI, *Le Figaro* et Sud Radio. Fiducial n'est pas un institut : c'est un groupe de services aux entreprises, et l'une de ses filiales a obtenu en 2013 le feu vert pour racheter Sud Radio."
+    },
+    {
+      "type": "visuel",
+      "genre": "graphique",
+      "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-gf-sondages-produit-appel-5.png",
+      "largeur": 1080,
+      "hauteur": 1020,
+      "alt": "Trois barres : 409 sondages pour la présidentielle de 2012, 560 pour celle de 2017, 467 pour celle de 2022.",
+      "legende": "Le record date de 2017. Public Sénat explique le recul de 2022 par l'absence de primaires ouvertes et par les fichiers des partis, restés fermés aux instituts.",
+      "sources": [
+        {
+          "nom": "Public Sénat : l'inflation sondagière nuit-elle à la vie démocratique ?",
+          "url": "https://www.publicsenat.fr/article/debat/l-inflation-sondagiere-nuit-elle-a-la-vie-democratique-223986",
+          "date": "2022-10-17"
+        }
+      ]
+    },
+    {
+      "type": "texte",
+      "texte": "Chacun y trouve son compte. Le média obtient un chiffre à commenter, l'institut et le sponsor voient leur nom circuler. Brice Teinturier, d'Ipsos, cite parmi les causes de cette abondance la multiplication des médias et des instituts, et la baisse des coûts permise par le numérique."
+    },
+    {
+      "type": "texte",
+      "texte": "Isoloir a repris les 46 sondages d'intentions de vote qu'il a recensés entre le 31 août et le 11 décembre 2026. Pour **44 d'entre eux, au moins un média** figure parmi ceux qui les ont commandés. Les deux autres ont été demandés par le Parti du vote blanc et par Sébastien Bonnal, lui-même testé comme candidat."
+    },
+    {
+      "type": "intertitre",
+      "texte": "Qui possède le thermomètre ?"
+    },
+    {
+      "type": "texte",
+      "texte": "Aucun de ces instituts n'est un service de l'État. Ipsos est coté en Bourse et a réalisé 2,5 milliards d'euros de chiffre d'affaires en 2025. L'Ifop appartient depuis 2022 à un fonds d'investissement, LFPI, associé à ses dirigeants."
+    },
+    {
+      "type": "photo",
+      "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-gf-sondages-produit-appel-3.jpg",
+      "legende": "Le palais Brongniart, ancien siège de la Bourse de Paris. Ipsos est coté en Bourse, tout comme Havas, la maison mère de CSA : ils ont des comptes à rendre à des actionnaires.",
+      "credit": "Photo : Pol at French Wikipedia / Wikimedia Commons",
+      "licence": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Palais_Brongniart_Paris.jpg",
+      "cadrage": 0.5
+    },
+    {
+      "type": "texte",
+      "texte": "Parfois, le propriétaire est aussi un patron de presse. En juillet 2022, le groupe Les Échos-Le Parisien annonce vouloir prendre 75 % d'OpinionWay. Son PDG, Pierre Louette, y voit un service de plus à vendre à ses annonceurs, les entreprises qui achètent de la publicité. Quatre ans plus tard, le 21 août 2026, L'Informé révèle que l'institut va être revendu à ses propres dirigeants."
+    },
+    {
+      "type": "texte",
+      "texte": "Le cas de CSA divise. L'institut, qui ne fait pas d'intentions de vote, appartient à 100 % à Havas, dont le PDG est Yannick Bolloré. Le rapporteur de la commission, le député insoumis Antoine Léaument, s'inquiète : un même groupe peut commander le sondage, le réaliser, puis le commenter sur ses chaînes."
+    },
+    {
+      "type": "texte",
+      "texte": "Yves Del Frate répond que Havas « n'est pas le groupe Bolloré dont vous parlez ». Il ajoute : « La seule pression exercée chez Havas concerne le résultat économique de l'entreprise CSA. » Arnaud Schmite, représentant de Havas, décrit la méthode : CSA propose des questions aux médias, qui choisissent. Mais si l'un d'eux veut introduire un biais, assure-t-il, l'institut garde le dernier mot."
+    },
+    {
+      "type": "visuel",
+      "genre": "graphique",
+      "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-gf-sondages-produit-appel-4.png",
+      "largeur": 1080,
+      "hauteur": 1435,
+      "alt": "Liste de cinq instituts et de leurs propriétaires : Ifop, le fonds LFPI et les dirigeants ; Ipsos, des actionnaires en Bourse ; OpinionWay, le groupe Les Échos-Le Parisien, avec une revente aux dirigeants annoncée en août 2026 ; CSA, le groupe Havas ; Harris Interactive, le groupe Toluna.",
+      "legende": "Un fonds, la Bourse, un groupe de presse, un géant de la communication, un spécialiste des panels. Nous n'avons pas pu vérifier si la vente d'OpinionWay est achevée.",
+      "sources": [
+        {
+          "nom": "Le Monde du droit : le fonds LFPI reprend l'Ifop",
+          "url": "https://www.lemondedudroit.fr/deals/83052-veil-jourde-conseil-lfpi-lbo-ifop.html",
+          "date": "2022-08-04"
+        },
+        {
+          "nom": "Ipsos : présentation des résultats annuels 2025",
+          "url": "https://www.ipsos.com/sites/default/files/20260224%20-%202025%20FYR%20-%20FR%20-%20Final.pdf",
+          "date": "2026-02-24"
+        },
+        {
+          "nom": "Reuters, via Boursorama : Les Échos négocie l'acquisition d'OpinionWay",
+          "url": "https://www.boursorama.com/bourse/actualites/le-groupe-les-echos-annonce-negocier-l-acquisition-de-l-institut-opinionway-ac4f814081737fa71dee3d3a4591ae7f",
+          "date": "2022-07-26"
+        },
+        {
+          "nom": "L'Informé (début en accès libre) : Les Échos vont céder OpinionWay à ses dirigeants",
+          "url": "https://www.linforme.com/medias-culture/article/les-echos-vont-ceder-opinionway-a-ses-dirigeants_6104.html",
+          "date": "2026-08-21"
+        },
+        {
+          "nom": "Assemblée nationale : table ronde des instituts de sondage, compte rendu n° 25",
+          "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/ceelec/l17ceelec2425025_compte-rendu.pdf",
+          "date": "2025-03-26"
+        }
+      ]
+    },
+    {
+      "type": "intertitre",
+      "texte": "Et l'influence ?"
+    },
+    {
+      "type": "texte",
+      "texte": "Un client peut-il commander un résultat ? En trente-cinq ans de métier environ, Brice Teinturier dit n'y avoir jamais été confronté de la part d'un média. Un institut qui truquerait ses chiffres serait aussitôt repéré, plaide-t-il, car ses confrères ne trouveraient pas la même chose. « À défaut de croire en notre déontologie, croyez en notre rationalité ! » lance-t-il aux députés."
+    },
+    {
+      "type": "texte",
+      "texte": "Celui qui paie a pourtant ses raisons. « Tout le monde a des buts cachés », reconnaît Frédéric Dabi, directeur général de l'Ifop, à propos des commanditaires. Mais un institut, ajoute-t-il, cherche d'abord à faire un travail de qualité. Luc Bronner pointe un autre risque : pendant une campagne, le même institut peut travailler à la fois pour des médias, pour un candidat et pour l'État."
+    },
+    {
+      "type": "texte",
+      "texte": "Reste l'effet sur les électeurs. Même Alexandre Dézé, l'un des critiques les plus sévères du secteur, juge « impossible de prouver » que les sondages changent les votes. Il voit mieux leur poids sur les journalistes et les partis. Il propose de confier ces enquêtes à une statistique publique : moins nombreuses, mais de meilleure qualité."
+    },
+    {
+      "type": "intertitre",
+      "texte": "La ligne qui manque"
+    },
+    {
+      "type": "visuel",
+      "genre": "graphique",
+      "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-gf-sondages-produit-appel-6.png",
+      "largeur": 1080,
+      "hauteur": 950,
+      "alt": "Liste de ce que contient la notice : institut OpinionWay, commanditaire et acheteur CNews, dates, 1 001 inscrits interrogés, marges d'erreur, gratification.",
+      "legende": "La notice déposée à la Commission des sondages permet de vérifier comment l'enquête a été faite. N'importe qui peut la lire en ligne.",
+      "sources": [
+        {
+          "nom": "Commission des sondages : notice OpinionWay pour CNews",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "type": "texte",
+      "texte": "Le 15 décembre 2026, une nouvelle notice est déposée à la Commission des sondages. Institut : OpinionWay. Commanditaire : CNews. Acheteur : CNews. Tout y est, la méthode, les dates, les marges d'erreur, et même le petit cadeau, ou le don, offert aux personnes interrogées. Le prix du sondage, lui, n'y figure pas."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Assemblée nationale : audition de Luc Bronner et d'Alexandre Dézé, compte rendu n° 21",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/ceelec/l17ceelec2425021_compte-rendu.pdf",
+      "date": "2025-03-12"
+    },
+    {
+      "nom": "Assemblée nationale : audition de la Commission des sondages, compte rendu n° 22",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/ceelec/l17ceelec2425022_compte-rendu.pdf",
+      "date": "2025-03-13"
+    },
+    {
+      "nom": "Assemblée nationale : table ronde des instituts de sondage, compte rendu n° 25",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/ceelec/l17ceelec2425025_compte-rendu.pdf",
+      "date": "2025-03-26"
+    },
+    {
+      "nom": "Assemblée nationale : audition de Frédéric Dabi (Ifop), compte rendu n° 37",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/ceelec/l17ceelec2425037_compte-rendu.pdf",
+      "date": "2025-05-07"
+    },
+    {
+      "nom": "Maire info (AFP) : les municipales, un casse-tête pour les sondeurs",
+      "url": "https://www.maire-info.com/soci%C3%A9t%C3%A9/municipales-un-casse-t%C3%AAte-pour-les-sondeurs-article-30459",
+      "date": "2026-02-09"
+    },
+    {
+      "nom": "Public Sénat : l'inflation sondagière nuit-elle à la vie démocratique ?",
+      "url": "https://www.publicsenat.fr/article/debat/l-inflation-sondagiere-nuit-elle-a-la-vie-democratique-223986",
+      "date": "2022-10-17"
+    },
+    {
+      "nom": "Reuters, via Boursorama : Les Échos négocie l'acquisition d'OpinionWay",
+      "url": "https://www.boursorama.com/bourse/actualites/le-groupe-les-echos-annonce-negocier-l-acquisition-de-l-institut-opinionway-ac4f814081737fa71dee3d3a4591ae7f",
+      "date": "2022-07-26"
+    },
+    {
+      "nom": "L'Informé (début en accès libre) : Les Échos vont céder OpinionWay à ses dirigeants",
+      "url": "https://www.linforme.com/medias-culture/article/les-echos-vont-ceder-opinionway-a-ses-dirigeants_6104.html",
+      "date": "2026-08-21"
+    },
+    {
+      "nom": "Le Monde du droit : le fonds LFPI reprend l'Ifop",
+      "url": "https://www.lemondedudroit.fr/deals/83052-veil-jourde-conseil-lfpi-lbo-ifop.html",
+      "date": "2022-08-04"
+    },
+    {
+      "nom": "Ipsos : présentation des résultats annuels 2025",
+      "url": "https://www.ipsos.com/sites/default/files/20260224%20-%202025%20FYR%20-%20FR%20-%20Final.pdf",
+      "date": "2026-02-24"
+    },
+    {
+      "nom": "CB News : feu vert au rachat de Sud Radio par Fiducial",
+      "url": "https://www.cbnews.fr/node/3892",
+      "date": "2013-09-04"
+    },
+    {
+      "nom": "Commission des sondages : notice Ifop-Fiducial pour LCI, Le Figaro et Sud Radio",
+      "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "date": "2026-12-01"
+    },
+    {
+      "nom": "Commission des sondages : notice OpinionWay pour CNews",
+      "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
+      "date": "2026-12-15"
+    }
+  ]
+}

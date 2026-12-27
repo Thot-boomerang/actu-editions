@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "mis_a_jour": "2026-12-27T13:51:16+01:00",
+  "articles": [
+    {
+      "id": "2026-12-27-gf-sondages-produit-appel",
+      "titre": "Les sondages politiques, produit d'appel d'une industrie",
+      "chapo": "Ils rythment la campagne, mais ils rapportent très peu à ceux qui les fabriquent. Pourquoi des entreprises privées, qui vivent surtout d'études de marché, tiennent-elles tant à mesurer nos intentions de vote ? Il faut suivre l'argent.",
+      "publie_le": "2026-12-27T10:00:00+01:00",
+      "minutes": 5,
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-gf-sondages-produit-appel-0.jpg",
+        "legende": "Un kiosque à journaux sur les Champs-Élysées, à Paris, en 2007. Journaux, radios et télévisions sont les premiers clients visibles des sondages politiques, et leur meilleure publicité.",
+        "credit": "Photo : Burgermac from Pornichet, France / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:2007_news_kiosk_Paris_1406808950.jpg",
+        "cadrage": 0.6
+      },
+      "chemin": "grands-formats/2026-12-27-gf-sondages-produit-appel.json"
+    }
+  ]
+}
