@@ -1,9 +1,232 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-27T19:31:08+01:00",
+  "genere_le": "2026-12-28T06:40:05+01:00",
   "fenetre_jours": null,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2026-12-27-liban-frappe-chef-hezbollah",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 1,
+      "titre": "Liban : le Hezbollah confirme la mort de son chef militaire ; trois explosions dans la banlieue sud de Beyrouth",
+      "chapo": "Le mouvement jure de poursuivre le combat après la frappe israélienne qui a tué son chef militaire. Dans la nuit, des explosions ont touché la banlieue sud de Beyrouth ; Israël dément toute frappe.",
+      "resume": "Samedi 26 décembre au soir, **une frappe israélienne a touché un appartement de Dohat al-Hoss**, juste au sud de Beyrouth. Un journaliste de l'AFP a vu de la fumée s'échapper de la façade éventrée d'un immeuble.\n\nL'armée israélienne a dit avoir visé Bilal Abou Issa, qu'elle présente comme le chef d'état-major du Hezbollah, « afin d'éliminer une menace immédiate ». Dimanche 27 décembre, **le Hezbollah a confirmé la mort de son chef militaire**. Son communiqué le nomme Mohammed Ali Charaf, dit « Hajj Abou Issa » : c'est le même homme, connu sous son nom de guerre.\n\nC'est, d'après Israël, le troisième chef militaire du Hezbollah tué depuis octobre 2023. C'est **la première frappe aussi près de Beyrouth** depuis que Gadi Eisenkot est Premier ministre d'Israël ; la précédente remontait au 14 juin.\n\nDimanche 27 décembre, **l'armée israélienne a frappé le village de Nabi Chit**, dans l'est du Liban, près de la frontière syrienne, après un ordre d'évacuation : le premier de ce type depuis septembre, selon franceinfo et l'agence libanaise ANI. Beyrouth y voit une violation de l'accord avec Israël, et le président libanais dénonce une « dangereuse escalade », selon Le Figaro (avec l'AFP).\n\nLe Hezbollah avait suspendu le blocage des routes vers l'aéroport de Beyrouth, selon franceinfo, le temps des funérailles. Dimanche 27 décembre au soir, ses partisans ont de nouveau bloqué d'importantes routes de la capitale, selon Le Figaro (avec l'AFP).\n\nDans la nuit de dimanche 27 à lundi 28 décembre, **trois explosions ont secoué la banlieue sud de Beyrouth** vers 1 h 20, selon l'AFP ; un immeuble a pris feu. L'armée israélienne dit n'avoir mené aucune frappe à Beyrouth. Le député Ibrahim Moussaoui, affilié au Hezbollah, parle d'une « réaction chimique » dans une usine de chaussures et dit qu'il n'y a eu « ni blessés, ni frappes aériennes ».",
+      "pour_comprendre": "Le Hezbollah est un mouvement chiite libanais armé et soutenu par l'Iran. Il a ouvert un front contre Israël en octobre 2023, en soutien au Hamas. Un cessez-le-feu avait été conclu en novembre 2024, puis les combats ont repris en mars 2026.\n\nIsraël, le Liban et les États-Unis ont convenu en juin d'un cadre de cessez-le-feu : **désarmement du Hezbollah** et retrait progressif des troupes israéliennes du sud du Liban. Le Hezbollah le rejette ; Israël occupe encore des dizaines de villages.\n\nSelon le ministère libanais de la Santé, au moins 4 390 personnes ont été tuées au Liban par des attaques israéliennes depuis mars, sans distinction entre civils et combattants.\n\nUne chercheuse du centre Stimson, interrogée par la BBC, rappelle que l'Iran avait promis de répondre à toute attaque visant des responsables du Hezbollah ; on ne sait pas s'il le fera.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne à Beyrouth",
+          "url": "https://www.lefigaro.fr/international/le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne-au-sud-de-beyrouth-20261227",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "BBC — Hezbollah's top military commander killed in Israeli air strike",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "Al Jazeera — Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "franceinfo — L'armée israélienne frappe un village de l'est du Liban après un ordre d'évacuation",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/l-armee-israelienne-ordonne-l-evacuation-d-un-secteur-de-l-est-du-liban_8345822.html",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Liban : trois explosions ébranlent la banlieue sud de Beyrouth, un immeuble en flammes",
+          "url": "https://www.lefigaro.fr/international/liban-trois-explosions-ebranlent-la-banlieue-sud-de-beyrouth-un-immeuble-en-flammes-20261228",
+          "date": "2026-12-28"
+        }
+      ],
+      "publie_le": "2026-12-28T03:29:25+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-liban-frappe-chef-hezbollah.jpg",
+        "legende": "Des immeubles de Beyrouth, au Liban, en 2019 (photo d'illustration)",
+        "credit": "Photo : Laura C Ellis / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Beirut_skyline_from_O_Monot_hotel.jpg"
+      },
+      "nouveau": false,
+      "edition_id": "2026-12-28-0655",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-27-serbie-presidentielle",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Serbie : Radomir Saicic, candidat des étudiants, élu président dès le premier tour",
+      "chapo": "Le professeur de chimie de 65 ans l'emporte avec 86,6 % des voix, selon des résultats préliminaires de la Liste étudiante. Seul un tiers environ des électeurs a voté.",
+      "resume": "« Je suis satisfait compte tenu du fait que nous avons décidé de consacrer toutes nos forces et nos ressources à l'aide aux victimes. » Dimanche 27 décembre, Radomir Saicic, 65 ans, **a été élu président de la Serbie dès le premier tour**, avec 86,6 % des voix selon des résultats préliminaires annoncés par la Liste étudiante.\n\nLa participation a été faible : **un tiers environ des électeurs** (autour de 33 % à la sortie des urnes, selon Le Figaro avec l'AFP), contre quelque 70 % aux législatives de novembre. Rasa Nedeljkov, de l'ONG indépendante CRTA, l'explique par le dernier week-end avant la Saint-Sylvestre et par une victoire quasi certaine.\n\nSes deux adversaires, d'anciens alliés du pouvoir sortant, ont obtenu 9 % (Ivica Dacic, ministre sortant de l'Intérieur) et 4,4 % (l'homme d'affaires Bogoljub Karic), selon la Liste étudiante. Le parti d'Aleksandar Vucic, qui a quitté la présidence pour briguer le poste de Premier ministre, n'a présenté personne.\n\nLe président serbe a surtout un rôle protocolaire, mais il dirige l'armée et dispose de prérogatives diplomatiques. Radomir Saicic dit qu'il faut attendre la fin de l'enquête sur **les explosions du 12 décembre** (20 morts) avant de conclure. Selon le New York Times, le renseignement militaire russe pourrait être impliqué ; Moscou dément.",
+      "pour_comprendre": "La Serbie est un pays des Balkans. La Liste étudiante est issue du mouvement de contestation mené par des étudiants contre la corruption, après l'effondrement d'un auvent de gare qui avait fait 16 morts en 2024. Elle contrôle le Parlement depuis novembre.\n\nLes résultats annoncés sont préliminaires et viennent de la Liste étudiante. Le Premier ministre pressenti est l'économiste Dejan Soskic, 59 ans, favorable aux réformes pour se rapprocher des standards européens, mais opposé aux sanctions contre la Russie, selon Le Figaro.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Serbie : Radomir Saicic, le candidat des étudiants, élu président dès le premier tour avec 86,6 % des voix",
+          "url": "https://www.lefigaro.fr/international/serbie-la-liste-etudiante-revendique-la-victoire-de-son-candidat-radomir-saicic-a-la-presidentielle-20261227",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "franceinfo — Le mouvement étudiant revendique la victoire de son candidat Radomir Saicic à la présidentielle serbe",
+          "url": "https://www.franceinfo.fr/monde/europe/le-mouvement-etudiant-revendique-la-victoire-de-son-candidat-radomir-saicic-a-la-presidentielle-serbe_8346332.html",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-27T21:47:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-serbie-presidentielle.jpg",
+        "legende": "Le Parlement serbe, à Belgrade, en août 2021 (photo d'illustration)",
+        "credit": "Photo : George M. Groutas / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Parliament%2C_Belgrade_-_Aug_22%2C_2021.jpg",
+        "cadrage": 0.4
+      },
+      "nouveau": false,
+      "edition_id": "2026-12-28-0655",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-27-cuba-pression-americaine",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 2,
+      "titre": "Cuba : avions ravitailleurs et navire de guerre américains près de l'île, La Havane dit qu'elle ne se rendra pas",
+      "chapo": "Les États-Unis renforcent leur présence militaire près de Cuba, déjà soumise à un blocus pétrolier. Donald Trump décidera « au cours des prochaines semaines » ; au Congrès, des élus des deux partis s'expriment.",
+      "resume": "Au moins **22 avions ravitailleurs américains** ont rejoint des bases de Floride, à Tampa et à Jacksonville, selon une analyse de l'AFP des données publiques de suivi des vols. Ces données ne montrent pas forcément tous les déplacements de l'armée.\n\nDonald Trump a dit jeudi 24 décembre qu'il déciderait **« au cours des prochaines semaines »** d'une éventuelle opération militaire. Plusieurs médias affirment que l'armée américaine a préparé des plans ; Southcom refuse de les commenter.\n\nSamedi 26 décembre, le président cubain Miguel Díaz-Canel a écrit, selon le quotidien officiel Granma : « il n'y aura ni reddition, ni surprise ». L'ambassadeur américain à l'ONU, Mike Waltz, a de son côté jugé le régime cubain « plus isolé diplomatiquement que jamais ».\n\nDimanche 27 décembre, **de nombreux élus américains ont dit leur opposition** à une intervention. Le sénateur démocrate Cory Booker reproche à Donald Trump de n'avoir présenté ni preuve d'une menace imminente ni plan pour en gérer les conséquences. Le démocrate Hakeem Jeffries écrit qu'« une guerre d'agression n'est pas la solution ».\n\nD'autres élus républicains y sont favorables : Carlos Gimenez, seul membre du Congrès né à Cuba, dit que Donald Trump entrerait dans l'histoire s'il renversait le gouvernement cubain. Selon un journaliste de Fox News, Trump a dit que les États-Unis avaient « une chance de libérer Cuba ».\n\nCuba subit depuis janvier un **blocus pétrolier américain** quasi total, qui provoque des coupures de courant et des pénuries, selon la BBC.",
+      "pour_comprendre": "Cuba est une île communiste des Caraïbes, à 145 kilomètres de la Floride. Les États-Unis y appliquent un embargo depuis des décennies et ont durci leurs sanctions en 2026.\n\nL'approvisionnement en pétrole de l'île dépendait beaucoup du Venezuela. Il s'est tari après la capture du président vénézuélien Nicolás Maduro par les États-Unis en janvier, selon la BBC.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Les Etats-Unis déploient des avions près de Cuba, le président cubain avertit que le pays ne se rendra pas en cas d'agression américaine",
+          "url": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-deploient-des-avions-pres-de-cuba-le-president-cubain-avertit-que-le-pays-ne-se-rendra-pas-en-cas-d-agression-americaine_8345774.html",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Des élus américains mettent en garde Donald Trump contre une intervention militaire à Cuba",
+          "url": "https://www.lefigaro.fr/international/des-elus-americains-mettent-en-garde-donald-trump-contre-une-intervention-militaire-a-cuba-20261227",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "BBC — US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "20 Minutes — Avions, navire de guerre… Que préparent les États-Unis près de Cuba ?",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4272190-20261227-navire-guerre-preparent-etats-unis-pres-cuba",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-27T21:41:56+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-cuba-pression-americaine.jpg",
+        "legende": "Le quartier du Vedado, à La Havane (Cuba), en 2018 (photo d'illustration)",
+        "credit": "Photo : Flickr User: Kuhnmi / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg"
+      },
+      "nouveau": false,
+      "edition_id": "2026-12-28-0655",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-28-finlande-missile-kh101",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Finlande : l'engin abattu le 23 décembre était bien un missile de croisière russe Kh-101",
+      "chapo": "La police finlandaise l'a confirmé à l'issue du volet technique de son enquête. Le missile, chargé d'explosifs, se dirigeait vers un dépôt de munitions.",
+      "resume": "**C'était bien un missile de croisière russe Kh-101.** La police finlandaise l'a confirmé dimanche 27 décembre, à l'issue du volet technique de son enquête.\n\nMercredi 23 décembre, le missile, chargé d'explosifs, était entré dans l'espace aérien finlandais depuis la Russie. Des chasseurs F/A-18 Hornet l'ont suivi pendant **35 minutes** avant de l'abattre à Pyhäjärvi, dans le centre du pays.\n\nSelon les premiers éléments de l'enquête, il se dirigeait vers un dépôt de munitions à Haapajärvi, à une quarantaine de kilomètres. Le contrôle aérien de la région russe de Saint-Pétersbourg avait averti les autorités finlandaises, selon le chef de l'armée de l'air, Timo Herranen.\n\nLes enquêteurs cherchent maintenant la nature et la quantité des explosifs, ainsi que la destination initiale du missile. Les composants électroniques récupérés sont examinés : c'est un travail de longue haleine, dit l'inspecteur de police Mikko Salminen.\n\nVendredi 25 décembre, Helsinki a soupçonné un avion militaire russe d'une nouvelle violation de son espace aérien, au large de Porvoo, en mer Baltique.",
+      "pour_comprendre": "La Finlande partage 1 340 kilomètres de frontière avec la Russie. Elle soutient l'Ukraine et a rejoint l'Otan en 2023. Cette année, elle a connu plusieurs incursions de drones.\n\nUn missile de croisière vole de façon continue jusqu'à sa cible, un peu comme un petit avion sans pilote.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — L'engin volant abattu en Finlande était bien un missile russe Kh-101, confirme l'enquête technique",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-engin-volant-abattu-en-finlande-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_8346299.html",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Finlande : l'engin volant abattu mercredi était bien un missile de croisière russe Kh-101, confirme la police",
+          "url": "https://www.lefigaro.fr/international/finlande-l-engin-volant-abattu-mercredi-etait-bien-un-missile-de-croisiere-russe-kh-101-confirme-la-police-20261227",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-27T20:38:57+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-finlande-missile-kh101.jpg",
+        "legende": "Deux F/A-18 finlandais derrière un avion ravitailleur, en Finlande, en juin 2025 (photo d'illustration)",
+        "credit": "Photo : U.S. Air Force photo by Senior Airman Christopher Campbell / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Atlantic_Trident_25-_100th_ARW_trains_with_Finnish_Air_Force_F-A-18s_(9123400).jpg",
+        "cadrage": 0.5
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-28-0655",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-28-melenchon-cuba",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Mélenchon accuse les États-Unis de préparer une « invasion violente et destructrice » de Cuba",
+      "chapo": "Le candidat de La France insoumise dénonce un projet d'attaque contre l'île, alors que Washington y renforce sa présence militaire. Le Parti communiste appelle le gouvernement français à agir.",
+      "resume": "« À présent, ils préparent une invasion violente et destructrice de l'île et le massacre des Cubains assiégés. » **Samedi 26 décembre au soir, Jean-Luc Mélenchon a accusé les États-Unis** de viser Cuba, dans un message publié sur X.\n\nLe candidat de La France insoumise rappelle que les États-Unis ont soumis l'île à « un blocus croissant pendant soixante ans », malgré des motions de l'ONU « que seuls les USA et Israël refusent de voter ». Il écrit aussi : « Puisse l'Empire criminel de Trump être bientôt hors d'état de nuire au monde. »\n\nLe Parti communiste français a réagi le même soir. Il demande : « Faudra-t-il attendre que les premières bombes tombent sur Cuba pour que la France fasse entendre sa voix ? » Il appelle à **une mobilisation large** pour pousser le gouvernement à agir « pour la paix et le respect du droit international ».\n\nCes prises de position suivent des mouvements militaires américains : **au moins 22 avions ravitailleurs** ont rejoint des bases de Floride, selon une analyse de l'AFP. Donald Trump a dit jeudi 24 décembre qu'il déciderait « au cours des prochaines semaines » d'une éventuelle opération militaire. Aucune décision n'a été annoncée.",
+      "pour_comprendre": "Cuba est une île communiste des Caraïbes, à environ 150 kilomètres de la Floride. Depuis le début de l'année, l'administration Trump lui impose un blocus pétrolier et des sanctions qui ont fragilisé son économie, selon Le Figaro (avec l'AFP).\n\nJean-Luc Mélenchon dénonce régulièrement l'impérialisme américain, rappelle franceinfo. Le Parti communiste français est un soutien historique du régime cubain face aux États-Unis.",
+      "citations": [
+        {
+          "texte": "À présent, ils préparent une invasion violente et destructrice de l'île et le massacre des Cubains assiégés.",
+          "auteur": "Jean-Luc Mélenchon",
+          "source": {
+            "nom": "franceinfo — Jean-Luc Mélenchon dénonce la préparation d'une « invasion violente et destructrice » de Cuba par les États-Unis",
+            "url": "https://www.franceinfo.fr/elections/jean-luc-melenchon-denonce-la-preparation-d-une-invasion-violente-et-destructrice-de-cuba-par-les-etats-unis_8346146.html",
+            "date": "2026-12-27"
+          }
+        }
+      ],
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "dossiers": [
+        "cuba-venezuela"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Jean-Luc Mélenchon dénonce la préparation d'une « invasion violente et destructrice » de Cuba par les États-Unis",
+          "url": "https://www.franceinfo.fr/elections/jean-luc-melenchon-denonce-la-preparation-d-une-invasion-violente-et-destructrice-de-cuba-par-les-etats-unis_8346146.html",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Cuba : Jean-Luc Mélenchon accuse les États-Unis de préparer une « invasion violente et destructrice » de l'île",
+          "url": "https://www.lefigaro.fr/politique/cuba-jean-luc-melenchon-accuse-les-etats-unis-de-preparer-une-invasion-violente-et-destructrice-de-l-ile-20261227",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-27T17:12:18+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-28-0655",
+      "partie": "presidentielle"
+    },
     {
       "id": "2026-12-27-cameroun-bousculade-tiakola",
       "rubrique": "monde",
@@ -42,7 +265,7 @@
         "licence": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:Stade_Ahmadou_Ahidjo%2C_Mfandena%2C_Yaound%C3%A9.jpg"
       },
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-27-1955",
       "partie": "monde"
     },
@@ -87,8 +310,8 @@
         }
       ],
       "publie_le": "2026-12-27T15:46:34+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-27-1955",
+      "nouveau": false,
+      "edition_id": "2026-12-28-0655",
       "partie": "presidentielle"
     },
     {
@@ -123,137 +346,8 @@
       ],
       "publie_le": "2026-12-27T10:48:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-27-1955",
+      "edition_id": "2026-12-28-0655",
       "partie": "presidentielle"
-    },
-    {
-      "id": "2026-12-27-liban-frappe-chef-hezbollah",
-      "rubrique": "monde",
-      "region": "Moyen-Orient",
-      "importance": 1,
-      "titre": "Liban : le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne près de Beyrouth",
-      "chapo": "Israël a tué samedi 26 décembre, au sud de Beyrouth, le chef militaire du Hezbollah. Dimanche 27 décembre, il a frappé l'est du pays ; le président libanais dénonce une « dangereuse escalade ».",
-      "resume": "Samedi 26 décembre au soir, **une frappe israélienne a touché un appartement de Dohat al-Hoss**, juste au sud de Beyrouth. Un journaliste de l'AFP a vu de la fumée s'échapper de la façade éventrée d'un immeuble.\n\nL'armée israélienne a dit avoir visé Bilal Abou Issa, qu'elle présente comme le chef d'état-major du Hezbollah, « afin d'éliminer une menace immédiate ». Dimanche 27 décembre, **le Hezbollah a confirmé la mort de son chef militaire**. Son communiqué le nomme Mohammed Ali Charaf, dit « Hajj Abou Issa » : c'est le même homme, connu sous son nom de guerre.\n\nSelon le Hezbollah, il avait rejoint ses rangs au milieu des années 1980 et pris la tête de sa branche militaire en 2025. Ses funérailles sont prévues dimanche 27 décembre dans l'après-midi, dans le sud de Beyrouth. Le mouvement dit en tirer « une détermination et une force renouvelées ».\n\nC'est, d'après Israël, le troisième chef militaire du Hezbollah tué depuis octobre 2023. C'est **la première frappe aussi près de Beyrouth** depuis que Gadi Eisenkot est Premier ministre d'Israël ; la précédente remontait au 14 juin.\n\nDimanche 27 décembre, **l'armée israélienne a frappé le village de Nabi Chit**, dans l'est du Liban, près de la frontière syrienne, après un ordre d'évacuation : le premier de ce type depuis septembre, selon franceinfo et l'agence libanaise ANI. Beyrouth y voit une violation de l'accord avec Israël, et le président libanais dénonce une « dangereuse escalade », selon Le Figaro (avec l'AFP).\n\nLe Hezbollah a aussi levé le blocage des routes vers l'aéroport de Beyrouth, selon franceinfo ; il parle d'une suspension, pour que ses partisans assistent aux funérailles, selon Al Jazeera. Ses partisans manifestaient depuis le 1er décembre contre la volonté du gouvernement de désarmer le mouvement. Les vols doivent reprendre dimanche 27 décembre, selon la BBC.\n\nSamedi 26 décembre, Israël a aussi tué à Gaza Shakib al-Awiwi, présenté comme le chef du quartier général du Hamas en Cisjordanie. Les secours de Gaza font état de 11 morts dans des frappes israéliennes le 26 décembre, dont un enfant de 12 ans ; l'armée israélienne dit n'avoir pas connaissance d'un incident à Jabalia, où l'enfant aurait été tué.",
-      "pour_comprendre": "Le Hezbollah est un mouvement chiite libanais armé et soutenu par l'Iran. Il a ouvert un front contre Israël en octobre 2023, en soutien au Hamas. Un cessez-le-feu avait été conclu en novembre 2024, puis les combats ont repris en mars 2026.\n\nIsraël, le Liban et les États-Unis ont convenu en juin d'un cadre de cessez-le-feu : **désarmement du Hezbollah** et retrait progressif des troupes israéliennes du sud du Liban. Le Hezbollah le rejette ; Israël occupe encore des dizaines de villages.\n\nSelon le ministère libanais de la Santé, au moins 4 390 personnes ont été tuées au Liban par des attaques israéliennes depuis mars, sans distinction entre civils et combattants.\n\nUne chercheuse du centre Stimson, interrogée par la BBC, rappelle que l'Iran avait promis de répondre à toute attaque visant des responsables du Hezbollah ; on ne sait pas s'il le fera.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "israel-gaza-liban"
-      ],
-      "sources": [
-        {
-          "nom": "Le Figaro (avec AFP) — Le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne à Beyrouth",
-          "url": "https://www.lefigaro.fr/international/le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne-au-sud-de-beyrouth-20261227",
-          "date": "2026-12-27"
-        },
-        {
-          "nom": "BBC — Hezbollah's top military commander killed in Israeli air strike",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-          "date": "2026-12-27"
-        },
-        {
-          "nom": "Al Jazeera — Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
-          "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know",
-          "date": "2026-12-27"
-        },
-        {
-          "nom": "franceinfo — L'armée israélienne frappe un village de l'est du Liban après un ordre d'évacuation",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/l-armee-israelienne-ordonne-l-evacuation-d-un-secteur-de-l-est-du-liban_8345822.html",
-          "date": "2026-12-27"
-        }
-      ],
-      "publie_le": "2026-12-27T10:38:26+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-liban-frappe-chef-hezbollah.jpg",
-        "legende": "Des immeubles de Beyrouth, au Liban, en 2019 (photo d'illustration)",
-        "credit": "Photo : Laura C Ellis / Wikimedia Commons",
-        "licence": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Beirut_skyline_from_O_Monot_hotel.jpg"
-      },
-      "nouveau": false,
-      "edition_id": "2026-12-27-1955",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-27-serbie-presidentielle",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 2,
-      "titre": "Serbie : premier tour de l'élection présidentielle, le candidat du mouvement étudiant favori",
-      "chapo": "Environ 6,4 millions d'électeurs votent dimanche 27 décembre. Le scrutin suit de deux semaines des explosions meurtrières dans une usine d'armement.",
-      "resume": "Dimanche 27 décembre, **environ 6,4 millions de Serbes sont appelés aux urnes** pour le premier tour de l'élection présidentielle, selon France 24.\n\nLe favori est **Radomir Saicic, 65 ans, professeur de chimie**, candidat de la Liste étudiante, selon franceinfo. Chrétien orthodoxe pratiquant, il a fait des études postdoctorales en France et se présente comme le candidat « contre la mafia ». Selon franceinfo, aucun concurrent sérieux ne semble pouvoir lui disputer la victoire.\n\nLe scrutin a lieu parce que **l'ancien président Aleksandar Vucic a écourté son mandat** pour briguer le poste de Premier ministre, sans succès, rapporte franceinfo. La Liste étudiante a obtenu la majorité absolue des sièges aux législatives du 25 octobre.\n\nLe 12 décembre, des explosions encore inexpliquées dans une usine d'armement ont fait au moins 20 morts et des centaines de blessés, selon franceinfo. Elles pèsent sur le climat du vote.",
-      "pour_comprendre": "La Serbie est un pays des Balkans. La Liste étudiante est issue du mouvement de contestation mené par des étudiants, qui a duré deux ans selon franceinfo.\n\nLe **premier tour** a lieu dimanche 27 décembre. Les résultats officiels ne sont pas encore connus à l'heure où cette édition est écrite.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — En Serbie, le mouvement étudiant favori de la présidentielle dans un pays encore marqué par les explosions meurtrières dans une usine",
-          "url": "https://www.franceinfo.fr/monde/europe/en-serbie-le-mouvement-etudiant-favori-de-la-presidentielle-dans-un-pays-encore-marque-par-les-explosions-meurtrieres-dans-une-usine_8345288.html",
-          "date": "2026-12-27"
-        },
-        {
-          "nom": "France 24 — Présidentielles en Serbie : 6.4 millions de Serbes appelés aux urnes",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-pr%C3%A9sidentielles-en-serbie-6-4-millions-de-serbes-appel%C3%A9s-aux-urnes",
-          "date": "2026-12-27"
-        }
-      ],
-      "publie_le": "2026-12-27T08:43:53+01:00",
-      "image": {
-        "type": "carte",
-        "lieu": "Belgrade, Serbie",
-        "lat": 44.8,
-        "lon": 20.46,
-        "zoom": 6
-      },
-      "nouveau": false,
-      "edition_id": "2026-12-27-1955",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-27-cuba-pression-americaine",
-      "rubrique": "monde",
-      "region": "Amériques",
-      "importance": 2,
-      "titre": "Cuba : avions ravitailleurs et navire de guerre américains près de l'île, La Havane dit qu'elle ne se rendra pas",
-      "chapo": "Les États-Unis renforcent leur présence militaire près de Cuba, déjà soumise à un blocus pétrolier. Donald Trump dit qu'il décidera « au cours des prochaines semaines » d'une éventuelle opération.",
-      "resume": "Au moins **22 avions ravitailleurs américains** ont rejoint des bases de Floride, à Tampa et à Jacksonville, selon une analyse de l'AFP des données publiques de suivi des vols. Ces données ne montrent pas forcément tous les déplacements de l'armée.\n\nEn mer, des passagers d'un bateau de croisière ont filmé jeudi 24 décembre l'USS Hershel « Woody » Williams, à environ 12 kilomètres des côtes cubaines, selon la BBC. Le commandement militaire américain pour l'Amérique latine (Southcom) parle d'exercices d'entraînement maritimes et amphibies, notamment près de Guantánamo.\n\nDonald Trump a dit jeudi 24 décembre qu'il déciderait **« au cours des prochaines semaines »** d'une éventuelle opération militaire. Plusieurs médias affirment que l'armée américaine a préparé des plans ; Southcom refuse de les commenter.\n\nSamedi 26 décembre, le président cubain Miguel Díaz-Canel a écrit, selon le quotidien officiel Granma : « il n'y aura ni reddition, ni surprise ». L'ambassadeur américain à l'ONU, Mike Waltz, a de son côté jugé le régime cubain « plus isolé diplomatiquement que jamais ».\n\nCuba subit depuis janvier un **blocus pétrolier américain** quasi total, qui provoque des coupures de courant et des pénuries, selon la BBC.",
-      "pour_comprendre": "Cuba est une île communiste des Caraïbes, à 145 kilomètres de la Floride. Les États-Unis y appliquent un embargo depuis des décennies et ont durci leurs sanctions en 2026.\n\nL'approvisionnement en pétrole de l'île dépendait beaucoup du Venezuela. Il s'est tari après la capture du président vénézuélien Nicolás Maduro par les États-Unis en janvier, selon la BBC.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "cuba-venezuela"
-      ],
-      "sources": [
-        {
-          "nom": "franceinfo — Les Etats-Unis déploient des avions près de Cuba, le président cubain avertit que le pays ne se rendra pas en cas d'agression américaine",
-          "url": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-deploient-des-avions-pres-de-cuba-le-president-cubain-avertit-que-le-pays-ne-se-rendra-pas-en-cas-d-agression-americaine_8345774.html",
-          "date": "2026-12-27"
-        },
-        {
-          "nom": "BBC — US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
-          "date": "2026-12-26"
-        },
-        {
-          "nom": "20 Minutes — Avions, navire de guerre… Que préparent les États-Unis près de Cuba ?",
-          "url": "https://www.20minutes.fr/monde/etats-unis/4272190-20261227-navire-guerre-preparent-etats-unis-pres-cuba",
-          "date": "2026-12-27"
-        }
-      ],
-      "publie_le": "2026-12-27T07:41:52+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-cuba-pression-americaine.jpg",
-        "legende": "Le quartier du Vedado, à La Havane (Cuba), en 2018 (photo d'illustration)",
-        "credit": "Photo : Flickr User: Kuhnmi / Wikimedia Commons",
-        "licence": "CC BY 2.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vedado_Neighborhood_in_Havana%2C_Cuba.jpg"
-      },
-      "nouveau": false,
-      "edition_id": "2026-12-27-1955",
-      "partie": "monde"
     },
     {
       "id": "2026-12-27-osce-presidences-accord",
@@ -293,7 +387,7 @@
         "cadrage": 0.25
       },
       "nouveau": false,
-      "edition_id": "2026-12-27-1955",
+      "edition_id": "2026-12-28-0655",
       "partie": "monde"
     },
     {
@@ -403,7 +497,7 @@
       ],
       "publie_le": "2026-12-26T17:53:39+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-27-1955",
+      "edition_id": "2026-12-28-0655",
       "partie": "presidentielle"
     },
     {
@@ -704,7 +798,7 @@
         "cadrage": 0.3
       },
       "nouveau": false,
-      "edition_id": "2026-12-27-1955",
+      "edition_id": "2026-12-28-0655",
       "partie": "monde"
     },
     {
@@ -1670,34 +1764,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-24-procuration-vacances",
-      "rubrique": "campagne",
-      "importance": 2,
-      "titre": "Présidentielle les 11 et 25 avril : comment voter par procuration si l'on part en vacances",
-      "chapo": "Les deux tours tombent pendant les vacances de printemps. Dates limites, démarche en ligne, mandataire : ce que rapporte 20 Minutes, qui cite Service-Public.fr.",
-      "resume": "Dimanche 11 avril 2027, la **zone C (Paris, Toulouse, Montpellier)** sera en vacances depuis le 3 avril et la zone A (Lyon, Bordeaux, Grenoble) depuis la veille. Seule la zone B ne sera pas encore partie, selon 20 Minutes.\n\nDimanche 25 avril, la zone B (Lille, Marseille, Nantes, Strasbourg) sera en vacances depuis le 17 avril. La zone A aura son dernier jour de congé ; seule la zone C aura repris les cours, le 19 avril.\n\nPour voter par procuration, il faut l'établir **au plus tard le vendredi précédant le scrutin, à minuit** : le 9 avril pour le premier tour, le 23 avril pour le second. Une seule démarche suffit pour les deux tours si le mandataire est le même, précise 20 Minutes en citant Service-Public.fr.\n\nLa démarche se fait sur le site Maprocuration, avec FranceConnect. L'électeur reçoit une référence à présenter dans un commissariat ou une gendarmerie, avec une pièce d'identité. Avec une identité numérique certifiée France Identité, tout peut se faire en ligne. Aucun justificatif d'absence n'est demandé.\n\nLe mandataire peut être un parent, un ami ou un voisin, même inscrit dans une autre commune. Il ne peut détenir qu'**une seule procuration établie en France** et vote dans le bureau de l'électeur.\n\nDans un reportage de franceinfo, des habitants redoutent une abstention plus forte à cause des vacances. En 2022, le second tour était tombé pendant des congés scolaires et **72 % des électeurs avaient voté**, rappelle la chaîne.",
-      "pour_comprendre": "Une procuration permet à un électeur absent de faire voter à sa place une personne de confiance. Les dates des 11 et 25 avril ont été annoncées par l'Élysée mercredi 23 décembre : elles avancent le scrutin d'une semaine.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "20 Minutes — Vous serez en vacances ? Tout ce qu'il faut savoir pour voter par procuration aux nouvelles dates",
-          "url": "https://www.20minutes.fr/politique/4271907-20261223-presidentielle-2027-vacances-tout-faut-savoir-voter-procuration-nouvelles-dates",
-          "date": "2026-12-23"
-        },
-        {
-          "nom": "franceinfo — Les dates de l'élection présidentielle avancées : du RN à la gauche, les oppositions réagissent à la décision d'Emmanuel Macron",
-          "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-du-rn-a-la-gauche-les-oppositions-reagissent-a-la-decision-d-emmanuel-macron_8341976.html",
-          "date": "2026-12-23"
-        }
-      ],
-      "publie_le": "2026-12-23T19:21:00+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-24-1955",
-      "partie": "presidentielle"
-    },
-    {
       "id": "2026-12-23-ukraine-zaporijjia-ponts",
       "rubrique": "monde",
       "region": "Europe",
@@ -2030,60 +2096,6 @@
       },
       "nouveau": false,
       "edition_id": "2026-12-23-1955",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-21-serbie-explosion-usine",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 2,
-      "titre": "Serbie : des drones tirés sur ordre de Moscou seraient à l'origine de l'explosion, selon le New York Times",
-      "chapo": "Le quotidien américain cite des sources du renseignement occidental. L'explosion du 12 décembre a fait 20 morts ; Moscou dément.",
-      "resume": "Le bilan de l'explosion du **12 décembre** dans l'usine d'explosifs Prva Iskra, près de Belgrade, est passé de 16 à **20 morts**, a dit le ministre de l'Intérieur par intérim, Ivica Dacic, cité par la télévision publique RTS. Une personne est morte à l'hôpital et trois autres victimes ont été identifiées.\n\nMardi 22 décembre, le **New York Times** écrit que des drones pilotés sur ordre de la Russie semblent avoir causé les explosions, selon des sources du renseignement occidental. Les responsables cités disent ne pas savoir qui a mené l'attaque.\n\nL'explosion a touché une zone résidentielle, endommagé des centaines de maisons et forcé des milliers d'habitants à partir, selon Al Jazeera. Les autorités serbes, aidées par des procureurs européens, n'écartent **pas l'hypothèse d'un sabotage**.\n\nLe New York Times a écrit samedi 19 décembre que le renseignement américain attribue l'attaque au GRU, le renseignement militaire russe. Mardi 22 décembre, le porte-parole du Kremlin, Dmitri Peskov, a parlé d'« accusations complètement vides » et dit les « démentir catégoriquement ».\n\nLundi 21 décembre, le ministre russe de l'Économie, Maxime Rechetnikov, a dit à Belgrade que Moscou n'avait « aucun motif » et était prêt à participer à l'enquête.",
-      "pour_comprendre": "Plusieurs services de renseignement européens ont averti que la Russie préparait des attaques contre des usines d'armement qui approvisionnent l'Ukraine, selon la BBC. La cause de l'explosion de Barič n'est **pas établie** : les enquêteurs examinent le site et comparent avec d'autres sabotages et attaques de drones en Europe.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "guerre-ukraine"
-      ],
-      "sources": [
-        {
-          "nom": "BBC — European investigators to help Serbia establish cause of deadly explosion",
-          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
-          "date": "2026-12-21"
-        },
-        {
-          "nom": "franceinfo — Explosions en Serbie : la Russie pointée du doigt",
-          "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosions-en-serbie-la-russie-pointee-du-doigt_8338359.html",
-          "date": "2026-12-21"
-        },
-        {
-          "nom": "Al Jazeera — Death toll in Serbia blasts rises to 20 as Russia denies involvement",
-          "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement",
-          "date": "2026-12-22"
-        },
-        {
-          "nom": "franceinfo — Des drones tirés sur ordre de Moscou probablement à l'origine de l'explosion dans l'usine d'armement en Serbie, selon le « New York Times »",
-          "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/des-drones-tires-sur-ordre-de-moscou-probablement-a-l-origine-de-l-explosion-dans-l-usine-d-armement-en-serbie-selon-le-new-york-times_8340740.html",
-          "date": "2026-12-22"
-        },
-        {
-          "nom": "Le Figaro — Corruption, jeux de pouvoir… L'ombre de la Russie derrière l'explosion meurtrière d'une usine de TNT en Serbie",
-          "url": "https://www.lefigaro.fr/international/corruption-jeux-de-pouvoir-l-ombre-de-la-russie-derriere-l-explosion-meurtriere-d-une-usine-de-tnt-en-serbie-20261222",
-          "date": "2026-12-22"
-        }
-      ],
-      "publie_le": "2026-12-22T23:14:15+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-21-serbie-explosion-usine.jpg",
-        "legende": "Des étudiants préparent des dons pour les habitants de Barič, au port de Belgrade, le 15 décembre",
-        "credit": "Photo : Emilija Knezevic / Wikimedia Commons",
-        "licence": "CC BY 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Students_preparing_donations_for_Baric_Port_of_Belgrade_2.jpg"
-      },
-      "nouveau": false,
-      "edition_id": "2026-12-23-1155",
       "partie": "monde"
     },
     {
@@ -3255,49 +3267,16 @@
   ],
   "onglets": {
     "monde": [
-      "2026-12-27-cameroun-bousculade-tiakola",
       "2026-12-27-liban-frappe-chef-hezbollah",
       "2026-12-27-serbie-presidentielle",
       "2026-12-27-cuba-pression-americaine",
+      "2026-12-28-finlande-missile-kh101",
+      "2026-12-27-cameroun-bousculade-tiakola",
       "2026-12-27-osce-presidences-accord",
       "2026-12-27-israel-manifestation-netanyahou",
       "2026-12-26-russie-conscription-2027",
       "2026-12-26-nigeria-bousculade-bauchi",
-      "2026-12-26-liban-hezbollah-aeroport",
-      "2026-12-26-bangladesh-hasina-retour"
-    ],
-    "monde/Afrique": [
-      "2026-12-27-cameroun-bousculade-tiakola",
-      "2026-12-26-nigeria-bousculade-bauchi",
-      "2026-12-26-tchad-boko-haram",
-      "2026-12-25-kinshasa-inondations",
-      "2026-12-23-kenya-ebola-fin-epidemie",
-      "2026-12-21-soudan-nyala-drone",
-      "2026-12-20-soudan-nyala-drones"
-    ],
-    "presidentielle": [
-      "2026-12-27-glucksmann-menace-russe",
-      "2026-12-27-riner-meeting-guadeloupe",
-      "2026-12-26-glucksmann-hollande-videos-ia",
-      "2026-12-26-riner-saint-ouen-guadeloupe",
-      "2026-12-25-hollande-video-noel",
-      "2026-12-25-lisieux-reactions",
-      "2026-12-24-dates-surcout-jeunes",
-      "2026-12-25-lisnard-hlm-delinquants",
-      "2026-12-24-le-pen-cassation-dates",
-      "2026-12-24-noel-dinde-candidats"
-    ],
-    "presidentielle/campagne": [
-      "2026-12-27-glucksmann-menace-russe",
-      "2026-12-27-riner-meeting-guadeloupe",
-      "2026-12-26-glucksmann-hollande-videos-ia",
-      "2026-12-26-riner-saint-ouen-guadeloupe",
-      "2026-12-25-hollande-video-noel",
-      "2026-12-25-lisieux-reactions",
-      "2026-12-24-dates-surcout-jeunes",
-      "2026-12-24-le-pen-cassation-dates",
-      "2026-12-24-noel-dinde-candidats",
-      "2026-12-24-procuration-vacances"
+      "2026-12-26-liban-hezbollah-aeroport"
     ],
     "monde/Moyen-Orient": [
       "2026-12-27-liban-frappe-chef-hezbollah",
@@ -3313,6 +3292,7 @@
     ],
     "monde/Europe": [
       "2026-12-27-serbie-presidentielle",
+      "2026-12-28-finlande-missile-kh101",
       "2026-12-27-osce-presidences-accord",
       "2026-12-26-russie-conscription-2027",
       "2026-12-26-ukraine-fin-treve",
@@ -3320,8 +3300,7 @@
       "2026-12-24-ukraine-treve-noel",
       "2026-12-23-ukraine-zaporijjia-ponts",
       "2026-12-23-finlande-objet-volant",
-      "2026-12-23-espagne-eurovision",
-      "2026-12-21-serbie-explosion-usine"
+      "2026-12-23-espagne-eurovision"
     ],
     "monde/Amériques": [
       "2026-12-27-cuba-pression-americaine",
@@ -3334,6 +3313,39 @@
       "2026-12-20-cuba-trump-diaz-canel",
       "2026-12-19-mangione-35-ans",
       "2026-12-19-refugies-somaliens-expulsion"
+    ],
+    "presidentielle": [
+      "2026-12-28-melenchon-cuba",
+      "2026-12-27-glucksmann-menace-russe",
+      "2026-12-27-riner-meeting-guadeloupe",
+      "2026-12-26-glucksmann-hollande-videos-ia",
+      "2026-12-26-riner-saint-ouen-guadeloupe",
+      "2026-12-25-hollande-video-noel",
+      "2026-12-25-lisieux-reactions",
+      "2026-12-24-dates-surcout-jeunes",
+      "2026-12-25-lisnard-hlm-delinquants",
+      "2026-12-24-le-pen-cassation-dates"
+    ],
+    "presidentielle/campagne": [
+      "2026-12-28-melenchon-cuba",
+      "2026-12-27-glucksmann-menace-russe",
+      "2026-12-27-riner-meeting-guadeloupe",
+      "2026-12-26-glucksmann-hollande-videos-ia",
+      "2026-12-26-riner-saint-ouen-guadeloupe",
+      "2026-12-25-hollande-video-noel",
+      "2026-12-25-lisieux-reactions",
+      "2026-12-24-dates-surcout-jeunes",
+      "2026-12-24-le-pen-cassation-dates",
+      "2026-12-24-noel-dinde-candidats"
+    ],
+    "monde/Afrique": [
+      "2026-12-27-cameroun-bousculade-tiakola",
+      "2026-12-26-nigeria-bousculade-bauchi",
+      "2026-12-26-tchad-boko-haram",
+      "2026-12-25-kinshasa-inondations",
+      "2026-12-23-kenya-ebola-fin-epidemie",
+      "2026-12-21-soudan-nyala-drone",
+      "2026-12-20-soudan-nyala-drones"
     ],
     "positif": [
       "2026-12-27-osce-presidences-accord",
