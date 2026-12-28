@@ -1,0 +1,460 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-1155",
+  "creneau": "1155",
+  "publie_le": "2026-12-28T11:40:00+01:00",
+  "titre_edition": "Le point de midi",
+  "notification": {
+    "titre": "Cuba : les États-Unis frappent La Havane",
+    "texte": "Donald Trump annonce des frappes contre un programme de drones. Cuba dénonce une violation du droit international.",
+    "presidentielle": "Cinq candidats condamnent les frappes américaines et demandent à la France de réagir.",
+    "monde": "Donald Trump annonce des frappes contre un programme de drones. Cuba dénonce une violation du droit international."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-28-1155-1",
+      "rubrique": "monde",
+      "titre": "Les États-Unis frappent Cuba",
+      "texte": "Donald Trump annonce avoir détruit un site de drones à La Havane. Cuba dénonce une violation du droit.",
+      "article_id": "2026-12-28-cuba-frappes-americaines"
+    },
+    {
+      "id": "2026-12-28-1155-2",
+      "rubrique": "presidentielle",
+      "titre": "Cuba : les candidats condamnent la frappe",
+      "texte": "Glucksmann, Mélenchon, Roussel, Philippe et Villepin demandent à la France de réagir.",
+      "article_id": "2026-12-28-cuba-reactions-candidats"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Les États-Unis frappent le port de La Havane",
+      "texte": "Donald Trump annonce avoir détruit un site de fabrication de drones à Cuba. La Havane parle de violation du droit international. Aucune autre frappe n'est prévue, selon CBS.",
+      "article_id": "2026-12-28-cuba-frappes-americaines",
+      "date": "2026-12-28T08:20:00+01:00"
+    },
+    {
+      "titre": "Cuba : cinq candidats condamnent l'attaque",
+      "texte": "Glucksmann, Mélenchon, Roussel, Philippe et Villepin dénoncent la frappe américaine. Ils demandent à la France de réagir, certains devant l'ONU.",
+      "article_id": "2026-12-28-cuba-reactions-candidats",
+      "date": "2026-12-28T11:15:25+01:00"
+    },
+    {
+      "titre": "Bangladesh : Hasina bloquée à la frontière",
+      "texte": "L'ex-Première ministre, condamnée à mort, dit qu'on lui refuse l'entrée dans son pays. Le procureur affirme qu'elle serait exécutée si elle rentrait.",
+      "article_id": "2026-12-28-bangladesh-hasina-retour",
+      "date": "2026-12-28T09:59:00+01:00"
+    },
+    {
+      "titre": "Leverkusen : un immeuble s'effondre",
+      "texte": "Un mort et onze disparus après l'effondrement d'un immeuble de quatre étages dans l'ouest de l'Allemagne. La cause n'est pas connue.",
+      "article_id": "2026-12-28-allemagne-leverkusen-immeuble",
+      "date": "2026-12-28T03:30:00+01:00"
+    },
+    {
+      "titre": "Liban : la mort du chef militaire du Hezbollah",
+      "texte": "Le Hezbollah a confirmé la mort de son chef militaire dans une frappe israélienne à Beyrouth. Trois explosions ont ensuite touché la banlieue sud.",
+      "article_id": "2026-12-27-liban-frappe-chef-hezbollah",
+      "date": "2026-12-28T03:29:25+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-28-cuba-reactions-candidats",
+      "rubrique": "campagne",
+      "importance": 1,
+      "titre": "Frappes américaines sur Cuba : les candidats à la présidentielle condamnent l'attaque",
+      "chapo": "Raphaël Glucksmann, Jean-Luc Mélenchon, Fabien Roussel, Édouard Philippe et Dominique de Villepin dénoncent les frappes annoncées lundi 28 décembre par Donald Trump. Tous demandent à la France de réagir.",
+      "resume": "Les premières explosions venaient d'être entendues à La Havane quand les réactions sont tombées sur X. LCP relève que cinq candidats à la présidentielle **condamnent sans ambiguïté la frappe américaine**, de la gauche à la droite.\n\nRaphaël Glucksmann, candidat du Parti socialiste et de Place publique, écrit : « La dictature castriste est détestable, mais cette attaque américaine, fondée sur aucune menace imminente, ni aucune forme de légalité, est inacceptable. » Il y voit une preuve que « nous ne pouvons pas dépendre de Washington pour notre sécurité ».\n\nJean-Luc Mélenchon, candidat de La France insoumise, parle d'une « nouvelle agression militaire » et demande que la France « s'avance à l'ONU pour faire stopper l'agression ». Fabien Roussel, candidat du Parti communiste, dénonce une « folie meurtrière » : « La France doit agir immédiatement. »\n\nÀ droite et au centre, Édouard Philippe juge qu'il s'agit d'une **« violation flagrante du droit international »**. Il veut que la France, membre permanent du Conseil de sécurité de l'ONU, condamne la frappe et saisisse le Conseil.\n\nDominique de Villepin écrit que l'attaque « n'a pas la moindre légalité, ni la moindre légitimité, ni la moindre utilité ». Il ajoute qu'elle est aussi contraire au droit américain, qui fait du Congrès le seul maître de la paix et de la guerre, selon lui.\n\nLes députés insoumis annoncent une **délégation au rassemblement de soutien au peuple cubain**, lundi 28 décembre à Paris, place de la République. Le Parti communiste appelle aussi à s'y rendre.",
+      "pour_comprendre": "Donald Trump a annoncé lundi 28 décembre une frappe « de précision » sur un site militaire et un chantier naval du port de La Havane. Washington fait pression depuis des semaines pour que le gouvernement cubain quitte le pouvoir.\n\nLe **Conseil de sécurité** de l'ONU compte cinq membres permanents, dont la France.",
+      "citations": [
+        {
+          "texte": "La dictature castriste est détestable, mais cette attaque américaine, fondée sur aucune menace imminente, ni aucune forme de légalité, est inacceptable",
+          "auteur": "Raphaël Glucksmann",
+          "source": {
+            "nom": "LCP — « Attaque unilatérale », « folie meurtrière », « crime » : la classe politique française condamne l'attaque américaine contre Cuba",
+            "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "texte": "On peut tourner les choses comme on veut. L’attaque américaine unilatérale sur La Havane n’a pas la moindre légalité, ni la moindre légitimité, ni la moindre utilité",
+          "auteur": "Dominique de Villepin",
+          "source": {
+            "nom": "LCP — « Attaque unilatérale », « folie meurtrière », « crime » : la classe politique française condamne l'attaque américaine contre Cuba",
+            "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+            "date": "2026-12-28"
+          }
+        }
+      ],
+      "candidats": [
+        "raphael-glucksmann",
+        "jean-luc-melenchon",
+        "fabien-roussel",
+        "edouard-philippe",
+        "dominique-de-villepin"
+      ],
+      "dossiers": [
+        "cuba-venezuela"
+      ],
+      "sources": [
+        {
+          "nom": "LCP — « Attaque unilatérale », « folie meurtrière », « crime » : la classe politique française condamne l'attaque américaine contre Cuba",
+          "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — « Attaque inacceptable », « énième violation du droit international »… La gauche appelle Paris et l'UE à condamner l'attaque américaine contre Cuba",
+          "url": "https://www.lefigaro.fr/international/attaque-inacceptable-enieme-violation-du-droit-international-la-gauche-appelle-paris-et-l-ue-a-condamner-l-attaque-americaine-contre-cuba-20261228",
+          "date": "2026-12-28"
+        }
+      ],
+      "publie_le": "2026-12-28T11:15:25+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-27-riner-meeting-guadeloupe",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Teddy Riner tient son premier meeting en Guadeloupe et promet un plan de l'eau sur cinq ans",
+      "chapo": "Samedi 26 décembre, le judoka candidat à la présidentielle s'est adressé à plus de 400 personnes aux Abymes. Il a défendu sa candidature, après des débuts de campagne difficiles.",
+      "resume": "Samedi 26 décembre, aux Abymes, en Guadeloupe, **Teddy Riner a tenu son premier meeting de campagne** devant plus de 400 personnes, selon l'AFP reprise par Le Figaro et selon 20 Minutes. Il a commencé son discours par quelques mots en créole.\n\nSur les critiques visant sa candidature, il a lancé : « Est-ce que je dois m'excuser d'être noir, sportif et d'avoir réussi ? », rapporte 20 Minutes. Ce sont les applaudissements les plus nourris de la soirée, d'après le journal.\n\nIl a promis « une France qui n'oublie aucun de ses territoires et encore moins les territoires ultramarins ». Sur l'eau, il propose **un plan de l'eau sur cinq ans dès le début du quinquennat**, selon Outre-mer La 1ère : un partenariat entre l'État et des entreprises françaises, sous maîtrise publique.\n\nDans la salle, les avis sont partagés. Lucilla Edgard, 60 ans, se dit « encore plus » convaincue. Diandra Chatelard, 27 ans, n'a pas choisi son candidat et aurait aimé qu'il aille « un peu plus en profondeur » sur ses propositions.\n\nLe candidat est **sous la barre des 2 % d'intentions de vote** dans les sondages, selon 20 Minutes et Le Figaro. Il poursuit sa campagne lundi 28 décembre en Martinique, puis mardi 29 décembre en Guyane.",
+      "pour_comprendre": "Teddy Riner, champion olympique de judo, s'est déclaré candidat à la présidentielle début novembre 2026. Sa famille est originaire de Guadeloupe, un archipel des Antilles françaises où l'accès à l'eau potable et le coût de la vie sont des sujets de tension.\n\nUn **premier meeting** est un test : il montre si un candidat sait rassembler du monde et organiser une campagne. Celui-ci a eu lieu à moins de quatre mois du premier tour, prévu le **11 avril 2027**. Pour se présenter, il faut réunir **500 parrainages** d'élus.",
+      "citations": [],
+      "candidats": [
+        "teddy-riner"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — En Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting",
+          "url": "https://www.lefigaro.fr/politique/en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting-20261227",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "Outre-mer La 1ère — Présidentielle 2027 : Teddy Riner relance sa campagne en Guadeloupe et fait de l'eau sa priorité pour le territoire",
+          "url": "https://la1ere.franceinfo.fr/guadeloupe/presidentielle-2027-teddy-riner-relance-sa-campagne-en-guadeloupeet-fait-de-l-eau-sa-priorite-pour-le-territoire-1770959.html",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "20 Minutes — Teddy Riner défend son parcours et relance sa campagne en Guadeloupe",
+          "url": "https://www.20minutes.fr/politique/4272189-20261227-presidentielle-2027-dois-excuser-etre-noir-sportif-avoir-reussi-interroge-riner-guadeloupe",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-27T10:48:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-27-glucksmann-menace-russe",
+      "rubrique": "campagne",
+      "importance": 3,
+      "titre": "Glucksmann met en garde contre les candidats qui « soumettront » la France à Poutine",
+      "chapo": "Après des incidents aériens en Finlande, le candidat de Place publique vise, sans les nommer, ceux qu'il juge trop proches de Moscou. Les Écologistes demandent à l'Europe de renforcer son réarmement.",
+      "resume": "« Alors que la guerre menace, la France ne peut pas se donner à des candidats qui la soumettront à Poutine. » Dimanche 27 décembre, sur X, **Raphaël Glucksmann a mis en garde** contre ces candidats à la présidentielle.\n\nIl ne nomme personne. Pour franceinfo et 20 Minutes, il fait allusion à Marine Le Pen et à Jean-Luc Mélenchon, que leurs opposants accusent régulièrement de complaisance envers le Kremlin. Ces deux sources ne rapportent pas de réaction de leur part.\n\nIl réagit à des incidents en Finlande. Un avion militaire russe est soupçonné d'avoir violé l'espace aérien finlandais **vendredi 25 décembre au soir**, au large de Porvoo. Mercredi 23 décembre, un objet a été abattu dans le centre du pays : « très probablement » un missile de croisière russe chargé d'explosifs, selon Helsinki.\n\nDans un communiqué, **Les Écologistes appellent l'Europe à renforcer son réarmement**. Ils proposent « la création d'un commandement militaire intégré européen sous la tutelle du Conseil de l'Union ».\n\nLe parti de Marine Tondelier s'est rallié à Jean-Luc Mélenchon. Leur accord de coalition de mi-décembre prévoit « une sortie graduelle » de l'Otan, en commençant par son commandement intégré.",
+      "pour_comprendre": "Raphaël Glucksmann, député européen et cofondateur de Place publique, est candidat à la présidentielle. Les Écologistes, le parti de Marine Tondelier, soutiennent Jean-Luc Mélenchon depuis leur accord de coalition de mi-décembre.\n\nL'accord entre les deux partis prévoit de sortir d'abord du **commandement intégré** de l'Otan, puis de quitter l'organisation peu à peu, à mesure que la France bâtit avec ses partenaires européens des capacités de défense autonomes.",
+      "citations": [
+        {
+          "texte": "Alors que la guerre menace, la France ne peut pas se donner à des candidats qui la soumettront à Poutine.",
+          "auteur": "Raphaël Glucksmann",
+          "source": {
+            "nom": "franceinfo — Raphaël Glucksmann met en garde contre les candidats qui veulent « soumettre » la France à Poutine",
+            "url": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html",
+            "date": "2026-12-27"
+          }
+        }
+      ],
+      "candidats": [
+        "raphael-glucksmann",
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "marine-tondelier"
+      ],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Raphaël Glucksmann met en garde contre les candidats qui veulent « soumettre » la France à Poutine",
+          "url": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "20 Minutes — La mise en garde de Glucksmann et des Écologistes contre la Russie",
+          "url": "https://www.20minutes.fr/politique/4272213-20261227-menace-pese-europe-glucksmann-ecologistes-mettent-garde-contre-russie",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-27T15:46:34+01:00",
+      "nouveau": false
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-28-cuba-frappes-americaines",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 1,
+      "titre": "Cuba : les États-Unis annoncent des frappes sur le port de La Havane",
+      "chapo": "Donald Trump affirme avoir détruit une installation militaire et un chantier naval où Cuba développait des drones. La Havane dénonce une violation du droit international.",
+      "resume": "Un journaliste de l'AFP a entendu **six explosions** à La Havane. Lundi 28 décembre, Donald Trump a annoncé sur son réseau Truth Social une frappe « de précision » : « Nous avons détruit l'installation militaire et le chantier naval du port de La Havane, où le régime cubain construisait, assemblait et testait divers drones d'attaque. »\n\nLe chef du Pentagone, Pete Hegseth, dit que l'opération a été menée par des **chasseurs F-35**. Au média Fox News, Donald Trump a parlé de 32 bombes larguées. Ces chiffres et le bilan des dégâts viennent des autorités américaines ; ils n'étaient pas confirmés par une source indépendante dans les articles consultés.\n\nLe secrétaire d'État Marco Rubio, d'origine cubaine, parle d'une frappe ciblée contre un programme de drones qui menaçait la sécurité nationale des États-Unis. Selon CBS, qui cite deux responsables américains, **aucune autre frappe n'est prévue**. Donald Trump prévient qu'une attaque « bien plus puissante » suivrait si Cuba riposte.\n\nÀ La Havane, le vice-ministre des Affaires étrangères Carlos F. de Cossio répond : « LA PATRIE OU LA MORT, NOUS VAINCRONS ». Le gouvernement cubain affirme que l'attaque « viole le droit international ».\n\nL'Iran condamne « avec fermeté » une « agression militaire ». Le Kremlin parle d'« agression flagrante ». En France, plusieurs candidats à la présidentielle ont condamné la frappe.",
+      "pour_comprendre": "Cuba est une île communiste des Caraïbes, à 145 kilomètres de la Floride. Les États-Unis y appliquent un embargo depuis des décennies et réclament depuis des semaines le départ du gouvernement.\n\nDes signaux annonçaient une intervention : au moins 22 avions ravitailleurs repositionnés en Floride, selon une analyse de données de vol, et un navire américain avec quatre hélicoptères de combat au large des côtes.",
+      "citations": [
+        {
+          "texte": "Nous avons détruit l'installation militaire et le chantier naval du port de La Havane, où le régime cubain construisait, assemblait et testait divers drones d'attaque",
+          "auteur": "Donald Trump",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Cuba : Donald Trump affirme que les États-Unis ont «détruit» une installation militaire dans le port de La Havane",
+            "url": "https://www.lefigaro.fr/international/cuba-donald-trump-affirme-que-les-etats-unis-ont-detruit-une-installation-militaire-dans-le-port-de-la-havane-20261228",
+            "date": "2026-12-28"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Une installation militaire et un chantier naval visés par des chasseurs F-35… Ce que l'on sait des frappes américaines menées sur Cuba",
+          "url": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Cuba : Donald Trump affirme que les États-Unis ont «détruit» une installation militaire dans le port de La Havane",
+          "url": "https://www.lefigaro.fr/international/cuba-donald-trump-affirme-que-les-etats-unis-ont-detruit-une-installation-militaire-dans-le-port-de-la-havane-20261228",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Marco Rubio défend les frappes contre La Havane",
+          "url": "https://www.lefigaro.fr/international/le-peuple-cubain-merite-la-liberte-la-prosperite-et-la-paix-marco-rubio-secretaire-d-etat-americain-d-origine-cubaine-defend-les-frappes-contre-la-havane-20261228",
+          "date": "2026-12-28"
+        }
+      ],
+      "publie_le": "2026-12-28T08:20:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-cuba-frappes-americaines.jpg",
+        "legende": "Des bateaux dans le port de La Havane, en 2015 (photo d'illustration)",
+        "credit": "Photo : Kate Perez / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Boats_in_Havana_Harbor%2C_Cuba.jpg"
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-27-liban-frappe-chef-hezbollah",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Liban : le Hezbollah confirme la mort de son chef militaire ; trois explosions dans la banlieue sud de Beyrouth",
+      "chapo": "Le mouvement jure de poursuivre le combat après la frappe israélienne qui a tué son chef militaire. Dans la nuit, des explosions ont touché la banlieue sud de Beyrouth ; Israël dément toute frappe.",
+      "resume": "Samedi 26 décembre au soir, **une frappe israélienne a touché un appartement de Dohat al-Hoss**, juste au sud de Beyrouth. Un journaliste de l'AFP a vu de la fumée s'échapper de la façade éventrée d'un immeuble.\n\nL'armée israélienne a dit avoir visé Bilal Abou Issa, qu'elle présente comme le chef d'état-major du Hezbollah, « afin d'éliminer une menace immédiate ». Dimanche 27 décembre, **le Hezbollah a confirmé la mort de son chef militaire**. Son communiqué le nomme Mohammed Ali Charaf, dit « Hajj Abou Issa » : c'est le même homme, connu sous son nom de guerre.\n\nC'est, d'après Israël, le troisième chef militaire du Hezbollah tué depuis octobre 2023. C'est **la première frappe aussi près de Beyrouth** depuis que Gadi Eisenkot est Premier ministre d'Israël ; la précédente remontait au 14 juin.\n\nDimanche 27 décembre, **l'armée israélienne a frappé le village de Nabi Chit**, dans l'est du Liban, près de la frontière syrienne, après un ordre d'évacuation : le premier de ce type depuis septembre, selon franceinfo et l'agence libanaise ANI. Beyrouth y voit une violation de l'accord avec Israël, et le président libanais dénonce une « dangereuse escalade », selon Le Figaro (avec l'AFP).\n\nLe Hezbollah avait suspendu le blocage des routes vers l'aéroport de Beyrouth, selon franceinfo, le temps des funérailles. Dimanche 27 décembre au soir, ses partisans ont de nouveau bloqué d'importantes routes de la capitale, selon Le Figaro (avec l'AFP).\n\nDans la nuit de dimanche 27 à lundi 28 décembre, **trois explosions ont secoué la banlieue sud de Beyrouth** vers 1 h 20, selon l'AFP ; un immeuble a pris feu. L'armée israélienne dit n'avoir mené aucune frappe à Beyrouth. Le député Ibrahim Moussaoui, affilié au Hezbollah, parle d'une « réaction chimique » dans une usine de chaussures et dit qu'il n'y a eu « ni blessés, ni frappes aériennes ».",
+      "pour_comprendre": "Le Hezbollah est un mouvement chiite libanais armé et soutenu par l'Iran. Il a ouvert un front contre Israël en octobre 2023, en soutien au Hamas. Un cessez-le-feu avait été conclu en novembre 2024, puis les combats ont repris en mars 2026.\n\nIsraël, le Liban et les États-Unis ont convenu en juin d'un cadre de cessez-le-feu : **désarmement du Hezbollah** et retrait progressif des troupes israéliennes du sud du Liban. Le Hezbollah le rejette ; Israël occupe encore des dizaines de villages.\n\nSelon le ministère libanais de la Santé, au moins 4 390 personnes ont été tuées au Liban par des attaques israéliennes depuis mars, sans distinction entre civils et combattants.\n\nUne chercheuse du centre Stimson, interrogée par la BBC, rappelle que l'Iran avait promis de répondre à toute attaque visant des responsables du Hezbollah ; on ne sait pas s'il le fera.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne à Beyrouth",
+          "url": "https://www.lefigaro.fr/international/le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne-au-sud-de-beyrouth-20261227",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "BBC — Hezbollah's top military commander killed in Israeli air strike",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "Al Jazeera — Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "franceinfo — L'armée israélienne frappe un village de l'est du Liban après un ordre d'évacuation",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/l-armee-israelienne-ordonne-l-evacuation-d-un-secteur-de-l-est-du-liban_8345822.html",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Liban : trois explosions ébranlent la banlieue sud de Beyrouth, un immeuble en flammes",
+          "url": "https://www.lefigaro.fr/international/liban-trois-explosions-ebranlent-la-banlieue-sud-de-beyrouth-un-immeuble-en-flammes-20261228",
+          "date": "2026-12-28"
+        }
+      ],
+      "publie_le": "2026-12-28T03:29:25+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-liban-frappe-chef-hezbollah.jpg",
+        "legende": "Des immeubles de Beyrouth, au Liban, en 2019 (photo d'illustration)",
+        "credit": "Photo : Laura C Ellis / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Beirut_skyline_from_O_Monot_hotel.jpg"
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-26-ukraine-fin-treve",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Ukraine : des missiles russes frappent Kyiv une heure après la fin de la trêve de Noël",
+      "chapo": "Le cessez-le-feu de 48 heures a pris fin vendredi 25 décembre à 23 h 01, heure de Kyiv. Peu après, des missiles balistiques ont visé la capitale ukrainienne ; Moscou avait refusé de prolonger la trêve.",
+      "resume": "Dans la nuit du vendredi 25 au samedi 26 décembre, **des missiles balistiques russes ont visé Kyiv**, un peu plus d'une heure après l'expiration de la trêve de Noël, à 23 h 01 heure de Kyiv (21 h 01 GMT). Des journalistes de l'AFP ont entendu au moins deux déflagrations.\n\nLe maire, Vitali Klitschko, a appelé les habitants à se mettre à l'abri et dit qu'une installation d'infrastructure avait été touchée. Selon l'administration militaire de la ville, citée par la BBC, **au moins 11 personnes sont blessées** et un immeuble de cinq étages est endommagé dans le quartier de Desnianski.\n\nL'eau est coupée sur toute la rive gauche du Dniepr et chez une partie des habitants de la rive droite, a précisé le maire. Il n'a pas dit combien de personnes sont touchées. Selon la BBC, de nombreux Kyiviens ont passé la nuit dans les stations de métro.\n\nPendant les 48 heures de trêve, **aucune frappe massive n'a été signalée**, mais chaque camp accuse l'autre de violations. Le ministère russe de la Défense dit en avoir compté 3 556 côté ukrainien ; les autorités de la région de Donetsk font état de deux morts dans des frappes russes. Aucun de ces chiffres n'est confirmé de façon indépendante.\n\nKyiv et ses partenaires européens demandaient une prolongation ; **Moscou a refusé**. Deux autres trêves de 48 heures sont prévues, pour le Nouvel An et pour le Noël orthodoxe du 7 janvier ; les sources ne donnent pas toutes les mêmes dates de début.",
+      "pour_comprendre": "La trêve de Noël est la première de trois pauses de 48 heures négociées avec les États-Unis pour les fêtes de fin d'année. Selon Al Jazeera, Moscou l'avait acceptée le 14 décembre, à la demande, d'après plusieurs informations, de Donald Trump, et l'avait liée au respect de la trêve par l'Ukraine.\n\nLa Russie occupe environ **20 % du territoire ukrainien**, et les négociations américaines pour une paix durable avancent peu, selon Al Jazeera et la BBC.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Kiev : des explosions une heure après la fin de la trêve de Noël entre la Russie et l'Ukraine",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-fin-de-la-treve-de-noel-apres-48-heures-de-calme-relatif-sur-le-front-20261225",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "BBC — Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+          "date": "2026-12-25"
+        },
+        {
+          "nom": "Al Jazeera — Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-25T23:12:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-ukraine-fin-treve.jpg",
+        "legende": "Le clocher de la Laure des Grottes, à Kyiv, de nuit, en 2014 (photo d'illustration)",
+        "credit": "Photo : Benoît Prieur / Wikimedia Commons",
+        "licence": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Great_Lavra_Belltower_at_night_(Kyiv)_2014.jpg",
+        "cadrage": 0.3
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-28-bangladesh-hasina-retour",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 2,
+      "titre": "Bangladesh : Sheikh Hasina, condamnée à mort, dit s'être vu refuser l'entrée dans le pays",
+      "chapo": "L'ex-Première ministre, réfugiée en Inde depuis 2024, a parlé depuis le poste-frontière de Petrapole. Le procureur du tribunal qui l'a condamnée assure qu'elle serait exécutée si elle rentrait.",
+      "resume": "Vêtue d'un sari vert, Sheikh Hasina, 79 ans, a fait lundi 28 décembre sa **première apparition publique en plus de deux ans**, au poste-frontière de Petrapole, côté indien. Elle dit vouloir rentrer « rétablir la démocratie » : « Le pays est dans une situation bien pire aujourd'hui qu'au moment de mon départ. »\n\nPeu après, elle a affirmé que les autorités de Dacca lui refusaient l'entrée : « C'est mon pays. Mon père a libéré le pays. » Elle dit que le portail a été verrouillé et que des camions et des conteneurs bloquaient le passage.\n\nElle a fui en Inde en août 2024, après le renversement de son gouvernement par un **soulèvement mené par des étudiants**. Elle a depuis été condamnée à mort au Bangladesh.\n\nAminul Islam, procureur général du Tribunal pénal international du Bangladesh, a prévenu : « Si elle vient au Bangladesh, nous l'exécuterons. »\n\nL'annonce de son retour a déclenché des violences entre factions rivales : **au moins 26 morts depuis novembre**, selon la police et des organisations de défense des droits humains. Deux personnes ont encore été tuées lundi 28 décembre à Narail, près de la frontière, selon un policier.",
+      "pour_comprendre": "Sheikh Hasina a dirigé le Bangladesh pendant des années. Son parti, la Ligue Awami, est actuellement interdit dans le pays, et des milliers de ses partisans ont été arrêtés.\n\nL'Inde, voisine du Bangladesh, l'accueille depuis 2024.",
+      "citations": [
+        {
+          "texte": "Si elle vient au Bangladesh, nous l’exécuterons",
+          "auteur": "Aminul Islam, procureur général du Tribunal pénal international du Bangladesh",
+          "source": {
+            "nom": "Le Figaro — « Qu'elle vienne » : menacée d'exécution au Bangladesh, la « Bégum de fer » filmée à un poste-frontière avec l'Inde",
+            "url": "https://www.lefigaro.fr/international/qu-elle-vienne-menacee-d-execution-au-bangladesh-la-begum-de-fer-filmee-a-un-poste-frontiere-avec-l-inde-20261228",
+            "date": "2026-12-28"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — L'ex-Première ministre bangladaise Sheikh Hasina dit s'être vu refuser l'entrée dans le pays",
+          "url": "https://www.franceinfo.fr/monde/bangladesh/l-ex-premiere-ministre-bangladaise-dit-s-etre-vue-refuser-l-entree-dans-le-pays_8346821.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Le Figaro — « Qu'elle vienne » : menacée d'exécution au Bangladesh, la « Bégum de fer » filmée à un poste-frontière avec l'Inde",
+          "url": "https://www.lefigaro.fr/international/qu-elle-vienne-menacee-d-execution-au-bangladesh-la-begum-de-fer-filmee-a-un-poste-frontiere-avec-l-inde-20261228",
+          "date": "2026-12-28"
+        }
+      ],
+      "publie_le": "2026-12-28T10:59:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-bangladesh-hasina-retour.jpg",
+        "legende": "Sheikh Hasina à Gopalganj, en février 2023",
+        "credit": "Photo : DelwarHossain / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_in_2023.jpg",
+        "cadrage": 0.25
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-28-allemagne-leverkusen-immeuble",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 3,
+      "titre": "Allemagne : un immeuble s'effondre à Leverkusen, un mort et onze personnes recherchées",
+      "chapo": "L'immeuble de quatre étages s'est effondré dans la nuit après un incendie et des explosions. La cause n'est pas connue.",
+      "resume": "Vers 3 h 30 lundi 28 décembre, un immeuble de quatre étages **s'est effondré à Leverkusen**, dans l'ouest de l'Allemagne. Plusieurs riverains avaient appelé les secours pour signaler des explosions, selon le quotidien Bild cité par Le Figaro.\n\nUne personne a été sauvée des décombres, une autre a été retrouvée morte. **Onze personnes sont portées disparues**, a indiqué la ville. Quinze personnes habitent l'immeuble, mais trois étaient absentes, d'après les médias allemands.\n\nLes secouristes n'ont pas pu commencer tout de suite les recherches : des flammes jaillissaient encore des décombres. Environ 300 d'entre eux dégagent maintenant les débris à la main, avec des chiens et un drone. Une excavatrice soulève aussi des gravats.\n\nLes bâtiments voisins, menacés, ont été évacués par précaution, selon le ministre de l'Intérieur de la région. La ville a ouvert une cellule de crise et un numéro de téléphone pour les proches.",
+      "pour_comprendre": "Leverkusen est une ville de l'ouest de l'Allemagne. La mairie n'a donné aucune cause : une enquête devra l'établir.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Un immeuble s'effondre en Allemagne, un mort et une dizaine de personnes portées disparues",
+          "url": "https://www.franceinfo.fr/monde/europe/allemagne/un-immeuble-s-effondre-en-allemagne-onze-personnes-portees-disparues_8346791.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Allemagne : un mort et plusieurs personnes portées disparues après l'effondrement d'un immeuble",
+          "url": "https://www.lefigaro.fr/international/allemagne-un-mort-et-plusieurs-personnes-portees-disparues-apres-l-effondrement-d-un-immeuble-20261228",
+          "date": "2026-12-28"
+        }
+      ],
+      "publie_le": "2026-12-28T09:38:00+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Leverkusen, Allemagne",
+        "lat": 51.03,
+        "lon": 6.98,
+        "zoom": 8
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-27-osce-presidences-accord",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "positif": true,
+      "titre": "OSCE : les 57 pays s'accordent sur les présidences des quatre prochaines années",
+      "chapo": "Réunis à Vienne samedi 26 décembre, les États membres ont approuvé un calendrier qui évite une paralysie de l'organisation. L'accord doit encore passer une procédure de silence de cinq jours.",
+      "resume": "Samedi 26 décembre, à Vienne, le Conseil permanent de l'OSCE a approuvé **les présidences des quatre prochaines années** : la Norvège en 2027, l'Azerbaïdjan en 2028, l'Autriche en 2029 et l'Arménie en 2030. Le ministre suisse des Affaires étrangères, Ignazio Cassis, l'a annoncé sur X.\n\nLe texte est soumis à une « procédure de silence » de cinq jours : **il sera adopté le 31 décembre** si aucun des 57 pays membres ne s'y oppose. Le mandat de la Suisse prend fin le 31 décembre.\n\nLes États n'avaient pas réussi à s'entendre en novembre, ni début décembre à Lugano. Selon Al Jazeera, la Géorgie bloquait : elle s'est ralliée le 26 décembre après avoir obtenu un groupe de travail sur une rotation alphabétique des futures présidences. La Russie aurait soutenu le paquet, selon la même source.\n\nL'accord est donc **provisoire tant que le délai n'est pas écoulé**. Une chercheuse citée par Al Jazeera juge que l'organisation reste en « mode survie » (traduction).",
+      "pour_comprendre": "L'Organisation pour la sécurité et la coopération en Europe (OSCE) compte 57 pays. C'est l'un des rares forums où la Russie siège aux côtés de l'Ukraine et des pays occidentaux. Ses décisions se prennent **par consensus** : un seul pays peut tout bloquer.\n\nChaque année, un pays en assure la présidence. Sans successeur à la Suisse, l'organisation risquait de se retrouver sans direction au 1er janvier.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "20 Minutes — Un accord trouvé sur les prochaines présidences de l'OSCE",
+          "url": "https://www.20minutes.fr/monde/4272167-20261226-suisse-annonce-accord-trouve-prochaines-presidences-osce",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "Al Jazeera — How Europe's security organisation narrowly avoided a breakdown",
+          "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-26T22:22:36+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-osce-presidences-accord.jpg",
+        "legende": "Le siège de l'OSCE, au palais de la Hofburg, à Vienne, en 2014",
+        "credit": "Photo : Ank Kumar / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:OSCE_Headquarters_at_The_Hofburg%2C_Vienna_(_Ank_Kumar%2C_Infosys)_02.jpg",
+        "cadrage": 0.25
+      },
+      "nouveau": false
+    }
+  ]
+}
