@@ -1,0 +1,521 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-28-1955",
+  "creneau": "1955",
+  "publie_le": "2026-12-28T19:40:00+01:00",
+  "titre_edition": "Le point du soir",
+  "notification": {
+    "titre": "Poutine admet l'erreur d'un missile",
+    "texte": "Il parle d'une défaillance technique, selon la Finlande. Le missile avait été abattu le 23 décembre.",
+    "presidentielle": "Le candidat de Nouvelle Énergie propose un mandat de sept ans, renouvelable une fois.",
+    "monde": "Il parle d'une défaillance technique, selon la Finlande. Le missile avait été abattu le 23 décembre."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-28-1955-1",
+      "rubrique": "monde",
+      "titre": "Poutine admet l'erreur d'un missile",
+      "texte": "Il parle d'une défaillance technique, selon la Finlande. Le missile avait été abattu le 23 décembre.",
+      "article_id": "2026-12-28-finlande-missile-kh101"
+    },
+    {
+      "id": "2026-12-28-1955-2",
+      "rubrique": "presidentielle",
+      "titre": "Lisnard veut rétablir le septennat",
+      "texte": "Le candidat de Nouvelle Énergie propose un mandat de sept ans, renouvelable une fois.",
+      "article_id": "2026-12-28-lisnard-institutions"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Cuba : Trump évoque des négociations",
+      "texte": "Après les frappes sur La Havane, Donald Trump parle d'un « succès total » et d'une « courte période » pour négocier. Il menace d'une attaque « dévastatrice » en cas de riposte. Cuba nie avoir des armes offensives.",
+      "article_id": "2026-12-28-cuba-frappes-americaines",
+      "date": "2026-12-28T17:40:00+01:00"
+    },
+    {
+      "titre": "Lisnard veut rétablir le septennat",
+      "texte": "Dans un entretien au Grand Continent, le candidat de Nouvelle Énergie promet un mandat de sept ans, renouvelable une fois, des référendums plus fréquents et un gouvernement « largement par ordonnances » dès l'été 2027.",
+      "article_id": "2026-12-28-lisnard-institutions",
+      "date": "2026-12-28T17:01:15+01:00"
+    },
+    {
+      "titre": "Finlande : Poutine admet l'erreur d'un missile",
+      "texte": "Le président russe reconnaît qu'un missile russe est entré dans l'espace aérien finlandais, par « défaillance technique ». Alexander Stubb dit avoir reçu des excuses de Vladimir Poutine.",
+      "article_id": "2026-12-28-finlande-missile-kh101",
+      "date": "2026-12-28T17:34:40+01:00"
+    },
+    {
+      "titre": "Soudan : l'ONU craint un conflit régional",
+      "texte": "Antonio Guterres demande l'arrêt des attaques de paramilitaires depuis l'Éthiopie. Khartoum accuse Addis-Abeba, qui dément ; près de 5 000 personnes ont fui Gallabat le 25 décembre, selon l'OIM.",
+      "article_id": "2026-12-28-soudan-frontiere-ethiopie",
+      "date": "2026-12-28T19:19:00+01:00"
+    },
+    {
+      "titre": "Cuba : cinq candidats condamnent l'attaque",
+      "texte": "Glucksmann, Mélenchon, Roussel, Philippe et Villepin demandent à la France de réagir après les frappes américaines sur La Havane, lundi 28 décembre.",
+      "article_id": "2026-12-28-cuba-reactions-candidats",
+      "date": "2026-12-28T11:15:25+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-28-cuba-reactions-candidats",
+      "rubrique": "campagne",
+      "importance": 1,
+      "titre": "Frappes américaines sur Cuba : les candidats à la présidentielle condamnent l'attaque",
+      "chapo": "Raphaël Glucksmann, Jean-Luc Mélenchon, Fabien Roussel, Édouard Philippe et Dominique de Villepin dénoncent les frappes annoncées lundi 28 décembre par Donald Trump. Tous demandent à la France de réagir.",
+      "resume": "Les premières explosions venaient d'être entendues à La Havane quand les réactions sont tombées sur X. LCP relève que cinq candidats à la présidentielle **condamnent sans ambiguïté la frappe américaine**, de la gauche à la droite.\n\nRaphaël Glucksmann, candidat du Parti socialiste et de Place publique, écrit : « La dictature castriste est détestable, mais cette attaque américaine, fondée sur aucune menace imminente, ni aucune forme de légalité, est inacceptable. » Il y voit une preuve que « nous ne pouvons pas dépendre de Washington pour notre sécurité ».\n\nJean-Luc Mélenchon, candidat de La France insoumise, parle d'une « nouvelle agression militaire » et demande que la France « s'avance à l'ONU pour faire stopper l'agression ». Fabien Roussel, candidat du Parti communiste, dénonce une « folie meurtrière » : « La France doit agir immédiatement. »\n\nÀ droite et au centre, Édouard Philippe juge qu'il s'agit d'une **« violation flagrante du droit international »**. Il veut que la France, membre permanent du Conseil de sécurité de l'ONU, condamne la frappe et saisisse le Conseil.\n\nDominique de Villepin écrit que l'attaque « n'a pas la moindre légalité, ni la moindre légitimité, ni la moindre utilité ». Il ajoute qu'elle est aussi contraire au droit américain, qui fait du Congrès le seul maître de la paix et de la guerre, selon lui.\n\nLes députés insoumis annoncent une **délégation au rassemblement de soutien au peuple cubain**, lundi 28 décembre à Paris, place de la République. Le Parti communiste appelle aussi à s'y rendre.",
+      "pour_comprendre": "Donald Trump a annoncé lundi 28 décembre une frappe « de précision » sur un site militaire et un chantier naval du port de La Havane. Washington fait pression depuis des semaines pour que le gouvernement cubain quitte le pouvoir.\n\nLe **Conseil de sécurité** de l'ONU compte cinq membres permanents, dont la France.",
+      "citations": [
+        {
+          "texte": "La dictature castriste est détestable, mais cette attaque américaine, fondée sur aucune menace imminente, ni aucune forme de légalité, est inacceptable",
+          "auteur": "Raphaël Glucksmann",
+          "source": {
+            "nom": "LCP — « Attaque unilatérale », « folie meurtrière », « crime » : la classe politique française condamne l'attaque américaine contre Cuba",
+            "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "texte": "On peut tourner les choses comme on veut. L’attaque américaine unilatérale sur La Havane n’a pas la moindre légalité, ni la moindre légitimité, ni la moindre utilité",
+          "auteur": "Dominique de Villepin",
+          "source": {
+            "nom": "LCP — « Attaque unilatérale », « folie meurtrière », « crime » : la classe politique française condamne l'attaque américaine contre Cuba",
+            "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+            "date": "2026-12-28"
+          }
+        }
+      ],
+      "candidats": [
+        "raphael-glucksmann",
+        "jean-luc-melenchon",
+        "fabien-roussel",
+        "edouard-philippe",
+        "dominique-de-villepin"
+      ],
+      "dossiers": [
+        "cuba-venezuela"
+      ],
+      "sources": [
+        {
+          "nom": "LCP — « Attaque unilatérale », « folie meurtrière », « crime » : la classe politique française condamne l'attaque américaine contre Cuba",
+          "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — « Attaque inacceptable », « énième violation du droit international »… La gauche appelle Paris et l'UE à condamner l'attaque américaine contre Cuba",
+          "url": "https://www.lefigaro.fr/international/attaque-inacceptable-enieme-violation-du-droit-international-la-gauche-appelle-paris-et-l-ue-a-condamner-l-attaque-americaine-contre-cuba-20261228",
+          "date": "2026-12-28"
+        }
+      ],
+      "publie_le": "2026-12-28T11:15:25+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-28-lisnard-institutions",
+      "rubrique": "programme",
+      "importance": 2,
+      "titre": "David Lisnard veut rétablir le septennat et gouverner « largement par ordonnances »",
+      "chapo": "Dans un entretien publié par Le Grand Continent, le candidat de Nouvelle Énergie détaille sa conception du pouvoir : mandat de sept ans, référendums plus fréquents, lois d'habilitation dès l'été 2027.",
+      "resume": "Dans un entretien-fleuve publié lundi 28 décembre par Le Grand Continent, **David Lisnard promet de rétablir le septennat**, « renouvelable une fois ». Le maire de Cannes, candidat de Nouvelle Énergie, juge que le quinquennat « a dénaturé la présidence ». C'est le dernier d'une série de six entretiens avec les principaux candidats.\n\nIl veut en finir avec l'« hyperprésidentialisme » : « Le Président n’a pas à avoir réponse à tout. » C'est au Premier ministre, dit-il, de gouverner. Le Président doit « incarner la nation », sans que son rôle soit « monarchique ».\n\n**Il gouvernerait « largement par ordonnances »** : « Je gouvernerai largement par ordonnances, comme l’a fait le Général, dès l’été 2027, et les lois d’habilitation sont en préparation. » Il ne s'interdit aucun outil de la Constitution, dont le 49.3, rapporte LCP.\n\nIl promet aussi des référendums : « Il n’est pas normal que la France n’ait connu aucun référendum depuis vingt et un ans, et j’y recourrai. » Il veut élargir l'article 11 pour que **toute loi ordinaire puisse être soumise au référendum**, et favoriser le référendum d'initiative populaire.\n\nSur la cohabitation, il estime que les Français ne se déjugeront pas quelques jours après la présidentielle. Si les législatives lui donnaient tort, « j’en tirerais toutes les conséquences, dans un esprit gaullien », sans dire explicitement qu'il démissionnerait, note LCP.",
+      "pour_comprendre": "Le président de la République est élu pour **cinq ans** (le quinquennat). Le septennat est un mandat de sept ans.\n\nUne ordonnance est un texte pris par le gouvernement dans un domaine qui relève normalement de la loi, après que le Parlement l'y a autorisé par une loi d'habilitation. L'article 49.3 permet au gouvernement de faire adopter un texte sans vote, sauf si une motion de censure le renverse. Une cohabitation, c'est un président et une majorité à l'Assemblée de camps opposés.",
+      "citations": [
+        {
+          "texte": "Je gouvernerai largement par ordonnances, comme l’a fait le Général, dès l’été 2027, et les lois d’habilitation sont en préparation.",
+          "auteur": "David Lisnard",
+          "source": {
+            "nom": "Le Grand Continent — Comment David Lisnard veut présider la France. Entretien exclusif",
+            "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+            "date": "2026-12-28"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Grand Continent — Comment David Lisnard veut présider la France. Entretien exclusif",
+          "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "LCP — « Moins de lois », recours « large » aux ordonnances : David Lisnard précise sa vision de l'exercice du pouvoir",
+          "url": "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l",
+          "date": "2026-12-28"
+        }
+      ],
+      "publie_le": "2026-12-28T17:01:15+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-27-riner-meeting-guadeloupe",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Teddy Riner tient son premier meeting en Guadeloupe et promet un plan de l'eau sur cinq ans",
+      "chapo": "Samedi 26 décembre, le judoka candidat à la présidentielle s'est adressé à plus de 400 personnes aux Abymes. Il a défendu sa candidature, après des débuts de campagne difficiles.",
+      "resume": "Samedi 26 décembre, aux Abymes, en Guadeloupe, **Teddy Riner a tenu son premier meeting de campagne** devant plus de 400 personnes, selon l'AFP reprise par Le Figaro et selon 20 Minutes. Il a commencé son discours par quelques mots en créole.\n\nSur les critiques visant sa candidature, il a lancé : « Est-ce que je dois m'excuser d'être noir, sportif et d'avoir réussi ? », rapporte 20 Minutes. Ce sont les applaudissements les plus nourris de la soirée, d'après le journal.\n\nIl a promis « une France qui n'oublie aucun de ses territoires et encore moins les territoires ultramarins ». Sur l'eau, il propose **un plan de l'eau sur cinq ans dès le début du quinquennat**, selon Outre-mer La 1ère : un partenariat entre l'État et des entreprises françaises, sous maîtrise publique.\n\nDans la salle, les avis sont partagés. Lucilla Edgard, 60 ans, se dit « encore plus » convaincue. Diandra Chatelard, 27 ans, n'a pas choisi son candidat et aurait aimé qu'il aille « un peu plus en profondeur » sur ses propositions.\n\nLe candidat est **sous la barre des 2 % d'intentions de vote** dans les sondages, selon 20 Minutes et Le Figaro. Il poursuit sa campagne lundi 28 décembre en Martinique, puis mardi 29 décembre en Guyane.",
+      "pour_comprendre": "Teddy Riner, champion olympique de judo, s'est déclaré candidat à la présidentielle début novembre 2026. Sa famille est originaire de Guadeloupe, un archipel des Antilles françaises où l'accès à l'eau potable et le coût de la vie sont des sujets de tension.\n\nUn **premier meeting** est un test : il montre si un candidat sait rassembler du monde et organiser une campagne. Celui-ci a eu lieu à moins de quatre mois du premier tour, prévu le **11 avril 2027**. Pour se présenter, il faut réunir **500 parrainages** d'élus.",
+      "citations": [],
+      "candidats": [
+        "teddy-riner"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — En Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting",
+          "url": "https://www.lefigaro.fr/politique/en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting-20261227",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "Outre-mer La 1ère — Présidentielle 2027 : Teddy Riner relance sa campagne en Guadeloupe et fait de l'eau sa priorité pour le territoire",
+          "url": "https://la1ere.franceinfo.fr/guadeloupe/presidentielle-2027-teddy-riner-relance-sa-campagne-en-guadeloupeet-fait-de-l-eau-sa-priorite-pour-le-territoire-1770959.html",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "20 Minutes — Teddy Riner défend son parcours et relance sa campagne en Guadeloupe",
+          "url": "https://www.20minutes.fr/politique/4272189-20261227-presidentielle-2027-dois-excuser-etre-noir-sportif-avoir-reussi-interroge-riner-guadeloupe",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-27T10:48:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-27-glucksmann-menace-russe",
+      "rubrique": "campagne",
+      "importance": 3,
+      "titre": "Glucksmann met en garde contre les candidats qui « soumettront » la France à Poutine",
+      "chapo": "Après des incidents aériens en Finlande, le candidat de Place publique vise, sans les nommer, ceux qu'il juge trop proches de Moscou. Les Écologistes demandent à l'Europe de renforcer son réarmement.",
+      "resume": "« Alors que la guerre menace, la France ne peut pas se donner à des candidats qui la soumettront à Poutine. » Dimanche 27 décembre, sur X, **Raphaël Glucksmann a mis en garde** contre ces candidats à la présidentielle.\n\nIl ne nomme personne. Pour franceinfo et 20 Minutes, il fait allusion à Marine Le Pen et à Jean-Luc Mélenchon, que leurs opposants accusent régulièrement de complaisance envers le Kremlin. Ces deux sources ne rapportent pas de réaction de leur part.\n\nIl réagit à des incidents en Finlande. Un avion militaire russe est soupçonné d'avoir violé l'espace aérien finlandais **vendredi 25 décembre au soir**, au large de Porvoo. Mercredi 23 décembre, un objet a été abattu dans le centre du pays : « très probablement » un missile de croisière russe chargé d'explosifs, selon Helsinki.\n\nDans un communiqué, **Les Écologistes appellent l'Europe à renforcer son réarmement**. Ils proposent « la création d'un commandement militaire intégré européen sous la tutelle du Conseil de l'Union ».\n\nLe parti de Marine Tondelier s'est rallié à Jean-Luc Mélenchon. Leur accord de coalition de mi-décembre prévoit « une sortie graduelle » de l'Otan, en commençant par son commandement intégré.",
+      "pour_comprendre": "Raphaël Glucksmann, député européen et cofondateur de Place publique, est candidat à la présidentielle. Les Écologistes, le parti de Marine Tondelier, soutiennent Jean-Luc Mélenchon depuis leur accord de coalition de mi-décembre.\n\nL'accord entre les deux partis prévoit de sortir d'abord du **commandement intégré** de l'Otan, puis de quitter l'organisation peu à peu, à mesure que la France bâtit avec ses partenaires européens des capacités de défense autonomes.",
+      "citations": [
+        {
+          "texte": "Alors que la guerre menace, la France ne peut pas se donner à des candidats qui la soumettront à Poutine.",
+          "auteur": "Raphaël Glucksmann",
+          "source": {
+            "nom": "franceinfo — Raphaël Glucksmann met en garde contre les candidats qui veulent « soumettre » la France à Poutine",
+            "url": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html",
+            "date": "2026-12-27"
+          }
+        }
+      ],
+      "candidats": [
+        "raphael-glucksmann",
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "marine-tondelier"
+      ],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Raphaël Glucksmann met en garde contre les candidats qui veulent « soumettre » la France à Poutine",
+          "url": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "20 Minutes — La mise en garde de Glucksmann et des Écologistes contre la Russie",
+          "url": "https://www.20minutes.fr/politique/4272213-20261227-menace-pese-europe-glucksmann-ecologistes-mettent-garde-contre-russie",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-27T15:46:34+01:00",
+      "nouveau": false
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-28-cuba-frappes-americaines",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 1,
+      "titre": "Cuba : après les frappes, Donald Trump évoque des négociations et menace d'une nouvelle attaque",
+      "chapo": "Depuis Mar-a-Lago, le président américain parle d'un « succès total » et d'une « courte période » pour négocier. Cuba nie posséder des armes offensives ; des élus américains demandent des comptes.",
+      "resume": "Lors d'une conférence de presse à Mar-a-Lago, en Floride, lundi 28 décembre, Donald Trump a jugé que les frappes sur le port de La Havane avaient été « un succès total ». Il a aussi dit que des discussions avaient commencé avec les dirigeants cubains dès dimanche 27 décembre au soir, et laissé **« une courte période » pour négocier**, rapporte Le Figaro.\n\nIl menace l'île d'une attaque « dévastatrice » en cas de riposte. Selon Al Jazeera, il a ajouté (traduction) : « Voyons ce qui se passe… Peut-être que ça s’effondre, nous n’avons pas à le faire, mais nous sommes prêts à y aller. Cuba sera libre. »\n\nWashington dit avoir visé un programme de drones et de missiles. **Des experts relèvent qu'aucune preuve n'a été présentée**, selon Al Jazeera. Le président cubain Miguel Diaz-Canel dément : Cuba n'a pas d'armes offensives destinées à frapper le territoire américain, et son ministre des Affaires étrangères, Bruno Rodriguez, dit qu'il n'y en avait pas sur le site visé.\n\nAux États-Unis, le chef des démocrates au Sénat, Chuck Schumer, affirme que ni lui ni le Congrès n'ont été consultés avant les frappes. Des élus demandent des comptes ; des membres de l'administration, dont le chef de cabinet de la Maison-Blanche Stephen Miller, soutiennent l'opération.\n\nDe Pékin à Moscou, de Paris à Berlin, de Téhéran à Mexico, **de nombreux pays ont dénoncé une violation du droit international**, selon franceinfo. Emmanuel Macron a demandé aux États-Unis de faire preuve de « retenue ». Le porte-parole du gouvernement allemand dit ne pas disposer d'éléments suffisants pour justifier l'attaque au regard du droit international.",
+      "pour_comprendre": "Cuba est une île communiste des Caraïbes, à 145 kilomètres de la Floride. Les États-Unis y appliquent un embargo depuis des décennies et réclament depuis des semaines le départ du gouvernement.\n\nDes signaux annonçaient une intervention : au moins 22 avions ravitailleurs repositionnés en Floride, selon une analyse de données de vol, et un navire américain avec quatre hélicoptères de combat au large des côtes.",
+      "citations": [
+        {
+          "texte": "Ces frappes ont été un succès total, à tous égards.",
+          "auteur": "Donald Trump",
+          "source": {
+            "nom": "Le Figaro — « Une courte période » pour négocier, attaque « dévastatrice » en cas de riposte… Ce qu'il faut retenir de la conférence de presse de Donald Trump sur Cuba",
+            "url": "https://www.lefigaro.fr/international/une-courte-periode-pour-negocier-attaque-devastatrice-en-cas-de-riposte-ce-qu-il-faut-retenir-de-la-conference-de-presse-de-donald-trump-sur-cuba-20261228",
+            "date": "2026-12-28"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro — « Une courte période » pour négocier, attaque « dévastatrice » en cas de riposte… Ce qu'il faut retenir de la conférence de presse de Donald Trump sur Cuba",
+          "url": "https://www.lefigaro.fr/international/une-courte-periode-pour-negocier-attaque-devastatrice-en-cas-de-riposte-ce-qu-il-faut-retenir-de-la-conference-de-presse-de-donald-trump-sur-cuba-20261228",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Al Jazeera — Did Cuba's missiles, drones really pose a threat to the US?",
+          "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Al Jazeera — 'Dangerous escalation': US members of Congress react to Trump striking Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "franceinfo — Iran, Russie, Mexique, Brésil, France… Les réactions politiques se succèdent après l'attaque des Etats-Unis à Cuba",
+          "url": "https://www.franceinfo.fr/monde/cuba/iran-russie-mexique-bresil-france-les-reactions-politiques-se-succedent-apres-l-attaque-des-etats-unis-a-cuba_8347154.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "franceinfo — Une installation militaire et un chantier naval visés par des chasseurs F-35… Ce que l'on sait des frappes américaines menées sur Cuba",
+          "url": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html",
+          "date": "2026-12-28"
+        }
+      ],
+      "publie_le": "2026-12-28T17:40:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-cuba-frappes-americaines.jpg",
+        "legende": "Des bateaux dans le port de La Havane, en 2015 (photo d'illustration)",
+        "credit": "Photo : Kate Perez / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Boats_in_Havana_Harbor%2C_Cuba.jpg"
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-28-finlande-missile-kh101",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Finlande : Vladimir Poutine reconnaît qu'un missile russe a violé l'espace aérien et invoque une « défaillance technique »",
+      "chapo": "Lors d'un appel demandé par le Kremlin, le président russe a admis la « responsabilité » de la Russie, selon Helsinki. Le missile Kh-101 avait été abattu le 23 décembre.",
+      "resume": "**Vladimir Poutine a reconnu la « responsabilité » de la Russie** lors d'un appel avec son homologue finlandais Alexander Stubb, lundi 28 décembre. Le missile de croisière Kh-101, abattu le 23 décembre à Pyhäjärvi, est entré dans l'espace aérien finlandais « en raison d'une erreur technique », selon lui.\n\nDevant des journalistes, le président russe a déclaré : « Je l’ai informé que cet incident était, bien entendu, involontaire. Il s’est produit en raison d’un dysfonctionnement technique qui a dévié le missile de sa trajectoire prévue. »\n\nSelon la présidence finlandaise, l'appel a eu lieu à l'initiative du Kremlin. Alexander Stubb affirme que Vladimir Poutine « a présenté ses excuses à la Finlande », un geste « très rare » de la part des autorités russes. Il a rappelé la « gravité » de l'intrusion et prévenu qu'« une telle situation ne devait plus jamais se reproduire ».\n\nLe missile avait été suivi pendant **35 minutes** par des chasseurs F/A-18 avant d'être abattu. Selon la police finlandaise, le 27 décembre, il se dirigeait vers un dépôt de munitions à Haapajärvi ; l'enquête sur les explosifs et la destination initiale se poursuit.\n\nL'incident, inédit depuis la Seconde Guerre mondiale selon franceinfo, avait été condamné par l'Otan et l'Union européenne. Le 25 décembre, Alexander Stubb disait que rien ne laissait penser à un acte délibéré visant la Finlande.",
+      "pour_comprendre": "La Finlande partage 1 340 kilomètres de frontière avec la Russie. Elle soutient l'Ukraine et a rejoint l'Otan en 2023. Cette année, elle a connu plusieurs incursions de drones.\n\nUn missile de croisière vole de façon continue jusqu'à sa cible, un peu comme un petit avion sans pilote.",
+      "citations": [
+        {
+          "texte": "Je l’ai informé que cet incident était, bien entendu, involontaire. Il s’est produit en raison d’un dysfonctionnement technique qui a dévié le missile de sa trajectoire prévue",
+          "auteur": "Vladimir Poutine",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Missile russe détruit en Finlande : Poutine reconnaît la «responsabilité» de la Russie et évoque une erreur technique",
+            "url": "https://www.lefigaro.fr/international/finlande-poutine-invoque-une-defaillance-technique-apres-l-incursion-d-un-missile-russe-20261228",
+            "date": "2026-12-28"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Missile russe détruit en Finlande : Poutine reconnaît la «responsabilité» de la Russie et évoque une erreur technique",
+          "url": "https://www.lefigaro.fr/international/finlande-poutine-invoque-une-defaillance-technique-apres-l-incursion-d-un-missile-russe-20261228",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "franceinfo — Vladimir Poutine reconnaît qu'un missile russe a bien violé l'espace aérien de la Finlande avant d'être abattu et défend la thèse d'une « défaillance technique »",
+          "url": "https://www.franceinfo.fr/monde/russie/vladimir-poutine-reconnait-qu-un-missile-russe-a-bien-viole-l-espace-aerien-de-la-finlande-avant-d-etre-abattu-et-defend-la-these-d-une-defaillance-technique_8347328.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "franceinfo — L'engin volant abattu en Finlande était bien un missile russe Kh-101, confirme l'enquête technique",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-engin-volant-abattu-en-finlande-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_8346299.html",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-28T17:34:40+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-finlande-missile-kh101.jpg",
+        "legende": "Deux F/A-18 finlandais derrière un avion ravitailleur, en Finlande, en juin 2025 (photo d'illustration)",
+        "credit": "Photo : U.S. Air Force photo by Senior Airman Christopher Campbell / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Atlantic_Trident_25-_100th_ARW_trains_with_Finnish_Air_Force_F-A-18s_(9123400).jpg",
+        "cadrage": 0.5
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-28-soudan-frontiere-ethiopie",
+      "rubrique": "monde",
+      "region": "Afrique",
+      "importance": 2,
+      "titre": "Soudan : le chef de l'ONU demande l'arrêt des « attaques transfrontalières » depuis l'Éthiopie",
+      "chapo": "Khartoum accuse l'Éthiopie d'avoir laissé des paramilitaires franchir sa frontière ; Addis-Abeba conteste. Des milliers de personnes ont fui les combats dans l'État de Gadarif.",
+      "resume": "Antonio Guterres a réclamé lundi 28 décembre **la « cessation immédiate »** des « attaques transfrontalières » au Soudan. Le secrétaire général de l'ONU se dit « vivement préoccupé » par des offensives terrestres et des frappes de drones des Forces de soutien rapide (FSR) dans l'est du pays, selon son porte-parole Stéphane Dujarric.\n\nIl met en garde contre les « conséquences dévastatrices » d'une « régionalisation accrue du conflit » pour les civils, et contre les menaces pour la paix dans toute la Corne de l'Afrique.\n\nLes combats ont éclaté le 25 décembre près de la ville frontalière de Gallabat, dans l'État de Gadarif. L'armée dit avoir repoussé une attaque des FSR ; les paramilitaires affirment contrôler la ville. Le poste-frontière a été fermé.\n\nSelon l'Organisation internationale pour les migrations, **4 975 personnes** ont fui Gallabat le 25 décembre.\n\nSamedi 26 décembre, le ministre soudanais des Affaires étrangères, Mohieldin Salem, a parlé d'une « déclaration de guerre » de l'Éthiopie. Dimanche 27 décembre, le Conseil de sécurité et de défense, réuni à Khartoum sous la présidence du chef de l'armée, Abdel Fattah al-Burhan, a déclaré l'Éthiopie État agresseur.\n\nÀ Addis-Abeba, Getachew Reda, conseiller du Premier ministre Abiy Ahmed, assure que les FSR n'ont pas attaqué depuis le territoire éthiopien. Il reconnaît leur présence passée dans le pays, qu'il attribue à des frontières poreuses.",
+      "pour_comprendre": "Depuis avril 2023, l'armée du général Abdel Fattah al-Burhan affronte les FSR du général Mohamed Hamdan Daglo, dit « Hemetti ». Le pays compte plus de 8,5 millions de déplacés, selon le HCR (novembre 2026).\n\nGadarif est un État de l'est du Soudan, frontalier de l'Éthiopie.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "soudan"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Le chef de l'ONU demande la « cessation immédiate » des « attaques transfrontalières » au Soudan",
+          "url": "https://www.franceinfo.fr/monde/afrique/soudan/le-chef-de-l-onu-demande-la-cessation-immediate-des-attaques-transfrontalieres-au-soudan_8347526.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Al Jazeera — Thousands flee Sudan's Gallabat as army, RSF battle near Ethiopia border",
+          "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-28T19:19:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-soudan-frontiere-ethiopie.jpg",
+        "legende": "Des réfugiés soudanais font enregistrer leur aide alimentaire à Adré, au Tchad, en janvier 2025 (photo d'illustration)",
+        "credit": "Photo : Foreign, Commonwealth & Development Office / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Foreign_Secretary_David_Lammy_meets_Sudanese_refugees_in_Chad_in_the_border_town_of_Adre_on_24_January_2025_-_15.jpg"
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-27-liban-frappe-chef-hezbollah",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Liban : le Hezbollah confirme la mort de son chef militaire ; trois explosions dans la banlieue sud de Beyrouth",
+      "chapo": "Le mouvement jure de poursuivre le combat après la frappe israélienne qui a tué son chef militaire. Dans la nuit, des explosions ont touché la banlieue sud de Beyrouth ; Israël dément toute frappe.",
+      "resume": "Samedi 26 décembre au soir, **une frappe israélienne a touché un appartement de Dohat al-Hoss**, juste au sud de Beyrouth. Un journaliste de l'AFP a vu de la fumée s'échapper de la façade éventrée d'un immeuble.\n\nL'armée israélienne a dit avoir visé Bilal Abou Issa, qu'elle présente comme le chef d'état-major du Hezbollah, « afin d'éliminer une menace immédiate ». Dimanche 27 décembre, **le Hezbollah a confirmé la mort de son chef militaire**. Son communiqué le nomme Mohammed Ali Charaf, dit « Hajj Abou Issa » : c'est le même homme, connu sous son nom de guerre.\n\nC'est, d'après Israël, le troisième chef militaire du Hezbollah tué depuis octobre 2023. C'est **la première frappe aussi près de Beyrouth** depuis que Gadi Eisenkot est Premier ministre d'Israël ; la précédente remontait au 14 juin.\n\nDimanche 27 décembre, **l'armée israélienne a frappé le village de Nabi Chit**, dans l'est du Liban, près de la frontière syrienne, après un ordre d'évacuation : le premier de ce type depuis septembre, selon franceinfo et l'agence libanaise ANI. Beyrouth y voit une violation de l'accord avec Israël, et le président libanais dénonce une « dangereuse escalade », selon Le Figaro (avec l'AFP).\n\nLe Hezbollah avait suspendu le blocage des routes vers l'aéroport de Beyrouth, selon franceinfo, le temps des funérailles. Dimanche 27 décembre au soir, ses partisans ont de nouveau bloqué d'importantes routes de la capitale, selon Le Figaro (avec l'AFP).\n\nDans la nuit de dimanche 27 à lundi 28 décembre, **trois explosions ont secoué la banlieue sud de Beyrouth** vers 1 h 20, selon l'AFP ; un immeuble a pris feu. L'armée israélienne dit n'avoir mené aucune frappe à Beyrouth. Le député Ibrahim Moussaoui, affilié au Hezbollah, parle d'une « réaction chimique » dans une usine de chaussures et dit qu'il n'y a eu « ni blessés, ni frappes aériennes ».",
+      "pour_comprendre": "Le Hezbollah est un mouvement chiite libanais armé et soutenu par l'Iran. Il a ouvert un front contre Israël en octobre 2023, en soutien au Hamas. Un cessez-le-feu avait été conclu en novembre 2024, puis les combats ont repris en mars 2026.\n\nIsraël, le Liban et les États-Unis ont convenu en juin d'un cadre de cessez-le-feu : **désarmement du Hezbollah** et retrait progressif des troupes israéliennes du sud du Liban. Le Hezbollah le rejette ; Israël occupe encore des dizaines de villages.\n\nSelon le ministère libanais de la Santé, au moins 4 390 personnes ont été tuées au Liban par des attaques israéliennes depuis mars, sans distinction entre civils et combattants.\n\nUne chercheuse du centre Stimson, interrogée par la BBC, rappelle que l'Iran avait promis de répondre à toute attaque visant des responsables du Hezbollah ; on ne sait pas s'il le fera.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne à Beyrouth",
+          "url": "https://www.lefigaro.fr/international/le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne-au-sud-de-beyrouth-20261227",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "BBC — Hezbollah's top military commander killed in Israeli air strike",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "Al Jazeera — Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "franceinfo — L'armée israélienne frappe un village de l'est du Liban après un ordre d'évacuation",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/l-armee-israelienne-ordonne-l-evacuation-d-un-secteur-de-l-est-du-liban_8345822.html",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Liban : trois explosions ébranlent la banlieue sud de Beyrouth, un immeuble en flammes",
+          "url": "https://www.lefigaro.fr/international/liban-trois-explosions-ebranlent-la-banlieue-sud-de-beyrouth-un-immeuble-en-flammes-20261228",
+          "date": "2026-12-28"
+        }
+      ],
+      "publie_le": "2026-12-28T03:29:25+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-liban-frappe-chef-hezbollah.jpg",
+        "legende": "Des immeubles de Beyrouth, au Liban, en 2019 (photo d'illustration)",
+        "credit": "Photo : Laura C Ellis / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Beirut_skyline_from_O_Monot_hotel.jpg"
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-28-bangladesh-hasina-retour",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 2,
+      "titre": "Bangladesh : Sheikh Hasina, condamnée à mort, dit s'être vu refuser l'entrée dans le pays",
+      "chapo": "L'ex-Première ministre, réfugiée en Inde depuis 2024, a parlé depuis le poste-frontière de Petrapole. Le procureur du tribunal qui l'a condamnée assure qu'elle serait exécutée si elle rentrait.",
+      "resume": "Vêtue d'un sari vert, Sheikh Hasina, 79 ans, a fait lundi 28 décembre sa **première apparition publique en plus de deux ans**, au poste-frontière de Petrapole, côté indien. Elle dit vouloir rentrer « rétablir la démocratie » : « Le pays est dans une situation bien pire aujourd'hui qu'au moment de mon départ. »\n\nPeu après, elle a affirmé que les autorités de Dacca lui refusaient l'entrée : « C'est mon pays. Mon père a libéré le pays. » Elle dit que le portail a été verrouillé et que des camions et des conteneurs bloquaient le passage.\n\nElle a fui en Inde en août 2024, après le renversement de son gouvernement par un **soulèvement mené par des étudiants**. Elle a depuis été condamnée à mort au Bangladesh.\n\nAminul Islam, procureur général du Tribunal pénal international du Bangladesh, a prévenu : « Si elle vient au Bangladesh, nous l'exécuterons. »\n\nL'annonce de son retour a déclenché des violences entre factions rivales : **au moins 26 morts depuis novembre**, selon la police et des organisations de défense des droits humains. Deux personnes ont encore été tuées lundi 28 décembre à Narail, près de la frontière, selon un policier.",
+      "pour_comprendre": "Sheikh Hasina a dirigé le Bangladesh pendant des années. Son parti, la Ligue Awami, est actuellement interdit dans le pays, et des milliers de ses partisans ont été arrêtés.\n\nL'Inde, voisine du Bangladesh, l'accueille depuis 2024.",
+      "citations": [
+        {
+          "texte": "Si elle vient au Bangladesh, nous l’exécuterons",
+          "auteur": "Aminul Islam, procureur général du Tribunal pénal international du Bangladesh",
+          "source": {
+            "nom": "Le Figaro — « Qu'elle vienne » : menacée d'exécution au Bangladesh, la « Bégum de fer » filmée à un poste-frontière avec l'Inde",
+            "url": "https://www.lefigaro.fr/international/qu-elle-vienne-menacee-d-execution-au-bangladesh-la-begum-de-fer-filmee-a-un-poste-frontiere-avec-l-inde-20261228",
+            "date": "2026-12-28"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — L'ex-Première ministre bangladaise Sheikh Hasina dit s'être vu refuser l'entrée dans le pays",
+          "url": "https://www.franceinfo.fr/monde/bangladesh/l-ex-premiere-ministre-bangladaise-dit-s-etre-vue-refuser-l-entree-dans-le-pays_8346821.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Le Figaro — « Qu'elle vienne » : menacée d'exécution au Bangladesh, la « Bégum de fer » filmée à un poste-frontière avec l'Inde",
+          "url": "https://www.lefigaro.fr/international/qu-elle-vienne-menacee-d-execution-au-bangladesh-la-begum-de-fer-filmee-a-un-poste-frontiere-avec-l-inde-20261228",
+          "date": "2026-12-28"
+        }
+      ],
+      "publie_le": "2026-12-28T10:59:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-bangladesh-hasina-retour.jpg",
+        "legende": "Sheikh Hasina à Gopalganj, en février 2023",
+        "credit": "Photo : DelwarHossain / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_in_2023.jpg",
+        "cadrage": 0.25
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-27-osce-presidences-accord",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "positif": true,
+      "titre": "OSCE : les 57 pays s'accordent sur les présidences des quatre prochaines années",
+      "chapo": "Réunis à Vienne samedi 26 décembre, les États membres ont approuvé un calendrier qui évite une paralysie de l'organisation. L'accord doit encore passer une procédure de silence de cinq jours.",
+      "resume": "Samedi 26 décembre, à Vienne, le Conseil permanent de l'OSCE a approuvé **les présidences des quatre prochaines années** : la Norvège en 2027, l'Azerbaïdjan en 2028, l'Autriche en 2029 et l'Arménie en 2030. Le ministre suisse des Affaires étrangères, Ignazio Cassis, l'a annoncé sur X.\n\nLe texte est soumis à une « procédure de silence » de cinq jours : **il sera adopté le 31 décembre** si aucun des 57 pays membres ne s'y oppose. Le mandat de la Suisse prend fin le 31 décembre.\n\nLes États n'avaient pas réussi à s'entendre en novembre, ni début décembre à Lugano. Selon Al Jazeera, la Géorgie bloquait : elle s'est ralliée le 26 décembre après avoir obtenu un groupe de travail sur une rotation alphabétique des futures présidences. La Russie aurait soutenu le paquet, selon la même source.\n\nL'accord est donc **provisoire tant que le délai n'est pas écoulé**. Une chercheuse citée par Al Jazeera juge que l'organisation reste en « mode survie » (traduction).",
+      "pour_comprendre": "L'Organisation pour la sécurité et la coopération en Europe (OSCE) compte 57 pays. C'est l'un des rares forums où la Russie siège aux côtés de l'Ukraine et des pays occidentaux. Ses décisions se prennent **par consensus** : un seul pays peut tout bloquer.\n\nChaque année, un pays en assure la présidence. Sans successeur à la Suisse, l'organisation risquait de se retrouver sans direction au 1er janvier.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "20 Minutes — Un accord trouvé sur les prochaines présidences de l'OSCE",
+          "url": "https://www.20minutes.fr/monde/4272167-20261226-suisse-annonce-accord-trouve-prochaines-presidences-osce",
+          "date": "2026-12-26"
+        },
+        {
+          "nom": "Al Jazeera — How Europe's security organisation narrowly avoided a breakdown",
+          "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown",
+          "date": "2026-12-26"
+        }
+      ],
+      "publie_le": "2026-12-26T22:22:36+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-osce-presidences-accord.jpg",
+        "legende": "Le siège de l'OSCE, au palais de la Hofburg, à Vienne, en 2014",
+        "credit": "Photo : Ank Kumar / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:OSCE_Headquarters_at_The_Hofburg%2C_Vienna_(_Ank_Kumar%2C_Infosys)_02.jpg",
+        "cadrage": 0.25
+      },
+      "nouveau": false
+    }
+  ]
+}
