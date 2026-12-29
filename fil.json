@@ -1,9 +1,267 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-29T06:35:25+01:00",
+  "genere_le": "2026-12-29T11:27:54+01:00",
   "fenetre_jours": null,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2026-12-28-finlande-missile-kh101",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 3,
+      "titre": "Finlande : Vladimir Poutine reconnaît qu'un missile russe a violé l'espace aérien et invoque une « défaillance technique »",
+      "chapo": "Lors d'un appel demandé par le Kremlin, le président russe a admis la « responsabilité » de la Russie, selon Helsinki. Le missile Kh-101 avait été abattu le 23 décembre.",
+      "resume": "**Vladimir Poutine a reconnu la « responsabilité » de la Russie** lors d'un appel avec son homologue finlandais Alexander Stubb, lundi 28 décembre. Le missile de croisière Kh-101, abattu le 23 décembre à Pyhäjärvi, est entré dans l'espace aérien finlandais « en raison d'une erreur technique », selon lui.\n\nDevant des journalistes, le président russe a déclaré : « Je l’ai informé que cet incident était, bien entendu, involontaire. Il s’est produit en raison d’un dysfonctionnement technique qui a dévié le missile de sa trajectoire prévue. »\n\nSelon la présidence finlandaise, l'appel a eu lieu à l'initiative du Kremlin. Alexander Stubb affirme que Vladimir Poutine « a présenté ses excuses à la Finlande », un geste « très rare » de la part des autorités russes. Il a rappelé la « gravité » de l'intrusion et prévenu qu'« une telle situation ne devait plus jamais se reproduire ».\n\nLe missile avait été suivi pendant **35 minutes** par des chasseurs F/A-18 avant d'être abattu. Selon la police finlandaise, le 27 décembre, il se dirigeait vers un dépôt de munitions à Haapajärvi ; l'enquête sur les explosifs et la destination initiale se poursuit.\n\nL'incident, inédit depuis la Seconde Guerre mondiale selon franceinfo, avait été condamné par l'Otan et l'Union européenne. Le 25 décembre, Alexander Stubb disait que rien ne laissait penser à un acte délibéré visant la Finlande.\n\nMardi 29 décembre, le ministre finlandais de la Défense, Antti Häkkänen, a annoncé l'achat d'un **système radar antidrones** à l'entreprise néerlandaise Robin Radar Systems, pour environ 80 millions d'euros, selon franceinfo et Le Figaro (avec l'AFP).",
+      "pour_comprendre": "La Finlande partage 1 340 kilomètres de frontière avec la Russie. Elle soutient l'Ukraine et a rejoint l'Otan en 2023. Cette année, elle a connu plusieurs incursions de drones.\n\nUn missile de croisière vole de façon continue jusqu'à sa cible, un peu comme un petit avion sans pilote.",
+      "citations": [
+        {
+          "texte": "Je l’ai informé que cet incident était, bien entendu, involontaire. Il s’est produit en raison d’un dysfonctionnement technique qui a dévié le missile de sa trajectoire prévue",
+          "auteur": "Vladimir Poutine",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Missile russe détruit en Finlande : Poutine reconnaît la «responsabilité» de la Russie et évoque une erreur technique",
+            "url": "https://www.lefigaro.fr/international/finlande-poutine-invoque-une-defaillance-technique-apres-l-incursion-d-un-missile-russe-20261228",
+            "date": "2026-12-28"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Missile russe détruit en Finlande : Poutine reconnaît la «responsabilité» de la Russie et évoque une erreur technique",
+          "url": "https://www.lefigaro.fr/international/finlande-poutine-invoque-une-defaillance-technique-apres-l-incursion-d-un-missile-russe-20261228",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "franceinfo — Vladimir Poutine reconnaît qu'un missile russe a bien violé l'espace aérien de la Finlande avant d'être abattu et défend la thèse d'une « défaillance technique »",
+          "url": "https://www.franceinfo.fr/monde/russie/vladimir-poutine-reconnait-qu-un-missile-russe-a-bien-viole-l-espace-aerien-de-la-finlande-avant-d-etre-abattu-et-defend-la-these-d-une-defaillance-technique_8347328.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "franceinfo — L'engin volant abattu en Finlande était bien un missile russe Kh-101, confirme l'enquête technique",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-engin-volant-abattu-en-finlande-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_8346299.html",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "franceinfo — Après le survol d'un missile russe, la Finlande va acheter un système radar antidrones",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/apres-le-survol-d-un-missile-russe-la-finlande-va-acheter-un-systeme-radar-antidrones_8348363.html",
+          "date": "2026-12-29"
+        }
+      ],
+      "publie_le": "2026-12-29T11:40:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-finlande-missile-kh101.jpg",
+        "legende": "Deux F/A-18 finlandais derrière un avion ravitailleur, en Finlande, en juin 2025 (photo d'illustration)",
+        "credit": "Photo : U.S. Air Force photo by Senior Airman Christopher Campbell / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Atlantic_Trident_25-_100th_ARW_trains_with_Finnish_Air_Force_F-A-18s_(9123400).jpg",
+        "cadrage": 0.5
+      },
+      "nouveau": false,
+      "edition_id": "2026-12-29-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-28-cuba-reactions-candidats",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Frappes américaines sur Cuba : les candidats à la présidentielle condamnent l'attaque",
+      "chapo": "Raphaël Glucksmann, Jean-Luc Mélenchon, Fabien Roussel, Édouard Philippe et Dominique de Villepin dénoncent les frappes du lundi 28 décembre. Donald Trump a répliqué mardi 29 décembre à Emmanuel Macron.",
+      "resume": "Les premières explosions venaient d'être entendues à La Havane quand les réactions sont tombées sur X. LCP relève que cinq candidats à la présidentielle **condamnent sans ambiguïté la frappe américaine**, de la gauche à la droite.\n\nRaphaël Glucksmann, candidat du Parti socialiste et de Place publique, écrit : « La dictature castriste est détestable, mais cette attaque américaine, fondée sur aucune menace imminente, ni aucune forme de légalité, est inacceptable. » Il y voit une preuve que « nous ne pouvons pas dépendre de Washington pour notre sécurité ».\n\nJean-Luc Mélenchon, candidat de La France insoumise, parle d'une « nouvelle agression militaire » et demande que la France « s'avance à l'ONU pour faire stopper l'agression ». Fabien Roussel, candidat du Parti communiste, dénonce une « folie meurtrière » : « La France doit agir immédiatement. »\n\nÀ droite et au centre, Édouard Philippe juge qu'il s'agit d'une **« violation flagrante du droit international »**. Il veut que la France, membre permanent du Conseil de sécurité de l'ONU, condamne la frappe et saisisse le Conseil.\n\nDominique de Villepin écrit que l'attaque « n'a pas la moindre légalité, ni la moindre légitimité, ni la moindre utilité ». Il ajoute qu'elle est aussi contraire au droit américain, qui fait du Congrès le seul maître de la paix et de la guerre, selon lui.\n\nMardi 29 décembre, Donald Trump a répondu à **Emmanuel Macron**, qui avait dénoncé une action en « violation du droit international » : le président français devrait, écrit-il sur Truth Social, se concentrer sur la situation en France, rapporte LCP.",
+      "pour_comprendre": "Donald Trump a annoncé lundi 28 décembre une frappe « de précision » sur un site militaire et un chantier naval du port de La Havane. Washington fait pression depuis des semaines pour que le gouvernement cubain quitte le pouvoir.\n\nLe **Conseil de sécurité** de l'ONU compte cinq membres permanents, dont la France.",
+      "citations": [
+        {
+          "texte": "La dictature castriste est détestable, mais cette attaque américaine, fondée sur aucune menace imminente, ni aucune forme de légalité, est inacceptable",
+          "auteur": "Raphaël Glucksmann",
+          "source": {
+            "nom": "LCP — « Attaque unilatérale », « folie meurtrière », « crime » : la classe politique française condamne l'attaque américaine contre Cuba",
+            "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "texte": "On peut tourner les choses comme on veut. L’attaque américaine unilatérale sur La Havane n’a pas la moindre légalité, ni la moindre légitimité, ni la moindre utilité",
+          "auteur": "Dominique de Villepin",
+          "source": {
+            "nom": "LCP — « Attaque unilatérale », « folie meurtrière », « crime » : la classe politique française condamne l'attaque américaine contre Cuba",
+            "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+            "date": "2026-12-28"
+          }
+        }
+      ],
+      "candidats": [
+        "raphael-glucksmann",
+        "jean-luc-melenchon",
+        "fabien-roussel",
+        "edouard-philippe",
+        "dominique-de-villepin"
+      ],
+      "dossiers": [
+        "cuba-venezuela"
+      ],
+      "sources": [
+        {
+          "nom": "LCP — « Attaque unilatérale », « folie meurtrière », « crime » : la classe politique française condamne l'attaque américaine contre Cuba",
+          "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — « Attaque inacceptable », « énième violation du droit international »… La gauche appelle Paris et l'UE à condamner l'attaque américaine contre Cuba",
+          "url": "https://www.lefigaro.fr/international/attaque-inacceptable-enieme-violation-du-droit-international-la-gauche-appelle-paris-et-l-ue-a-condamner-l-attaque-americaine-contre-cuba-20261228",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "LCP — Frappes sur Cuba: Donald Trump répond sèchement à Emmanuel Macron",
+          "url": "https://lcp.fr/actualites/frappes-sur-cuba-donald-trump-repond-sechement-a-emmanuel-macron-447430",
+          "date": "2026-12-29"
+        }
+      ],
+      "publie_le": "2026-12-29T11:40:00+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-29-1155",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-28-cuba-frappes-americaines",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 1,
+      "titre": "Cuba : La Havane rompt ses relations avec Washington et réclame une réunion d'urgence de l'ONU",
+      "chapo": "Le jour des frappes américaines sur le port de La Havane, le chef de la diplomatie cubaine a annoncé la rupture des relations avec les États-Unis. Donald Trump laisse « une courte période » pour négocier ; son administration invoque une menace sur le pétrole, que des analystes jugent peu convaincante.",
+      "resume": "Lundi 28 décembre, le jour même des frappes américaines contre le port de La Havane, le ministre cubain des Affaires étrangères, Bruno Rodríguez Parrilla, a déclaré lors d'une conférence de presse **la rupture de la relation diplomatique avec les États-Unis**, rapporte franceinfo.\n\nIl a aussi demandé la convocation en urgence de l'Assemblée générale de l'ONU et de son Conseil de sécurité. **Le Conseil se réunit mardi 29 décembre à 16 heures** (heure de Paris), à la demande de la Russie et de la Chine ; la France soutient la tenue de cette réunion, selon franceinfo.\n\nDepuis Mar-a-Lago, en Floride, Donald Trump a jugé les frappes « un succès total » et laissé **« une courte période » pour négocier**. Il menace l'île d'une attaque « dévastatrice » en cas de riposte et se dit prêt à aller « jusqu'au bout », selon Le Figaro.\n\nLe président cubain Miguel Diaz-Canel assure que son pays « n'attaquerait jamais » les États-Unis, tout en défendant son « droit souverain à (se) défendre ». Washington dit avoir visé un programme de drones et de missiles ; Cuba dément posséder des armes offensives, et des experts notent qu'aucune preuve n'a été présentée, selon Al Jazeera.\n\nL'administration américaine invoque aussi une menace sur les exportations américaines de pétrole et de gaz. Un analyste pétrolier interrogé par l'AFP, Andy Lipow, estime que « la plupart des acteurs du secteur ne considéraient pas Cuba comme une menace pour le transport maritime américain ». **Les cours du pétrole ont reculé le 28 décembre**, selon l'AFP.\n\nLes réactions internationales se poursuivent : de nombreux pays ont dénoncé une violation du droit international, selon franceinfo, et Emmanuel Macron a demandé aux États-Unis de faire preuve de « retenue ».\n\nLe Brésil, le Canada et le Mexique ont demandé aux États-Unis d'éviter toute « nouvelle action militaire » et proposé de faciliter le dialogue, selon franceinfo. Antonio Guterres, secrétaire général de l'ONU, a « condamné » les frappes. Donald Trump a répondu à Emmanuel Macron sur Truth Social, selon LCP.",
+      "pour_comprendre": "Cuba est une île communiste des Caraïbes, à 145 kilomètres de la Floride. Les États-Unis y appliquent un embargo depuis des décennies et réclament depuis des semaines le départ du gouvernement.\n\nWashington impose aussi depuis janvier un blocus pétrolier contre La Havane, qui a aggravé la crise économique et énergétique de l'île, selon l'AFP. Les importations de pétrole cubaines sont déjà à l'arrêt, d'après la plateforme de suivi maritime Kpler.",
+      "citations": [
+        {
+          "texte": "Ces frappes ont été un succès total, à tous égards.",
+          "auteur": "Donald Trump",
+          "source": {
+            "nom": "Le Figaro — « Une courte période » pour négocier, attaque « dévastatrice » en cas de riposte… Ce qu'il faut retenir de la conférence de presse de Donald Trump sur Cuba",
+            "url": "https://www.lefigaro.fr/international/une-courte-periode-pour-negocier-attaque-devastatrice-en-cas-de-riposte-ce-qu-il-faut-retenir-de-la-conference-de-presse-de-donald-trump-sur-cuba-20261228",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "texte": "la plupart des acteurs du secteur ne considéraient pas Cuba comme une menace pour le transport maritime américain ou pour les exportations de pétrole des États-Unis",
+          "auteur": "Andy Lipow, analyste pétrolier (Lipow Oil Associates)",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Frappes américaines à Cuba : l'administration Trump évoque une menace pétrolière",
+            "url": "https://www.lefigaro.fr/international/frappes-americaines-a-cuba-l-administration-trump-evoque-une-menace-petroliere-20261229",
+            "date": "2026-12-29"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Direct. Frappes américaines à Cuba : le Conseil de sécurité de l'ONU se réunit mardi après-midi",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Frappes américaines à Cuba : l'administration Trump évoque une menace pétrolière",
+          "url": "https://www.lefigaro.fr/international/frappes-americaines-a-cuba-l-administration-trump-evoque-une-menace-petroliere-20261229",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "franceinfo — Cuba : le chef de la diplomatie déclare « la rupture de la relation diplomatique avec les États-Unis »",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-le-chef-de-la-diplomatie-declare-la-rupture-de-la-relation-diplomatique-avec-les-etats-unis_8347661.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "franceinfo — Frappes américaines sur Cuba : la France soutient la tenue d'une réunion d'urgence du Conseil de sécurité des Nations unies",
+          "url": "https://www.franceinfo.fr/monde/cuba/info-franceinfo-cuba-la-france-soutient-la-tenue-d-une-reunion-d-urgence-du-conseil-de-securite-des-nations-unies_8347559.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Le Figaro — « Une courte période » pour négocier, attaque « dévastatrice » en cas de riposte… Ce qu'il faut retenir de la conférence de presse de Donald Trump sur Cuba",
+          "url": "https://www.lefigaro.fr/international/une-courte-periode-pour-negocier-attaque-devastatrice-en-cas-de-riposte-ce-qu-il-faut-retenir-de-la-conference-de-presse-de-donald-trump-sur-cuba-20261228",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Al Jazeera — Did Cuba's missiles, drones really pose a threat to the US?",
+          "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Al Jazeera — 'Dangerous escalation': US members of Congress react to Trump striking Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "franceinfo — Iran, Russie, Mexique, Brésil, France… Les réactions politiques se succèdent après l'attaque des Etats-Unis à Cuba",
+          "url": "https://www.franceinfo.fr/monde/cuba/iran-russie-mexique-bresil-france-les-reactions-politiques-se-succedent-apres-l-attaque-des-etats-unis-a-cuba_8347154.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "franceinfo — Une installation militaire et un chantier naval visés par des chasseurs F-35… Ce que l'on sait des frappes américaines menées sur Cuba",
+          "url": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "LCP — Frappes sur Cuba: Donald Trump répond sèchement à Emmanuel Macron",
+          "url": "https://lcp.fr/actualites/frappes-sur-cuba-donald-trump-repond-sechement-a-emmanuel-macron-447430",
+          "date": "2026-12-29"
+        }
+      ],
+      "publie_le": "2026-12-29T11:40:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-cuba-frappes-americaines.jpg",
+        "legende": "Des bateaux dans le port de La Havane, en 2015 (photo d'illustration)",
+        "credit": "Photo : Kate Perez / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Boats_in_Havana_Harbor%2C_Cuba.jpg"
+      },
+      "nouveau": false,
+      "edition_id": "2026-12-29-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-29-lisnard-demission-knafo",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Lisnard dit qu'il démissionnerait sans majorité à l'Assemblée ; un soutien met une « ligne rouge » à Sarah Knafo",
+      "chapo": "Dans l'entretien du Grand Continent, le candidat de Nouvelle Énergie évoque une démission s'il était élu sans majorité législative. Son soutien Guillaume Kasbarian exclut, de son côté, un ralliement de Sarah Knafo tant qu'elle siège avec l'AfD.",
+      "resume": "« Je n'imagine pas une seconde que les Français décident une chose pour l'Élysée et son contraire pour le Parlement. » **David Lisnard laisse entrevoir une démission** s'il était élu président sans majorité à l'Assemblée nationale, rapporte 20 Minutes.\n\nLe candidat de Nouvelle Énergie, maire de Cannes, ajoute qu'il en tirerait « toutes les conséquences, dans un esprit gaullien ». Il se dit aussi assuré du soutien du Sénat, à majorité Les Républicains, son ancien parti.\n\nMardi 29 décembre sur RTL, le député d'Eure-et-Loir Guillaume Kasbarian, élu macroniste et désormais soutien de David Lisnard, a parlé d'**« une ligne rouge » pour Sarah Knafo**, eurodéputée Reconquête, rapporte Le Figaro.\n\nSelon lui, l'eurodéputée siège dans un groupe européen avec des élus de l'AfD, parti d'extrême droite allemand, dont des éléments sont « contre l'Europe, pour la remigration et pro-russe ». Il reconnaît toutefois qu'elle a des idées libérales sur la dépense publique et les prélèvements.\n\nDavid Lisnard défend une stratégie « d'additionner pour gagner, sans rien dénaturer ». Il dit qu'il ne gouvernera « pas avec le RN », et qu'une personne venue du RN, de la gauche ou d'ailleurs pourrait le rejoindre si elle adhère sincèrement à son projet.",
+      "pour_comprendre": "Si le président est d'un camp et l'Assemblée d'un autre, on parle de **cohabitation** : le président doit nommer un Premier ministre issu de la majorité parlementaire.\n\nAprès une présidentielle, les législatives suivent de quelques semaines.",
+      "citations": [
+        {
+          "texte": "Je n’imagine pas une seconde que les Français décident une chose pour l’Élysée et son contraire pour le Parlement. Si tel était le cas, j’en tirerais toutes les conséquences, dans un esprit gaullien",
+          "auteur": "David Lisnard",
+          "source": {
+            "nom": "20 Minutes — Lisnard démissionnerait s’il est élu à l’Élysée mais perd les législatives",
+            "url": "https://www.20minutes.fr/politique/4272532-20261229-presidentielle-2027-lisnard-envisage-demissionner-elu-elysee-perd-legislatives",
+            "date": "2026-12-29"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Lisnard démissionnerait s’il est élu à l’Élysée mais perd les législatives",
+          "url": "https://www.20minutes.fr/politique/4272532-20261229-presidentielle-2027-lisnard-envisage-demissionner-elu-elysee-perd-legislatives",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "Le Figaro — Présidentielle 2027 : soutien de David Lisnard, Guillaume Kasbarian fixe «une ligne rouge» au ralliement de Sarah Knafo",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-soutien-de-david-lisnard-guillaume-kasbarian-fixe-une-ligne-rouge-au-ralliement-de-sarah-knafo-20261229",
+          "date": "2026-12-29"
+        }
+      ],
+      "publie_le": "2026-12-29T11:25:00+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-29-1155",
+      "partie": "presidentielle"
+    },
     {
       "id": "2026-12-29-ukraine-echange-700-prisonniers",
       "rubrique": "monde",
@@ -55,8 +313,8 @@
         "licence": "CC BY 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:Exchange_of_captured_soldiers_between_Ukraine_and_Russia%2C_2024-02-08_(01).jpg"
       },
-      "nouveau": true,
-      "edition_id": "2026-12-29-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-29-1155",
       "partie": "monde"
     },
     {
@@ -100,95 +358,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:Foreign_Secretary_David_Lammy_meets_Sudanese_refugees_in_Chad_in_the_border_town_of_Adre_on_24_January_2025_-_15.jpg"
       },
       "nouveau": false,
-      "edition_id": "2026-12-29-0655",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-28-cuba-frappes-americaines",
-      "rubrique": "monde",
-      "region": "Amériques",
-      "importance": 1,
-      "titre": "Cuba : La Havane rompt ses relations avec Washington et réclame une réunion d'urgence de l'ONU",
-      "chapo": "Le jour des frappes américaines sur le port de La Havane, le chef de la diplomatie cubaine a annoncé la rupture des relations avec les États-Unis. Donald Trump laisse « une courte période » pour négocier ; son administration invoque une menace sur le pétrole, que des analystes jugent peu convaincante.",
-      "resume": "Lundi 28 décembre, le jour même des frappes américaines contre le port de La Havane, le ministre cubain des Affaires étrangères, Bruno Rodríguez Parrilla, a déclaré lors d'une conférence de presse **la rupture de la relation diplomatique avec les États-Unis**, rapporte franceinfo.\n\nIl a aussi demandé la convocation en urgence de l'Assemblée générale de l'ONU et de son Conseil de sécurité. **La France soutient la tenue d'une réunion d'urgence du Conseil**, indique une source diplomatique française à franceinfo.\n\nDepuis Mar-a-Lago, en Floride, Donald Trump a jugé les frappes « un succès total » et laissé **« une courte période » pour négocier**. Il menace l'île d'une attaque « dévastatrice » en cas de riposte et se dit prêt à aller « jusqu'au bout », selon Le Figaro.\n\nLe président cubain Miguel Diaz-Canel assure que son pays « n'attaquerait jamais » les États-Unis, tout en défendant son « droit souverain à (se) défendre ». Washington dit avoir visé un programme de drones et de missiles ; Cuba dément posséder des armes offensives, et des experts notent qu'aucune preuve n'a été présentée, selon Al Jazeera.\n\nL'administration américaine invoque aussi une menace sur les exportations américaines de pétrole et de gaz. Un analyste pétrolier interrogé par l'AFP, Andy Lipow, estime que « la plupart des acteurs du secteur ne considéraient pas Cuba comme une menace pour le transport maritime américain ». **Les cours du pétrole ont reculé le 28 décembre**, selon l'AFP.\n\nLes réactions internationales se poursuivent : de nombreux pays ont dénoncé une violation du droit international, selon franceinfo, et Emmanuel Macron a demandé aux États-Unis de faire preuve de « retenue ».",
-      "pour_comprendre": "Cuba est une île communiste des Caraïbes, à 145 kilomètres de la Floride. Les États-Unis y appliquent un embargo depuis des décennies et réclament depuis des semaines le départ du gouvernement.\n\nWashington impose aussi depuis janvier un blocus pétrolier contre La Havane, qui a aggravé la crise économique et énergétique de l'île, selon l'AFP. Les importations de pétrole cubaines sont déjà à l'arrêt, d'après la plateforme de suivi maritime Kpler.",
-      "citations": [
-        {
-          "texte": "Ces frappes ont été un succès total, à tous égards.",
-          "auteur": "Donald Trump",
-          "source": {
-            "nom": "Le Figaro — « Une courte période » pour négocier, attaque « dévastatrice » en cas de riposte… Ce qu'il faut retenir de la conférence de presse de Donald Trump sur Cuba",
-            "url": "https://www.lefigaro.fr/international/une-courte-periode-pour-negocier-attaque-devastatrice-en-cas-de-riposte-ce-qu-il-faut-retenir-de-la-conference-de-presse-de-donald-trump-sur-cuba-20261228",
-            "date": "2026-12-28"
-          }
-        },
-        {
-          "texte": "la plupart des acteurs du secteur ne considéraient pas Cuba comme une menace pour le transport maritime américain ou pour les exportations de pétrole des États-Unis",
-          "auteur": "Andy Lipow, analyste pétrolier (Lipow Oil Associates)",
-          "source": {
-            "nom": "Le Figaro (avec AFP) — Frappes américaines à Cuba : l'administration Trump évoque une menace pétrolière",
-            "url": "https://www.lefigaro.fr/international/frappes-americaines-a-cuba-l-administration-trump-evoque-une-menace-petroliere-20261229",
-            "date": "2026-12-29"
-          }
-        }
-      ],
-      "candidats": [],
-      "dossiers": [
-        "cuba-venezuela"
-      ],
-      "sources": [
-        {
-          "nom": "Le Figaro (avec AFP) — Frappes américaines à Cuba : l'administration Trump évoque une menace pétrolière",
-          "url": "https://www.lefigaro.fr/international/frappes-americaines-a-cuba-l-administration-trump-evoque-une-menace-petroliere-20261229",
-          "date": "2026-12-29"
-        },
-        {
-          "nom": "franceinfo — Cuba : le chef de la diplomatie déclare « la rupture de la relation diplomatique avec les États-Unis »",
-          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-le-chef-de-la-diplomatie-declare-la-rupture-de-la-relation-diplomatique-avec-les-etats-unis_8347661.html",
-          "date": "2026-12-28"
-        },
-        {
-          "nom": "franceinfo — Frappes américaines sur Cuba : la France soutient la tenue d'une réunion d'urgence du Conseil de sécurité des Nations unies",
-          "url": "https://www.franceinfo.fr/monde/cuba/info-franceinfo-cuba-la-france-soutient-la-tenue-d-une-reunion-d-urgence-du-conseil-de-securite-des-nations-unies_8347559.html",
-          "date": "2026-12-28"
-        },
-        {
-          "nom": "Le Figaro — « Une courte période » pour négocier, attaque « dévastatrice » en cas de riposte… Ce qu'il faut retenir de la conférence de presse de Donald Trump sur Cuba",
-          "url": "https://www.lefigaro.fr/international/une-courte-periode-pour-negocier-attaque-devastatrice-en-cas-de-riposte-ce-qu-il-faut-retenir-de-la-conference-de-presse-de-donald-trump-sur-cuba-20261228",
-          "date": "2026-12-28"
-        },
-        {
-          "nom": "Al Jazeera — Did Cuba's missiles, drones really pose a threat to the US?",
-          "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us",
-          "date": "2026-12-28"
-        },
-        {
-          "nom": "Al Jazeera — 'Dangerous escalation': US members of Congress react to Trump striking Cuba",
-          "url": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba",
-          "date": "2026-12-28"
-        },
-        {
-          "nom": "franceinfo — Iran, Russie, Mexique, Brésil, France… Les réactions politiques se succèdent après l'attaque des Etats-Unis à Cuba",
-          "url": "https://www.franceinfo.fr/monde/cuba/iran-russie-mexique-bresil-france-les-reactions-politiques-se-succedent-apres-l-attaque-des-etats-unis-a-cuba_8347154.html",
-          "date": "2026-12-28"
-        },
-        {
-          "nom": "franceinfo — Une installation militaire et un chantier naval visés par des chasseurs F-35… Ce que l'on sait des frappes américaines menées sur Cuba",
-          "url": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html",
-          "date": "2026-12-28"
-        }
-      ],
-      "publie_le": "2026-12-29T02:00:39+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-cuba-frappes-americaines.jpg",
-        "legende": "Des bateaux dans le port de La Havane, en 2015 (photo d'illustration)",
-        "credit": "Photo : Kate Perez / Wikimedia Commons",
-        "licence": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Boats_in_Havana_Harbor%2C_Cuba.jpg"
-      },
-      "nouveau": false,
-      "edition_id": "2026-12-29-0655",
+      "edition_id": "2026-12-29-1155",
       "partie": "monde"
     },
     {
@@ -226,63 +396,8 @@
         "licence": "CC BY 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:Bombed_buildings_on_Al_Thawra_Street_in_the_Gaza_Strip.jpg"
       },
-      "nouveau": true,
-      "edition_id": "2026-12-29-0655",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-28-finlande-missile-kh101",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 3,
-      "titre": "Finlande : Vladimir Poutine reconnaît qu'un missile russe a violé l'espace aérien et invoque une « défaillance technique »",
-      "chapo": "Lors d'un appel demandé par le Kremlin, le président russe a admis la « responsabilité » de la Russie, selon Helsinki. Le missile Kh-101 avait été abattu le 23 décembre.",
-      "resume": "**Vladimir Poutine a reconnu la « responsabilité » de la Russie** lors d'un appel avec son homologue finlandais Alexander Stubb, lundi 28 décembre. Le missile de croisière Kh-101, abattu le 23 décembre à Pyhäjärvi, est entré dans l'espace aérien finlandais « en raison d'une erreur technique », selon lui.\n\nDevant des journalistes, le président russe a déclaré : « Je l’ai informé que cet incident était, bien entendu, involontaire. Il s’est produit en raison d’un dysfonctionnement technique qui a dévié le missile de sa trajectoire prévue. »\n\nSelon la présidence finlandaise, l'appel a eu lieu à l'initiative du Kremlin. Alexander Stubb affirme que Vladimir Poutine « a présenté ses excuses à la Finlande », un geste « très rare » de la part des autorités russes. Il a rappelé la « gravité » de l'intrusion et prévenu qu'« une telle situation ne devait plus jamais se reproduire ».\n\nLe missile avait été suivi pendant **35 minutes** par des chasseurs F/A-18 avant d'être abattu. Selon la police finlandaise, le 27 décembre, il se dirigeait vers un dépôt de munitions à Haapajärvi ; l'enquête sur les explosifs et la destination initiale se poursuit.\n\nL'incident, inédit depuis la Seconde Guerre mondiale selon franceinfo, avait été condamné par l'Otan et l'Union européenne. Le 25 décembre, Alexander Stubb disait que rien ne laissait penser à un acte délibéré visant la Finlande.",
-      "pour_comprendre": "La Finlande partage 1 340 kilomètres de frontière avec la Russie. Elle soutient l'Ukraine et a rejoint l'Otan en 2023. Cette année, elle a connu plusieurs incursions de drones.\n\nUn missile de croisière vole de façon continue jusqu'à sa cible, un peu comme un petit avion sans pilote.",
-      "citations": [
-        {
-          "texte": "Je l’ai informé que cet incident était, bien entendu, involontaire. Il s’est produit en raison d’un dysfonctionnement technique qui a dévié le missile de sa trajectoire prévue",
-          "auteur": "Vladimir Poutine",
-          "source": {
-            "nom": "Le Figaro (avec AFP) — Missile russe détruit en Finlande : Poutine reconnaît la «responsabilité» de la Russie et évoque une erreur technique",
-            "url": "https://www.lefigaro.fr/international/finlande-poutine-invoque-une-defaillance-technique-apres-l-incursion-d-un-missile-russe-20261228",
-            "date": "2026-12-28"
-          }
-        }
-      ],
-      "candidats": [],
-      "dossiers": [
-        "guerre-ukraine"
-      ],
-      "sources": [
-        {
-          "nom": "Le Figaro (avec AFP) — Missile russe détruit en Finlande : Poutine reconnaît la «responsabilité» de la Russie et évoque une erreur technique",
-          "url": "https://www.lefigaro.fr/international/finlande-poutine-invoque-une-defaillance-technique-apres-l-incursion-d-un-missile-russe-20261228",
-          "date": "2026-12-28"
-        },
-        {
-          "nom": "franceinfo — Vladimir Poutine reconnaît qu'un missile russe a bien violé l'espace aérien de la Finlande avant d'être abattu et défend la thèse d'une « défaillance technique »",
-          "url": "https://www.franceinfo.fr/monde/russie/vladimir-poutine-reconnait-qu-un-missile-russe-a-bien-viole-l-espace-aerien-de-la-finlande-avant-d-etre-abattu-et-defend-la-these-d-une-defaillance-technique_8347328.html",
-          "date": "2026-12-28"
-        },
-        {
-          "nom": "franceinfo — L'engin volant abattu en Finlande était bien un missile russe Kh-101, confirme l'enquête technique",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-engin-volant-abattu-en-finlande-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_8346299.html",
-          "date": "2026-12-27"
-        }
-      ],
-      "publie_le": "2026-12-28T17:34:40+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-finlande-missile-kh101.jpg",
-        "legende": "Deux F/A-18 finlandais derrière un avion ravitailleur, en Finlande, en juin 2025 (photo d'illustration)",
-        "credit": "Photo : U.S. Air Force photo by Senior Airman Christopher Campbell / Wikimedia Commons",
-        "licence": "domaine public",
-        "page": "https://commons.wikimedia.org/wiki/File:Atlantic_Trident_25-_100th_ARW_trains_with_Finnish_Air_Force_F-A-18s_(9123400).jpg",
-        "cadrage": 0.5
-      },
       "nouveau": false,
-      "edition_id": "2026-12-29-0655",
+      "edition_id": "2026-12-29-1155",
       "partie": "monde"
     },
     {
@@ -322,62 +437,7 @@
       ],
       "publie_le": "2026-12-28T17:01:15+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-29-0655",
-      "partie": "presidentielle"
-    },
-    {
-      "id": "2026-12-28-cuba-reactions-candidats",
-      "rubrique": "campagne",
-      "importance": 2,
-      "titre": "Frappes américaines sur Cuba : les candidats à la présidentielle condamnent l'attaque",
-      "chapo": "Raphaël Glucksmann, Jean-Luc Mélenchon, Fabien Roussel, Édouard Philippe et Dominique de Villepin dénoncent les frappes annoncées lundi 28 décembre par Donald Trump. Tous demandent à la France de réagir.",
-      "resume": "Les premières explosions venaient d'être entendues à La Havane quand les réactions sont tombées sur X. LCP relève que cinq candidats à la présidentielle **condamnent sans ambiguïté la frappe américaine**, de la gauche à la droite.\n\nRaphaël Glucksmann, candidat du Parti socialiste et de Place publique, écrit : « La dictature castriste est détestable, mais cette attaque américaine, fondée sur aucune menace imminente, ni aucune forme de légalité, est inacceptable. » Il y voit une preuve que « nous ne pouvons pas dépendre de Washington pour notre sécurité ».\n\nJean-Luc Mélenchon, candidat de La France insoumise, parle d'une « nouvelle agression militaire » et demande que la France « s'avance à l'ONU pour faire stopper l'agression ». Fabien Roussel, candidat du Parti communiste, dénonce une « folie meurtrière » : « La France doit agir immédiatement. »\n\nÀ droite et au centre, Édouard Philippe juge qu'il s'agit d'une **« violation flagrante du droit international »**. Il veut que la France, membre permanent du Conseil de sécurité de l'ONU, condamne la frappe et saisisse le Conseil.\n\nDominique de Villepin écrit que l'attaque « n'a pas la moindre légalité, ni la moindre légitimité, ni la moindre utilité ». Il ajoute qu'elle est aussi contraire au droit américain, qui fait du Congrès le seul maître de la paix et de la guerre, selon lui.\n\nLes députés insoumis annoncent une **délégation au rassemblement de soutien au peuple cubain**, lundi 28 décembre à Paris, place de la République. Le Parti communiste appelle aussi à s'y rendre.",
-      "pour_comprendre": "Donald Trump a annoncé lundi 28 décembre une frappe « de précision » sur un site militaire et un chantier naval du port de La Havane. Washington fait pression depuis des semaines pour que le gouvernement cubain quitte le pouvoir.\n\nLe **Conseil de sécurité** de l'ONU compte cinq membres permanents, dont la France.",
-      "citations": [
-        {
-          "texte": "La dictature castriste est détestable, mais cette attaque américaine, fondée sur aucune menace imminente, ni aucune forme de légalité, est inacceptable",
-          "auteur": "Raphaël Glucksmann",
-          "source": {
-            "nom": "LCP — « Attaque unilatérale », « folie meurtrière », « crime » : la classe politique française condamne l'attaque américaine contre Cuba",
-            "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
-            "date": "2026-12-28"
-          }
-        },
-        {
-          "texte": "On peut tourner les choses comme on veut. L’attaque américaine unilatérale sur La Havane n’a pas la moindre légalité, ni la moindre légitimité, ni la moindre utilité",
-          "auteur": "Dominique de Villepin",
-          "source": {
-            "nom": "LCP — « Attaque unilatérale », « folie meurtrière », « crime » : la classe politique française condamne l'attaque américaine contre Cuba",
-            "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
-            "date": "2026-12-28"
-          }
-        }
-      ],
-      "candidats": [
-        "raphael-glucksmann",
-        "jean-luc-melenchon",
-        "fabien-roussel",
-        "edouard-philippe",
-        "dominique-de-villepin"
-      ],
-      "dossiers": [
-        "cuba-venezuela"
-      ],
-      "sources": [
-        {
-          "nom": "LCP — « Attaque unilatérale », « folie meurtrière », « crime » : la classe politique française condamne l'attaque américaine contre Cuba",
-          "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
-          "date": "2026-12-28"
-        },
-        {
-          "nom": "Le Figaro (avec AFP) — « Attaque inacceptable », « énième violation du droit international »… La gauche appelle Paris et l'UE à condamner l'attaque américaine contre Cuba",
-          "url": "https://www.lefigaro.fr/international/attaque-inacceptable-enieme-violation-du-droit-international-la-gauche-appelle-paris-et-l-ue-a-condamner-l-attaque-americaine-contre-cuba-20261228",
-          "date": "2026-12-28"
-        }
-      ],
-      "publie_le": "2026-12-28T11:15:25+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-29-0655",
+      "edition_id": "2026-12-29-1155",
       "partie": "presidentielle"
     },
     {
@@ -731,7 +791,7 @@
       ],
       "publie_le": "2026-12-27T15:46:34+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-29-0655",
+      "edition_id": "2026-12-29-1155",
       "partie": "presidentielle"
     },
     {
@@ -766,7 +826,7 @@
       ],
       "publie_le": "2026-12-27T10:48:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-29-0655",
+      "edition_id": "2026-12-29-1155",
       "partie": "presidentielle"
     },
     {
@@ -1968,37 +2028,6 @@
       },
       "edition_id": "2026-12-24-1955",
       "partie": "monde"
-    },
-    {
-      "id": "2026-12-24-le-pen-cassation-dates",
-      "rubrique": "campagne",
-      "importance": 2,
-      "titre": "Marine Le Pen face à son « dilemme » : maintenir son pourvoi en cassation ou renoncer",
-      "chapo": "Le pourvoi de la candidate du RN est examiné le 4 mars, la veille de la clôture des parrainages. Son porte-parole parle d'un choix entre défendre son innocence et être candidate ; 20 Minutes écrit que les nouvelles dates n'y changent rien.",
-      "resume": "Jeudi 24 décembre, invité des « 4 Vérités », Andréa Kotarac, porte-parole de la campagne de Marine Le Pen, a parlé d'**« un dilemme qui est assez grave »** pour la candidate du Rassemblement national (RN, extrême droite).\n\nSelon lui, elle doit choisir entre deux droits : défendre son innocence en maintenant son pourvoi en cassation, ou être candidate. Pour être candidate, dit-il, elle devrait **retirer son pourvoi**, et donc ne plus défendre son innocence.\n\nIl dit que les avocats de la candidate ont demandé à la Cour de cassation d'évaluer l'état de la jurisprudence, pour savoir si elle peut à la fois être candidate et défendre son innocence. Interrogé sur la date de la décision, il n'en donne pas.\n\nLe pourvoi est examiné **le 4 mars**, rappelle franceinfo. Selon 20 Minutes, la Cour de cassation doit rendre sa décision fin mars ou début avril. Si Marine Le Pen se désiste au plus tard le 4 mars, sa condamnation pour détournement de fonds publics devient définitive ; le site écrit que cela ne l'empêcherait pas de se présenter. Les deux récits ne décrivent pas le dilemme de la même façon.\n\nMercredi 23 décembre, Jean-Luc Mélenchon (La France insoumise, gauche radicale) a critiqué les nouvelles dates du scrutin, avancées d'une semaine : « Comment se fait-il que la nouvelle date de clôture de la collecte des parrainages soit celle du début du procès Le Pen ? » Les parrainages se closent le **5 mars**, selon 20 Minutes, qui juge que le changement de dates est sans effet sur sa candidature.",
-      "pour_comprendre": "Un pourvoi en cassation est un recours devant la plus haute juridiction judiciaire. Elle ne rejuge pas les faits : elle vérifie que le droit a été bien appliqué. Tant que le pourvoi est examiné, la condamnation n'est pas définitive.\n\nLe premier tour de la présidentielle aura lieu **le 11 avril 2027**, le second le 25 avril. Pour se présenter, un candidat doit réunir 500 parrainages d'élus.",
-      "citations": [],
-      "candidats": [
-        "marine-le-pen",
-        "jean-luc-melenchon"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — Présidentielle 2027 : \"On a un dilemme qui est assez grave\", estime Andréa Kotarac, porte-parole de la campagne de Marine Le Pen",
-          "url": "https://www.franceinfo.fr/politique/presidentielle-2027-on-a-un-dilemme-qui-est-assez-grave-estime-andrea-kotarac-porte-parole-de-la-campagne-de-marine-le-pen_8342552.html",
-          "date": "2026-12-24"
-        },
-        {
-          "nom": "20 Minutes — Quel impact ont les nouvelles dates de la présidentielle pour Le Pen ?",
-          "url": "https://www.20minutes.fr/politique/4271960-20261224-presidentielle-2027-nouvelles-dates-elles-consequence-decision-justice-marine-pen",
-          "date": "2026-12-24"
-        }
-      ],
-      "publie_le": "2026-12-24T09:41:00+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-24-1955",
-      "partie": "presidentielle"
     },
     {
       "id": "2026-12-24-el-nino-amerique-du-sud",
@@ -3452,11 +3481,11 @@
   ],
   "onglets": {
     "monde": [
+      "2026-12-28-finlande-missile-kh101",
+      "2026-12-28-cuba-frappes-americaines",
       "2026-12-29-ukraine-echange-700-prisonniers",
       "2026-12-28-soudan-frontiere-ethiopie",
-      "2026-12-28-cuba-frappes-americaines",
       "2026-12-29-gaza-bilan-75000",
-      "2026-12-28-finlande-missile-kh101",
       "2026-12-28-bangladesh-hasina-retour",
       "2026-12-28-allemagne-leverkusen-immeuble",
       "2026-12-27-liban-frappe-chef-hezbollah",
@@ -3464,8 +3493,8 @@
       "2026-12-27-cuba-pression-americaine"
     ],
     "monde/Europe": [
-      "2026-12-29-ukraine-echange-700-prisonniers",
       "2026-12-28-finlande-missile-kh101",
+      "2026-12-29-ukraine-echange-700-prisonniers",
       "2026-12-28-allemagne-leverkusen-immeuble",
       "2026-12-27-serbie-presidentielle",
       "2026-12-27-osce-presidences-accord",
@@ -3474,6 +3503,42 @@
       "2026-12-25-finlande-missile-russe",
       "2026-12-24-ukraine-treve-noel",
       "2026-12-23-ukraine-zaporijjia-ponts"
+    ],
+    "presidentielle": [
+      "2026-12-28-cuba-reactions-candidats",
+      "2026-12-29-lisnard-demission-knafo",
+      "2026-12-28-lisnard-institutions",
+      "2026-12-28-melenchon-cuba",
+      "2026-12-27-glucksmann-menace-russe",
+      "2026-12-27-riner-meeting-guadeloupe",
+      "2026-12-26-glucksmann-hollande-videos-ia",
+      "2026-12-26-riner-saint-ouen-guadeloupe",
+      "2026-12-25-hollande-video-noel",
+      "2026-12-25-lisieux-reactions"
+    ],
+    "presidentielle/campagne": [
+      "2026-12-28-cuba-reactions-candidats",
+      "2026-12-29-lisnard-demission-knafo",
+      "2026-12-28-melenchon-cuba",
+      "2026-12-27-glucksmann-menace-russe",
+      "2026-12-27-riner-meeting-guadeloupe",
+      "2026-12-26-glucksmann-hollande-videos-ia",
+      "2026-12-26-riner-saint-ouen-guadeloupe",
+      "2026-12-25-hollande-video-noel",
+      "2026-12-25-lisieux-reactions",
+      "2026-12-24-dates-surcout-jeunes"
+    ],
+    "monde/Amériques": [
+      "2026-12-28-cuba-frappes-americaines",
+      "2026-12-27-cuba-pression-americaine",
+      "2026-12-26-bresil-incendie-retraite",
+      "2026-12-26-el-nino-bilans",
+      "2026-12-25-cuba-trump-intervention",
+      "2026-12-25-venezuela-seisme-bilan",
+      "2026-12-24-el-nino-amerique-du-sud",
+      "2026-12-22-cuba-exercices-militaires",
+      "2026-12-20-cuba-trump-diaz-canel",
+      "2026-12-19-mangione-35-ans"
     ],
     "positif": [
       "2026-12-29-ukraine-echange-700-prisonniers",
@@ -3494,18 +3559,6 @@
       "2026-12-21-soudan-nyala-drone",
       "2026-12-20-soudan-nyala-drones"
     ],
-    "monde/Amériques": [
-      "2026-12-28-cuba-frappes-americaines",
-      "2026-12-27-cuba-pression-americaine",
-      "2026-12-26-bresil-incendie-retraite",
-      "2026-12-26-el-nino-bilans",
-      "2026-12-25-cuba-trump-intervention",
-      "2026-12-25-venezuela-seisme-bilan",
-      "2026-12-24-el-nino-amerique-du-sud",
-      "2026-12-22-cuba-exercices-militaires",
-      "2026-12-20-cuba-trump-diaz-canel",
-      "2026-12-19-mangione-35-ans"
-    ],
     "monde/Moyen-Orient": [
       "2026-12-29-gaza-bilan-75000",
       "2026-12-27-liban-frappe-chef-hezbollah",
@@ -3518,35 +3571,11 @@
       "2026-12-23-iran-irak-trump",
       "2026-12-23-liban-hezbollah-routes"
     ],
-    "presidentielle": [
-      "2026-12-28-lisnard-institutions",
-      "2026-12-28-cuba-reactions-candidats",
-      "2026-12-28-melenchon-cuba",
-      "2026-12-27-glucksmann-menace-russe",
-      "2026-12-27-riner-meeting-guadeloupe",
-      "2026-12-26-glucksmann-hollande-videos-ia",
-      "2026-12-26-riner-saint-ouen-guadeloupe",
-      "2026-12-25-hollande-video-noel",
-      "2026-12-25-lisieux-reactions",
-      "2026-12-24-dates-surcout-jeunes"
-    ],
     "presidentielle/programme": [
       "2026-12-28-lisnard-institutions",
       "2026-12-25-lisnard-hlm-delinquants",
       "2026-12-24-ukraine-candidats-aide",
       "2026-12-22-lisnard-assurance-maladie"
-    ],
-    "presidentielle/campagne": [
-      "2026-12-28-cuba-reactions-candidats",
-      "2026-12-28-melenchon-cuba",
-      "2026-12-27-glucksmann-menace-russe",
-      "2026-12-27-riner-meeting-guadeloupe",
-      "2026-12-26-glucksmann-hollande-videos-ia",
-      "2026-12-26-riner-saint-ouen-guadeloupe",
-      "2026-12-25-hollande-video-noel",
-      "2026-12-25-lisieux-reactions",
-      "2026-12-24-dates-surcout-jeunes",
-      "2026-12-24-le-pen-cassation-dates"
     ],
     "monde/Asie": [
       "2026-12-28-bangladesh-hasina-retour",
