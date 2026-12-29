@@ -1,0 +1,503 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-0655",
+  "creneau": "0655",
+  "publie_le": "2026-12-29T06:45:00+01:00",
+  "titre_edition": "Le point du matin",
+  "notification": {
+    "titre": "Cuba rompt ses relations avec les États-Unis",
+    "texte": "Après les frappes américaines sur La Havane, le gouvernement cubain demande une réunion d'urgence de l'ONU.",
+    "presidentielle": null,
+    "monde": "Après les frappes américaines sur La Havane, le gouvernement cubain demande une réunion d'urgence de l'ONU."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-29-0655-1",
+      "rubrique": "monde",
+      "titre": "Cuba rompt ses relations avec les États-Unis",
+      "texte": "Après les frappes américaines sur La Havane, le gouvernement cubain demande une réunion d'urgence de l'ONU.",
+      "article_id": "2026-12-28-cuba-frappes-americaines"
+    },
+    {
+      "id": "2026-12-29-0655-2",
+      "rubrique": "monde",
+      "titre": "Kiev et Moscou vont échanger 700 prisonniers",
+      "texte": "700 prisonniers de chaque côté, mercredi 30 décembre selon Kiev. L'échange reste à confirmer.",
+      "article_id": "2026-12-29-ukraine-echange-700-prisonniers"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Cuba : rupture avec Washington",
+      "texte": "Le chef de la diplomatie cubaine annonce la rupture des relations avec les États-Unis après les frappes sur La Havane. Cuba réclame une réunion d'urgence de l'ONU, que la France soutient. Trump laisse « une courte période » pour négocier.",
+      "article_id": "2026-12-28-cuba-frappes-americaines",
+      "date": "2026-12-28T22:24:49+01:00"
+    },
+    {
+      "titre": "Ukraine : 700 prisonniers à échanger",
+      "texte": "Kiev et Moscou ont validé les listes d'un échange « 700 contre 700 », prévu mercredi 30 décembre selon l'Ukraine. Il s'inscrit dans un accord de 3 404 prisonniers conclu sous médiation américaine.",
+      "article_id": "2026-12-29-ukraine-echange-700-prisonniers",
+      "date": "2026-12-29T05:35:03+01:00"
+    },
+    {
+      "titre": "Lisnard veut rétablir le septennat",
+      "texte": "Dans un entretien au Grand Continent, le candidat de Nouvelle Énergie promet un mandat de sept ans, renouvelable une fois, des référendums plus fréquents et un gouvernement « largement par ordonnances » dès l'été 2027.",
+      "article_id": "2026-12-28-lisnard-institutions",
+      "date": "2026-12-28T17:01:15+01:00"
+    },
+    {
+      "titre": "Gaza : 75 000 morts selon le ministère",
+      "texte": "Le ministère de la Santé du territoire, placé sous l'autorité du Hamas, compte 75 000 morts depuis octobre 2023, dont au moins 1 849 depuis le cessez-le-feu d'octobre 2025. L'ONU juge ses données fiables.",
+      "article_id": "2026-12-29-gaza-bilan-75000",
+      "date": "2026-12-28T22:37:41+01:00"
+    },
+    {
+      "titre": "Cuba : cinq candidats condamnent l'attaque",
+      "texte": "Glucksmann, Mélenchon, Roussel, Philippe et Villepin demandent à la France de réagir après les frappes américaines sur La Havane, lundi 28 décembre.",
+      "article_id": "2026-12-28-cuba-reactions-candidats",
+      "date": "2026-12-28T11:15:25+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-28-lisnard-institutions",
+      "rubrique": "programme",
+      "importance": 2,
+      "titre": "David Lisnard veut rétablir le septennat et gouverner « largement par ordonnances »",
+      "chapo": "Dans un entretien publié par Le Grand Continent, le candidat de Nouvelle Énergie détaille sa conception du pouvoir : mandat de sept ans, référendums plus fréquents, lois d'habilitation dès l'été 2027.",
+      "resume": "Dans un entretien-fleuve publié lundi 28 décembre par Le Grand Continent, **David Lisnard promet de rétablir le septennat**, « renouvelable une fois ». Le maire de Cannes, candidat de Nouvelle Énergie, juge que le quinquennat « a dénaturé la présidence ». C'est le dernier d'une série de six entretiens avec les principaux candidats.\n\nIl veut en finir avec l'« hyperprésidentialisme » : « Le Président n’a pas à avoir réponse à tout. » C'est au Premier ministre, dit-il, de gouverner. Le Président doit « incarner la nation », sans que son rôle soit « monarchique ».\n\n**Il gouvernerait « largement par ordonnances »** : « Je gouvernerai largement par ordonnances, comme l’a fait le Général, dès l’été 2027, et les lois d’habilitation sont en préparation. » Il ne s'interdit aucun outil de la Constitution, dont le 49.3, rapporte LCP.\n\nIl promet aussi des référendums : « Il n’est pas normal que la France n’ait connu aucun référendum depuis vingt et un ans, et j’y recourrai. » Il veut élargir l'article 11 pour que **toute loi ordinaire puisse être soumise au référendum**, et favoriser le référendum d'initiative populaire.\n\nSur la cohabitation, il estime que les Français ne se déjugeront pas quelques jours après la présidentielle. Si les législatives lui donnaient tort, « j’en tirerais toutes les conséquences, dans un esprit gaullien », sans dire explicitement qu'il démissionnerait, note LCP.",
+      "pour_comprendre": "Le président de la République est élu pour **cinq ans** (le quinquennat). Le septennat est un mandat de sept ans.\n\nUne ordonnance est un texte pris par le gouvernement dans un domaine qui relève normalement de la loi, après que le Parlement l'y a autorisé par une loi d'habilitation. L'article 49.3 permet au gouvernement de faire adopter un texte sans vote, sauf si une motion de censure le renverse. Une cohabitation, c'est un président et une majorité à l'Assemblée de camps opposés.",
+      "citations": [
+        {
+          "texte": "Je gouvernerai largement par ordonnances, comme l’a fait le Général, dès l’été 2027, et les lois d’habilitation sont en préparation.",
+          "auteur": "David Lisnard",
+          "source": {
+            "nom": "Le Grand Continent — Comment David Lisnard veut présider la France. Entretien exclusif",
+            "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+            "date": "2026-12-28"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Grand Continent — Comment David Lisnard veut présider la France. Entretien exclusif",
+          "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "LCP — « Moins de lois », recours « large » aux ordonnances : David Lisnard précise sa vision de l'exercice du pouvoir",
+          "url": "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l",
+          "date": "2026-12-28"
+        }
+      ],
+      "publie_le": "2026-12-28T17:01:15+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-28-cuba-reactions-candidats",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Frappes américaines sur Cuba : les candidats à la présidentielle condamnent l'attaque",
+      "chapo": "Raphaël Glucksmann, Jean-Luc Mélenchon, Fabien Roussel, Édouard Philippe et Dominique de Villepin dénoncent les frappes annoncées lundi 28 décembre par Donald Trump. Tous demandent à la France de réagir.",
+      "resume": "Les premières explosions venaient d'être entendues à La Havane quand les réactions sont tombées sur X. LCP relève que cinq candidats à la présidentielle **condamnent sans ambiguïté la frappe américaine**, de la gauche à la droite.\n\nRaphaël Glucksmann, candidat du Parti socialiste et de Place publique, écrit : « La dictature castriste est détestable, mais cette attaque américaine, fondée sur aucune menace imminente, ni aucune forme de légalité, est inacceptable. » Il y voit une preuve que « nous ne pouvons pas dépendre de Washington pour notre sécurité ».\n\nJean-Luc Mélenchon, candidat de La France insoumise, parle d'une « nouvelle agression militaire » et demande que la France « s'avance à l'ONU pour faire stopper l'agression ». Fabien Roussel, candidat du Parti communiste, dénonce une « folie meurtrière » : « La France doit agir immédiatement. »\n\nÀ droite et au centre, Édouard Philippe juge qu'il s'agit d'une **« violation flagrante du droit international »**. Il veut que la France, membre permanent du Conseil de sécurité de l'ONU, condamne la frappe et saisisse le Conseil.\n\nDominique de Villepin écrit que l'attaque « n'a pas la moindre légalité, ni la moindre légitimité, ni la moindre utilité ». Il ajoute qu'elle est aussi contraire au droit américain, qui fait du Congrès le seul maître de la paix et de la guerre, selon lui.\n\nLes députés insoumis annoncent une **délégation au rassemblement de soutien au peuple cubain**, lundi 28 décembre à Paris, place de la République. Le Parti communiste appelle aussi à s'y rendre.",
+      "pour_comprendre": "Donald Trump a annoncé lundi 28 décembre une frappe « de précision » sur un site militaire et un chantier naval du port de La Havane. Washington fait pression depuis des semaines pour que le gouvernement cubain quitte le pouvoir.\n\nLe **Conseil de sécurité** de l'ONU compte cinq membres permanents, dont la France.",
+      "citations": [
+        {
+          "texte": "La dictature castriste est détestable, mais cette attaque américaine, fondée sur aucune menace imminente, ni aucune forme de légalité, est inacceptable",
+          "auteur": "Raphaël Glucksmann",
+          "source": {
+            "nom": "LCP — « Attaque unilatérale », « folie meurtrière », « crime » : la classe politique française condamne l'attaque américaine contre Cuba",
+            "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "texte": "On peut tourner les choses comme on veut. L’attaque américaine unilatérale sur La Havane n’a pas la moindre légalité, ni la moindre légitimité, ni la moindre utilité",
+          "auteur": "Dominique de Villepin",
+          "source": {
+            "nom": "LCP — « Attaque unilatérale », « folie meurtrière », « crime » : la classe politique française condamne l'attaque américaine contre Cuba",
+            "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+            "date": "2026-12-28"
+          }
+        }
+      ],
+      "candidats": [
+        "raphael-glucksmann",
+        "jean-luc-melenchon",
+        "fabien-roussel",
+        "edouard-philippe",
+        "dominique-de-villepin"
+      ],
+      "dossiers": [
+        "cuba-venezuela"
+      ],
+      "sources": [
+        {
+          "nom": "LCP — « Attaque unilatérale », « folie meurtrière », « crime » : la classe politique française condamne l'attaque américaine contre Cuba",
+          "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — « Attaque inacceptable », « énième violation du droit international »… La gauche appelle Paris et l'UE à condamner l'attaque américaine contre Cuba",
+          "url": "https://www.lefigaro.fr/international/attaque-inacceptable-enieme-violation-du-droit-international-la-gauche-appelle-paris-et-l-ue-a-condamner-l-attaque-americaine-contre-cuba-20261228",
+          "date": "2026-12-28"
+        }
+      ],
+      "publie_le": "2026-12-28T11:15:25+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-27-riner-meeting-guadeloupe",
+      "rubrique": "campagne",
+      "importance": 3,
+      "titre": "Teddy Riner tient son premier meeting en Guadeloupe et promet un plan de l'eau sur cinq ans",
+      "chapo": "Samedi 26 décembre, le judoka candidat à la présidentielle s'est adressé à plus de 400 personnes aux Abymes. Il a défendu sa candidature, après des débuts de campagne difficiles.",
+      "resume": "Samedi 26 décembre, aux Abymes, en Guadeloupe, **Teddy Riner a tenu son premier meeting de campagne** devant plus de 400 personnes, selon l'AFP reprise par Le Figaro et selon 20 Minutes. Il a commencé son discours par quelques mots en créole.\n\nSur les critiques visant sa candidature, il a lancé : « Est-ce que je dois m'excuser d'être noir, sportif et d'avoir réussi ? », rapporte 20 Minutes. Ce sont les applaudissements les plus nourris de la soirée, d'après le journal.\n\nIl a promis « une France qui n'oublie aucun de ses territoires et encore moins les territoires ultramarins ». Sur l'eau, il propose **un plan de l'eau sur cinq ans dès le début du quinquennat**, selon Outre-mer La 1ère : un partenariat entre l'État et des entreprises françaises, sous maîtrise publique.\n\nDans la salle, les avis sont partagés. Lucilla Edgard, 60 ans, se dit « encore plus » convaincue. Diandra Chatelard, 27 ans, n'a pas choisi son candidat et aurait aimé qu'il aille « un peu plus en profondeur » sur ses propositions.\n\nLe candidat est **sous la barre des 2 % d'intentions de vote** dans les sondages, selon 20 Minutes et Le Figaro. Il poursuit sa campagne lundi 28 décembre en Martinique, puis mardi 29 décembre en Guyane.",
+      "pour_comprendre": "Teddy Riner, champion olympique de judo, s'est déclaré candidat à la présidentielle début novembre 2026. Sa famille est originaire de Guadeloupe, un archipel des Antilles françaises où l'accès à l'eau potable et le coût de la vie sont des sujets de tension.\n\nUn **premier meeting** est un test : il montre si un candidat sait rassembler du monde et organiser une campagne. Celui-ci a eu lieu à moins de quatre mois du premier tour, prévu le **11 avril 2027**. Pour se présenter, il faut réunir **500 parrainages** d'élus.",
+      "citations": [],
+      "candidats": [
+        "teddy-riner"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — En Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting",
+          "url": "https://www.lefigaro.fr/politique/en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting-20261227",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "Outre-mer La 1ère — Présidentielle 2027 : Teddy Riner relance sa campagne en Guadeloupe et fait de l'eau sa priorité pour le territoire",
+          "url": "https://la1ere.franceinfo.fr/guadeloupe/presidentielle-2027-teddy-riner-relance-sa-campagne-en-guadeloupeet-fait-de-l-eau-sa-priorite-pour-le-territoire-1770959.html",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "20 Minutes — Teddy Riner défend son parcours et relance sa campagne en Guadeloupe",
+          "url": "https://www.20minutes.fr/politique/4272189-20261227-presidentielle-2027-dois-excuser-etre-noir-sportif-avoir-reussi-interroge-riner-guadeloupe",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-27T10:48:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-27-glucksmann-menace-russe",
+      "rubrique": "campagne",
+      "importance": 3,
+      "titre": "Glucksmann met en garde contre les candidats qui « soumettront » la France à Poutine",
+      "chapo": "Après des incidents aériens en Finlande, le candidat de Place publique vise, sans les nommer, ceux qu'il juge trop proches de Moscou. Les Écologistes demandent à l'Europe de renforcer son réarmement.",
+      "resume": "« Alors que la guerre menace, la France ne peut pas se donner à des candidats qui la soumettront à Poutine. » Dimanche 27 décembre, sur X, **Raphaël Glucksmann a mis en garde** contre ces candidats à la présidentielle.\n\nIl ne nomme personne. Pour franceinfo et 20 Minutes, il fait allusion à Marine Le Pen et à Jean-Luc Mélenchon, que leurs opposants accusent régulièrement de complaisance envers le Kremlin. Ces deux sources ne rapportent pas de réaction de leur part.\n\nIl réagit à des incidents en Finlande. Un avion militaire russe est soupçonné d'avoir violé l'espace aérien finlandais **vendredi 25 décembre au soir**, au large de Porvoo. Mercredi 23 décembre, un objet a été abattu dans le centre du pays : « très probablement » un missile de croisière russe chargé d'explosifs, selon Helsinki.\n\nDans un communiqué, **Les Écologistes appellent l'Europe à renforcer son réarmement**. Ils proposent « la création d'un commandement militaire intégré européen sous la tutelle du Conseil de l'Union ».\n\nLe parti de Marine Tondelier s'est rallié à Jean-Luc Mélenchon. Leur accord de coalition de mi-décembre prévoit « une sortie graduelle » de l'Otan, en commençant par son commandement intégré.",
+      "pour_comprendre": "Raphaël Glucksmann, député européen et cofondateur de Place publique, est candidat à la présidentielle. Les Écologistes, le parti de Marine Tondelier, soutiennent Jean-Luc Mélenchon depuis leur accord de coalition de mi-décembre.\n\nL'accord entre les deux partis prévoit de sortir d'abord du **commandement intégré** de l'Otan, puis de quitter l'organisation peu à peu, à mesure que la France bâtit avec ses partenaires européens des capacités de défense autonomes.",
+      "citations": [
+        {
+          "texte": "Alors que la guerre menace, la France ne peut pas se donner à des candidats qui la soumettront à Poutine.",
+          "auteur": "Raphaël Glucksmann",
+          "source": {
+            "nom": "franceinfo — Raphaël Glucksmann met en garde contre les candidats qui veulent « soumettre » la France à Poutine",
+            "url": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html",
+            "date": "2026-12-27"
+          }
+        }
+      ],
+      "candidats": [
+        "raphael-glucksmann",
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "marine-tondelier"
+      ],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Raphaël Glucksmann met en garde contre les candidats qui veulent « soumettre » la France à Poutine",
+          "url": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "20 Minutes — La mise en garde de Glucksmann et des Écologistes contre la Russie",
+          "url": "https://www.20minutes.fr/politique/4272213-20261227-menace-pese-europe-glucksmann-ecologistes-mettent-garde-contre-russie",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-27T15:46:34+01:00",
+      "nouveau": false
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-28-cuba-frappes-americaines",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 1,
+      "titre": "Cuba : La Havane rompt ses relations avec Washington et réclame une réunion d'urgence de l'ONU",
+      "chapo": "Le jour des frappes américaines sur le port de La Havane, le chef de la diplomatie cubaine a annoncé la rupture des relations avec les États-Unis. Donald Trump laisse « une courte période » pour négocier ; son administration invoque une menace sur le pétrole, que des analystes jugent peu convaincante.",
+      "resume": "Lundi 28 décembre, le jour même des frappes américaines contre le port de La Havane, le ministre cubain des Affaires étrangères, Bruno Rodríguez Parrilla, a déclaré lors d'une conférence de presse **la rupture de la relation diplomatique avec les États-Unis**, rapporte franceinfo.\n\nIl a aussi demandé la convocation en urgence de l'Assemblée générale de l'ONU et de son Conseil de sécurité. **La France soutient la tenue d'une réunion d'urgence du Conseil**, indique une source diplomatique française à franceinfo.\n\nDepuis Mar-a-Lago, en Floride, Donald Trump a jugé les frappes « un succès total » et laissé **« une courte période » pour négocier**. Il menace l'île d'une attaque « dévastatrice » en cas de riposte et se dit prêt à aller « jusqu'au bout », selon Le Figaro.\n\nLe président cubain Miguel Diaz-Canel assure que son pays « n'attaquerait jamais » les États-Unis, tout en défendant son « droit souverain à (se) défendre ». Washington dit avoir visé un programme de drones et de missiles ; Cuba dément posséder des armes offensives, et des experts notent qu'aucune preuve n'a été présentée, selon Al Jazeera.\n\nL'administration américaine invoque aussi une menace sur les exportations américaines de pétrole et de gaz. Un analyste pétrolier interrogé par l'AFP, Andy Lipow, estime que « la plupart des acteurs du secteur ne considéraient pas Cuba comme une menace pour le transport maritime américain ». **Les cours du pétrole ont reculé le 28 décembre**, selon l'AFP.\n\nLes réactions internationales se poursuivent : de nombreux pays ont dénoncé une violation du droit international, selon franceinfo, et Emmanuel Macron a demandé aux États-Unis de faire preuve de « retenue ».",
+      "pour_comprendre": "Cuba est une île communiste des Caraïbes, à 145 kilomètres de la Floride. Les États-Unis y appliquent un embargo depuis des décennies et réclament depuis des semaines le départ du gouvernement.\n\nWashington impose aussi depuis janvier un blocus pétrolier contre La Havane, qui a aggravé la crise économique et énergétique de l'île, selon l'AFP. Les importations de pétrole cubaines sont déjà à l'arrêt, d'après la plateforme de suivi maritime Kpler.",
+      "citations": [
+        {
+          "texte": "Ces frappes ont été un succès total, à tous égards.",
+          "auteur": "Donald Trump",
+          "source": {
+            "nom": "Le Figaro — « Une courte période » pour négocier, attaque « dévastatrice » en cas de riposte… Ce qu'il faut retenir de la conférence de presse de Donald Trump sur Cuba",
+            "url": "https://www.lefigaro.fr/international/une-courte-periode-pour-negocier-attaque-devastatrice-en-cas-de-riposte-ce-qu-il-faut-retenir-de-la-conference-de-presse-de-donald-trump-sur-cuba-20261228",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "texte": "la plupart des acteurs du secteur ne considéraient pas Cuba comme une menace pour le transport maritime américain ou pour les exportations de pétrole des États-Unis",
+          "auteur": "Andy Lipow, analyste pétrolier (Lipow Oil Associates)",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Frappes américaines à Cuba : l'administration Trump évoque une menace pétrolière",
+            "url": "https://www.lefigaro.fr/international/frappes-americaines-a-cuba-l-administration-trump-evoque-une-menace-petroliere-20261229",
+            "date": "2026-12-29"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Frappes américaines à Cuba : l'administration Trump évoque une menace pétrolière",
+          "url": "https://www.lefigaro.fr/international/frappes-americaines-a-cuba-l-administration-trump-evoque-une-menace-petroliere-20261229",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "franceinfo — Cuba : le chef de la diplomatie déclare « la rupture de la relation diplomatique avec les États-Unis »",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-le-chef-de-la-diplomatie-declare-la-rupture-de-la-relation-diplomatique-avec-les-etats-unis_8347661.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "franceinfo — Frappes américaines sur Cuba : la France soutient la tenue d'une réunion d'urgence du Conseil de sécurité des Nations unies",
+          "url": "https://www.franceinfo.fr/monde/cuba/info-franceinfo-cuba-la-france-soutient-la-tenue-d-une-reunion-d-urgence-du-conseil-de-securite-des-nations-unies_8347559.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Le Figaro — « Une courte période » pour négocier, attaque « dévastatrice » en cas de riposte… Ce qu'il faut retenir de la conférence de presse de Donald Trump sur Cuba",
+          "url": "https://www.lefigaro.fr/international/une-courte-periode-pour-negocier-attaque-devastatrice-en-cas-de-riposte-ce-qu-il-faut-retenir-de-la-conference-de-presse-de-donald-trump-sur-cuba-20261228",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Al Jazeera — Did Cuba's missiles, drones really pose a threat to the US?",
+          "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Al Jazeera — 'Dangerous escalation': US members of Congress react to Trump striking Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "franceinfo — Iran, Russie, Mexique, Brésil, France… Les réactions politiques se succèdent après l'attaque des Etats-Unis à Cuba",
+          "url": "https://www.franceinfo.fr/monde/cuba/iran-russie-mexique-bresil-france-les-reactions-politiques-se-succedent-apres-l-attaque-des-etats-unis-a-cuba_8347154.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "franceinfo — Une installation militaire et un chantier naval visés par des chasseurs F-35… Ce que l'on sait des frappes américaines menées sur Cuba",
+          "url": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html",
+          "date": "2026-12-28"
+        }
+      ],
+      "publie_le": "2026-12-29T02:00:39+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-cuba-frappes-americaines.jpg",
+        "legende": "Des bateaux dans le port de La Havane, en 2015 (photo d'illustration)",
+        "credit": "Photo : Kate Perez / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Boats_in_Havana_Harbor%2C_Cuba.jpg"
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-29-ukraine-echange-700-prisonniers",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "positif": true,
+      "titre": "Ukraine et Russie s'accordent sur un nouvel échange de 700 prisonniers de guerre de chaque côté",
+      "chapo": "Kiev et Moscou ont validé les listes d'un échange « 700 contre 700 », prévu mercredi 30 décembre selon la partie ukrainienne. Il s'inscrit dans un accord de 3 404 prisonniers conclu sous médiation américaine.",
+      "resume": "Lundi 28 décembre au soir, le négociateur ukrainien Davyd Arakhamia a annoncé que les équipes de Kiev s'étaient entendues sur les listes d'un nouvel échange de prisonniers de guerre. « Bonne nouvelle », a-t-il dit : **l'échange aura lieu le 30 décembre**, et « 700 héros supplémentaires pourront ainsi fêter le Nouvel An chez eux », rapporte Le Figaro avec l'AFP.\n\nCôté russe, le député Chamsaïl Saraliev, membre du groupe de coordination parlementaire sur le conflit, a confirmé la formule **« 700 contre 700 »**. Moscou situe l'opération entre le 30 et le 31 décembre. Les messages publiés sur Telegram ne précisent ni les modalités, ni l'identité des personnes concernées.\n\nL'échange fait partie d'un accord portant sur **3 404 prisonniers au total**. Selon l'AFP, c'est le seul résultat tangible des derniers pourparlers entre Kiev et Moscou, menés sous médiation américaine.\n\nDeux échanges ont déjà eu lieu au Bélarus : 500 prisonniers de chaque camp le 15 décembre, puis 502 le 16 décembre, en présence des émissaires américains Steve Witkoff et Jared Kushner.\n\nLa guerre continue pendant ce temps. Volodymyr Zelensky accuse Moscou de préparer une attaque massive d'environ 70 missiles contre des infrastructures d'énergie et d'eau avant la trêve du Nouvel An, du 31 décembre au 2 janvier. Une autre trêve est prévue du 6 au 8 janvier, pour le Noël orthodoxe.",
+      "pour_comprendre": "Les échanges de prisonniers font partie des rares accords que Kiev et Moscou ont conclus depuis l'invasion russe à grande échelle de février 2022. Des milliers de soldats et de civils ont retrouvé leur pays de cette façon, selon l'AFP.\n\nL'échange annoncé n'a pas encore eu lieu : les deux camps ne donnent pas la même date, et l'identité des personnes concernées n'a pas été précisée. La trêve de Noël, de 48 heures, a été suivie d'attaques massives dès son expiration le vendredi 25 décembre au soir.",
+      "citations": [
+        {
+          "texte": "Bonne nouvelle : les négociateurs ukrainiens sont parvenus à s'entendre sur les listes en vue d'un échange de prisonniers",
+          "auteur": "Davyd Arakhamia, négociateur ukrainien",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine",
+            "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine-20261229",
+            "date": "2026-12-29"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine-20261229",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : trois morts dans des frappes russes, Zelensky alerte à l'approche de la trêve",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-trois-morts-dans-des-frappes-russes-zelensky-alerte-a-l-approche-de-la-treve-20261229",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "Le Monde — En direct, guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine",
+          "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine_6825724_3210.html",
+          "date": "2026-12-29"
+        }
+      ],
+      "publie_le": "2026-12-29T05:35:03+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-29-ukraine-echange-700-prisonniers.jpg",
+        "legende": "Des soldats ukrainiens libérés lors d'un échange de prisonniers avec la Russie, le 8 février 2024 (photo d'illustration)",
+        "credit": "Photo : Ministry of Internal Affairs of Ukraine / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Exchange_of_captured_soldiers_between_Ukraine_and_Russia%2C_2024-02-08_(01).jpg"
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-29-gaza-bilan-75000",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Gaza : le bilan de la guerre atteint 75 000 morts, selon le ministère de la Santé du territoire",
+      "chapo": "Le ministère, placé sous l'autorité du Hamas, compte 75 000 morts depuis le 7 octobre 2023, dont au moins 1 849 depuis le cessez-le-feu d'octobre 2025. L'ONU juge ses données fiables ; l'AFP ne peut pas les vérifier de façon indépendante.",
+      "resume": "Le ministère de la Santé de Gaza, placé sous l'autorité du Hamas, a annoncé lundi 28 décembre que **75 000 personnes** avaient été tuées dans le territoire depuis le début de la guerre, le 7 octobre 2023. Le seuil a été atteint avec la mort d'un soignant, Anwar Abou Riyala.\n\nDepuis l'entrée en vigueur du cessez-le-feu négocié par les États-Unis, en octobre 2025, **au moins 1 849 Palestiniens sont morts**, selon le même ministère. Les frappes israéliennes ont diminué sans jamais cesser, relève l'AFP. Au moins 85 personnes ont été tuées depuis l'arrivée au pouvoir du gouvernement de Gadi Eisenkot, le 10 décembre, d'après un décompte de l'agence.\n\nSur la mort du soignant, l'armée israélienne dit que ses soldats ont ouvert le feu en direction d'un « individu suspect qui avait franchi la ligne jaune », qui sépare les secteurs contrôlés par le Hamas de ceux tenus par Israël. Elle précise que « l'incident faisait l'objet d'un examen ».\n\nLe ministère affirme que tous ces décès sont directement liés aux opérations militaires israéliennes. Le bilan n'inclut pas les morts dues au froid, à la malnutrition, aux maladies, aux intempéries ou à l'effondrement de bâtiments. Selon la Défense civile, des milliers de personnes sont toujours portées disparues.\n\n**L'ONU juge fiables les données du ministère**, mais les restrictions imposées aux médias et à l'accès au territoire empêchent l'AFP de les vérifier de manière indépendante. Côté israélien, l'attaque du 7 octobre 2023 a fait 1 221 morts, en majorité des civils, selon un bilan de l'AFP établi à partir de chiffres officiels.",
+      "pour_comprendre": "Un cessez-le-feu négocié par les États-Unis est en vigueur à Gaza depuis octobre 2025. Une « ligne jaune » sépare les secteurs contrôlés par le Hamas de ceux que tiennent les forces israéliennes.\n\nLe ministère de la Santé de Gaza est chargé de compter les décès dans le territoire. Il dépend du Hamas, qui a déclenché la guerre par son attaque du 7 octobre 2023.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Guerre à Gaza : le seuil des 75 000 morts atteint, selon le ministère de la Santé",
+          "url": "https://www.lefigaro.fr/flash-actu/guerre-a-gaza-le-seuil-des-75-000-morts-atteint-selon-le-ministere-de-la-sante-20261228",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "20 Minutes (avec AFP) — Gaza : le bilan des morts atteint 75 000, selon le ministère de la Santé",
+          "url": "https://www.20minutes.fr/monde/israel/4272488-20261228-gaza-bilan-morts-atteint-75-000-selon-ministere-sante",
+          "date": "2026-12-28"
+        }
+      ],
+      "publie_le": "2026-12-28T22:37:41+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-29-gaza-bilan-75000.jpg",
+        "legende": "Des immeubles détruits rue Al-Thawra, dans la bande de Gaza (photo d'illustration)",
+        "credit": "Photo : Hla.bashbash / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Bombed_buildings_on_Al_Thawra_Street_in_the_Gaza_Strip.jpg"
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-28-soudan-frontiere-ethiopie",
+      "rubrique": "monde",
+      "region": "Afrique",
+      "importance": 2,
+      "titre": "Soudan : le chef de l'ONU demande l'arrêt des « attaques transfrontalières » depuis l'Éthiopie",
+      "chapo": "Khartoum accuse l'Éthiopie d'avoir laissé des paramilitaires franchir sa frontière ; Addis-Abeba conteste. Des milliers de personnes ont fui les combats dans l'État de Gadarif.",
+      "resume": "Antonio Guterres a réclamé lundi 28 décembre **la « cessation immédiate »** des « attaques transfrontalières » au Soudan. Le secrétaire général de l'ONU se dit « vivement préoccupé » par des offensives terrestres et des frappes de drones des Forces de soutien rapide (FSR) dans l'est du pays, selon son porte-parole Stéphane Dujarric.\n\nIl met en garde contre les « conséquences dévastatrices » d'une « régionalisation accrue du conflit » pour les civils, et contre les menaces pour la paix dans toute la Corne de l'Afrique.\n\nLes combats ont éclaté le 25 décembre près de la ville frontalière de Gallabat, dans l'État de Gadarif. L'armée dit avoir repoussé une attaque des FSR ; les paramilitaires affirment contrôler la ville. Le poste-frontière a été fermé.\n\nSelon l'Organisation internationale pour les migrations (OIM), **4 975 personnes** ont fui Gallabat le 25 décembre. L'OIM compte 3 550 déplacés de plus les 26 et 27 décembre dans l'État de Gadarif, selon l'agence Anadolu citée par Al Jazeera.\n\nSamedi 26 décembre, le ministre soudanais des Affaires étrangères, Mohieldin Salem, a parlé d'une « déclaration de guerre » de l'Éthiopie. Dimanche 27 décembre, le Conseil de sécurité et de défense, réuni à Khartoum sous la présidence du chef de l'armée, Abdel Fattah al-Burhan, a déclaré l'Éthiopie État agresseur.\n\nÀ Addis-Abeba, Getachew Reda, conseiller du Premier ministre Abiy Ahmed, assure que les FSR n'ont pas attaqué depuis le territoire éthiopien. Il reconnaît leur présence passée dans le pays, qu'il attribue à des frontières poreuses.",
+      "pour_comprendre": "Depuis avril 2023, l'armée du général Abdel Fattah al-Burhan affronte les FSR du général Mohamed Hamdan Daglo, dit « Hemetti ». Le pays compte plus de 8,5 millions de déplacés, selon le HCR (novembre 2026).\n\nGadarif est un État de l'est du Soudan, frontalier de l'Éthiopie.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "soudan"
+      ],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Thousands flee Sudan border fighting as Ethiopia tensions rise",
+          "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "franceinfo — Le chef de l'ONU demande la « cessation immédiate » des « attaques transfrontalières » au Soudan",
+          "url": "https://www.franceinfo.fr/monde/afrique/soudan/le-chef-de-l-onu-demande-la-cessation-immediate-des-attaques-transfrontalieres-au-soudan_8347526.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Al Jazeera — Thousands flee Sudan's Gallabat as army, RSF battle near Ethiopia border",
+          "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-29T03:11:39+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-soudan-frontiere-ethiopie.jpg",
+        "legende": "Des réfugiés soudanais font enregistrer leur aide alimentaire à Adré, au Tchad, en janvier 2025 (photo d'illustration)",
+        "credit": "Photo : Foreign, Commonwealth & Development Office / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Foreign_Secretary_David_Lammy_meets_Sudanese_refugees_in_Chad_in_the_border_town_of_Adre_on_24_January_2025_-_15.jpg"
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-28-finlande-missile-kh101",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 3,
+      "titre": "Finlande : Vladimir Poutine reconnaît qu'un missile russe a violé l'espace aérien et invoque une « défaillance technique »",
+      "chapo": "Lors d'un appel demandé par le Kremlin, le président russe a admis la « responsabilité » de la Russie, selon Helsinki. Le missile Kh-101 avait été abattu le 23 décembre.",
+      "resume": "**Vladimir Poutine a reconnu la « responsabilité » de la Russie** lors d'un appel avec son homologue finlandais Alexander Stubb, lundi 28 décembre. Le missile de croisière Kh-101, abattu le 23 décembre à Pyhäjärvi, est entré dans l'espace aérien finlandais « en raison d'une erreur technique », selon lui.\n\nDevant des journalistes, le président russe a déclaré : « Je l’ai informé que cet incident était, bien entendu, involontaire. Il s’est produit en raison d’un dysfonctionnement technique qui a dévié le missile de sa trajectoire prévue. »\n\nSelon la présidence finlandaise, l'appel a eu lieu à l'initiative du Kremlin. Alexander Stubb affirme que Vladimir Poutine « a présenté ses excuses à la Finlande », un geste « très rare » de la part des autorités russes. Il a rappelé la « gravité » de l'intrusion et prévenu qu'« une telle situation ne devait plus jamais se reproduire ».\n\nLe missile avait été suivi pendant **35 minutes** par des chasseurs F/A-18 avant d'être abattu. Selon la police finlandaise, le 27 décembre, il se dirigeait vers un dépôt de munitions à Haapajärvi ; l'enquête sur les explosifs et la destination initiale se poursuit.\n\nL'incident, inédit depuis la Seconde Guerre mondiale selon franceinfo, avait été condamné par l'Otan et l'Union européenne. Le 25 décembre, Alexander Stubb disait que rien ne laissait penser à un acte délibéré visant la Finlande.",
+      "pour_comprendre": "La Finlande partage 1 340 kilomètres de frontière avec la Russie. Elle soutient l'Ukraine et a rejoint l'Otan en 2023. Cette année, elle a connu plusieurs incursions de drones.\n\nUn missile de croisière vole de façon continue jusqu'à sa cible, un peu comme un petit avion sans pilote.",
+      "citations": [
+        {
+          "texte": "Je l’ai informé que cet incident était, bien entendu, involontaire. Il s’est produit en raison d’un dysfonctionnement technique qui a dévié le missile de sa trajectoire prévue",
+          "auteur": "Vladimir Poutine",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Missile russe détruit en Finlande : Poutine reconnaît la «responsabilité» de la Russie et évoque une erreur technique",
+            "url": "https://www.lefigaro.fr/international/finlande-poutine-invoque-une-defaillance-technique-apres-l-incursion-d-un-missile-russe-20261228",
+            "date": "2026-12-28"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Missile russe détruit en Finlande : Poutine reconnaît la «responsabilité» de la Russie et évoque une erreur technique",
+          "url": "https://www.lefigaro.fr/international/finlande-poutine-invoque-une-defaillance-technique-apres-l-incursion-d-un-missile-russe-20261228",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "franceinfo — Vladimir Poutine reconnaît qu'un missile russe a bien violé l'espace aérien de la Finlande avant d'être abattu et défend la thèse d'une « défaillance technique »",
+          "url": "https://www.franceinfo.fr/monde/russie/vladimir-poutine-reconnait-qu-un-missile-russe-a-bien-viole-l-espace-aerien-de-la-finlande-avant-d-etre-abattu-et-defend-la-these-d-une-defaillance-technique_8347328.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "franceinfo — L'engin volant abattu en Finlande était bien un missile russe Kh-101, confirme l'enquête technique",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-engin-volant-abattu-en-finlande-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_8346299.html",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-28T17:34:40+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-finlande-missile-kh101.jpg",
+        "legende": "Deux F/A-18 finlandais derrière un avion ravitailleur, en Finlande, en juin 2025 (photo d'illustration)",
+        "credit": "Photo : U.S. Air Force photo by Senior Airman Christopher Campbell / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Atlantic_Trident_25-_100th_ARW_trains_with_Finnish_Air_Force_F-A-18s_(9123400).jpg",
+        "cadrage": 0.5
+      },
+      "nouveau": false
+    }
+  ]
+}
