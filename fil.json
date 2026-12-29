@@ -1,9 +1,135 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-29T11:27:54+01:00",
+  "genere_le": "2026-12-29T19:30:21+01:00",
   "fenetre_jours": null,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2026-12-28-cuba-frappes-americaines",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 1,
+      "titre": "Cuba : devant l'ONU, Washington invoque une « menace militaire » ; La Havane a rompu ses relations",
+      "chapo": "Au Conseil de sécurité, l'ambassadeur américain a justifié les frappes du lundi 28 décembre par une menace de drones navals. Cuba, qui a rompu ses relations avec Washington, dément posséder des armes offensives.",
+      "resume": "Mardi 29 décembre, devant le Conseil de sécurité de l'ONU, l'ambassadeur américain Mike Waltz a **justifié les frappes sur Cuba** : Donald Trump les a ordonnées « pour protéger le territoire américain face à une menace militaire offensive grandissante », a-t-il affirmé, selon Le Figaro (avec l'AFP).\n\nImages à l'appui, il a présenté des **drones navals** « conçus pour faire exploser des charges contre la coque des navires ». De nombreux experts ayant examiné ces images les jugent peu sophistiqués, rapporte l'AFP.\n\nLe même jour, Mike Waltz a aussi lancé : « Nous ne laisserons pas le régime cubain, chancelant, déstabilisateur et en faillite, faire de Cuba les Houthis des Caraïbes ». Les Houthis sont un mouvement militaire yéménite soutenu par l'Iran.\n\nLundi 28 décembre, le jour des frappes sur le port de La Havane, le ministre cubain des Affaires étrangères, Bruno Rodríguez Parrilla, avait annoncé **la rupture des relations diplomatiques avec les États-Unis**, rapporte franceinfo. La réunion du Conseil a été demandée par la Russie et la Chine ; la France a soutenu sa tenue.\n\nDepuis la Floride, Donald Trump a parlé d'un « succès total » et laissé « une courte période » pour négocier, en menaçant l'île d'une attaque « dévastatrice » en cas de riposte, selon Le Figaro. Mardi 29 décembre, il a répondu à Emmanuel Macron, qui dénonçait une violation du droit international, selon LCP.\n\nLe président cubain Miguel Diaz-Canel assure que son pays « n'attaquerait jamais » les États-Unis. Le Brésil, le Canada et le Mexique ont demandé à Washington d'éviter toute « nouvelle action militaire », et le secrétaire général de l'ONU, António Guterres, a « condamné » les frappes, selon franceinfo.",
+      "pour_comprendre": "Cuba est une île communiste des Caraïbes, à 145 kilomètres de la Floride. Les États-Unis y appliquent un embargo depuis des décennies et réclament depuis des semaines le départ du gouvernement.\n\nWashington impose aussi depuis janvier un blocus pétrolier contre La Havane, qui a aggravé la crise économique et énergétique de l'île, selon l'AFP. Les importations de pétrole cubaines sont déjà à l'arrêt, d'après la plateforme de suivi maritime Kpler.",
+      "citations": [
+        {
+          "texte": "Ces frappes ont été un succès total, à tous égards.",
+          "auteur": "Donald Trump",
+          "source": {
+            "nom": "Le Figaro — « Une courte période » pour négocier, attaque « dévastatrice » en cas de riposte… Ce qu'il faut retenir de la conférence de presse de Donald Trump sur Cuba",
+            "url": "https://www.lefigaro.fr/international/une-courte-periode-pour-negocier-attaque-devastatrice-en-cas-de-riposte-ce-qu-il-faut-retenir-de-la-conference-de-presse-de-donald-trump-sur-cuba-20261228",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "texte": "Nous ne laisserons pas le régime cubain, chancelant, déstabilisateur et en faillite, faire de Cuba les Houthis des Caraïbes",
+          "auteur": "Mike Waltz, ambassadeur des États-Unis à l'ONU",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Frappes à Cuba : Washington invoque une «menace militaire» pour justifier l'intervention américaine à l'ONU",
+            "url": "https://www.lefigaro.fr/international/frappes-a-cuba-washington-invoque-une-menace-militaire-pour-justifier-l-intervention-americaine-a-l-onu-20261229",
+            "date": "2026-12-29"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Frappes à Cuba : Washington invoque une «menace militaire» pour justifier l'intervention américaine à l'ONU",
+          "url": "https://www.lefigaro.fr/international/frappes-a-cuba-washington-invoque-une-menace-militaire-pour-justifier-l-intervention-americaine-a-l-onu-20261229",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "franceinfo — Direct. Frappes américaines à Cuba : le Conseil de sécurité de l'ONU se réunit mardi après-midi",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "franceinfo — Cuba : le chef de la diplomatie déclare « la rupture de la relation diplomatique avec les États-Unis »",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-le-chef-de-la-diplomatie-declare-la-rupture-de-la-relation-diplomatique-avec-les-etats-unis_8347661.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "franceinfo — Frappes américaines sur Cuba : la France soutient la tenue d'une réunion d'urgence du Conseil de sécurité des Nations unies",
+          "url": "https://www.franceinfo.fr/monde/cuba/info-franceinfo-cuba-la-france-soutient-la-tenue-d-une-reunion-d-urgence-du-conseil-de-securite-des-nations-unies_8347559.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Le Figaro — « Une courte période » pour négocier, attaque « dévastatrice » en cas de riposte… Ce qu'il faut retenir de la conférence de presse de Donald Trump sur Cuba",
+          "url": "https://www.lefigaro.fr/international/une-courte-periode-pour-negocier-attaque-devastatrice-en-cas-de-riposte-ce-qu-il-faut-retenir-de-la-conference-de-presse-de-donald-trump-sur-cuba-20261228",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Al Jazeera — Did Cuba's missiles, drones really pose a threat to the US?",
+          "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Al Jazeera — 'Dangerous escalation': US members of Congress react to Trump striking Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "franceinfo — Iran, Russie, Mexique, Brésil, France… Les réactions politiques se succèdent après l'attaque des Etats-Unis à Cuba",
+          "url": "https://www.franceinfo.fr/monde/cuba/iran-russie-mexique-bresil-france-les-reactions-politiques-se-succedent-apres-l-attaque-des-etats-unis-a-cuba_8347154.html",
+          "date": "2026-12-28"
+        }
+      ],
+      "publie_le": "2026-12-29T18:11:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-cuba-frappes-americaines.jpg",
+        "legende": "Des bateaux dans le port de La Havane, en 2015 (photo d'illustration)",
+        "credit": "Photo : Kate Perez / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Boats_in_Havana_Harbor%2C_Cuba.jpg"
+      },
+      "nouveau": false,
+      "edition_id": "2026-12-29-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-29-espagne-feijoo-gouvernement",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Espagne : le roi charge le chef de la droite, Alberto Núñez Feijóo, de former le gouvernement",
+      "chapo": "Un mois après la victoire de son parti aux législatives, le conservateur doit s'appuyer sur le parti d'extrême droite Vox pour gouverner. Le Parlement débattra de son investiture les 12 et 13 janvier.",
+      "resume": "Mardi 29 décembre, la présidente du Congrès des députés, Cayetana Álvarez de Toledo, a annoncé que le roi Felipe VI **avait proposé Alberto Núñez Feijóo** comme candidat à la tête du gouvernement. « J'ai accepté », a répondu le dirigeant conservateur, qui y voit « un honneur et une responsabilité », selon franceinfo.\n\nLa décision est venue après deux jours de consultations entre le roi et les partis, au palais de la Zarzuela. Elle était attendue depuis la victoire du Parti populaire (PP) aux législatives du 29 novembre, rapporte 20 Minutes.\n\nLe PP n'a pas la majorité seul : Alberto Núñez Feijóo doit s'appuyer sur **Vox, parti d'extrême droite**. Son dirigeant, Santiago Abascal, a de nouveau assuré mardi 29 décembre que ses élus voteraient l'investiture, selon franceinfo.\n\nLes deux partis négocient un programme commun. Vox n'a pas dit s'il voulait entrer au gouvernement, ce qui serait une première en Espagne depuis la fin de la dictature franquiste, il y a un demi-siècle, précise franceinfo.\n\nLe Congrès a ensuite fixé **le débat d'investiture aux 12 et 13 janvier**, selon franceinfo. Le PP espère une investiture avant le sommet sur le budget européen du 21 janvier à Bruxelles, d'après des sources du parti citées par 20 Minutes.",
+      "pour_comprendre": "En Espagne, le roi propose un candidat à la tête du gouvernement, qui doit ensuite obtenir la confiance du Congrès des députés, la chambre basse du Parlement. \n\nLe PP est arrivé en tête le 29 novembre, après huit années de gouvernement du socialiste Pedro Sánchez, marquées par le retour de la croissance, une politique d'ouverture sur l'immigration, des scandales de corruption touchant son entourage et des accidents ferroviaires meurtriers, selon franceinfo.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — En Espagne, le chef de la droite, Alberto Nuñez Feijoo, chargé de former un gouvernement",
+          "url": "https://www.franceinfo.fr/monde/espagne/en-espagne-le-chef-de-la-droite-alberto-nunez-feijoo-charge-de-former-un-gouvernement_8348765.html",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "20 Minutes — En Espagne, le roi charge le chef de la droite de former un gouvernement",
+          "url": "https://www.20minutes.fr/monde/espagne/4272600-20261229-espagne-roi-felipe-vi-charge-chef-droite-alberto-nunez-feijoo-former-gouvernement",
+          "date": "2026-12-29"
+        }
+      ],
+      "publie_le": "2026-12-29T17:22:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-29-espagne-feijoo-gouvernement.jpg",
+        "legende": "Alberto Núñez Feijóo, chef du Parti populaire, en janvier 2025",
+        "credit": "Photo : European People's Party / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025_(cropped).jpg",
+        "cadrage": 0.45
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-29-1955",
+      "partie": "monde"
+    },
     {
       "id": "2026-12-28-finlande-missile-kh101",
       "rubrique": "monde",
@@ -61,7 +187,7 @@
         "cadrage": 0.5
       },
       "nouveau": false,
-      "edition_id": "2026-12-29-1155",
+      "edition_id": "2026-12-29-1955",
       "partie": "monde"
     },
     {
@@ -70,7 +196,7 @@
       "importance": 2,
       "titre": "Frappes américaines sur Cuba : les candidats à la présidentielle condamnent l'attaque",
       "chapo": "Raphaël Glucksmann, Jean-Luc Mélenchon, Fabien Roussel, Édouard Philippe et Dominique de Villepin dénoncent les frappes du lundi 28 décembre. Donald Trump a répliqué mardi 29 décembre à Emmanuel Macron.",
-      "resume": "Les premières explosions venaient d'être entendues à La Havane quand les réactions sont tombées sur X. LCP relève que cinq candidats à la présidentielle **condamnent sans ambiguïté la frappe américaine**, de la gauche à la droite.\n\nRaphaël Glucksmann, candidat du Parti socialiste et de Place publique, écrit : « La dictature castriste est détestable, mais cette attaque américaine, fondée sur aucune menace imminente, ni aucune forme de légalité, est inacceptable. » Il y voit une preuve que « nous ne pouvons pas dépendre de Washington pour notre sécurité ».\n\nJean-Luc Mélenchon, candidat de La France insoumise, parle d'une « nouvelle agression militaire » et demande que la France « s'avance à l'ONU pour faire stopper l'agression ». Fabien Roussel, candidat du Parti communiste, dénonce une « folie meurtrière » : « La France doit agir immédiatement. »\n\nÀ droite et au centre, Édouard Philippe juge qu'il s'agit d'une **« violation flagrante du droit international »**. Il veut que la France, membre permanent du Conseil de sécurité de l'ONU, condamne la frappe et saisisse le Conseil.\n\nDominique de Villepin écrit que l'attaque « n'a pas la moindre légalité, ni la moindre légitimité, ni la moindre utilité ». Il ajoute qu'elle est aussi contraire au droit américain, qui fait du Congrès le seul maître de la paix et de la guerre, selon lui.\n\nMardi 29 décembre, Donald Trump a répondu à **Emmanuel Macron**, qui avait dénoncé une action en « violation du droit international » : le président français devrait, écrit-il sur Truth Social, se concentrer sur la situation en France, rapporte LCP.",
+      "resume": "Les premières explosions venaient d'être entendues à La Havane quand les réactions sont tombées sur X. LCP relève que cinq candidats à la présidentielle **condamnent sans ambiguïté la frappe américaine**, de la gauche à la droite.\n\nRaphaël Glucksmann, candidat du Parti socialiste et de Place publique, écrit : « La dictature castriste est détestable, mais cette attaque américaine, fondée sur aucune menace imminente, ni aucune forme de légalité, est inacceptable. » Il y voit une preuve que « nous ne pouvons pas dépendre de Washington pour notre sécurité ».\n\nJean-Luc Mélenchon, candidat de La France insoumise, parle d'une « nouvelle agression militaire » et demande que la France « s'avance à l'ONU pour faire stopper l'agression ». Fabien Roussel, candidat du Parti communiste, dénonce une « folie meurtrière » : « La France doit agir immédiatement. »\n\nÀ droite et au centre, Édouard Philippe juge qu'il s'agit d'une **« violation flagrante du droit international »**. Il veut que la France, membre permanent du Conseil de sécurité de l'ONU, condamne la frappe et saisisse le Conseil.\n\nDominique de Villepin écrit que l'attaque « n'a pas la moindre légalité, ni la moindre légitimité, ni la moindre utilité ». Il ajoute qu'elle est aussi contraire au droit américain, qui fait du Congrès le seul maître de la paix et de la guerre, selon lui.\n\nMardi 29 décembre, Donald Trump a répondu à **Emmanuel Macron**, qui avait dénoncé une action en « violation du droit international » : le président français devrait, écrit-il sur Truth Social, se concentrer sur la situation en France, rapporte LCP.",
       "pour_comprendre": "Donald Trump a annoncé lundi 28 décembre une frappe « de précision » sur un site militaire et un chantier naval du port de La Havane. Washington fait pression depuis des semaines pour que le gouvernement cubain quitte le pouvoir.\n\nLe **Conseil de sécurité** de l'ONU compte cinq membres permanents, dont la France.",
       "citations": [
         {
@@ -121,115 +247,17 @@
       ],
       "publie_le": "2026-12-29T11:40:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-29-1155",
+      "edition_id": "2026-12-29-1955",
       "partie": "presidentielle"
-    },
-    {
-      "id": "2026-12-28-cuba-frappes-americaines",
-      "rubrique": "monde",
-      "region": "Amériques",
-      "importance": 1,
-      "titre": "Cuba : La Havane rompt ses relations avec Washington et réclame une réunion d'urgence de l'ONU",
-      "chapo": "Le jour des frappes américaines sur le port de La Havane, le chef de la diplomatie cubaine a annoncé la rupture des relations avec les États-Unis. Donald Trump laisse « une courte période » pour négocier ; son administration invoque une menace sur le pétrole, que des analystes jugent peu convaincante.",
-      "resume": "Lundi 28 décembre, le jour même des frappes américaines contre le port de La Havane, le ministre cubain des Affaires étrangères, Bruno Rodríguez Parrilla, a déclaré lors d'une conférence de presse **la rupture de la relation diplomatique avec les États-Unis**, rapporte franceinfo.\n\nIl a aussi demandé la convocation en urgence de l'Assemblée générale de l'ONU et de son Conseil de sécurité. **Le Conseil se réunit mardi 29 décembre à 16 heures** (heure de Paris), à la demande de la Russie et de la Chine ; la France soutient la tenue de cette réunion, selon franceinfo.\n\nDepuis Mar-a-Lago, en Floride, Donald Trump a jugé les frappes « un succès total » et laissé **« une courte période » pour négocier**. Il menace l'île d'une attaque « dévastatrice » en cas de riposte et se dit prêt à aller « jusqu'au bout », selon Le Figaro.\n\nLe président cubain Miguel Diaz-Canel assure que son pays « n'attaquerait jamais » les États-Unis, tout en défendant son « droit souverain à (se) défendre ». Washington dit avoir visé un programme de drones et de missiles ; Cuba dément posséder des armes offensives, et des experts notent qu'aucune preuve n'a été présentée, selon Al Jazeera.\n\nL'administration américaine invoque aussi une menace sur les exportations américaines de pétrole et de gaz. Un analyste pétrolier interrogé par l'AFP, Andy Lipow, estime que « la plupart des acteurs du secteur ne considéraient pas Cuba comme une menace pour le transport maritime américain ». **Les cours du pétrole ont reculé le 28 décembre**, selon l'AFP.\n\nLes réactions internationales se poursuivent : de nombreux pays ont dénoncé une violation du droit international, selon franceinfo, et Emmanuel Macron a demandé aux États-Unis de faire preuve de « retenue ».\n\nLe Brésil, le Canada et le Mexique ont demandé aux États-Unis d'éviter toute « nouvelle action militaire » et proposé de faciliter le dialogue, selon franceinfo. Antonio Guterres, secrétaire général de l'ONU, a « condamné » les frappes. Donald Trump a répondu à Emmanuel Macron sur Truth Social, selon LCP.",
-      "pour_comprendre": "Cuba est une île communiste des Caraïbes, à 145 kilomètres de la Floride. Les États-Unis y appliquent un embargo depuis des décennies et réclament depuis des semaines le départ du gouvernement.\n\nWashington impose aussi depuis janvier un blocus pétrolier contre La Havane, qui a aggravé la crise économique et énergétique de l'île, selon l'AFP. Les importations de pétrole cubaines sont déjà à l'arrêt, d'après la plateforme de suivi maritime Kpler.",
-      "citations": [
-        {
-          "texte": "Ces frappes ont été un succès total, à tous égards.",
-          "auteur": "Donald Trump",
-          "source": {
-            "nom": "Le Figaro — « Une courte période » pour négocier, attaque « dévastatrice » en cas de riposte… Ce qu'il faut retenir de la conférence de presse de Donald Trump sur Cuba",
-            "url": "https://www.lefigaro.fr/international/une-courte-periode-pour-negocier-attaque-devastatrice-en-cas-de-riposte-ce-qu-il-faut-retenir-de-la-conference-de-presse-de-donald-trump-sur-cuba-20261228",
-            "date": "2026-12-28"
-          }
-        },
-        {
-          "texte": "la plupart des acteurs du secteur ne considéraient pas Cuba comme une menace pour le transport maritime américain ou pour les exportations de pétrole des États-Unis",
-          "auteur": "Andy Lipow, analyste pétrolier (Lipow Oil Associates)",
-          "source": {
-            "nom": "Le Figaro (avec AFP) — Frappes américaines à Cuba : l'administration Trump évoque une menace pétrolière",
-            "url": "https://www.lefigaro.fr/international/frappes-americaines-a-cuba-l-administration-trump-evoque-une-menace-petroliere-20261229",
-            "date": "2026-12-29"
-          }
-        }
-      ],
-      "candidats": [],
-      "dossiers": [
-        "cuba-venezuela"
-      ],
-      "sources": [
-        {
-          "nom": "franceinfo — Direct. Frappes américaines à Cuba : le Conseil de sécurité de l'ONU se réunit mardi après-midi",
-          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html",
-          "date": "2026-12-29"
-        },
-        {
-          "nom": "Le Figaro (avec AFP) — Frappes américaines à Cuba : l'administration Trump évoque une menace pétrolière",
-          "url": "https://www.lefigaro.fr/international/frappes-americaines-a-cuba-l-administration-trump-evoque-une-menace-petroliere-20261229",
-          "date": "2026-12-29"
-        },
-        {
-          "nom": "franceinfo — Cuba : le chef de la diplomatie déclare « la rupture de la relation diplomatique avec les États-Unis »",
-          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-le-chef-de-la-diplomatie-declare-la-rupture-de-la-relation-diplomatique-avec-les-etats-unis_8347661.html",
-          "date": "2026-12-28"
-        },
-        {
-          "nom": "franceinfo — Frappes américaines sur Cuba : la France soutient la tenue d'une réunion d'urgence du Conseil de sécurité des Nations unies",
-          "url": "https://www.franceinfo.fr/monde/cuba/info-franceinfo-cuba-la-france-soutient-la-tenue-d-une-reunion-d-urgence-du-conseil-de-securite-des-nations-unies_8347559.html",
-          "date": "2026-12-28"
-        },
-        {
-          "nom": "Le Figaro — « Une courte période » pour négocier, attaque « dévastatrice » en cas de riposte… Ce qu'il faut retenir de la conférence de presse de Donald Trump sur Cuba",
-          "url": "https://www.lefigaro.fr/international/une-courte-periode-pour-negocier-attaque-devastatrice-en-cas-de-riposte-ce-qu-il-faut-retenir-de-la-conference-de-presse-de-donald-trump-sur-cuba-20261228",
-          "date": "2026-12-28"
-        },
-        {
-          "nom": "Al Jazeera — Did Cuba's missiles, drones really pose a threat to the US?",
-          "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us",
-          "date": "2026-12-28"
-        },
-        {
-          "nom": "Al Jazeera — 'Dangerous escalation': US members of Congress react to Trump striking Cuba",
-          "url": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba",
-          "date": "2026-12-28"
-        },
-        {
-          "nom": "franceinfo — Iran, Russie, Mexique, Brésil, France… Les réactions politiques se succèdent après l'attaque des Etats-Unis à Cuba",
-          "url": "https://www.franceinfo.fr/monde/cuba/iran-russie-mexique-bresil-france-les-reactions-politiques-se-succedent-apres-l-attaque-des-etats-unis-a-cuba_8347154.html",
-          "date": "2026-12-28"
-        },
-        {
-          "nom": "franceinfo — Une installation militaire et un chantier naval visés par des chasseurs F-35… Ce que l'on sait des frappes américaines menées sur Cuba",
-          "url": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html",
-          "date": "2026-12-28"
-        },
-        {
-          "nom": "LCP — Frappes sur Cuba: Donald Trump répond sèchement à Emmanuel Macron",
-          "url": "https://lcp.fr/actualites/frappes-sur-cuba-donald-trump-repond-sechement-a-emmanuel-macron-447430",
-          "date": "2026-12-29"
-        }
-      ],
-      "publie_le": "2026-12-29T11:40:00+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-cuba-frappes-americaines.jpg",
-        "legende": "Des bateaux dans le port de La Havane, en 2015 (photo d'illustration)",
-        "credit": "Photo : Kate Perez / Wikimedia Commons",
-        "licence": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Boats_in_Havana_Harbor%2C_Cuba.jpg"
-      },
-      "nouveau": false,
-      "edition_id": "2026-12-29-1155",
-      "partie": "monde"
     },
     {
       "id": "2026-12-29-lisnard-demission-knafo",
       "rubrique": "campagne",
       "importance": 2,
-      "titre": "Lisnard dit qu'il démissionnerait sans majorité à l'Assemblée ; un soutien met une « ligne rouge » à Sarah Knafo",
+      "titre": "Lisnard dit qu'il démissionnerait sans majorité à l'Assemblée ; un soutien met une « ligne rouge » à Sarah Knafo",
       "chapo": "Dans l'entretien du Grand Continent, le candidat de Nouvelle Énergie évoque une démission s'il était élu sans majorité législative. Son soutien Guillaume Kasbarian exclut, de son côté, un ralliement de Sarah Knafo tant qu'elle siège avec l'AfD.",
-      "resume": "« Je n'imagine pas une seconde que les Français décident une chose pour l'Élysée et son contraire pour le Parlement. » **David Lisnard laisse entrevoir une démission** s'il était élu président sans majorité à l'Assemblée nationale, rapporte 20 Minutes.\n\nLe candidat de Nouvelle Énergie, maire de Cannes, ajoute qu'il en tirerait « toutes les conséquences, dans un esprit gaullien ». Il se dit aussi assuré du soutien du Sénat, à majorité Les Républicains, son ancien parti.\n\nMardi 29 décembre sur RTL, le député d'Eure-et-Loir Guillaume Kasbarian, élu macroniste et désormais soutien de David Lisnard, a parlé d'**« une ligne rouge » pour Sarah Knafo**, eurodéputée Reconquête, rapporte Le Figaro.\n\nSelon lui, l'eurodéputée siège dans un groupe européen avec des élus de l'AfD, parti d'extrême droite allemand, dont des éléments sont « contre l'Europe, pour la remigration et pro-russe ». Il reconnaît toutefois qu'elle a des idées libérales sur la dépense publique et les prélèvements.\n\nDavid Lisnard défend une stratégie « d'additionner pour gagner, sans rien dénaturer ». Il dit qu'il ne gouvernera « pas avec le RN », et qu'une personne venue du RN, de la gauche ou d'ailleurs pourrait le rejoindre si elle adhère sincèrement à son projet.",
-      "pour_comprendre": "Si le président est d'un camp et l'Assemblée d'un autre, on parle de **cohabitation** : le président doit nommer un Premier ministre issu de la majorité parlementaire.\n\nAprès une présidentielle, les législatives suivent de quelques semaines.",
+      "resume": "« Je n'imagine pas une seconde que les Français décident une chose pour l'Élysée et son contraire pour le Parlement. » **David Lisnard laisse entrevoir une démission** s'il était élu président sans majorité à l'Assemblée nationale, rapporte 20 Minutes.\n\nLe candidat de Nouvelle Énergie, maire de Cannes, ajoute qu'il en tirerait « toutes les conséquences, dans un esprit gaullien ». Il se dit aussi assuré du soutien du Sénat, à majorité Les Républicains, son ancien parti.\n\nMardi 29 décembre sur RTL, le député d'Eure-et-Loir Guillaume Kasbarian, élu macroniste et désormais soutien de David Lisnard, a parlé d'**« une ligne rouge » pour Sarah Knafo**, eurodéputée Reconquête, rapporte Le Figaro.\n\nSelon lui, l'eurodéputée siège dans un groupe européen avec des élus de l'AfD, parti d'extrême droite allemand, dont des éléments sont « contre l'Europe, pour la remigration et pro-russe ». Il reconnaît toutefois qu'elle a des idées libérales sur la dépense publique et les prélèvements.\n\nDavid Lisnard défend une stratégie « d'additionner pour gagner, sans rien dénaturer ». Il dit qu'il ne gouvernera « pas avec le RN », et qu'une personne venue du RN, de la gauche ou d'ailleurs pourrait le rejoindre si elle adhère sincèrement à son projet.",
+      "pour_comprendre": "Si le président est d'un camp et l'Assemblée d'un autre, on parle de **cohabitation** : le président doit nommer un Premier ministre issu de la majorité parlementaire.\n\nAprès une présidentielle, les législatives suivent de quelques semaines.",
       "citations": [
         {
           "texte": "Je n’imagine pas une seconde que les Français décident une chose pour l’Élysée et son contraire pour le Parlement. Si tel était le cas, j’en tirerais toutes les conséquences, dans un esprit gaullien",
@@ -252,14 +280,48 @@
           "date": "2026-12-29"
         },
         {
-          "nom": "Le Figaro — Présidentielle 2027 : soutien de David Lisnard, Guillaume Kasbarian fixe «une ligne rouge» au ralliement de Sarah Knafo",
+          "nom": "Le Figaro — Présidentielle 2027 : soutien de David Lisnard, Guillaume Kasbarian fixe «une ligne rouge» au ralliement de Sarah Knafo",
           "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-soutien-de-david-lisnard-guillaume-kasbarian-fixe-une-ligne-rouge-au-ralliement-de-sarah-knafo-20261229",
           "date": "2026-12-29"
         }
       ],
       "publie_le": "2026-12-29T11:25:00+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-29-1955",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-29-parrainages-glucksmann-retailleau",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Parrainages : Raphaël Glucksmann et Bruno Retailleau annoncent plus de 1 000 promesses d'élus",
+      "chapo": "Il faut 500 parrainages d'élus pour être candidat. Deux camps disent déjà avoir doublé ce seuil en promesses ; la date limite de dépôt est fixée au 5 mars 2027.",
+      "resume": "Mardi 29 décembre, Patrick Mennucci, responsable des parrainages dans l'équipe de Raphaël Glucksmann, a annoncé à franceinfo que le candidat du Parti socialiste et de Place publique avait **« enregistré 1 000 intentions de parrainage »**, soit le double du minimum requis. Il confirme une information du Parisien.\n\nBruno Retailleau, candidat des Républicains, en a aussi récolté plus de 1 000, a appris France Inter auprès de son entourage. Ces chiffres sont annoncés par les équipes de campagne : ce sont des promesses d'élus, pas encore des parrainages déposés.\n\nD'autres candidats ont donné leur compte : Marine Le Pen a dépassé 400 promesses selon la sénatrice RN Edwige Diaz (14 novembre), David Lisnard en revendique 500 depuis septembre, Dominique de Villepin plus de 300 depuis fin octobre.\n\nPour se présenter, un candidat doit réunir **500 parrainages d'élus** (maires, députés, sénateurs…) venant d'au moins 30 départements ou collectivités d'outre-mer. La date limite de dépôt a été avancée d'une semaine, au **5 mars 2027**, après le décalage des dates de l'élection, a précisé l'Élysée.",
+      "pour_comprendre": "Un parrainage est la signature d'un élu qui soutient une candidature. Il ne dit pas pour qui il votera : il permet seulement au candidat de se présenter. Les promesses annoncées mardi 29 décembre peuvent encore changer d'ici le dépôt officiel.",
+      "citations": [],
+      "candidats": [
+        "raphael-glucksmann",
+        "bruno-retailleau",
+        "marine-le-pen",
+        "david-lisnard",
+        "dominique-de-villepin"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — L'équipe de campagne de Raphaël Glucksmann annonce avoir « enregistré 1 000 intentions de parrainage » en vue de la présidentielle",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "Ouest-France — Présidentielle 2027 : l'équipe de campagne de Raphaël Glucksmann annonce avoir dépassé les 1 000 promesses de parrainage d'élus",
+          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-lequipe-de-campagne-de-raphael-glucksmann-annonce-avoir-depasse-les-1-000-promesses-de-parrainage-delus-b7154d28-038f-11f2-9efb-48a3d252f214",
+          "date": "2026-12-29"
+        }
+      ],
+      "publie_le": "2026-12-29T10:47:32+01:00",
       "nouveau": true,
-      "edition_id": "2026-12-29-1155",
+      "edition_id": "2026-12-29-1955",
       "partie": "presidentielle"
     },
     {
@@ -309,12 +371,12 @@
         "type": "photo",
         "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-29-ukraine-echange-700-prisonniers.jpg",
         "legende": "Des soldats ukrainiens libérés lors d'un échange de prisonniers avec la Russie, le 8 février 2024 (photo d'illustration)",
-        "credit": "Photo : Ministry of Internal Affairs of Ukraine / Wikimedia Commons",
+        "credit": "Photo : Ministry of Internal Affairs of Ukraine / Wikimedia Commons",
         "licence": "CC BY 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:Exchange_of_captured_soldiers_between_Ukraine_and_Russia%2C_2024-02-08_(01).jpg"
       },
       "nouveau": false,
-      "edition_id": "2026-12-29-1155",
+      "edition_id": "2026-12-29-1955",
       "partie": "monde"
     },
     {
@@ -358,7 +420,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:Foreign_Secretary_David_Lammy_meets_Sudanese_refugees_in_Chad_in_the_border_town_of_Adre_on_24_January_2025_-_15.jpg"
       },
       "nouveau": false,
-      "edition_id": "2026-12-29-1155",
+      "edition_id": "2026-12-29-1955",
       "partie": "monde"
     },
     {
@@ -392,12 +454,12 @@
         "type": "photo",
         "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-29-gaza-bilan-75000.jpg",
         "legende": "Des immeubles détruits rue Al-Thawra, dans la bande de Gaza (photo d'illustration)",
-        "credit": "Photo : Hla.bashbash / Wikimedia Commons",
+        "credit": "Photo : Hla.bashbash / Wikimedia Commons",
         "licence": "CC BY 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:Bombed_buildings_on_Al_Thawra_Street_in_the_Gaza_Strip.jpg"
       },
       "nouveau": false,
-      "edition_id": "2026-12-29-1155",
+      "edition_id": "2026-12-29-1955",
       "partie": "monde"
     },
     {
@@ -437,7 +499,7 @@
       ],
       "publie_le": "2026-12-28T17:01:15+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-29-1155",
+      "edition_id": "2026-12-29-1955",
       "partie": "presidentielle"
     },
     {
@@ -791,7 +853,7 @@
       ],
       "publie_le": "2026-12-27T15:46:34+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-29-1155",
+      "edition_id": "2026-12-29-1955",
       "partie": "presidentielle"
     },
     {
@@ -826,7 +888,7 @@
       ],
       "publie_le": "2026-12-27T10:48:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-29-1155",
+      "edition_id": "2026-12-29-1955",
       "partie": "presidentielle"
     },
     {
@@ -1830,36 +1892,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-24-dates-surcout-jeunes",
-      "rubrique": "campagne",
-      "importance": 2,
-      "titre": "Dates de la présidentielle avancées : la campagne de Mélenchon chiffre un surcoût, 20 Minutes évalue les jeunes concernés",
-      "chapo": "Des affiches et des tracts imprimés avec l'ancienne date, des salles à relouer : La France insoumise estime le surcoût à 1,4 à 2 millions d'euros. Autre effet : des jeunes qui atteignaient 18 ans juste avant l'ancien scrutin ne voteront pas au premier tour.",
-      "resume": "« 1,5 million d'affiches et 18 millions de tracts » ont déjà été imprimés avec l'ancienne date, selon La France insoumise. Jeudi 24 décembre, un cadre du parti a confié à France Télévisions que **le changement de dates coûterait 1,4 à 2 millions d'euros** à la campagne de Jean-Luc Mélenchon.\n\nSelon lui, les affiches et tracts représentent entre 600 000 euros et 1 million d'euros, et les déplacements de meetings entre 800 000 euros et 1 million. Ce sont les chiffres du parti : les articles consultés ne les confirment pas de source indépendante.\n\nMercredi 23 décembre, Manuel Bompard avait demandé que le plafond des dépenses de campagne soit relevé. Il est fixé par la loi à **16 851 000 euros** pour le premier tour. Le constitutionnaliste Benjamin Morel explique qu'il pourrait être modifié « par décret », une option que l'Élysée étudie, selon France Télévisions.\n\nAutre conséquence : des jeunes qui devaient avoir 18 ans la semaine précédant le vote ne pourront pas voter au premier tour. 20 Minutes estime, d'après les naissances de l'Insee en 2009, qu'ils sont **entre 15 000 et 16 000** par semaine d'écart.\n\nLe journal prévient que ce calcul est grossier : il ne tient pas compte de la nationalité ni des naturalisations. Il rappelle aussi qu'un jeune qui atteint 18 ans entre les deux tours peut voter au second.",
-      "pour_comprendre": "Pour voter, il faut avoir **au moins 18 ans la veille du scrutin**, au premier ou au second tour, et être inscrit sur les listes électorales. L'inscription est automatique pour les jeunes qui ont fait leur recensement citoyen à 16 ans.\n\nLe plafond des dépenses de campagne est la somme maximale qu'un candidat a le droit de dépenser.",
-      "citations": [],
-      "candidats": [
-        "jean-luc-melenchon"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — La France insoumise estime que la modification des dates de la présidentielle engendrera un surcoût de « 1,4 à 2 millions d'euros »",
-          "url": "https://www.franceinfo.fr/elections/presidentielle/la-france-insoumise-estime-que-la-modification-des-dates-de-la-presidentielle-engendra-un-surcout-de-1-4-a-2-millions-d-euros-pour-la-campagne-de-jean-luc-melenchon_8343149.html",
-          "date": "2026-12-24"
-        },
-        {
-          "nom": "20 Minutes — Près de 16.000 jeunes privés de vote à l'élection présidentielle 2027 ?",
-          "url": "https://www.20minutes.fr/politique/4271976-20261224-presidentielle-2027-changement-dates-pres-16-000-jeunes-prives-vote-verifie",
-          "date": "2026-12-24"
-        }
-      ],
-      "publie_le": "2026-12-24T17:44:03+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-24-1955",
-      "partie": "presidentielle"
-    },
-    {
       "id": "2026-12-24-yemen-houthistes-taez",
       "rubrique": "monde",
       "region": "Moyen-Orient",
@@ -2153,50 +2185,6 @@
       },
       "nouveau": false,
       "edition_id": "2026-12-24-1955",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-23-ukraine-zaporijjia-ponts",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 1,
-      "titre": "Ukraine : au moins 14 morts dans les frappes russes, le siège du CICR à Kiev touché à quelques heures de la trêve de Noël",
-      "chapo": "Les frappes de la nuit sur Kiev, Zaporijjia et Dnipro ont fait au moins 14 morts, selon les autorités ukrainiennes. Mercredi 23 décembre au soir, un incendie a touché le siège de la Croix-Rouge à Kiev.",
-      "resume": "Dans la nuit du mardi 22 au mercredi 23 décembre, des frappes russes ont fait **au moins 14 morts et deux douzaines de blessés** à Kiev, Zaporijjia et Dnipro, selon les autorités ukrainiennes citées par la BBC.\n\nÀ Zaporijjia, au moins sept personnes sont mortes, dont une mère et ses deux filles, quand un drone a touché un immeuble. À Kiev, au moins six personnes ont été tuées et 18 blessées, selon les autorités locales. **360 000 foyers** y ont été privés d'électricité.\n\nMercredi 23 décembre au soir, une frappe russe a provoqué un **incendie au siège du Comité international de la Croix-Rouge** (CICR) à Kiev, a annoncé le ministre ukrainien des Affaires étrangères, Andriï Sybiha. Il n'a signalé aucune victime. Des journalistes de l'AFP ont vu le bâtiment en flammes, rapporte Le Figaro.\n\nL'Ukraine et la Russie démentent toutes deux viser des civils.\n\nLe premier des **trois cessez-le-feu de 48 heures** prévus pour les fêtes doit débuter mercredi 23 décembre au soir. Lundi 21 décembre, des frappes de drones ukrainiens ont fermé un pont entre l'Ukraine occupée et la Crimée, a dit le gouverneur nommé par Moscou, Vladimir Saldo.",
-      "pour_comprendre": "Zaporijjia, sur le Dniepr, comptait 700 000 habitants avant la guerre et se trouve à une vingtaine de kilomètres des forces russes. Selon Le Figaro, les bombardements sur la ville ont été multipliés par cinq en un mois.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "guerre-ukraine"
-      ],
-      "sources": [
-        {
-          "nom": "BBC — Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
-          "date": "2026-12-23"
-        },
-        {
-          "nom": "Le Figaro (avec l'AFP) — Guerre en Ukraine : le siège du CICR à Kiev en flammes après une frappe russe",
-          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-le-siege-du-cicr-a-kiev-en-flammes-apres-une-frappe-russe-20261223",
-          "date": "2026-12-23"
-        },
-        {
-          "nom": "franceinfo — En Ukraine, des frappes russes font six morts à Zaporijjia, des missiles balistiques ciblent Kiev avant la trêve de Noël",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-des-frappes-russes-font-six-morts-et-neuf-blesses-a-zaporijjia_8340653.html",
-          "date": "2026-12-22"
-        }
-      ],
-      "publie_le": "2026-12-23T19:12:00+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-23-ukraine-zaporijjia-ponts.jpg",
-        "legende": "Des ponts sur le Dniepr à Zaporijjia, en 2007 (photo d'illustration)",
-        "credit": "Photo : Mixabest / Wikimedia Commons",
-        "licence": "domaine public",
-        "page": "https://commons.wikimedia.org/wiki/File:Bridges_in_Zaporizhia_1024.jpg"
-      },
-      "nouveau": false,
-      "edition_id": "2026-12-23-1955",
       "partie": "monde"
     },
     {
@@ -3481,52 +3469,16 @@
   ],
   "onglets": {
     "monde": [
-      "2026-12-28-finlande-missile-kh101",
       "2026-12-28-cuba-frappes-americaines",
+      "2026-12-29-espagne-feijoo-gouvernement",
+      "2026-12-28-finlande-missile-kh101",
       "2026-12-29-ukraine-echange-700-prisonniers",
       "2026-12-28-soudan-frontiere-ethiopie",
       "2026-12-29-gaza-bilan-75000",
       "2026-12-28-bangladesh-hasina-retour",
       "2026-12-28-allemagne-leverkusen-immeuble",
       "2026-12-27-liban-frappe-chef-hezbollah",
-      "2026-12-27-serbie-presidentielle",
-      "2026-12-27-cuba-pression-americaine"
-    ],
-    "monde/Europe": [
-      "2026-12-28-finlande-missile-kh101",
-      "2026-12-29-ukraine-echange-700-prisonniers",
-      "2026-12-28-allemagne-leverkusen-immeuble",
-      "2026-12-27-serbie-presidentielle",
-      "2026-12-27-osce-presidences-accord",
-      "2026-12-26-russie-conscription-2027",
-      "2026-12-26-ukraine-fin-treve",
-      "2026-12-25-finlande-missile-russe",
-      "2026-12-24-ukraine-treve-noel",
-      "2026-12-23-ukraine-zaporijjia-ponts"
-    ],
-    "presidentielle": [
-      "2026-12-28-cuba-reactions-candidats",
-      "2026-12-29-lisnard-demission-knafo",
-      "2026-12-28-lisnard-institutions",
-      "2026-12-28-melenchon-cuba",
-      "2026-12-27-glucksmann-menace-russe",
-      "2026-12-27-riner-meeting-guadeloupe",
-      "2026-12-26-glucksmann-hollande-videos-ia",
-      "2026-12-26-riner-saint-ouen-guadeloupe",
-      "2026-12-25-hollande-video-noel",
-      "2026-12-25-lisieux-reactions"
-    ],
-    "presidentielle/campagne": [
-      "2026-12-28-cuba-reactions-candidats",
-      "2026-12-29-lisnard-demission-knafo",
-      "2026-12-28-melenchon-cuba",
-      "2026-12-27-glucksmann-menace-russe",
-      "2026-12-27-riner-meeting-guadeloupe",
-      "2026-12-26-glucksmann-hollande-videos-ia",
-      "2026-12-26-riner-saint-ouen-guadeloupe",
-      "2026-12-25-hollande-video-noel",
-      "2026-12-25-lisieux-reactions",
-      "2026-12-24-dates-surcout-jeunes"
+      "2026-12-27-serbie-presidentielle"
     ],
     "monde/Amériques": [
       "2026-12-28-cuba-frappes-americaines",
@@ -3539,6 +3491,42 @@
       "2026-12-22-cuba-exercices-militaires",
       "2026-12-20-cuba-trump-diaz-canel",
       "2026-12-19-mangione-35-ans"
+    ],
+    "monde/Europe": [
+      "2026-12-29-espagne-feijoo-gouvernement",
+      "2026-12-28-finlande-missile-kh101",
+      "2026-12-29-ukraine-echange-700-prisonniers",
+      "2026-12-28-allemagne-leverkusen-immeuble",
+      "2026-12-27-serbie-presidentielle",
+      "2026-12-27-osce-presidences-accord",
+      "2026-12-26-russie-conscription-2027",
+      "2026-12-26-ukraine-fin-treve",
+      "2026-12-25-finlande-missile-russe",
+      "2026-12-24-ukraine-treve-noel"
+    ],
+    "presidentielle": [
+      "2026-12-28-cuba-reactions-candidats",
+      "2026-12-29-lisnard-demission-knafo",
+      "2026-12-29-parrainages-glucksmann-retailleau",
+      "2026-12-28-lisnard-institutions",
+      "2026-12-28-melenchon-cuba",
+      "2026-12-27-glucksmann-menace-russe",
+      "2026-12-27-riner-meeting-guadeloupe",
+      "2026-12-26-glucksmann-hollande-videos-ia",
+      "2026-12-26-riner-saint-ouen-guadeloupe",
+      "2026-12-25-hollande-video-noel"
+    ],
+    "presidentielle/campagne": [
+      "2026-12-28-cuba-reactions-candidats",
+      "2026-12-29-lisnard-demission-knafo",
+      "2026-12-29-parrainages-glucksmann-retailleau",
+      "2026-12-28-melenchon-cuba",
+      "2026-12-27-glucksmann-menace-russe",
+      "2026-12-27-riner-meeting-guadeloupe",
+      "2026-12-26-glucksmann-hollande-videos-ia",
+      "2026-12-26-riner-saint-ouen-guadeloupe",
+      "2026-12-25-hollande-video-noel",
+      "2026-12-25-lisieux-reactions"
     ],
     "positif": [
       "2026-12-29-ukraine-echange-700-prisonniers",
