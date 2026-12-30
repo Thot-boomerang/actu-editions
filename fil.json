@@ -1,9 +1,131 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-30T11:38:07+01:00",
+  "genere_le": "2026-12-30T19:36:55+01:00",
   "fenetre_jours": null,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2026-12-30-cyberattaque-assemblee",
+      "rubrique": "coulisses",
+      "importance": 2,
+      "titre": "Piratage de l'Assemblée nationale : une enquête ouverte, Sébastien Lecornu veut « accélérer » la sécurisation des sites de l'État",
+      "chapo": "Le parquet de Paris enquête sur le « défaçage » des sites de l'Assemblée nationale et des élections législatives. Le Premier ministre parle d'une vague de cyberattaques « sans précédent ».",
+      "resume": "Dans la nuit du mardi 29 au mercredi 30 décembre, la page d'accueil du site de l'Assemblée nationale a été remplacée par un message : « Defaced by 0xRuby » (« défiguré par 0xRuby »). Pendant plusieurs heures, selon 20 Minutes, le site est resté sur une page noire. Il est désormais **« en maintenance »**.\n\nLe parquet de Paris a **ouvert une enquête**, confiée à l'Office anti-cybercriminalité de la police nationale, précise franceinfo. Elle porte notamment sur l'accès et le maintien frauduleux dans un système de traitement automatisé de données de l'État.\n\nLes services de l'Assemblée et l'Agence nationale de la sécurité des systèmes d'information (Anssi) analysent encore **d'éventuelles données dérobées**, indique l'entourage de la présidente de l'Assemblée, Yaël Braun-Pivet. Elle déposera plainte à l'issue de ces analyses.\n\nSur X, le Premier ministre Sébastien Lecornu évoque « une vague de cyberattaques d'une ampleur et d'une intensité sans précédent » et promet d'« accélérer » : dès janvier, il fixera « à chaque ministre ses priorités en matière de cybersécurité ».\n\nIl a aussi demandé que les décrets de la loi sur la résilience et la cybersécurité, promulguée le 23 décembre, soient pris « en quelques semaines » et non en quelques mois, rapporte 20 Minutes.",
+      "pour_comprendre": "Un **défaçage** consiste à remplacer la page d'accueil d'un site par une autre page, contrôlée par le pirate. Ce n'est pas synonyme de vol de données.\n\nL'Anssi est l'agence de l'État chargée de la sécurité des systèmes informatiques.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Une enquête ouverte après le piratage des sites de l'Assemblée nationale et des élections législatives",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-enquete-ouverte-apres-le-piratage-des-sites-de-l-assemblee-nationale-et-des-elections-legislatives_8349896.html",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "20 Minutes — Lecornu veut « accélérer » la sécurisation des sites de l'État",
+          "url": "https://www.20minutes.fr/politique/4272775-20261230-cyberattaques-lecornu-veut-accelerer-securisation-sites-etat-apres-vague-precedent",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "LCP — Le site Internet de l'Assemblée nationale victime d'une cyberattaque",
+          "url": "https://lcp.fr/actualites/le-site-internet-de-l-assemblee-nationale-victime-d-une-cyberattaque-447444",
+          "date": "2026-12-30"
+        }
+      ],
+      "publie_le": "2026-12-30T18:25:00+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-30-1955",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-29-ukraine-echange-700-prisonniers",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "positif": true,
+      "titre": "Ukraine et Russie échangent 350 prisonniers de guerre de chaque camp ; de nouveaux pourparlers envisagés en janvier à Abou Dhabi",
+      "chapo": "Kiev et Moscou ont procédé à la première moitié de l'échange « 700 contre 700 » annoncé la veille. Le Kremlin évoque aussi un nouveau cycle de négociations sous médiation américaine.",
+      "resume": "Le 30 décembre, la Russie et l'Ukraine ont échangé **350 prisonniers de guerre de chaque camp**, selon franceinfo. Le ministère russe de la Défense et Volodymyr Zelensky l'ont confirmé. Le président ukrainien dit sa reconnaissance envers « nos partenaires américains pour leur médiation ».\n\nLes soldats ukrainiens libérés viennent de plusieurs composantes : forces terrestres, troupes aéroportées, défense territoriale, marine, garde-frontières et garde nationale, détaille Zelensky.\n\nL'échange s'inscrit dans l'accord de **3 404 prisonniers** négocié sous médiation américaine à Abou Dhabi en novembre. Selon franceinfo, 700 prisonniers de chaque camp doivent être échangés au total les 30 et 31 décembre.\n\nAprès un entretien téléphonique d'une quarantaine de minutes entre Donald Trump et Vladimir Poutine, le conseiller diplomatique du Kremlin, Iouri Ouchakov, a annoncé que les négociateurs américains envisagent **un nouveau cycle de pourparlers à Abou Dhabi dès janvier**.\n\nLa guerre continue : Moscou est accusé d'avoir tiré plus de 50 missiles dans la nuit, et dix personnes ont été tuées dans une frappe ukrainienne dans la région russe de Koursk, selon les autorités locales. Une trêve de 48 heures du Nouvel An doit commencer le 30 décembre à 22 h 01 (heure de Paris).",
+      "pour_comprendre": "Les échanges de prisonniers font partie des rares accords que Kiev et Moscou ont conclus depuis l'invasion russe à grande échelle de février 2022.\n\nUn nouveau cycle de pourparlers n'est pour l'instant qu'**envisagé**, selon la seule partie russe : aucune date n'est donnée. La trêve du Nouvel An est la deuxième de la fin d'année, après celle de Noël.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — DIRECT. Guerre en Ukraine : le Kremlin envisage « un nouveau cycle de négociations » sous médiation américaine en janvier à Abou Dhabi",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-apres-une-explosion-dans-un-immeuble-a-kiev-des-personnes-possiblement-piegees-sous-les-decombres_8350064.html",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine-20261229",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "Le Monde — En direct, guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine",
+          "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine_6825724_3210.html",
+          "date": "2026-12-29"
+        }
+      ],
+      "publie_le": "2026-12-30T18:25:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-29-ukraine-echange-700-prisonniers.jpg",
+        "legende": "Des soldats ukrainiens libérés lors d'un échange de prisonniers avec la Russie, le 8 février 2024 (photo d'illustration)",
+        "credit": "Photo : Ministry of Internal Affairs of Ukraine / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Exchange_of_captured_soldiers_between_Ukraine_and_Russia%2C_2024-02-08_(01).jpg"
+      },
+      "nouveau": false,
+      "edition_id": "2026-12-30-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-30-israel-residence-netanyahou",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 3,
+      "titre": "Israël : Benyamin Netanyahou, battu aux élections, refuse pour l'instant de quitter la résidence officielle du Premier ministre",
+      "chapo": "Son successeur, Gadi Eisenkot, loge à l'hôtel à Jérusalem. L'ancien Premier ministre invoque des travaux de sécurité dans sa maison privée.",
+      "resume": "Benyamin Netanyahou et son épouse Sara **n'ont pas quitté la résidence officielle du Premier ministre**, rue Balfour à Jérusalem, rapporte Le Figaro. Battu aux élections législatives de fin octobre, il devait la libérer pour son successeur, Gadi Eisenkot.\n\nSelon i24 News, cité par 20 Minutes, un accord à l'amiable prévoyait un départ **avant le 10 janvier**. Netanyahou dit ne pas vouloir partir avant la fin de travaux destinés à renforcer sa sécurité dans sa résidence privée, rue Gaza.\n\nOr, d'après i24 News, ces travaux n'ont pas commencé et aucune date de fin n'est connue. Le Figaro cite des médias israéliens pour une durée d'au moins six semaines. Le bureau de Netanyahou, chef de l'opposition, répond que le chantier a été « retardé en raison de procédures internes au cabinet du Premier ministre ».\n\nEn attendant, Gadi Eisenkot, qui habite à Herzliya, à une soixantaine de kilomètres de Jérusalem, **se contente d'un hébergement provisoire dans un hôtel** de la ville.",
+      "pour_comprendre": "Gadi Eisenkot, ancien chef d'état-major de l'armée, est Premier ministre d'Israël depuis la formation de son gouvernement après les législatives de fin octobre.\n\nLa résidence officielle de la rue Balfour est elle-même temporaire, en raison de travaux dans la résidence historique des Premiers ministres, précise 20 Minutes.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro — En Israël, Netanyahou refuse de quitter la résidence officielle du premier ministre, Eisenkot logé à l'hôtel",
+          "url": "https://www.lefigaro.fr/international/en-israel-netanyahou-refuse-de-quitter-la-residence-officielle-du-premier-ministre-eisenkot-loge-a-l-hotel-20261230",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "20 Minutes — Netanyahou refuse de quitter son logement de fonction de Premier ministre",
+          "url": "https://www.20minutes.fr/monde/israel/4272734-20261230-israel-netanyahou-refuse-quitter-logement-fonction-raison-retard-travaux-maison-privee",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "franceinfo — G. Eisenkot à l'hôtel : B. Netanyahou squatte-t-il son logement officiel ?",
+          "url": "https://www.franceinfo.fr/monde/israel/g-eisenkot-a-l-hotel-b-netanyahou-squatte-t-il-son-logement-officiel_8350343.html",
+          "date": "2026-12-30"
+        }
+      ],
+      "publie_le": "2026-12-30T16:29:44+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-30-israel-residence-netanyahou.jpg",
+        "legende": "Une manifestation devant la résidence du Premier ministre, rue Balfour à Jérusalem, en juillet 2020 (archives)",
+        "credit": "Photo : Nettadi / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Balfour_street_demonstrations_2020_2.jpg"
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-30-1955",
+      "partie": "monde"
+    },
     {
       "id": "2026-12-30-lisnard-mauvaise-passe",
       "rubrique": "campagne",
@@ -41,8 +163,8 @@
         }
       ],
       "publie_le": "2026-12-30T10:05:04+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-30-1155",
+      "nouveau": false,
+      "edition_id": "2026-12-30-1955",
       "partie": "presidentielle"
     },
     {
@@ -96,7 +218,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:Kryvyi_Rih_view.jpg"
       },
       "nouveau": false,
-      "edition_id": "2026-12-30-1155",
+      "edition_id": "2026-12-30-1955",
       "partie": "monde"
     },
     {
@@ -145,8 +267,8 @@
         "page": "https://commons.wikimedia.org/wiki/File:Russian_S-400_Triumf_missile_launcher.jpg",
         "cadrage": 0.5
       },
-      "nouveau": true,
-      "edition_id": "2026-12-30-1155",
+      "nouveau": false,
+      "edition_id": "2026-12-30-1955",
       "partie": "monde"
     },
     {
@@ -183,37 +305,9 @@
         "page": "https://commons.wikimedia.org/wiki/File:Cocoa_from_Provis%C3%A3o_Farm.jpg",
         "cadrage": 0.6
       },
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-30-1155",
       "partie": "monde"
-    },
-    {
-      "id": "2026-12-30-cyberattaque-assemblee",
-      "rubrique": "coulisses",
-      "importance": 3,
-      "titre": "Les sites de l'Assemblée nationale et des élections législatives piratés dans la nuit, sans vol de données confirmé",
-      "chapo": "La page d'accueil des deux sites a été remplacée par la signature d'un pirate. Les deux sites affichaient un message de maintenance dans la matinée du mercredi 30 décembre.",
-      "resume": "Dans la nuit du mardi 29 au mercredi 30 décembre, les sites de l'Assemblée nationale et elections-legislatives.fr **ont été piratés**. Peu avant 6 heures, l'Agence Radio France a vu sur la page d'accueil du premier un message : « Defaced by 0xRuby » (« piraté par 0xRuby »), selon franceinfo.\n\nPeu après 7 h 30, les deux sites affichaient un message de maintenance, signe que leurs administrateurs avaient repris la main. **Aucun vol de données n'a été confirmé** à ce stade, précise LCP : la modification d'un site ne prouve pas que les bases de données internes aient été atteintes.\n\nSelon le site spécialisé FrenchBreaches, cité par LCP, le même pseudonyme avait revendiqué quelques heures plus tôt le vol de 81 millions d'enregistrements sur les propriétaires immobiliers, auprès de la Direction générale des finances publiques. \n\nLe ministère de l'Économie et des Finances avait annoncé lundi 28 décembre « une intrusion » et un « vol de données » dans le service du plan cadastral, dans la nuit du 23 au 24 décembre.\n\nLes services de l'Assemblée nationale n'avaient pas répondu aux sollicitations de l'Agence Radio France. En mars 2023, le site de l'Assemblée avait déjà été rendu inaccessible par une attaque par déni de service.",
-      "pour_comprendre": "Un **défacement** consiste à remplacer la page d'accueil d'un site par une autre page, contrôlée par le pirate. Ce n'est pas synonyme de vol de données ni de panne des serveurs.\n\nUne attaque par déni de service sature un site de requêtes jusqu'à le rendre inaccessible.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — Les sites de l'Assemblée nationale et des élections législatives piratés",
-          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates_8349425.html",
-          "date": "2026-12-30"
-        },
-        {
-          "nom": "LCP — Le site Internet de l'Assemblée nationale victime d'une cyberattaque",
-          "url": "https://lcp.fr/actualites/le-site-internet-de-l-assemblee-nationale-victime-d-une-cyberattaque-447444",
-          "date": "2026-12-30"
-        }
-      ],
-      "publie_le": "2026-12-30T06:21:43+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-30-1155",
-      "partie": "presidentielle"
     },
     {
       "id": "2026-12-30-coree-nord-crypto",
@@ -337,7 +431,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:Boats_in_Havana_Harbor%2C_Cuba.jpg"
       },
       "nouveau": false,
-      "edition_id": "2026-12-30-1155",
+      "edition_id": "2026-12-30-1955",
       "partie": "monde"
     },
     {
@@ -385,7 +479,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:Rashid%27s_displaced_citizens_return_for_home_DVIDS117204.jpg"
       },
       "nouveau": false,
-      "edition_id": "2026-12-30-1155",
+      "edition_id": "2026-12-30-1955",
       "partie": "monde"
     },
     {
@@ -586,7 +680,7 @@
       ],
       "publie_le": "2026-12-29T11:40:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-30-1155",
+      "edition_id": "2026-12-30-1955",
       "partie": "presidentielle"
     },
     {
@@ -660,63 +754,8 @@
       ],
       "publie_le": "2026-12-29T10:47:32+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-30-1155",
+      "edition_id": "2026-12-30-1955",
       "partie": "presidentielle"
-    },
-    {
-      "id": "2026-12-29-ukraine-echange-700-prisonniers",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 2,
-      "positif": true,
-      "titre": "Ukraine et Russie s'accordent sur un nouvel échange de 700 prisonniers de guerre de chaque côté",
-      "chapo": "Kiev et Moscou ont validé les listes d'un échange « 700 contre 700 », prévu mercredi 30 décembre selon la partie ukrainienne. Il s'inscrit dans un accord de 3 404 prisonniers conclu sous médiation américaine.",
-      "resume": "Lundi 28 décembre au soir, le négociateur ukrainien Davyd Arakhamia a annoncé que les équipes de Kiev s'étaient entendues sur les listes d'un nouvel échange de prisonniers de guerre. « Bonne nouvelle », a-t-il dit : **l'échange aura lieu le 30 décembre**, et « 700 héros supplémentaires pourront ainsi fêter le Nouvel An chez eux », rapporte Le Figaro avec l'AFP.\n\nCôté russe, le député Chamsaïl Saraliev, membre du groupe de coordination parlementaire sur le conflit, a confirmé la formule **« 700 contre 700 »**. Moscou situe l'opération entre le 30 et le 31 décembre. Les messages publiés sur Telegram ne précisent ni les modalités, ni l'identité des personnes concernées.\n\nL'échange fait partie d'un accord portant sur **3 404 prisonniers au total**. Selon l'AFP, c'est le seul résultat tangible des derniers pourparlers entre Kiev et Moscou, menés sous médiation américaine.\n\nDeux échanges ont déjà eu lieu au Bélarus : 500 prisonniers de chaque camp le 15 décembre, puis 502 le 16 décembre, en présence des émissaires américains Steve Witkoff et Jared Kushner.\n\nLa guerre continue pendant ce temps. Volodymyr Zelensky accuse Moscou de préparer une attaque massive d'environ 70 missiles contre des infrastructures d'énergie et d'eau avant la trêve du Nouvel An, du 31 décembre au 2 janvier. Une autre trêve est prévue du 6 au 8 janvier, pour le Noël orthodoxe.",
-      "pour_comprendre": "Les échanges de prisonniers font partie des rares accords que Kiev et Moscou ont conclus depuis l'invasion russe à grande échelle de février 2022. Des milliers de soldats et de civils ont retrouvé leur pays de cette façon, selon l'AFP.\n\nL'échange annoncé n'a pas encore eu lieu : les deux camps ne donnent pas la même date, et l'identité des personnes concernées n'a pas été précisée. La trêve de Noël, de 48 heures, a été suivie d'attaques massives dès son expiration le vendredi 25 décembre au soir.",
-      "citations": [
-        {
-          "texte": "Bonne nouvelle : les négociateurs ukrainiens sont parvenus à s'entendre sur les listes en vue d'un échange de prisonniers",
-          "auteur": "Davyd Arakhamia, négociateur ukrainien",
-          "source": {
-            "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine",
-            "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine-20261229",
-            "date": "2026-12-29"
-          }
-        }
-      ],
-      "candidats": [],
-      "dossiers": [
-        "guerre-ukraine"
-      ],
-      "sources": [
-        {
-          "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine",
-          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine-20261229",
-          "date": "2026-12-29"
-        },
-        {
-          "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : trois morts dans des frappes russes, Zelensky alerte à l'approche de la trêve",
-          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-trois-morts-dans-des-frappes-russes-zelensky-alerte-a-l-approche-de-la-treve-20261229",
-          "date": "2026-12-29"
-        },
-        {
-          "nom": "Le Monde — En direct, guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine",
-          "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine_6825724_3210.html",
-          "date": "2026-12-29"
-        }
-      ],
-      "publie_le": "2026-12-29T05:35:03+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-29-ukraine-echange-700-prisonniers.jpg",
-        "legende": "Des soldats ukrainiens libérés lors d'un échange de prisonniers avec la Russie, le 8 février 2024 (photo d'illustration)",
-        "credit": "Photo : Ministry of Internal Affairs of Ukraine / Wikimedia Commons",
-        "licence": "CC BY 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Exchange_of_captured_soldiers_between_Ukraine_and_Russia%2C_2024-02-08_(01).jpg"
-      },
-      "nouveau": false,
-      "edition_id": "2026-12-30-1155",
-      "partie": "monde"
     },
     {
       "id": "2026-12-28-soudan-frontiere-ethiopie",
@@ -2174,46 +2213,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-24-macron-iran-actions-hostiles",
-      "rubrique": "monde",
-      "region": "Moyen-Orient",
-      "importance": 1,
-      "titre": "Macron demande à l'Iran de faire cesser ses « actions hostiles » contre la France ; Téhéran rejette les accusations",
-      "chapo": "Après un entretien téléphonique avec son homologue iranien, le président français a condamné des actions qu'il n'a pas détaillées. Paris accuse Téhéran d'une cyberattaque d'octobre ; l'Iran dit n'y être pour rien.",
-      "resume": "Jeudi 24 décembre, après un appel avec Massoud Pezeshkian, **Emmanuel Macron a demandé au président iranien de faire cesser** les « actions hostiles » de l'Iran contre la France. Il l'a écrit sur X : elles « contreviennent aux règles les plus élémentaires des relations entre États ».\n\nLe président français n'a pas dit à quels agissements il faisait référence. Paris avait attribué à une unité des Gardiens de la révolution, force armée iranienne, **la cyberattaque des 11 et 12 octobre** contre des contrôleurs de réfrigération dans environ 700 supermarchés. Selon les médias, elle avait causé entre une quinzaine et une vingtaine de départs de feu.\n\nSelon 20 Minutes, le parquet de Paris a requis des mandats d'arrêt internationaux contre deux responsables de cette unité. Des incidents similaires avaient été signalés début novembre dans au moins 11 autres pays européens, selon Le Figaro (avec l'AFP).\n\nDans un communiqué, la présidence iranienne dit rejeter « fermement » ces accusations, qu'elle juge « dénuées de tout fondement ». Elle indique que les deux dirigeants ont aussi parlé de leurs relations bilatérales.\n\nEmmanuel Macron dit avoir réaffirmé l'attachement de la France à **la poursuite des négociations** sous l'égide de médiateurs régionaux. Il cite la liberté de navigation dans le détroit d'Ormuz et la reprise des inspections de l'AIEA, l'agence nucléaire de l'ONU.",
-      "pour_comprendre": "Le détroit d'Ormuz est un passage maritime clé pour le pétrole. Sa **liberté de navigation** fait partie des points de la négociation évoqués par Emmanuel Macron.\n\nL'AIEA (Agence internationale de l'énergie atomique) contrôle les activités nucléaires des pays qui l'acceptent.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "guerre-iran"
-      ],
-      "sources": [
-        {
-          "nom": "Le Figaro (avec l'AFP) — Macron affirme avoir demandé au président iranien de cesser les « actions hostiles » contre la France, Téhéran réfute « fermement » ses accusations",
-          "url": "https://www.lefigaro.fr/international/emmanuel-macron-affirme-avoir-demande-au-president-iranien-massoud-pezeshkian-de-cesser-les-actions-hostiles-contre-la-france-20261224",
-          "date": "2026-12-24"
-        },
-        {
-          "nom": "20 Minutes — Le président iranien sommé d'arrêter les « actions hostiles » à la France",
-          "url": "https://www.20minutes.fr/monde/4272012-20261224-president-iranien-somme-cesser-actions-hostiles-contre-france-emmanuel-macron",
-          "date": "2026-12-24"
-        }
-      ],
-      "publie_le": "2026-12-24T14:43:13+01:00",
-      "nouveau": false,
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-24-macron-iran-actions-hostiles.jpg",
-        "legende": "Massoud Pezeshkian, président de l'Iran, lors d'un entretien en 2024",
-        "credit": "Photo : khamenei.ir / Wikimedia Commons",
-        "licence": "CC BY 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Masoud_Pezeshkian_2024_(A)_(cropped).jpg",
-        "cadrage": 0.25
-      },
-      "edition_id": "2026-12-24-1955",
-      "partie": "monde"
-    },
-    {
       "id": "2026-12-25-lisnard-hlm-delinquants",
       "rubrique": "programme",
       "importance": 3,
@@ -3606,8 +3605,8 @@
   ],
   "onglets": {
     "presidentielle": [
-      "2026-12-30-lisnard-mauvaise-passe",
       "2026-12-30-cyberattaque-assemblee",
+      "2026-12-30-lisnard-mauvaise-passe",
       "2026-12-30-parrainages-maire-dordogne",
       "2026-12-28-cuba-reactions-candidats",
       "2026-12-29-lisnard-demission-knafo",
@@ -3616,6 +3615,60 @@
       "2026-12-28-melenchon-cuba",
       "2026-12-27-glucksmann-menace-russe",
       "2026-12-27-riner-meeting-guadeloupe"
+    ],
+    "presidentielle/coulisses": [
+      "2026-12-30-cyberattaque-assemblee",
+      "2026-12-17-bayrou-relaxe-appel",
+      "2026-12-14-le-pen-cassation-qpc",
+      "2026-12-15-arnault-plaintes-diffamation",
+      "2026-12-14-budget-secu-49-3",
+      "2026-12-13-primaire-droite-centre-impasse"
+    ],
+    "monde": [
+      "2026-12-29-ukraine-echange-700-prisonniers",
+      "2026-12-30-israel-residence-netanyahou",
+      "2026-12-30-ukraine-coupure-mineurs",
+      "2026-12-30-turquie-s400-depart",
+      "2026-12-30-ue-deforestation-entree-vigueur",
+      "2026-12-30-coree-nord-crypto",
+      "2026-12-28-cuba-frappes-americaines",
+      "2026-12-30-irak-al-awja-retour",
+      "2026-12-29-espagne-feijoo-gouvernement",
+      "2026-12-28-finlande-missile-kh101"
+    ],
+    "monde/Europe": [
+      "2026-12-29-ukraine-echange-700-prisonniers",
+      "2026-12-30-ukraine-coupure-mineurs",
+      "2026-12-29-espagne-feijoo-gouvernement",
+      "2026-12-28-finlande-missile-kh101",
+      "2026-12-28-allemagne-leverkusen-immeuble",
+      "2026-12-27-serbie-presidentielle",
+      "2026-12-27-osce-presidences-accord",
+      "2026-12-26-russie-conscription-2027",
+      "2026-12-26-ukraine-fin-treve",
+      "2026-12-25-finlande-missile-russe"
+    ],
+    "positif": [
+      "2026-12-29-ukraine-echange-700-prisonniers",
+      "2026-12-30-irak-al-awja-retour",
+      "2026-12-27-osce-presidences-accord",
+      "2026-12-24-ukraine-treve-noel",
+      "2026-12-24-usa-chine-treve-commerciale",
+      "2026-12-23-kenya-ebola-fin-epidemie",
+      "2026-12-22-ukraine-cessez-le-feu-fetes",
+      "2026-12-15-ukraine-echange-prisonniers"
+    ],
+    "monde/Moyen-Orient": [
+      "2026-12-30-israel-residence-netanyahou",
+      "2026-12-30-turquie-s400-depart",
+      "2026-12-30-irak-al-awja-retour",
+      "2026-12-29-gaza-bilan-75000",
+      "2026-12-27-liban-frappe-chef-hezbollah",
+      "2026-12-27-israel-manifestation-netanyahou",
+      "2026-12-26-liban-hezbollah-aeroport",
+      "2026-12-26-riyad-missile-houthi",
+      "2026-12-25-ormuz-navires-chinois",
+      "2026-12-24-yemen-houthistes-taez"
     ],
     "presidentielle/campagne": [
       "2026-12-30-lisnard-mauvaise-passe",
@@ -3629,42 +3682,6 @@
       "2026-12-26-glucksmann-hollande-videos-ia",
       "2026-12-26-riner-saint-ouen-guadeloupe"
     ],
-    "monde": [
-      "2026-12-30-ukraine-coupure-mineurs",
-      "2026-12-30-turquie-s400-depart",
-      "2026-12-30-ue-deforestation-entree-vigueur",
-      "2026-12-30-coree-nord-crypto",
-      "2026-12-28-cuba-frappes-americaines",
-      "2026-12-30-irak-al-awja-retour",
-      "2026-12-29-espagne-feijoo-gouvernement",
-      "2026-12-28-finlande-missile-kh101",
-      "2026-12-29-ukraine-echange-700-prisonniers",
-      "2026-12-28-soudan-frontiere-ethiopie"
-    ],
-    "monde/Europe": [
-      "2026-12-30-ukraine-coupure-mineurs",
-      "2026-12-29-espagne-feijoo-gouvernement",
-      "2026-12-28-finlande-missile-kh101",
-      "2026-12-29-ukraine-echange-700-prisonniers",
-      "2026-12-28-allemagne-leverkusen-immeuble",
-      "2026-12-27-serbie-presidentielle",
-      "2026-12-27-osce-presidences-accord",
-      "2026-12-26-russie-conscription-2027",
-      "2026-12-26-ukraine-fin-treve",
-      "2026-12-25-finlande-missile-russe"
-    ],
-    "monde/Moyen-Orient": [
-      "2026-12-30-turquie-s400-depart",
-      "2026-12-30-irak-al-awja-retour",
-      "2026-12-29-gaza-bilan-75000",
-      "2026-12-27-liban-frappe-chef-hezbollah",
-      "2026-12-27-israel-manifestation-netanyahou",
-      "2026-12-26-liban-hezbollah-aeroport",
-      "2026-12-26-riyad-missile-houthi",
-      "2026-12-25-ormuz-navires-chinois",
-      "2026-12-24-yemen-houthistes-taez",
-      "2026-12-24-macron-iran-actions-hostiles"
-    ],
     "monde/Monde": [
       "2026-12-30-ue-deforestation-entree-vigueur",
       "2026-12-24-usa-chine-treve-commerciale",
@@ -3672,14 +3689,6 @@
       "2026-12-22-congres-puces-chine",
       "2026-12-22-onu-pollard-interim",
       "2026-12-14-g20-miami"
-    ],
-    "presidentielle/coulisses": [
-      "2026-12-30-cyberattaque-assemblee",
-      "2026-12-17-bayrou-relaxe-appel",
-      "2026-12-14-le-pen-cassation-qpc",
-      "2026-12-15-arnault-plaintes-diffamation",
-      "2026-12-14-budget-secu-49-3",
-      "2026-12-13-primaire-droite-centre-impasse"
     ],
     "monde/Asie": [
       "2026-12-30-coree-nord-crypto",
@@ -3703,16 +3712,6 @@
       "2026-12-22-cuba-exercices-militaires",
       "2026-12-20-cuba-trump-diaz-canel",
       "2026-12-19-mangione-35-ans"
-    ],
-    "positif": [
-      "2026-12-30-irak-al-awja-retour",
-      "2026-12-29-ukraine-echange-700-prisonniers",
-      "2026-12-27-osce-presidences-accord",
-      "2026-12-24-ukraine-treve-noel",
-      "2026-12-24-usa-chine-treve-commerciale",
-      "2026-12-23-kenya-ebola-fin-epidemie",
-      "2026-12-22-ukraine-cessez-le-feu-fetes",
-      "2026-12-15-ukraine-echange-prisonniers"
     ],
     "monde/Afrique": [
       "2026-12-28-soudan-frontiere-ethiopie",
