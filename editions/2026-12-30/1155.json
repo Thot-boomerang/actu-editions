@@ -1,0 +1,534 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-1155",
+  "creneau": "1155",
+  "publie_le": "2026-12-30T11:35:00+01:00",
+  "titre_edition": "Le point de midi",
+  "notification": {
+    "titre": "La Turquie renvoie ses missiles russes S-400",
+    "texte": "Elle veut acheter des avions américains F-35, que Washington lui refuse depuis 2019.",
+    "presidentielle": null,
+    "monde": "Elle veut acheter des avions américains F-35, que Washington lui refuse depuis 2019."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-30-1155-1",
+      "rubrique": "monde",
+      "titre": "La Turquie renvoie ses missiles russes S-400",
+      "texte": "Elle veut acheter des avions américains F-35, que Washington lui refuse depuis 2019.",
+      "article_id": "2026-12-30-turquie-s400-depart"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Ukraine : plus de 50 missiles avant la trêve",
+      "texte": "Selon Volodymyr Zelensky, la Russie a lancé plus de 50 missiles et 350 drones dans la nuit. À Kryvyï Rih, 146 mineurs restent bloqués sous terre ; une trêve doit débuter le 30 décembre à 21 h 01 GMT.",
+      "article_id": "2026-12-30-ukraine-coupure-mineurs",
+      "date": "2026-12-30T10:00:00+01:00"
+    },
+    {
+      "titre": "Cuba : Trump évoque des discussions",
+      "texte": "Donald Trump affirme que Marco Rubio parle « quotidiennement » à des responsables cubains depuis les frappes du lundi 28 décembre. Washington justifie l'attaque par une menace que des experts jugent limitée.",
+      "article_id": "2026-12-28-cuba-frappes-americaines",
+      "date": "2026-12-30T02:29:00+01:00"
+    },
+    {
+      "titre": "Lisnard : des explications jugées floues",
+      "texte": "David Lisnard a eu du mal à expliquer sa réforme des retraites, selon franceinfo. Le député RN Franck Allisio juge que son moment est passé ; le candidat reste le mieux placé de son camp dans les sondages.",
+      "article_id": "2026-12-30-lisnard-mauvaise-passe",
+      "date": "2026-12-30T10:05:04+01:00"
+    },
+    {
+      "titre": "Turquie : les missiles russes S-400 sont partis",
+      "texte": "Ankara dit que ses systèmes de défense aérienne russes ont quitté le pays. C'est une étape vers l'achat d'avions F-35 américains, que Washington refuse à la Turquie depuis 2019.",
+      "article_id": "2026-12-30-turquie-s400-depart",
+      "date": "2026-12-30T09:50:33+01:00"
+    },
+    {
+      "titre": "Assemblée nationale : site piraté",
+      "texte": "Les sites de l'Assemblée nationale et elections-legislatives.fr ont été piratés dans la nuit du 29 au 30 décembre. Aucun vol de données n'est confirmé à ce stade.",
+      "article_id": "2026-12-30-cyberattaque-assemblee",
+      "date": "2026-12-30T06:21:43+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-29-parrainages-glucksmann-retailleau",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Parrainages : Raphaël Glucksmann et Bruno Retailleau annoncent plus de 1 000 promesses d'élus",
+      "chapo": "Il faut 500 parrainages d'élus pour être candidat. Deux camps disent déjà avoir doublé ce seuil en promesses ; la date limite de dépôt est fixée au 5 mars 2027.",
+      "resume": "Mardi 29 décembre, Patrick Mennucci, responsable des parrainages dans l'équipe de Raphaël Glucksmann, a annoncé à franceinfo que le candidat du Parti socialiste et de Place publique avait **« enregistré 1 000 intentions de parrainage »**, soit le double du minimum requis. Il confirme une information du Parisien.\n\nBruno Retailleau, candidat des Républicains, en a aussi récolté plus de 1 000, a appris France Inter auprès de son entourage. Ces chiffres sont annoncés par les équipes de campagne : ce sont des promesses d'élus, pas encore des parrainages déposés.\n\nD'autres candidats ont donné leur compte : Marine Le Pen a dépassé 400 promesses selon la sénatrice RN Edwige Diaz (14 novembre), David Lisnard en revendique 500 depuis septembre, Dominique de Villepin plus de 300 depuis fin octobre.\n\nPour se présenter, un candidat doit réunir **500 parrainages d'élus** (maires, députés, sénateurs…) venant d'au moins 30 départements ou collectivités d'outre-mer. La date limite de dépôt a été avancée d'une semaine, au **5 mars 2027**, après le décalage des dates de l'élection, a précisé l'Élysée.",
+      "pour_comprendre": "Un parrainage est la signature d'un élu qui soutient une candidature. Il ne dit pas pour qui il votera : il permet seulement au candidat de se présenter. Les promesses annoncées mardi 29 décembre peuvent encore changer d'ici le dépôt officiel.",
+      "citations": [],
+      "candidats": [
+        "raphael-glucksmann",
+        "bruno-retailleau",
+        "marine-le-pen",
+        "david-lisnard",
+        "dominique-de-villepin"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — L'équipe de campagne de Raphaël Glucksmann annonce avoir « enregistré 1 000 intentions de parrainage » en vue de la présidentielle",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "Ouest-France — Présidentielle 2027 : l'équipe de campagne de Raphaël Glucksmann annonce avoir dépassé les 1 000 promesses de parrainage d'élus",
+          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-lequipe-de-campagne-de-raphael-glucksmann-annonce-avoir-depasse-les-1-000-promesses-de-parrainage-delus-b7154d28-038f-11f2-9efb-48a3d252f214",
+          "date": "2026-12-29"
+        }
+      ],
+      "publie_le": "2026-12-29T10:47:32+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-30-lisnard-mauvaise-passe",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "David Lisnard : des explications confuses sur les retraites et le voile, et un rival du RN qui juge son « moment » passé",
+      "chapo": "Le maire de Cannes reste le mieux placé dans les sondages à droite, mais ses dernières prises de parole sont jugées floues par franceinfo. Un député du Rassemblement national lui prédit un score entre 10 et 15 %.",
+      "resume": "Un extrait d'un échange avec des internautes circule sur les réseaux sociaux depuis plusieurs jours : **David Lisnard cherche ses mots pour expliquer sa réforme des retraites**, face caméra, rapporte franceinfo.\n\nLe maire de Cannes y décrit un système où chacun partirait « à l'âge de son choix », avec un niveau de retraite minimal garanti, après une dernière réforme fixant l'âge de départ à 65 ans pour la transition. Son entourage reconnaît que ce format « n'était peut-être pas le plus approprié » et renvoie à la présentation de son projet détaillé en janvier.\n\nDans un entretien à la revue Le Grand Continent, il écarte l'interdiction du voile dans l'espace public mais veut le proscrire pour les jeunes filles. Il dit aussi renoncer à privatiser France 2, pour ne pas pénaliser les chaînes privées sur le marché de la publicité. Un proche défend « la preuve d'un bon leader » : se remettre en question, puis trancher.\n\nMercredi 30 décembre sur RTL, le député du Rassemblement national **Franck Allisio a jugé que le moment de David Lisnard était passé**. Il lui prédit un score à la présidentielle compris entre 10 et 15 %, selon Le Figaro. Le candidat reste, d'après franceinfo, le mieux placé dans les sondages dans son camp.",
+      "pour_comprendre": "David Lisnard est maire de Cannes et candidat à l'élection présidentielle, sous l'étiquette « Nouvelle Énergie ». **Le premier tour est prévu le 11 avril 2027.**\n\nFranck Allisio appartient au camp d'une candidate rivale à l'élection, ce qui éclaire le ton de sa critique. Sarah Knafo, numéro deux de Reconquête, siège au Parlement européen avec l'AfD, parti allemand d'extrême droite.",
+      "citations": [
+        {
+          "texte": "Le moment Lisnard est déjà passé, comme était passé le moment Zemmour ou le moment Chevènement",
+          "auteur": "Franck Allisio, député du Rassemblement national",
+          "source": {
+            "nom": "Le Figaro — Présidentielle 2027 : « Le moment Lisnard est déjà passé », selon Franck Allisio (RN)",
+            "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-le-moment-lisnard-est-deja-passe-selon-franck-allisio-rn-20261230",
+            "date": "2026-12-30"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard",
+        "eric-zemmour"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Mesures floues, revirements et ambiguïtés idéologiques… La mauvaise passe médiatique de David Lisnard",
+          "url": "https://www.franceinfo.fr/elections/mesures-floues-revirements-et-convergences-avec-sarah-knafo-la-mauvaise-passe-mediatique-de-david-lisnard_8349041.html",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "Le Figaro — Présidentielle 2027 : « Le moment Lisnard est déjà passé », selon Franck Allisio (RN)",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-le-moment-lisnard-est-deja-passe-selon-franck-allisio-rn-20261230",
+          "date": "2026-12-30"
+        }
+      ],
+      "publie_le": "2026-12-30T10:05:04+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-28-cuba-reactions-candidats",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Frappes américaines sur Cuba : les candidats à la présidentielle condamnent l'attaque",
+      "chapo": "Raphaël Glucksmann, Jean-Luc Mélenchon, Fabien Roussel, Édouard Philippe et Dominique de Villepin dénoncent les frappes du lundi 28 décembre. Donald Trump a répliqué mardi 29 décembre à Emmanuel Macron.",
+      "resume": "Les premières explosions venaient d'être entendues à La Havane quand les réactions sont tombées sur X. LCP relève que cinq candidats à la présidentielle **condamnent sans ambiguïté la frappe américaine**, de la gauche à la droite.\n\nRaphaël Glucksmann, candidat du Parti socialiste et de Place publique, écrit : « La dictature castriste est détestable, mais cette attaque américaine, fondée sur aucune menace imminente, ni aucune forme de légalité, est inacceptable. » Il y voit une preuve que « nous ne pouvons pas dépendre de Washington pour notre sécurité ».\n\nJean-Luc Mélenchon, candidat de La France insoumise, parle d'une « nouvelle agression militaire » et demande que la France « s'avance à l'ONU pour faire stopper l'agression ». Fabien Roussel, candidat du Parti communiste, dénonce une « folie meurtrière » : « La France doit agir immédiatement. »\n\nÀ droite et au centre, Édouard Philippe juge qu'il s'agit d'une **« violation flagrante du droit international »**. Il veut que la France, membre permanent du Conseil de sécurité de l'ONU, condamne la frappe et saisisse le Conseil.\n\nDominique de Villepin écrit que l'attaque « n'a pas la moindre légalité, ni la moindre légitimité, ni la moindre utilité ». Il ajoute qu'elle est aussi contraire au droit américain, qui fait du Congrès le seul maître de la paix et de la guerre, selon lui.\n\nMardi 29 décembre, Donald Trump a répondu à **Emmanuel Macron**, qui avait dénoncé une action en « violation du droit international » : le président français devrait, écrit-il sur Truth Social, se concentrer sur la situation en France, rapporte LCP.",
+      "pour_comprendre": "Donald Trump a annoncé lundi 28 décembre une frappe « de précision » sur un site militaire et un chantier naval du port de La Havane. Washington fait pression depuis des semaines pour que le gouvernement cubain quitte le pouvoir.\n\nLe **Conseil de sécurité** de l'ONU compte cinq membres permanents, dont la France.",
+      "citations": [
+        {
+          "texte": "La dictature castriste est détestable, mais cette attaque américaine, fondée sur aucune menace imminente, ni aucune forme de légalité, est inacceptable",
+          "auteur": "Raphaël Glucksmann",
+          "source": {
+            "nom": "LCP — « Attaque unilatérale », « folie meurtrière », « crime » : la classe politique française condamne l'attaque américaine contre Cuba",
+            "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "texte": "On peut tourner les choses comme on veut. L’attaque américaine unilatérale sur La Havane n’a pas la moindre légalité, ni la moindre légitimité, ni la moindre utilité",
+          "auteur": "Dominique de Villepin",
+          "source": {
+            "nom": "LCP — « Attaque unilatérale », « folie meurtrière », « crime » : la classe politique française condamne l'attaque américaine contre Cuba",
+            "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+            "date": "2026-12-28"
+          }
+        }
+      ],
+      "candidats": [
+        "raphael-glucksmann",
+        "jean-luc-melenchon",
+        "fabien-roussel",
+        "edouard-philippe",
+        "dominique-de-villepin"
+      ],
+      "dossiers": [
+        "cuba-venezuela"
+      ],
+      "sources": [
+        {
+          "nom": "LCP — « Attaque unilatérale », « folie meurtrière », « crime » : la classe politique française condamne l'attaque américaine contre Cuba",
+          "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — « Attaque inacceptable », « énième violation du droit international »… La gauche appelle Paris et l'UE à condamner l'attaque américaine contre Cuba",
+          "url": "https://www.lefigaro.fr/international/attaque-inacceptable-enieme-violation-du-droit-international-la-gauche-appelle-paris-et-l-ue-a-condamner-l-attaque-americaine-contre-cuba-20261228",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "LCP — Frappes sur Cuba: Donald Trump répond sèchement à Emmanuel Macron",
+          "url": "https://lcp.fr/actualites/frappes-sur-cuba-donald-trump-repond-sechement-a-emmanuel-macron-447430",
+          "date": "2026-12-29"
+        }
+      ],
+      "publie_le": "2026-12-29T11:40:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-30-cyberattaque-assemblee",
+      "rubrique": "coulisses",
+      "importance": 3,
+      "titre": "Les sites de l'Assemblée nationale et des élections législatives piratés dans la nuit, sans vol de données confirmé",
+      "chapo": "La page d'accueil des deux sites a été remplacée par la signature d'un pirate. Les deux sites affichaient un message de maintenance dans la matinée du mercredi 30 décembre.",
+      "resume": "Dans la nuit du mardi 29 au mercredi 30 décembre, les sites de l'Assemblée nationale et elections-legislatives.fr **ont été piratés**. Peu avant 6 heures, l'Agence Radio France a vu sur la page d'accueil du premier un message : « Defaced by 0xRuby » (« piraté par 0xRuby »), selon franceinfo.\n\nPeu après 7 h 30, les deux sites affichaient un message de maintenance, signe que leurs administrateurs avaient repris la main. **Aucun vol de données n'a été confirmé** à ce stade, précise LCP : la modification d'un site ne prouve pas que les bases de données internes aient été atteintes.\n\nSelon le site spécialisé FrenchBreaches, cité par LCP, le même pseudonyme avait revendiqué quelques heures plus tôt le vol de 81 millions d'enregistrements sur les propriétaires immobiliers, auprès de la Direction générale des finances publiques. \n\nLe ministère de l'Économie et des Finances avait annoncé lundi 28 décembre « une intrusion » et un « vol de données » dans le service du plan cadastral, dans la nuit du 23 au 24 décembre.\n\nLes services de l'Assemblée nationale n'avaient pas répondu aux sollicitations de l'Agence Radio France. En mars 2023, le site de l'Assemblée avait déjà été rendu inaccessible par une attaque par déni de service.",
+      "pour_comprendre": "Un **défacement** consiste à remplacer la page d'accueil d'un site par une autre page, contrôlée par le pirate. Ce n'est pas synonyme de vol de données ni de panne des serveurs.\n\nUne attaque par déni de service sature un site de requêtes jusqu'à le rendre inaccessible.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Les sites de l'Assemblée nationale et des élections législatives piratés",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates_8349425.html",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "LCP — Le site Internet de l'Assemblée nationale victime d'une cyberattaque",
+          "url": "https://lcp.fr/actualites/le-site-internet-de-l-assemblee-nationale-victime-d-une-cyberattaque-447444",
+          "date": "2026-12-30"
+        }
+      ],
+      "publie_le": "2026-12-30T06:21:43+01:00",
+      "nouveau": true
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-28-cuba-frappes-americaines",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 1,
+      "titre": "Cuba : Donald Trump dit que Marco Rubio parle « quotidiennement » à des responsables cubains",
+      "chapo": "Après les frappes du lundi 28 décembre sur le port de La Havane, le président américain affirme que des discussions sont en cours. Washington justifie toujours l'attaque par une menace militaire dont plusieurs experts doutent.",
+      "resume": "Mardi 29 décembre, lors d'un dîner à Mar-a-Lago, en Floride, Donald Trump a affirmé que les États-Unis menaient des **« discussions extrêmement bonnes » avec Cuba** après les frappes du lundi 28 décembre, selon Le Figaro (avec l'AFP).\n\nIl a dit que le secrétaire d'État, Marco Rubio, parlait « quotidiennement », voire « une fois par heure », à des responsables cubains qu'il n'a pas identifiés, pour leur exposer les « conditions » américaines. Selon le New York Times, cité par Le Figaro, Marco Rubio s'est entretenu avec Raúl Guillermo Rodríguez Castro, petit-fils de Raúl Castro.\n\nDonald Trump a de nouveau accusé Cuba de fabriquer des armes « très puissantes » dans le chantier naval bombardé, ajoutant : « Cela pourrait être l'Iran. » Des analystes cités par la BBC et par l'AFP jugent **les drones montrés par Washington peu sophistiqués**. Le président américain répond que tout ce que Washington sait n'a pas été rendu public.\n\nPlus tôt, devant le Conseil de sécurité de l'ONU, l'ambassadeur américain Mike Waltz avait invoqué « une menace militaire offensive grandissante ». La Russie a jugé la frappe « illégale » et la Chine a dit soutenir Cuba ; l'attaque a été **quasi unanimement condamnée au Conseil**, selon l'AFP.\n\nLundi 28 décembre, Cuba avait annoncé la rupture de ses relations diplomatiques avec les États-Unis, rapporte franceinfo. Depuis le bombardement, La Havane est restée calme, selon l'AFP.",
+      "pour_comprendre": "Cuba est une île communiste des Caraïbes, à 145 kilomètres de la Floride. Les États-Unis y appliquent un embargo depuis des décennies et réclament depuis des semaines le départ du gouvernement.\n\nWashington impose aussi depuis janvier un blocus pétrolier contre La Havane, qui a aggravé la crise économique et énergétique de l'île, selon l'AFP. Les importations de pétrole cubaines sont déjà à l'arrêt, d'après la plateforme de suivi maritime Kpler.",
+      "citations": [
+        {
+          "texte": "Je pense pouvoir dire qu’il mène des discussions extrêmement bonnes",
+          "auteur": "Donald Trump, à propos de Marco Rubio",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Sous le feu des critiques, Donald Trump se félicite des «discussions extrêmement bonnes» avec Cuba",
+            "url": "https://www.lefigaro.fr/international/donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-cuba-20261230",
+            "date": "2026-12-30"
+          }
+        },
+        {
+          "texte": "Nous ne laisserons pas le régime cubain, chancelant, déstabilisateur et en faillite, faire de Cuba les Houthis des Caraïbes",
+          "auteur": "Mike Waltz, ambassadeur des États-Unis à l'ONU",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Frappes à Cuba : Washington invoque une «menace militaire» pour justifier l'intervention américaine à l'ONU",
+            "url": "https://www.lefigaro.fr/international/frappes-a-cuba-washington-invoque-une-menace-militaire-pour-justifier-l-intervention-americaine-a-l-onu-20261229",
+            "date": "2026-12-29"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Sous le feu des critiques, Donald Trump se félicite des «discussions extrêmement bonnes» avec Cuba",
+          "url": "https://www.lefigaro.fr/international/donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-cuba-20261230",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "BBC — Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Frappes à Cuba : Washington invoque une «menace militaire» pour justifier l'intervention américaine à l'ONU",
+          "url": "https://www.lefigaro.fr/international/frappes-a-cuba-washington-invoque-une-menace-militaire-pour-justifier-l-intervention-americaine-a-l-onu-20261229",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "franceinfo — Direct. Frappes américaines à Cuba : le Conseil de sécurité de l'ONU se réunit mardi après-midi",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "franceinfo — Cuba : le chef de la diplomatie déclare « la rupture de la relation diplomatique avec les États-Unis »",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-le-chef-de-la-diplomatie-declare-la-rupture-de-la-relation-diplomatique-avec-les-etats-unis_8347661.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "franceinfo — Frappes américaines sur Cuba : la France soutient la tenue d'une réunion d'urgence du Conseil de sécurité des Nations unies",
+          "url": "https://www.franceinfo.fr/monde/cuba/info-franceinfo-cuba-la-france-soutient-la-tenue-d-une-reunion-d-urgence-du-conseil-de-securite-des-nations-unies_8347559.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Le Figaro — « Une courte période » pour négocier, attaque « dévastatrice » en cas de riposte… Ce qu'il faut retenir de la conférence de presse de Donald Trump sur Cuba",
+          "url": "https://www.lefigaro.fr/international/une-courte-periode-pour-negocier-attaque-devastatrice-en-cas-de-riposte-ce-qu-il-faut-retenir-de-la-conference-de-presse-de-donald-trump-sur-cuba-20261228",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Al Jazeera — Did Cuba's missiles, drones really pose a threat to the US?",
+          "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us",
+          "date": "2026-12-28"
+        }
+      ],
+      "publie_le": "2026-12-30T04:00:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-cuba-frappes-americaines.jpg",
+        "legende": "Des bateaux dans le port de La Havane, en 2015 (photo d'illustration)",
+        "credit": "Photo : Kate Perez / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Boats_in_Havana_Harbor%2C_Cuba.jpg"
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-30-ukraine-coupure-mineurs",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Ukraine : plus de 50 missiles et 350 drones russes, des mineurs encore bloqués sous terre à Kryvyï Rih",
+      "chapo": "Après une nuit de frappes sur le réseau énergétique, 146 des 223 mineurs bloqués par la coupure de courant restaient sous terre mercredi 30 décembre. Une trêve doit débuter dans la soirée.",
+      "resume": "Dans la nuit du 29 au 30 décembre, la Russie a lancé **plus de 50 missiles et environ 350 drones** sur l'Ukraine, selon Volodymyr Zelensky : 15 missiles balistiques et une quarantaine de missiles de croisière, visant surtout l'énergie, le chauffage et l'eau. Il prévient que la menace de missiles peut durer toute la journée, rapporte Le Figaro (avec l'AFP).\n\nÀ Kryvyï Rih, dans le centre du pays, **146 des 223 mineurs** bloqués sous terre n'avaient pas été remontés mercredi 30 décembre : 77 avaient été évacués, selon Oleksandr Vilkul, chef de l'administration militaire de la ville. Il évoque « une panne d'électricité totale ».\n\nLe responsable appelle les habitants à limiter leurs déplacements : les trolleybus, utilisés par plus de 200 000 personnes par jour, ne peuvent pas circuler normalement.\n\nLa coupure s'inscrit dans **une panne plus large du réseau électrique ukrainien**, survenue dans la nuit. À Kharkiv, le conseil municipal signale une coupure totale dans la ville et sa région. À Kiev, des explosions ont retenti et l'opérateur DTEK juge la situation de l'approvisionnement « difficile ».\n\nUne trêve de 48 heures, la deuxième des trois brèves trêves négociées par les États-Unis, doit entrer en vigueur mercredi 30 décembre à 21 h 01 GMT, selon Le Figaro. Franceinfo la situait du 31 décembre au 2 janvier : les sources divergent sur les heures exactes. Une autre est prévue du 6 au 8 janvier, pour le Noël orthodoxe.",
+      "pour_comprendre": "Une trêve est une pause des combats décidée pour quelques jours. Celle du Nouvel An est la deuxième de trois prévues pour les fêtes : la trêve de Noël, obtenue sous médiation du président américain Donald Trump, a déjà eu lieu, selon franceinfo. Des attaques russes ont repris peu après sa fin.",
+      "citations": [
+        {
+          "texte": "À la suite de frappes ennemies sur le système énergétique ukrainien, la ville est plongée dans une panne d'électricité totale",
+          "auteur": "Oleksandr Vilkul, chef de l'administration militaire de Kryvyï Rih",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : 223 mineurs bloqués sous terre après des frappes russes sur le réseau électrique",
+            "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-223-mineurs-bloques-sous-terre-apres-des-frappes-russes-sur-le-reseau-electrique-20261230",
+            "date": "2026-12-30"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : 223 mineurs bloqués sous terre après des frappes russes sur le réseau électrique",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-223-mineurs-bloques-sous-terre-apres-des-frappes-russes-sur-le-reseau-electrique-20261230",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : plus de 50 missiles et 350 drones lancés par Moscou, affirme Zelensky",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-plus-de-50-missiles-et-350-drones-lances-par-moscou-affirme-zelensky-20261230",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "franceinfo — Guerre en Ukraine : Volodymyr Zelensky alerte sur une « attaque massive » russe avant la trêve du Nouvel An",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html",
+          "date": "2026-12-29"
+        }
+      ],
+      "publie_le": "2026-12-30T10:00:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-30-ukraine-coupure-mineurs.jpg",
+        "legende": "Une zone industrielle de Kryvyï Rih, grande ville minière du centre de l'Ukraine, en 2013 (photo d'illustration)",
+        "credit": "Photo : Tiia Monto / Wikimedia Commons",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Kryvyi_Rih_view.jpg"
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-30-turquie-s400-depart",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "La Turquie dit que ses systèmes russes S-400 ont quitté le pays, une étape vers l'achat d'avions F-35 américains",
+      "chapo": "Ankara met fin à un différend de plus de six ans avec Washington, qui l'avait exclue du programme F-35 en 2019. La vente n'est pas encore décidée.",
+      "resume": "Le ministère turc de la Défense a annoncé mercredi 30 décembre que **les systèmes russes de défense aérienne S-400 ont quitté la Turquie**. Une lettre a été envoyée au secrétaire américain à la Défense, indique son communiqué.\n\nLe ministère n'a pas dit où les systèmes sont partis. Le président Recep Tayyip Erdogan avait évoqué des discussions avec l'Indonésie, qui a démenti vouloir les acheter, rapportent Le Figaro et Al Jazeera.\n\nL'enjeu : **les avions de chasse américains F-35**. Washington a exclu la Turquie de ce programme en 2019, après son achat des S-400, craignant que Moscou obtienne des informations sensibles sur l'appareil. Donald Trump s'est dit prêt à autoriser la vente si Ankara se sépare des systèmes russes.\n\nTout n'est pas réglé. **Marco Rubio, secrétaire d'État américain, doit certifier au Congrès** que la Turquie n'a plus les S-400 avant toute vente, selon Al Jazeera, qui ajoute que l'accord de la Russie était aussi nécessaire au transfert. Le ministère turc a promis des précisions jeudi 31 décembre.",
+      "pour_comprendre": "Le S-400 est un système russe de défense antiaérienne à longue portée. La Turquie, membre de l'OTAN (l'alliance militaire occidentale), l'a acheté en 2019. Les États-Unis y ont vu un risque pour leurs avions et ont sanctionné Ankara.\n\nLe F-35 est un avion de chasse furtif américain. Selon Al Jazeera, la Turquie a déjà six appareils achevés qui l'attendent aux États-Unis.",
+      "citations": [
+        {
+          "texte": "Les systèmes de défense aérienne et antimissile à longue portée S-400 ont été retirés de notre pays, et notre ministre a adressé une lettre à ce sujet au secrétaire américain à la Défense",
+          "auteur": "Ministère turc de la Défense",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Turquie : les systèmes russes de défense aérienne S-400 ont quitté le pays",
+            "url": "https://www.lefigaro.fr/international/turquie-les-systemes-russes-de-defense-aerienne-s-400-ont-quitte-le-pays-20261230",
+            "date": "2026-12-30"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Turquie : les systèmes russes de défense aérienne S-400 ont quitté le pays",
+          "url": "https://www.lefigaro.fr/international/turquie-les-systemes-russes-de-defense-aerienne-s-400-ont-quitte-le-pays-20261230",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "Al Jazeera — Turkiye says Russian-made S-400 missile systems have left the country",
+          "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country",
+          "date": "2026-12-30"
+        }
+      ],
+      "publie_le": "2026-12-30T09:50:33+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-30-turquie-s400-depart.jpg",
+        "legende": "Un lanceur russe S-400 (photo d'illustration)",
+        "credit": "Photo : Vitaliy Ragulin / Wikimedia Commons",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Russian_S-400_Triumf_missile_launcher.jpg",
+        "cadrage": 0.5
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-30-ue-deforestation-entree-vigueur",
+      "rubrique": "monde",
+      "region": "Monde",
+      "importance": 2,
+      "titre": "La loi européenne contre la déforestation entre en application pour les grandes entreprises",
+      "chapo": "Cacao, café, soja, huile de palme, bois : ces produits ne pourront plus être vendus dans l'Union européenne s'ils viennent de terres déboisées après 2020. Le texte a été reporté deux fois.",
+      "resume": "Le règlement européen contre la déforestation **s'applique depuis mercredi 30 décembre aux grandes entreprises**, et à partir du 30 juin aux plus petites, selon franceinfo. Il interdit de vendre dans l'Union européenne des matières premières issues de terres déforestées après 2020.\n\nSont concernés le cacao, le café, le soja, l'huile de palme, le bois et le caoutchouc. Les entreprises doivent prouver l'absence de déforestation récente sur les terres de production, avec **des coordonnées GPS et des images satellites**.\n\nPrévue à l'origine pour fin 2024, l'entrée en vigueur a été repoussée à deux reprises, et la Commission a allégé le texte, par exemple en retirant le cuir de la liste, rapporte France 24.\n\nL'ONG Mighty Earth parle d'« une victoire historique » mais regrette des zones exclues, comme les savanes arborées du Brésil, et s'inquiète des contrôles en France. Le Brésil, la Malaisie et les États-Unis ont critiqué une mesure unilatérale, source de coûts pour les agriculteurs, selon France 24 ; l'Allemagne l'a aussi critiquée.",
+      "pour_comprendre": "La déforestation, c'est la destruction de forêts pour cultiver ou élever. Selon Mighty Earth, **l'Union européenne représente 200 000 hectares de déforestation par an** à travers ses importations.\n\nLe texte demande aux entreprises, et non aux États, de prouver que leurs produits sont « propres ». Les petits producteurs s'inquiètent de ne pas être prêts, rapporte France 24.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — La loi anti-déforestation de l'UE est « une victoire historique », salue l'ONG Mighty Earth",
+          "url": "https://www.franceinfo.fr/environnement/crise-climatique/forets/la-loi-anti-deforestation-de-l-ue-est-une-victoire-historique-salue-l-ong-mighty-earth-qui-estime-que-l-europe-envoie-un-signal-fort_8349563.html",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "France 24 — Café, soja, cacao… l'UE durcit les règles contre les produits issus de terres déboisées",
+          "url": "https://www.france24.com/fr/europe/20261230-caf%C3%A9-soja-cacao-l-ue-durcit-les-r%C3%A8gles-contre-les-produits-issus-de-terres-d%C3%A9bois%C3%A9es",
+          "date": "2026-12-30"
+        }
+      ],
+      "publie_le": "2026-12-30T08:39:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-30-ue-deforestation-entree-vigueur.jpg",
+        "legende": "Des fruits de cacaoyer dans une exploitation du Brésil, en 2021 (photo d'illustration)",
+        "credit": "Photo : Míriam Ramalho / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Cocoa_from_Provis%C3%A3o_Farm.jpg",
+        "cadrage": 0.6
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-30-irak-al-awja-retour",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "positif": true,
+      "titre": "Irak : les habitants d'al-Awja, ville natale de Saddam Hussein, peuvent rentrer chez eux après douze ans",
+      "chapo": "Fermée à ses habitants depuis 2014, la ville est rouverte depuis début décembre. Le gouvernement a débloqué 16 millions de dollars, mais presque tout reste à reconstruire.",
+      "resume": "Ahmed, 31 ans, n'avait pas revu al-Awja depuis le 14 juin 2014. De sa maison, il ne reste que des murs noircis. Dans les décombres, il a retrouvé une salière en porcelaine : « Ça appartenait à ma mère. C'est la seule chose qui a survécu », a-t-il confié à RFI.\n\nAprès l'arrivée de l'État islamique, la ville avait été évacuée. Puis **plus personne n'a été autorisé à y entrer pendant douze ans**, rapporte RFI. Les Forces de mobilisation populaire, une coalition de groupes armés chiites, tenaient la zone, selon Al Jazeera.\n\nDébut décembre, le Premier ministre irakien, Ali al-Zaidi, a ordonné le retour des déplacés, puis s'est rendu dans le village avec les ministres de la Défense et de l'Intérieur, selon Al Jazeera. Il a annoncé le **retrait des brigades** qui tenaient la zone, rapporte RFI.\n\nLe gouvernement a alloué **25 milliards de dinars, environ 16 millions de dollars**, à la remise en état. Un élu de la province de Salah al-Din estime auprès d'Al Jazeera que cela ne suffira pas à réparer les maisons ; une commission évalue les dégâts, avec une indemnisation prévue plus tard.\n\nUn habitant, Naser al-Hajari, dit à Al Jazeera que les sept écoles, le centre médical et la plupart des routes sont détruits, et que beaucoup de maisons ont été utilisées par des combattants.",
+      "pour_comprendre": "Al-Awja, à environ 160 kilomètres au nord de Bagdad, est la ville natale de Saddam Hussein, dictateur irakien exécuté le 30 décembre 2006. Ses habitants, de la tribu de l'ancien dirigeant, ont été soupçonnés d'être ses soutiens, puis d'avoir rejoint Al-Qaïda et l'État islamique. Un avocat originaire de la ville répond à RFI : « Nous sommes des citoyens comme les autres ».",
+      "citations": [
+        {
+          "texte": "Ça appartenait à ma mère. C’est la seule chose qui a survécu.",
+          "auteur": "Ahmed, 31 ans, ancien habitant d'al-Awja",
+          "source": {
+            "nom": "RFI — Irak : les déplacés d'al-Awja enfin autorisés à rentrer dans leur village après 12 ans",
+            "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261229-irak-les-d%C3%A9plac%C3%A9s-d-al-awja-enfin-autoris%C3%A9s-%C3%A0-rentrer-dans-leur-village-apr%C3%A8s-12-ans",
+            "date": "2026-12-30"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "RFI — Irak : les déplacés d'al-Awja enfin autorisés à rentrer dans leur village après 12 ans",
+          "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261229-irak-les-d%C3%A9plac%C3%A9s-d-al-awja-enfin-autoris%C3%A9s-%C3%A0-rentrer-dans-leur-village-apr%C3%A8s-12-ans",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "Al Jazeera — Residents of Saddam Hussein's birthplace return home after long Iraq exile",
+          "url": "https://www.aljazeera.com/news/2026/12/10/residents-of-saddam-husseins-birthplace-return-home-after-long-iraq-exile",
+          "date": "2026-12-10"
+        }
+      ],
+      "publie_le": "2026-12-30T01:00:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-30-irak-al-awja-retour.jpg",
+        "legende": "Des volontaires aident une famille déplacée à rentrer chez elle, à Bagdad, en 2008 (photo d'illustration)",
+        "credit": "Photo : Sgt. 1st Class Brent Williams / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Rashid%27s_displaced_citizens_return_for_home_DVIDS117204.jpg"
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-29-ukraine-echange-700-prisonniers",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "positif": true,
+      "titre": "Ukraine et Russie s'accordent sur un nouvel échange de 700 prisonniers de guerre de chaque côté",
+      "chapo": "Kiev et Moscou ont validé les listes d'un échange « 700 contre 700 », prévu mercredi 30 décembre selon la partie ukrainienne. Il s'inscrit dans un accord de 3 404 prisonniers conclu sous médiation américaine.",
+      "resume": "Lundi 28 décembre au soir, le négociateur ukrainien Davyd Arakhamia a annoncé que les équipes de Kiev s'étaient entendues sur les listes d'un nouvel échange de prisonniers de guerre. « Bonne nouvelle », a-t-il dit : **l'échange aura lieu le 30 décembre**, et « 700 héros supplémentaires pourront ainsi fêter le Nouvel An chez eux », rapporte Le Figaro avec l'AFP.\n\nCôté russe, le député Chamsaïl Saraliev, membre du groupe de coordination parlementaire sur le conflit, a confirmé la formule **« 700 contre 700 »**. Moscou situe l'opération entre le 30 et le 31 décembre. Les messages publiés sur Telegram ne précisent ni les modalités, ni l'identité des personnes concernées.\n\nL'échange fait partie d'un accord portant sur **3 404 prisonniers au total**. Selon l'AFP, c'est le seul résultat tangible des derniers pourparlers entre Kiev et Moscou, menés sous médiation américaine.\n\nDeux échanges ont déjà eu lieu au Bélarus : 500 prisonniers de chaque camp le 15 décembre, puis 502 le 16 décembre, en présence des émissaires américains Steve Witkoff et Jared Kushner.\n\nLa guerre continue pendant ce temps. Volodymyr Zelensky accuse Moscou de préparer une attaque massive d'environ 70 missiles contre des infrastructures d'énergie et d'eau avant la trêve du Nouvel An, du 31 décembre au 2 janvier. Une autre trêve est prévue du 6 au 8 janvier, pour le Noël orthodoxe.",
+      "pour_comprendre": "Les échanges de prisonniers font partie des rares accords que Kiev et Moscou ont conclus depuis l'invasion russe à grande échelle de février 2022. Des milliers de soldats et de civils ont retrouvé leur pays de cette façon, selon l'AFP.\n\nL'échange annoncé n'a pas encore eu lieu : les deux camps ne donnent pas la même date, et l'identité des personnes concernées n'a pas été précisée. La trêve de Noël, de 48 heures, a été suivie d'attaques massives dès son expiration le vendredi 25 décembre au soir.",
+      "citations": [
+        {
+          "texte": "Bonne nouvelle : les négociateurs ukrainiens sont parvenus à s'entendre sur les listes en vue d'un échange de prisonniers",
+          "auteur": "Davyd Arakhamia, négociateur ukrainien",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine",
+            "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine-20261229",
+            "date": "2026-12-29"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine-20261229",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : trois morts dans des frappes russes, Zelensky alerte à l'approche de la trêve",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-trois-morts-dans-des-frappes-russes-zelensky-alerte-a-l-approche-de-la-treve-20261229",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "Le Monde — En direct, guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine",
+          "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine_6825724_3210.html",
+          "date": "2026-12-29"
+        }
+      ],
+      "publie_le": "2026-12-29T05:35:03+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-29-ukraine-echange-700-prisonniers.jpg",
+        "legende": "Des soldats ukrainiens libérés lors d'un échange de prisonniers avec la Russie, le 8 février 2024 (photo d'illustration)",
+        "credit": "Photo : Ministry of Internal Affairs of Ukraine / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Exchange_of_captured_soldiers_between_Ukraine_and_Russia%2C_2024-02-08_(01).jpg"
+      },
+      "nouveau": false
+    }
+  ]
+}

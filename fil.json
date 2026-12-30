@@ -1,9 +1,220 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-30T07:05:39+01:00",
+  "genere_le": "2026-12-30T11:38:07+01:00",
   "fenetre_jours": null,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2026-12-30-lisnard-mauvaise-passe",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "David Lisnard : des explications confuses sur les retraites et le voile, et un rival du RN qui juge son « moment » passé",
+      "chapo": "Le maire de Cannes reste le mieux placé dans les sondages à droite, mais ses dernières prises de parole sont jugées floues par franceinfo. Un député du Rassemblement national lui prédit un score entre 10 et 15 %.",
+      "resume": "Un extrait d'un échange avec des internautes circule sur les réseaux sociaux depuis plusieurs jours : **David Lisnard cherche ses mots pour expliquer sa réforme des retraites**, face caméra, rapporte franceinfo.\n\nLe maire de Cannes y décrit un système où chacun partirait « à l'âge de son choix », avec un niveau de retraite minimal garanti, après une dernière réforme fixant l'âge de départ à 65 ans pour la transition. Son entourage reconnaît que ce format « n'était peut-être pas le plus approprié » et renvoie à la présentation de son projet détaillé en janvier.\n\nDans un entretien à la revue Le Grand Continent, il écarte l'interdiction du voile dans l'espace public mais veut le proscrire pour les jeunes filles. Il dit aussi renoncer à privatiser France 2, pour ne pas pénaliser les chaînes privées sur le marché de la publicité. Un proche défend « la preuve d'un bon leader » : se remettre en question, puis trancher.\n\nMercredi 30 décembre sur RTL, le député du Rassemblement national **Franck Allisio a jugé que le moment de David Lisnard était passé**. Il lui prédit un score à la présidentielle compris entre 10 et 15 %, selon Le Figaro. Le candidat reste, d'après franceinfo, le mieux placé dans les sondages dans son camp.",
+      "pour_comprendre": "David Lisnard est maire de Cannes et candidat à l'élection présidentielle, sous l'étiquette « Nouvelle Énergie ». **Le premier tour est prévu le 11 avril 2027.**\n\nFranck Allisio appartient au camp d'une candidate rivale à l'élection, ce qui éclaire le ton de sa critique. Sarah Knafo, numéro deux de Reconquête, siège au Parlement européen avec l'AfD, parti allemand d'extrême droite.",
+      "citations": [
+        {
+          "texte": "Le moment Lisnard est déjà passé, comme était passé le moment Zemmour ou le moment Chevènement",
+          "auteur": "Franck Allisio, député du Rassemblement national",
+          "source": {
+            "nom": "Le Figaro — Présidentielle 2027 : « Le moment Lisnard est déjà passé », selon Franck Allisio (RN)",
+            "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-le-moment-lisnard-est-deja-passe-selon-franck-allisio-rn-20261230",
+            "date": "2026-12-30"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard",
+        "eric-zemmour"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Mesures floues, revirements et ambiguïtés idéologiques… La mauvaise passe médiatique de David Lisnard",
+          "url": "https://www.franceinfo.fr/elections/mesures-floues-revirements-et-convergences-avec-sarah-knafo-la-mauvaise-passe-mediatique-de-david-lisnard_8349041.html",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "Le Figaro — Présidentielle 2027 : « Le moment Lisnard est déjà passé », selon Franck Allisio (RN)",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-le-moment-lisnard-est-deja-passe-selon-franck-allisio-rn-20261230",
+          "date": "2026-12-30"
+        }
+      ],
+      "publie_le": "2026-12-30T10:05:04+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-30-1155",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-30-ukraine-coupure-mineurs",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Ukraine : plus de 50 missiles et 350 drones russes, des mineurs encore bloqués sous terre à Kryvyï Rih",
+      "chapo": "Après une nuit de frappes sur le réseau énergétique, 146 des 223 mineurs bloqués par la coupure de courant restaient sous terre mercredi 30 décembre. Une trêve doit débuter dans la soirée.",
+      "resume": "Dans la nuit du 29 au 30 décembre, la Russie a lancé **plus de 50 missiles et environ 350 drones** sur l'Ukraine, selon Volodymyr Zelensky : 15 missiles balistiques et une quarantaine de missiles de croisière, visant surtout l'énergie, le chauffage et l'eau. Il prévient que la menace de missiles peut durer toute la journée, rapporte Le Figaro (avec l'AFP).\n\nÀ Kryvyï Rih, dans le centre du pays, **146 des 223 mineurs** bloqués sous terre n'avaient pas été remontés mercredi 30 décembre : 77 avaient été évacués, selon Oleksandr Vilkul, chef de l'administration militaire de la ville. Il évoque « une panne d'électricité totale ».\n\nLe responsable appelle les habitants à limiter leurs déplacements : les trolleybus, utilisés par plus de 200 000 personnes par jour, ne peuvent pas circuler normalement.\n\nLa coupure s'inscrit dans **une panne plus large du réseau électrique ukrainien**, survenue dans la nuit. À Kharkiv, le conseil municipal signale une coupure totale dans la ville et sa région. À Kiev, des explosions ont retenti et l'opérateur DTEK juge la situation de l'approvisionnement « difficile ».\n\nUne trêve de 48 heures, la deuxième des trois brèves trêves négociées par les États-Unis, doit entrer en vigueur mercredi 30 décembre à 21 h 01 GMT, selon Le Figaro. Franceinfo la situait du 31 décembre au 2 janvier : les sources divergent sur les heures exactes. Une autre est prévue du 6 au 8 janvier, pour le Noël orthodoxe.",
+      "pour_comprendre": "Une trêve est une pause des combats décidée pour quelques jours. Celle du Nouvel An est la deuxième de trois prévues pour les fêtes : la trêve de Noël, obtenue sous médiation du président américain Donald Trump, a déjà eu lieu, selon franceinfo. Des attaques russes ont repris peu après sa fin.",
+      "citations": [
+        {
+          "texte": "À la suite de frappes ennemies sur le système énergétique ukrainien, la ville est plongée dans une panne d'électricité totale",
+          "auteur": "Oleksandr Vilkul, chef de l'administration militaire de Kryvyï Rih",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : 223 mineurs bloqués sous terre après des frappes russes sur le réseau électrique",
+            "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-223-mineurs-bloques-sous-terre-apres-des-frappes-russes-sur-le-reseau-electrique-20261230",
+            "date": "2026-12-30"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : 223 mineurs bloqués sous terre après des frappes russes sur le réseau électrique",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-223-mineurs-bloques-sous-terre-apres-des-frappes-russes-sur-le-reseau-electrique-20261230",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : plus de 50 missiles et 350 drones lancés par Moscou, affirme Zelensky",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-plus-de-50-missiles-et-350-drones-lances-par-moscou-affirme-zelensky-20261230",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "franceinfo — Guerre en Ukraine : Volodymyr Zelensky alerte sur une « attaque massive » russe avant la trêve du Nouvel An",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html",
+          "date": "2026-12-29"
+        }
+      ],
+      "publie_le": "2026-12-30T10:00:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-30-ukraine-coupure-mineurs.jpg",
+        "legende": "Une zone industrielle de Kryvyï Rih, grande ville minière du centre de l'Ukraine, en 2013 (photo d'illustration)",
+        "credit": "Photo : Tiia Monto / Wikimedia Commons",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Kryvyi_Rih_view.jpg"
+      },
+      "nouveau": false,
+      "edition_id": "2026-12-30-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-30-turquie-s400-depart",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "La Turquie dit que ses systèmes russes S-400 ont quitté le pays, une étape vers l'achat d'avions F-35 américains",
+      "chapo": "Ankara met fin à un différend de plus de six ans avec Washington, qui l'avait exclue du programme F-35 en 2019. La vente n'est pas encore décidée.",
+      "resume": "Le ministère turc de la Défense a annoncé mercredi 30 décembre que **les systèmes russes de défense aérienne S-400 ont quitté la Turquie**. Une lettre a été envoyée au secrétaire américain à la Défense, indique son communiqué.\n\nLe ministère n'a pas dit où les systèmes sont partis. Le président Recep Tayyip Erdogan avait évoqué des discussions avec l'Indonésie, qui a démenti vouloir les acheter, rapportent Le Figaro et Al Jazeera.\n\nL'enjeu : **les avions de chasse américains F-35**. Washington a exclu la Turquie de ce programme en 2019, après son achat des S-400, craignant que Moscou obtienne des informations sensibles sur l'appareil. Donald Trump s'est dit prêt à autoriser la vente si Ankara se sépare des systèmes russes.\n\nTout n'est pas réglé. **Marco Rubio, secrétaire d'État américain, doit certifier au Congrès** que la Turquie n'a plus les S-400 avant toute vente, selon Al Jazeera, qui ajoute que l'accord de la Russie était aussi nécessaire au transfert. Le ministère turc a promis des précisions jeudi 31 décembre.",
+      "pour_comprendre": "Le S-400 est un système russe de défense antiaérienne à longue portée. La Turquie, membre de l'OTAN (l'alliance militaire occidentale), l'a acheté en 2019. Les États-Unis y ont vu un risque pour leurs avions et ont sanctionné Ankara.\n\nLe F-35 est un avion de chasse furtif américain. Selon Al Jazeera, la Turquie a déjà six appareils achevés qui l'attendent aux États-Unis.",
+      "citations": [
+        {
+          "texte": "Les systèmes de défense aérienne et antimissile à longue portée S-400 ont été retirés de notre pays, et notre ministre a adressé une lettre à ce sujet au secrétaire américain à la Défense",
+          "auteur": "Ministère turc de la Défense",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Turquie : les systèmes russes de défense aérienne S-400 ont quitté le pays",
+            "url": "https://www.lefigaro.fr/international/turquie-les-systemes-russes-de-defense-aerienne-s-400-ont-quitte-le-pays-20261230",
+            "date": "2026-12-30"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Turquie : les systèmes russes de défense aérienne S-400 ont quitté le pays",
+          "url": "https://www.lefigaro.fr/international/turquie-les-systemes-russes-de-defense-aerienne-s-400-ont-quitte-le-pays-20261230",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "Al Jazeera — Turkiye says Russian-made S-400 missile systems have left the country",
+          "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country",
+          "date": "2026-12-30"
+        }
+      ],
+      "publie_le": "2026-12-30T09:50:33+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-30-turquie-s400-depart.jpg",
+        "legende": "Un lanceur russe S-400 (photo d'illustration)",
+        "credit": "Photo : Vitaliy Ragulin / Wikimedia Commons",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Russian_S-400_Triumf_missile_launcher.jpg",
+        "cadrage": 0.5
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-30-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-30-ue-deforestation-entree-vigueur",
+      "rubrique": "monde",
+      "region": "Monde",
+      "importance": 2,
+      "titre": "La loi européenne contre la déforestation entre en application pour les grandes entreprises",
+      "chapo": "Cacao, café, soja, huile de palme, bois : ces produits ne pourront plus être vendus dans l'Union européenne s'ils viennent de terres déboisées après 2020. Le texte a été reporté deux fois.",
+      "resume": "Le règlement européen contre la déforestation **s'applique depuis mercredi 30 décembre aux grandes entreprises**, et à partir du 30 juin aux plus petites, selon franceinfo. Il interdit de vendre dans l'Union européenne des matières premières issues de terres déforestées après 2020.\n\nSont concernés le cacao, le café, le soja, l'huile de palme, le bois et le caoutchouc. Les entreprises doivent prouver l'absence de déforestation récente sur les terres de production, avec **des coordonnées GPS et des images satellites**.\n\nPrévue à l'origine pour fin 2024, l'entrée en vigueur a été repoussée à deux reprises, et la Commission a allégé le texte, par exemple en retirant le cuir de la liste, rapporte France 24.\n\nL'ONG Mighty Earth parle d'« une victoire historique » mais regrette des zones exclues, comme les savanes arborées du Brésil, et s'inquiète des contrôles en France. Le Brésil, la Malaisie et les États-Unis ont critiqué une mesure unilatérale, source de coûts pour les agriculteurs, selon France 24 ; l'Allemagne l'a aussi critiquée.",
+      "pour_comprendre": "La déforestation, c'est la destruction de forêts pour cultiver ou élever. Selon Mighty Earth, **l'Union européenne représente 200 000 hectares de déforestation par an** à travers ses importations.\n\nLe texte demande aux entreprises, et non aux États, de prouver que leurs produits sont « propres ». Les petits producteurs s'inquiètent de ne pas être prêts, rapporte France 24.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — La loi anti-déforestation de l'UE est « une victoire historique », salue l'ONG Mighty Earth",
+          "url": "https://www.franceinfo.fr/environnement/crise-climatique/forets/la-loi-anti-deforestation-de-l-ue-est-une-victoire-historique-salue-l-ong-mighty-earth-qui-estime-que-l-europe-envoie-un-signal-fort_8349563.html",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "France 24 — Café, soja, cacao… l'UE durcit les règles contre les produits issus de terres déboisées",
+          "url": "https://www.france24.com/fr/europe/20261230-caf%C3%A9-soja-cacao-l-ue-durcit-les-r%C3%A8gles-contre-les-produits-issus-de-terres-d%C3%A9bois%C3%A9es",
+          "date": "2026-12-30"
+        }
+      ],
+      "publie_le": "2026-12-30T08:39:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-30-ue-deforestation-entree-vigueur.jpg",
+        "legende": "Des fruits de cacaoyer dans une exploitation du Brésil, en 2021 (photo d'illustration)",
+        "credit": "Photo : Míriam Ramalho / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Cocoa_from_Provis%C3%A3o_Farm.jpg",
+        "cadrage": 0.6
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-30-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-30-cyberattaque-assemblee",
+      "rubrique": "coulisses",
+      "importance": 3,
+      "titre": "Les sites de l'Assemblée nationale et des élections législatives piratés dans la nuit, sans vol de données confirmé",
+      "chapo": "La page d'accueil des deux sites a été remplacée par la signature d'un pirate. Les deux sites affichaient un message de maintenance dans la matinée du mercredi 30 décembre.",
+      "resume": "Dans la nuit du mardi 29 au mercredi 30 décembre, les sites de l'Assemblée nationale et elections-legislatives.fr **ont été piratés**. Peu avant 6 heures, l'Agence Radio France a vu sur la page d'accueil du premier un message : « Defaced by 0xRuby » (« piraté par 0xRuby »), selon franceinfo.\n\nPeu après 7 h 30, les deux sites affichaient un message de maintenance, signe que leurs administrateurs avaient repris la main. **Aucun vol de données n'a été confirmé** à ce stade, précise LCP : la modification d'un site ne prouve pas que les bases de données internes aient été atteintes.\n\nSelon le site spécialisé FrenchBreaches, cité par LCP, le même pseudonyme avait revendiqué quelques heures plus tôt le vol de 81 millions d'enregistrements sur les propriétaires immobiliers, auprès de la Direction générale des finances publiques. \n\nLe ministère de l'Économie et des Finances avait annoncé lundi 28 décembre « une intrusion » et un « vol de données » dans le service du plan cadastral, dans la nuit du 23 au 24 décembre.\n\nLes services de l'Assemblée nationale n'avaient pas répondu aux sollicitations de l'Agence Radio France. En mars 2023, le site de l'Assemblée avait déjà été rendu inaccessible par une attaque par déni de service.",
+      "pour_comprendre": "Un **défacement** consiste à remplacer la page d'accueil d'un site par une autre page, contrôlée par le pirate. Ce n'est pas synonyme de vol de données ni de panne des serveurs.\n\nUne attaque par déni de service sature un site de requêtes jusqu'à le rendre inaccessible.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Les sites de l'Assemblée nationale et des élections législatives piratés",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates_8349425.html",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "LCP — Le site Internet de l'Assemblée nationale victime d'une cyberattaque",
+          "url": "https://lcp.fr/actualites/le-site-internet-de-l-assemblee-nationale-victime-d-une-cyberattaque-447444",
+          "date": "2026-12-30"
+        }
+      ],
+      "publie_le": "2026-12-30T06:21:43+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-30-1155",
+      "partie": "presidentielle"
+    },
     {
       "id": "2026-12-30-coree-nord-crypto",
       "rubrique": "monde",
@@ -37,56 +248,7 @@
         "licence": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:Pyongyang_Skyline_-_01.jpg"
       },
-      "nouveau": true,
-      "edition_id": "2026-12-30-0655",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-30-ukraine-coupure-mineurs",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 2,
-      "titre": "Ukraine : une panne d'électricité générale après des frappes russes, 223 mineurs bloqués sous terre",
-      "chapo": "Des frappes sur le réseau énergétique ont coupé le courant dans plusieurs régions dans la nuit du 29 au 30 décembre, quelques heures après un avertissement de Volodymyr Zelensky sur une attaque massive avant la trêve du Nouvel An.",
-      "resume": "À Kryvyï Rih, dans le centre de l'Ukraine, **223 mineurs sont bloqués sous terre sans électricité** après des frappes sur le système énergétique, ont indiqué les autorités locales mercredi 30 décembre, selon Le Figaro (avec l'AFP).\n\n« À la suite de frappes ennemies sur le système énergétique ukrainien, la ville est plongée dans une panne d'électricité totale », a écrit sur Telegram Oleksandr Vilkul, chef de l'administration militaire. Des secouristes miniers ont engagé une opération pour faire remonter les mineurs à la surface.\n\nSelon un message relayé par le média Obozrevatel, **une panne généralisée du réseau électrique** est survenue à 2 h 55, notamment dans la région de Kirovohrad. À Kharkiv, le conseil municipal fait état d'une coupure totale dans la ville et la région, attribuée à des tirs visant des infrastructures voisines.\n\nDes explosions ont aussi retenti à Kiev dans la matinée. À Boryspil, près de la capitale, une personne a été tuée et une autre blessée, selon le chef de l'administration militaire locale, Timour Tkatchenko.\n\nMardi 29 décembre, Volodymyr Zelensky avait affirmé que Moscou avait préparé environ 70 missiles avant la **trêve du Nouvel An, du 31 décembre au 2 janvier**, selon franceinfo. Une autre trêve est prévue du 6 au 8 janvier, pour le Noël orthodoxe.",
-      "pour_comprendre": "Une trêve est une pause des combats décidée pour quelques jours. Celle du Nouvel An est la deuxième de trois prévues pour les fêtes : la trêve de Noël, obtenue sous médiation du président américain Donald Trump, a déjà eu lieu, selon franceinfo. Des attaques russes ont repris peu après sa fin.",
-      "citations": [
-        {
-          "texte": "À la suite de frappes ennemies sur le système énergétique ukrainien, la ville est plongée dans une panne d'électricité totale",
-          "auteur": "Oleksandr Vilkul, chef de l'administration militaire de Kryvyï Rih",
-          "source": {
-            "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : 223 mineurs bloqués sous terre après des frappes russes sur le réseau électrique",
-            "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-223-mineurs-bloques-sous-terre-apres-des-frappes-russes-sur-le-reseau-electrique-20261230",
-            "date": "2026-12-30"
-          }
-        }
-      ],
-      "candidats": [],
-      "dossiers": [
-        "guerre-ukraine"
-      ],
-      "sources": [
-        {
-          "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : 223 mineurs bloqués sous terre après des frappes russes sur le réseau électrique",
-          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-223-mineurs-bloques-sous-terre-apres-des-frappes-russes-sur-le-reseau-electrique-20261230",
-          "date": "2026-12-30"
-        },
-        {
-          "nom": "franceinfo — Guerre en Ukraine : Volodymyr Zelensky alerte sur une « attaque massive » russe avant la trêve du Nouvel An",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html",
-          "date": "2026-12-29"
-        }
-      ],
-      "publie_le": "2026-12-30T04:48:00+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-30-ukraine-coupure-mineurs.jpg",
-        "legende": "Une zone industrielle de Kryvyï Rih, grande ville minière du centre de l'Ukraine, en 2013 (photo d'illustration)",
-        "credit": "Photo : Tiia Monto / Wikimedia Commons",
-        "licence": "CC BY-SA 3.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Kryvyi_Rih_view.jpg"
-      },
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-30-0655",
       "partie": "monde"
     },
@@ -175,7 +337,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:Boats_in_Havana_Harbor%2C_Cuba.jpg"
       },
       "nouveau": false,
-      "edition_id": "2026-12-30-0655",
+      "edition_id": "2026-12-30-1155",
       "partie": "monde"
     },
     {
@@ -222,8 +384,8 @@
         "licence": "domaine public",
         "page": "https://commons.wikimedia.org/wiki/File:Rashid%27s_displaced_citizens_return_for_home_DVIDS117204.jpg"
       },
-      "nouveau": true,
-      "edition_id": "2026-12-30-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-30-1155",
       "partie": "monde"
     },
     {
@@ -265,7 +427,7 @@
         }
       ],
       "publie_le": "2026-12-30T00:00:00+01:00",
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-30-0655",
       "partie": "presidentielle"
     },
@@ -424,7 +586,7 @@
       ],
       "publie_le": "2026-12-29T11:40:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-30-0655",
+      "edition_id": "2026-12-30-1155",
       "partie": "presidentielle"
     },
     {
@@ -498,7 +660,7 @@
       ],
       "publie_le": "2026-12-29T10:47:32+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-30-0655",
+      "edition_id": "2026-12-30-1155",
       "partie": "presidentielle"
     },
     {
@@ -553,7 +715,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:Exchange_of_captured_soldiers_between_Ukraine_and_Russia%2C_2024-02-08_(01).jpg"
       },
       "nouveau": false,
-      "edition_id": "2026-12-30-0655",
+      "edition_id": "2026-12-30-1155",
       "partie": "monde"
     },
     {
@@ -1729,56 +1891,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-25-hollande-video-noel",
-      "rubrique": "campagne",
-      "importance": 2,
-      "titre": "François Hollande relaie une vidéo de Noël qui ressemble à un clip de campagne",
-      "chapo": "Réalisée avec l'intelligence artificielle, elle parodie « Retour vers le futur ». L'ancien président, qui ne s'est pas déclaré candidat, la partage avec ce message : « En 2027, travaillons ensemble pour un meilleur futur ! »",
-      "resume": "Vendredi 25 décembre, François Hollande a **relayé sur ses réseaux une vidéo de Noël** d'une minute trente, réalisée avec l'intelligence artificielle et inspirée de la saga « Retour vers le futur », selon franceinfo et 20 Minutes.\n\nOn y voit l'ancien président (2012-2017), actuellement député de Corrèze, prendre le volant d'une voiture futuriste dans Paris, traverser une faille spatio-temporelle ponctuée de 49.3 et de déclarations de Marine Le Pen et de Jean-Luc Mélenchon, puis atterrir à l'Élysée en mai 2017.\n\nIl s'adresse à son double : « Bonjour François, je viens de 2026 et la situation est critique ». Puis : « Les extrêmes sont aux portes du pouvoir, les gens sont dans la rue et le monde est au bord du chaos ».\n\nPubliée jeudi 24 décembre au soir sur un compte baptisé « Un meilleur futur », elle a été relayée vendredi 25 décembre par François Hollande avec ce message : « Merci pour ce voyage. En 2027, travaillons ensemble pour un meilleur futur ! Joyeux Noël à toutes et tous ». **Il ne s'est pas déclaré candidat.**\n\nMi-décembre à Sarcelles, il avait dit que « des décisions » seraient à prendre **à la fin de janvier**, rapporte franceinfo. Sur BFMTV, il avait aussi promis de ne pas entraver Raphaël Glucksmann si celui-ci peut arriver au second tour.",
-      "pour_comprendre": "François Hollande a été président de la République de 2012 à 2017. Il est député de Corrèze et figure dans notre liste des candidats **pressentis** : il n'a pas annoncé de candidature à la présidentielle de 2027.\n\n« Retour vers le futur » est une série de films américains où un jeune homme voyage dans le temps à bord d'une voiture. La vidéo en reprend les codes.",
-      "citations": [
-        {
-          "texte": "Bonjour François, je viens de 2026 et la situation est critique",
-          "auteur": "François Hollande (dans sa vidéo)",
-          "source": {
-            "nom": "franceinfo — « Je viens de 2026 et la situation est critique »",
-            "url": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html",
-            "date": "2026-12-25"
-          }
-        },
-        {
-          "texte": "Merci pour ce voyage. En 2027, travaillons ensemble pour un meilleur futur ! Joyeux Noël à toutes et tous",
-          "auteur": "François Hollande",
-          "source": {
-            "nom": "20 Minutes — Et si la vidéo de vœux de François Hollande était un clip de campagne ?",
-            "url": "https://www.20minutes.fr/politique/4272098-20261225-retour-meilleur-futur-si-video-voeux-francois-hollande-clip-campagne",
-            "date": "2026-12-25"
-          }
-        }
-      ],
-      "candidats": [
-        "francois-hollande",
-        "raphael-glucksmann"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo — « Je viens de 2026 et la situation est critique » : François Hollande partage une vidéo de vœux aux allures de clip de campagne",
-          "url": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html",
-          "date": "2026-12-25"
-        },
-        {
-          "nom": "20 Minutes — Et si la vidéo de vœux de François Hollande était un clip de campagne ?",
-          "url": "https://www.20minutes.fr/politique/4272098-20261225-retour-meilleur-futur-si-video-voeux-francois-hollande-clip-campagne",
-          "date": "2026-12-25"
-        }
-      ],
-      "publie_le": "2026-12-25T14:52:00+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-26-1155",
-      "partie": "presidentielle"
-    },
-    {
       "id": "2026-12-25-kinshasa-inondations",
       "rubrique": "monde",
       "region": "Afrique",
@@ -2350,70 +2462,6 @@
         "credit": "Photo : Bahnfrend / Wikimedia Commons",
         "licence": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:Jomo_Kenyatta_International_Airport_terminal_building%2C_2025_(03).jpg"
-      },
-      "nouveau": false,
-      "edition_id": "2026-12-23-1955",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-23-iran-irak-trump",
-      "rubrique": "monde",
-      "region": "Moyen-Orient",
-      "importance": 1,
-      "titre": "Iran : riposte promise après une attaque en Irak ; Trump et Eisenkot disent n'avoir « pas de plan immédiat »",
-      "chapo": "Téhéran attribue aux États-Unis une attaque qui a fait quatre morts en Irak. À Mar-a-Lago, Donald Trump a reçu le nouveau Premier ministre israélien.",
-      "resume": "Mardi 22 décembre au soir, les Gardiens de la révolution, l'armée idéologique de l'Iran, ont promis une **« réponse décisive et sévère »** après une attaque en Irak. Elle a tué trois Iraniens et un commandant pro-iranien.\n\nTéhéran attribue l'attaque aux États-Unis et affirme que les morts étaient des « pèlerins iraniens ». Trois sources irakiennes ont dit à l'AFP que les trois Iraniens étaient des membres des Gardiens de la révolution.\n\nLe même jour, à Mar-a-Lago, en Floride, Donald Trump recevait **Gadi Eisenkot**, Premier ministre d'Israël depuis le 10 décembre, pour leur première rencontre. Sur l'Iran, le président américain a déclaré : « Nous n'avons pas de plan immédiat. Nous verrons ce qui va se passer. »\n\nSelon des médias israéliens cités par l'AFP, Gadi Eisenkot a dit à Donald Trump que l'Iran paierait **« un prix très lourd »** s'il utilisait des armes chimiques ou non conventionnelles.\n\nSur Gaza, le Premier ministre israélien s'est engagé à appliquer le plan de paix de Donald Trump, qui prévoit le désarmement du Hamas. Le président américain a dit qu'il soutiendrait Israël si le Hamas ne désarmait pas et que l'armée israélienne intervenait, rapporte la BBC.",
-      "pour_comprendre": "Le **28 février 2026**, les États-Unis et Israël ont attaqué l'Iran. Depuis l'effondrement d'un accord provisoire cet été, c'est « ni guerre ni paix », avec des attaques régulières. Gadi Eisenkot, ancien chef d'état-major, a pris la tête du gouvernement israélien après avoir évincé Benyamin Nétanyahou à la suite des élections d'octobre.",
-      "citations": [
-        {
-          "texte": "Nous n'avons pas de plan immédiat. Nous verrons ce qui va se passer",
-          "auteur": "Donald Trump",
-          "source": {
-            "nom": "Le Figaro (AFP) — Guerre en Iran : Donald Trump assure que les États-Unis et Israël n'ont « pas de plan immédiat »",
-            "url": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-assure-que-les-etats-unis-et-israel-n-ont-pas-de-plan-immediat-20261223",
-            "date": "2026-12-23"
-          }
-        }
-      ],
-      "candidats": [],
-      "dossiers": [
-        "guerre-iran",
-        "israel-gaza-liban"
-      ],
-      "sources": [
-        {
-          "nom": "Le Figaro (AFP) — L'Iran promet une « réponse décisive et sévère » après une attaque meurtrière en Irak",
-          "url": "https://www.lefigaro.fr/international/l-iran-promet-une-reponse-decisive-et-severe-apres-une-attaque-meurtriere-en-irak-20261223",
-          "date": "2026-12-23"
-        },
-        {
-          "nom": "Al Jazeera — Trump holds talks with Israel's Eisenkot on Iran, Gaza and Syria",
-          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
-          "date": "2026-12-23"
-        },
-        {
-          "nom": "Le Figaro (AFP) — Guerre en Iran : Donald Trump assure que les États-Unis et Israël n'ont « pas de plan immédiat »",
-          "url": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-assure-que-les-etats-unis-et-israel-n-ont-pas-de-plan-immediat-20261223",
-          "date": "2026-12-23"
-        },
-        {
-          "nom": "BBC — No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
-          "date": "2026-12-23"
-        },
-        {
-          "nom": "Le Figaro (AFP) — L'Iran paiera un « prix très lourd » s'il utilise des armes non conventionnelles, menace Gadi Eisenkot",
-          "url": "https://www.lefigaro.fr/international/l-iran-paiera-un-prix-tres-lourd-s-il-utilise-des-armes-non-conventionnelles-menace-gadi-eisenkot-20261223",
-          "date": "2026-12-23"
-        }
-      ],
-      "publie_le": "2026-12-23T08:27:55+01:00",
-      "image": {
-        "type": "carte",
-        "lieu": "Irak",
-        "lat": 33.0,
-        "lon": 44.0,
-        "zoom": 5
       },
       "nouveau": false,
       "edition_id": "2026-12-23-1955",
@@ -3557,28 +3605,41 @@
     }
   ],
   "onglets": {
+    "presidentielle": [
+      "2026-12-30-lisnard-mauvaise-passe",
+      "2026-12-30-cyberattaque-assemblee",
+      "2026-12-30-parrainages-maire-dordogne",
+      "2026-12-28-cuba-reactions-candidats",
+      "2026-12-29-lisnard-demission-knafo",
+      "2026-12-29-parrainages-glucksmann-retailleau",
+      "2026-12-28-lisnard-institutions",
+      "2026-12-28-melenchon-cuba",
+      "2026-12-27-glucksmann-menace-russe",
+      "2026-12-27-riner-meeting-guadeloupe"
+    ],
+    "presidentielle/campagne": [
+      "2026-12-30-lisnard-mauvaise-passe",
+      "2026-12-30-parrainages-maire-dordogne",
+      "2026-12-28-cuba-reactions-candidats",
+      "2026-12-29-lisnard-demission-knafo",
+      "2026-12-29-parrainages-glucksmann-retailleau",
+      "2026-12-28-melenchon-cuba",
+      "2026-12-27-glucksmann-menace-russe",
+      "2026-12-27-riner-meeting-guadeloupe",
+      "2026-12-26-glucksmann-hollande-videos-ia",
+      "2026-12-26-riner-saint-ouen-guadeloupe"
+    ],
     "monde": [
-      "2026-12-30-coree-nord-crypto",
       "2026-12-30-ukraine-coupure-mineurs",
+      "2026-12-30-turquie-s400-depart",
+      "2026-12-30-ue-deforestation-entree-vigueur",
+      "2026-12-30-coree-nord-crypto",
       "2026-12-28-cuba-frappes-americaines",
       "2026-12-30-irak-al-awja-retour",
       "2026-12-29-espagne-feijoo-gouvernement",
       "2026-12-28-finlande-missile-kh101",
       "2026-12-29-ukraine-echange-700-prisonniers",
-      "2026-12-28-soudan-frontiere-ethiopie",
-      "2026-12-29-gaza-bilan-75000",
-      "2026-12-28-bangladesh-hasina-retour"
-    ],
-    "monde/Asie": [
-      "2026-12-30-coree-nord-crypto",
-      "2026-12-28-bangladesh-hasina-retour",
-      "2026-12-26-bangladesh-hasina-retour",
-      "2026-12-25-puces-chine-loi-trump",
-      "2026-12-24-pakistan-attentat-funerailles",
-      "2026-12-18-duterte-destituee",
-      "2026-12-18-inde-mine-charbon",
-      "2026-12-18-sydney-rapport-bondi",
-      "2026-12-16-ue-inde-accord-libre-echange"
+      "2026-12-28-soudan-frontiere-ethiopie"
     ],
     "monde/Europe": [
       "2026-12-30-ukraine-coupure-mineurs",
@@ -3592,6 +3653,45 @@
       "2026-12-26-ukraine-fin-treve",
       "2026-12-25-finlande-missile-russe"
     ],
+    "monde/Moyen-Orient": [
+      "2026-12-30-turquie-s400-depart",
+      "2026-12-30-irak-al-awja-retour",
+      "2026-12-29-gaza-bilan-75000",
+      "2026-12-27-liban-frappe-chef-hezbollah",
+      "2026-12-27-israel-manifestation-netanyahou",
+      "2026-12-26-liban-hezbollah-aeroport",
+      "2026-12-26-riyad-missile-houthi",
+      "2026-12-25-ormuz-navires-chinois",
+      "2026-12-24-yemen-houthistes-taez",
+      "2026-12-24-macron-iran-actions-hostiles"
+    ],
+    "monde/Monde": [
+      "2026-12-30-ue-deforestation-entree-vigueur",
+      "2026-12-24-usa-chine-treve-commerciale",
+      "2026-12-24-onu-pollard-interim",
+      "2026-12-22-congres-puces-chine",
+      "2026-12-22-onu-pollard-interim",
+      "2026-12-14-g20-miami"
+    ],
+    "presidentielle/coulisses": [
+      "2026-12-30-cyberattaque-assemblee",
+      "2026-12-17-bayrou-relaxe-appel",
+      "2026-12-14-le-pen-cassation-qpc",
+      "2026-12-15-arnault-plaintes-diffamation",
+      "2026-12-14-budget-secu-49-3",
+      "2026-12-13-primaire-droite-centre-impasse"
+    ],
+    "monde/Asie": [
+      "2026-12-30-coree-nord-crypto",
+      "2026-12-28-bangladesh-hasina-retour",
+      "2026-12-26-bangladesh-hasina-retour",
+      "2026-12-25-puces-chine-loi-trump",
+      "2026-12-24-pakistan-attentat-funerailles",
+      "2026-12-18-duterte-destituee",
+      "2026-12-18-inde-mine-charbon",
+      "2026-12-18-sydney-rapport-bondi",
+      "2026-12-16-ue-inde-accord-libre-echange"
+    ],
     "monde/Amériques": [
       "2026-12-28-cuba-frappes-americaines",
       "2026-12-27-cuba-pression-americaine",
@@ -3604,18 +3704,6 @@
       "2026-12-20-cuba-trump-diaz-canel",
       "2026-12-19-mangione-35-ans"
     ],
-    "monde/Moyen-Orient": [
-      "2026-12-30-irak-al-awja-retour",
-      "2026-12-29-gaza-bilan-75000",
-      "2026-12-27-liban-frappe-chef-hezbollah",
-      "2026-12-27-israel-manifestation-netanyahou",
-      "2026-12-26-liban-hezbollah-aeroport",
-      "2026-12-26-riyad-missile-houthi",
-      "2026-12-25-ormuz-navires-chinois",
-      "2026-12-24-yemen-houthistes-taez",
-      "2026-12-24-macron-iran-actions-hostiles",
-      "2026-12-23-iran-irak-trump"
-    ],
     "positif": [
       "2026-12-30-irak-al-awja-retour",
       "2026-12-29-ukraine-echange-700-prisonniers",
@@ -3625,30 +3713,6 @@
       "2026-12-23-kenya-ebola-fin-epidemie",
       "2026-12-22-ukraine-cessez-le-feu-fetes",
       "2026-12-15-ukraine-echange-prisonniers"
-    ],
-    "presidentielle": [
-      "2026-12-30-parrainages-maire-dordogne",
-      "2026-12-28-cuba-reactions-candidats",
-      "2026-12-29-lisnard-demission-knafo",
-      "2026-12-29-parrainages-glucksmann-retailleau",
-      "2026-12-28-lisnard-institutions",
-      "2026-12-28-melenchon-cuba",
-      "2026-12-27-glucksmann-menace-russe",
-      "2026-12-27-riner-meeting-guadeloupe",
-      "2026-12-26-glucksmann-hollande-videos-ia",
-      "2026-12-26-riner-saint-ouen-guadeloupe"
-    ],
-    "presidentielle/campagne": [
-      "2026-12-30-parrainages-maire-dordogne",
-      "2026-12-28-cuba-reactions-candidats",
-      "2026-12-29-lisnard-demission-knafo",
-      "2026-12-29-parrainages-glucksmann-retailleau",
-      "2026-12-28-melenchon-cuba",
-      "2026-12-27-glucksmann-menace-russe",
-      "2026-12-27-riner-meeting-guadeloupe",
-      "2026-12-26-glucksmann-hollande-videos-ia",
-      "2026-12-26-riner-saint-ouen-guadeloupe",
-      "2026-12-25-hollande-video-noel"
     ],
     "monde/Afrique": [
       "2026-12-28-soudan-frontiere-ethiopie",
@@ -3666,13 +3730,6 @@
       "2026-12-24-ukraine-candidats-aide",
       "2026-12-22-lisnard-assurance-maladie"
     ],
-    "monde/Monde": [
-      "2026-12-24-usa-chine-treve-commerciale",
-      "2026-12-24-onu-pollard-interim",
-      "2026-12-22-congres-puces-chine",
-      "2026-12-22-onu-pollard-interim",
-      "2026-12-14-g20-miami"
-    ],
     "presidentielle/discours": [
       "2026-12-18-glucksmann-president-democrate",
       "2026-12-13-meetings-lisnard-melenchon"
@@ -3680,13 +3737,6 @@
     "presidentielle/sondage": [
       "2026-12-18-verian-rn-danger",
       "2026-12-12-sondage-elabe-decembre"
-    ],
-    "presidentielle/coulisses": [
-      "2026-12-17-bayrou-relaxe-appel",
-      "2026-12-14-le-pen-cassation-qpc",
-      "2026-12-15-arnault-plaintes-diffamation",
-      "2026-12-14-budget-secu-49-3",
-      "2026-12-13-primaire-droite-centre-impasse"
     ]
   }
 }
