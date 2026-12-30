@@ -1,26 +1,112 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-29T19:30:21+01:00",
+  "genere_le": "2026-12-30T07:05:39+01:00",
   "fenetre_jours": null,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2026-12-30-coree-nord-crypto",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 3,
+      "titre": "La Corée du Sud accuse la Corée du Nord d'avoir volé un record de 7 milliards de dollars en cryptomonnaies en 2026",
+      "chapo": "Les services de renseignement sud-coréens attribuent l'essentiel de la somme au vol de la plateforme Binance en octobre. Pyongyang dément.",
+      "resume": "Les services de renseignement sud-coréens (NIS) estiment que la **Corée du Nord a volé 7 milliards de dollars** (9 300 milliards de wons) en cryptomonnaies à des entreprises étrangères en 2026, un record, a rapporté Al Jazeera. Le Figaro (avec Reuters) donne 6,52 milliards d'euros.\n\nLa majeure partie vient du **vol de la plateforme Binance, le 29 octobre**. Binance avait dit qu'environ 6,3 milliards de dollars avaient été dérobés ; le FBI, la police fédérale américaine, a attribué ce vol à des pirates liés à la Corée du Nord, selon Al Jazeera.\n\nSelon le NIS, Pyongyang utilise le piratage pour contourner les sanctions internationales et se procurer des devises. La Corée du Nord dément : Kim Yo Jong, sœur du dirigeant Kim Jong Un, a parlé d'une « rhétorique absurde » (traduction).\n\nLe NIS prévient aussi que les attaques assistées par intelligence artificielle vont progresser en 2027. En Corée du Sud, environ 70 % des cyberattaques ont visé des entreprises privées et 30 % des organismes publics, selon un haut responsable de la présidence cité par Al Jazeera.",
+      "pour_comprendre": "Une cryptomonnaie est une monnaie numérique, comme le bitcoin. Les plateformes d'échange la conservent pour leurs clients : un vol sur l'une d'elles peut porter sur des milliards. L'estimation vient des services sud-coréens, partie prenante dans le dossier ; la Corée du Nord la conteste.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Al Jazeera — North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+          "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "Le Figaro — La Corée du Nord a accumulé un butin record de 6,52 milliards d'euros de cryptomonnaies volées en 2026, selon les renseignements sud-coréens",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/la-coree-du-nord-a-accumule-un-butin-record-de-6-52-milliards-d-euros-de-cryptomonnaies-volees-en-2026-selon-les-renseignements-sud-coreens-20261229",
+          "date": "2026-12-29"
+        }
+      ],
+      "publie_le": "2026-12-30T05:59:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-30-coree-nord-crypto.jpg",
+        "legende": "Le centre de Pyongyang, capitale de la Corée du Nord, en 2019 (photo d'illustration)",
+        "credit": "Photo : Jan Engelhardt / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Pyongyang_Skyline_-_01.jpg"
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-30-0655",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-30-ukraine-coupure-mineurs",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Ukraine : une panne d'électricité générale après des frappes russes, 223 mineurs bloqués sous terre",
+      "chapo": "Des frappes sur le réseau énergétique ont coupé le courant dans plusieurs régions dans la nuit du 29 au 30 décembre, quelques heures après un avertissement de Volodymyr Zelensky sur une attaque massive avant la trêve du Nouvel An.",
+      "resume": "À Kryvyï Rih, dans le centre de l'Ukraine, **223 mineurs sont bloqués sous terre sans électricité** après des frappes sur le système énergétique, ont indiqué les autorités locales mercredi 30 décembre, selon Le Figaro (avec l'AFP).\n\n« À la suite de frappes ennemies sur le système énergétique ukrainien, la ville est plongée dans une panne d'électricité totale », a écrit sur Telegram Oleksandr Vilkul, chef de l'administration militaire. Des secouristes miniers ont engagé une opération pour faire remonter les mineurs à la surface.\n\nSelon un message relayé par le média Obozrevatel, **une panne généralisée du réseau électrique** est survenue à 2 h 55, notamment dans la région de Kirovohrad. À Kharkiv, le conseil municipal fait état d'une coupure totale dans la ville et la région, attribuée à des tirs visant des infrastructures voisines.\n\nDes explosions ont aussi retenti à Kiev dans la matinée. À Boryspil, près de la capitale, une personne a été tuée et une autre blessée, selon le chef de l'administration militaire locale, Timour Tkatchenko.\n\nMardi 29 décembre, Volodymyr Zelensky avait affirmé que Moscou avait préparé environ 70 missiles avant la **trêve du Nouvel An, du 31 décembre au 2 janvier**, selon franceinfo. Une autre trêve est prévue du 6 au 8 janvier, pour le Noël orthodoxe.",
+      "pour_comprendre": "Une trêve est une pause des combats décidée pour quelques jours. Celle du Nouvel An est la deuxième de trois prévues pour les fêtes : la trêve de Noël, obtenue sous médiation du président américain Donald Trump, a déjà eu lieu, selon franceinfo. Des attaques russes ont repris peu après sa fin.",
+      "citations": [
+        {
+          "texte": "À la suite de frappes ennemies sur le système énergétique ukrainien, la ville est plongée dans une panne d'électricité totale",
+          "auteur": "Oleksandr Vilkul, chef de l'administration militaire de Kryvyï Rih",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : 223 mineurs bloqués sous terre après des frappes russes sur le réseau électrique",
+            "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-223-mineurs-bloques-sous-terre-apres-des-frappes-russes-sur-le-reseau-electrique-20261230",
+            "date": "2026-12-30"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : 223 mineurs bloqués sous terre après des frappes russes sur le réseau électrique",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-223-mineurs-bloques-sous-terre-apres-des-frappes-russes-sur-le-reseau-electrique-20261230",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "franceinfo — Guerre en Ukraine : Volodymyr Zelensky alerte sur une « attaque massive » russe avant la trêve du Nouvel An",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html",
+          "date": "2026-12-29"
+        }
+      ],
+      "publie_le": "2026-12-30T04:48:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-30-ukraine-coupure-mineurs.jpg",
+        "legende": "Une zone industrielle de Kryvyï Rih, grande ville minière du centre de l'Ukraine, en 2013 (photo d'illustration)",
+        "credit": "Photo : Tiia Monto / Wikimedia Commons",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Kryvyi_Rih_view.jpg"
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-30-0655",
+      "partie": "monde"
+    },
     {
       "id": "2026-12-28-cuba-frappes-americaines",
       "rubrique": "monde",
       "region": "Amériques",
       "importance": 1,
-      "titre": "Cuba : devant l'ONU, Washington invoque une « menace militaire » ; La Havane a rompu ses relations",
-      "chapo": "Au Conseil de sécurité, l'ambassadeur américain a justifié les frappes du lundi 28 décembre par une menace de drones navals. Cuba, qui a rompu ses relations avec Washington, dément posséder des armes offensives.",
-      "resume": "Mardi 29 décembre, devant le Conseil de sécurité de l'ONU, l'ambassadeur américain Mike Waltz a **justifié les frappes sur Cuba** : Donald Trump les a ordonnées « pour protéger le territoire américain face à une menace militaire offensive grandissante », a-t-il affirmé, selon Le Figaro (avec l'AFP).\n\nImages à l'appui, il a présenté des **drones navals** « conçus pour faire exploser des charges contre la coque des navires ». De nombreux experts ayant examiné ces images les jugent peu sophistiqués, rapporte l'AFP.\n\nLe même jour, Mike Waltz a aussi lancé : « Nous ne laisserons pas le régime cubain, chancelant, déstabilisateur et en faillite, faire de Cuba les Houthis des Caraïbes ». Les Houthis sont un mouvement militaire yéménite soutenu par l'Iran.\n\nLundi 28 décembre, le jour des frappes sur le port de La Havane, le ministre cubain des Affaires étrangères, Bruno Rodríguez Parrilla, avait annoncé **la rupture des relations diplomatiques avec les États-Unis**, rapporte franceinfo. La réunion du Conseil a été demandée par la Russie et la Chine ; la France a soutenu sa tenue.\n\nDepuis la Floride, Donald Trump a parlé d'un « succès total » et laissé « une courte période » pour négocier, en menaçant l'île d'une attaque « dévastatrice » en cas de riposte, selon Le Figaro. Mardi 29 décembre, il a répondu à Emmanuel Macron, qui dénonçait une violation du droit international, selon LCP.\n\nLe président cubain Miguel Diaz-Canel assure que son pays « n'attaquerait jamais » les États-Unis. Le Brésil, le Canada et le Mexique ont demandé à Washington d'éviter toute « nouvelle action militaire », et le secrétaire général de l'ONU, António Guterres, a « condamné » les frappes, selon franceinfo.",
+      "titre": "Cuba : Donald Trump dit que Marco Rubio parle « quotidiennement » à des responsables cubains",
+      "chapo": "Après les frappes du lundi 28 décembre sur le port de La Havane, le président américain affirme que des discussions sont en cours. Washington justifie toujours l'attaque par une menace militaire dont plusieurs experts doutent.",
+      "resume": "Mardi 29 décembre, lors d'un dîner à Mar-a-Lago, en Floride, Donald Trump a affirmé que les États-Unis menaient des **« discussions extrêmement bonnes » avec Cuba** après les frappes du lundi 28 décembre, selon Le Figaro (avec l'AFP).\n\nIl a dit que le secrétaire d'État, Marco Rubio, parlait « quotidiennement », voire « une fois par heure », à des responsables cubains qu'il n'a pas identifiés, pour leur exposer les « conditions » américaines. Selon le New York Times, cité par Le Figaro, Marco Rubio s'est entretenu avec Raúl Guillermo Rodríguez Castro, petit-fils de Raúl Castro.\n\nDonald Trump a de nouveau accusé Cuba de fabriquer des armes « très puissantes » dans le chantier naval bombardé, ajoutant : « Cela pourrait être l'Iran. » Des analystes cités par la BBC et par l'AFP jugent **les drones montrés par Washington peu sophistiqués**. Le président américain répond que tout ce que Washington sait n'a pas été rendu public.\n\nPlus tôt, devant le Conseil de sécurité de l'ONU, l'ambassadeur américain Mike Waltz avait invoqué « une menace militaire offensive grandissante ». La Russie a jugé la frappe « illégale » et la Chine a dit soutenir Cuba ; l'attaque a été **quasi unanimement condamnée au Conseil**, selon l'AFP.\n\nLundi 28 décembre, Cuba avait annoncé la rupture de ses relations diplomatiques avec les États-Unis, rapporte franceinfo. Depuis le bombardement, La Havane est restée calme, selon l'AFP.",
       "pour_comprendre": "Cuba est une île communiste des Caraïbes, à 145 kilomètres de la Floride. Les États-Unis y appliquent un embargo depuis des décennies et réclament depuis des semaines le départ du gouvernement.\n\nWashington impose aussi depuis janvier un blocus pétrolier contre La Havane, qui a aggravé la crise économique et énergétique de l'île, selon l'AFP. Les importations de pétrole cubaines sont déjà à l'arrêt, d'après la plateforme de suivi maritime Kpler.",
       "citations": [
         {
-          "texte": "Ces frappes ont été un succès total, à tous égards.",
-          "auteur": "Donald Trump",
+          "texte": "Je pense pouvoir dire qu’il mène des discussions extrêmement bonnes",
+          "auteur": "Donald Trump, à propos de Marco Rubio",
           "source": {
-            "nom": "Le Figaro — « Une courte période » pour négocier, attaque « dévastatrice » en cas de riposte… Ce qu'il faut retenir de la conférence de presse de Donald Trump sur Cuba",
-            "url": "https://www.lefigaro.fr/international/une-courte-periode-pour-negocier-attaque-devastatrice-en-cas-de-riposte-ce-qu-il-faut-retenir-de-la-conference-de-presse-de-donald-trump-sur-cuba-20261228",
-            "date": "2026-12-28"
+            "nom": "Le Figaro (avec AFP) — Sous le feu des critiques, Donald Trump se félicite des «discussions extrêmement bonnes» avec Cuba",
+            "url": "https://www.lefigaro.fr/international/donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-cuba-20261230",
+            "date": "2026-12-30"
           }
         },
         {
@@ -38,6 +124,16 @@
         "cuba-venezuela"
       ],
       "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Sous le feu des critiques, Donald Trump se félicite des «discussions extrêmement bonnes» avec Cuba",
+          "url": "https://www.lefigaro.fr/international/donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-cuba-20261230",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "BBC — Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+          "date": "2026-12-29"
+        },
         {
           "nom": "Le Figaro (avec AFP) — Frappes à Cuba : Washington invoque une «menace militaire» pour justifier l'intervention américaine à l'ONU",
           "url": "https://www.lefigaro.fr/international/frappes-a-cuba-washington-invoque-une-menace-militaire-pour-justifier-l-intervention-americaine-a-l-onu-20261229",
@@ -67,19 +163,9 @@
           "nom": "Al Jazeera — Did Cuba's missiles, drones really pose a threat to the US?",
           "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us",
           "date": "2026-12-28"
-        },
-        {
-          "nom": "Al Jazeera — 'Dangerous escalation': US members of Congress react to Trump striking Cuba",
-          "url": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba",
-          "date": "2026-12-28"
-        },
-        {
-          "nom": "franceinfo — Iran, Russie, Mexique, Brésil, France… Les réactions politiques se succèdent après l'attaque des Etats-Unis à Cuba",
-          "url": "https://www.franceinfo.fr/monde/cuba/iran-russie-mexique-bresil-france-les-reactions-politiques-se-succedent-apres-l-attaque-des-etats-unis-a-cuba_8347154.html",
-          "date": "2026-12-28"
         }
       ],
-      "publie_le": "2026-12-29T18:11:00+01:00",
+      "publie_le": "2026-12-30T04:00:00+01:00",
       "image": {
         "type": "photo",
         "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-cuba-frappes-americaines.jpg",
@@ -89,8 +175,99 @@
         "page": "https://commons.wikimedia.org/wiki/File:Boats_in_Havana_Harbor%2C_Cuba.jpg"
       },
       "nouveau": false,
-      "edition_id": "2026-12-29-1955",
+      "edition_id": "2026-12-30-0655",
       "partie": "monde"
+    },
+    {
+      "id": "2026-12-30-irak-al-awja-retour",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "positif": true,
+      "titre": "Irak : les habitants d'al-Awja, ville natale de Saddam Hussein, peuvent rentrer chez eux après douze ans",
+      "chapo": "Fermée à ses habitants depuis 2014, la ville est rouverte depuis début décembre. Le gouvernement a débloqué 16 millions de dollars, mais presque tout reste à reconstruire.",
+      "resume": "Ahmed, 31 ans, n'avait pas revu al-Awja depuis le 14 juin 2014. De sa maison, il ne reste que des murs noircis. Dans les décombres, il a retrouvé une salière en porcelaine : « Ça appartenait à ma mère. C'est la seule chose qui a survécu », a-t-il confié à RFI.\n\nAprès l'arrivée de l'État islamique, la ville avait été évacuée. Puis **plus personne n'a été autorisé à y entrer pendant douze ans**, rapporte RFI. Les Forces de mobilisation populaire, une coalition de groupes armés chiites, tenaient la zone, selon Al Jazeera.\n\nDébut décembre, le Premier ministre irakien, Ali al-Zaidi, a ordonné le retour des déplacés, puis s'est rendu dans le village avec les ministres de la Défense et de l'Intérieur, selon Al Jazeera. Il a annoncé le **retrait des brigades** qui tenaient la zone, rapporte RFI.\n\nLe gouvernement a alloué **25 milliards de dinars, environ 16 millions de dollars**, à la remise en état. Un élu de la province de Salah al-Din estime auprès d'Al Jazeera que cela ne suffira pas à réparer les maisons ; une commission évalue les dégâts, avec une indemnisation prévue plus tard.\n\nUn habitant, Naser al-Hajari, dit à Al Jazeera que les sept écoles, le centre médical et la plupart des routes sont détruits, et que beaucoup de maisons ont été utilisées par des combattants.",
+      "pour_comprendre": "Al-Awja, à environ 160 kilomètres au nord de Bagdad, est la ville natale de Saddam Hussein, dictateur irakien exécuté le 30 décembre 2006. Ses habitants, de la tribu de l'ancien dirigeant, ont été soupçonnés d'être ses soutiens, puis d'avoir rejoint Al-Qaïda et l'État islamique. Un avocat originaire de la ville répond à RFI : « Nous sommes des citoyens comme les autres ».",
+      "citations": [
+        {
+          "texte": "Ça appartenait à ma mère. C’est la seule chose qui a survécu.",
+          "auteur": "Ahmed, 31 ans, ancien habitant d'al-Awja",
+          "source": {
+            "nom": "RFI — Irak : les déplacés d'al-Awja enfin autorisés à rentrer dans leur village après 12 ans",
+            "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261229-irak-les-d%C3%A9plac%C3%A9s-d-al-awja-enfin-autoris%C3%A9s-%C3%A0-rentrer-dans-leur-village-apr%C3%A8s-12-ans",
+            "date": "2026-12-30"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "RFI — Irak : les déplacés d'al-Awja enfin autorisés à rentrer dans leur village après 12 ans",
+          "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261229-irak-les-d%C3%A9plac%C3%A9s-d-al-awja-enfin-autoris%C3%A9s-%C3%A0-rentrer-dans-leur-village-apr%C3%A8s-12-ans",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "Al Jazeera — Residents of Saddam Hussein's birthplace return home after long Iraq exile",
+          "url": "https://www.aljazeera.com/news/2026/12/10/residents-of-saddam-husseins-birthplace-return-home-after-long-iraq-exile",
+          "date": "2026-12-10"
+        }
+      ],
+      "publie_le": "2026-12-30T01:00:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-30-irak-al-awja-retour.jpg",
+        "legende": "Des volontaires aident une famille déplacée à rentrer chez elle, à Bagdad, en 2008 (photo d'illustration)",
+        "credit": "Photo : Sgt. 1st Class Brent Williams / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Rashid%27s_displaced_citizens_return_for_home_DVIDS117204.jpg"
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-30-0655",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-30-parrainages-maire-dordogne",
+      "rubrique": "campagne",
+      "importance": 3,
+      "titre": "Parrainages : un maire de Dordogne dénonce un « harcèlement » de candidats et ne signera pour personne",
+      "chapo": "Alain Castang, maire de Rouffignac-de-Sigoulès, dit avoir été appelé une vingtaine de fois. Selon une enquête pour l'Association des maires de France, 48,4 % des maires ne veulent parrainer aucun candidat.",
+      "resume": "Lundi 28 décembre, Alain Castang, maire de Rouffignac-de-Sigoulès (Dordogne), a annoncé sur Ici Périgord qu'il ne parrainerait **aucun candidat à la présidentielle**, rapporte 20 Minutes.\n\n« J'ai des candidats qui m'ont appelé une vingtaine de fois, c'est incroyable », dit-il. Certains, ajoute-t-il, envoient des gens de leur parti chez lui à toute heure, y compris le week-end. Il ne nomme aucun candidat.\n\nSelon lui, ce harcèlement n'était pas aussi intensif lors des précédentes campagnes. Il regrette qu'après avoir donné son parrainage, « on ne voit plus personne ».\n\nPour se présenter, un candidat doit réunir **500 parrainages d'élus** venant d'au moins 30 départements ou collectivités d'outre-mer. La date limite de dépôt est fixée au 5 mars 2027, selon franceinfo.\n\nUne enquête du Cevipof pour l'Association des maires de France, publiée le 20 novembre, montre que **48,4 % des maires ne veulent parrainer personne**, rapporte Public Sénat. Plusieurs maires cités refusent que leur choix soit rendu public.",
+      "pour_comprendre": "Un parrainage est la signature d'un élu qui permet à un candidat de se présenter. Il ne dit pas pour qui l'élu votera. Environ 42 000 élus peuvent parrainer, dont près de 35 000 maires, rappelait Public Sénat le 25 novembre. En 2022, plus de 40 candidats avaient lancé une campagne, mais seuls douze ont atteint les 500 signatures.",
+      "citations": [
+        {
+          "texte": "J’ai des candidats qui m’ont appelé une vingtaine de fois, c’est incroyable",
+          "auteur": "Alain Castang, maire de Rouffignac-de-Sigoulès (Dordogne)",
+          "source": {
+            "nom": "20 Minutes — Présidentielle 2027 : face au « harcèlement » des candidats, ce maire ne parrainera personne",
+            "url": "https://www.20minutes.fr/politique/4272591-20261229-presidentielle-2027-face-harcelement-candidats-maire-dordogne-annonce-parrainera-personne",
+            "date": "2026-12-29"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Présidentielle 2027 : face au « harcèlement » des candidats, ce maire ne parrainera personne",
+          "url": "https://www.20minutes.fr/politique/4272591-20261229-presidentielle-2027-face-harcelement-candidats-maire-dordogne-annonce-parrainera-personne",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "Public Sénat — « Je ne veux pas d'étiquette » : pourquoi certains maires rechignent à parrainer les candidats de 2027",
+          "url": "https://www.publicsenat.fr/actualites/politique/je-ne-veux-pas-detiquette-pourquoi-certains-maires-rechignent-a-parrainer-les-candidats-de-2027",
+          "date": "2026-11-25"
+        },
+        {
+          "nom": "franceinfo — L'équipe de campagne de Raphaël Glucksmann annonce avoir « enregistré 1 000 intentions de parrainage » en vue de la présidentielle",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html",
+          "date": "2026-12-29"
+        }
+      ],
+      "publie_le": "2026-12-30T00:00:00+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-30-0655",
+      "partie": "presidentielle"
     },
     {
       "id": "2026-12-29-espagne-feijoo-gouvernement",
@@ -126,7 +303,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_2025_(cropped).jpg",
         "cadrage": 0.45
       },
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-29-1955",
       "partie": "monde"
     },
@@ -247,7 +424,7 @@
       ],
       "publie_le": "2026-12-29T11:40:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-29-1955",
+      "edition_id": "2026-12-30-0655",
       "partie": "presidentielle"
     },
     {
@@ -287,7 +464,7 @@
       ],
       "publie_le": "2026-12-29T11:25:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-29-1955",
+      "edition_id": "2026-12-30-0655",
       "partie": "presidentielle"
     },
     {
@@ -320,8 +497,8 @@
         }
       ],
       "publie_le": "2026-12-29T10:47:32+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-29-1955",
+      "nouveau": false,
+      "edition_id": "2026-12-30-0655",
       "partie": "presidentielle"
     },
     {
@@ -376,7 +553,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:Exchange_of_captured_soldiers_between_Ukraine_and_Russia%2C_2024-02-08_(01).jpg"
       },
       "nouveau": false,
-      "edition_id": "2026-12-29-1955",
+      "edition_id": "2026-12-30-0655",
       "partie": "monde"
     },
     {
@@ -888,7 +1065,7 @@
       ],
       "publie_le": "2026-12-27T10:48:00+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-29-1955",
+      "edition_id": "2026-12-30-0655",
       "partie": "presidentielle"
     },
     {
@@ -1765,55 +1942,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-25-lisieux-reactions",
-      "rubrique": "campagne",
-      "importance": 2,
-      "titre": "Agression raciste de Lisieux : un suspect en détention provisoire, Mélenchon et Tondelier réagissent",
-      "chapo": "Un homme de 33 ans est soupçonné d'avoir insulté des enfants noirs et tenté de les renverser en voiture. Il sera jugé le 15 février ; le candidat de La France insoumise et la dirigeante des Écologistes ont dénoncé les faits.",
-      "resume": "« Il a dit qu'il allait me retrouver », a raconté l'un des enfants à Libération, selon Le Figaro. Le 15 décembre, à Lisieux (Calvados), un automobiliste a d'abord eu une altercation avec un adolescent de 16 ans, qu'il a tenté de renverser, d'après la famille.\n\nRejoint par ses frères de 5 et 11 ans et par son oncle, l'adolescent a été visé une seconde fois. Le conducteur a touché le plus jeune des frères avec sa voiture, qui est tombé, puis il a pris la fuite. Selon l'oncle, il a proféré des insultes racistes, mimé un singe et menacé de mort.\n\nLe suspect, 33 ans, a été **placé en détention provisoire le 18 décembre**, a confirmé la procureure de Lisieux, Élise Bayet, à l'AFP.\n\nIl est aussi mis en cause pour des menaces de mort racistes contre un couple le 17 novembre, et poursuivi pour apologie publique de crime ou délit après un autocollant à croix gammée collé début décembre. Sans antécédent, il fait l'objet d'une expertise psychiatrique. **Procès fixé au 15 février** devant le tribunal correctionnel de Lisieux. Il reste présumé innocent tant qu'il n'est pas jugé.\n\nJeudi 24 décembre, des responsables politiques ont réagi. Jean-Luc Mélenchon, candidat de La France insoumise : « Honte aux propagandistes de haine et aux médias qui les banalisent chaque jour dans le débat public ». Marine Tondelier, secrétaire nationale des Écologistes : « Après l'attentat de Trappes, la recrudescence des violences racistes doit provoquer un sursaut collectif ».\n\nLa mère des enfants avait regretté l'absence de soutien public du maire de Lisieux, Sébastien Leclerc (Les Républicains). Il répond sur Facebook avoir contacté la famille « en toute discrétion » et affirme que « le racisme, la haine et les discriminations n'ont pas leur place à Lisieux ». **Un rassemblement est prévu le 7 janvier à 18 heures.**",
-      "pour_comprendre": "La **détention provisoire** garde en prison une personne soupçonnée avant son procès. Elle n'est pas une condamnation : le suspect est présumé innocent jusqu'au jugement.\n\nL'attentat de Trappes (Yvelines) est une attaque raciste de fin octobre 2026, qui avait donné lieu à une enquête du parquet antiterroriste.",
-      "citations": [
-        {
-          "texte": "Honte aux propagandistes de haine et aux médias qui les banalisent chaque jour dans le débat public",
-          "auteur": "Jean-Luc Mélenchon",
-          "source": {
-            "nom": "Le Figaro (avec AFP) — Ce que l'on sait de l'agression raciste d'enfants à Lisieux",
-            "url": "https://www.lefigaro.fr/faits-divers/imitation-de-singe-menaces-de-mort-suspecte-incarcere-ce-que-l-on-sait-de-l-agression-raciste-d-enfants-a-lisieux-20261224",
-            "date": "2026-12-24"
-          }
-        },
-        {
-          "texte": "Après l'attentat de Trappes, la recrudescence des violences racistes doit provoquer un sursaut collectif",
-          "auteur": "Marine Tondelier",
-          "source": {
-            "nom": "Le Figaro (avec AFP) — Ce que l'on sait de l'agression raciste d'enfants à Lisieux",
-            "url": "https://www.lefigaro.fr/faits-divers/imitation-de-singe-menaces-de-mort-suspecte-incarcere-ce-que-l-on-sait-de-l-agression-raciste-d-enfants-a-lisieux-20261224",
-            "date": "2026-12-24"
-          }
-        }
-      ],
-      "candidats": [
-        "jean-luc-melenchon"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "Le Figaro (avec AFP) — Imitation de singe, menaces de mort, suspecté incarcéré… Ce que l'on sait de l'agression raciste d'enfants à Lisieux",
-          "url": "https://www.lefigaro.fr/faits-divers/imitation-de-singe-menaces-de-mort-suspecte-incarcere-ce-que-l-on-sait-de-l-agression-raciste-d-enfants-a-lisieux-20261224",
-          "date": "2026-12-24"
-        },
-        {
-          "nom": "Le Monde — Agression raciste à Lisieux : un homme en détention provisoire, soupçonné d'avoir voulu percuter trois enfants noirs avec sa voiture (titre seul lu ; faits tirés du Figaro)",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/24/agression-raciste-a-lisieux-un-homme-en-detention-provisoire-soupconne-d-avoir-voulu-percuter-trois-enfants-noirs-avec-sa-voiture_6825093_3224.html",
-          "date": "2026-12-24"
-        }
-      ],
-      "publie_le": "2026-12-24T22:21:00+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-25-1955",
-      "partie": "presidentielle"
-    },
-    {
       "id": "2026-12-25-puces-chine-loi-trump",
       "rubrique": "monde",
       "region": "Asie",
@@ -2349,45 +2477,6 @@
       "nouveau": false,
       "edition_id": "2026-12-24-1155",
       "partie": "presidentielle"
-    },
-    {
-      "id": "2026-12-23-liban-hezbollah-routes",
-      "rubrique": "monde",
-      "region": "Moyen-Orient",
-      "importance": 2,
-      "titre": "Liban : des partisans du Hezbollah bloquent des routes de Beyrouth, dont celle de l'aéroport",
-      "chapo": "Ils protestent contre la décision du gouvernement de saisir la justice après la saisie d'explosifs du mouvement. L'armée est déployée pour les empêcher d'atteindre le centre-ville.",
-      "resume": "Mercredi 23 décembre, des partisans du Hezbollah ont **bloqué plusieurs grands axes de Beyrouth** et de la plaine de la Bekaa, à l'est, avec des pneus et des poubelles enflammés. La circulation dans la capitale est presque à l'arrêt, rapporte Al Jazeera.\n\nSelon l'agence libanaise ANI citée par France 24, **la route de l'aéroport** a été fermée par des blocs de béton. France 24 ne dit pas si le trafic aérien est touché.\n\nLe mouvement proteste contre la décision du gouvernement, prise début décembre, de confier au Conseil judiciaire, la plus haute juridiction libanaise pour les affaires de sécurité, le dossier d'une **cargaison d'explosifs saisie**. Le Hezbollah demande l'abandon du dossier et dit que ces explosifs visaient les forces israéliennes qui occupent le sud du pays.\n\nDimanche 20 décembre, son chef, Naïm Qassem, a promis que le mouvement irait « sans limites » tant que ses demandes ne seraient pas satisfaites, selon Al Jazeera. France 24 fait état d'un premier mort depuis le début des blocages, après des tirs sur des manifestants.\n\nUn sapin de Noël a été incendié dans la nuit place des Martyrs. Les organisateurs disent que c'était avant le début des manifestations. Le Premier ministre, Nawaf Salam, a condamné les blocages et l'incendie.",
-      "pour_comprendre": "Le Hezbollah est un mouvement politique et armé libanais, la seule formation non étatique armée du pays, selon France 24. Son désarmement figure parmi les mesures d'un accord conclu en juin entre Israël et le Liban, sous l'égide de l'administration Trump. Israël conditionne son retrait de zones du sud du Liban à ce désarmement.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "israel-gaza-liban"
-      ],
-      "sources": [
-        {
-          "nom": "Al Jazeera — Hezbollah supporters step up protests, block many roads in Lebanon's Beirut",
-          "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut",
-          "date": "2026-12-23"
-        },
-        {
-          "nom": "France 24 — Liban : la mobilisation du Hezbollah s'intensifie, l'accès à l'aéroport de Beyrouth à nouveau bloqué",
-          "url": "https://www.france24.com/fr/moyen-orient/20261223-liban-mobilisation-hezbollah-intensifie-acc%C3%A8s-a%C3%A9roport-beyrouth-nouveau-bloqu%C3%A9",
-          "date": "2026-12-23"
-        }
-      ],
-      "publie_le": "2026-12-23T07:07:12+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-23-liban-hezbollah-routes.jpg",
-        "legende": "L'aéroport international Rafic Hariri de Beyrouth, en 2013 (photo d'illustration)",
-        "credit": "Photo : abdallahh from Montréal, Canada / Wikimedia Commons",
-        "licence": "CC BY 2.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Beyrouth_-_Rafic_Hariri_Intl_Airport_(11264252864).jpg"
-      },
-      "nouveau": false,
-      "edition_id": "2026-12-23-1955",
-      "partie": "monde"
     },
     {
       "id": "2026-12-22-cuba-exercices-militaires",
@@ -3469,16 +3558,39 @@
   ],
   "onglets": {
     "monde": [
+      "2026-12-30-coree-nord-crypto",
+      "2026-12-30-ukraine-coupure-mineurs",
       "2026-12-28-cuba-frappes-americaines",
+      "2026-12-30-irak-al-awja-retour",
       "2026-12-29-espagne-feijoo-gouvernement",
       "2026-12-28-finlande-missile-kh101",
       "2026-12-29-ukraine-echange-700-prisonniers",
       "2026-12-28-soudan-frontiere-ethiopie",
       "2026-12-29-gaza-bilan-75000",
+      "2026-12-28-bangladesh-hasina-retour"
+    ],
+    "monde/Asie": [
+      "2026-12-30-coree-nord-crypto",
       "2026-12-28-bangladesh-hasina-retour",
+      "2026-12-26-bangladesh-hasina-retour",
+      "2026-12-25-puces-chine-loi-trump",
+      "2026-12-24-pakistan-attentat-funerailles",
+      "2026-12-18-duterte-destituee",
+      "2026-12-18-inde-mine-charbon",
+      "2026-12-18-sydney-rapport-bondi",
+      "2026-12-16-ue-inde-accord-libre-echange"
+    ],
+    "monde/Europe": [
+      "2026-12-30-ukraine-coupure-mineurs",
+      "2026-12-29-espagne-feijoo-gouvernement",
+      "2026-12-28-finlande-missile-kh101",
+      "2026-12-29-ukraine-echange-700-prisonniers",
       "2026-12-28-allemagne-leverkusen-immeuble",
-      "2026-12-27-liban-frappe-chef-hezbollah",
-      "2026-12-27-serbie-presidentielle"
+      "2026-12-27-serbie-presidentielle",
+      "2026-12-27-osce-presidences-accord",
+      "2026-12-26-russie-conscription-2027",
+      "2026-12-26-ukraine-fin-treve",
+      "2026-12-25-finlande-missile-russe"
     ],
     "monde/Amériques": [
       "2026-12-28-cuba-frappes-americaines",
@@ -3492,19 +3604,30 @@
       "2026-12-20-cuba-trump-diaz-canel",
       "2026-12-19-mangione-35-ans"
     ],
-    "monde/Europe": [
-      "2026-12-29-espagne-feijoo-gouvernement",
-      "2026-12-28-finlande-missile-kh101",
+    "monde/Moyen-Orient": [
+      "2026-12-30-irak-al-awja-retour",
+      "2026-12-29-gaza-bilan-75000",
+      "2026-12-27-liban-frappe-chef-hezbollah",
+      "2026-12-27-israel-manifestation-netanyahou",
+      "2026-12-26-liban-hezbollah-aeroport",
+      "2026-12-26-riyad-missile-houthi",
+      "2026-12-25-ormuz-navires-chinois",
+      "2026-12-24-yemen-houthistes-taez",
+      "2026-12-24-macron-iran-actions-hostiles",
+      "2026-12-23-iran-irak-trump"
+    ],
+    "positif": [
+      "2026-12-30-irak-al-awja-retour",
       "2026-12-29-ukraine-echange-700-prisonniers",
-      "2026-12-28-allemagne-leverkusen-immeuble",
-      "2026-12-27-serbie-presidentielle",
       "2026-12-27-osce-presidences-accord",
-      "2026-12-26-russie-conscription-2027",
-      "2026-12-26-ukraine-fin-treve",
-      "2026-12-25-finlande-missile-russe",
-      "2026-12-24-ukraine-treve-noel"
+      "2026-12-24-ukraine-treve-noel",
+      "2026-12-24-usa-chine-treve-commerciale",
+      "2026-12-23-kenya-ebola-fin-epidemie",
+      "2026-12-22-ukraine-cessez-le-feu-fetes",
+      "2026-12-15-ukraine-echange-prisonniers"
     ],
     "presidentielle": [
+      "2026-12-30-parrainages-maire-dordogne",
       "2026-12-28-cuba-reactions-candidats",
       "2026-12-29-lisnard-demission-knafo",
       "2026-12-29-parrainages-glucksmann-retailleau",
@@ -3513,10 +3636,10 @@
       "2026-12-27-glucksmann-menace-russe",
       "2026-12-27-riner-meeting-guadeloupe",
       "2026-12-26-glucksmann-hollande-videos-ia",
-      "2026-12-26-riner-saint-ouen-guadeloupe",
-      "2026-12-25-hollande-video-noel"
+      "2026-12-26-riner-saint-ouen-guadeloupe"
     ],
     "presidentielle/campagne": [
+      "2026-12-30-parrainages-maire-dordogne",
       "2026-12-28-cuba-reactions-candidats",
       "2026-12-29-lisnard-demission-knafo",
       "2026-12-29-parrainages-glucksmann-retailleau",
@@ -3525,17 +3648,7 @@
       "2026-12-27-riner-meeting-guadeloupe",
       "2026-12-26-glucksmann-hollande-videos-ia",
       "2026-12-26-riner-saint-ouen-guadeloupe",
-      "2026-12-25-hollande-video-noel",
-      "2026-12-25-lisieux-reactions"
-    ],
-    "positif": [
-      "2026-12-29-ukraine-echange-700-prisonniers",
-      "2026-12-27-osce-presidences-accord",
-      "2026-12-24-ukraine-treve-noel",
-      "2026-12-24-usa-chine-treve-commerciale",
-      "2026-12-23-kenya-ebola-fin-epidemie",
-      "2026-12-22-ukraine-cessez-le-feu-fetes",
-      "2026-12-15-ukraine-echange-prisonniers"
+      "2026-12-25-hollande-video-noel"
     ],
     "monde/Afrique": [
       "2026-12-28-soudan-frontiere-ethiopie",
@@ -3547,33 +3660,11 @@
       "2026-12-21-soudan-nyala-drone",
       "2026-12-20-soudan-nyala-drones"
     ],
-    "monde/Moyen-Orient": [
-      "2026-12-29-gaza-bilan-75000",
-      "2026-12-27-liban-frappe-chef-hezbollah",
-      "2026-12-27-israel-manifestation-netanyahou",
-      "2026-12-26-liban-hezbollah-aeroport",
-      "2026-12-26-riyad-missile-houthi",
-      "2026-12-25-ormuz-navires-chinois",
-      "2026-12-24-yemen-houthistes-taez",
-      "2026-12-24-macron-iran-actions-hostiles",
-      "2026-12-23-iran-irak-trump",
-      "2026-12-23-liban-hezbollah-routes"
-    ],
     "presidentielle/programme": [
       "2026-12-28-lisnard-institutions",
       "2026-12-25-lisnard-hlm-delinquants",
       "2026-12-24-ukraine-candidats-aide",
       "2026-12-22-lisnard-assurance-maladie"
-    ],
-    "monde/Asie": [
-      "2026-12-28-bangladesh-hasina-retour",
-      "2026-12-26-bangladesh-hasina-retour",
-      "2026-12-25-puces-chine-loi-trump",
-      "2026-12-24-pakistan-attentat-funerailles",
-      "2026-12-18-duterte-destituee",
-      "2026-12-18-inde-mine-charbon",
-      "2026-12-18-sydney-rapport-bondi",
-      "2026-12-16-ue-inde-accord-libre-echange"
     ],
     "monde/Monde": [
       "2026-12-24-usa-chine-treve-commerciale",

@@ -103,6 +103,14 @@
     {
       "date": "2026-12-11",
       "evenement": "Le New York Times rapporte une offre d'exil en Turquie faite à des dirigeants cubains ; La Havane dément."
+    },
+    {
+      "date": "2026-12-28",
+      "evenement": "Frappes américaines sur un chantier naval du port de La Havane : Donald Trump parle d'une « frappe de précision » ; Cuba annonce la rupture de ses relations diplomatiques avec les États-Unis (Le Figaro, BBC, franceinfo)."
+    },
+    {
+      "date": "2026-12-29",
+      "evenement": "Réunion d'urgence du Conseil de sécurité de l'ONU : l'ambassadeur américain Mike Waltz invoque une « menace militaire offensive grandissante » ; la Russie parle d'une frappe illégale, la Chine soutient Cuba (BBC, Le Figaro). Donald Trump affirme que Marco Rubio parle « quotidiennement » à des responsables cubains (Le Figaro, BBC)."
     }
   ],
   "enjeux": [
@@ -198,5 +206,5 @@
       "date": "2025-11-14"
     }
   ],
-  "mis_a_jour": "2026-12-14T13:00:00+01:00"
+  "mis_a_jour": "2026-12-30T06:40:00+01:00"
 }

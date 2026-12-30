@@ -107,6 +107,10 @@
     {
       "date": "2026-12-18",
       "evenement": "Nouvelle attaque contre le pont de Crimée, selon le chef de la région installé par Moscou : circulation suspendue, aucun blessé annoncé, ampleur des dégâts inconnue (BBC). Un cessez-le-feu temporaire de Noël et du Nouvel An doit entrer en vigueur une semaine plus tard."
+    },
+    {
+      "date": "2026-12-30",
+      "evenement": "Frappes russes sur le réseau énergétique : panne d'électricité générale signalée dans plusieurs régions, 223 mineurs bloqués sous terre à Kryvyï Rih ; la trêve du Nouvel An doit courir du 31 décembre au 2 janvier (Le Figaro, franceinfo)."
     }
   ],
   "enjeux": [
@@ -214,5 +218,5 @@
       "date": "2026-12-15"
     }
   ],
-  "mis_a_jour": "2026-12-18T11:40:00+01:00"
+  "mis_a_jour": "2026-12-30T06:40:00+01:00"
 }

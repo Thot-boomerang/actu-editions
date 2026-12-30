@@ -1,0 +1,534 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-0655",
+  "creneau": "0655",
+  "publie_le": "2026-12-30T06:40:00+01:00",
+  "titre_edition": "Le point du matin",
+  "notification": {
+    "titre": "Trump affirme discuter avec Cuba",
+    "texte": "Marco Rubio parlerait chaque jour à des responsables cubains, dit-il. Les frappes datent du 28 décembre.",
+    "presidentielle": null,
+    "monde": "Marco Rubio parlerait chaque jour à des responsables cubains, dit-il. Les frappes datent du 28 décembre."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-30-0655-1",
+      "rubrique": "monde",
+      "titre": "Trump affirme discuter avec Cuba",
+      "texte": "Marco Rubio parlerait chaque jour à des responsables cubains, dit-il. Les frappes datent du 28 décembre.",
+      "article_id": "2026-12-28-cuba-frappes-americaines"
+    },
+    {
+      "id": "2026-12-30-0655-2",
+      "rubrique": "monde",
+      "titre": "Panne d'électricité générale en Ukraine",
+      "texte": "Des frappes russes ont coupé le courant. 223 mineurs sont bloqués sous terre à Kryvyï Rih.",
+      "article_id": "2026-12-30-ukraine-coupure-mineurs"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Cuba : Trump évoque des discussions",
+      "texte": "Donald Trump affirme que Marco Rubio parle « quotidiennement » à des responsables cubains depuis les frappes du lundi 28 décembre. Washington justifie l'attaque par une menace que des experts jugent limitée.",
+      "article_id": "2026-12-28-cuba-frappes-americaines",
+      "date": "2026-12-30T02:29:00+01:00"
+    },
+    {
+      "titre": "Ukraine : panne générale d'électricité",
+      "texte": "Après des frappes russes sur le réseau énergétique, 223 mineurs sont bloqués sous terre à Kryvyï Rih. La trêve du Nouvel An doit commencer le jeudi 31 décembre.",
+      "article_id": "2026-12-30-ukraine-coupure-mineurs",
+      "date": "2026-12-30T04:48:00+01:00"
+    },
+    {
+      "titre": "Parrainages : plus de 1 000 promesses",
+      "texte": "L'équipe de Raphaël Glucksmann et celle de Bruno Retailleau disent chacune avoir plus de 1 000 promesses d'élus. Il en faut 500 pour être candidat, à déposer avant le 5 mars 2027.",
+      "article_id": "2026-12-29-parrainages-glucksmann-retailleau",
+      "date": "2026-12-29T10:47:32+01:00"
+    },
+    {
+      "titre": "Irak : des déplacés rentrent après douze ans",
+      "texte": "Les habitants d'al-Awja, ville natale de Saddam Hussein, peuvent revenir chez eux. Le gouvernement a débloqué 16 millions de dollars ; presque tout reste à reconstruire.",
+      "article_id": "2026-12-30-irak-al-awja-retour",
+      "date": "2026-12-30T01:00:00+01:00"
+    },
+    {
+      "titre": "Lisnard : démission sans majorité",
+      "texte": "David Lisnard évoque une démission s'il est élu président mais sans majorité à l'Assemblée. Son soutien Guillaume Kasbarian exclut un ralliement de Sarah Knafo tant qu'elle siège avec l'AfD.",
+      "article_id": "2026-12-29-lisnard-demission-knafo",
+      "date": "2026-12-29T11:25:00+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-29-parrainages-glucksmann-retailleau",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Parrainages : Raphaël Glucksmann et Bruno Retailleau annoncent plus de 1 000 promesses d'élus",
+      "chapo": "Il faut 500 parrainages d'élus pour être candidat. Deux camps disent déjà avoir doublé ce seuil en promesses ; la date limite de dépôt est fixée au 5 mars 2027.",
+      "resume": "Mardi 29 décembre, Patrick Mennucci, responsable des parrainages dans l'équipe de Raphaël Glucksmann, a annoncé à franceinfo que le candidat du Parti socialiste et de Place publique avait **« enregistré 1 000 intentions de parrainage »**, soit le double du minimum requis. Il confirme une information du Parisien.\n\nBruno Retailleau, candidat des Républicains, en a aussi récolté plus de 1 000, a appris France Inter auprès de son entourage. Ces chiffres sont annoncés par les équipes de campagne : ce sont des promesses d'élus, pas encore des parrainages déposés.\n\nD'autres candidats ont donné leur compte : Marine Le Pen a dépassé 400 promesses selon la sénatrice RN Edwige Diaz (14 novembre), David Lisnard en revendique 500 depuis septembre, Dominique de Villepin plus de 300 depuis fin octobre.\n\nPour se présenter, un candidat doit réunir **500 parrainages d'élus** (maires, députés, sénateurs…) venant d'au moins 30 départements ou collectivités d'outre-mer. La date limite de dépôt a été avancée d'une semaine, au **5 mars 2027**, après le décalage des dates de l'élection, a précisé l'Élysée.",
+      "pour_comprendre": "Un parrainage est la signature d'un élu qui soutient une candidature. Il ne dit pas pour qui il votera : il permet seulement au candidat de se présenter. Les promesses annoncées mardi 29 décembre peuvent encore changer d'ici le dépôt officiel.",
+      "citations": [],
+      "candidats": [
+        "raphael-glucksmann",
+        "bruno-retailleau",
+        "marine-le-pen",
+        "david-lisnard",
+        "dominique-de-villepin"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — L'équipe de campagne de Raphaël Glucksmann annonce avoir « enregistré 1 000 intentions de parrainage » en vue de la présidentielle",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "Ouest-France — Présidentielle 2027 : l'équipe de campagne de Raphaël Glucksmann annonce avoir dépassé les 1 000 promesses de parrainage d'élus",
+          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-lequipe-de-campagne-de-raphael-glucksmann-annonce-avoir-depasse-les-1-000-promesses-de-parrainage-delus-b7154d28-038f-11f2-9efb-48a3d252f214",
+          "date": "2026-12-29"
+        }
+      ],
+      "publie_le": "2026-12-29T10:47:32+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-29-lisnard-demission-knafo",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Lisnard dit qu'il démissionnerait sans majorité à l'Assemblée ; un soutien met une « ligne rouge » à Sarah Knafo",
+      "chapo": "Dans l'entretien du Grand Continent, le candidat de Nouvelle Énergie évoque une démission s'il était élu sans majorité législative. Son soutien Guillaume Kasbarian exclut, de son côté, un ralliement de Sarah Knafo tant qu'elle siège avec l'AfD.",
+      "resume": "« Je n'imagine pas une seconde que les Français décident une chose pour l'Élysée et son contraire pour le Parlement. » **David Lisnard laisse entrevoir une démission** s'il était élu président sans majorité à l'Assemblée nationale, rapporte 20 Minutes.\n\nLe candidat de Nouvelle Énergie, maire de Cannes, ajoute qu'il en tirerait « toutes les conséquences, dans un esprit gaullien ». Il se dit aussi assuré du soutien du Sénat, à majorité Les Républicains, son ancien parti.\n\nMardi 29 décembre sur RTL, le député d'Eure-et-Loir Guillaume Kasbarian, élu macroniste et désormais soutien de David Lisnard, a parlé d'**« une ligne rouge » pour Sarah Knafo**, eurodéputée Reconquête, rapporte Le Figaro.\n\nSelon lui, l'eurodéputée siège dans un groupe européen avec des élus de l'AfD, parti d'extrême droite allemand, dont des éléments sont « contre l'Europe, pour la remigration et pro-russe ». Il reconnaît toutefois qu'elle a des idées libérales sur la dépense publique et les prélèvements.\n\nDavid Lisnard défend une stratégie « d'additionner pour gagner, sans rien dénaturer ». Il dit qu'il ne gouvernera « pas avec le RN », et qu'une personne venue du RN, de la gauche ou d'ailleurs pourrait le rejoindre si elle adhère sincèrement à son projet.",
+      "pour_comprendre": "Si le président est d'un camp et l'Assemblée d'un autre, on parle de **cohabitation** : le président doit nommer un Premier ministre issu de la majorité parlementaire.\n\nAprès une présidentielle, les législatives suivent de quelques semaines.",
+      "citations": [
+        {
+          "texte": "Je n’imagine pas une seconde que les Français décident une chose pour l’Élysée et son contraire pour le Parlement. Si tel était le cas, j’en tirerais toutes les conséquences, dans un esprit gaullien",
+          "auteur": "David Lisnard",
+          "source": {
+            "nom": "20 Minutes — Lisnard démissionnerait s’il est élu à l’Élysée mais perd les législatives",
+            "url": "https://www.20minutes.fr/politique/4272532-20261229-presidentielle-2027-lisnard-envisage-demissionner-elu-elysee-perd-legislatives",
+            "date": "2026-12-29"
+          }
+        }
+      ],
+      "candidats": [
+        "david-lisnard"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Lisnard démissionnerait s’il est élu à l’Élysée mais perd les législatives",
+          "url": "https://www.20minutes.fr/politique/4272532-20261229-presidentielle-2027-lisnard-envisage-demissionner-elu-elysee-perd-legislatives",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "Le Figaro — Présidentielle 2027 : soutien de David Lisnard, Guillaume Kasbarian fixe «une ligne rouge» au ralliement de Sarah Knafo",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-soutien-de-david-lisnard-guillaume-kasbarian-fixe-une-ligne-rouge-au-ralliement-de-sarah-knafo-20261229",
+          "date": "2026-12-29"
+        }
+      ],
+      "publie_le": "2026-12-29T11:25:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-28-cuba-reactions-candidats",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Frappes américaines sur Cuba : les candidats à la présidentielle condamnent l'attaque",
+      "chapo": "Raphaël Glucksmann, Jean-Luc Mélenchon, Fabien Roussel, Édouard Philippe et Dominique de Villepin dénoncent les frappes du lundi 28 décembre. Donald Trump a répliqué mardi 29 décembre à Emmanuel Macron.",
+      "resume": "Les premières explosions venaient d'être entendues à La Havane quand les réactions sont tombées sur X. LCP relève que cinq candidats à la présidentielle **condamnent sans ambiguïté la frappe américaine**, de la gauche à la droite.\n\nRaphaël Glucksmann, candidat du Parti socialiste et de Place publique, écrit : « La dictature castriste est détestable, mais cette attaque américaine, fondée sur aucune menace imminente, ni aucune forme de légalité, est inacceptable. » Il y voit une preuve que « nous ne pouvons pas dépendre de Washington pour notre sécurité ».\n\nJean-Luc Mélenchon, candidat de La France insoumise, parle d'une « nouvelle agression militaire » et demande que la France « s'avance à l'ONU pour faire stopper l'agression ». Fabien Roussel, candidat du Parti communiste, dénonce une « folie meurtrière » : « La France doit agir immédiatement. »\n\nÀ droite et au centre, Édouard Philippe juge qu'il s'agit d'une **« violation flagrante du droit international »**. Il veut que la France, membre permanent du Conseil de sécurité de l'ONU, condamne la frappe et saisisse le Conseil.\n\nDominique de Villepin écrit que l'attaque « n'a pas la moindre légalité, ni la moindre légitimité, ni la moindre utilité ». Il ajoute qu'elle est aussi contraire au droit américain, qui fait du Congrès le seul maître de la paix et de la guerre, selon lui.\n\nMardi 29 décembre, Donald Trump a répondu à **Emmanuel Macron**, qui avait dénoncé une action en « violation du droit international » : le président français devrait, écrit-il sur Truth Social, se concentrer sur la situation en France, rapporte LCP.",
+      "pour_comprendre": "Donald Trump a annoncé lundi 28 décembre une frappe « de précision » sur un site militaire et un chantier naval du port de La Havane. Washington fait pression depuis des semaines pour que le gouvernement cubain quitte le pouvoir.\n\nLe **Conseil de sécurité** de l'ONU compte cinq membres permanents, dont la France.",
+      "citations": [
+        {
+          "texte": "La dictature castriste est détestable, mais cette attaque américaine, fondée sur aucune menace imminente, ni aucune forme de légalité, est inacceptable",
+          "auteur": "Raphaël Glucksmann",
+          "source": {
+            "nom": "LCP — « Attaque unilatérale », « folie meurtrière », « crime » : la classe politique française condamne l'attaque américaine contre Cuba",
+            "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "texte": "On peut tourner les choses comme on veut. L’attaque américaine unilatérale sur La Havane n’a pas la moindre légalité, ni la moindre légitimité, ni la moindre utilité",
+          "auteur": "Dominique de Villepin",
+          "source": {
+            "nom": "LCP — « Attaque unilatérale », « folie meurtrière », « crime » : la classe politique française condamne l'attaque américaine contre Cuba",
+            "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+            "date": "2026-12-28"
+          }
+        }
+      ],
+      "candidats": [
+        "raphael-glucksmann",
+        "jean-luc-melenchon",
+        "fabien-roussel",
+        "edouard-philippe",
+        "dominique-de-villepin"
+      ],
+      "dossiers": [
+        "cuba-venezuela"
+      ],
+      "sources": [
+        {
+          "nom": "LCP — « Attaque unilatérale », « folie meurtrière », « crime » : la classe politique française condamne l'attaque américaine contre Cuba",
+          "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — « Attaque inacceptable », « énième violation du droit international »… La gauche appelle Paris et l'UE à condamner l'attaque américaine contre Cuba",
+          "url": "https://www.lefigaro.fr/international/attaque-inacceptable-enieme-violation-du-droit-international-la-gauche-appelle-paris-et-l-ue-a-condamner-l-attaque-americaine-contre-cuba-20261228",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "LCP — Frappes sur Cuba: Donald Trump répond sèchement à Emmanuel Macron",
+          "url": "https://lcp.fr/actualites/frappes-sur-cuba-donald-trump-repond-sechement-a-emmanuel-macron-447430",
+          "date": "2026-12-29"
+        }
+      ],
+      "publie_le": "2026-12-29T11:40:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-30-parrainages-maire-dordogne",
+      "rubrique": "campagne",
+      "importance": 3,
+      "titre": "Parrainages : un maire de Dordogne dénonce un « harcèlement » de candidats et ne signera pour personne",
+      "chapo": "Alain Castang, maire de Rouffignac-de-Sigoulès, dit avoir été appelé une vingtaine de fois. Selon une enquête pour l'Association des maires de France, 48,4 % des maires ne veulent parrainer aucun candidat.",
+      "resume": "Lundi 28 décembre, Alain Castang, maire de Rouffignac-de-Sigoulès (Dordogne), a annoncé sur Ici Périgord qu'il ne parrainerait **aucun candidat à la présidentielle**, rapporte 20 Minutes.\n\n« J'ai des candidats qui m'ont appelé une vingtaine de fois, c'est incroyable », dit-il. Certains, ajoute-t-il, envoient des gens de leur parti chez lui à toute heure, y compris le week-end. Il ne nomme aucun candidat.\n\nSelon lui, ce harcèlement n'était pas aussi intensif lors des précédentes campagnes. Il regrette qu'après avoir donné son parrainage, « on ne voit plus personne ».\n\nPour se présenter, un candidat doit réunir **500 parrainages d'élus** venant d'au moins 30 départements ou collectivités d'outre-mer. La date limite de dépôt est fixée au 5 mars 2027, selon franceinfo.\n\nUne enquête du Cevipof pour l'Association des maires de France, publiée le 20 novembre, montre que **48,4 % des maires ne veulent parrainer personne**, rapporte Public Sénat. Plusieurs maires cités refusent que leur choix soit rendu public.",
+      "pour_comprendre": "Un parrainage est la signature d'un élu qui permet à un candidat de se présenter. Il ne dit pas pour qui l'élu votera. Environ 42 000 élus peuvent parrainer, dont près de 35 000 maires, rappelait Public Sénat le 25 novembre. En 2022, plus de 40 candidats avaient lancé une campagne, mais seuls douze ont atteint les 500 signatures.",
+      "citations": [
+        {
+          "texte": "J’ai des candidats qui m’ont appelé une vingtaine de fois, c’est incroyable",
+          "auteur": "Alain Castang, maire de Rouffignac-de-Sigoulès (Dordogne)",
+          "source": {
+            "nom": "20 Minutes — Présidentielle 2027 : face au « harcèlement » des candidats, ce maire ne parrainera personne",
+            "url": "https://www.20minutes.fr/politique/4272591-20261229-presidentielle-2027-face-harcelement-candidats-maire-dordogne-annonce-parrainera-personne",
+            "date": "2026-12-29"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Présidentielle 2027 : face au « harcèlement » des candidats, ce maire ne parrainera personne",
+          "url": "https://www.20minutes.fr/politique/4272591-20261229-presidentielle-2027-face-harcelement-candidats-maire-dordogne-annonce-parrainera-personne",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "Public Sénat — « Je ne veux pas d'étiquette » : pourquoi certains maires rechignent à parrainer les candidats de 2027",
+          "url": "https://www.publicsenat.fr/actualites/politique/je-ne-veux-pas-detiquette-pourquoi-certains-maires-rechignent-a-parrainer-les-candidats-de-2027",
+          "date": "2026-11-25"
+        },
+        {
+          "nom": "franceinfo — L'équipe de campagne de Raphaël Glucksmann annonce avoir « enregistré 1 000 intentions de parrainage » en vue de la présidentielle",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html",
+          "date": "2026-12-29"
+        }
+      ],
+      "publie_le": "2026-12-30T00:00:00+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-27-riner-meeting-guadeloupe",
+      "rubrique": "campagne",
+      "importance": 3,
+      "titre": "Teddy Riner tient son premier meeting en Guadeloupe et promet un plan de l'eau sur cinq ans",
+      "chapo": "Samedi 26 décembre, le judoka candidat à la présidentielle s'est adressé à plus de 400 personnes aux Abymes. Il a défendu sa candidature, après des débuts de campagne difficiles.",
+      "resume": "Samedi 26 décembre, aux Abymes, en Guadeloupe, **Teddy Riner a tenu son premier meeting de campagne** devant plus de 400 personnes, selon l'AFP reprise par Le Figaro et selon 20 Minutes. Il a commencé son discours par quelques mots en créole.\n\nSur les critiques visant sa candidature, il a lancé : « Est-ce que je dois m'excuser d'être noir, sportif et d'avoir réussi ? », rapporte 20 Minutes. Ce sont les applaudissements les plus nourris de la soirée, d'après le journal.\n\nIl a promis « une France qui n'oublie aucun de ses territoires et encore moins les territoires ultramarins ». Sur l'eau, il propose **un plan de l'eau sur cinq ans dès le début du quinquennat**, selon Outre-mer La 1ère : un partenariat entre l'État et des entreprises françaises, sous maîtrise publique.\n\nDans la salle, les avis sont partagés. Lucilla Edgard, 60 ans, se dit « encore plus » convaincue. Diandra Chatelard, 27 ans, n'a pas choisi son candidat et aurait aimé qu'il aille « un peu plus en profondeur » sur ses propositions.\n\nLe candidat est **sous la barre des 2 % d'intentions de vote** dans les sondages, selon 20 Minutes et Le Figaro. Il poursuit sa campagne lundi 28 décembre en Martinique, puis mardi 29 décembre en Guyane.",
+      "pour_comprendre": "Teddy Riner, champion olympique de judo, s'est déclaré candidat à la présidentielle début novembre 2026. Sa famille est originaire de Guadeloupe, un archipel des Antilles françaises où l'accès à l'eau potable et le coût de la vie sont des sujets de tension.\n\nUn **premier meeting** est un test : il montre si un candidat sait rassembler du monde et organiser une campagne. Celui-ci a eu lieu à moins de quatre mois du premier tour, prévu le **11 avril 2027**. Pour se présenter, il faut réunir **500 parrainages** d'élus.",
+      "citations": [],
+      "candidats": [
+        "teddy-riner"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — En Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting",
+          "url": "https://www.lefigaro.fr/politique/en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting-20261227",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "Outre-mer La 1ère — Présidentielle 2027 : Teddy Riner relance sa campagne en Guadeloupe et fait de l'eau sa priorité pour le territoire",
+          "url": "https://la1ere.franceinfo.fr/guadeloupe/presidentielle-2027-teddy-riner-relance-sa-campagne-en-guadeloupeet-fait-de-l-eau-sa-priorite-pour-le-territoire-1770959.html",
+          "date": "2026-12-27"
+        },
+        {
+          "nom": "20 Minutes — Teddy Riner défend son parcours et relance sa campagne en Guadeloupe",
+          "url": "https://www.20minutes.fr/politique/4272189-20261227-presidentielle-2027-dois-excuser-etre-noir-sportif-avoir-reussi-interroge-riner-guadeloupe",
+          "date": "2026-12-27"
+        }
+      ],
+      "publie_le": "2026-12-27T10:48:00+01:00",
+      "nouveau": false
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-28-cuba-frappes-americaines",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 1,
+      "titre": "Cuba : Donald Trump dit que Marco Rubio parle « quotidiennement » à des responsables cubains",
+      "chapo": "Après les frappes du lundi 28 décembre sur le port de La Havane, le président américain affirme que des discussions sont en cours. Washington justifie toujours l'attaque par une menace militaire dont plusieurs experts doutent.",
+      "resume": "Mardi 29 décembre, lors d'un dîner à Mar-a-Lago, en Floride, Donald Trump a affirmé que les États-Unis menaient des **« discussions extrêmement bonnes » avec Cuba** après les frappes du lundi 28 décembre, selon Le Figaro (avec l'AFP).\n\nIl a dit que le secrétaire d'État, Marco Rubio, parlait « quotidiennement », voire « une fois par heure », à des responsables cubains qu'il n'a pas identifiés, pour leur exposer les « conditions » américaines. Selon le New York Times, cité par Le Figaro, Marco Rubio s'est entretenu avec Raúl Guillermo Rodríguez Castro, petit-fils de Raúl Castro.\n\nDonald Trump a de nouveau accusé Cuba de fabriquer des armes « très puissantes » dans le chantier naval bombardé, ajoutant : « Cela pourrait être l'Iran. » Des analystes cités par la BBC et par l'AFP jugent **les drones montrés par Washington peu sophistiqués**. Le président américain répond que tout ce que Washington sait n'a pas été rendu public.\n\nPlus tôt, devant le Conseil de sécurité de l'ONU, l'ambassadeur américain Mike Waltz avait invoqué « une menace militaire offensive grandissante ». La Russie a jugé la frappe « illégale » et la Chine a dit soutenir Cuba ; l'attaque a été **quasi unanimement condamnée au Conseil**, selon l'AFP.\n\nLundi 28 décembre, Cuba avait annoncé la rupture de ses relations diplomatiques avec les États-Unis, rapporte franceinfo. Depuis le bombardement, La Havane est restée calme, selon l'AFP.",
+      "pour_comprendre": "Cuba est une île communiste des Caraïbes, à 145 kilomètres de la Floride. Les États-Unis y appliquent un embargo depuis des décennies et réclament depuis des semaines le départ du gouvernement.\n\nWashington impose aussi depuis janvier un blocus pétrolier contre La Havane, qui a aggravé la crise économique et énergétique de l'île, selon l'AFP. Les importations de pétrole cubaines sont déjà à l'arrêt, d'après la plateforme de suivi maritime Kpler.",
+      "citations": [
+        {
+          "texte": "Je pense pouvoir dire qu’il mène des discussions extrêmement bonnes",
+          "auteur": "Donald Trump, à propos de Marco Rubio",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Sous le feu des critiques, Donald Trump se félicite des «discussions extrêmement bonnes» avec Cuba",
+            "url": "https://www.lefigaro.fr/international/donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-cuba-20261230",
+            "date": "2026-12-30"
+          }
+        },
+        {
+          "texte": "Nous ne laisserons pas le régime cubain, chancelant, déstabilisateur et en faillite, faire de Cuba les Houthis des Caraïbes",
+          "auteur": "Mike Waltz, ambassadeur des États-Unis à l'ONU",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Frappes à Cuba : Washington invoque une «menace militaire» pour justifier l'intervention américaine à l'ONU",
+            "url": "https://www.lefigaro.fr/international/frappes-a-cuba-washington-invoque-une-menace-militaire-pour-justifier-l-intervention-americaine-a-l-onu-20261229",
+            "date": "2026-12-29"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Sous le feu des critiques, Donald Trump se félicite des «discussions extrêmement bonnes» avec Cuba",
+          "url": "https://www.lefigaro.fr/international/donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-cuba-20261230",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "BBC — Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Frappes à Cuba : Washington invoque une «menace militaire» pour justifier l'intervention américaine à l'ONU",
+          "url": "https://www.lefigaro.fr/international/frappes-a-cuba-washington-invoque-une-menace-militaire-pour-justifier-l-intervention-americaine-a-l-onu-20261229",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "franceinfo — Direct. Frappes américaines à Cuba : le Conseil de sécurité de l'ONU se réunit mardi après-midi",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "franceinfo — Cuba : le chef de la diplomatie déclare « la rupture de la relation diplomatique avec les États-Unis »",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-le-chef-de-la-diplomatie-declare-la-rupture-de-la-relation-diplomatique-avec-les-etats-unis_8347661.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "franceinfo — Frappes américaines sur Cuba : la France soutient la tenue d'une réunion d'urgence du Conseil de sécurité des Nations unies",
+          "url": "https://www.franceinfo.fr/monde/cuba/info-franceinfo-cuba-la-france-soutient-la-tenue-d-une-reunion-d-urgence-du-conseil-de-securite-des-nations-unies_8347559.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Le Figaro — « Une courte période » pour négocier, attaque « dévastatrice » en cas de riposte… Ce qu'il faut retenir de la conférence de presse de Donald Trump sur Cuba",
+          "url": "https://www.lefigaro.fr/international/une-courte-periode-pour-negocier-attaque-devastatrice-en-cas-de-riposte-ce-qu-il-faut-retenir-de-la-conference-de-presse-de-donald-trump-sur-cuba-20261228",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Al Jazeera — Did Cuba's missiles, drones really pose a threat to the US?",
+          "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us",
+          "date": "2026-12-28"
+        }
+      ],
+      "publie_le": "2026-12-30T04:00:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-cuba-frappes-americaines.jpg",
+        "legende": "Des bateaux dans le port de La Havane, en 2015 (photo d'illustration)",
+        "credit": "Photo : Kate Perez / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Boats_in_Havana_Harbor%2C_Cuba.jpg"
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-30-ukraine-coupure-mineurs",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Ukraine : une panne d'électricité générale après des frappes russes, 223 mineurs bloqués sous terre",
+      "chapo": "Des frappes sur le réseau énergétique ont coupé le courant dans plusieurs régions dans la nuit du 29 au 30 décembre, quelques heures après un avertissement de Volodymyr Zelensky sur une attaque massive avant la trêve du Nouvel An.",
+      "resume": "À Kryvyï Rih, dans le centre de l'Ukraine, **223 mineurs sont bloqués sous terre sans électricité** après des frappes sur le système énergétique, ont indiqué les autorités locales mercredi 30 décembre, selon Le Figaro (avec l'AFP).\n\n« À la suite de frappes ennemies sur le système énergétique ukrainien, la ville est plongée dans une panne d'électricité totale », a écrit sur Telegram Oleksandr Vilkul, chef de l'administration militaire. Des secouristes miniers ont engagé une opération pour faire remonter les mineurs à la surface.\n\nSelon un message relayé par le média Obozrevatel, **une panne généralisée du réseau électrique** est survenue à 2 h 55, notamment dans la région de Kirovohrad. À Kharkiv, le conseil municipal fait état d'une coupure totale dans la ville et la région, attribuée à des tirs visant des infrastructures voisines.\n\nDes explosions ont aussi retenti à Kiev dans la matinée. À Boryspil, près de la capitale, une personne a été tuée et une autre blessée, selon le chef de l'administration militaire locale, Timour Tkatchenko.\n\nMardi 29 décembre, Volodymyr Zelensky avait affirmé que Moscou avait préparé environ 70 missiles avant la **trêve du Nouvel An, du 31 décembre au 2 janvier**, selon franceinfo. Une autre trêve est prévue du 6 au 8 janvier, pour le Noël orthodoxe.",
+      "pour_comprendre": "Une trêve est une pause des combats décidée pour quelques jours. Celle du Nouvel An est la deuxième de trois prévues pour les fêtes : la trêve de Noël, obtenue sous médiation du président américain Donald Trump, a déjà eu lieu, selon franceinfo. Des attaques russes ont repris peu après sa fin.",
+      "citations": [
+        {
+          "texte": "À la suite de frappes ennemies sur le système énergétique ukrainien, la ville est plongée dans une panne d'électricité totale",
+          "auteur": "Oleksandr Vilkul, chef de l'administration militaire de Kryvyï Rih",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : 223 mineurs bloqués sous terre après des frappes russes sur le réseau électrique",
+            "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-223-mineurs-bloques-sous-terre-apres-des-frappes-russes-sur-le-reseau-electrique-20261230",
+            "date": "2026-12-30"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : 223 mineurs bloqués sous terre après des frappes russes sur le réseau électrique",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-223-mineurs-bloques-sous-terre-apres-des-frappes-russes-sur-le-reseau-electrique-20261230",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "franceinfo — Guerre en Ukraine : Volodymyr Zelensky alerte sur une « attaque massive » russe avant la trêve du Nouvel An",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html",
+          "date": "2026-12-29"
+        }
+      ],
+      "publie_le": "2026-12-30T04:48:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-30-ukraine-coupure-mineurs.jpg",
+        "legende": "Une zone industrielle de Kryvyï Rih, grande ville minière du centre de l'Ukraine, en 2013 (photo d'illustration)",
+        "credit": "Photo : Tiia Monto / Wikimedia Commons",
+        "licence": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Kryvyi_Rih_view.jpg"
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-30-irak-al-awja-retour",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "positif": true,
+      "titre": "Irak : les habitants d'al-Awja, ville natale de Saddam Hussein, peuvent rentrer chez eux après douze ans",
+      "chapo": "Fermée à ses habitants depuis 2014, la ville est rouverte depuis début décembre. Le gouvernement a débloqué 16 millions de dollars, mais presque tout reste à reconstruire.",
+      "resume": "Ahmed, 31 ans, n'avait pas revu al-Awja depuis le 14 juin 2014. De sa maison, il ne reste que des murs noircis. Dans les décombres, il a retrouvé une salière en porcelaine : « Ça appartenait à ma mère. C'est la seule chose qui a survécu », a-t-il confié à RFI.\n\nAprès l'arrivée de l'État islamique, la ville avait été évacuée. Puis **plus personne n'a été autorisé à y entrer pendant douze ans**, rapporte RFI. Les Forces de mobilisation populaire, une coalition de groupes armés chiites, tenaient la zone, selon Al Jazeera.\n\nDébut décembre, le Premier ministre irakien, Ali al-Zaidi, a ordonné le retour des déplacés, puis s'est rendu dans le village avec les ministres de la Défense et de l'Intérieur, selon Al Jazeera. Il a annoncé le **retrait des brigades** qui tenaient la zone, rapporte RFI.\n\nLe gouvernement a alloué **25 milliards de dinars, environ 16 millions de dollars**, à la remise en état. Un élu de la province de Salah al-Din estime auprès d'Al Jazeera que cela ne suffira pas à réparer les maisons ; une commission évalue les dégâts, avec une indemnisation prévue plus tard.\n\nUn habitant, Naser al-Hajari, dit à Al Jazeera que les sept écoles, le centre médical et la plupart des routes sont détruits, et que beaucoup de maisons ont été utilisées par des combattants.",
+      "pour_comprendre": "Al-Awja, à environ 160 kilomètres au nord de Bagdad, est la ville natale de Saddam Hussein, dictateur irakien exécuté le 30 décembre 2006. Ses habitants, de la tribu de l'ancien dirigeant, ont été soupçonnés d'être ses soutiens, puis d'avoir rejoint Al-Qaïda et l'État islamique. Un avocat originaire de la ville répond à RFI : « Nous sommes des citoyens comme les autres ».",
+      "citations": [
+        {
+          "texte": "Ça appartenait à ma mère. C’est la seule chose qui a survécu.",
+          "auteur": "Ahmed, 31 ans, ancien habitant d'al-Awja",
+          "source": {
+            "nom": "RFI — Irak : les déplacés d'al-Awja enfin autorisés à rentrer dans leur village après 12 ans",
+            "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261229-irak-les-d%C3%A9plac%C3%A9s-d-al-awja-enfin-autoris%C3%A9s-%C3%A0-rentrer-dans-leur-village-apr%C3%A8s-12-ans",
+            "date": "2026-12-30"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "RFI — Irak : les déplacés d'al-Awja enfin autorisés à rentrer dans leur village après 12 ans",
+          "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261229-irak-les-d%C3%A9plac%C3%A9s-d-al-awja-enfin-autoris%C3%A9s-%C3%A0-rentrer-dans-leur-village-apr%C3%A8s-12-ans",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "Al Jazeera — Residents of Saddam Hussein's birthplace return home after long Iraq exile",
+          "url": "https://www.aljazeera.com/news/2026/12/10/residents-of-saddam-husseins-birthplace-return-home-after-long-iraq-exile",
+          "date": "2026-12-10"
+        }
+      ],
+      "publie_le": "2026-12-30T01:00:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-30-irak-al-awja-retour.jpg",
+        "legende": "Des volontaires aident une famille déplacée à rentrer chez elle, à Bagdad, en 2008 (photo d'illustration)",
+        "credit": "Photo : Sgt. 1st Class Brent Williams / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Rashid%27s_displaced_citizens_return_for_home_DVIDS117204.jpg"
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-29-ukraine-echange-700-prisonniers",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "positif": true,
+      "titre": "Ukraine et Russie s'accordent sur un nouvel échange de 700 prisonniers de guerre de chaque côté",
+      "chapo": "Kiev et Moscou ont validé les listes d'un échange « 700 contre 700 », prévu mercredi 30 décembre selon la partie ukrainienne. Il s'inscrit dans un accord de 3 404 prisonniers conclu sous médiation américaine.",
+      "resume": "Lundi 28 décembre au soir, le négociateur ukrainien Davyd Arakhamia a annoncé que les équipes de Kiev s'étaient entendues sur les listes d'un nouvel échange de prisonniers de guerre. « Bonne nouvelle », a-t-il dit : **l'échange aura lieu le 30 décembre**, et « 700 héros supplémentaires pourront ainsi fêter le Nouvel An chez eux », rapporte Le Figaro avec l'AFP.\n\nCôté russe, le député Chamsaïl Saraliev, membre du groupe de coordination parlementaire sur le conflit, a confirmé la formule **« 700 contre 700 »**. Moscou situe l'opération entre le 30 et le 31 décembre. Les messages publiés sur Telegram ne précisent ni les modalités, ni l'identité des personnes concernées.\n\nL'échange fait partie d'un accord portant sur **3 404 prisonniers au total**. Selon l'AFP, c'est le seul résultat tangible des derniers pourparlers entre Kiev et Moscou, menés sous médiation américaine.\n\nDeux échanges ont déjà eu lieu au Bélarus : 500 prisonniers de chaque camp le 15 décembre, puis 502 le 16 décembre, en présence des émissaires américains Steve Witkoff et Jared Kushner.\n\nLa guerre continue pendant ce temps. Volodymyr Zelensky accuse Moscou de préparer une attaque massive d'environ 70 missiles contre des infrastructures d'énergie et d'eau avant la trêve du Nouvel An, du 31 décembre au 2 janvier. Une autre trêve est prévue du 6 au 8 janvier, pour le Noël orthodoxe.",
+      "pour_comprendre": "Les échanges de prisonniers font partie des rares accords que Kiev et Moscou ont conclus depuis l'invasion russe à grande échelle de février 2022. Des milliers de soldats et de civils ont retrouvé leur pays de cette façon, selon l'AFP.\n\nL'échange annoncé n'a pas encore eu lieu : les deux camps ne donnent pas la même date, et l'identité des personnes concernées n'a pas été précisée. La trêve de Noël, de 48 heures, a été suivie d'attaques massives dès son expiration le vendredi 25 décembre au soir.",
+      "citations": [
+        {
+          "texte": "Bonne nouvelle : les négociateurs ukrainiens sont parvenus à s'entendre sur les listes en vue d'un échange de prisonniers",
+          "auteur": "Davyd Arakhamia, négociateur ukrainien",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine",
+            "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine-20261229",
+            "date": "2026-12-29"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine-20261229",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : trois morts dans des frappes russes, Zelensky alerte à l'approche de la trêve",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-trois-morts-dans-des-frappes-russes-zelensky-alerte-a-l-approche-de-la-treve-20261229",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "Le Monde — En direct, guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine",
+          "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine_6825724_3210.html",
+          "date": "2026-12-29"
+        }
+      ],
+      "publie_le": "2026-12-29T05:35:03+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-29-ukraine-echange-700-prisonniers.jpg",
+        "legende": "Des soldats ukrainiens libérés lors d'un échange de prisonniers avec la Russie, le 8 février 2024 (photo d'illustration)",
+        "credit": "Photo : Ministry of Internal Affairs of Ukraine / Wikimedia Commons",
+        "licence": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Exchange_of_captured_soldiers_between_Ukraine_and_Russia%2C_2024-02-08_(01).jpg"
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-30-coree-nord-crypto",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 3,
+      "titre": "La Corée du Sud accuse la Corée du Nord d'avoir volé un record de 7 milliards de dollars en cryptomonnaies en 2026",
+      "chapo": "Les services de renseignement sud-coréens attribuent l'essentiel de la somme au vol de la plateforme Binance en octobre. Pyongyang dément.",
+      "resume": "Les services de renseignement sud-coréens (NIS) estiment que la **Corée du Nord a volé 7 milliards de dollars** (9 300 milliards de wons) en cryptomonnaies à des entreprises étrangères en 2026, un record, a rapporté Al Jazeera. Le Figaro (avec Reuters) donne 6,52 milliards d'euros.\n\nLa majeure partie vient du **vol de la plateforme Binance, le 29 octobre**. Binance avait dit qu'environ 6,3 milliards de dollars avaient été dérobés ; le FBI, la police fédérale américaine, a attribué ce vol à des pirates liés à la Corée du Nord, selon Al Jazeera.\n\nSelon le NIS, Pyongyang utilise le piratage pour contourner les sanctions internationales et se procurer des devises. La Corée du Nord dément : Kim Yo Jong, sœur du dirigeant Kim Jong Un, a parlé d'une « rhétorique absurde » (traduction).\n\nLe NIS prévient aussi que les attaques assistées par intelligence artificielle vont progresser en 2027. En Corée du Sud, environ 70 % des cyberattaques ont visé des entreprises privées et 30 % des organismes publics, selon un haut responsable de la présidence cité par Al Jazeera.",
+      "pour_comprendre": "Une cryptomonnaie est une monnaie numérique, comme le bitcoin. Les plateformes d'échange la conservent pour leurs clients : un vol sur l'une d'elles peut porter sur des milliards. L'estimation vient des services sud-coréens, partie prenante dans le dossier ; la Corée du Nord la conteste.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Al Jazeera — North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+          "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "Le Figaro — La Corée du Nord a accumulé un butin record de 6,52 milliards d'euros de cryptomonnaies volées en 2026, selon les renseignements sud-coréens",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/la-coree-du-nord-a-accumule-un-butin-record-de-6-52-milliards-d-euros-de-cryptomonnaies-volees-en-2026-selon-les-renseignements-sud-coreens-20261229",
+          "date": "2026-12-29"
+        }
+      ],
+      "publie_le": "2026-12-30T05:59:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-30-coree-nord-crypto.jpg",
+        "legende": "Le centre de Pyongyang, capitale de la Corée du Nord, en 2019 (photo d'illustration)",
+        "credit": "Photo : Jan Engelhardt / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Pyongyang_Skyline_-_01.jpg"
+      },
+      "nouveau": true
+    }
+  ]
+}
