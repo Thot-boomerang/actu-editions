@@ -1,9 +1,384 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-31T11:36:57+01:00",
+  "genere_le": "2026-12-31T19:43:25+01:00",
   "fenetre_jours": null,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2026-12-31-cyberattaque-permis-france-titres",
+      "rubrique": "coulisses",
+      "importance": 2,
+      "titre": "Cyberattaques : un même auteur soupçonné, deux sites publics fermés trois jours",
+      "chapo": "Le parquet de Paris réunit quatre attaques dans une enquête commune : Assemblée nationale, Parcoursup, cadastre et France Titres. Le site des permis de conduire reste fermé.",
+      "resume": "Jeudi 31 décembre, **le parquet de Paris a réuni quatre cyberattaques dans une même enquête**, confiée à l'Office anti-cybercriminalité de la police. Il soupçonne un « même acteur malveillant » derrière les attaques visant l'Assemblée nationale, le cadastre, le site des permis de conduire et celui de Parcoursup, selon LCP (avec l'AFP).\n\nLe suspect, qui se fait appeler « 0xRuby », avait revendiqué les attaques contre l'Assemblée et le cadastre sur un forum. Les enquêteurs ont « confirmé » qu'elles avaient été commises par le même acteur, d'après le parquet.\n\nLe ministre de l'Intérieur, Laurent Nuñez, a annoncé que le site de France Titres (ex-ANTS) serait **fermé « pendant les trois prochains jours »** pour des vérifications. Le site de l'Agence nationale de traitement automatisé des infractions, qui gère les amendes, doit l'être aussi.\n\nLe matin du 31 décembre, le ministre disait n'avoir constaté aucune « exfiltration de données » ; un titre du Figaro (avec l'AFP) parle, lui, de « vol de données ».\n\nL'Assemblée nationale a porté plainte. Elle indique que l'attaque, dans la nuit du 29 au 30 décembre, a touché son site principal et celui consacré aux élections législatives, pas ses outils de travail. Elle reconnaît que **des données de visiteurs ont pu être compromises** ; selon elle, aucune information sensible sur les députés n'a été dérobée.\n\nLe Premier ministre, Sébastien Lecornu, a évoqué mercredi 30 décembre une vague d'attaques « d'une ampleur et d'une intensité sans précédent », en mettant en cause l'intelligence artificielle. Il fixera dès janvier des priorités de cybersécurité à chaque ministre.",
+      "pour_comprendre": "France Titres est l'agence publique qui gère les titres officiels : permis de conduire, cartes grises, passeports. Un site « fermé » le temps de vérifier qu'aucune donnée n'a été volée ne veut pas dire que des données l'ont été.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "LCP (avec l'AFP) — Cyberattaques : les enquêteurs sur la piste d'un auteur commun, deux sites publics temporairement fermés",
+          "url": "https://lcp.fr/actualites/cyberattaques-les-enqueteurs-sur-la-piste-d-un-auteur-commun-deux-sites-publics",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "LCP — Piratage du site de l'Assemblée nationale : l'institution porte plainte, une enquête ouverte",
+          "url": "https://lcp.fr/actualites/piratage-du-site-de-l-assemblee-nationale-l-institution-porte-plainte-une-enquete",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Cyberattaque : le site de traitement des permis de conduire suspendu préventivement",
+          "url": "https://www.lefigaro.fr/actualite-france/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-laurent-nunez-20261231",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "France 24 — Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Nuñez",
+          "url": "https://www.france24.com/fr/france/20261231-cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-pr%C3%A9ventivement-annonce-nu%C3%B1ez",
+          "date": "2026-12-31"
+        }
+      ],
+      "publie_le": "2026-12-31T19:02:09+01:00",
+      "nouveau": false,
+      "edition_id": "2026-12-31-1955",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-31-macron-derniers-voeux",
+      "rubrique": "discours",
+      "importance": 2,
+      "titre": "Emmanuel Macron s'apprête à prononcer ses derniers vœux de président",
+      "chapo": "Jeudi 31 décembre à 20 heures, le chef de l'État s'adresse une dernière fois aux Français pour le Nouvel An. Il ne peut pas se représenter en 2027 après deux mandats consécutifs.",
+      "resume": "**Jeudi 31 décembre à 20 heures**, Emmanuel Macron doit prononcer ses derniers vœux du Nouvel An en tant que président de la République, selon franceinfo. Un proche du chef de l'État dit à la chaîne que ce sera « forcément un peu particulier car les derniers [vœux] d'une époque ».\n\nSon entourage annonce un discours tourné vers l'avenir : il « sera dans l'action et la projection plus que dans la contemplation ». Parmi les chantiers à boucler cités par franceinfo : l'interdiction des réseaux sociaux aux moins de 15 ans et les négociations sur le futur budget de l'Union européenne.\n\nL'élection approche : **le premier tour de la présidentielle est fixé au 11 avril**. Le président s'est fixé un rôle de « garant » du débat démocratique pendant la campagne, selon franceinfo.\n\nJeudi 31 décembre, il a aussi publié sur X une vidéo d'un peu plus d'une minute, « C'était 2026 », accompagnée du message « La France est toujours plus forte lorsqu'elle croit en elle-même ». Le montage enchaîne des images de l'année écoulée, décrit 20 Minutes : visites, armée, rencontres diplomatiques, victoire du PSG en Ligue des champions.\n\nInterrogé par le magazine Variety sur un éventuel retour en 2032 ou plus tard, il a répondu : « Je n'exclus rien », « la vie est inventive », rapporte franceinfo. Son mandat s'achève en mai 2027.",
+      "pour_comprendre": "Les vœux du 31 décembre sont un rendez-vous télévisé traditionnel du président, institué par le général de Gaulle en 1960. Emmanuel Macron, 49 ans, ne peut pas se représenter en 2027 après deux mandats consécutifs. Avant lui, François Mitterrand en 1994 et Jacques Chirac en 2006 ont prononcé leurs derniers vœux dans la même situation, selon franceinfo.",
+      "citations": [
+        {
+          "texte": "Je n'exclus rien",
+          "auteur": "Emmanuel Macron, au magazine Variety",
+          "source": {
+            "nom": "franceinfo — Direct. « Il sera dans l'action » : suivez les derniers vœux du Nouvel An d'Emmanuel Macron",
+            "url": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html",
+            "date": "2026-12-31"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Direct. « Il sera dans l'action » : suivez les derniers vœux du Nouvel An d'Emmanuel Macron",
+          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "20 Minutes — Dans un clip sur X, Emmanuel Macron met en scène ce qu'il retient de l'année 2026",
+          "url": "https://www.20minutes.fr/politique/assemblee_nationale/4272919-20261231-clip-x-emmanuel-macron-met-scene-retient-annee-2026",
+          "date": "2026-12-31"
+        }
+      ],
+      "publie_le": "2026-12-31T19:01:00+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-31-1955",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-31-panama-martinelli-condamne",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 3,
+      "titre": "Panama : l'ancien président Ricardo Martinelli condamné à 10 ans de prison dans l'affaire Odebrecht",
+      "chapo": "Un tribunal panaméen l'a condamné pour blanchiment d'argent. Ricardo Martinelli maintient son innocence ; il ne devrait pas purger sa peine en personne.",
+      "resume": "**Dix ans de prison** pour blanchiment d'argent : un tribunal panaméen a condamné l'ancien président Ricardo Martinelli, 74 ans, qui a dirigé le pays de 2009 à 2014, dans l'affaire Odebrecht, selon Al Jazeera. Dix autres personnes sont condamnées, dont quatre anciens ministres, à des peines de 53 à 128 mois.\n\nIl doit aussi payer une amende de 11,2 millions de dollars. Les procureurs affirment qu'il compte parmi ceux qui ont reçu des pots-de-vin d'Odebrecht : **environ 59 millions de dollars de paiements** entre 2010 et 2019, pour obtenir des chantiers publics.\n\nRicardo Martinelli, qui a demandé l'asile en Colombie en 2025, ne devrait pas purger sa peine en personne. Dans une vidéo publiée après la décision, il déclare qu'il est innocent.\n\nIl avait déjà été condamné à dix ans de prison en 2023 dans une autre affaire de blanchiment, liée à l'achat d'un groupe de médias. L'ancien président Juan Carlos Varela et deux fils de Ricardo Martinelli sont aussi poursuivis dans l'affaire Odebrecht, lors d'un procès séparé devant la Cour suprême dont la date n'est pas fixée.",
+      "pour_comprendre": "Odebrecht est un géant brésilien du bâtiment, devenu Novonor. Il a reconnu avoir versé des pots-de-vin pour obtenir de grands chantiers publics en Amérique latine. Des enquêtes ont aussi eu lieu au Pérou, au Guatemala et en Équateur, selon Al Jazeera.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+          "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "RFI — Affaire Odebrecht : l'ex-président panaméen Ricardo Martinelli condamné à dix ans de prison",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-affaire-odebrecht-l-ex-pr%C3%A9sident-panam%C3%A9en-ricardo-martinelli-condamn%C3%A9-%C3%A0-10-ans-de-prison",
+          "date": "2026-12-31"
+        }
+      ],
+      "publie_le": "2026-12-31T17:58:52+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Panama",
+        "lat": 8.98,
+        "lon": -79.52,
+        "zoom": 7
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-31-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-31-cachemire-avalanche-gurez",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 2,
+      "titre": "Cachemire indien : au moins 28 morts dans une avalanche, des dizaines de disparus",
+      "chapo": "Les bilans divergent selon les sources, de 28 à 65 morts. Un village de la vallée de Gurez a été enseveli et les secours peinent à l'atteindre.",
+      "resume": "Jeudi 31 décembre, **les bilans divergent** après l'avalanche qui a enseveli un village de la vallée de Gurez. L'AFP, reprise par 20 Minutes, compte au moins 28 morts et 60 disparus. La BBC écrit « au moins 31 morts » et 25 disparus (traduction). Le Monde titre sur au moins 65 morts, selon le ministre indien des sciences.\n\nLe chef de l'exécutif du Cachemire indien, Omar Abdullah, estime que le bilan pourrait atteindre **environ 60 morts**. Le député local, Nazir Ahmad Khan, a dit à la chaîne NDTV que « le village entier a été enseveli ». Un enfant a été sauvé vivant, selon la BBC.\n\nLes secours sont ralentis : routes bloquées, communications coupées, neige qui empêche les hélicoptères de se poser. Des équipes progressent à pied. Les autorités redoutent d'autres avalanches ; 233 personnes ont été évacuées d'autres zones de la vallée, selon la BBC.\n\nLa date exacte n'est pas établie : l'AFP situe l'avalanche le 27 décembre, tandis que, selon la BBC, les autorités ne savent pas quand elle a eu lieu, la coupure des communications ayant retardé l'information.\n\nLa région subit depuis le 25 décembre **sa pire tempête hivernale depuis plus d'un demi-siècle**. Avant l'avalanche, 30 personnes étaient mortes selon l'AFP, 23 selon la BBC.",
+      "pour_comprendre": "Le Cachemire est une région himalayenne disputée entre l'Inde et le Pakistan. Gurez est une vallée de montagne proche de la frontière, très isolée en hiver. Le service météo local relie la tempête à une perturbation venue de la mer d'Arabie.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "BBC — At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "20 Minutes (avec l'AFP) — Inde : au moins 28 morts et une soixantaine de disparus après une avalanche au Cachemire",
+          "url": "https://www.20minutes.fr/monde/4272900-20261231-inde-moins-28-morts-soixantaine-disparus-apres-avalanche-enseveli-village-entier-cachemire",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Le Monde — Avalanche dans le Cachemire : au moins 65 personnes sont mortes, selon le ministre des sciences indien",
+          "url": "https://www.lemonde.fr/planete/article/2026/12/31/avalanche-dans-le-cachemire-au-moins-65-personnes-sont-mortes-selon-le-ministre-des-sciences-indien_6826978_3244.html",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Cachemire indien : au moins 60 personnes auraient péri dans une avalanche",
+          "url": "https://www.lefigaro.fr/international/cachemire-indien-au-moins-60-personnes-auraient-peri-dans-une-avalanche-20261231",
+          "date": "2026-12-31"
+        }
+      ],
+      "publie_le": "2026-12-31T17:53:00+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Vallée de Gurez, Cachemire indien",
+        "lat": 34.63,
+        "lon": 74.83,
+        "zoom": 8
+      },
+      "nouveau": false,
+      "edition_id": "2026-12-31-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-28-cuba-frappes-americaines",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 1,
+      "titre": "Cuba : l'ambassade américaine suggère à ses ressortissants de quitter l'île",
+      "chapo": "Deux jours après les frappes sur le port de La Havane, Washington demande aux Américains de limiter leurs sorties. L'opposant Manuel Cuesta Morua, arrêté après les frappes, a été libéré.",
+      "resume": "Mercredi 30 décembre, **l'ambassade des États-Unis à La Havane a publié une alerte** sur X, deux jours après les frappes américaines : elle suggère à ses ressortissants d'envisager de quitter Cuba, selon franceinfo.\n\nElle leur demande aussi de limiter leur visibilité dans les lieux publics et d'envisager de rester chez eux, en jugeant la situation sécuritaire complexe et susceptible d'évoluer rapidement. Donald Trump dit toujours qu'il décidera « au cours des prochaines semaines » d'une éventuelle opération.\n\nJeudi 31 décembre, l'organisation qu'il préside a annoncé que **l'opposant Manuel Cuesta Morua avait été libéré** mercredi 30 décembre vers 14 heures, après 57 heures en cellule, selon 20 Minutes (avec l'AFP). Il avait été arrêté lundi 28 décembre à La Havane, peu après les frappes.\n\nIl est assigné à résidence et doit payer une amende de 7 000 pesos. Il est accusé d'« incitation à commettre des infractions », selon son organisation. Au moins sept opposants ont été arrêtés depuis les frappes, d'après les ONG Cubalex et Justicia 11J. Amnesty International a réclamé leur libération « immédiate et sans condition ».\n\nLe président cubain, Miguel Díaz-Canel, assure que son pays ne va pas « s'agenouiller devant l'empire » américain, selon 20 Minutes.",
+      "pour_comprendre": "Cuba est une île communiste des Caraïbes, à 145 kilomètres de la Floride. Les États-Unis y appliquent un embargo depuis des décennies et réclament depuis des semaines le départ du gouvernement.\n\nWashington impose aussi depuis janvier un blocus pétrolier contre La Havane, qui a aggravé la crise économique et énergétique de l'île, selon l'AFP. Les importations de pétrole cubaines sont déjà à l'arrêt, d'après la plateforme de suivi maritime Kpler.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela"
+      ],
+      "sources": [
+        {
+          "nom": "20 Minutes — Cuba : Manuel Cuesta, figure de l'opposition sur l'île, a été libéré deux jours après son arrestation",
+          "url": "https://www.20minutes.fr/monde/4272964-20261231-cuba-manuel-cuesta-figure-opposition-ile-libere-deux-jours-apres-arrestation",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "20 Minutes — Cuba ne va pas « s'agenouiller devant l'empire » américain, insiste son président",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4272913-20261231-cuba-va-agenouiller-devant-empire-americain-insiste-president",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "franceinfo — Direct. Frappes américaines à Cuba : les États-Unis suggèrent à leurs ressortissants de quitter l'île",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-d-envisager-de-quitter-l-ile_8350964.html",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Sous le feu des critiques, Donald Trump se félicite des «discussions extrêmement bonnes» avec Cuba",
+          "url": "https://www.lefigaro.fr/international/donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-cuba-20261230",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "BBC — Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Frappes à Cuba : Washington invoque une «menace militaire» pour justifier l'intervention américaine à l'ONU",
+          "url": "https://www.lefigaro.fr/international/frappes-a-cuba-washington-invoque-une-menace-militaire-pour-justifier-l-intervention-americaine-a-l-onu-20261229",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "franceinfo — Direct. Frappes américaines à Cuba : le Conseil de sécurité de l'ONU se réunit mardi après-midi",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "franceinfo — Cuba : le chef de la diplomatie déclare « la rupture de la relation diplomatique avec les États-Unis »",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-le-chef-de-la-diplomatie-declare-la-rupture-de-la-relation-diplomatique-avec-les-etats-unis_8347661.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "franceinfo — Frappes américaines sur Cuba : la France soutient la tenue d'une réunion d'urgence du Conseil de sécurité des Nations unies",
+          "url": "https://www.franceinfo.fr/monde/cuba/info-franceinfo-cuba-la-france-soutient-la-tenue-d-une-reunion-d-urgence-du-conseil-de-securite-des-nations-unies_8347559.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Le Figaro — « Une courte période » pour négocier, attaque « dévastatrice » en cas de riposte… Ce qu'il faut retenir de la conférence de presse de Donald Trump sur Cuba",
+          "url": "https://www.lefigaro.fr/international/une-courte-periode-pour-negocier-attaque-devastatrice-en-cas-de-riposte-ce-qu-il-faut-retenir-de-la-conference-de-presse-de-donald-trump-sur-cuba-20261228",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Al Jazeera — Did Cuba's missiles, drones really pose a threat to the US?",
+          "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us",
+          "date": "2026-12-28"
+        }
+      ],
+      "publie_le": "2026-12-31T17:42:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-cuba-frappes-americaines.jpg",
+        "legende": "Des bateaux dans le port de La Havane, en 2015 (photo d'illustration)",
+        "credit": "Photo : Kate Perez / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Boats_in_Havana_Harbor%2C_Cuba.jpg"
+      },
+      "nouveau": false,
+      "edition_id": "2026-12-31-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-31-ukraine-treve-nouvel-an",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Ukraine : la trêve du Nouvel An globalement respectée, un enfant tué à Kharkiv",
+      "chapo": "Le cessez-le-feu de 48 heures tient, malgré des accusations de violations des deux côtés. Un enfant est mort dans une frappe de drone russe à Kharkiv, selon le maire.",
+      "resume": "La trêve de 48 heures est entrée en vigueur **mercredi 30 décembre à 23 h**, heure de Paris, et doit durer jusqu'au soir du 1er janvier, selon la BBC. Elle semble globalement tenir, malgré des accusations de violations de part et d'autre.\n\nJeudi 31 décembre, **un enfant a été tué à Kharkiv** par une frappe de drone russe, a indiqué le maire, Igor Terekhov. Le père, qui conduisait, et un autre enfant sont blessés. Une seconde frappe a suivi dans le même quartier, selon Le Figaro (avec l'AFP). La BBC parle d'un garçon de 16 ans.\n\nLe ministère russe de la Défense dit avoir recensé « 420 violations » de la trêve par l'armée ukrainienne. Il note quand même une « diminution de l'intensité des tirs » sur la ligne de front, selon franceinfo.\n\nUn échange de **350 prisonniers de guerre de chaque camp** a eu lieu jeudi 31 décembre, après celui du 30 décembre, d'après franceinfo.\n\nC'est la deuxième des trois trêves de 48 heures prévues pour les fêtes. La troisième est fixée les 6 et 7 janvier, pour Noël orthodoxe, selon la BBC. Après un appel entre Donald Trump et Vladimir Poutine, le Kremlin évoque des pourparlers de paix en janvier à Abou Dhabi.",
+      "pour_comprendre": "La guerre a commencé en février 2022, avec l'invasion de l'Ukraine par la Russie. Plusieurs trêves courtes ont été conclues pour les fêtes, avec la médiation des États-Unis.\n\nLa première, les 24 et 25 décembre, a tenu sans violation majeure, selon la BBC. Des habitants interrogés par la chaîne doutent de leur utilité : les attaques reprennent dès qu'elles se terminent.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — Russia-Ukraine war: New year ceasefire appears to hold",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Ukraine : un enfant tué à Kharkiv dans une frappe russe en pleine trêve du Nouvel An, selon le maire",
+          "url": "https://www.lefigaro.fr/international/ukraine-un-enfant-tue-a-kharkiv-dans-une-frappe-russe-en-pleine-treve-du-nouvel-an-selon-le-maire-20261231",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "franceinfo — Guerre en Ukraine : un enfant tué dans des frappes de drones russes à Kharkiv pendant la trêve",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-enfant-tue-dans-des-frappes-de-drones-russes-a-kharkiv-pendant-la-treve_8351393.html",
+          "date": "2026-12-31"
+        }
+      ],
+      "publie_le": "2026-12-31T14:48:38+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-31-ukraine-treve-nouvel-an.jpg",
+        "legende": "Le monument aux droits de Magdebourg et le pont du Parc, à Kyiv, en hiver, en 2021 (photo d'illustration)",
+        "credit": "Photo : Moahim / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:WLM_-_2021_-_Kyiv_-_02.jpg"
+      },
+      "nouveau": false,
+      "edition_id": "2026-12-31-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-31-le-pen-financement-campagne",
+      "rubrique": "coulisses",
+      "importance": 2,
+      "titre": "Présidentielle : Marine Le Pen n'a toujours pas de prêt bancaire pour sa campagne",
+      "chapo": "Le trésorier du Rassemblement national a écrit à plusieurs dizaines de banques, selon Le Monde. Il cherche 10,7 millions d'euros pour la candidate.",
+      "resume": "Dans un courrier daté du 21 décembre, adressé à **plusieurs dizaines de banques françaises**, le trésorier du Rassemblement national (RN), Kévin Pfeffer, écrit que Marine Le Pen « ne dispose toujours pas du financement bancaire nécessaire à sa campagne électorale ». Le Monde en a obtenu une copie, rapporte 20 Minutes.\n\nLe montant demandé est de **10 691 775 euros**, soit le plafond du remboursement public auquel peut prétendre un candidat qui accède au second tour. Le RN met en avant des scores de la candidate « généralement compris entre 30 % et 35 % » dans les enquêtes d'opinion, selon le courrier.\n\nLe parti propose de se porter garant si le remboursement de l'État ne suffisait pas, en s'appuyant sur des recettes prévues de 21 millions d'euros en 2027. Le courrier précise qu'un prêt ne serait pas « un quelconque soutien à ses idées ou à son programme ».\n\nLe 10 novembre, Kévin Pfeffer avait indiqué que **deux banques européennes** avaient donné leur accord de principe pour 10,6 millions d'euros. La signature espérée avant la fin du mois n'a pas eu lieu.\n\nSelon Le Monde, les banques redoutent des conséquences commerciales, des clients ayant manifesté leur opposition pendant l'été. Elles pèsent aussi la condamnation en appel de Marine Le Pen pour détournement de fonds publics, contre laquelle elle forme un pourvoi en cassation. Le gouvernement a refusé d'accorder une garantie de l'État. En attendant, le RN avance les dépenses sur sa trésorerie.",
+      "pour_comprendre": "Les candidats avancent leurs frais de campagne, que l'État rembourse ensuite en partie, selon leur résultat. Le RN cherche un prêt bancaire pour financer celle de Marine Le Pen. **Le premier tour de la présidentielle est fixé au 11 avril 2027**, selon franceinfo.",
+      "citations": [
+        {
+          "texte": "ne dispose toujours pas du financement bancaire nécessaire à sa campagne électorale",
+          "auteur": "Kévin Pfeffer, trésorier du Rassemblement national, dans un courrier aux banques du 21 décembre",
+          "source": {
+            "nom": "20 Minutes — Présidentielle 2027 : toujours pas de financement pour la campagne de Marine Le Pen",
+            "url": "https://www.20minutes.fr/politique/4272942-20261231-presidentielle-2027-toujours-financement-campagne-marine-pen",
+            "date": "2026-12-31"
+          }
+        }
+      ],
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Présidentielle 2027 : toujours pas de financement pour la campagne de Marine Le Pen",
+          "url": "https://www.20minutes.fr/politique/4272942-20261231-presidentielle-2027-toujours-financement-campagne-marine-pen",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Le Monde — Présidentielle 2027 : Marine Le Pen n'a toujours pas décroché d'emprunt bancaire pour financer sa campagne",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/31/presidentielle-2027-marine-le-pen-n-a-toujours-pas-decroche-d-emprunt-bancaire-pour-financer-sa-campagne_6826981_3234.html",
+          "date": "2026-12-31"
+        }
+      ],
+      "publie_le": "2026-12-31T14:00:00+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-31-1955",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-31-ukraine-echange-350-prisonniers",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 3,
+      "positif": true,
+      "titre": "Ukraine et Russie : nouvel échange de 350 prisonniers de guerre de chaque camp",
+      "chapo": "Les soldats libérés rentrent chez eux jeudi 31 décembre. L'échange s'inscrit dans un accord portant sur 3 404 prisonniers, conclu à Abou Dhabi en novembre.",
+      "resume": "**350 militaires russes et 350 prisonniers ukrainiens** ont été échangés jeudi 31 décembre, a fait savoir le ministère russe de la Défense, selon franceinfo. Volodymyr Zelensky, président de l'Ukraine, a dit que « 350 de nos défenseurs sont de retour en Ukraine et seront chez eux pour le Nouvel An et le début de 2027 ».\n\nCet échange suit celui de mercredi 30 décembre. La BBC parle de 700 prisonniers de guerre libérés jeudi 31 décembre et le présente comme l'achèvement du plus grand échange réalisé jusqu'ici.\n\nIl s'inscrit dans un accord portant sur **3 404 prisonniers de guerre**, conclu en novembre à Abou Dhabi lors de pourparlers entre Kiev et Moscou sous l'égide de Washington. Plusieurs étapes ont déjà eu lieu à la mi-décembre, selon franceinfo.\n\nLa portée reste limitée : franceinfo note qu'« aucun progrès n'a été réalisé vers un cessez-le-feu durable ou un accord mettant fin à la guerre ».",
+      "pour_comprendre": "Un prisonnier de guerre est un soldat capturé par l'armée adverse. Les deux pays négocient les échanges, ici avec la médiation des États-Unis. Chaque libération permet à des familles de retrouver un proche.",
+      "citations": [
+        {
+          "texte": "aucun progrès n'a été réalisé vers un cessez-le-feu durable ou un accord mettant fin à la guerre",
+          "auteur": "franceinfo",
+          "source": {
+            "nom": "franceinfo — La Russie et l'Ukraine ont procédé à un nouvel échange de 350 prisonniers de guerre de chaque camp",
+            "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-dit-avoir-de-nouveau-echange-avec-l-ukraine-350-prisonniers-de-guerre-de-chaque-camp_8351165.html",
+            "date": "2026-12-31"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — La Russie et l'Ukraine ont procédé à un nouvel échange de 350 prisonniers de guerre de chaque camp",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-dit-avoir-de-nouveau-echange-avec-l-ukraine-350-prisonniers-de-guerre-de-chaque-camp_8351165.html",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "BBC — Russia-Ukraine war: New year ceasefire appears to hold",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+          "date": "2026-12-31"
+        }
+      ],
+      "publie_le": "2026-12-31T11:32:36+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Ukraine",
+        "lat": 49.0,
+        "lon": 31.5,
+        "zoom": 5
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-31-1955",
+      "partie": "monde"
+    },
     {
       "id": "2026-12-31-iran-nouvelles-frappes",
       "rubrique": "monde",
@@ -56,228 +431,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:Mar-A-Lago%2C_Palm_Beach%2C_Florida%2C_United_States_-_Exterior%2C_March_1999.jpg"
       },
       "nouveau": false,
-      "edition_id": "2026-12-31-1155",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-31-cyberattaque-permis-france-titres",
-      "rubrique": "coulisses",
-      "importance": 2,
-      "titre": "Cyberattaque : le site de demande de permis de conduire suspendu par précaution",
-      "chapo": "Une intrusion a été détectée dans le système de France Titres, selon le ministre de l'Intérieur. Laurent Nuñez affirme qu'aucune donnée n'a été extraite.",
-      "resume": "Mercredi 30 décembre au soir, **le site des permis de conduire a été suspendu**, à titre préventif, après une suspicion de cyberattaque. Le ministre de l'Intérieur, Laurent Nuñez, l'a annoncé jeudi 31 décembre sur BFMTV.\n\n« Nous avons eu une intrusion dans le système de France Titres », a-t-il dit. Selon lui, il n'y a pas eu « exfiltration de données », c'est-à-dire de vol d'informations. Des vérifications sont en cours pour en connaître l'origine et l'ampleur.\n\nLe ministre dit faire face à « une vague de cyberattaques sans précédent, en France et partout en Europe ». Il évoque des actes malveillants, de la cybercriminalité ou des ingérences étrangères. Sa règle : « Dès qu'il y a le moindre doute, on bloque les systèmes ».\n\nCette annonce suit le piratage des sites de l'Assemblée nationale et des élections législatives, révélé mardi 29 décembre selon franceinfo. Le Premier ministre, Sébastien Lecornu, a promis d'**accélérer la sécurisation des sites de l'État**.",
-      "pour_comprendre": "France Titres est l'agence publique qui gère les titres officiels : permis de conduire, cartes grises, passeports. Un site « suspendu » est fermé le temps de vérifier qu'aucune donnée n'a été volée.",
-      "citations": [
-        {
-          "texte": "Nous avons eu une intrusion dans le système de France Titres",
-          "auteur": "Laurent Nuñez, ministre de l'Intérieur",
-          "source": {
-            "nom": "Le Figaro (avec AFP) — Cyberattaque : le site de traitement des permis de conduire suspendu préventivement",
-            "url": "https://www.lefigaro.fr/actualite-france/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-laurent-nunez-20261231",
-            "date": "2026-12-31"
-          }
-        }
-      ],
-      "candidats": [],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "Le Figaro (avec AFP) — Cyberattaque : le site de traitement des permis de conduire suspendu préventivement",
-          "url": "https://www.lefigaro.fr/actualite-france/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-laurent-nunez-20261231",
-          "date": "2026-12-31"
-        },
-        {
-          "nom": "France 24 — Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Nuñez",
-          "url": "https://www.france24.com/fr/france/20261231-cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-pr%C3%A9ventivement-annonce-nu%C3%B1ez",
-          "date": "2026-12-31"
-        }
-      ],
-      "publie_le": "2026-12-31T10:00:00+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-31-1155",
-      "partie": "presidentielle"
-    },
-    {
-      "id": "2026-12-31-cachemire-avalanche-gurez",
-      "rubrique": "monde",
-      "region": "Asie",
-      "importance": 2,
-      "titre": "Cachemire indien : jusqu'à 60 morts dans une avalanche, selon les autorités",
-      "chapo": "Un village de la vallée de Gurez a été enseveli. Le bilan n'est pas confirmé et les secours peinent à atteindre les lieux, après la pire tempête hivernale depuis plus d'un demi-siècle.",
-      "resume": "« Le bilan de l'avalanche reste à établir, mais tout indique qu'il sera **d'environ 60 morts**. » Jeudi 31 décembre, le chef de l'exécutif du Cachemire indien, Omar Abdullah, a annoncé sur X cette estimation provisoire pour le village de Gurez, selon Le Figaro (avec l'AFP).\n\nLe député local, Nazir Ahmad Khan, a dit à la chaîne NDTV que **« le village entier a été enseveli »** et qu'on ignorait s'il y avait des survivants. La BBC écrit que des dizaines de personnes sont redoutées mortes et que la presse locale évoque des dizaines de corps déjà retrouvés.\n\nLes secours sont ralentis : routes bloquées, communications coupées, hélicoptères qui ne peuvent pas se poser. Des équipes à pied tentent de rejoindre le village, selon la police citée par la BBC. Les deux médias ne donnent pas le même jour pour l'avalanche : dimanche 27 décembre selon l'AFP, jeudi 31 décembre selon la BBC.\n\nLa région subit depuis le 25 décembre **sa pire tempête hivernale depuis plus de cinquante ans**. Avant cette avalanche, au moins 30 personnes étaient mortes, des dizaines de milliers d'habitants et de touristes sont bloqués.",
-      "pour_comprendre": "Le Cachemire est une région himalayenne disputée entre l'Inde et le Pakistan. Gurez est une vallée de montagne proche de la frontière, très isolée en hiver. Le service météo local relie la tempête à une perturbation venue de la mer d'Arabie.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "Le Figaro (avec AFP) — Cachemire indien : au moins 60 personnes auraient péri dans une avalanche",
-          "url": "https://www.lefigaro.fr/international/cachemire-indien-au-moins-60-personnes-auraient-peri-dans-une-avalanche-20261231",
-          "date": "2026-12-31"
-        },
-        {
-          "nom": "BBC — Dozens feared dead after avalanche buries Kashmir village",
-          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
-          "date": "2026-12-31"
-        }
-      ],
-      "publie_le": "2026-12-31T09:48:29+01:00",
-      "image": {
-        "type": "carte",
-        "lieu": "Vallée de Gurez, Cachemire indien",
-        "lat": 34.63,
-        "lon": 74.83,
-        "zoom": 8
-      },
-      "nouveau": true,
-      "edition_id": "2026-12-31-1155",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-28-cuba-frappes-americaines",
-      "rubrique": "monde",
-      "region": "Amériques",
-      "importance": 1,
-      "titre": "Cuba : l'ambassade américaine suggère à ses ressortissants de quitter l'île",
-      "chapo": "Deux jours après les frappes sur le port de La Havane, Washington demande aux Américains de limiter leurs sorties. Donald Trump dit toujours qu'il décidera « au cours des prochaines semaines » d'une éventuelle opération.",
-      "resume": "« Les citoyens américains devraient également envisager de quitter Cuba. » Mercredi 30 décembre, **l'ambassade des États-Unis à La Havane a publié cette alerte** sur X, deux jours après les frappes américaines, selon franceinfo.\n\nElle demande aussi à ses ressortissants de « limiter leur visibilité dans les lieux publics » et d'« envisager de rester chez eux ». Selon l'ambassade, « la situation en matière de sécurité à Cuba est complexe et peut évoluer rapidement ».\n\n« Les citoyens américains devraient également envisager de quitter Cuba. » Mercredi 30 décembre, **l'ambassade des États-Unis à La Havane a publié cette alerte** sur X, deux jours après les frappes américaines, selon franceinfo.\n\nElle demande aussi à ses ressortissants de « limiter leur visibilité dans les lieux publics » et d'« envisager de rester chez eux ». Selon l'ambassade, « la situation en matière de sécurité à Cuba est complexe et peut évoluer rapidement ».\n\n« Les citoyens américains devraient également envisager de quitter Cuba. » Mercredi 30 décembre, **l'ambassade des États-Unis à La Havane a publié cette alerte** sur X, deux jours après les frappes américaines, selon franceinfo.",
-      "pour_comprendre": "Cuba est une île communiste des Caraïbes, à 145 kilomètres de la Floride. Les États-Unis y appliquent un embargo depuis des décennies et réclament depuis des semaines le départ du gouvernement.\n\nWashington impose aussi depuis janvier un blocus pétrolier contre La Havane, qui a aggravé la crise économique et énergétique de l'île, selon l'AFP. Les importations de pétrole cubaines sont déjà à l'arrêt, d'après la plateforme de suivi maritime Kpler.",
-      "citations": [
-        {
-          "texte": "Les citoyens américains devraient également envisager de quitter Cuba",
-          "auteur": "ambassade des États-Unis à Cuba, sur X",
-          "source": {
-            "nom": "franceinfo — Direct. Frappes américaines à Cuba : les États-Unis suggèrent à leurs ressortissants de quitter l'île",
-            "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-d-envisager-de-quitter-l-ile_8350964.html",
-            "date": "2026-12-31"
-          }
-        },
-        {
-          "texte": "Les citoyens américains devraient également envisager de quitter Cuba",
-          "auteur": "ambassade des États-Unis à Cuba, sur X",
-          "source": {
-            "nom": "franceinfo — Direct. Frappes américaines à Cuba : les États-Unis suggèrent à leurs ressortissants de quitter l'île",
-            "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-d-envisager-de-quitter-l-ile_8350964.html",
-            "date": "2026-12-31"
-          }
-        }
-      ],
-      "candidats": [],
-      "dossiers": [
-        "cuba-venezuela"
-      ],
-      "sources": [
-        {
-          "nom": "franceinfo — Direct. Frappes américaines à Cuba : les États-Unis suggèrent à leurs ressortissants de quitter l'île",
-          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-d-envisager-de-quitter-l-ile_8350964.html",
-          "date": "2026-12-31"
-        },
-        {
-          "nom": "franceinfo — Direct. Frappes américaines à Cuba : les États-Unis suggèrent à leurs ressortissants de quitter l'île",
-          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-d-envisager-de-quitter-l-ile_8350964.html",
-          "date": "2026-12-31"
-        },
-        {
-          "nom": "franceinfo — Direct. Frappes américaines à Cuba : les États-Unis suggèrent à leurs ressortissants de quitter l'île",
-          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-de-quitter-l-ile",
-          "date": "2026-12-31"
-        },
-        {
-          "nom": "franceinfo — Direct. Frappes américaines à Cuba : les États-Unis suggèrent à leurs ressortissants de quitter l'île",
-          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-de-quitter-l-ile",
-          "date": "2026-12-31"
-        },
-        {
-          "nom": "Le Figaro (avec AFP) — Sous le feu des critiques, Donald Trump se félicite des «discussions extrêmement bonnes» avec Cuba",
-          "url": "https://www.lefigaro.fr/international/donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-cuba-20261230",
-          "date": "2026-12-30"
-        },
-        {
-          "nom": "BBC — Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
-          "date": "2026-12-29"
-        },
-        {
-          "nom": "Le Figaro (avec AFP) — Frappes à Cuba : Washington invoque une «menace militaire» pour justifier l'intervention américaine à l'ONU",
-          "url": "https://www.lefigaro.fr/international/frappes-a-cuba-washington-invoque-une-menace-militaire-pour-justifier-l-intervention-americaine-a-l-onu-20261229",
-          "date": "2026-12-29"
-        },
-        {
-          "nom": "franceinfo — Direct. Frappes américaines à Cuba : le Conseil de sécurité de l'ONU se réunit mardi après-midi",
-          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html",
-          "date": "2026-12-29"
-        },
-        {
-          "nom": "franceinfo — Cuba : le chef de la diplomatie déclare « la rupture de la relation diplomatique avec les États-Unis »",
-          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-le-chef-de-la-diplomatie-declare-la-rupture-de-la-relation-diplomatique-avec-les-etats-unis_8347661.html",
-          "date": "2026-12-28"
-        },
-        {
-          "nom": "franceinfo — Frappes américaines sur Cuba : la France soutient la tenue d'une réunion d'urgence du Conseil de sécurité des Nations unies",
-          "url": "https://www.franceinfo.fr/monde/cuba/info-franceinfo-cuba-la-france-soutient-la-tenue-d-une-reunion-d-urgence-du-conseil-de-securite-des-nations-unies_8347559.html",
-          "date": "2026-12-28"
-        },
-        {
-          "nom": "Le Figaro — « Une courte période » pour négocier, attaque « dévastatrice » en cas de riposte… Ce qu'il faut retenir de la conférence de presse de Donald Trump sur Cuba",
-          "url": "https://www.lefigaro.fr/international/une-courte-periode-pour-negocier-attaque-devastatrice-en-cas-de-riposte-ce-qu-il-faut-retenir-de-la-conference-de-presse-de-donald-trump-sur-cuba-20261228",
-          "date": "2026-12-28"
-        },
-        {
-          "nom": "Al Jazeera — Did Cuba's missiles, drones really pose a threat to the US?",
-          "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us",
-          "date": "2026-12-28"
-        }
-      ],
-      "publie_le": "2026-12-31T09:16:00+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-cuba-frappes-americaines.jpg",
-        "legende": "Des bateaux dans le port de La Havane, en 2015 (photo d'illustration)",
-        "credit": "Photo : Kate Perez / Wikimedia Commons",
-        "licence": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Boats_in_Havana_Harbor%2C_Cuba.jpg"
-      },
-      "nouveau": true,
-      "edition_id": "2026-12-31-1155",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-31-ukraine-treve-nouvel-an",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 2,
-      "titre": "Ukraine : la trêve du Nouvel An semble tenir, Moscou dénonce 420 violations",
-      "chapo": "Le cessez-le-feu de 48 heures a commencé à 23 h, heure de Paris. Kiev et la Russie s'accusent de tirs, tandis que l'échange de 1 400 prisonniers se poursuit.",
-      "resume": "La trêve de 48 heures est entrée en vigueur **mercredi 30 décembre à 23 h**, heure de Paris, et doit prendre fin le 1er janvier à la même heure. Selon la BBC, la nuit a été calme à Kiev : ni sirène ni affrontement signalé sur le front.\n\nJeudi 31 décembre, **le ministère russe de la Défense a recensé « 420 violations »** de la trêve par l'armée ukrainienne, tirs d'artillerie et drones, selon 20 Minutes (avec l'AFP). Il note quand même une « diminution de l'intensité des tirs » sur toute la ligne de front.\n\nLe second volet de l'échange de prisonniers, **1 400 hommes au total sur deux jours**, est prévu jeudi 31 décembre : 700 ont été échangés la veille, en Biélorussie, selon la BBC. Un autre échange de 500 prisonniers est déjà convenu pour début janvier, d'après les autorités ukrainiennes.\n\nC'est la deuxième des trois trêves de 48 heures prévues pour les fêtes. La troisième doit avoir lieu dans la semaine du 4 janvier, selon la BBC. Après un échange téléphonique entre Donald Trump et Vladimir Poutine, le Kremlin évoque une reprise des pourparlers de paix en janvier à Abou Dhabi.",
-      "pour_comprendre": "La guerre a commencé en février 2022, avec l'invasion de l'Ukraine par la Russie. Plusieurs trêves courtes ont été conclues pour les fêtes, avec la médiation des États-Unis.\n\nLa première, les 24 et 25 décembre, a tenu sans violation majeure, selon la BBC. Des habitants interrogés par la chaîne doutent de leur utilité : les attaques reprennent dès qu'elles se terminent.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "guerre-ukraine"
-      ],
-      "sources": [
-        {
-          "nom": "BBC — New year ceasefire between Russia and Ukraine appears to be holding",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-          "date": "2026-12-31"
-        },
-        {
-          "nom": "20 Minutes — EN DIRECT Guerre en Ukraine : La Russie accuse Kiev d'avoir violé la trêve du Nouvel An",
-          "url": "https://www.20minutes.fr/monde/ukraine/4272827-20261231-direct-guerre-ukraine-kiev-bombarde-region-lougansk-debut-treve-nouvel-an",
-          "date": "2026-12-31"
-        }
-      ],
-      "publie_le": "2026-12-31T08:30:00+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-31-ukraine-treve-nouvel-an.jpg",
-        "legende": "Le monument aux droits de Magdebourg et le pont du Parc, à Kyiv, en hiver, en 2021 (photo d'illustration)",
-        "credit": "Photo : Moahim / Wikimedia Commons",
-        "licence": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:WLM_-_2021_-_Kyiv_-_02.jpg"
-      },
-      "nouveau": false,
-      "edition_id": "2026-12-31-1155",
+      "edition_id": "2026-12-31-1955",
       "partie": "monde"
     },
     {
@@ -316,7 +470,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:UNIFIL_Blue_Barrels.jpg"
       },
       "nouveau": false,
-      "edition_id": "2026-12-31-1155",
+      "edition_id": "2026-12-31-1955",
       "partie": "monde"
     },
     {
@@ -398,7 +552,7 @@
       ],
       "publie_le": "2026-12-30T22:15:24+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-31-1155",
+      "edition_id": "2026-12-31-1955",
       "partie": "presidentielle"
     },
     {
@@ -446,7 +600,7 @@
       ],
       "publie_le": "2026-12-30T20:01:12+01:00",
       "nouveau": false,
-      "edition_id": "2026-12-31-1155",
+      "edition_id": "2026-12-31-1955",
       "partie": "presidentielle"
     },
     {
@@ -2034,51 +2188,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-26-ukraine-fin-treve",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 2,
-      "titre": "Ukraine : des missiles russes frappent Kyiv une heure après la fin de la trêve de Noël",
-      "chapo": "Le cessez-le-feu de 48 heures a pris fin vendredi 25 décembre à 23 h 01, heure de Kyiv. Peu après, des missiles balistiques ont visé la capitale ukrainienne ; Moscou avait refusé de prolonger la trêve.",
-      "resume": "Dans la nuit du vendredi 25 au samedi 26 décembre, **des missiles balistiques russes ont visé Kyiv**, un peu plus d'une heure après l'expiration de la trêve de Noël, à 23 h 01 heure de Kyiv (21 h 01 GMT). Des journalistes de l'AFP ont entendu au moins deux déflagrations.\n\nLe maire, Vitali Klitschko, a appelé les habitants à se mettre à l'abri et dit qu'une installation d'infrastructure avait été touchée. Selon l'administration militaire de la ville, citée par la BBC, **au moins 11 personnes sont blessées** et un immeuble de cinq étages est endommagé dans le quartier de Desnianski.\n\nL'eau est coupée sur toute la rive gauche du Dniepr et chez une partie des habitants de la rive droite, a précisé le maire. Il n'a pas dit combien de personnes sont touchées. Selon la BBC, de nombreux Kyiviens ont passé la nuit dans les stations de métro.\n\nPendant les 48 heures de trêve, **aucune frappe massive n'a été signalée**, mais chaque camp accuse l'autre de violations. Le ministère russe de la Défense dit en avoir compté 3 556 côté ukrainien ; les autorités de la région de Donetsk font état de deux morts dans des frappes russes. Aucun de ces chiffres n'est confirmé de façon indépendante.\n\nKyiv et ses partenaires européens demandaient une prolongation ; **Moscou a refusé**. Deux autres trêves de 48 heures sont prévues, pour le Nouvel An et pour le Noël orthodoxe du 7 janvier ; les sources ne donnent pas toutes les mêmes dates de début.",
-      "pour_comprendre": "La trêve de Noël est la première de trois pauses de 48 heures négociées avec les États-Unis pour les fêtes de fin d'année. Selon Al Jazeera, Moscou l'avait acceptée le 14 décembre, à la demande, d'après plusieurs informations, de Donald Trump, et l'avait liée au respect de la trêve par l'Ukraine.\n\nLa Russie occupe environ **20 % du territoire ukrainien**, et les négociations américaines pour une paix durable avancent peu, selon Al Jazeera et la BBC.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "guerre-ukraine"
-      ],
-      "sources": [
-        {
-          "nom": "Le Figaro (avec AFP) — Kiev : des explosions une heure après la fin de la trêve de Noël entre la Russie et l'Ukraine",
-          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-fin-de-la-treve-de-noel-apres-48-heures-de-calme-relatif-sur-le-front-20261225",
-          "date": "2026-12-25"
-        },
-        {
-          "nom": "BBC — Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
-          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-          "date": "2026-12-25"
-        },
-        {
-          "nom": "Al Jazeera — Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
-          "date": "2026-12-26"
-        }
-      ],
-      "publie_le": "2026-12-25T23:12:00+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-ukraine-fin-treve.jpg",
-        "legende": "Le clocher de la Laure des Grottes, à Kyiv, de nuit, en 2014 (photo d'illustration)",
-        "credit": "Photo : Benoît Prieur / Wikimedia Commons",
-        "licence": "CC0",
-        "page": "https://commons.wikimedia.org/wiki/File:Great_Lavra_Belltower_at_night_(Kyiv)_2014.jpg",
-        "cadrage": 0.3
-      },
-      "nouveau": false,
-      "edition_id": "2026-12-28-1155",
-      "partie": "monde"
-    },
-    {
       "id": "2026-12-26-el-nino-bilans",
       "rubrique": "monde",
       "region": "Amériques",
@@ -3043,43 +3152,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-19-mangione-35-ans",
-      "rubrique": "monde",
-      "region": "Amériques",
-      "importance": 2,
-      "titre": "États-Unis : Luigi Mangione condamné à 35 ans de prison pour le meurtre du patron d'UnitedHealthcare",
-      "chapo": "La justice fédérale a prononcé la peine vendredi 18 décembre. Le parquet réclamait la prison à perpétuité, la défense une peine de 25 ans au plus.",
-      "resume": "Luigi Mangione a été condamné à 35 ans et cinq mois de prison par la justice fédérale américaine, selon France 24. Il lui était reproché d'avoir « traqué puis tué » Brian Thompson, patron de l'assureur santé UnitedHealthcare, abattu en décembre 2024 à Manhattan.\n\nLe parquet demandait la prison à perpétuité. La défense plaidait pour une peine ne dépassant pas 25 ans. La peine prononcée se situe entre les deux.\n\nLes sources consultées ne rapportent pas ici de réaction des parties ni le détail des chefs retenus.",
-      "pour_comprendre": "Brian Thompson dirigeait UnitedHealthcare, l'une des plus grandes compagnies d'assurance santé des États-Unis. Son meurtre, le 4 décembre 2024 à New York, avait fait le tour du monde. La justice fédérale américaine juge les infractions relevant de la loi fédérale, distincte de celle de chaque État.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [],
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-19-mangione-35-ans.jpg",
-        "legende": "Le palais de justice pénale de Manhattan, au 100 Centre Street, à New York, en 1942 (photo d'archives)",
-        "credit": "Photo : Gottscho-Schleisner Collection / Wikimedia Commons",
-        "licence": "domaine public",
-        "page": "https://commons.wikimedia.org/wiki/File:Criminal_Courts_Building%2C_100_Center_St.%2C_New_York_City._LOC_gsc.5a08406.jpg"
-      },
-      "sources": [
-        {
-          "nom": "France 24 — Meurtre d'un patron d'assurance américain : Luigi Mangione condamné à plus de 35 ans de prison",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-meurtre-d-un-patron-d-assurance-am%C3%A9ricain-luigi-mangione-condamn%C3%A9-%C3%A0-plus-de-35-ans-de-prison",
-          "date": "2026-12-19"
-        },
-        {
-          "nom": "RFI — États-Unis : Luigi Mangione condamné à 35 ans de prison pour le meurtre du patron d'UnitedHealthcare",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-luigi-mangione-condamn%C3%A9-%C3%A0-35-ans-de-prison-pour-le-meurtre-du-patron-d-unitedhealthcare",
-          "date": "2026-12-19"
-        }
-      ],
-      "publie_le": "2026-12-19T10:01:00+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-19-1155",
-      "partie": "monde"
-    },
-    {
       "id": "2026-12-18-duterte-destituee",
       "rubrique": "monde",
       "region": "Asie",
@@ -3794,44 +3866,21 @@
     }
   ],
   "onglets": {
-    "monde": [
-      "2026-12-31-iran-nouvelles-frappes",
-      "2026-12-31-cachemire-avalanche-gurez",
-      "2026-12-28-cuba-frappes-americaines",
-      "2026-12-31-ukraine-treve-nouvel-an",
-      "2026-12-31-finul-fin-mandat-guterres",
-      "2026-12-31-soudan-gedaref-cameraman",
-      "2026-12-29-ukraine-echange-700-prisonniers",
-      "2026-12-30-israel-residence-netanyahou",
-      "2026-12-30-ukraine-coupure-mineurs",
-      "2026-12-30-turquie-s400-depart"
-    ],
-    "monde/Moyen-Orient": [
-      "2026-12-31-iran-nouvelles-frappes",
-      "2026-12-31-finul-fin-mandat-guterres",
-      "2026-12-30-israel-residence-netanyahou",
-      "2026-12-30-turquie-s400-depart",
-      "2026-12-30-irak-al-awja-retour",
-      "2026-12-29-gaza-bilan-75000",
-      "2026-12-27-liban-frappe-chef-hezbollah",
-      "2026-12-27-israel-manifestation-netanyahou",
-      "2026-12-26-liban-hezbollah-aeroport",
-      "2026-12-26-riyad-missile-houthi"
-    ],
     "presidentielle": [
       "2026-12-31-cyberattaque-permis-france-titres",
+      "2026-12-31-macron-derniers-voeux",
+      "2026-12-31-le-pen-financement-campagne",
       "2026-12-31-roubache-demission",
       "2026-12-30-budget-2027-conseil-constitutionnel",
       "2026-12-30-cyberattaque-assemblee",
       "2026-12-30-lisnard-mauvaise-passe",
       "2026-12-30-parrainages-maire-dordogne",
       "2026-12-28-cuba-reactions-candidats",
-      "2026-12-29-lisnard-demission-knafo",
-      "2026-12-29-parrainages-glucksmann-retailleau",
-      "2026-12-28-lisnard-institutions"
+      "2026-12-29-lisnard-demission-knafo"
     ],
     "presidentielle/coulisses": [
       "2026-12-31-cyberattaque-permis-france-titres",
+      "2026-12-31-le-pen-financement-campagne",
       "2026-12-31-roubache-demission",
       "2026-12-30-budget-2027-conseil-constitutionnel",
       "2026-12-30-cyberattaque-assemblee",
@@ -3840,6 +3889,35 @@
       "2026-12-15-arnault-plaintes-diffamation",
       "2026-12-14-budget-secu-49-3",
       "2026-12-13-primaire-droite-centre-impasse"
+    ],
+    "presidentielle/discours": [
+      "2026-12-31-macron-derniers-voeux",
+      "2026-12-18-glucksmann-president-democrate",
+      "2026-12-13-meetings-lisnard-melenchon"
+    ],
+    "monde": [
+      "2026-12-31-panama-martinelli-condamne",
+      "2026-12-31-cachemire-avalanche-gurez",
+      "2026-12-28-cuba-frappes-americaines",
+      "2026-12-31-ukraine-treve-nouvel-an",
+      "2026-12-31-ukraine-echange-350-prisonniers",
+      "2026-12-31-iran-nouvelles-frappes",
+      "2026-12-31-finul-fin-mandat-guterres",
+      "2026-12-31-soudan-gedaref-cameraman",
+      "2026-12-29-ukraine-echange-700-prisonniers",
+      "2026-12-30-israel-residence-netanyahou"
+    ],
+    "monde/Amériques": [
+      "2026-12-31-panama-martinelli-condamne",
+      "2026-12-28-cuba-frappes-americaines",
+      "2026-12-27-cuba-pression-americaine",
+      "2026-12-26-bresil-incendie-retraite",
+      "2026-12-26-el-nino-bilans",
+      "2026-12-25-cuba-trump-intervention",
+      "2026-12-25-venezuela-seisme-bilan",
+      "2026-12-24-el-nino-amerique-du-sud",
+      "2026-12-22-cuba-exercices-militaires",
+      "2026-12-20-cuba-trump-diaz-canel"
     ],
     "monde/Asie": [
       "2026-12-31-cachemire-avalanche-gurez",
@@ -3853,20 +3931,9 @@
       "2026-12-18-sydney-rapport-bondi",
       "2026-12-16-ue-inde-accord-libre-echange"
     ],
-    "monde/Amériques": [
-      "2026-12-28-cuba-frappes-americaines",
-      "2026-12-27-cuba-pression-americaine",
-      "2026-12-26-bresil-incendie-retraite",
-      "2026-12-26-el-nino-bilans",
-      "2026-12-25-cuba-trump-intervention",
-      "2026-12-25-venezuela-seisme-bilan",
-      "2026-12-24-el-nino-amerique-du-sud",
-      "2026-12-22-cuba-exercices-militaires",
-      "2026-12-20-cuba-trump-diaz-canel",
-      "2026-12-19-mangione-35-ans"
-    ],
     "monde/Europe": [
       "2026-12-31-ukraine-treve-nouvel-an",
+      "2026-12-31-ukraine-echange-350-prisonniers",
       "2026-12-29-ukraine-echange-700-prisonniers",
       "2026-12-30-ukraine-coupure-mineurs",
       "2026-12-29-espagne-feijoo-gouvernement",
@@ -3874,8 +3941,30 @@
       "2026-12-28-allemagne-leverkusen-immeuble",
       "2026-12-27-serbie-presidentielle",
       "2026-12-27-osce-presidences-accord",
-      "2026-12-26-russie-conscription-2027",
-      "2026-12-26-ukraine-fin-treve"
+      "2026-12-26-russie-conscription-2027"
+    ],
+    "positif": [
+      "2026-12-31-ukraine-echange-350-prisonniers",
+      "2026-12-29-ukraine-echange-700-prisonniers",
+      "2026-12-30-irak-al-awja-retour",
+      "2026-12-27-osce-presidences-accord",
+      "2026-12-24-ukraine-treve-noel",
+      "2026-12-24-usa-chine-treve-commerciale",
+      "2026-12-23-kenya-ebola-fin-epidemie",
+      "2026-12-22-ukraine-cessez-le-feu-fetes",
+      "2026-12-15-ukraine-echange-prisonniers"
+    ],
+    "monde/Moyen-Orient": [
+      "2026-12-31-iran-nouvelles-frappes",
+      "2026-12-31-finul-fin-mandat-guterres",
+      "2026-12-30-israel-residence-netanyahou",
+      "2026-12-30-turquie-s400-depart",
+      "2026-12-30-irak-al-awja-retour",
+      "2026-12-29-gaza-bilan-75000",
+      "2026-12-27-liban-frappe-chef-hezbollah",
+      "2026-12-27-israel-manifestation-netanyahou",
+      "2026-12-26-liban-hezbollah-aeroport",
+      "2026-12-26-riyad-missile-houthi"
     ],
     "monde/Afrique": [
       "2026-12-31-soudan-gedaref-cameraman",
@@ -3887,16 +3976,6 @@
       "2026-12-23-kenya-ebola-fin-epidemie",
       "2026-12-21-soudan-nyala-drone",
       "2026-12-20-soudan-nyala-drones"
-    ],
-    "positif": [
-      "2026-12-29-ukraine-echange-700-prisonniers",
-      "2026-12-30-irak-al-awja-retour",
-      "2026-12-27-osce-presidences-accord",
-      "2026-12-24-ukraine-treve-noel",
-      "2026-12-24-usa-chine-treve-commerciale",
-      "2026-12-23-kenya-ebola-fin-epidemie",
-      "2026-12-22-ukraine-cessez-le-feu-fetes",
-      "2026-12-15-ukraine-echange-prisonniers"
     ],
     "presidentielle/campagne": [
       "2026-12-30-lisnard-mauvaise-passe",
@@ -3923,10 +4002,6 @@
       "2026-12-25-lisnard-hlm-delinquants",
       "2026-12-24-ukraine-candidats-aide",
       "2026-12-22-lisnard-assurance-maladie"
-    ],
-    "presidentielle/discours": [
-      "2026-12-18-glucksmann-president-democrate",
-      "2026-12-13-meetings-lisnard-melenchon"
     ],
     "presidentielle/sondage": [
       "2026-12-18-verian-rn-danger",
