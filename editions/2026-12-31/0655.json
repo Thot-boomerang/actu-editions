@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-0655",
+  "creneau": "0655",
+  "publie_le": "2026-12-31T06:40:00+01:00",
+  "titre_edition": "Le point du matin",
+  "notification": {
+    "titre": "Trump envisage de frapper de nouveau l'Iran",
+    "texte": "Il a réuni ses conseillers mercredi 30 décembre, sans décision pour l'instant. La guerre dure depuis dix mois.",
+    "presidentielle": "Le Conseil constitutionnel valide l'essentiel du texte. La France aura un budget dès le 1er janvier.",
+    "monde": "Il a réuni ses conseillers mercredi 30 décembre, sans décision pour l'instant. La guerre dure depuis dix mois."
+  },
+  "notifications": [
+    {
+      "id": "2026-12-31-0655-1",
+      "rubrique": "monde",
+      "titre": "Trump envisage de frapper de nouveau l'Iran",
+      "texte": "Il a réuni ses conseillers mercredi 30 décembre, sans décision pour l'instant. La guerre dure depuis dix mois.",
+      "article_id": "2026-12-31-iran-nouvelles-frappes"
+    },
+    {
+      "id": "2026-12-31-0655-2",
+      "rubrique": "presidentielle",
+      "titre": "Le budget 2027 est validé",
+      "texte": "Le Conseil constitutionnel valide l'essentiel du texte. La France aura un budget dès le 1er janvier.",
+      "article_id": "2026-12-30-budget-2027-conseil-constitutionnel"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Budget 2027 : l'essentiel est validé",
+      "texte": "Le Conseil constitutionnel valide l'essentiel du budget de l'État et de la Sécurité sociale. La « taxe lapin » est censurée. La France aura un budget dès le 1er janvier, une première depuis la dissolution.",
+      "article_id": "2026-12-30-budget-2027-conseil-constitutionnel",
+      "date": "2026-12-30T20:01:12+01:00"
+    },
+    {
+      "titre": "Iran : de nouvelles frappes envisagées",
+      "texte": "Donald Trump a réuni ses conseillers à Mar-a-Lago mercredi 30 décembre pour discuter d'une reprise des frappes contre l'Iran. Aucune décision n'est prise, selon la presse américaine.",
+      "article_id": "2026-12-31-iran-nouvelles-frappes",
+      "date": "2026-12-31T00:53:32+01:00"
+    },
+    {
+      "titre": "Ukraine : trêve de 48 heures",
+      "texte": "Une trêve du Nouvel An est en vigueur depuis mercredi 30 décembre au soir, jusqu'au 1er janvier. Un échange de 1 400 prisonniers est en cours.",
+      "article_id": "2026-12-31-ukraine-treve-nouvel-an",
+      "date": "2026-12-30T22:19:43+01:00"
+    },
+    {
+      "titre": "Liban : la Finul prend fin",
+      "texte": "La force de l'ONU, présente depuis 1978, voit son mandat expirer jeudi 31 décembre. Le retrait durera un an. Antonio Guterres quitte aussi la tête de l'ONU.",
+      "article_id": "2026-12-31-finul-fin-mandat-guterres",
+      "date": "2026-12-31T04:03:00+01:00"
+    },
+    {
+      "titre": "Gouvernement : Sabrina Roubache démissionne",
+      "texte": "La ministre déléguée à l'Apprentissage, proche d'Emmanuel Macron, quitte le gouvernement. Sa démission est effective jeudi 31 décembre.",
+      "article_id": "2026-12-31-roubache-demission",
+      "date": "2026-12-30T22:15:24+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-30-budget-2027-conseil-constitutionnel",
+      "rubrique": "coulisses",
+      "importance": 1,
+      "titre": "Budget 2027 : le Conseil constitutionnel valide l'essentiel, la « taxe lapin » est censurée",
+      "chapo": "Mercredi 30 décembre, les juges de la rue de Montpensier ont validé les deux grands budgets de l'année. La France aura donc un budget dès le 1er janvier, pour la première fois depuis la dissolution.",
+      "resume": "Le Conseil constitutionnel a rendu mercredi 30 décembre ses décisions sur le budget de l'État et sur celui de la Sécurité sociale pour 2027. Il a **validé l'essentiel des deux textes**, selon LCP et 20 Minutes. Selon Le Monde, onze mesures sont censurées au total.\n\nDans le budget de la Sécurité sociale, une seule mesure tombe : la **« taxe lapin »**, une pénalité pour les patients qui ne se présentent pas à leur rendez-vous médical. Les juges estiment que la loi n'a pas précisé à qui elle serait due, ni comment le patient serait prévenu, ni les délais pour annuler.\n\nDeux mesures très critiquées sont en revanche validées, selon LCP : le plafonnement à 48 060 euros, pour 2026, de la part des **indemnités de licenciement exonérée d'impôt**, qui s'applique à des sommes déjà perçues, et la résiliation anticipée des contrats de rachat de l'électricité solaire. La première doit rapporter 800 millions d'euros en 2027.\n\nLe Premier ministre, Sébastien Lecornu, s'est félicité sur le réseau social X : « pour la première fois depuis la dissolution, la France aura ses deux budgets au 1er janvier ». Les deux années précédentes, il avait fallu passer par des lois spéciales.\n\nIl a aussi lancé un appel aux candidats à la présidentielle : ils devraient dire, selon lui, « ce qu'il entend changer, ligne par ligne, dans ce budget dès l'été prochain, et comment il financera ses choix ».",
+      "pour_comprendre": "Le **Conseil constitutionnel** vérifie qu'une loi respecte la Constitution avant sa promulgation. Il pouvait être saisi par des députés ; il l'a été un nombre record de fois cette année, selon LCP.\n\nLe budget avait été adopté définitivement le 18 décembre, après plusieurs recours à l'**article 49.3**, qui permet de faire passer un texte sans vote des députés.",
+      "citations": [
+        {
+          "texte": "pour la première fois depuis la dissolution, la France aura ses deux budgets au 1er janvier",
+          "auteur": "Sébastien Lecornu, Premier ministre",
+          "source": {
+            "nom": "LCP — Budgets de l'Etat et de la Sécu : le Conseil constitutionnel valide l'essentiel des deux textes",
+            "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-le-conseil-constitutionnel-valide-l-essentiel-des-deux",
+            "date": "2026-12-30"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "LCP — Budgets de l'Etat et de la Sécu : le Conseil constitutionnel valide l'essentiel des deux textes, la « taxe lapin » censurée",
+          "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-le-conseil-constitutionnel-valide-l-essentiel-des-deux",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "20 Minutes — Le Conseil constitutionnel valide le budget de l'État et de la Sécu",
+          "url": "https://www.20minutes.fr/politique/4272818-20261230-conseil-constitutionnel-valide-budget-etat-secu-taxe-lapin-censuree",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "Le Monde — Budget 2027 : le Conseil constitutionnel valide l'essentiel du PLF et du PLFSS, en censurant onze mesures",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-des-budgets-de-l-etat-et-de-la-securite-sociale-onze-mesures-censurees_6826634_823448.html",
+          "date": "2026-12-30"
+        }
+      ],
+      "publie_le": "2026-12-30T20:01:12+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-31-roubache-demission",
+      "rubrique": "coulisses",
+      "importance": 2,
+      "titre": "Sabrina Roubache, ministre de l'Apprentissage, quitte le gouvernement",
+      "chapo": "La ministre déléguée, proche d'Emmanuel Macron, a remis sa démission mercredi 30 décembre. Elle sera effective jeudi 31 décembre avec sa publication au Journal officiel.",
+      "resume": "« J'estime aujourd'hui ma mission accomplie. » Dans sa lettre à Emmanuel Macron, **Sabrina Roubache annonce son départ** du gouvernement, rapporte l'AFP. Elle était ministre déléguée à l'Enseignement professionnel et à l'Apprentissage.\n\nElle dit retourner « à [sa] vie civile, à [son] métier de chef d'entreprise et à [sa] vie de maman ». Elle cite parmi ses réalisations une année de formation de niveau bac +1 pour les bacheliers professionnels et le maintien de l'aide aux employeurs d'apprentis en 2027.\n\nSelon Le Parisien, repris par franceinfo et par Le Figaro, elle n'était pas toujours à l'aise avec la **gestion de la crise des lycéens**, survenue cet automne. Son cabinet a confirmé cette information au quotidien.\n\nSabrina Roubache, élue députée de Marseille en 2022, était entrée au gouvernement en juillet 2023. Elle l'avait quitté en septembre 2024 après avoir perdu son siège de députée, puis y était revenue en février 2026.\n\nSon départ intervient avant le remaniement que le Premier ministre, Sébastien Lecornu, envisage une fois le budget adopté. D'après 20 Minutes, ce remaniement devrait avoir lieu « plutôt fin février ».",
+      "pour_comprendre": "Un **ministre délégué** travaille auprès d'un ministre et se charge d'un domaine précis. Ici, l'enseignement professionnel et l'apprentissage, c'est-à-dire les formations qui préparent à un métier, en lycée ou en entreprise.\n\nLe gouvernement actuel est dirigé par Sébastien Lecornu. La présidentielle aura lieu au printemps 2027.",
+      "citations": [
+        {
+          "texte": "J’estime aujourd’hui ma mission accomplie",
+          "auteur": "Sabrina Roubache, dans sa lettre de démission",
+          "source": {
+            "nom": "20 Minutes — Proche du couple Macron, Sabrina Roubache va quitter le gouvernement",
+            "url": "https://www.20minutes.fr/politique/4272828-20261231-proche-macron-sabrina-roubache-ministre-enseignement-professionnel-apprentissage-demissionne",
+            "date": "2026-12-31"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — La ministre déléguée chargée de l'Apprentissage, Sabrina Roubache, a présenté sa démission à Emmanuel Macron",
+          "url": "https://www.franceinfo.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-a-emmanuel-macron_8350550.html",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "20 Minutes — Proche du couple Macron, Sabrina Roubache va quitter le gouvernement",
+          "url": "https://www.20minutes.fr/politique/4272828-20261231-proche-macron-sabrina-roubache-ministre-enseignement-professionnel-apprentissage-demissionne",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Le Figaro — La ministre déléguée chargée de l'Apprentissage, Sabrina Roubache, a présenté sa démission",
+          "url": "https://www.lefigaro.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-20261230",
+          "date": "2026-12-30"
+        }
+      ],
+      "publie_le": "2026-12-30T22:15:24+01:00",
+      "nouveau": true
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-31-iran-nouvelles-frappes",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 1,
+      "titre": "Iran : Donald Trump réunit ses conseillers et envisage de nouvelles frappes",
+      "chapo": "Le président américain a réuni ses principaux responsables à Mar-a-Lago, en Floride, mercredi 30 décembre. Selon la presse américaine, aucune décision n'est prise.",
+      "resume": "Mercredi 30 décembre, dans sa résidence de **Mar-a-Lago, en Floride**, Donald Trump a réuni le vice-président J.D. Vance, le secrétaire d'État Marco Rubio et le chef du Pentagone, Pete Hegseth, selon Axios. Le chef d'état-major, le général Dan Caine, y était aussi, d'après Le Figaro.\n\nSujet de la réunion, révélé par CBS News et confirmé à Axios par deux responsables américains : une **reprise des frappes contre l'Iran**. « Il n'a pas encore pris de décision », a dit un responsable.\n\nUn autre responsable, cité par Axios, explique que le président « examine la possibilité de lancer de nouvelles frappes afin de tenter de ramener les Iraniens à la table des négociations ». La semaine précédente, Donald Trump avait dit au Premier ministre israélien, Gadi Eisenkot, qu'il ne comptait pas reprendre la guerre dans l'immédiat.\n\nDans le **détroit d'Ormuz**, que Téhéran bloque, les attaques contre les navires marchands continuent. Lundi 28 décembre, un drone a tué un marin indien à bord d'un vraquier, selon 20 Minutes. Les États-Unis maintiennent depuis juillet un blocus des ports iraniens.\n\nCôté diplomatie, l'Iran a confirmé lundi 28 décembre avoir reçu « il y a environ trois semaines » un message de Washington demandant la reprise des négociations directes. Aucun échange de ce type n'est connu depuis l'échec d'un accord-cadre en juillet.",
+      "pour_comprendre": "La guerre dure depuis plus de dix mois. Elle a éclaté après la mort de l'ayatollah Ali Khamenei, tué à Téhéran dans une frappe américano-israélienne, rappelle Le Figaro. Les combats ont perdu en intensité début avril.\n\nLe **détroit d'Ormuz**, entre l'Iran et la péninsule arabique, est un passage clé pour le pétrole transporté par bateau. Sa fermeture pèse sur le commerce mondial.\n\nLes démocrates, vainqueurs des élections de novembre, ont prévu des auditions au Congrès sur les conséquences de la guerre.",
+      "citations": [
+        {
+          "texte": "Le président examine la possibilité de lancer de nouvelles frappes afin de tenter de ramener les Iraniens à la table des négociations",
+          "auteur": "un responsable américain cité par Axios",
+          "source": {
+            "nom": "Le Figaro — Guerre en Iran : Donald Trump réunit ses conseillers à Mar-a-Lago et envisage de nouvelles frappes",
+            "url": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-reunit-ses-conseillers-a-mar-a-lago-et-envisage-de-nouvelles-frappes-20261231",
+            "date": "2026-12-31"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-iran",
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro — Guerre en Iran : Donald Trump réunit ses conseillers à Mar-a-Lago et envisage de nouvelles frappes",
+          "url": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-reunit-ses-conseillers-a-mar-a-lago-et-envisage-de-nouvelles-frappes-20261231",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "20 Minutes — Trump envisage une nouvelle salve de frappes contre l'Iran",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4272843-20261231-guerre-moyen-orient-trump-envisage-nouvelle-salve-frappes-contre-iran",
+          "date": "2026-12-31"
+        }
+      ],
+      "publie_le": "2026-12-31T00:53:32+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-31-iran-nouvelles-frappes.jpg",
+        "legende": "Le Mar-a-Lago Club, à Palm Beach (Floride), en 1999 (photo d'archives)",
+        "credit": "Photo : J. Cook for US National Park Service / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Mar-A-Lago%2C_Palm_Beach%2C_Florida%2C_United_States_-_Exterior%2C_March_1999.jpg"
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-31-ukraine-treve-nouvel-an",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Ukraine : une trêve de 48 heures pour le Nouvel An, après des frappes meurtrières des deux côtés",
+      "chapo": "Le cessez-le-feu est entré en vigueur mercredi 30 décembre au soir. Il doit durer jusqu'au 1er janvier, alors qu'un échange de prisonniers se poursuit.",
+      "resume": "Une **trêve de 48 heures** est entrée en vigueur mercredi 30 décembre au soir entre la Russie et l'Ukraine, selon Le Figaro (avec l'AFP) et la BBC. Elle doit durer jusqu'au 1er janvier à la même heure.\n\nL'état-major ukrainien précise qu'elle s'applique « à tous les types d'armes » et couvre tout le territoire ukrainien et les eaux de la mer Noire. C'est la **deuxième de trois trêves** négociées pour les fêtes sous l'égide de Washington : Noël, Nouvel An, puis Noël orthodoxe, du 6 au 8 janvier.\n\nLes heures qui ont précédé ont été meurtrières. À Lgov, dans la région russe de Koursk, des frappes ukrainiennes ont fait **18 morts et 40 blessés**, selon le gouverneur régional. Côté ukrainien, Volodymyr Zelensky a fait état de plus de 50 missiles et 350 drones russes ; plus de 400 000 familles ont perdu l'électricité, selon les autorités.\n\nParallèlement, la première phase d'un **échange de 1 400 prisonniers** sur deux jours a eu lieu au Bélarus : 700 hommes ont été échangés mercredi 30 décembre, la suite est attendue jeudi 31 décembre, selon la BBC. Un autre échange de 500 prisonniers est déjà convenu pour début janvier, disent les autorités ukrainiennes.\n\nAvant la trêve, Vladimir Poutine et Donald Trump ont discuté par téléphone d'un nouveau cycle de négociations à Abou Dhabi en janvier. Volodymyr Zelensky a rejeté l'idée que Vladimir Poutine voudrait mettre fin à la guerre : selon lui, il cherche à infliger de la douleur à l'Ukraine.",
+      "pour_comprendre": "La guerre a commencé en février 2022, avec l'invasion de l'Ukraine par la Russie. Plusieurs trêves courtes ont été conclues pour les fêtes, avec la médiation des États-Unis.\n\nLa première, les 24 et 25 décembre, a tenu sans violation majeure, selon la BBC. Des habitants interrogés par la chaîne doutent de leur utilité : les attaques reprennent dès qu'elles se terminent.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : la trêve du Nouvel an a commencé",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-la-treve-du-nouvel-an-a-commence-20261230",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "BBC — Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+          "date": "2026-12-30"
+        }
+      ],
+      "publie_le": "2026-12-30T22:19:43+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-31-ukraine-treve-nouvel-an.jpg",
+        "legende": "Le monument aux droits de Magdebourg et le pont du Parc, à Kyiv, en hiver, en 2021 (photo d'illustration)",
+        "credit": "Photo : Moahim / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:WLM_-_2021_-_Kyiv_-_02.jpg"
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-31-finul-fin-mandat-guterres",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Liban : la Finul, force de l'ONU présente depuis 1978, voit son mandat s'achever",
+      "chapo": "Antonio Guterres salue la mission au jour où elle prend fin, et où se termine aussi son propre mandat de secrétaire général de l'ONU.",
+      "resume": "La Force intérimaire des Nations unies au Liban (Finul) voit son mandat expirer jeudi 31 décembre, 48 ans après sa création. Antonio Guterres, qui quitte le même jour la tête de l'ONU après **dix ans de mandat**, dit qu'elle a sauvé d'innombrables vies, selon Al Jazeera.\n\nCréée en mars 1978, après l'invasion du sud du Liban par Israël, la mission a compté **des dizaines de milliers de Casques bleus de 72 pays**. Elle prend fin alors que l'armée israélienne occupe de nouveau des zones du sud du pays, après une invasion en mars.\n\nLa Finul ne part pas d'un coup : une résolution adoptée le 18 décembre par le Conseil de sécurité lui permet de poursuivre des tâches limitées pendant un retrait d'un an. Ses quelque **7 500 membres** pourront notamment aider l'armée libanaise au déminage. Le Conseil veut décider du soutien futur au Liban d'ici le 31 mars 2027.\n\nAntonio Guterres appelle à un arrêt complet des hostilités et au retrait des forces israéliennes au nord de la Ligne bleue, la ligne tracée par l'ONU entre le Liban et Israël. Sept Casques bleus de la Finul ont été tués depuis la reprise des combats entre Israël et le Hezbollah, le 2 mars, selon le Conseil de sécurité.\n\nPour le général Olivier Passot, ancien chef de la force de liaison de la Finul (2018-2019), interrogé par Le Figaro : « Elle n'a pas atteint ses objectifs mais a été utile ».",
+      "pour_comprendre": "La **Finul** a été envoyée pour contrôler le retrait israélien du Liban, rétablir la paix et aider l'État libanais à reprendre le contrôle du Sud. Sa fin a été décidée en août 2025 par le Conseil de sécurité, sous pression des États-Unis.\n\nLe **Hezbollah** est un mouvement armé libanais proche de l'Iran. Le gouvernement libanais, soutenu par Washington, cherche à le désarmer. Israël a signé en juin un accord-cadre avec Beyrouth et Washington, mais continue ses frappes, selon Al Jazeera.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "israel-gaza-liban"
+      ],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Guterres praises UNIFIL mission in Lebanon as peacekeepers' mandate ends",
+          "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Le Figaro — « Elle n'a pas atteint ses objectifs mais a été utile » : quel bilan pour la Finul ?",
+          "url": "https://www.lefigaro.fr/international/elle-n-a-pas-atteint-ses-objectifs-mais-a-ete-utile-quel-bilan-pour-la-finul-qui-va-disparaitre-apres-48-ans-de-presence-au-sud-liban-20261231",
+          "date": "2026-12-31"
+        }
+      ],
+      "publie_le": "2026-12-31T04:03:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-31-finul-fin-mandat-guterres.jpg",
+        "legende": "Des barils bleus de l'ONU marquent la Ligne bleue, dans le sud du Liban, en 2021",
+        "credit": "Photo : United Nations Interm Force In Lebanon / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:UNIFIL_Blue_Barrels.jpg"
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-31-soudan-gedaref-cameraman",
+      "rubrique": "monde",
+      "region": "Afrique",
+      "importance": 2,
+      "titre": "Soudan : un caméraman d'Al Jazeera tué dans une attaque de drones à Gedaref",
+      "chapo": "Eltayib Hassan se trouvait dans sa chambre d'hôtel, dans l'est du pays, près de la frontière éthiopienne. L'armée soudanaise accuse les paramilitaires.",
+      "resume": "Le caméraman d'Al Jazeera **Eltayib Hassan a été tué** dans une attaque de drones contre l'hôtel Al-Rabwa, à Gedaref, dans l'est du Soudan, tôt jeudi 31 décembre, selon la chaîne et la BBC. Il laisse deux enfants, âgés de 4 et 6 ans.\n\nSa collègue Hiba Morgan raconte qu'un premier drone a touché sa chambre. Ses collègues ont tenté de l'évacuer, puis un second drone a frappé la même pièce, selon la BBC. D'autres chambres et des véhicules de la chaîne ont aussi été visés.\n\nUne source militaire soudanaise affirme à Al Jazeera que le drone appartenait aux **Forces de soutien rapide (FSR)**, les paramilitaires, qui auraient lancé neuf drones sur la ville. La même source dit voir des indices d'un ciblage délibéré et annonce une enquête. Les FSR n'avaient pas réagi publiquement au moment de la rédaction.\n\nGedaref, jusqu'ici largement épargnée, accueillait des centaines de milliers de réfugiés. Le responsable humanitaire de l'ONU, Tom Fletcher, a fait état de victimes civiles et de milliers de personnes en fuite dans l'État, et craint un conflit régional plus large.",
+      "pour_comprendre": "La guerre au Soudan oppose depuis avril 2023 l'armée, dirigée par le général Abdel Fattah al-Burhan, aux FSR. Elle a fait au moins 150 000 morts et des millions de déplacés, selon la BBC.\n\nL'armée dit que les FSR ont attaqué depuis l'Éthiopie, ce que l'Éthiopie dément.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "soudan"
+      ],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan",
+          "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "BBC — Al Jazeera cameraman Al-Tayeb Hassan killed in drone strike on hotel in Sudan",
+          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
+          "date": "2026-12-31"
+        }
+      ],
+      "publie_le": "2026-12-31T00:40:46+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-31-soudan-gedaref-cameraman.jpg",
+        "legende": "Une zone agricole de l'État de Gedaref, dans l'est du Soudan, en 2024 (photo d'illustration)",
+        "credit": "Photo : Barri zzy / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Agricultural_area_in_%27Al_Gadreef%27_01.jpg"
+      },
+      "nouveau": true
+    }
+  ]
+}

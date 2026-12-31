@@ -1,13 +1,19 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-30T19:36:55+01:00",
+  "genere_le": "2026-12-31T06:47:34+01:00",
   "derniere_edition": {
-    "id": "2026-12-30-1955",
-    "chemin": "editions/2026-12-30/1955.json",
-    "creneau": "1955",
-    "publie_le": "2026-12-30T19:30:00+01:00"
+    "id": "2026-12-31-0655",
+    "chemin": "editions/2026-12-31/0655.json",
+    "creneau": "0655",
+    "publie_le": "2026-12-31T06:40:00+01:00"
   },
   "editions_recentes": [
+    {
+      "id": "2026-12-31-0655",
+      "chemin": "editions/2026-12-31/0655.json",
+      "creneau": "0655",
+      "publie_le": "2026-12-31T06:40:00+01:00"
+    },
     {
       "id": "2026-12-30-1955",
       "chemin": "editions/2026-12-30/1955.json",
@@ -91,12 +97,6 @@
       "chemin": "editions/2026-12-26/1155.json",
       "creneau": "1155",
       "publie_le": "2026-12-26T11:40:00+01:00"
-    },
-    {
-      "id": "2026-12-26-0655",
-      "chemin": "editions/2026-12-26/0655.json",
-      "creneau": "0655",
-      "publie_le": "2026-12-26T06:40:00+01:00"
     }
   ],
   "versions": {
