@@ -1,9 +1,285 @@
 {
   "schema_version": 1,
-  "genere_le": "2026-12-31T06:47:34+01:00",
+  "genere_le": "2026-12-31T11:36:57+01:00",
   "fenetre_jours": null,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2026-12-31-iran-nouvelles-frappes",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 1,
+      "titre": "Iran : Téhéran se dit « prêt » alors que Donald Trump envisage de nouvelles frappes",
+      "chapo": "Le chef de la diplomatie iranienne répond aux informations de presse sur une reprise possible des frappes américaines. Téhéran affirme aussi que 13 navires ont heurté des mines près d'Ormuz.",
+      "resume": "« Nos puissantes forces armées sont prêtes à faire face à toute nouvelle agression. » Jeudi 31 décembre, depuis la ville de Minab, dans le sud, **Abbas Araghchi, chef de la diplomatie iranienne, s'est dit « prêt »** à une reprise de la guerre, selon Le Figaro (avec l'AFP).\n\nIl réagissait aux informations de presse selon lesquelles Donald Trump examine de **nouvelles frappes contre l'Iran**. Le président américain a réuni ses conseillers à Mar-a-Lago, en Floride, mercredi 30 décembre. Aucune décision n'est connue, selon Axios.\n\nDans le **détroit d'Ormuz**, l'armée iranienne affirme que 13 navires ont heurté des mines ces deux dernières nuits, à l'est du détroit, dans une zone qu'elle dit interdite. Des experts et armateurs contestent cette version : ils évoquent des attaques de drones ou de missiles, rapporte l'AFP, qui n'a trouvé aucun bateau ayant heurté une mine à Ormuz dans les rapports d'incidents examinés mi-décembre.\n\nLes États-Unis maintiennent un blocus naval des ports iraniens.",
+      "pour_comprendre": "La guerre dure depuis plus de dix mois. Elle a éclaté après la mort de l'ayatollah Ali Khamenei, tué à Téhéran dans une frappe américano-israélienne, rappelle Le Figaro. Les combats ont perdu en intensité début avril.\n\nLe **détroit d'Ormuz**, entre l'Iran et la péninsule arabique, est un passage clé pour le pétrole transporté par bateau. Sa fermeture pèse sur le commerce mondial.\n\nLes démocrates, vainqueurs des élections de novembre, ont prévu des auditions au Congrès sur les conséquences de la guerre.",
+      "citations": [
+        {
+          "texte": "Nos puissantes forces armées sont prêtes à faire face à toute nouvelle agression",
+          "auteur": "Abbas Araghchi, ministre iranien des Affaires étrangères",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — L'Iran se dit « prêt » à toute possible reprise de la guerre par les États-Unis",
+            "url": "https://www.lefigaro.fr/international/l-iran-se-dit-pret-a-toute-possible-reprise-de-la-guerre-par-les-etats-unis-20261231",
+            "date": "2026-12-31"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-iran",
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — L'Iran se dit « prêt » à toute possible reprise de la guerre par les États-Unis",
+          "url": "https://www.lefigaro.fr/international/l-iran-se-dit-pret-a-toute-possible-reprise-de-la-guerre-par-les-etats-unis-20261231",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Détroit d'Ormuz : l'Iran affirme que 13 navires ont heurté des mines ces deux dernières nuits",
+          "url": "https://www.lefigaro.fr/international/detroit-d-ormuz-l-iran-affirme-que-13-navires-ont-heurte-des-mines-ces-deux-dernieres-nuits-20261231",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "20 Minutes — Trump envisage une nouvelle salve de frappes contre l'Iran",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4272843-20261231-guerre-moyen-orient-trump-envisage-nouvelle-salve-frappes-contre-iran",
+          "date": "2026-12-31"
+        }
+      ],
+      "publie_le": "2026-12-31T10:46:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-31-iran-nouvelles-frappes.jpg",
+        "legende": "Le Mar-a-Lago Club, à Palm Beach (Floride), en 1999 (photo d'archives)",
+        "credit": "Photo : J. Cook for US National Park Service / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Mar-A-Lago%2C_Palm_Beach%2C_Florida%2C_United_States_-_Exterior%2C_March_1999.jpg"
+      },
+      "nouveau": false,
+      "edition_id": "2026-12-31-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-31-cyberattaque-permis-france-titres",
+      "rubrique": "coulisses",
+      "importance": 2,
+      "titre": "Cyberattaque : le site de demande de permis de conduire suspendu par précaution",
+      "chapo": "Une intrusion a été détectée dans le système de France Titres, selon le ministre de l'Intérieur. Laurent Nuñez affirme qu'aucune donnée n'a été extraite.",
+      "resume": "Mercredi 30 décembre au soir, **le site des permis de conduire a été suspendu**, à titre préventif, après une suspicion de cyberattaque. Le ministre de l'Intérieur, Laurent Nuñez, l'a annoncé jeudi 31 décembre sur BFMTV.\n\n« Nous avons eu une intrusion dans le système de France Titres », a-t-il dit. Selon lui, il n'y a pas eu « exfiltration de données », c'est-à-dire de vol d'informations. Des vérifications sont en cours pour en connaître l'origine et l'ampleur.\n\nLe ministre dit faire face à « une vague de cyberattaques sans précédent, en France et partout en Europe ». Il évoque des actes malveillants, de la cybercriminalité ou des ingérences étrangères. Sa règle : « Dès qu'il y a le moindre doute, on bloque les systèmes ».\n\nCette annonce suit le piratage des sites de l'Assemblée nationale et des élections législatives, révélé mardi 29 décembre selon franceinfo. Le Premier ministre, Sébastien Lecornu, a promis d'**accélérer la sécurisation des sites de l'État**.",
+      "pour_comprendre": "France Titres est l'agence publique qui gère les titres officiels : permis de conduire, cartes grises, passeports. Un site « suspendu » est fermé le temps de vérifier qu'aucune donnée n'a été volée.",
+      "citations": [
+        {
+          "texte": "Nous avons eu une intrusion dans le système de France Titres",
+          "auteur": "Laurent Nuñez, ministre de l'Intérieur",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Cyberattaque : le site de traitement des permis de conduire suspendu préventivement",
+            "url": "https://www.lefigaro.fr/actualite-france/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-laurent-nunez-20261231",
+            "date": "2026-12-31"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Cyberattaque : le site de traitement des permis de conduire suspendu préventivement",
+          "url": "https://www.lefigaro.fr/actualite-france/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-laurent-nunez-20261231",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "France 24 — Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Nuñez",
+          "url": "https://www.france24.com/fr/france/20261231-cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-pr%C3%A9ventivement-annonce-nu%C3%B1ez",
+          "date": "2026-12-31"
+        }
+      ],
+      "publie_le": "2026-12-31T10:00:00+01:00",
+      "nouveau": true,
+      "edition_id": "2026-12-31-1155",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2026-12-31-cachemire-avalanche-gurez",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 2,
+      "titre": "Cachemire indien : jusqu'à 60 morts dans une avalanche, selon les autorités",
+      "chapo": "Un village de la vallée de Gurez a été enseveli. Le bilan n'est pas confirmé et les secours peinent à atteindre les lieux, après la pire tempête hivernale depuis plus d'un demi-siècle.",
+      "resume": "« Le bilan de l'avalanche reste à établir, mais tout indique qu'il sera **d'environ 60 morts**. » Jeudi 31 décembre, le chef de l'exécutif du Cachemire indien, Omar Abdullah, a annoncé sur X cette estimation provisoire pour le village de Gurez, selon Le Figaro (avec l'AFP).\n\nLe député local, Nazir Ahmad Khan, a dit à la chaîne NDTV que **« le village entier a été enseveli »** et qu'on ignorait s'il y avait des survivants. La BBC écrit que des dizaines de personnes sont redoutées mortes et que la presse locale évoque des dizaines de corps déjà retrouvés.\n\nLes secours sont ralentis : routes bloquées, communications coupées, hélicoptères qui ne peuvent pas se poser. Des équipes à pied tentent de rejoindre le village, selon la police citée par la BBC. Les deux médias ne donnent pas le même jour pour l'avalanche : dimanche 27 décembre selon l'AFP, jeudi 31 décembre selon la BBC.\n\nLa région subit depuis le 25 décembre **sa pire tempête hivernale depuis plus de cinquante ans**. Avant cette avalanche, au moins 30 personnes étaient mortes, des dizaines de milliers d'habitants et de touristes sont bloqués.",
+      "pour_comprendre": "Le Cachemire est une région himalayenne disputée entre l'Inde et le Pakistan. Gurez est une vallée de montagne proche de la frontière, très isolée en hiver. Le service météo local relie la tempête à une perturbation venue de la mer d'Arabie.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Cachemire indien : au moins 60 personnes auraient péri dans une avalanche",
+          "url": "https://www.lefigaro.fr/international/cachemire-indien-au-moins-60-personnes-auraient-peri-dans-une-avalanche-20261231",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "BBC — Dozens feared dead after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+          "date": "2026-12-31"
+        }
+      ],
+      "publie_le": "2026-12-31T09:48:29+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Vallée de Gurez, Cachemire indien",
+        "lat": 34.63,
+        "lon": 74.83,
+        "zoom": 8
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-31-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-28-cuba-frappes-americaines",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 1,
+      "titre": "Cuba : l'ambassade américaine suggère à ses ressortissants de quitter l'île",
+      "chapo": "Deux jours après les frappes sur le port de La Havane, Washington demande aux Américains de limiter leurs sorties. Donald Trump dit toujours qu'il décidera « au cours des prochaines semaines » d'une éventuelle opération.",
+      "resume": "« Les citoyens américains devraient également envisager de quitter Cuba. » Mercredi 30 décembre, **l'ambassade des États-Unis à La Havane a publié cette alerte** sur X, deux jours après les frappes américaines, selon franceinfo.\n\nElle demande aussi à ses ressortissants de « limiter leur visibilité dans les lieux publics » et d'« envisager de rester chez eux ». Selon l'ambassade, « la situation en matière de sécurité à Cuba est complexe et peut évoluer rapidement ».\n\n« Les citoyens américains devraient également envisager de quitter Cuba. » Mercredi 30 décembre, **l'ambassade des États-Unis à La Havane a publié cette alerte** sur X, deux jours après les frappes américaines, selon franceinfo.\n\nElle demande aussi à ses ressortissants de « limiter leur visibilité dans les lieux publics » et d'« envisager de rester chez eux ». Selon l'ambassade, « la situation en matière de sécurité à Cuba est complexe et peut évoluer rapidement ».\n\n« Les citoyens américains devraient également envisager de quitter Cuba. » Mercredi 30 décembre, **l'ambassade des États-Unis à La Havane a publié cette alerte** sur X, deux jours après les frappes américaines, selon franceinfo.",
+      "pour_comprendre": "Cuba est une île communiste des Caraïbes, à 145 kilomètres de la Floride. Les États-Unis y appliquent un embargo depuis des décennies et réclament depuis des semaines le départ du gouvernement.\n\nWashington impose aussi depuis janvier un blocus pétrolier contre La Havane, qui a aggravé la crise économique et énergétique de l'île, selon l'AFP. Les importations de pétrole cubaines sont déjà à l'arrêt, d'après la plateforme de suivi maritime Kpler.",
+      "citations": [
+        {
+          "texte": "Les citoyens américains devraient également envisager de quitter Cuba",
+          "auteur": "ambassade des États-Unis à Cuba, sur X",
+          "source": {
+            "nom": "franceinfo — Direct. Frappes américaines à Cuba : les États-Unis suggèrent à leurs ressortissants de quitter l'île",
+            "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-d-envisager-de-quitter-l-ile_8350964.html",
+            "date": "2026-12-31"
+          }
+        },
+        {
+          "texte": "Les citoyens américains devraient également envisager de quitter Cuba",
+          "auteur": "ambassade des États-Unis à Cuba, sur X",
+          "source": {
+            "nom": "franceinfo — Direct. Frappes américaines à Cuba : les États-Unis suggèrent à leurs ressortissants de quitter l'île",
+            "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-d-envisager-de-quitter-l-ile_8350964.html",
+            "date": "2026-12-31"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Direct. Frappes américaines à Cuba : les États-Unis suggèrent à leurs ressortissants de quitter l'île",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-d-envisager-de-quitter-l-ile_8350964.html",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "franceinfo — Direct. Frappes américaines à Cuba : les États-Unis suggèrent à leurs ressortissants de quitter l'île",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-d-envisager-de-quitter-l-ile_8350964.html",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "franceinfo — Direct. Frappes américaines à Cuba : les États-Unis suggèrent à leurs ressortissants de quitter l'île",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-de-quitter-l-ile",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "franceinfo — Direct. Frappes américaines à Cuba : les États-Unis suggèrent à leurs ressortissants de quitter l'île",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-de-quitter-l-ile",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Sous le feu des critiques, Donald Trump se félicite des «discussions extrêmement bonnes» avec Cuba",
+          "url": "https://www.lefigaro.fr/international/donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-cuba-20261230",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "BBC — Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Frappes à Cuba : Washington invoque une «menace militaire» pour justifier l'intervention américaine à l'ONU",
+          "url": "https://www.lefigaro.fr/international/frappes-a-cuba-washington-invoque-une-menace-militaire-pour-justifier-l-intervention-americaine-a-l-onu-20261229",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "franceinfo — Direct. Frappes américaines à Cuba : le Conseil de sécurité de l'ONU se réunit mardi après-midi",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "franceinfo — Cuba : le chef de la diplomatie déclare « la rupture de la relation diplomatique avec les États-Unis »",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-le-chef-de-la-diplomatie-declare-la-rupture-de-la-relation-diplomatique-avec-les-etats-unis_8347661.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "franceinfo — Frappes américaines sur Cuba : la France soutient la tenue d'une réunion d'urgence du Conseil de sécurité des Nations unies",
+          "url": "https://www.franceinfo.fr/monde/cuba/info-franceinfo-cuba-la-france-soutient-la-tenue-d-une-reunion-d-urgence-du-conseil-de-securite-des-nations-unies_8347559.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Le Figaro — « Une courte période » pour négocier, attaque « dévastatrice » en cas de riposte… Ce qu'il faut retenir de la conférence de presse de Donald Trump sur Cuba",
+          "url": "https://www.lefigaro.fr/international/une-courte-periode-pour-negocier-attaque-devastatrice-en-cas-de-riposte-ce-qu-il-faut-retenir-de-la-conference-de-presse-de-donald-trump-sur-cuba-20261228",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Al Jazeera — Did Cuba's missiles, drones really pose a threat to the US?",
+          "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us",
+          "date": "2026-12-28"
+        }
+      ],
+      "publie_le": "2026-12-31T09:16:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-cuba-frappes-americaines.jpg",
+        "legende": "Des bateaux dans le port de La Havane, en 2015 (photo d'illustration)",
+        "credit": "Photo : Kate Perez / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Boats_in_Havana_Harbor%2C_Cuba.jpg"
+      },
+      "nouveau": true,
+      "edition_id": "2026-12-31-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2026-12-31-ukraine-treve-nouvel-an",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Ukraine : la trêve du Nouvel An semble tenir, Moscou dénonce 420 violations",
+      "chapo": "Le cessez-le-feu de 48 heures a commencé à 23 h, heure de Paris. Kiev et la Russie s'accusent de tirs, tandis que l'échange de 1 400 prisonniers se poursuit.",
+      "resume": "La trêve de 48 heures est entrée en vigueur **mercredi 30 décembre à 23 h**, heure de Paris, et doit prendre fin le 1er janvier à la même heure. Selon la BBC, la nuit a été calme à Kiev : ni sirène ni affrontement signalé sur le front.\n\nJeudi 31 décembre, **le ministère russe de la Défense a recensé « 420 violations »** de la trêve par l'armée ukrainienne, tirs d'artillerie et drones, selon 20 Minutes (avec l'AFP). Il note quand même une « diminution de l'intensité des tirs » sur toute la ligne de front.\n\nLe second volet de l'échange de prisonniers, **1 400 hommes au total sur deux jours**, est prévu jeudi 31 décembre : 700 ont été échangés la veille, en Biélorussie, selon la BBC. Un autre échange de 500 prisonniers est déjà convenu pour début janvier, d'après les autorités ukrainiennes.\n\nC'est la deuxième des trois trêves de 48 heures prévues pour les fêtes. La troisième doit avoir lieu dans la semaine du 4 janvier, selon la BBC. Après un échange téléphonique entre Donald Trump et Vladimir Poutine, le Kremlin évoque une reprise des pourparlers de paix en janvier à Abou Dhabi.",
+      "pour_comprendre": "La guerre a commencé en février 2022, avec l'invasion de l'Ukraine par la Russie. Plusieurs trêves courtes ont été conclues pour les fêtes, avec la médiation des États-Unis.\n\nLa première, les 24 et 25 décembre, a tenu sans violation majeure, selon la BBC. Des habitants interrogés par la chaîne doutent de leur utilité : les attaques reprennent dès qu'elles se terminent.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "BBC — New year ceasefire between Russia and Ukraine appears to be holding",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "20 Minutes — EN DIRECT Guerre en Ukraine : La Russie accuse Kiev d'avoir violé la trêve du Nouvel An",
+          "url": "https://www.20minutes.fr/monde/ukraine/4272827-20261231-direct-guerre-ukraine-kiev-bombarde-region-lougansk-debut-treve-nouvel-an",
+          "date": "2026-12-31"
+        }
+      ],
+      "publie_le": "2026-12-31T08:30:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-31-ukraine-treve-nouvel-an.jpg",
+        "legende": "Le monument aux droits de Magdebourg et le pont du Parc, à Kyiv, en hiver, en 2021 (photo d'illustration)",
+        "credit": "Photo : Moahim / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:WLM_-_2021_-_Kyiv_-_02.jpg"
+      },
+      "nouveau": false,
+      "edition_id": "2026-12-31-1155",
+      "partie": "monde"
+    },
     {
       "id": "2026-12-31-finul-fin-mandat-guterres",
       "rubrique": "monde",
@@ -39,58 +315,8 @@
         "licence": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:UNIFIL_Blue_Barrels.jpg"
       },
-      "nouveau": true,
-      "edition_id": "2026-12-31-0655",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-31-iran-nouvelles-frappes",
-      "rubrique": "monde",
-      "region": "Moyen-Orient",
-      "importance": 1,
-      "titre": "Iran : Donald Trump réunit ses conseillers et envisage de nouvelles frappes",
-      "chapo": "Le président américain a réuni ses principaux responsables à Mar-a-Lago, en Floride, mercredi 30 décembre. Selon la presse américaine, aucune décision n'est prise.",
-      "resume": "Mercredi 30 décembre, dans sa résidence de **Mar-a-Lago, en Floride**, Donald Trump a réuni le vice-président J.D. Vance, le secrétaire d'État Marco Rubio et le chef du Pentagone, Pete Hegseth, selon Axios. Le chef d'état-major, le général Dan Caine, y était aussi, d'après Le Figaro.\n\nSujet de la réunion, révélé par CBS News et confirmé à Axios par deux responsables américains : une **reprise des frappes contre l'Iran**. « Il n'a pas encore pris de décision », a dit un responsable.\n\nUn autre responsable, cité par Axios, explique que le président « examine la possibilité de lancer de nouvelles frappes afin de tenter de ramener les Iraniens à la table des négociations ». La semaine précédente, Donald Trump avait dit au Premier ministre israélien, Gadi Eisenkot, qu'il ne comptait pas reprendre la guerre dans l'immédiat.\n\nDans le **détroit d'Ormuz**, que Téhéran bloque, les attaques contre les navires marchands continuent. Lundi 28 décembre, un drone a tué un marin indien à bord d'un vraquier, selon 20 Minutes. Les États-Unis maintiennent depuis juillet un blocus des ports iraniens.\n\nCôté diplomatie, l'Iran a confirmé lundi 28 décembre avoir reçu « il y a environ trois semaines » un message de Washington demandant la reprise des négociations directes. Aucun échange de ce type n'est connu depuis l'échec d'un accord-cadre en juillet.",
-      "pour_comprendre": "La guerre dure depuis plus de dix mois. Elle a éclaté après la mort de l'ayatollah Ali Khamenei, tué à Téhéran dans une frappe américano-israélienne, rappelle Le Figaro. Les combats ont perdu en intensité début avril.\n\nLe **détroit d'Ormuz**, entre l'Iran et la péninsule arabique, est un passage clé pour le pétrole transporté par bateau. Sa fermeture pèse sur le commerce mondial.\n\nLes démocrates, vainqueurs des élections de novembre, ont prévu des auditions au Congrès sur les conséquences de la guerre.",
-      "citations": [
-        {
-          "texte": "Le président examine la possibilité de lancer de nouvelles frappes afin de tenter de ramener les Iraniens à la table des négociations",
-          "auteur": "un responsable américain cité par Axios",
-          "source": {
-            "nom": "Le Figaro — Guerre en Iran : Donald Trump réunit ses conseillers à Mar-a-Lago et envisage de nouvelles frappes",
-            "url": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-reunit-ses-conseillers-a-mar-a-lago-et-envisage-de-nouvelles-frappes-20261231",
-            "date": "2026-12-31"
-          }
-        }
-      ],
-      "candidats": [],
-      "dossiers": [
-        "guerre-iran",
-        "etats-unis-trump"
-      ],
-      "sources": [
-        {
-          "nom": "Le Figaro — Guerre en Iran : Donald Trump réunit ses conseillers à Mar-a-Lago et envisage de nouvelles frappes",
-          "url": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-reunit-ses-conseillers-a-mar-a-lago-et-envisage-de-nouvelles-frappes-20261231",
-          "date": "2026-12-31"
-        },
-        {
-          "nom": "20 Minutes — Trump envisage une nouvelle salve de frappes contre l'Iran",
-          "url": "https://www.20minutes.fr/monde/etats-unis/4272843-20261231-guerre-moyen-orient-trump-envisage-nouvelle-salve-frappes-contre-iran",
-          "date": "2026-12-31"
-        }
-      ],
-      "publie_le": "2026-12-31T00:53:32+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-31-iran-nouvelles-frappes.jpg",
-        "legende": "Le Mar-a-Lago Club, à Palm Beach (Floride), en 1999 (photo d'archives)",
-        "credit": "Photo : J. Cook for US National Park Service / Wikimedia Commons",
-        "licence": "domaine public",
-        "page": "https://commons.wikimedia.org/wiki/File:Mar-A-Lago%2C_Palm_Beach%2C_Florida%2C_United_States_-_Exterior%2C_March_1999.jpg"
-      },
-      "nouveau": true,
-      "edition_id": "2026-12-31-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-31-1155",
       "partie": "monde"
     },
     {
@@ -128,46 +354,7 @@
         "licence": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:Agricultural_area_in_%27Al_Gadreef%27_01.jpg"
       },
-      "nouveau": true,
-      "edition_id": "2026-12-31-0655",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-31-ukraine-treve-nouvel-an",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 1,
-      "titre": "Ukraine : une trêve de 48 heures pour le Nouvel An, après des frappes meurtrières des deux côtés",
-      "chapo": "Le cessez-le-feu est entré en vigueur mercredi 30 décembre au soir. Il doit durer jusqu'au 1er janvier, alors qu'un échange de prisonniers se poursuit.",
-      "resume": "Une **trêve de 48 heures** est entrée en vigueur mercredi 30 décembre au soir entre la Russie et l'Ukraine, selon Le Figaro (avec l'AFP) et la BBC. Elle doit durer jusqu'au 1er janvier à la même heure.\n\nL'état-major ukrainien précise qu'elle s'applique « à tous les types d'armes » et couvre tout le territoire ukrainien et les eaux de la mer Noire. C'est la **deuxième de trois trêves** négociées pour les fêtes sous l'égide de Washington : Noël, Nouvel An, puis Noël orthodoxe, du 6 au 8 janvier.\n\nLes heures qui ont précédé ont été meurtrières. À Lgov, dans la région russe de Koursk, des frappes ukrainiennes ont fait **18 morts et 40 blessés**, selon le gouverneur régional. Côté ukrainien, Volodymyr Zelensky a fait état de plus de 50 missiles et 350 drones russes ; plus de 400 000 familles ont perdu l'électricité, selon les autorités.\n\nParallèlement, la première phase d'un **échange de 1 400 prisonniers** sur deux jours a eu lieu au Bélarus : 700 hommes ont été échangés mercredi 30 décembre, la suite est attendue jeudi 31 décembre, selon la BBC. Un autre échange de 500 prisonniers est déjà convenu pour début janvier, disent les autorités ukrainiennes.\n\nAvant la trêve, Vladimir Poutine et Donald Trump ont discuté par téléphone d'un nouveau cycle de négociations à Abou Dhabi en janvier. Volodymyr Zelensky a rejeté l'idée que Vladimir Poutine voudrait mettre fin à la guerre : selon lui, il cherche à infliger de la douleur à l'Ukraine.",
-      "pour_comprendre": "La guerre a commencé en février 2022, avec l'invasion de l'Ukraine par la Russie. Plusieurs trêves courtes ont été conclues pour les fêtes, avec la médiation des États-Unis.\n\nLa première, les 24 et 25 décembre, a tenu sans violation majeure, selon la BBC. Des habitants interrogés par la chaîne doutent de leur utilité : les attaques reprennent dès qu'elles se terminent.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "guerre-ukraine"
-      ],
-      "sources": [
-        {
-          "nom": "Le Figaro (avec AFP) — Guerre en Ukraine : la trêve du Nouvel an a commencé",
-          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-la-treve-du-nouvel-an-a-commence-20261230",
-          "date": "2026-12-30"
-        },
-        {
-          "nom": "BBC — Second 48-hour ceasefire between Ukraine and Russia takes effect",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-          "date": "2026-12-30"
-        }
-      ],
-      "publie_le": "2026-12-30T22:19:43+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-31-ukraine-treve-nouvel-an.jpg",
-        "legende": "Le monument aux droits de Magdebourg et le pont du Parc, à Kyiv, en hiver, en 2021 (photo d'illustration)",
-        "credit": "Photo : Moahim / Wikimedia Commons",
-        "licence": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:WLM_-_2021_-_Kyiv_-_02.jpg"
-      },
-      "nouveau": true,
+      "nouveau": false,
       "edition_id": "2026-12-31-0655",
       "partie": "monde"
     },
@@ -210,8 +397,8 @@
         }
       ],
       "publie_le": "2026-12-30T22:15:24+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-31-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-31-1155",
       "partie": "presidentielle"
     },
     {
@@ -220,7 +407,7 @@
       "importance": 1,
       "titre": "Budget 2027 : le Conseil constitutionnel valide l'essentiel, la « taxe lapin » est censurée",
       "chapo": "Mercredi 30 décembre, les juges de la rue de Montpensier ont validé les deux grands budgets de l'année. La France aura donc un budget dès le 1er janvier, pour la première fois depuis la dissolution.",
-      "resume": "Le Conseil constitutionnel a rendu mercredi 30 décembre ses décisions sur le budget de l'État et sur celui de la Sécurité sociale pour 2027. Il a **validé l'essentiel des deux textes**, selon LCP et 20 Minutes. Selon Le Monde, onze mesures sont censurées au total.\n\nDans le budget de la Sécurité sociale, une seule mesure tombe : la **« taxe lapin »**, une pénalité pour les patients qui ne se présentent pas à leur rendez-vous médical. Les juges estiment que la loi n'a pas précisé à qui elle serait due, ni comment le patient serait prévenu, ni les délais pour annuler.\n\nDeux mesures très critiquées sont en revanche validées, selon LCP : le plafonnement à 48 060 euros, pour 2026, de la part des **indemnités de licenciement exonérée d'impôt**, qui s'applique à des sommes déjà perçues, et la résiliation anticipée des contrats de rachat de l'électricité solaire. La première doit rapporter 800 millions d'euros en 2027.\n\nLe Premier ministre, Sébastien Lecornu, s'est félicité sur le réseau social X : « pour la première fois depuis la dissolution, la France aura ses deux budgets au 1er janvier ». Les deux années précédentes, il avait fallu passer par des lois spéciales.\n\nIl a aussi lancé un appel aux candidats à la présidentielle : ils devraient dire, selon lui, « ce qu'il entend changer, ligne par ligne, dans ce budget dès l'été prochain, et comment il financera ses choix ».",
+      "resume": "Les budgets de l'État et de la Sécurité sociale pour 2027 ont été **publiés au Journal officiel jeudi 31 décembre**. La France aura donc un budget dès le 1er janvier, pour la première fois depuis la dissolution de 2024, selon Le Figaro (avec l'AFP).\n\nLe Conseil constitutionnel a rendu mercredi 30 décembre ses décisions sur le budget de l'État et sur celui de la Sécurité sociale pour 2027. Il a **validé l'essentiel des deux textes**, selon LCP et 20 Minutes. Selon Le Monde, onze mesures sont censurées au total.\n\nDans le budget de la Sécurité sociale, une seule mesure tombe : la **« taxe lapin »**, une pénalité pour les patients qui ne se présentent pas à leur rendez-vous médical. Les juges estiment que la loi n'a pas précisé à qui elle serait due, ni comment le patient serait prévenu, ni les délais pour annuler.\n\nDeux mesures très critiquées sont en revanche validées, selon LCP : le plafonnement à 48 060 euros, pour 2026, de la part des **indemnités de licenciement exonérée d'impôt**, qui s'applique à des sommes déjà perçues, et la résiliation anticipée des contrats de rachat de l'électricité solaire. La première doit rapporter 800 millions d'euros en 2027.\n\nLe Premier ministre, Sébastien Lecornu, s'est félicité sur le réseau social X : « pour la première fois depuis la dissolution, la France aura ses deux budgets au 1er janvier ». Les deux années précédentes, il avait fallu passer par des lois spéciales.",
       "pour_comprendre": "Le **Conseil constitutionnel** vérifie qu'une loi respecte la Constitution avant sa promulgation. Il pouvait être saisi par des députés ; il l'a été un nombre record de fois cette année, selon LCP.\n\nLe budget avait été adopté définitivement le 18 décembre, après plusieurs recours à l'**article 49.3**, qui permet de faire passer un texte sans vote des députés.",
       "citations": [
         {
@@ -250,11 +437,16 @@
           "nom": "Le Monde — Budget 2027 : le Conseil constitutionnel valide l'essentiel du PLF et du PLFSS, en censurant onze mesures",
           "url": "https://www.lemonde.fr/politique/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-des-budgets-de-l-etat-et-de-la-securite-sociale-onze-mesures-censurees_6826634_823448.html",
           "date": "2026-12-30"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Après la validation du Conseil constitutionnel, le budget 2027 promulgué au Journal officiel",
+          "url": "https://www.lefigaro.fr/conjoncture/apres-la-validation-du-conseil-constitutionnel-le-budget-2027-promulgue-au-journal-officiel-20261231",
+          "date": "2026-12-31"
         }
       ],
       "publie_le": "2026-12-30T20:01:12+01:00",
-      "nouveau": true,
-      "edition_id": "2026-12-31-0655",
+      "nouveau": false,
+      "edition_id": "2026-12-31-1155",
       "partie": "presidentielle"
     },
     {
@@ -597,94 +789,6 @@
       },
       "nouveau": false,
       "edition_id": "2026-12-30-0655",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-28-cuba-frappes-americaines",
-      "rubrique": "monde",
-      "region": "Amériques",
-      "importance": 1,
-      "titre": "Cuba : Donald Trump dit que Marco Rubio parle « quotidiennement » à des responsables cubains",
-      "chapo": "Après les frappes du lundi 28 décembre sur le port de La Havane, le président américain affirme que des discussions sont en cours. Washington justifie toujours l'attaque par une menace militaire dont plusieurs experts doutent.",
-      "resume": "Mardi 29 décembre, lors d'un dîner à Mar-a-Lago, en Floride, Donald Trump a affirmé que les États-Unis menaient des **« discussions extrêmement bonnes » avec Cuba** après les frappes du lundi 28 décembre, selon Le Figaro (avec l'AFP).\n\nIl a dit que le secrétaire d'État, Marco Rubio, parlait « quotidiennement », voire « une fois par heure », à des responsables cubains qu'il n'a pas identifiés, pour leur exposer les « conditions » américaines. Selon le New York Times, cité par Le Figaro, Marco Rubio s'est entretenu avec Raúl Guillermo Rodríguez Castro, petit-fils de Raúl Castro.\n\nDonald Trump a de nouveau accusé Cuba de fabriquer des armes « très puissantes » dans le chantier naval bombardé, ajoutant : « Cela pourrait être l'Iran. » Des analystes cités par la BBC et par l'AFP jugent **les drones montrés par Washington peu sophistiqués**. Le président américain répond que tout ce que Washington sait n'a pas été rendu public.\n\nPlus tôt, devant le Conseil de sécurité de l'ONU, l'ambassadeur américain Mike Waltz avait invoqué « une menace militaire offensive grandissante ». La Russie a jugé la frappe « illégale » et la Chine a dit soutenir Cuba ; l'attaque a été **quasi unanimement condamnée au Conseil**, selon l'AFP.\n\nLundi 28 décembre, Cuba avait annoncé la rupture de ses relations diplomatiques avec les États-Unis, rapporte franceinfo. Depuis le bombardement, La Havane est restée calme, selon l'AFP.",
-      "pour_comprendre": "Cuba est une île communiste des Caraïbes, à 145 kilomètres de la Floride. Les États-Unis y appliquent un embargo depuis des décennies et réclament depuis des semaines le départ du gouvernement.\n\nWashington impose aussi depuis janvier un blocus pétrolier contre La Havane, qui a aggravé la crise économique et énergétique de l'île, selon l'AFP. Les importations de pétrole cubaines sont déjà à l'arrêt, d'après la plateforme de suivi maritime Kpler.",
-      "citations": [
-        {
-          "texte": "Je pense pouvoir dire qu’il mène des discussions extrêmement bonnes",
-          "auteur": "Donald Trump, à propos de Marco Rubio",
-          "source": {
-            "nom": "Le Figaro (avec AFP) — Sous le feu des critiques, Donald Trump se félicite des «discussions extrêmement bonnes» avec Cuba",
-            "url": "https://www.lefigaro.fr/international/donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-cuba-20261230",
-            "date": "2026-12-30"
-          }
-        },
-        {
-          "texte": "Nous ne laisserons pas le régime cubain, chancelant, déstabilisateur et en faillite, faire de Cuba les Houthis des Caraïbes",
-          "auteur": "Mike Waltz, ambassadeur des États-Unis à l'ONU",
-          "source": {
-            "nom": "Le Figaro (avec AFP) — Frappes à Cuba : Washington invoque une «menace militaire» pour justifier l'intervention américaine à l'ONU",
-            "url": "https://www.lefigaro.fr/international/frappes-a-cuba-washington-invoque-une-menace-militaire-pour-justifier-l-intervention-americaine-a-l-onu-20261229",
-            "date": "2026-12-29"
-          }
-        }
-      ],
-      "candidats": [],
-      "dossiers": [
-        "cuba-venezuela"
-      ],
-      "sources": [
-        {
-          "nom": "Le Figaro (avec AFP) — Sous le feu des critiques, Donald Trump se félicite des «discussions extrêmement bonnes» avec Cuba",
-          "url": "https://www.lefigaro.fr/international/donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-cuba-20261230",
-          "date": "2026-12-30"
-        },
-        {
-          "nom": "BBC — Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
-          "date": "2026-12-29"
-        },
-        {
-          "nom": "Le Figaro (avec AFP) — Frappes à Cuba : Washington invoque une «menace militaire» pour justifier l'intervention américaine à l'ONU",
-          "url": "https://www.lefigaro.fr/international/frappes-a-cuba-washington-invoque-une-menace-militaire-pour-justifier-l-intervention-americaine-a-l-onu-20261229",
-          "date": "2026-12-29"
-        },
-        {
-          "nom": "franceinfo — Direct. Frappes américaines à Cuba : le Conseil de sécurité de l'ONU se réunit mardi après-midi",
-          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html",
-          "date": "2026-12-29"
-        },
-        {
-          "nom": "franceinfo — Cuba : le chef de la diplomatie déclare « la rupture de la relation diplomatique avec les États-Unis »",
-          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-le-chef-de-la-diplomatie-declare-la-rupture-de-la-relation-diplomatique-avec-les-etats-unis_8347661.html",
-          "date": "2026-12-28"
-        },
-        {
-          "nom": "franceinfo — Frappes américaines sur Cuba : la France soutient la tenue d'une réunion d'urgence du Conseil de sécurité des Nations unies",
-          "url": "https://www.franceinfo.fr/monde/cuba/info-franceinfo-cuba-la-france-soutient-la-tenue-d-une-reunion-d-urgence-du-conseil-de-securite-des-nations-unies_8347559.html",
-          "date": "2026-12-28"
-        },
-        {
-          "nom": "Le Figaro — « Une courte période » pour négocier, attaque « dévastatrice » en cas de riposte… Ce qu'il faut retenir de la conférence de presse de Donald Trump sur Cuba",
-          "url": "https://www.lefigaro.fr/international/une-courte-periode-pour-negocier-attaque-devastatrice-en-cas-de-riposte-ce-qu-il-faut-retenir-de-la-conference-de-presse-de-donald-trump-sur-cuba-20261228",
-          "date": "2026-12-28"
-        },
-        {
-          "nom": "Al Jazeera — Did Cuba's missiles, drones really pose a threat to the US?",
-          "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us",
-          "date": "2026-12-28"
-        }
-      ],
-      "publie_le": "2026-12-30T04:00:00+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-cuba-frappes-americaines.jpg",
-        "legende": "Des bateaux dans le port de La Havane, en 2015 (photo d'illustration)",
-        "credit": "Photo : Kate Perez / Wikimedia Commons",
-        "licence": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Boats_in_Havana_Harbor%2C_Cuba.jpg"
-      },
-      "nouveau": false,
-      "edition_id": "2026-12-30-1955",
       "partie": "monde"
     },
     {
@@ -3691,20 +3795,20 @@
   ],
   "onglets": {
     "monde": [
-      "2026-12-31-finul-fin-mandat-guterres",
       "2026-12-31-iran-nouvelles-frappes",
-      "2026-12-31-soudan-gedaref-cameraman",
+      "2026-12-31-cachemire-avalanche-gurez",
+      "2026-12-28-cuba-frappes-americaines",
       "2026-12-31-ukraine-treve-nouvel-an",
+      "2026-12-31-finul-fin-mandat-guterres",
+      "2026-12-31-soudan-gedaref-cameraman",
       "2026-12-29-ukraine-echange-700-prisonniers",
       "2026-12-30-israel-residence-netanyahou",
       "2026-12-30-ukraine-coupure-mineurs",
-      "2026-12-30-turquie-s400-depart",
-      "2026-12-30-ue-deforestation-entree-vigueur",
-      "2026-12-30-coree-nord-crypto"
+      "2026-12-30-turquie-s400-depart"
     ],
     "monde/Moyen-Orient": [
-      "2026-12-31-finul-fin-mandat-guterres",
       "2026-12-31-iran-nouvelles-frappes",
+      "2026-12-31-finul-fin-mandat-guterres",
       "2026-12-30-israel-residence-netanyahou",
       "2026-12-30-turquie-s400-depart",
       "2026-12-30-irak-al-awja-retour",
@@ -3714,16 +3818,52 @@
       "2026-12-26-liban-hezbollah-aeroport",
       "2026-12-26-riyad-missile-houthi"
     ],
-    "monde/Afrique": [
-      "2026-12-31-soudan-gedaref-cameraman",
-      "2026-12-28-soudan-frontiere-ethiopie",
-      "2026-12-27-cameroun-bousculade-tiakola",
-      "2026-12-26-nigeria-bousculade-bauchi",
-      "2026-12-26-tchad-boko-haram",
-      "2026-12-25-kinshasa-inondations",
-      "2026-12-23-kenya-ebola-fin-epidemie",
-      "2026-12-21-soudan-nyala-drone",
-      "2026-12-20-soudan-nyala-drones"
+    "presidentielle": [
+      "2026-12-31-cyberattaque-permis-france-titres",
+      "2026-12-31-roubache-demission",
+      "2026-12-30-budget-2027-conseil-constitutionnel",
+      "2026-12-30-cyberattaque-assemblee",
+      "2026-12-30-lisnard-mauvaise-passe",
+      "2026-12-30-parrainages-maire-dordogne",
+      "2026-12-28-cuba-reactions-candidats",
+      "2026-12-29-lisnard-demission-knafo",
+      "2026-12-29-parrainages-glucksmann-retailleau",
+      "2026-12-28-lisnard-institutions"
+    ],
+    "presidentielle/coulisses": [
+      "2026-12-31-cyberattaque-permis-france-titres",
+      "2026-12-31-roubache-demission",
+      "2026-12-30-budget-2027-conseil-constitutionnel",
+      "2026-12-30-cyberattaque-assemblee",
+      "2026-12-17-bayrou-relaxe-appel",
+      "2026-12-14-le-pen-cassation-qpc",
+      "2026-12-15-arnault-plaintes-diffamation",
+      "2026-12-14-budget-secu-49-3",
+      "2026-12-13-primaire-droite-centre-impasse"
+    ],
+    "monde/Asie": [
+      "2026-12-31-cachemire-avalanche-gurez",
+      "2026-12-30-coree-nord-crypto",
+      "2026-12-28-bangladesh-hasina-retour",
+      "2026-12-26-bangladesh-hasina-retour",
+      "2026-12-25-puces-chine-loi-trump",
+      "2026-12-24-pakistan-attentat-funerailles",
+      "2026-12-18-duterte-destituee",
+      "2026-12-18-inde-mine-charbon",
+      "2026-12-18-sydney-rapport-bondi",
+      "2026-12-16-ue-inde-accord-libre-echange"
+    ],
+    "monde/Amériques": [
+      "2026-12-28-cuba-frappes-americaines",
+      "2026-12-27-cuba-pression-americaine",
+      "2026-12-26-bresil-incendie-retraite",
+      "2026-12-26-el-nino-bilans",
+      "2026-12-25-cuba-trump-intervention",
+      "2026-12-25-venezuela-seisme-bilan",
+      "2026-12-24-el-nino-amerique-du-sud",
+      "2026-12-22-cuba-exercices-militaires",
+      "2026-12-20-cuba-trump-diaz-canel",
+      "2026-12-19-mangione-35-ans"
     ],
     "monde/Europe": [
       "2026-12-31-ukraine-treve-nouvel-an",
@@ -3737,27 +3877,16 @@
       "2026-12-26-russie-conscription-2027",
       "2026-12-26-ukraine-fin-treve"
     ],
-    "presidentielle": [
-      "2026-12-31-roubache-demission",
-      "2026-12-30-budget-2027-conseil-constitutionnel",
-      "2026-12-30-cyberattaque-assemblee",
-      "2026-12-30-lisnard-mauvaise-passe",
-      "2026-12-30-parrainages-maire-dordogne",
-      "2026-12-28-cuba-reactions-candidats",
-      "2026-12-29-lisnard-demission-knafo",
-      "2026-12-29-parrainages-glucksmann-retailleau",
-      "2026-12-28-lisnard-institutions",
-      "2026-12-28-melenchon-cuba"
-    ],
-    "presidentielle/coulisses": [
-      "2026-12-31-roubache-demission",
-      "2026-12-30-budget-2027-conseil-constitutionnel",
-      "2026-12-30-cyberattaque-assemblee",
-      "2026-12-17-bayrou-relaxe-appel",
-      "2026-12-14-le-pen-cassation-qpc",
-      "2026-12-15-arnault-plaintes-diffamation",
-      "2026-12-14-budget-secu-49-3",
-      "2026-12-13-primaire-droite-centre-impasse"
+    "monde/Afrique": [
+      "2026-12-31-soudan-gedaref-cameraman",
+      "2026-12-28-soudan-frontiere-ethiopie",
+      "2026-12-27-cameroun-bousculade-tiakola",
+      "2026-12-26-nigeria-bousculade-bauchi",
+      "2026-12-26-tchad-boko-haram",
+      "2026-12-25-kinshasa-inondations",
+      "2026-12-23-kenya-ebola-fin-epidemie",
+      "2026-12-21-soudan-nyala-drone",
+      "2026-12-20-soudan-nyala-drones"
     ],
     "positif": [
       "2026-12-29-ukraine-echange-700-prisonniers",
@@ -3788,29 +3917,6 @@
       "2026-12-22-congres-puces-chine",
       "2026-12-22-onu-pollard-interim",
       "2026-12-14-g20-miami"
-    ],
-    "monde/Asie": [
-      "2026-12-30-coree-nord-crypto",
-      "2026-12-28-bangladesh-hasina-retour",
-      "2026-12-26-bangladesh-hasina-retour",
-      "2026-12-25-puces-chine-loi-trump",
-      "2026-12-24-pakistan-attentat-funerailles",
-      "2026-12-18-duterte-destituee",
-      "2026-12-18-inde-mine-charbon",
-      "2026-12-18-sydney-rapport-bondi",
-      "2026-12-16-ue-inde-accord-libre-echange"
-    ],
-    "monde/Amériques": [
-      "2026-12-28-cuba-frappes-americaines",
-      "2026-12-27-cuba-pression-americaine",
-      "2026-12-26-bresil-incendie-retraite",
-      "2026-12-26-el-nino-bilans",
-      "2026-12-25-cuba-trump-intervention",
-      "2026-12-25-venezuela-seisme-bilan",
-      "2026-12-24-el-nino-amerique-du-sud",
-      "2026-12-22-cuba-exercices-militaires",
-      "2026-12-20-cuba-trump-diaz-canel",
-      "2026-12-19-mangione-35-ans"
     ],
     "presidentielle/programme": [
       "2026-12-28-lisnard-institutions",
