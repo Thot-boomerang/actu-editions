@@ -1,0 +1,364 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-0655",
+  "creneau": "0655",
+  "publie_le": "2027-01-01T06:40:00+01:00",
+  "titre_edition": "Le point du matin",
+  "notifications": [
+    {
+      "id": "2027-01-01-0655-1",
+      "rubrique": "presidentielle",
+      "titre": "Macron admet « pas tout réussi »",
+      "texte": "Ses derniers vœux de président, jeudi 31 décembre. Il appelle aussi à voter en 2027.",
+      "article_id": "2026-12-31-macron-derniers-voeux"
+    },
+    {
+      "id": "2027-01-01-0655-2",
+      "rubrique": "monde",
+      "titre": "Trump invoque une loi anticommuniste sur Cuba",
+      "texte": "Il demande à la justice américaine d'étudier les liens avec le régime cubain. Autres frappes non exclues.",
+      "article_id": "2026-12-28-cuba-frappes-americaines"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Derniers vœux de Macron",
+      "texte": "Jeudi 31 décembre, le président a dit n'avoir « pas tout réussi » en dix ans et appelé à voter. Les oppositions ont critiqué son discours.",
+      "article_id": "2026-12-31-macron-derniers-voeux",
+      "date": "2026-12-31T20:00:00+01:00"
+    },
+    {
+      "titre": "Cuba : Trump et la famille Castro",
+      "texte": "Trump s'attend à ce que la famille Castro quitte l'île et invoque une loi de 1954 pour viser les liens avec le régime cubain.",
+      "article_id": "2026-12-28-cuba-frappes-americaines",
+      "date": "2026-12-31"
+    },
+    {
+      "titre": "Cyberattaques : cellule de crise",
+      "texte": "Lecornu réunira une cellule de crise lundi 4 janvier. Le site de la ville de Bourges a été piraté jeudi 31 décembre par l'auteur présumé de la vague.",
+      "article_id": "2026-12-31-cyberattaque-permis-france-titres",
+      "date": "2027-01-01T00:44:44+01:00"
+    },
+    {
+      "titre": "Droits de douane sur les voitures canadiennes",
+      "texte": "Les États-Unis passent de 25 % à 35 % les droits sur les voitures et pièces canadiennes. Ottawa dénonce des mesures « totalement injustifiées ».",
+      "article_id": "2027-01-01-canada-droits-douane-auto",
+      "date": "2026-12-31"
+    },
+    {
+      "titre": "Le Pen sans prêt bancaire",
+      "texte": "Marine Le Pen cherche 10,7 millions d'euros auprès des banques pour sa campagne, selon Le Monde, sans prêt obtenu à ce jour.",
+      "article_id": "2026-12-31-le-pen-financement-campagne",
+      "date": "2026-12-31T14:00:00+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-31-macron-derniers-voeux",
+      "rubrique": "discours",
+      "importance": 1,
+      "titre": "Derniers vœux d'Emmanuel Macron : un bilan, « pas tout réussi », et un appel à voter",
+      "chapo": "Jeudi 31 décembre, le président a dit n'avoir « pas tout réussi » en dix ans à l'Élysée. Les oppositions ont vivement critiqué son discours ; un soutien d'Édouard Philippe l'a jugé digne.",
+      "resume": "Dans un discours de onze minutes, jeudi 31 décembre, Emmanuel Macron a dressé le bilan de ses dix ans à l'Élysée. **« Nous n'avons pas tout réussi »**, a-t-il dit, selon LCP : il regrette de ne pas avoir su convaincre de la nécessité de travailler plus longtemps pour préserver les retraites, ni de redresser les comptes publics.\n\nIl a aussi mis en avant le doublement du budget des armées et la création de plus de 2,5 millions d'emplois, d'après LCP. « Le temps passera, l'histoire jugera », a-t-il ajouté.\n\nSur l'élection, il s'est présenté comme garant du scrutin « des ingérences et manipulations », sans mentionner aucun parti. Il a confirmé que **le Parlement débattra en janvier d'une majorité numérique à 15 ans**, avec une application visée au 1er avril.\n\nSur l'Ukraine, il a plaidé pour la poursuite du soutien à Kiev et souhaité que « la trêve conclue puisse se transformer en armistice », selon LCP.\n\nLes réactions ont été très partagées, rapporte Le Figaro. Le député européen LR François-Xavier Bellamy dénonce un « déni de réalité », le communiste Fabien Roussel écrit « Trop comédien », et Jean-Luc Mélenchon dit : « On en avait marre avant même qu'il commence. » Le député Horizons Frédéric Valletoux, soutien d'Édouard Philippe, salue au contraire une « tonalité digne ».",
+      "pour_comprendre": "Les vœux du 31 décembre sont un rendez-vous télévisé traditionnel du président. Emmanuel Macron ne peut pas se représenter en 2027 après deux mandats consécutifs ; **le premier tour de la présidentielle a lieu le 11 avril**, le second le 25 avril, et son mandat s'achève en mai.",
+      "citations": [
+        {
+          "texte": "N'oublions jamais que le vote est un acte de résistance.",
+          "auteur": "Emmanuel Macron, vœux du 31 décembre",
+          "source": {
+            "nom": "franceinfo — Bilan, appel à l'unité, soutien à l'Ukraine... Ce qu'il faut retenir des derniers vœux du Nouvel An d'Emmanuel Macron",
+            "url": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html",
+            "date": "2026-12-31"
+          }
+        }
+      ],
+      "candidats": [
+        "fabien-roussel",
+        "jean-luc-melenchon",
+        "edouard-philippe"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Bilan, appel à l'unité, soutien à l'Ukraine... Ce qu'il faut retenir des derniers vœux du Nouvel An d'Emmanuel Macron",
+          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "LCP — « Le vote est un acte de résistance » : pour ses derniers vœux, Emmanuel Macron défend son bilan",
+          "url": "https://lcp.fr/actualites/le-vote-est-un-acte-de-resistance-pour-ses-derniers-voeux-emmanuel-macron-defend-son",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Le Figaro — « Déni de réalité », « trop comédien », « tonalité digne » : les réactions politiques aux derniers vœux d'Emmanuel Macron",
+          "url": "https://www.lefigaro.fr/politique/deni-de-realite-trop-comedien-tonalite-digne-les-reactions-politiques-aux-derniers-voeux-d-emmanuel-macron-20261231",
+          "date": "2026-12-31"
+        }
+      ],
+      "publie_le": "2026-12-31T20:56:52+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-31-cyberattaque-permis-france-titres",
+      "rubrique": "coulisses",
+      "importance": 2,
+      "titre": "Cyberattaques : Lecornu réunira une cellule de crise lundi 4 janvier",
+      "chapo": "Après une nouvelle attaque, contre le site de la ville de Bourges, le Premier ministre convoque une cellule interministérielle et demande de réévaluer la sécurité du vote électronique.",
+      "resume": "Le Premier ministre, Sébastien Lecornu, a annoncé jeudi 31 décembre, à Cayenne, qu'il présidera **une cellule interministérielle de crise** lundi 4 janvier, « en fin de matinée », selon Le Figaro (avec l'AFP). Il promet de « faire la transparence » sur les incidents.\n\nIl a aussi demandé à l'Anssi, l'agence de l'État chargée de la cybersécurité, de réévaluer « dans les meilleurs délais » sa position sur **la sécurité du vote électronique**. Ce dispositif concerne 1,5 million d'électeurs dans une soixantaine de communes, ainsi que les Français de l'étranger.\n\nJeudi 31 décembre au soir, **le site de la ville de Bourges a été piraté**, d'après un journaliste de l'AFP cité par Le Figaro. L'attaque est revendiquée par « 0xRuby », que le parquet de Paris soupçonne d'être à l'origine de la vague en cours. Un message s'adresse au ministre de l'Intérieur, Laurent Nuñez.\n\nLe parquet de Paris a réuni quatre attaques dans une même enquête : Assemblée nationale, Parcoursup, cadastre et site des permis de conduire, selon LCP (avec l'AFP). Le site de France Titres devait rester fermé trois jours pour vérifications.\n\nL'Assemblée nationale reconnaît que des données de visiteurs ont pu être compromises ; selon elle, aucune information sensible sur les députés n'a été dérobée.",
+      "pour_comprendre": "France Titres est l'agence publique qui gère les titres officiels : permis de conduire, cartes grises, passeports. Un site « fermé » le temps de vérifier qu'aucune donnée n'a été volée ne veut pas dire que des données l'ont été.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Cyberattaques contre les services publics : Sébastien Lecornu présidera lundi une cellule interministérielle de crise",
+          "url": "https://www.lefigaro.fr/politique/cyberattaques-contre-les-services-publics-sebastien-lecornu-presidera-lundi-une-cellule-interministerielle-de-crise-20270101",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Le site de la ville de Bourges cyberattaqué, les pirates s'adressent directement au ministre de l'Intérieur",
+          "url": "https://www.lefigaro.fr/flash-actu/le-site-de-la-ville-de-bourges-cyberattaque-les-pirates-s-adressent-directement-au-ministre-de-l-interieur-20270101",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "LCP (avec l'AFP) — Cyberattaques : les enquêteurs sur la piste d'un auteur commun, deux sites publics temporairement fermés",
+          "url": "https://lcp.fr/actualites/cyberattaques-les-enqueteurs-sur-la-piste-d-un-auteur-commun-deux-sites-publics",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "LCP — Piratage du site de l'Assemblée nationale : l'institution porte plainte, une enquête ouverte",
+          "url": "https://lcp.fr/actualites/piratage-du-site-de-l-assemblee-nationale-l-institution-porte-plainte-une-enquete",
+          "date": "2026-12-31"
+        }
+      ],
+      "publie_le": "2027-01-01T00:44:44+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-31-le-pen-financement-campagne",
+      "rubrique": "coulisses",
+      "importance": 2,
+      "titre": "Présidentielle : Marine Le Pen n'a toujours pas de prêt bancaire pour sa campagne",
+      "chapo": "Le trésorier du Rassemblement national a écrit à plusieurs dizaines de banques, selon Le Monde. Il cherche 10,7 millions d'euros pour la candidate.",
+      "resume": "Dans un courrier daté du 21 décembre, adressé à **plusieurs dizaines de banques françaises**, le trésorier du Rassemblement national (RN), Kévin Pfeffer, écrit que Marine Le Pen « ne dispose toujours pas du financement bancaire nécessaire à sa campagne électorale ». Le Monde en a obtenu une copie, rapporte 20 Minutes.\n\nLe montant demandé est de **10 691 775 euros**, soit le plafond du remboursement public auquel peut prétendre un candidat qui accède au second tour. Le RN met en avant des scores de la candidate « généralement compris entre 30 % et 35 % » dans les enquêtes d'opinion, selon le courrier.\n\nLe parti propose de se porter garant si le remboursement de l'État ne suffisait pas, en s'appuyant sur des recettes prévues de 21 millions d'euros en 2027. Le courrier précise qu'un prêt ne serait pas « un quelconque soutien à ses idées ou à son programme ».\n\nLe 10 novembre, Kévin Pfeffer avait indiqué que **deux banques européennes** avaient donné leur accord de principe pour 10,6 millions d'euros. La signature espérée avant la fin du mois n'a pas eu lieu.\n\nSelon Le Monde, les banques redoutent des conséquences commerciales, des clients ayant manifesté leur opposition pendant l'été. Elles pèsent aussi la condamnation en appel de Marine Le Pen pour détournement de fonds publics, contre laquelle elle forme un pourvoi en cassation. Le gouvernement a refusé d'accorder une garantie de l'État. En attendant, le RN avance les dépenses sur sa trésorerie.",
+      "pour_comprendre": "Les candidats avancent leurs frais de campagne, que l'État rembourse ensuite en partie, selon leur résultat. Le RN cherche un prêt bancaire pour financer celle de Marine Le Pen. **Le premier tour de la présidentielle est fixé au 11 avril 2027**, selon franceinfo.",
+      "citations": [
+        {
+          "texte": "ne dispose toujours pas du financement bancaire nécessaire à sa campagne électorale",
+          "auteur": "Kévin Pfeffer, trésorier du Rassemblement national, dans un courrier aux banques du 21 décembre",
+          "source": {
+            "nom": "20 Minutes — Présidentielle 2027 : toujours pas de financement pour la campagne de Marine Le Pen",
+            "url": "https://www.20minutes.fr/politique/4272942-20261231-presidentielle-2027-toujours-financement-campagne-marine-pen",
+            "date": "2026-12-31"
+          }
+        }
+      ],
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Présidentielle 2027 : toujours pas de financement pour la campagne de Marine Le Pen",
+          "url": "https://www.20minutes.fr/politique/4272942-20261231-presidentielle-2027-toujours-financement-campagne-marine-pen",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Le Monde — Présidentielle 2027 : Marine Le Pen n'a toujours pas décroché d'emprunt bancaire pour financer sa campagne",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/31/presidentielle-2027-marine-le-pen-n-a-toujours-pas-decroche-d-emprunt-bancaire-pour-financer-sa-campagne_6826981_3234.html",
+          "date": "2026-12-31"
+        }
+      ],
+      "publie_le": "2026-12-31T14:00:00+01:00",
+      "nouveau": false
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-28-cuba-frappes-americaines",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 1,
+      "titre": "Cuba : Trump s'attend au départ de la famille Castro et invoque une loi anticommuniste de 1954",
+      "chapo": "Trois jours après les frappes sur La Havane, le président américain n'exclut pas de nouvelle intervention. Il demande à la justice américaine d'étudier les liens avec le régime cubain.",
+      "resume": "Jeudi 31 décembre, Donald Trump a dit s'attendre à ce que **la famille Castro quitte Cuba** : « Je pense qu'ils vont partir ». Interrogé sur une nouvelle attaque, il a répondu : « Je ne veux pas en parler », puis « Toutes les options sont sur la table », selon Le Figaro (avec l'AFP).\n\nLe New York Times et CNN rapportent que le secrétaire d'État, Marco Rubio, est en contact avec un petit-fils de Raul Castro, d'après la même source. La famille n'a plus de fonction de décision depuis 2021.\n\nLe même jour, la Maison-Blanche a publié **un mémorandum invoquant le Communist Control Act de 1954**, rapporte Al Jazeera. Il demande au ministre de la Justice d'étudier si cette loi peut viser « les personnes et organisations impliquées avec le régime communiste cubain ». Le texte ne désigne aucune cible.\n\nDonald Trump a aussi dit travailler au retour des Américains bloqués à Cuba, sans donner de détail.\n\nMercredi 30 décembre, l'ambassade des États-Unis à La Havane avait suggéré à ses ressortissants d'envisager de quitter l'île, selon franceinfo. L'opposant Manuel Cuesta Morua, arrêté après les frappes, a été libéré le même jour.",
+      "pour_comprendre": "Cuba est une île communiste des Caraïbes, à 145 kilomètres de la Floride. Les États-Unis y appliquent un embargo depuis des décennies et réclament depuis des semaines le départ du gouvernement.\n\nWashington impose aussi depuis janvier un blocus pétrolier contre La Havane, qui a aggravé la crise économique et énergétique de l'île, selon l'AFP. Les importations de pétrole cubaines sont déjà à l'arrêt, d'après la plateforme de suivi maritime Kpler.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Donald Trump dit s'attendre à ce que la famille Castro quitte Cuba",
+          "url": "https://www.lefigaro.fr/international/donald-trump-dit-s-attendre-a-ce-que-la-famille-castro-quitte-cuba-20270101",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "Al Jazeera — Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+          "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "20 Minutes — Cuba : Manuel Cuesta, figure de l'opposition sur l'île, a été libéré deux jours après son arrestation",
+          "url": "https://www.20minutes.fr/monde/4272964-20261231-cuba-manuel-cuesta-figure-opposition-ile-libere-deux-jours-apres-arrestation",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "20 Minutes — Cuba ne va pas « s'agenouiller devant l'empire » américain, insiste son président",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4272913-20261231-cuba-va-agenouiller-devant-empire-americain-insiste-president",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "franceinfo — Direct. Frappes américaines à Cuba : les États-Unis suggèrent à leurs ressortissants de quitter l'île",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-d-envisager-de-quitter-l-ile_8350964.html",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Sous le feu des critiques, Donald Trump se félicite des «discussions extrêmement bonnes» avec Cuba",
+          "url": "https://www.lefigaro.fr/international/donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-cuba-20261230",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "BBC — Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Frappes à Cuba : Washington invoque une «menace militaire» pour justifier l'intervention américaine à l'ONU",
+          "url": "https://www.lefigaro.fr/international/frappes-a-cuba-washington-invoque-une-menace-militaire-pour-justifier-l-intervention-americaine-a-l-onu-20261229",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "franceinfo — Direct. Frappes américaines à Cuba : le Conseil de sécurité de l'ONU se réunit mardi après-midi",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "franceinfo — Cuba : le chef de la diplomatie déclare « la rupture de la relation diplomatique avec les États-Unis »",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-le-chef-de-la-diplomatie-declare-la-rupture-de-la-relation-diplomatique-avec-les-etats-unis_8347661.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "franceinfo — Frappes américaines sur Cuba : la France soutient la tenue d'une réunion d'urgence du Conseil de sécurité des Nations unies",
+          "url": "https://www.franceinfo.fr/monde/cuba/info-franceinfo-cuba-la-france-soutient-la-tenue-d-une-reunion-d-urgence-du-conseil-de-securite-des-nations-unies_8347559.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Le Figaro — « Une courte période » pour négocier, attaque « dévastatrice » en cas de riposte… Ce qu'il faut retenir de la conférence de presse de Donald Trump sur Cuba",
+          "url": "https://www.lefigaro.fr/international/une-courte-periode-pour-negocier-attaque-devastatrice-en-cas-de-riposte-ce-qu-il-faut-retenir-de-la-conference-de-presse-de-donald-trump-sur-cuba-20261228",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Al Jazeera — Did Cuba's missiles, drones really pose a threat to the US?",
+          "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us",
+          "date": "2026-12-28"
+        }
+      ],
+      "publie_le": "2027-01-01T03:02:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-cuba-frappes-americaines.jpg",
+        "legende": "Des bateaux dans le port de La Havane, en 2015 (photo d'illustration)",
+        "credit": "Photo : Kate Perez / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Boats_in_Havana_Harbor%2C_Cuba.jpg"
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-31-iran-nouvelles-frappes",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 1,
+      "titre": "Iran : Téhéran se dit « prêt » alors que Donald Trump envisage de nouvelles frappes",
+      "chapo": "Le chef de la diplomatie iranienne répond aux informations de presse sur une reprise possible des frappes américaines. Téhéran affirme aussi que 13 navires ont heurté des mines près d'Ormuz.",
+      "resume": "« Nos puissantes forces armées sont prêtes à faire face à toute nouvelle agression. » Jeudi 31 décembre, depuis la ville de Minab, dans le sud, **Abbas Araghchi, chef de la diplomatie iranienne, s'est dit « prêt »** à une reprise de la guerre, selon Le Figaro (avec l'AFP).\n\nIl réagissait aux informations de presse selon lesquelles Donald Trump examine de **nouvelles frappes contre l'Iran**. Le président américain a réuni ses conseillers à Mar-a-Lago, en Floride, mercredi 30 décembre. Aucune décision n'est connue, selon Axios.\n\nDans le **détroit d'Ormuz**, l'armée iranienne affirme que 13 navires ont heurté des mines ces deux dernières nuits, à l'est du détroit, dans une zone qu'elle dit interdite. Des experts et armateurs contestent cette version : ils évoquent des attaques de drones ou de missiles, rapporte l'AFP, qui n'a trouvé aucun bateau ayant heurté une mine à Ormuz dans les rapports d'incidents examinés mi-décembre.\n\nLes États-Unis maintiennent un blocus naval des ports iraniens.",
+      "pour_comprendre": "La guerre dure depuis plus de dix mois. Elle a éclaté après la mort de l'ayatollah Ali Khamenei, tué à Téhéran dans une frappe américano-israélienne, rappelle Le Figaro. Les combats ont perdu en intensité début avril.\n\nLe **détroit d'Ormuz**, entre l'Iran et la péninsule arabique, est un passage clé pour le pétrole transporté par bateau. Sa fermeture pèse sur le commerce mondial.\n\nLes démocrates, vainqueurs des élections de novembre, ont prévu des auditions au Congrès sur les conséquences de la guerre.",
+      "citations": [
+        {
+          "texte": "Nos puissantes forces armées sont prêtes à faire face à toute nouvelle agression",
+          "auteur": "Abbas Araghchi, ministre iranien des Affaires étrangères",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — L'Iran se dit « prêt » à toute possible reprise de la guerre par les États-Unis",
+            "url": "https://www.lefigaro.fr/international/l-iran-se-dit-pret-a-toute-possible-reprise-de-la-guerre-par-les-etats-unis-20261231",
+            "date": "2026-12-31"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "guerre-iran",
+        "etats-unis-trump"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — L'Iran se dit « prêt » à toute possible reprise de la guerre par les États-Unis",
+          "url": "https://www.lefigaro.fr/international/l-iran-se-dit-pret-a-toute-possible-reprise-de-la-guerre-par-les-etats-unis-20261231",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Détroit d'Ormuz : l'Iran affirme que 13 navires ont heurté des mines ces deux dernières nuits",
+          "url": "https://www.lefigaro.fr/international/detroit-d-ormuz-l-iran-affirme-que-13-navires-ont-heurte-des-mines-ces-deux-dernieres-nuits-20261231",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "20 Minutes — Trump envisage une nouvelle salve de frappes contre l'Iran",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4272843-20261231-guerre-moyen-orient-trump-envisage-nouvelle-salve-frappes-contre-iran",
+          "date": "2026-12-31"
+        }
+      ],
+      "publie_le": "2026-12-31T10:46:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-31-iran-nouvelles-frappes.jpg",
+        "legende": "Le Mar-a-Lago Club, à Palm Beach (Floride), en 1999 (photo d'archives)",
+        "credit": "Photo : J. Cook for US National Park Service / Wikimedia Commons",
+        "licence": "domaine public",
+        "page": "https://commons.wikimedia.org/wiki/File:Mar-A-Lago%2C_Palm_Beach%2C_Florida%2C_United_States_-_Exterior%2C_March_1999.jpg"
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2027-01-01-canada-droits-douane-auto",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 2,
+      "titre": "Les États-Unis relèvent à 35 % les droits de douane sur les voitures canadiennes",
+      "chapo": "Donald Trump a signé jeudi 31 décembre une hausse de 25 % à 35 %. Le Premier ministre canadien, Mark Carney, la juge « totalement injustifiée ».",
+      "resume": "Jeudi 31 décembre, Donald Trump a signé une proclamation qui fait passer de **25 % à 35 %** les droits de douane américains sur les voitures et pièces détachées venues du Canada. La hausse s'appliquera une semaine après sa publication au Journal officiel, selon la Maison-Blanche citée par Le Figaro (avec l'AFP).\n\nLe Premier ministre canadien, Mark Carney, a dénoncé des mesures « totalement injustifiées » qui « contreviennent directement » à l'accord commercial entre le Canada, les États-Unis et le Mexique. Il écrit que le secteur emploie 125 000 personnes au Canada, 800 000 au Mexique et 1 million aux États-Unis, d'après la BBC.\n\nLa Maison-Blanche invoque la sécurité nationale et les représailles canadiennes sur l'industrie automobile américaine. Donald Trump a dit que les deux pays feraient « probablement » un accord, selon la BBC.\n\nLes négociations entre Ottawa et Washington avaient échoué fin août. Mark Carney dit que le Canada n'hésitera pas à prendre « les dispositions nécessaires » ; il a répondu jusqu'ici « au dollar » près à chaque surtaxe, rapporte Le Figaro.",
+      "pour_comprendre": "Les **droits de douane** sont des taxes payées sur les produits importés. Les États-Unis sont de très loin le premier partenaire commercial du Canada, qui cherche à réduire sa dépendance en multipliant les partenariats ailleurs dans le monde.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Donald Trump fait passer de 25% à 35% les droits de douane sur les voitures canadiennes",
+          "url": "https://www.lefigaro.fr/conjoncture/donald-trump-fait-passer-de-25-a-35-les-droits-de-douane-sur-les-voitures-canadiennes-20261231",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "BBC — Trump raises US auto tariffs on Canada in trade war escalation",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+          "date": "2027-01-01"
+        }
+      ],
+      "publie_le": "2026-12-31T23:53:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2027-01-01-canada-droits-douane-auto.jpg",
+        "legende": "L'usine Ford d'Oakville, en Ontario, au Canada, en 2016 (photo d'illustration)",
+        "credit": "Photo : Ken Lund from Reno, Nevada, USA / Wikimedia Commons",
+        "licence": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ford_Oakville_Assembly_Plant%2C_Oakville%2C_Ontario_(29358646733).jpg"
+      },
+      "nouveau": true
+    }
+  ],
+  "notification": {
+    "titre": "Macron admet « pas tout réussi »",
+    "texte": "Ses derniers vœux de président, jeudi 31 décembre. Il appelle aussi à voter en 2027.",
+    "presidentielle": "Ses derniers vœux de président, jeudi 31 décembre. Il appelle aussi à voter en 2027.",
+    "monde": "Il demande à la justice américaine d'étudier les liens avec le régime cubain. Autres frappes non exclues."
+  }
+}
