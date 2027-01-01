@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "genere_le": "2027-01-01T11:36:40+01:00",
+  "genere_le": "2027-01-01T19:33:46+01:00",
   "fenetre_jours": null,
   "max_par_onglet": 10,
   "articles": [
@@ -9,14 +9,24 @@
       "rubrique": "monde",
       "region": "Asie",
       "importance": 2,
-      "titre": "Cachemire indien : plus de 40 morts selon la BBC, les secours entrent dans un village enseveli",
-      "chapo": "Les secours ont rouvert une route vers le village de Gurez, enseveli par une avalanche. Le bilan officiel reste incertain : plus de 40 morts selon la BBC, 65 selon un ministre.",
-      "resume": "Vendredi 1er janvier, **les secours sont entrés dans leur deuxième jour** à GG Sheikh, un village de la vallée de Gurez enseveli par une avalanche. Selon la BBC, qui cite des responsables locaux, il y a **plus de 40 morts** et des dizaines de disparus. Un ministre fédéral avait parlé de 65 morts.\n\nL'armée dit avoir ouvert une route vers le village et évacué plus de 100 personnes ; plus de deux douzaines restent portées disparues. Armée, armée de l'air, police et force nationale de réaction aux catastrophes sont mobilisées.\n\nLa neige et les routes coupées ralentissent tout : les hélicoptères ne peuvent pas se poser et la police tente de rejoindre le village à pied pour sortir les blessés vers l'hôpital de Bandipora.\n\nLe chef de l'exécutif du Cachemire indien, Omar Abdullah, dit que les autorités ne savaient pas où l'avalanche avait frappé avant le matin du jeudi 31 décembre : « Même l'armée ne savait pas exactement quelle était la situation sur le terrain » (traduction).\n\nVendredi 1er janvier, des habitants ont manifesté devant le siège du district de Bandipora : ils estiment que des manquements des autorités ont contribué aux morts et demandent des réponses. La date exacte de l'avalanche n'est pas établie ; des villageois voisins parlent du 27 décembre, selon la BBC.",
+      "titre": "Cachemire indien : 72 morts dans les avalanches, selon la police",
+      "chapo": "La police du Jammu-et-Cachemire a annoncé vendredi 1er janvier au soir que 72 corps avaient été retrouvés et que dix personnes restaient disparues. Des villageois ont fouillé la neige pendant des jours avant l'arrivée des secours.",
+      "resume": "Vendredi 1er janvier au soir, la police du Jammu-et-Cachemire a annoncé : « 72 corps ont été retrouvés et 10 personnes sont toujours portées disparues », selon France 24. **Le bilan est de 72 morts**, dont 47 dans le hameau de GG Sheikh, d'après la BBC.\n\nL'avalanche a frappé GG Sheikh, dans la vallée de Gurez, **dimanche 27 décembre**, près de la ligne de contrôle qui sépare le Cachemire indien du Cachemire pakistanais. Un autre village, Abdulahan, à environ 30 kilomètres, a aussi été touché.\n\nLes téléphones ne fonctionnaient plus et les routes étaient bloquées. Abdul Qayoom, 40 ans, employé du service de santé, raconte à la BBC : « Comme les téléphones ne marchaient pas, nous n'avons pas pu prévenir l'administration. Nous avons décidé de commencer nous-mêmes les secours. » Lui et d'autres habitants ont réuni plus de 50 personnes et creusé à mains nues et à la pelle.\n\nL'armée, l'armée de l'air et les équipes locales sont mobilisées ; le ministère indien de la Défense parle de secours « priorité absolue ». Le chef de l'exécutif local, Omar Abdullah, évoque peut-être la plus forte chute de neige depuis 1990.\n\nDes dizaines d'habitants de Gurez ont manifesté à Srinagar : ils disent que les autorités avaient ignoré leurs alertes et leurs demandes d'évacuation. Le service météo annonce de nouvelles pluies et chutes de neige à partir du 4 janvier.",
       "pour_comprendre": "Le Cachemire est une région himalayenne disputée entre l'Inde et le Pakistan. Gurez est une vallée de montagne proche de la frontière, très isolée en hiver. Le service météo local relie la tempête à une perturbation venue de la mer d'Arabie.",
       "citations": [],
       "candidats": [],
       "dossiers": [],
       "sources": [
+        {
+          "nom": "France 24 — Avalanches dans le Cachemire indien : plus de 70 morts et une dizaine de disparus",
+          "url": "https://www.france24.com/fr/asie-pacifique/20270101-avalanches-dans-le-cachemire-indien-plus-de-70-morts-et-une-dizaine-de-disparus",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "BBC — Gurez avalanche: Kashmir villagers tell BBC they dug for survivors for days",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
+          "date": "2027-01-01"
+        },
         {
           "nom": "BBC — Kashmir avalanche: More than 40 dead and dozens missing after avalanche buries Gurez village",
           "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
@@ -38,7 +48,7 @@
           "date": "2026-12-31"
         }
       ],
-      "publie_le": "2027-01-01T11:35:00+01:00",
+      "publie_le": "2027-01-01T18:36:00+01:00",
       "image": {
         "type": "carte",
         "lieu": "Vallée de Gurez, Cachemire indien",
@@ -46,54 +56,8 @@
         "lon": 74.83,
         "zoom": 8
       },
-      "nouveau": true,
-      "edition_id": "2027-01-01-1155",
-      "partie": "monde"
-    },
-    {
-      "id": "2027-01-01-ukraine-treve-violations",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 1,
-      "titre": "Ukraine : la trêve du Nouvel An tient globalement, mais six civils ont été tués selon Kiev",
-      "chapo": "Le cessez-le-feu de 48 heures, entré en vigueur mercredi 30 décembre au soir, est fragile : l'armée ukrainienne recense 5 726 violations russes, Moscou en dénonce 420 côté ukrainien.",
-      "resume": "Vendredi 1er janvier à 8 heures, l'état-major ukrainien avait recensé **5 726 violations russes** de la trêve : 4 681 frappes de drones, 990 bombardements et 55 assauts. Elles ont fait **six morts civils et quinze blessés**, selon Kiev.\n\nLe ministère russe de la Défense avait fait état, jeudi 31 décembre, d'une baisse d'intensité des tirs, tout en accusant Kiev de « 420 violations » (artillerie et drones).\n\nÀ Kharkiv, selon le maire, deux frappes de drones ont tué un enfant dans une voiture jeudi 31 décembre et blessé son père et son autre enfant.\n\nJeudi 31 décembre aussi, un échange de prisonniers de guerre, « 350 pour 350 », a eu lieu, selon le ministère russe de la Défense. C'est la dernière étape d'un accord de novembre portant sur 3 404 personnes. Selon Kiev, 500 prisonniers de chaque camp pourraient encore être échangés vers le 7 janvier.\n\nLa trêve doit durer jusqu'au soir du vendredi 1er janvier. **Un troisième cessez-le-feu est prévu du 6 au 8 janvier**, pour le Noël orthodoxe.\n\nDans ses vœux, le président ukrainien Volodymyr Zelensky a comparé son pays à « une lionne blessée » qui se bat. Le commandant en chef de l'armée, Mykhaïlo Drapaty, a résumé : « Nous entrons dans l'année 2027 sans illusion ».",
-      "pour_comprendre": "Depuis l'invasion russe de février 2022, la guerre dure depuis bientôt cinq ans. Les deux camps ont convenu de courtes trêves pour les fêtes. Les bilans de violations viennent chacun d'un camp et ne sont pas vérifiés de façon indépendante.",
-      "citations": [
-        {
-          "texte": "Nous entrons dans l'année 2027 sans illusion",
-          "auteur": "Mykhaïlo Drapaty, commandant en chef de l'armée ukrainienne",
-          "source": {
-            "nom": "Le Figaro (avec AFP) — Ukraine : six morts civils déplorés, une trêve du Nouvel an fragile",
-            "url": "https://www.lefigaro.fr/international/ukraine-six-civils-tues-pendant-la-treve-en-raison-de-violations-commises-par-la-russie-20270101",
-            "date": "2027-01-01"
-          }
-        }
-      ],
-      "candidats": [],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "Le Figaro (avec AFP) — Ukraine : six morts civils déplorés, une trêve du Nouvel an fragile",
-          "url": "https://www.lefigaro.fr/international/ukraine-six-civils-tues-pendant-la-treve-en-raison-de-violations-commises-par-la-russie-20270101",
-          "date": "2027-01-01"
-        },
-        {
-          "nom": "franceinfo — En Ukraine, au moins six personnes ont été tuées lors de violations par Moscou de la trêve de Nouvel An, dénonce l'armée",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-trois-personnes-tuees-lors-de-violations-par-moscou-de-la-treve-de-nouvel-an-selon-kiev_8352242.html",
-          "date": "2027-01-01"
-        }
-      ],
-      "publie_le": "2027-01-01T11:30:00+01:00",
-      "image": {
-        "type": "carte",
-        "lieu": "Kharkiv, Ukraine",
-        "lat": 49.99,
-        "lon": 36.23,
-        "zoom": 7
-      },
-      "nouveau": true,
-      "edition_id": "2027-01-01-1155",
+      "nouveau": false,
+      "edition_id": "2027-01-01-1955",
       "partie": "monde"
     },
     {
@@ -101,17 +65,17 @@
       "rubrique": "monde",
       "region": "Amériques",
       "importance": 1,
-      "titre": "Cuba : Trump s'attend au départ de la famille Castro et invoque une loi anticommuniste de 1954",
-      "chapo": "Raul Castro rompt le silence dans un message de Nouvel An. Donald Trump, lui, dit s'attendre au départ de la famille Castro et invoque une loi anticommuniste de 1954.",
-      "resume": "Jeudi 31 décembre, dans un message de Nouvel An diffusé par les médias d'État, Raul Castro a affirmé que **Cuba pouvait « surmonter tous les obstacles »**. Il s'est dit « convaincu que, unis par le devoir et les principes, nous avancerons et surmonterons tous les obstacles ». C'est sa première déclaration publique depuis la frappe américaine sur La Havane, rapporte franceinfo.\n\nL'ancien dirigeant, 95 ans, a quitté la présidence en 2018 mais reste influent sur l'île.\n\nJeudi 31 décembre, Donald Trump a dit s'attendre à ce que **la famille Castro quitte Cuba** : « Je pense qu'ils vont partir ». Interrogé sur une nouvelle attaque, il a répondu : « Je ne veux pas en parler », puis « Toutes les options sont sur la table », selon Le Figaro (avec l'AFP).\n\nLe New York Times et CNN rapportent que le secrétaire d'État, Marco Rubio, est en contact avec un petit-fils de Raul Castro, d'après la même source. La famille n'a plus de fonction de décision depuis 2021.\n\nLe même jour, la Maison-Blanche a publié **un mémorandum invoquant le Communist Control Act de 1954**, rapporte Al Jazeera. Il demande au ministre de la Justice d'étudier si cette loi peut viser « les personnes et organisations impliquées avec le régime communiste cubain ». Le texte ne désigne aucune cible.\n\nDonald Trump a aussi dit travailler au retour des Américains bloqués à Cuba, sans donner de détail.\n\nMercredi 30 décembre, l'ambassade des États-Unis à La Havane avait suggéré à ses ressortissants d'envisager de quitter l'île, selon franceinfo. L'opposant Manuel Cuesta Morua, arrêté après les frappes, a été libéré le même jour.",
-      "pour_comprendre": "Cuba est une île communiste des Caraïbes, à 145 kilomètres de la Floride. Les États-Unis y appliquent un embargo depuis des décennies et réclament depuis des semaines le départ du gouvernement.\n\nWashington impose aussi depuis janvier un blocus pétrolier contre La Havane, qui a aggravé la crise économique et énergétique de l'île, selon l'AFP. Les importations de pétrole cubaines sont déjà à l'arrêt, d'après la plateforme de suivi maritime Kpler.",
+      "titre": "Cuba reconnaît fabriquer des drones « défensifs » sur le site bombardé par les États-Unis",
+      "chapo": "Vendredi 1er janvier, le directeur d'un complexe militaire de La Havane a dit que 20 à 30 drones aériens et une cinquantaine de drones navals y étaient en préparation. Washington y voit des drones d'attaque.",
+      "resume": "Vendredi 1er janvier, l'AFP et d'autres médias ont visité l'entreprise militaire Granma, dans le quartier Casablanca de La Havane, bombardée lundi 28 décembre. Son directeur, le capitaine Lazaro Hernandez Gomez, a reconnu que **Cuba y fabriquait des drones « aériens » et « navals »**, à vocation défensive.\n\n« Il y avait entre 20 et 30 drones aériens, sur lesquels nous étions en train de travailler. Et pour les drones navals, autour de 50 », a-t-il dit. Il insiste : « Nous ne travaillons pas avec un armement offensif ». Selon lui, le site a été touché par **16 bombes** ; Donald Trump avait parlé de 32 bombes guidées lancées contre Cuba le jour de l'attaque.\n\nLes militaires ont montré à la presse la carcasse d'un drone naval, un drone aérien légèrement endommagé et des fragments de matériel, rapporte Le Figaro (avec l'AFP).\n\nCôté américain, Donald Trump affirme que le site « construisait, assemblait et testait divers drones d'attaque ». L'ambassadeur américain à l'ONU, Mike Waltz, dit que ce programme menaçait des sites sensibles de Floride, dont deux centrales nucléaires, selon franceinfo. La CIA estime que **ces drones ne pouvaient pas atteindre le territoire américain**, selon CNN et CBS, cités par Le Figaro.\n\nLe président cubain, Miguel Díaz-Canel, a dit jeudi 31 décembre sur X croire à un « dialogue respectueux » avec les États-Unis, tout en affirmant la « ferme détermination » de Cuba à défendre la patrie. Le même jour, l'ancien président Raul Castro avait assuré que l'île pouvait « surmonter tous les obstacles ».",
+      "pour_comprendre": "Cuba est une île communiste des Caraïbes, à 145 kilomètres de la Floride. Les États-Unis y appliquent un embargo depuis des décennies. Le bombardement du lundi 28 décembre est la première attaque américaine contre l'île depuis 1961, selon l'AFP.\n\nLes deux versions sur les drones ne sont pas vérifiées de façon indépendante : elles viennent des autorités des deux pays.",
       "citations": [
         {
-          "texte": "convaincu que, unis par le devoir et les principes, nous avancerons et surmonterons tous les obstacles",
-          "auteur": "Raul Castro, ancien président cubain, message de Nouvel An du 31 décembre",
+          "texte": "Nous ne travaillons pas avec un armement offensif",
+          "auteur": "Lazaro Hernandez Gomez, directeur de l'entreprise militaire Granma, La Havane",
           "source": {
-            "nom": "franceinfo — Cuba peut \"surmonter tous les obstacles\", affirme Raul Castro dans sa première déclaration depuis l'attaque américaine",
-            "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_8352269.html",
+            "nom": "Le Figaro (avec AFP) — Cuba reconnaît la fabrication de drones «défensifs» sur les sites bombardés par les États-Unis",
+            "url": "https://www.lefigaro.fr/international/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-sites-bombardes-par-les-etats-unis-20270101",
             "date": "2027-01-01"
           }
         }
@@ -121,6 +85,16 @@
         "cuba-venezuela"
       ],
       "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Cuba reconnaît la fabrication de drones «défensifs» sur les sites bombardés par les États-Unis",
+          "url": "https://www.lefigaro.fr/international/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-sites-bombardes-par-les-etats-unis-20270101",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "franceinfo — Cuba reconnaît avoir fabriqué des drones \"défensifs\" sur les installations bombardées par les États-Unis",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-installations-bombardees-par-les-etats-unis_8352701.html",
+          "date": "2027-01-01"
+        },
         {
           "nom": "franceinfo — Cuba peut \"surmonter tous les obstacles\", affirme Raul Castro dans sa première déclaration depuis l'attaque américaine",
           "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_8352269.html",
@@ -197,7 +171,7 @@
           "date": "2026-12-28"
         }
       ],
-      "publie_le": "2027-01-01T11:30:00+01:00",
+      "publie_le": "2027-01-01T17:31:45+01:00",
       "image": {
         "type": "photo",
         "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-cuba-frappes-americaines.jpg",
@@ -207,7 +181,91 @@
         "page": "https://commons.wikimedia.org/wiki/File:Boats_in_Havana_Harbor%2C_Cuba.jpg"
       },
       "nouveau": false,
-      "edition_id": "2027-01-01-1155",
+      "edition_id": "2027-01-01-1955",
+      "partie": "monde"
+    },
+    {
+      "id": "2027-01-01-lecornu-guyane-quinquennat",
+      "rubrique": "coulisses",
+      "importance": 2,
+      "titre": "Lecornu, en Guyane : « Il est possible que le pire quinquennat de la Ve République soit le prochain »",
+      "chapo": "En visite de moins d'une journée en Guyane pour le réveillon, le Premier ministre a défendu le bilan d'Emmanuel Macron, à quatre mois de la présidentielle.",
+      "resume": "Le Premier ministre, Sébastien Lecornu, a passé le réveillon à Maripasoula, à la frontière du Suriname, avec les soldats du 9e régiment d'infanterie de marine. Au menu, selon 20 Minutes : dinde, foie gras et quelques chants. Il était venu **sans ministre, pour moins d'une journée**.\n\nJeudi 31 décembre, devant la presse, il a défendu les deux mandats d'Emmanuel Macron, puis glissé : « Il est possible que le pire quinquennat de la Ve République soit le prochain. » Il a cité **plus de 30 milliards d'euros investis par l'État en Guyane** en deux quinquennats, hors Sécurité sociale.\n\nSur le terrain, il a rejoint un poste avancé de l'opération Harpie, lancée en 2008 contre l'orpaillage illégal : environ 300 gendarmes et militaires y sont mobilisés chaque jour, pour 70 millions d'euros par an. Il a invité ses successeurs à réfléchir à un éventuel « Harpie 3 ».\n\nLe même jour, il a annoncé depuis Cayenne une cellule interministérielle de crise sur les cyberattaques, lundi 4 janvier, et demandé à l'Anssi de réévaluer la sécurité du vote électronique avant la présidentielle, selon franceinfo.\n\nLe gouvernement a par ailleurs perdu la ministre déléguée à l'Enseignement professionnel et à l'Apprentissage, Sabrina Roubache, qui a démissionné. Un remaniement est envisagé « fin février », selon son entourage, rapporte 20 Minutes.",
+      "pour_comprendre": "Le Premier ministre dirige le gouvernement ; il est nommé par le président. Emmanuel Macron ne peut pas se représenter en 2027 après deux mandats consécutifs.\n\nEn 2022, la Guyane avait voté à plus de 50 % pour Jean-Luc Mélenchon au premier tour, puis à plus de 60 % pour Marine Le Pen au second, selon 20 Minutes.",
+      "citations": [
+        {
+          "texte": "Il est possible que le pire quinquennat de la Ve République soit le prochain.",
+          "auteur": "Sébastien Lecornu, Premier ministre, en Guyane le 31 décembre",
+          "source": {
+            "nom": "20 Minutes — « Il est possible que le pire quinquennat de la Ve République soit le prochain », lance Sébastien Lecornu",
+            "url": "https://www.20minutes.fr/politique/4273018-20270101-possible-pire-quinquennat-ve-republique-prochain-lance-sebastien-lecornu",
+            "date": "2027-01-01"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — « Il est possible que le pire quinquennat de la Ve République soit le prochain », lance Sébastien Lecornu",
+          "url": "https://www.20minutes.fr/politique/4273018-20270101-possible-pire-quinquennat-ve-republique-prochain-lance-sebastien-lecornu",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "franceinfo — Sébastien Lecornu présidera une cellule interministérielle de crise sur les cyberattaques lundi matin",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/sebastien-lecornu-presidera-une-cellule-interministerielle-de-crise-sur-les-cyberattaques-lundi-matin_8352227.html",
+          "date": "2027-01-01"
+        }
+      ],
+      "publie_le": "2027-01-01T12:19:00+01:00",
+      "nouveau": true,
+      "edition_id": "2027-01-01-1955",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2027-01-01-ukraine-treve-violations",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Ukraine : la trêve du Nouvel An tient globalement, mais six civils ont été tués selon Kiev",
+      "chapo": "Le cessez-le-feu de 48 heures, entré en vigueur mercredi 30 décembre au soir, est fragile : l'armée ukrainienne recense 5 726 violations russes, Moscou en dénonce 420 côté ukrainien.",
+      "resume": "Vendredi 1er janvier à 8 heures, l'état-major ukrainien avait recensé **5 726 violations russes** de la trêve : 4 681 frappes de drones, 990 bombardements et 55 assauts. Elles ont fait **six morts civils et quinze blessés**, selon Kiev.\n\nLe ministère russe de la Défense avait fait état, jeudi 31 décembre, d'une baisse d'intensité des tirs, tout en accusant Kiev de « 420 violations » (artillerie et drones).\n\nÀ Kharkiv, selon le maire, deux frappes de drones ont tué un enfant dans une voiture jeudi 31 décembre et blessé son père et son autre enfant.\n\nJeudi 31 décembre aussi, un échange de prisonniers de guerre, « 350 pour 350 », a eu lieu, selon le ministère russe de la Défense. C'est la dernière étape d'un accord de novembre portant sur 3 404 personnes. Selon Kiev, 500 prisonniers de chaque camp pourraient encore être échangés vers le 7 janvier.\n\nLa trêve doit durer jusqu'au soir du vendredi 1er janvier. **Un troisième cessez-le-feu est prévu du 6 au 8 janvier**, pour le Noël orthodoxe.\n\nDans ses vœux, le président ukrainien Volodymyr Zelensky a comparé son pays à « une lionne blessée » qui se bat. Le commandant en chef de l'armée, Mykhaïlo Drapaty, a résumé : « Nous entrons dans l'année 2027 sans illusion ».",
+      "pour_comprendre": "Depuis l'invasion russe de février 2022, la guerre dure depuis bientôt cinq ans. Les deux camps ont convenu de courtes trêves pour les fêtes. Les bilans de violations viennent chacun d'un camp et ne sont pas vérifiés de façon indépendante.",
+      "citations": [
+        {
+          "texte": "Nous entrons dans l'année 2027 sans illusion",
+          "auteur": "Mykhaïlo Drapaty, commandant en chef de l'armée ukrainienne",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Ukraine : six morts civils déplorés, une trêve du Nouvel an fragile",
+            "url": "https://www.lefigaro.fr/international/ukraine-six-civils-tues-pendant-la-treve-en-raison-de-violations-commises-par-la-russie-20270101",
+            "date": "2027-01-01"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Ukraine : six morts civils déplorés, une trêve du Nouvel an fragile",
+          "url": "https://www.lefigaro.fr/international/ukraine-six-civils-tues-pendant-la-treve-en-raison-de-violations-commises-par-la-russie-20270101",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "franceinfo — En Ukraine, au moins six personnes ont été tuées lors de violations par Moscou de la trêve de Nouvel An, dénonce l'armée",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-trois-personnes-tuees-lors-de-violations-par-moscou-de-la-treve-de-nouvel-an-selon-kiev_8352242.html",
+          "date": "2027-01-01"
+        }
+      ],
+      "publie_le": "2027-01-01T11:30:00+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Kharkiv, Ukraine",
+        "lat": 49.99,
+        "lon": 36.23,
+        "zoom": 7
+      },
+      "nouveau": false,
+      "edition_id": "2027-01-01-1955",
       "partie": "monde"
     },
     {
@@ -247,8 +305,8 @@
         }
       ],
       "publie_le": "2027-01-01T10:10:00+01:00",
-      "nouveau": true,
-      "edition_id": "2027-01-01-1155",
+      "nouveau": false,
+      "edition_id": "2027-01-01-1955",
       "partie": "presidentielle"
     },
     {
@@ -286,8 +344,47 @@
       ],
       "publie_le": "2027-01-01T00:44:44+01:00",
       "nouveau": false,
-      "edition_id": "2027-01-01-1155",
+      "edition_id": "2027-01-01-1955",
       "partie": "presidentielle"
+    },
+    {
+      "id": "2027-01-01-ue-gnl-russe-interdit",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "L'Union européenne n'importe plus de gaz naturel liquéfié russe",
+      "chapo": "Depuis le 1er janvier, l'interdiction d'acheter du gaz naturel liquéfié russe est en vigueur dans les 27 pays de l'Union. La Russie en fournissait environ 15 % en 2026.",
+      "resume": "L'interdiction d'importer du gaz naturel liquéfié (GNL) russe est **entrée en vigueur le 1er janvier** dans les 27 pays de l'Union européenne. Selon franceinfo, l'UE a cessé de s'approvisionner à partir du 31 décembre.\n\nEn 2026, la Russie était son deuxième fournisseur de GNL, avec environ 15 % des importations, derrière les États-Unis (63 %), selon franceinfo et 20 Minutes.\n\nLa mesure vise à priver Moscou d'une source de revenus pendant la guerre en Ukraine. Elle s'inscrit dans le plan RePowerEU, qui doit mettre fin aux achats d'hydrocarbures russes.\n\nLe gaz russe qui arrive par gazoduc reste autorisé **jusqu'à fin septembre**, voire jusqu'au 1er novembre en cas de difficultés d'approvisionnement. Ensuite, plus aucun gaz ni pétrole russe ne pourra entrer dans l'UE.\n\nLe commissaire européen à l'Énergie, Dan Jorgensen, a écrit sur X que la Russie « se sert de l'énergie comme d'une arme » et que l'Europe protège « la souveraineté de l'Europe ».",
+      "pour_comprendre": "Le GNL est du gaz refroidi à très basse température pour être transporté par bateau. Il s'oppose au gaz acheminé par tuyau (gazoduc).\n\nAvant l'invasion de l'Ukraine en février 2022, l'Europe dépendait beaucoup plus du gaz russe ; elle a depuis réduit ses achats étape par étape.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — L'Union européenne met fin progressivement à ses importations de GNL russe",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-union-europeenne-met-fin-progressivement-a-ses-importations-de-gnl-russe_8352461.html",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "20 Minutes — Guerre en Ukraine : Fin du GNL russe en Europe, Moscou et Kiev s'accusent de violer la trêve",
+          "url": "https://www.20minutes.fr/monde/ukraine/4273031-20270101-guerre-ukraine-fin-gnl-russe-europe-finlande-pointe-ennemi-moscou-kiev-accusent-treve",
+          "date": "2027-01-01"
+        }
+      ],
+      "publie_le": "2027-01-01T00:00:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2027-01-01-ue-gnl-russe-interdit.jpg",
+        "legende": "Un terminal de gaz naturel liquéfié et un méthanier à Hammerfest, en Norvège, en 2022 (photo d'illustration)",
+        "credit": "Photo : Virtual-Pano / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:07647_NOR_Hammerfest_Melkoya_LNG_Terminal_V-P.jpg"
+      },
+      "nouveau": true,
+      "edition_id": "2027-01-01-1955",
+      "partie": "monde"
     },
     {
       "id": "2027-01-01-canada-droits-douane-auto",
@@ -329,7 +426,7 @@
     {
       "id": "2026-12-31-macron-derniers-voeux",
       "rubrique": "discours",
-      "importance": 1,
+      "importance": 2,
       "titre": "Derniers vœux d'Emmanuel Macron : un bilan, « pas tout réussi », et un appel à voter",
       "chapo": "Jeudi 31 décembre, le président a dit n'avoir « pas tout réussi » en dix ans à l'Élysée. Les oppositions ont vivement critiqué son discours ; un soutien d'Édouard Philippe l'a jugé digne.",
       "resume": "Dans un discours de onze minutes, jeudi 31 décembre, Emmanuel Macron a dressé le bilan de ses dix ans à l'Élysée. **« Nous n'avons pas tout réussi »**, a-t-il dit, selon LCP : il regrette de ne pas avoir su convaincre de la nécessité de travailler plus longtemps pour préserver les retraites, ni de redresser les comptes publics.\n\nIl a aussi mis en avant le doublement du budget des armées et la création de plus de 2,5 millions d'emplois, d'après LCP. « Le temps passera, l'histoire jugera », a-t-il ajouté.\n\nSur l'élection, il s'est présenté comme garant du scrutin « des ingérences et manipulations », sans mentionner aucun parti. Il a confirmé que **le Parlement débattra en janvier d'une majorité numérique à 15 ans**, avec une application visée au 1er avril.\n\nSur l'Ukraine, il a plaidé pour la poursuite du soutien à Kiev et souhaité que « la trêve conclue puisse se transformer en armistice », selon LCP.\n\nLes réactions ont été très partagées, rapporte Le Figaro. Le député européen LR François-Xavier Bellamy dénonce un « déni de réalité », le communiste Fabien Roussel écrit « Trop comédien », et Jean-Luc Mélenchon dit : « On en avait marre avant même qu'il commence. » Le député Horizons Frédéric Valletoux, soutien d'Édouard Philippe, salue au contraire une « tonalité digne ».",
@@ -370,7 +467,7 @@
       ],
       "publie_le": "2026-12-31T20:56:52+01:00",
       "nouveau": false,
-      "edition_id": "2027-01-01-1155",
+      "edition_id": "2027-01-01-1955",
       "partie": "presidentielle"
     },
     {
@@ -490,7 +587,7 @@
       ],
       "publie_le": "2026-12-31T14:00:00+01:00",
       "nouveau": false,
-      "edition_id": "2027-01-01-1155",
+      "edition_id": "2027-01-01-1955",
       "partie": "presidentielle"
     },
     {
@@ -3711,52 +3808,6 @@
       "partie": "presidentielle"
     },
     {
-      "id": "2026-12-14-budget-secu-49-3",
-      "rubrique": "coulisses",
-      "importance": 1,
-      "titre": "Budget : quatre motions de censure rejetées, Lecornu enchaîne de nouveaux 49.3",
-      "chapo": "Les députés ont rejeté lundi 14 décembre quatre motions de censure de la gauche, sans le soutien du Rassemblement national. Le Premier ministre a engagé de nouveau sa responsabilité (49.3) pour achever les deux textes budgétaires.",
-      "resume": "La motion déposée par les députés insoumis, écologistes et communistes a recueilli **130 voix**, celle des députés socialistes **172 voix**, selon LCP. Il en fallait **288** pour renverser le gouvernement : la deuxième partie du projet de loi de financement de la Sécurité sociale (PLFSS) est donc considérée comme adoptée. Le Rassemblement national (RN) avait annoncé qu'il ne voterait pas la censure : sa députée Joëlle Mélin a invoqué l'abandon par le gouvernement de la désindexation partielle des retraites sur l'inflation.\n\nÀ la tribune, l'écologiste Marie Pochon a reproché au gouvernement de n'avoir fait aucun compromis, car il n'en avait « pas besoin » puisqu'il avait, selon elle, le soutien de l'extrême droite. La socialiste Dieynaba Diop a accusé l'exécutif de « céder aux revendications du Rassemblement national ».\n\nLe Premier ministre **Sébastien Lecornu** a dénoncé le « traditionnel bal des faux-culs de la classe politique française » et mis en cause « l'ombre portée de la campagne présidentielle » sur l'hémicycle. Il a visé le « cynisme sans borne » de La France insoumise, ainsi que l'accord électoral entre LFI et les Écologistes, validé le week-end des 12 et 13 décembre par les adhérents de ces derniers : « parce que la soupe est bonne et qu'il faut bien sauver quelques circonscriptions ». Il a reproché aux socialistes d'« abîmer le Front républicain » et salué « le courage » de François Hollande et de Raphaël Glucksmann, opposés selon lui à une censure. La cheffe de file des députés LFI, Mathilde Panot, avait appelé les jeunes à faire un « travail de conviction » auprès de leurs grands-parents pour qu'ils votent Jean-Luc Mélenchon.\n\nÀ l'issue du vote, Sébastien Lecornu a annoncé un **nouveau 49.3** sur la troisième partie du texte, afin qu'il achève son parcours à l'Assemblée nationale. Il s'est dit satisfait que la perspective d'une crise financière soit, selon lui, écartée.\n\n**Suite du calendrier.** Selon 20 Minutes, le gouvernement espère une adoption définitive des budgets le vendredi 18 décembre, après un aller-retour au Sénat et de derniers 49.3 mercredi à l'Assemblée. Les groupes de gauche déposeront de nouvelles motions de censure, examinées mercredi matin, qui ne pourront pas être adoptées sans les voix du Rassemblement national.",
-      "pour_comprendre": "Le **49.3** est un article de la Constitution qui permet au gouvernement de faire adopter un texte sans vote des députés. En contrepartie, les députés peuvent déposer une **motion de censure** : si elle est votée par la majorité absolue de l'Assemblée (288 voix), le gouvernement tombe et le texte est abandonné.\n\nLe **budget de la Sécurité sociale** (PLFSS) est voté en trois parties. Le gouvernement de Sébastien Lecornu n'a pas de majorité propre : son sort dépend de l'attitude des oppositions.\n\nLe débat est lu à travers la présidentielle de 2027 : la gauche est divisée entre une motion portée par La France insoumise et ses alliés, et une motion distincte des socialistes, dont le candidat est Raphaël Glucksmann.",
-      "citations": [
-        {
-          "texte": "traditionnel bal des faux-culs de la classe politique française",
-          "auteur": "Sébastien Lecornu, Premier ministre",
-          "source": {
-            "nom": "LCP — Budget de la Sécu : les deux motions de censure de gauche repoussées, un nouveau 49.3 déclenché par le gouvernement",
-            "url": "https://lcp.fr/actualites/budget-de-la-secu-les-deux-motions-de-censure-de-gauche-repoussees-un-nouveau-493",
-            "date": "2026-12-14"
-          }
-        }
-      ],
-      "candidats": [
-        "jean-luc-melenchon",
-        "raphael-glucksmann"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "LCP — Budget de la Sécu : les deux motions de censure de gauche repoussées, un nouveau 49.3 déclenché par le gouvernement",
-          "url": "https://lcp.fr/actualites/budget-de-la-secu-les-deux-motions-de-censure-de-gauche-repoussees-un-nouveau-493",
-          "date": "2026-12-14"
-        },
-        {
-          "nom": "Le Figaro (AFP) — « J'ai bien peur qu'on assiste au traditionnel bal des faux-culs » : Lecornu fustige la classe politique",
-          "url": "https://www.lefigaro.fr/politique/j-ai-bien-peur-qu-on-assiste-au-traditionnel-bal-des-faux-culs-sebastien-lecornu-cible-lfi-et-la-strategie-des-oppositions-sur-le-vote-du-budget-20261214",
-          "date": "2026-12-14"
-        },
-        {
-          "nom": "20 Minutes (AFP) — Lecornu résiste à quatre motions de censure, les 49.3 s'enchaînent",
-          "url": "https://www.20minutes.fr/politique/assemblee_nationale/4270003-20261214-budget-2027-gouvernement-lecornu-resiste-quatre-motions-censure-supplementaires-49-3-enchainent-aussi",
-          "date": "2026-12-14"
-        }
-      ],
-      "publie_le": "2026-12-14T16:10:27+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-14-2000",
-      "partie": "presidentielle"
-    },
-    {
       "id": "2026-12-13-meetings-lisnard-melenchon",
       "rubrique": "discours",
       "importance": 2,
@@ -3879,15 +3930,15 @@
   "onglets": {
     "monde": [
       "2026-12-31-cachemire-avalanche-gurez",
-      "2027-01-01-ukraine-treve-violations",
       "2026-12-28-cuba-frappes-americaines",
+      "2027-01-01-ukraine-treve-violations",
+      "2027-01-01-ue-gnl-russe-interdit",
       "2027-01-01-canada-droits-douane-auto",
       "2026-12-31-panama-martinelli-condamne",
       "2026-12-31-ukraine-treve-nouvel-an",
       "2026-12-31-ukraine-echange-350-prisonniers",
       "2026-12-31-iran-nouvelles-frappes",
-      "2026-12-31-finul-fin-mandat-guterres",
-      "2026-12-31-soudan-gedaref-cameraman"
+      "2026-12-31-finul-fin-mandat-guterres"
     ],
     "monde/Asie": [
       "2026-12-31-cachemire-avalanche-gurez",
@@ -3900,18 +3951,6 @@
       "2026-12-18-inde-mine-charbon",
       "2026-12-18-sydney-rapport-bondi",
       "2026-12-16-ue-inde-accord-libre-echange"
-    ],
-    "monde/Europe": [
-      "2027-01-01-ukraine-treve-violations",
-      "2026-12-31-ukraine-treve-nouvel-an",
-      "2026-12-31-ukraine-echange-350-prisonniers",
-      "2026-12-29-ukraine-echange-700-prisonniers",
-      "2026-12-30-ukraine-coupure-mineurs",
-      "2026-12-29-espagne-feijoo-gouvernement",
-      "2026-12-28-finlande-missile-kh101",
-      "2026-12-28-allemagne-leverkusen-immeuble",
-      "2026-12-27-serbie-presidentielle",
-      "2026-12-27-osce-presidences-accord"
     ],
     "monde/Amériques": [
       "2026-12-28-cuba-frappes-americaines",
@@ -3926,6 +3965,7 @@
       "2026-12-22-cuba-exercices-militaires"
     ],
     "presidentielle": [
+      "2027-01-01-lecornu-guyane-quinquennat",
       "2027-01-01-hollande-glucksmann-vallaud",
       "2026-12-31-cyberattaque-permis-france-titres",
       "2026-12-31-macron-derniers-voeux",
@@ -3934,10 +3974,10 @@
       "2026-12-30-budget-2027-conseil-constitutionnel",
       "2026-12-30-cyberattaque-assemblee",
       "2026-12-30-lisnard-mauvaise-passe",
-      "2026-12-30-parrainages-maire-dordogne",
-      "2026-12-28-cuba-reactions-candidats"
+      "2026-12-30-parrainages-maire-dordogne"
     ],
     "presidentielle/coulisses": [
+      "2027-01-01-lecornu-guyane-quinquennat",
       "2027-01-01-hollande-glucksmann-vallaud",
       "2026-12-31-cyberattaque-permis-france-titres",
       "2026-12-31-le-pen-financement-campagne",
@@ -3946,8 +3986,19 @@
       "2026-12-30-cyberattaque-assemblee",
       "2026-12-17-bayrou-relaxe-appel",
       "2026-12-14-le-pen-cassation-qpc",
-      "2026-12-15-arnault-plaintes-diffamation",
-      "2026-12-14-budget-secu-49-3"
+      "2026-12-15-arnault-plaintes-diffamation"
+    ],
+    "monde/Europe": [
+      "2027-01-01-ukraine-treve-violations",
+      "2027-01-01-ue-gnl-russe-interdit",
+      "2026-12-31-ukraine-treve-nouvel-an",
+      "2026-12-31-ukraine-echange-350-prisonniers",
+      "2026-12-29-ukraine-echange-700-prisonniers",
+      "2026-12-30-ukraine-coupure-mineurs",
+      "2026-12-29-espagne-feijoo-gouvernement",
+      "2026-12-28-finlande-missile-kh101",
+      "2026-12-28-allemagne-leverkusen-immeuble",
+      "2026-12-27-serbie-presidentielle"
     ],
     "presidentielle/discours": [
       "2026-12-31-macron-derniers-voeux",

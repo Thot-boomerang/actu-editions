@@ -1,0 +1,509 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-1955",
+  "creneau": "1955",
+  "publie_le": "2027-01-01T19:40:00+01:00",
+  "titre_edition": "Le point du soir",
+  "notifications": [
+    {
+      "id": "2027-01-01-1955-1",
+      "rubrique": "monde",
+      "titre": "Cuba admet fabriquer des drones « défensifs »",
+      "texte": "Le site bombardé par les États-Unis en produisait, dit son directeur. Washington y voit des drones d'attaque.",
+      "article_id": "2026-12-28-cuba-frappes-americaines"
+    }
+  ],
+  "essentiel": [
+    {
+      "titre": "Cuba : des drones « défensifs »",
+      "texte": "Le directeur du site bombardé par les États-Unis dit y fabriquer 20 à 30 drones aériens et 50 navals, « défensifs ». Washington parle de drones d'attaque ; la CIA les juge incapables d'atteindre les États-Unis, selon CNN.",
+      "article_id": "2026-12-28-cuba-frappes-americaines",
+      "date": "2027-01-01T17:31:00+01:00"
+    },
+    {
+      "titre": "Lecornu et le « pire quinquennat »",
+      "texte": "En Guyane, le Premier ministre défend le bilan de Macron puis dit : « Il est possible que le pire quinquennat de la Ve République soit le prochain ».",
+      "article_id": "2027-01-01-lecornu-guyane-quinquennat",
+      "date": "2027-01-01T12:19:00+01:00"
+    },
+    {
+      "titre": "Fin du GNL russe dans l'UE",
+      "texte": "L'interdiction d'importer du gaz naturel liquéfié russe est en vigueur depuis le 1er janvier. La Russie en fournissait environ 15 % en 2026.",
+      "article_id": "2027-01-01-ue-gnl-russe-interdit",
+      "date": "2027-01-01T00:00:00+01:00"
+    },
+    {
+      "titre": "Cachemire : 72 morts",
+      "texte": "La police du Jammu-et-Cachemire compte 72 morts dans les avalanches et dix disparus. Des villageois ont creusé seuls pendant des jours.",
+      "article_id": "2026-12-31-cachemire-avalanche-gurez",
+      "date": "2027-01-01T18:00:00+01:00"
+    },
+    {
+      "titre": "Vote électronique : contrôle demandé",
+      "texte": "Après la vague de cyberattaques, Sébastien Lecornu demande à l'Anssi de réévaluer la sécurité du vote électronique. Cellule de crise lundi 4 janvier.",
+      "article_id": "2026-12-31-cyberattaque-permis-france-titres",
+      "date": "2026-12-31T20:00:00+01:00"
+    }
+  ],
+  "presidentielle": [
+    {
+      "id": "2026-12-31-macron-derniers-voeux",
+      "rubrique": "discours",
+      "importance": 2,
+      "titre": "Derniers vœux d'Emmanuel Macron : un bilan, « pas tout réussi », et un appel à voter",
+      "chapo": "Jeudi 31 décembre, le président a dit n'avoir « pas tout réussi » en dix ans à l'Élysée. Les oppositions ont vivement critiqué son discours ; un soutien d'Édouard Philippe l'a jugé digne.",
+      "resume": "Dans un discours de onze minutes, jeudi 31 décembre, Emmanuel Macron a dressé le bilan de ses dix ans à l'Élysée. **« Nous n'avons pas tout réussi »**, a-t-il dit, selon LCP : il regrette de ne pas avoir su convaincre de la nécessité de travailler plus longtemps pour préserver les retraites, ni de redresser les comptes publics.\n\nIl a aussi mis en avant le doublement du budget des armées et la création de plus de 2,5 millions d'emplois, d'après LCP. « Le temps passera, l'histoire jugera », a-t-il ajouté.\n\nSur l'élection, il s'est présenté comme garant du scrutin « des ingérences et manipulations », sans mentionner aucun parti. Il a confirmé que **le Parlement débattra en janvier d'une majorité numérique à 15 ans**, avec une application visée au 1er avril.\n\nSur l'Ukraine, il a plaidé pour la poursuite du soutien à Kiev et souhaité que « la trêve conclue puisse se transformer en armistice », selon LCP.\n\nLes réactions ont été très partagées, rapporte Le Figaro. Le député européen LR François-Xavier Bellamy dénonce un « déni de réalité », le communiste Fabien Roussel écrit « Trop comédien », et Jean-Luc Mélenchon dit : « On en avait marre avant même qu'il commence. » Le député Horizons Frédéric Valletoux, soutien d'Édouard Philippe, salue au contraire une « tonalité digne ».",
+      "pour_comprendre": "Les vœux du 31 décembre sont un rendez-vous télévisé traditionnel du président. Emmanuel Macron ne peut pas se représenter en 2027 après deux mandats consécutifs ; **le premier tour de la présidentielle a lieu le 11 avril**, le second le 25 avril, et son mandat s'achève en mai.",
+      "citations": [
+        {
+          "texte": "N'oublions jamais que le vote est un acte de résistance.",
+          "auteur": "Emmanuel Macron, vœux du 31 décembre",
+          "source": {
+            "nom": "franceinfo — Bilan, appel à l'unité, soutien à l'Ukraine... Ce qu'il faut retenir des derniers vœux du Nouvel An d'Emmanuel Macron",
+            "url": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html",
+            "date": "2026-12-31"
+          }
+        }
+      ],
+      "candidats": [
+        "fabien-roussel",
+        "jean-luc-melenchon",
+        "edouard-philippe"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Bilan, appel à l'unité, soutien à l'Ukraine... Ce qu'il faut retenir des derniers vœux du Nouvel An d'Emmanuel Macron",
+          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "LCP — « Le vote est un acte de résistance » : pour ses derniers vœux, Emmanuel Macron défend son bilan",
+          "url": "https://lcp.fr/actualites/le-vote-est-un-acte-de-resistance-pour-ses-derniers-voeux-emmanuel-macron-defend-son",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Le Figaro — « Déni de réalité », « trop comédien », « tonalité digne » : les réactions politiques aux derniers vœux d'Emmanuel Macron",
+          "url": "https://www.lefigaro.fr/politique/deni-de-realite-trop-comedien-tonalite-digne-les-reactions-politiques-aux-derniers-voeux-d-emmanuel-macron-20261231",
+          "date": "2026-12-31"
+        }
+      ],
+      "publie_le": "2026-12-31T20:56:52+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2027-01-01-hollande-glucksmann-vallaud",
+      "rubrique": "coulisses",
+      "importance": 2,
+      "titre": "Présidentielle : Boris Vallaud assure que François Hollande « finira par rejoindre » Raphaël Glucksmann",
+      "chapo": "François Hollande ne s'est pas déclaré candidat et dit décider fin janvier. Le chef des députés socialistes affirme qu'il se ralliera au candidat social-démocrate.",
+      "resume": "Vendredi 1er janvier sur RTL, Boris Vallaud, président du groupe socialiste à l'Assemblée nationale, a dit : « Je n'ai pas de doute sur le fait qu'il (François Hollande, ndlr) **finira par rejoindre** Raphaël Glucksmann », selon Le Figaro. Il parlait de l'ancien président.\n\nRaphaël Glucksmann, eurodéputé et fondateur de Place publique, a remporté la primaire socialiste en octobre. Le Figaro le dit crédité de 10 à 12 % des intentions de vote au premier tour.\n\nFrançois Hollande, lui, **n'est pas candidat** : le 16 décembre sur BFMTV, il a dit qu'il se prononcerait « à la fin du mois de janvier », rapporte LCP. Il a posé des conditions : que Raphaël Glucksmann opère un « rassemblement large » dans « l'espace central » et monte dans les sondages, car « pour être au second tour, il va falloir faire plus de 20 % », vraisemblablement.\n\nLe jour de Noël, François Hollande a publié une vidéo de vœux aux allures de clip, intitulée « Retour pour un meilleur futur ». Jeudi 31 décembre au soir, Raphaël Glucksmann a défendu dans ses vœux une « France libre » et dit qu'il faudrait choisir les 11 et 25 avril entre « se soumettre ou se libérer ».",
+      "pour_comprendre": "François Hollande a été président de la République de 2012 à 2017 et est actuellement député de Corrèze. **Le premier tour est fixé au 11 avril 2027**, le second au 25 avril, selon les médias cités.",
+      "citations": [
+        {
+          "texte": "Je n'ai pas de doute sur le fait qu'il (François Hollande, ndlr) finira par rejoindre Raphaël Glucksmann",
+          "auteur": "Boris Vallaud, président du groupe socialiste à l'Assemblée nationale, sur RTL",
+          "source": {
+            "nom": "Le Figaro — Présidentielle 2027 : François Hollande «finira par rejoindre» Raphaël Glucksmann, assure le député socialiste Boris Vallaud",
+            "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-francois-hollande-finira-par-rejoindre-raphael-glucksmann-assure-le-depute-socialiste-boris-vallaud-20270101",
+            "date": "2027-01-01"
+          }
+        }
+      ],
+      "candidats": [
+        "francois-hollande",
+        "raphael-glucksmann"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro — Présidentielle 2027 : François Hollande «finira par rejoindre» Raphaël Glucksmann, assure le député socialiste Boris Vallaud",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-francois-hollande-finira-par-rejoindre-raphael-glucksmann-assure-le-depute-socialiste-boris-vallaud-20270101",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "LCP — « Il faut qu'il y ait un rassemblement large » : François Hollande fixe ses conditions pour soutenir Raphaël Glucksmann",
+          "url": "https://lcp.fr/actualites/il-faut-qu-il-y-ait-un-rassemblement-large-francois-hollande-fixe-ses-conditions-pour",
+          "date": "2026-12-17"
+        }
+      ],
+      "publie_le": "2027-01-01T10:10:00+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2027-01-01-lecornu-guyane-quinquennat",
+      "rubrique": "coulisses",
+      "importance": 2,
+      "titre": "Lecornu, en Guyane : « Il est possible que le pire quinquennat de la Ve République soit le prochain »",
+      "chapo": "En visite de moins d'une journée en Guyane pour le réveillon, le Premier ministre a défendu le bilan d'Emmanuel Macron, à quatre mois de la présidentielle.",
+      "resume": "Le Premier ministre, Sébastien Lecornu, a passé le réveillon à Maripasoula, à la frontière du Suriname, avec les soldats du 9e régiment d'infanterie de marine. Au menu, selon 20 Minutes : dinde, foie gras et quelques chants. Il était venu **sans ministre, pour moins d'une journée**.\n\nJeudi 31 décembre, devant la presse, il a défendu les deux mandats d'Emmanuel Macron, puis glissé : « Il est possible que le pire quinquennat de la Ve République soit le prochain. » Il a cité **plus de 30 milliards d'euros investis par l'État en Guyane** en deux quinquennats, hors Sécurité sociale.\n\nSur le terrain, il a rejoint un poste avancé de l'opération Harpie, lancée en 2008 contre l'orpaillage illégal : environ 300 gendarmes et militaires y sont mobilisés chaque jour, pour 70 millions d'euros par an. Il a invité ses successeurs à réfléchir à un éventuel « Harpie 3 ».\n\nLe même jour, il a annoncé depuis Cayenne une cellule interministérielle de crise sur les cyberattaques, lundi 4 janvier, et demandé à l'Anssi de réévaluer la sécurité du vote électronique avant la présidentielle, selon franceinfo.\n\nLe gouvernement a par ailleurs perdu la ministre déléguée à l'Enseignement professionnel et à l'Apprentissage, Sabrina Roubache, qui a démissionné. Un remaniement est envisagé « fin février », selon son entourage, rapporte 20 Minutes.",
+      "pour_comprendre": "Le Premier ministre dirige le gouvernement ; il est nommé par le président. Emmanuel Macron ne peut pas se représenter en 2027 après deux mandats consécutifs.\n\nEn 2022, la Guyane avait voté à plus de 50 % pour Jean-Luc Mélenchon au premier tour, puis à plus de 60 % pour Marine Le Pen au second, selon 20 Minutes.",
+      "citations": [
+        {
+          "texte": "Il est possible que le pire quinquennat de la Ve République soit le prochain.",
+          "auteur": "Sébastien Lecornu, Premier ministre, en Guyane le 31 décembre",
+          "source": {
+            "nom": "20 Minutes — « Il est possible que le pire quinquennat de la Ve République soit le prochain », lance Sébastien Lecornu",
+            "url": "https://www.20minutes.fr/politique/4273018-20270101-possible-pire-quinquennat-ve-republique-prochain-lance-sebastien-lecornu",
+            "date": "2027-01-01"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — « Il est possible que le pire quinquennat de la Ve République soit le prochain », lance Sébastien Lecornu",
+          "url": "https://www.20minutes.fr/politique/4273018-20270101-possible-pire-quinquennat-ve-republique-prochain-lance-sebastien-lecornu",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "franceinfo — Sébastien Lecornu présidera une cellule interministérielle de crise sur les cyberattaques lundi matin",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/sebastien-lecornu-presidera-une-cellule-interministerielle-de-crise-sur-les-cyberattaques-lundi-matin_8352227.html",
+          "date": "2027-01-01"
+        }
+      ],
+      "publie_le": "2027-01-01T12:19:00+01:00",
+      "nouveau": true
+    },
+    {
+      "id": "2026-12-31-cyberattaque-permis-france-titres",
+      "rubrique": "coulisses",
+      "importance": 2,
+      "titre": "Cyberattaques : Lecornu réunira une cellule de crise lundi 4 janvier",
+      "chapo": "Après une nouvelle attaque, contre le site de la ville de Bourges, le Premier ministre convoque une cellule interministérielle et demande de réévaluer la sécurité du vote électronique.",
+      "resume": "Le Premier ministre, Sébastien Lecornu, a annoncé jeudi 31 décembre, à Cayenne, qu'il présidera **une cellule interministérielle de crise** lundi 4 janvier, « en fin de matinée », selon Le Figaro (avec l'AFP). Il promet de « faire la transparence » sur les incidents.\n\nIl a aussi demandé à l'Anssi, l'agence de l'État chargée de la cybersécurité, de réévaluer « dans les meilleurs délais » sa position sur **la sécurité du vote électronique**. Ce dispositif concerne 1,5 million d'électeurs dans une soixantaine de communes, ainsi que les Français de l'étranger.\n\nJeudi 31 décembre au soir, **le site de la ville de Bourges a été piraté**, d'après un journaliste de l'AFP cité par Le Figaro. L'attaque est revendiquée par « 0xRuby », que le parquet de Paris soupçonne d'être à l'origine de la vague en cours. Un message s'adresse au ministre de l'Intérieur, Laurent Nuñez.\n\nLe parquet de Paris a réuni quatre attaques dans une même enquête : Assemblée nationale, Parcoursup, cadastre et site des permis de conduire, selon LCP (avec l'AFP). Le site de France Titres devait rester fermé trois jours pour vérifications.\n\nL'Assemblée nationale reconnaît que des données de visiteurs ont pu être compromises ; selon elle, aucune information sensible sur les députés n'a été dérobée.",
+      "pour_comprendre": "France Titres est l'agence publique qui gère les titres officiels : permis de conduire, cartes grises, passeports. Un site « fermé » le temps de vérifier qu'aucune donnée n'a été volée ne veut pas dire que des données l'ont été.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Cyberattaques contre les services publics : Sébastien Lecornu présidera lundi une cellule interministérielle de crise",
+          "url": "https://www.lefigaro.fr/politique/cyberattaques-contre-les-services-publics-sebastien-lecornu-presidera-lundi-une-cellule-interministerielle-de-crise-20270101",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Le site de la ville de Bourges cyberattaqué, les pirates s'adressent directement au ministre de l'Intérieur",
+          "url": "https://www.lefigaro.fr/flash-actu/le-site-de-la-ville-de-bourges-cyberattaque-les-pirates-s-adressent-directement-au-ministre-de-l-interieur-20270101",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "LCP (avec l'AFP) — Cyberattaques : les enquêteurs sur la piste d'un auteur commun, deux sites publics temporairement fermés",
+          "url": "https://lcp.fr/actualites/cyberattaques-les-enqueteurs-sur-la-piste-d-un-auteur-commun-deux-sites-publics",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "LCP — Piratage du site de l'Assemblée nationale : l'institution porte plainte, une enquête ouverte",
+          "url": "https://lcp.fr/actualites/piratage-du-site-de-l-assemblee-nationale-l-institution-porte-plainte-une-enquete",
+          "date": "2026-12-31"
+        }
+      ],
+      "publie_le": "2027-01-01T00:44:44+01:00",
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-31-le-pen-financement-campagne",
+      "rubrique": "coulisses",
+      "importance": 2,
+      "titre": "Présidentielle : Marine Le Pen n'a toujours pas de prêt bancaire pour sa campagne",
+      "chapo": "Le trésorier du Rassemblement national a écrit à plusieurs dizaines de banques, selon Le Monde. Il cherche 10,7 millions d'euros pour la candidate.",
+      "resume": "Dans un courrier daté du 21 décembre, adressé à **plusieurs dizaines de banques françaises**, le trésorier du Rassemblement national (RN), Kévin Pfeffer, écrit que Marine Le Pen « ne dispose toujours pas du financement bancaire nécessaire à sa campagne électorale ». Le Monde en a obtenu une copie, rapporte 20 Minutes.\n\nLe montant demandé est de **10 691 775 euros**, soit le plafond du remboursement public auquel peut prétendre un candidat qui accède au second tour. Le RN met en avant des scores de la candidate « généralement compris entre 30 % et 35 % » dans les enquêtes d'opinion, selon le courrier.\n\nLe parti propose de se porter garant si le remboursement de l'État ne suffisait pas, en s'appuyant sur des recettes prévues de 21 millions d'euros en 2027. Le courrier précise qu'un prêt ne serait pas « un quelconque soutien à ses idées ou à son programme ».\n\nLe 10 novembre, Kévin Pfeffer avait indiqué que **deux banques européennes** avaient donné leur accord de principe pour 10,6 millions d'euros. La signature espérée avant la fin du mois n'a pas eu lieu.\n\nSelon Le Monde, les banques redoutent des conséquences commerciales, des clients ayant manifesté leur opposition pendant l'été. Elles pèsent aussi la condamnation en appel de Marine Le Pen pour détournement de fonds publics, contre laquelle elle forme un pourvoi en cassation. Le gouvernement a refusé d'accorder une garantie de l'État. En attendant, le RN avance les dépenses sur sa trésorerie.",
+      "pour_comprendre": "Les candidats avancent leurs frais de campagne, que l'État rembourse ensuite en partie, selon leur résultat. Le RN cherche un prêt bancaire pour financer celle de Marine Le Pen. **Le premier tour de la présidentielle est fixé au 11 avril 2027**, selon franceinfo.",
+      "citations": [
+        {
+          "texte": "ne dispose toujours pas du financement bancaire nécessaire à sa campagne électorale",
+          "auteur": "Kévin Pfeffer, trésorier du Rassemblement national, dans un courrier aux banques du 21 décembre",
+          "source": {
+            "nom": "20 Minutes — Présidentielle 2027 : toujours pas de financement pour la campagne de Marine Le Pen",
+            "url": "https://www.20minutes.fr/politique/4272942-20261231-presidentielle-2027-toujours-financement-campagne-marine-pen",
+            "date": "2026-12-31"
+          }
+        }
+      ],
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Présidentielle 2027 : toujours pas de financement pour la campagne de Marine Le Pen",
+          "url": "https://www.20minutes.fr/politique/4272942-20261231-presidentielle-2027-toujours-financement-campagne-marine-pen",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Le Monde — Présidentielle 2027 : Marine Le Pen n'a toujours pas décroché d'emprunt bancaire pour financer sa campagne",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/31/presidentielle-2027-marine-le-pen-n-a-toujours-pas-decroche-d-emprunt-bancaire-pour-financer-sa-campagne_6826981_3234.html",
+          "date": "2026-12-31"
+        }
+      ],
+      "publie_le": "2026-12-31T14:00:00+01:00",
+      "nouveau": false
+    }
+  ],
+  "monde": [
+    {
+      "id": "2026-12-28-cuba-frappes-americaines",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 1,
+      "titre": "Cuba reconnaît fabriquer des drones « défensifs » sur le site bombardé par les États-Unis",
+      "chapo": "Vendredi 1er janvier, le directeur d'un complexe militaire de La Havane a dit que 20 à 30 drones aériens et une cinquantaine de drones navals y étaient en préparation. Washington y voit des drones d'attaque.",
+      "resume": "Vendredi 1er janvier, l'AFP et d'autres médias ont visité l'entreprise militaire Granma, dans le quartier Casablanca de La Havane, bombardée lundi 28 décembre. Son directeur, le capitaine Lazaro Hernandez Gomez, a reconnu que **Cuba y fabriquait des drones « aériens » et « navals »**, à vocation défensive.\n\n« Il y avait entre 20 et 30 drones aériens, sur lesquels nous étions en train de travailler. Et pour les drones navals, autour de 50 », a-t-il dit. Il insiste : « Nous ne travaillons pas avec un armement offensif ». Selon lui, le site a été touché par **16 bombes** ; Donald Trump avait parlé de 32 bombes guidées lancées contre Cuba le jour de l'attaque.\n\nLes militaires ont montré à la presse la carcasse d'un drone naval, un drone aérien légèrement endommagé et des fragments de matériel, rapporte Le Figaro (avec l'AFP).\n\nCôté américain, Donald Trump affirme que le site « construisait, assemblait et testait divers drones d'attaque ». L'ambassadeur américain à l'ONU, Mike Waltz, dit que ce programme menaçait des sites sensibles de Floride, dont deux centrales nucléaires, selon franceinfo. La CIA estime que **ces drones ne pouvaient pas atteindre le territoire américain**, selon CNN et CBS, cités par Le Figaro.\n\nLe président cubain, Miguel Díaz-Canel, a dit jeudi 31 décembre sur X croire à un « dialogue respectueux » avec les États-Unis, tout en affirmant la « ferme détermination » de Cuba à défendre la patrie. Le même jour, l'ancien président Raul Castro avait assuré que l'île pouvait « surmonter tous les obstacles ».",
+      "pour_comprendre": "Cuba est une île communiste des Caraïbes, à 145 kilomètres de la Floride. Les États-Unis y appliquent un embargo depuis des décennies. Le bombardement du lundi 28 décembre est la première attaque américaine contre l'île depuis 1961, selon l'AFP.\n\nLes deux versions sur les drones ne sont pas vérifiées de façon indépendante : elles viennent des autorités des deux pays.",
+      "citations": [
+        {
+          "texte": "Nous ne travaillons pas avec un armement offensif",
+          "auteur": "Lazaro Hernandez Gomez, directeur de l'entreprise militaire Granma, La Havane",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Cuba reconnaît la fabrication de drones «défensifs» sur les sites bombardés par les États-Unis",
+            "url": "https://www.lefigaro.fr/international/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-sites-bombardes-par-les-etats-unis-20270101",
+            "date": "2027-01-01"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [
+        "cuba-venezuela"
+      ],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Cuba reconnaît la fabrication de drones «défensifs» sur les sites bombardés par les États-Unis",
+          "url": "https://www.lefigaro.fr/international/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-sites-bombardes-par-les-etats-unis-20270101",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "franceinfo — Cuba reconnaît avoir fabriqué des drones \"défensifs\" sur les installations bombardées par les États-Unis",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-installations-bombardees-par-les-etats-unis_8352701.html",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "franceinfo — Cuba peut \"surmonter tous les obstacles\", affirme Raul Castro dans sa première déclaration depuis l'attaque américaine",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_8352269.html",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Cuba peut «surmonter tous les obstacles», affirme Raul Castro dans sa première déclaration depuis l'attaque américaine",
+          "url": "https://www.lefigaro.fr/international/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine-20270101",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Donald Trump dit s'attendre à ce que la famille Castro quitte Cuba",
+          "url": "https://www.lefigaro.fr/international/donald-trump-dit-s-attendre-a-ce-que-la-famille-castro-quitte-cuba-20270101",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "Al Jazeera — Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+          "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "20 Minutes — Cuba : Manuel Cuesta, figure de l'opposition sur l'île, a été libéré deux jours après son arrestation",
+          "url": "https://www.20minutes.fr/monde/4272964-20261231-cuba-manuel-cuesta-figure-opposition-ile-libere-deux-jours-apres-arrestation",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "20 Minutes — Cuba ne va pas « s'agenouiller devant l'empire » américain, insiste son président",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4272913-20261231-cuba-va-agenouiller-devant-empire-americain-insiste-president",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "franceinfo — Direct. Frappes américaines à Cuba : les États-Unis suggèrent à leurs ressortissants de quitter l'île",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-d-envisager-de-quitter-l-ile_8350964.html",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Sous le feu des critiques, Donald Trump se félicite des «discussions extrêmement bonnes» avec Cuba",
+          "url": "https://www.lefigaro.fr/international/donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-cuba-20261230",
+          "date": "2026-12-30"
+        },
+        {
+          "nom": "BBC — Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Frappes à Cuba : Washington invoque une «menace militaire» pour justifier l'intervention américaine à l'ONU",
+          "url": "https://www.lefigaro.fr/international/frappes-a-cuba-washington-invoque-une-menace-militaire-pour-justifier-l-intervention-americaine-a-l-onu-20261229",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "franceinfo — Direct. Frappes américaines à Cuba : le Conseil de sécurité de l'ONU se réunit mardi après-midi",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html",
+          "date": "2026-12-29"
+        },
+        {
+          "nom": "franceinfo — Cuba : le chef de la diplomatie déclare « la rupture de la relation diplomatique avec les États-Unis »",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-le-chef-de-la-diplomatie-declare-la-rupture-de-la-relation-diplomatique-avec-les-etats-unis_8347661.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "franceinfo — Frappes américaines sur Cuba : la France soutient la tenue d'une réunion d'urgence du Conseil de sécurité des Nations unies",
+          "url": "https://www.franceinfo.fr/monde/cuba/info-franceinfo-cuba-la-france-soutient-la-tenue-d-une-reunion-d-urgence-du-conseil-de-securite-des-nations-unies_8347559.html",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Le Figaro — « Une courte période » pour négocier, attaque « dévastatrice » en cas de riposte… Ce qu'il faut retenir de la conférence de presse de Donald Trump sur Cuba",
+          "url": "https://www.lefigaro.fr/international/une-courte-periode-pour-negocier-attaque-devastatrice-en-cas-de-riposte-ce-qu-il-faut-retenir-de-la-conference-de-presse-de-donald-trump-sur-cuba-20261228",
+          "date": "2026-12-28"
+        },
+        {
+          "nom": "Al Jazeera — Did Cuba's missiles, drones really pose a threat to the US?",
+          "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us",
+          "date": "2026-12-28"
+        }
+      ],
+      "publie_le": "2027-01-01T17:31:45+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-cuba-frappes-americaines.jpg",
+        "legende": "Des bateaux dans le port de La Havane, en 2015 (photo d'illustration)",
+        "credit": "Photo : Kate Perez / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Boats_in_Havana_Harbor%2C_Cuba.jpg"
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2027-01-01-ue-gnl-russe-interdit",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "L'Union européenne n'importe plus de gaz naturel liquéfié russe",
+      "chapo": "Depuis le 1er janvier, l'interdiction d'acheter du gaz naturel liquéfié russe est en vigueur dans les 27 pays de l'Union. La Russie en fournissait environ 15 % en 2026.",
+      "resume": "L'interdiction d'importer du gaz naturel liquéfié (GNL) russe est **entrée en vigueur le 1er janvier** dans les 27 pays de l'Union européenne. Selon franceinfo, l'UE a cessé de s'approvisionner à partir du 31 décembre.\n\nEn 2026, la Russie était son deuxième fournisseur de GNL, avec environ 15 % des importations, derrière les États-Unis (63 %), selon franceinfo et 20 Minutes.\n\nLa mesure vise à priver Moscou d'une source de revenus pendant la guerre en Ukraine. Elle s'inscrit dans le plan RePowerEU, qui doit mettre fin aux achats d'hydrocarbures russes.\n\nLe gaz russe qui arrive par gazoduc reste autorisé **jusqu'à fin septembre**, voire jusqu'au 1er novembre en cas de difficultés d'approvisionnement. Ensuite, plus aucun gaz ni pétrole russe ne pourra entrer dans l'UE.\n\nLe commissaire européen à l'Énergie, Dan Jorgensen, a écrit sur X que la Russie « se sert de l'énergie comme d'une arme » et que l'Europe protège « la souveraineté de l'Europe ».",
+      "pour_comprendre": "Le GNL est du gaz refroidi à très basse température pour être transporté par bateau. Il s'oppose au gaz acheminé par tuyau (gazoduc).\n\nAvant l'invasion de l'Ukraine en février 2022, l'Europe dépendait beaucoup plus du gaz russe ; elle a depuis réduit ses achats étape par étape.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-ukraine"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — L'Union européenne met fin progressivement à ses importations de GNL russe",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-union-europeenne-met-fin-progressivement-a-ses-importations-de-gnl-russe_8352461.html",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "20 Minutes — Guerre en Ukraine : Fin du GNL russe en Europe, Moscou et Kiev s'accusent de violer la trêve",
+          "url": "https://www.20minutes.fr/monde/ukraine/4273031-20270101-guerre-ukraine-fin-gnl-russe-europe-finlande-pointe-ennemi-moscou-kiev-accusent-treve",
+          "date": "2027-01-01"
+        }
+      ],
+      "publie_le": "2027-01-01T00:00:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2027-01-01-ue-gnl-russe-interdit.jpg",
+        "legende": "Un terminal de gaz naturel liquéfié et un méthanier à Hammerfest, en Norvège, en 2022 (photo d'illustration)",
+        "credit": "Photo : Virtual-Pano / Wikimedia Commons",
+        "licence": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:07647_NOR_Hammerfest_Melkoya_LNG_Terminal_V-P.jpg"
+      },
+      "nouveau": true
+    },
+    {
+      "id": "2027-01-01-ukraine-treve-violations",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Ukraine : la trêve du Nouvel An tient globalement, mais six civils ont été tués selon Kiev",
+      "chapo": "Le cessez-le-feu de 48 heures, entré en vigueur mercredi 30 décembre au soir, est fragile : l'armée ukrainienne recense 5 726 violations russes, Moscou en dénonce 420 côté ukrainien.",
+      "resume": "Vendredi 1er janvier à 8 heures, l'état-major ukrainien avait recensé **5 726 violations russes** de la trêve : 4 681 frappes de drones, 990 bombardements et 55 assauts. Elles ont fait **six morts civils et quinze blessés**, selon Kiev.\n\nLe ministère russe de la Défense avait fait état, jeudi 31 décembre, d'une baisse d'intensité des tirs, tout en accusant Kiev de « 420 violations » (artillerie et drones).\n\nÀ Kharkiv, selon le maire, deux frappes de drones ont tué un enfant dans une voiture jeudi 31 décembre et blessé son père et son autre enfant.\n\nJeudi 31 décembre aussi, un échange de prisonniers de guerre, « 350 pour 350 », a eu lieu, selon le ministère russe de la Défense. C'est la dernière étape d'un accord de novembre portant sur 3 404 personnes. Selon Kiev, 500 prisonniers de chaque camp pourraient encore être échangés vers le 7 janvier.\n\nLa trêve doit durer jusqu'au soir du vendredi 1er janvier. **Un troisième cessez-le-feu est prévu du 6 au 8 janvier**, pour le Noël orthodoxe.\n\nDans ses vœux, le président ukrainien Volodymyr Zelensky a comparé son pays à « une lionne blessée » qui se bat. Le commandant en chef de l'armée, Mykhaïlo Drapaty, a résumé : « Nous entrons dans l'année 2027 sans illusion ».",
+      "pour_comprendre": "Depuis l'invasion russe de février 2022, la guerre dure depuis bientôt cinq ans. Les deux camps ont convenu de courtes trêves pour les fêtes. Les bilans de violations viennent chacun d'un camp et ne sont pas vérifiés de façon indépendante.",
+      "citations": [
+        {
+          "texte": "Nous entrons dans l'année 2027 sans illusion",
+          "auteur": "Mykhaïlo Drapaty, commandant en chef de l'armée ukrainienne",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Ukraine : six morts civils déplorés, une trêve du Nouvel an fragile",
+            "url": "https://www.lefigaro.fr/international/ukraine-six-civils-tues-pendant-la-treve-en-raison-de-violations-commises-par-la-russie-20270101",
+            "date": "2027-01-01"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Ukraine : six morts civils déplorés, une trêve du Nouvel an fragile",
+          "url": "https://www.lefigaro.fr/international/ukraine-six-civils-tues-pendant-la-treve-en-raison-de-violations-commises-par-la-russie-20270101",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "franceinfo — En Ukraine, au moins six personnes ont été tuées lors de violations par Moscou de la trêve de Nouvel An, dénonce l'armée",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-trois-personnes-tuees-lors-de-violations-par-moscou-de-la-treve-de-nouvel-an-selon-kiev_8352242.html",
+          "date": "2027-01-01"
+        }
+      ],
+      "publie_le": "2027-01-01T11:30:00+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Kharkiv, Ukraine",
+        "lat": 49.99,
+        "lon": 36.23,
+        "zoom": 7
+      },
+      "nouveau": false
+    },
+    {
+      "id": "2026-12-31-cachemire-avalanche-gurez",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 2,
+      "titre": "Cachemire indien : 72 morts dans les avalanches, selon la police",
+      "chapo": "La police du Jammu-et-Cachemire a annoncé vendredi 1er janvier au soir que 72 corps avaient été retrouvés et que dix personnes restaient disparues. Des villageois ont fouillé la neige pendant des jours avant l'arrivée des secours.",
+      "resume": "Vendredi 1er janvier au soir, la police du Jammu-et-Cachemire a annoncé : « 72 corps ont été retrouvés et 10 personnes sont toujours portées disparues », selon France 24. **Le bilan est de 72 morts**, dont 47 dans le hameau de GG Sheikh, d'après la BBC.\n\nL'avalanche a frappé GG Sheikh, dans la vallée de Gurez, **dimanche 27 décembre**, près de la ligne de contrôle qui sépare le Cachemire indien du Cachemire pakistanais. Un autre village, Abdulahan, à environ 30 kilomètres, a aussi été touché.\n\nLes téléphones ne fonctionnaient plus et les routes étaient bloquées. Abdul Qayoom, 40 ans, employé du service de santé, raconte à la BBC : « Comme les téléphones ne marchaient pas, nous n'avons pas pu prévenir l'administration. Nous avons décidé de commencer nous-mêmes les secours. » Lui et d'autres habitants ont réuni plus de 50 personnes et creusé à mains nues et à la pelle.\n\nL'armée, l'armée de l'air et les équipes locales sont mobilisées ; le ministère indien de la Défense parle de secours « priorité absolue ». Le chef de l'exécutif local, Omar Abdullah, évoque peut-être la plus forte chute de neige depuis 1990.\n\nDes dizaines d'habitants de Gurez ont manifesté à Srinagar : ils disent que les autorités avaient ignoré leurs alertes et leurs demandes d'évacuation. Le service météo annonce de nouvelles pluies et chutes de neige à partir du 4 janvier.",
+      "pour_comprendre": "Le Cachemire est une région himalayenne disputée entre l'Inde et le Pakistan. Gurez est une vallée de montagne proche de la frontière, très isolée en hiver. Le service météo local relie la tempête à une perturbation venue de la mer d'Arabie.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "France 24 — Avalanches dans le Cachemire indien : plus de 70 morts et une dizaine de disparus",
+          "url": "https://www.france24.com/fr/asie-pacifique/20270101-avalanches-dans-le-cachemire-indien-plus-de-70-morts-et-une-dizaine-de-disparus",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "BBC — Gurez avalanche: Kashmir villagers tell BBC they dug for survivors for days",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "BBC — Kashmir avalanche: More than 40 dead and dozens missing after avalanche buries Gurez village",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "BBC — At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "20 Minutes (avec l'AFP) — Inde : au moins 28 morts et une soixantaine de disparus après une avalanche au Cachemire",
+          "url": "https://www.20minutes.fr/monde/4272900-20261231-inde-moins-28-morts-soixantaine-disparus-apres-avalanche-enseveli-village-entier-cachemire",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Le Monde — Avalanche dans le Cachemire : au moins 65 personnes sont mortes, selon le ministre des sciences indien",
+          "url": "https://www.lemonde.fr/planete/article/2026/12/31/avalanche-dans-le-cachemire-au-moins-65-personnes-sont-mortes-selon-le-ministre-des-sciences-indien_6826978_3244.html",
+          "date": "2026-12-31"
+        }
+      ],
+      "publie_le": "2027-01-01T18:36:00+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Vallée de Gurez, Cachemire indien",
+        "lat": 34.63,
+        "lon": 74.83,
+        "zoom": 8
+      },
+      "nouveau": false
+    }
+  ],
+  "notification": {
+    "titre": "Cuba admet fabriquer des drones « défensifs »",
+    "texte": "Le site bombardé par les États-Unis en produisait, dit son directeur. Washington y voit des drones d'attaque.",
+    "presidentielle": null,
+    "monde": "Le site bombardé par les États-Unis en produisait, dit son directeur. Washington y voit des drones d'attaque."
+  }
+}
