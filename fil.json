@@ -1,24 +1,136 @@
 {
   "schema_version": 1,
-  "genere_le": "2027-01-01T06:33:02+01:00",
+  "genere_le": "2027-01-01T11:36:40+01:00",
   "fenetre_jours": null,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2026-12-31-cachemire-avalanche-gurez",
+      "rubrique": "monde",
+      "region": "Asie",
+      "importance": 2,
+      "titre": "Cachemire indien : plus de 40 morts selon la BBC, les secours entrent dans un village enseveli",
+      "chapo": "Les secours ont rouvert une route vers le village de Gurez, enseveli par une avalanche. Le bilan officiel reste incertain : plus de 40 morts selon la BBC, 65 selon un ministre.",
+      "resume": "Vendredi 1er janvier, **les secours sont entrés dans leur deuxième jour** à GG Sheikh, un village de la vallée de Gurez enseveli par une avalanche. Selon la BBC, qui cite des responsables locaux, il y a **plus de 40 morts** et des dizaines de disparus. Un ministre fédéral avait parlé de 65 morts.\n\nL'armée dit avoir ouvert une route vers le village et évacué plus de 100 personnes ; plus de deux douzaines restent portées disparues. Armée, armée de l'air, police et force nationale de réaction aux catastrophes sont mobilisées.\n\nLa neige et les routes coupées ralentissent tout : les hélicoptères ne peuvent pas se poser et la police tente de rejoindre le village à pied pour sortir les blessés vers l'hôpital de Bandipora.\n\nLe chef de l'exécutif du Cachemire indien, Omar Abdullah, dit que les autorités ne savaient pas où l'avalanche avait frappé avant le matin du jeudi 31 décembre : « Même l'armée ne savait pas exactement quelle était la situation sur le terrain » (traduction).\n\nVendredi 1er janvier, des habitants ont manifesté devant le siège du district de Bandipora : ils estiment que des manquements des autorités ont contribué aux morts et demandent des réponses. La date exacte de l'avalanche n'est pas établie ; des villageois voisins parlent du 27 décembre, selon la BBC.",
+      "pour_comprendre": "Le Cachemire est une région himalayenne disputée entre l'Inde et le Pakistan. Gurez est une vallée de montagne proche de la frontière, très isolée en hiver. Le service météo local relie la tempête à une perturbation venue de la mer d'Arabie.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "BBC — Kashmir avalanche: More than 40 dead and dozens missing after avalanche buries Gurez village",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "BBC — At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "20 Minutes (avec l'AFP) — Inde : au moins 28 morts et une soixantaine de disparus après une avalanche au Cachemire",
+          "url": "https://www.20minutes.fr/monde/4272900-20261231-inde-moins-28-morts-soixantaine-disparus-apres-avalanche-enseveli-village-entier-cachemire",
+          "date": "2026-12-31"
+        },
+        {
+          "nom": "Le Monde — Avalanche dans le Cachemire : au moins 65 personnes sont mortes, selon le ministre des sciences indien",
+          "url": "https://www.lemonde.fr/planete/article/2026/12/31/avalanche-dans-le-cachemire-au-moins-65-personnes-sont-mortes-selon-le-ministre-des-sciences-indien_6826978_3244.html",
+          "date": "2026-12-31"
+        }
+      ],
+      "publie_le": "2027-01-01T11:35:00+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Vallée de Gurez, Cachemire indien",
+        "lat": 34.63,
+        "lon": 74.83,
+        "zoom": 8
+      },
+      "nouveau": true,
+      "edition_id": "2027-01-01-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2027-01-01-ukraine-treve-violations",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 1,
+      "titre": "Ukraine : la trêve du Nouvel An tient globalement, mais six civils ont été tués selon Kiev",
+      "chapo": "Le cessez-le-feu de 48 heures, entré en vigueur mercredi 30 décembre au soir, est fragile : l'armée ukrainienne recense 5 726 violations russes, Moscou en dénonce 420 côté ukrainien.",
+      "resume": "Vendredi 1er janvier à 8 heures, l'état-major ukrainien avait recensé **5 726 violations russes** de la trêve : 4 681 frappes de drones, 990 bombardements et 55 assauts. Elles ont fait **six morts civils et quinze blessés**, selon Kiev.\n\nLe ministère russe de la Défense avait fait état, jeudi 31 décembre, d'une baisse d'intensité des tirs, tout en accusant Kiev de « 420 violations » (artillerie et drones).\n\nÀ Kharkiv, selon le maire, deux frappes de drones ont tué un enfant dans une voiture jeudi 31 décembre et blessé son père et son autre enfant.\n\nJeudi 31 décembre aussi, un échange de prisonniers de guerre, « 350 pour 350 », a eu lieu, selon le ministère russe de la Défense. C'est la dernière étape d'un accord de novembre portant sur 3 404 personnes. Selon Kiev, 500 prisonniers de chaque camp pourraient encore être échangés vers le 7 janvier.\n\nLa trêve doit durer jusqu'au soir du vendredi 1er janvier. **Un troisième cessez-le-feu est prévu du 6 au 8 janvier**, pour le Noël orthodoxe.\n\nDans ses vœux, le président ukrainien Volodymyr Zelensky a comparé son pays à « une lionne blessée » qui se bat. Le commandant en chef de l'armée, Mykhaïlo Drapaty, a résumé : « Nous entrons dans l'année 2027 sans illusion ».",
+      "pour_comprendre": "Depuis l'invasion russe de février 2022, la guerre dure depuis bientôt cinq ans. Les deux camps ont convenu de courtes trêves pour les fêtes. Les bilans de violations viennent chacun d'un camp et ne sont pas vérifiés de façon indépendante.",
+      "citations": [
+        {
+          "texte": "Nous entrons dans l'année 2027 sans illusion",
+          "auteur": "Mykhaïlo Drapaty, commandant en chef de l'armée ukrainienne",
+          "source": {
+            "nom": "Le Figaro (avec AFP) — Ukraine : six morts civils déplorés, une trêve du Nouvel an fragile",
+            "url": "https://www.lefigaro.fr/international/ukraine-six-civils-tues-pendant-la-treve-en-raison-de-violations-commises-par-la-russie-20270101",
+            "date": "2027-01-01"
+          }
+        }
+      ],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro (avec AFP) — Ukraine : six morts civils déplorés, une trêve du Nouvel an fragile",
+          "url": "https://www.lefigaro.fr/international/ukraine-six-civils-tues-pendant-la-treve-en-raison-de-violations-commises-par-la-russie-20270101",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "franceinfo — En Ukraine, au moins six personnes ont été tuées lors de violations par Moscou de la trêve de Nouvel An, dénonce l'armée",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-trois-personnes-tuees-lors-de-violations-par-moscou-de-la-treve-de-nouvel-an-selon-kiev_8352242.html",
+          "date": "2027-01-01"
+        }
+      ],
+      "publie_le": "2027-01-01T11:30:00+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Kharkiv, Ukraine",
+        "lat": 49.99,
+        "lon": 36.23,
+        "zoom": 7
+      },
+      "nouveau": true,
+      "edition_id": "2027-01-01-1155",
+      "partie": "monde"
+    },
     {
       "id": "2026-12-28-cuba-frappes-americaines",
       "rubrique": "monde",
       "region": "Amériques",
       "importance": 1,
       "titre": "Cuba : Trump s'attend au départ de la famille Castro et invoque une loi anticommuniste de 1954",
-      "chapo": "Trois jours après les frappes sur La Havane, le président américain n'exclut pas de nouvelle intervention. Il demande à la justice américaine d'étudier les liens avec le régime cubain.",
-      "resume": "Jeudi 31 décembre, Donald Trump a dit s'attendre à ce que **la famille Castro quitte Cuba** : « Je pense qu'ils vont partir ». Interrogé sur une nouvelle attaque, il a répondu : « Je ne veux pas en parler », puis « Toutes les options sont sur la table », selon Le Figaro (avec l'AFP).\n\nLe New York Times et CNN rapportent que le secrétaire d'État, Marco Rubio, est en contact avec un petit-fils de Raul Castro, d'après la même source. La famille n'a plus de fonction de décision depuis 2021.\n\nLe même jour, la Maison-Blanche a publié **un mémorandum invoquant le Communist Control Act de 1954**, rapporte Al Jazeera. Il demande au ministre de la Justice d'étudier si cette loi peut viser « les personnes et organisations impliquées avec le régime communiste cubain ». Le texte ne désigne aucune cible.\n\nDonald Trump a aussi dit travailler au retour des Américains bloqués à Cuba, sans donner de détail.\n\nMercredi 30 décembre, l'ambassade des États-Unis à La Havane avait suggéré à ses ressortissants d'envisager de quitter l'île, selon franceinfo. L'opposant Manuel Cuesta Morua, arrêté après les frappes, a été libéré le même jour.",
+      "chapo": "Raul Castro rompt le silence dans un message de Nouvel An. Donald Trump, lui, dit s'attendre au départ de la famille Castro et invoque une loi anticommuniste de 1954.",
+      "resume": "Jeudi 31 décembre, dans un message de Nouvel An diffusé par les médias d'État, Raul Castro a affirmé que **Cuba pouvait « surmonter tous les obstacles »**. Il s'est dit « convaincu que, unis par le devoir et les principes, nous avancerons et surmonterons tous les obstacles ». C'est sa première déclaration publique depuis la frappe américaine sur La Havane, rapporte franceinfo.\n\nL'ancien dirigeant, 95 ans, a quitté la présidence en 2018 mais reste influent sur l'île.\n\nJeudi 31 décembre, Donald Trump a dit s'attendre à ce que **la famille Castro quitte Cuba** : « Je pense qu'ils vont partir ». Interrogé sur une nouvelle attaque, il a répondu : « Je ne veux pas en parler », puis « Toutes les options sont sur la table », selon Le Figaro (avec l'AFP).\n\nLe New York Times et CNN rapportent que le secrétaire d'État, Marco Rubio, est en contact avec un petit-fils de Raul Castro, d'après la même source. La famille n'a plus de fonction de décision depuis 2021.\n\nLe même jour, la Maison-Blanche a publié **un mémorandum invoquant le Communist Control Act de 1954**, rapporte Al Jazeera. Il demande au ministre de la Justice d'étudier si cette loi peut viser « les personnes et organisations impliquées avec le régime communiste cubain ». Le texte ne désigne aucune cible.\n\nDonald Trump a aussi dit travailler au retour des Américains bloqués à Cuba, sans donner de détail.\n\nMercredi 30 décembre, l'ambassade des États-Unis à La Havane avait suggéré à ses ressortissants d'envisager de quitter l'île, selon franceinfo. L'opposant Manuel Cuesta Morua, arrêté après les frappes, a été libéré le même jour.",
       "pour_comprendre": "Cuba est une île communiste des Caraïbes, à 145 kilomètres de la Floride. Les États-Unis y appliquent un embargo depuis des décennies et réclament depuis des semaines le départ du gouvernement.\n\nWashington impose aussi depuis janvier un blocus pétrolier contre La Havane, qui a aggravé la crise économique et énergétique de l'île, selon l'AFP. Les importations de pétrole cubaines sont déjà à l'arrêt, d'après la plateforme de suivi maritime Kpler.",
-      "citations": [],
+      "citations": [
+        {
+          "texte": "convaincu que, unis par le devoir et les principes, nous avancerons et surmonterons tous les obstacles",
+          "auteur": "Raul Castro, ancien président cubain, message de Nouvel An du 31 décembre",
+          "source": {
+            "nom": "franceinfo — Cuba peut \"surmonter tous les obstacles\", affirme Raul Castro dans sa première déclaration depuis l'attaque américaine",
+            "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_8352269.html",
+            "date": "2027-01-01"
+          }
+        }
+      ],
       "candidats": [],
       "dossiers": [
         "cuba-venezuela"
       ],
       "sources": [
+        {
+          "nom": "franceinfo — Cuba peut \"surmonter tous les obstacles\", affirme Raul Castro dans sa première déclaration depuis l'attaque américaine",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_8352269.html",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Cuba peut «surmonter tous les obstacles», affirme Raul Castro dans sa première déclaration depuis l'attaque américaine",
+          "url": "https://www.lefigaro.fr/international/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine-20270101",
+          "date": "2027-01-01"
+        },
         {
           "nom": "Le Figaro (avec AFP) — Donald Trump dit s'attendre à ce que la famille Castro quitte Cuba",
           "url": "https://www.lefigaro.fr/international/donald-trump-dit-s-attendre-a-ce-que-la-famille-castro-quitte-cuba-20270101",
@@ -85,7 +197,7 @@
           "date": "2026-12-28"
         }
       ],
-      "publie_le": "2027-01-01T03:02:00+01:00",
+      "publie_le": "2027-01-01T11:30:00+01:00",
       "image": {
         "type": "photo",
         "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-28-cuba-frappes-americaines.jpg",
@@ -95,8 +207,49 @@
         "page": "https://commons.wikimedia.org/wiki/File:Boats_in_Havana_Harbor%2C_Cuba.jpg"
       },
       "nouveau": false,
-      "edition_id": "2027-01-01-0655",
+      "edition_id": "2027-01-01-1155",
       "partie": "monde"
+    },
+    {
+      "id": "2027-01-01-hollande-glucksmann-vallaud",
+      "rubrique": "coulisses",
+      "importance": 2,
+      "titre": "Présidentielle : Boris Vallaud assure que François Hollande « finira par rejoindre » Raphaël Glucksmann",
+      "chapo": "François Hollande ne s'est pas déclaré candidat et dit décider fin janvier. Le chef des députés socialistes affirme qu'il se ralliera au candidat social-démocrate.",
+      "resume": "Vendredi 1er janvier sur RTL, Boris Vallaud, président du groupe socialiste à l'Assemblée nationale, a dit : « Je n'ai pas de doute sur le fait qu'il (François Hollande, ndlr) **finira par rejoindre** Raphaël Glucksmann », selon Le Figaro. Il parlait de l'ancien président.\n\nRaphaël Glucksmann, eurodéputé et fondateur de Place publique, a remporté la primaire socialiste en octobre. Le Figaro le dit crédité de 10 à 12 % des intentions de vote au premier tour.\n\nFrançois Hollande, lui, **n'est pas candidat** : le 16 décembre sur BFMTV, il a dit qu'il se prononcerait « à la fin du mois de janvier », rapporte LCP. Il a posé des conditions : que Raphaël Glucksmann opère un « rassemblement large » dans « l'espace central » et monte dans les sondages, car « pour être au second tour, il va falloir faire plus de 20 % », vraisemblablement.\n\nLe jour de Noël, François Hollande a publié une vidéo de vœux aux allures de clip, intitulée « Retour pour un meilleur futur ». Jeudi 31 décembre au soir, Raphaël Glucksmann a défendu dans ses vœux une « France libre » et dit qu'il faudrait choisir les 11 et 25 avril entre « se soumettre ou se libérer ».",
+      "pour_comprendre": "François Hollande a été président de la République de 2012 à 2017 et est actuellement député de Corrèze. **Le premier tour est fixé au 11 avril 2027**, le second au 25 avril, selon les médias cités.",
+      "citations": [
+        {
+          "texte": "Je n'ai pas de doute sur le fait qu'il (François Hollande, ndlr) finira par rejoindre Raphaël Glucksmann",
+          "auteur": "Boris Vallaud, président du groupe socialiste à l'Assemblée nationale, sur RTL",
+          "source": {
+            "nom": "Le Figaro — Présidentielle 2027 : François Hollande «finira par rejoindre» Raphaël Glucksmann, assure le député socialiste Boris Vallaud",
+            "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-francois-hollande-finira-par-rejoindre-raphael-glucksmann-assure-le-depute-socialiste-boris-vallaud-20270101",
+            "date": "2027-01-01"
+          }
+        }
+      ],
+      "candidats": [
+        "francois-hollande",
+        "raphael-glucksmann"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Le Figaro — Présidentielle 2027 : François Hollande «finira par rejoindre» Raphaël Glucksmann, assure le député socialiste Boris Vallaud",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-francois-hollande-finira-par-rejoindre-raphael-glucksmann-assure-le-depute-socialiste-boris-vallaud-20270101",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "LCP — « Il faut qu'il y ait un rassemblement large » : François Hollande fixe ses conditions pour soutenir Raphaël Glucksmann",
+          "url": "https://lcp.fr/actualites/il-faut-qu-il-y-ait-un-rassemblement-large-francois-hollande-fixe-ses-conditions-pour",
+          "date": "2026-12-17"
+        }
+      ],
+      "publie_le": "2027-01-01T10:10:00+01:00",
+      "nouveau": true,
+      "edition_id": "2027-01-01-1155",
+      "partie": "presidentielle"
     },
     {
       "id": "2026-12-31-cyberattaque-permis-france-titres",
@@ -133,7 +286,7 @@
       ],
       "publie_le": "2027-01-01T00:44:44+01:00",
       "nouveau": false,
-      "edition_id": "2027-01-01-0655",
+      "edition_id": "2027-01-01-1155",
       "partie": "presidentielle"
     },
     {
@@ -169,8 +322,8 @@
         "licence": "CC BY-SA 2.0",
         "page": "https://commons.wikimedia.org/wiki/File:Ford_Oakville_Assembly_Plant%2C_Oakville%2C_Ontario_(29358646733).jpg"
       },
-      "nouveau": true,
-      "edition_id": "2027-01-01-0655",
+      "nouveau": false,
+      "edition_id": "2027-01-01-1155",
       "partie": "monde"
     },
     {
@@ -217,7 +370,7 @@
       ],
       "publie_le": "2026-12-31T20:56:52+01:00",
       "nouveau": false,
-      "edition_id": "2027-01-01-0655",
+      "edition_id": "2027-01-01-1155",
       "partie": "presidentielle"
     },
     {
@@ -251,52 +404,6 @@
         "lat": 8.98,
         "lon": -79.52,
         "zoom": 7
-      },
-      "nouveau": false,
-      "edition_id": "2026-12-31-1955",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-31-cachemire-avalanche-gurez",
-      "rubrique": "monde",
-      "region": "Asie",
-      "importance": 2,
-      "titre": "Cachemire indien : au moins 28 morts dans une avalanche, des dizaines de disparus",
-      "chapo": "Les bilans divergent selon les sources, de 28 à 65 morts. Un village de la vallée de Gurez a été enseveli et les secours peinent à l'atteindre.",
-      "resume": "Jeudi 31 décembre, **les bilans divergent** après l'avalanche qui a enseveli un village de la vallée de Gurez. L'AFP, reprise par 20 Minutes, compte au moins 28 morts et 60 disparus. La BBC écrit « au moins 31 morts » et 25 disparus (traduction). Le Monde titre sur au moins 65 morts, selon le ministre indien des sciences.\n\nLe chef de l'exécutif du Cachemire indien, Omar Abdullah, estime que le bilan pourrait atteindre **environ 60 morts**. Le député local, Nazir Ahmad Khan, a dit à la chaîne NDTV que « le village entier a été enseveli ». Un enfant a été sauvé vivant, selon la BBC.\n\nLes secours sont ralentis : routes bloquées, communications coupées, neige qui empêche les hélicoptères de se poser. Des équipes progressent à pied. Les autorités redoutent d'autres avalanches ; 233 personnes ont été évacuées d'autres zones de la vallée, selon la BBC.\n\nLa date exacte n'est pas établie : l'AFP situe l'avalanche le 27 décembre, tandis que, selon la BBC, les autorités ne savent pas quand elle a eu lieu, la coupure des communications ayant retardé l'information.\n\nLa région subit depuis le 25 décembre **sa pire tempête hivernale depuis plus d'un demi-siècle**. Avant l'avalanche, 30 personnes étaient mortes selon l'AFP, 23 selon la BBC.",
-      "pour_comprendre": "Le Cachemire est une région himalayenne disputée entre l'Inde et le Pakistan. Gurez est une vallée de montagne proche de la frontière, très isolée en hiver. Le service météo local relie la tempête à une perturbation venue de la mer d'Arabie.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "BBC — At least 31 dead and dozens missing after avalanche buries Kashmir village",
-          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
-          "date": "2026-12-31"
-        },
-        {
-          "nom": "20 Minutes (avec l'AFP) — Inde : au moins 28 morts et une soixantaine de disparus après une avalanche au Cachemire",
-          "url": "https://www.20minutes.fr/monde/4272900-20261231-inde-moins-28-morts-soixantaine-disparus-apres-avalanche-enseveli-village-entier-cachemire",
-          "date": "2026-12-31"
-        },
-        {
-          "nom": "Le Monde — Avalanche dans le Cachemire : au moins 65 personnes sont mortes, selon le ministre des sciences indien",
-          "url": "https://www.lemonde.fr/planete/article/2026/12/31/avalanche-dans-le-cachemire-au-moins-65-personnes-sont-mortes-selon-le-ministre-des-sciences-indien_6826978_3244.html",
-          "date": "2026-12-31"
-        },
-        {
-          "nom": "Le Figaro (avec AFP) — Cachemire indien : au moins 60 personnes auraient péri dans une avalanche",
-          "url": "https://www.lefigaro.fr/international/cachemire-indien-au-moins-60-personnes-auraient-peri-dans-une-avalanche-20261231",
-          "date": "2026-12-31"
-        }
-      ],
-      "publie_le": "2026-12-31T17:53:00+01:00",
-      "image": {
-        "type": "carte",
-        "lieu": "Vallée de Gurez, Cachemire indien",
-        "lat": 34.63,
-        "lon": 74.83,
-        "zoom": 8
       },
       "nouveau": false,
       "edition_id": "2026-12-31-1955",
@@ -383,7 +490,7 @@
       ],
       "publie_le": "2026-12-31T14:00:00+01:00",
       "nouveau": false,
-      "edition_id": "2027-01-01-0655",
+      "edition_id": "2027-01-01-1155",
       "partie": "presidentielle"
     },
     {
@@ -439,7 +546,7 @@
       "id": "2026-12-31-iran-nouvelles-frappes",
       "rubrique": "monde",
       "region": "Moyen-Orient",
-      "importance": 1,
+      "importance": 2,
       "titre": "Iran : Téhéran se dit « prêt » alors que Donald Trump envisage de nouvelles frappes",
       "chapo": "Le chef de la diplomatie iranienne répond aux informations de presse sur une reprise possible des frappes américaines. Téhéran affirme aussi que 13 navires ont heurté des mines près d'Ormuz.",
       "resume": "« Nos puissantes forces armées sont prêtes à faire face à toute nouvelle agression. » Jeudi 31 décembre, depuis la ville de Minab, dans le sud, **Abbas Araghchi, chef de la diplomatie iranienne, s'est dit « prêt »** à une reprise de la guerre, selon Le Figaro (avec l'AFP).\n\nIl réagissait aux informations de presse selon lesquelles Donald Trump examine de **nouvelles frappes contre l'Iran**. Le président américain a réuni ses conseillers à Mar-a-Lago, en Floride, mercredi 30 décembre. Aucune décision n'est connue, selon Axios.\n\nDans le **détroit d'Ormuz**, l'armée iranienne affirme que 13 navires ont heurté des mines ces deux dernières nuits, à l'est du détroit, dans une zone qu'elle dit interdite. Des experts et armateurs contestent cette version : ils évoquent des attaques de drones ou de missiles, rapporte l'AFP, qui n'a trouvé aucun bateau ayant heurté une mine à Ormuz dans les rapports d'incidents examinés mi-décembre.\n\nLes États-Unis maintiennent un blocus naval des ports iraniens.",
@@ -487,7 +594,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:Mar-A-Lago%2C_Palm_Beach%2C_Florida%2C_United_States_-_Exterior%2C_March_1999.jpg"
       },
       "nouveau": false,
-      "edition_id": "2027-01-01-0655",
+      "edition_id": "2027-01-01-1155",
       "partie": "monde"
     },
     {
@@ -1913,46 +2020,6 @@
       },
       "nouveau": false,
       "edition_id": "2026-12-27-0655",
-      "partie": "monde"
-    },
-    {
-      "id": "2026-12-26-russie-conscription-2027",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 3,
-      "titre": "Russie : Vladimir Poutine ordonne l'appel de 286 000 conscrits en 2027",
-      "chapo": "Le décret, signé vendredi 25 décembre, prévoit 25 000 appelés de plus qu'en 2026, mais moins qu'en 2025.",
-      "resume": "**286 000 Russes de 18 à 30 ans seront appelés sous les drapeaux** du 1er janvier au 31 décembre 2027, prévoit un décret signé vendredi 25 décembre par Vladimir Poutine, rapporte Le Figaro. Ils devront faire un service militaire obligatoire d'un an.\n\nC'est une hausse de près de 10 % : le contingent fixé pour 2026 était de 261 000 hommes. Il reste inférieur à celui de 2025, où 295 000 jeunes avaient été appelés.\n\nDepuis le 1er janvier 2026, les convocations peuvent arriver toute l'année. Les conscrits ne rejoignent en revanche leur unité que du 1er avril au 15 juillet ou du 1er octobre au 31 décembre, sauf exceptions. L'âge limite est passé de 27 à 30 ans le 1er janvier 2024.\n\nLe décret ne vise que les Russes qui ne font pas partie de la réserve. L'armée russe affirme que les appelés restent en Russie. Le 8 mars 2022, Vladimir Poutine avait assuré qu'ils ne participeraient pas aux combats en Ukraine ; le lendemain, le ministère russe de la Défense reconnaissait que des conscrits y avaient été envoyés.",
-      "pour_comprendre": "Le service militaire est obligatoire en Russie. Les conscrits sont des jeunes appelés pour un an, à ne pas confondre avec les réservistes, des hommes qui ont déjà fait leur service. Les quelque 300 000 hommes mobilisés à l'automne 2022 pour la guerre en Ukraine étaient des réservistes.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "guerre-ukraine"
-      ],
-      "sources": [
-        {
-          "nom": "Le Figaro — Russie : Vladimir Poutine ordonne l'appel sous les drapeaux de 286.000 hommes en 2027",
-          "url": "https://www.lefigaro.fr/international/russie-vladimir-poutine-ordonne-l-appel-sous-les-drapeaux-de-286-000-hommes-en-2027-20261226",
-          "date": "2026-12-26"
-        },
-        {
-          "nom": "Le Monde — En direct, guerre en Ukraine : Vladimir Poutine prévoit d'incorporer 286 000 hommes dans l'armée russe en 2027",
-          "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-volodymyr-zelensky-met-en-garde-contre-de-nouvelles-frappes-russes-avant-le-nouvel-an_6823647_3210.html",
-          "date": "2026-12-26"
-        }
-      ],
-      "publie_le": "2026-12-26T18:23:39+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-russie-conscription-2027.jpg",
-        "legende": "Un équipage de char russe à la répétition du défilé de la Victoire, à Moscou, en 2012 (photo d'illustration)",
-        "credit": "Photo : Vyacheslav Argenberg / Wikimedia Commons",
-        "licence": "CC BY 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Moscow_2012_Victory_Day_Parade_Rehearsal%2C_T-90_tank_crew%2C_Russia.jpg",
-        "cadrage": 0.35
-      },
-      "nouveau": false,
-      "edition_id": "2026-12-26-1955",
       "partie": "monde"
     },
     {
@@ -3773,68 +3840,6 @@
       "partie": "presidentielle"
     },
     {
-      "id": "2026-12-13-primaire-droite-centre-impasse",
-      "rubrique": "coulisses",
-      "importance": 2,
-      "titre": "Droite et centre : la primaire « moins probable » chaque jour, selon David Lisnard",
-      "chapo": "Le candidat de Nouvelle Énergie juge que la primaire de la droite et du centre s'éloigne et en impute la responsabilité au refus d'Édouard Philippe. Trois des quatre candidats ont en revanche accepté un débat le 12 janvier.",
-      "resume": "Dans un entretien aux journaux du groupe Ebra (dont Le Progrès), publié dimanche 13 décembre, David Lisnard estime que la primaire de la droite et du centre devient « moins probable » à « chaque jour qui passe ». Il dit continuer à proposer une primaire ouverte et attribue l'échec possible au « refus d'Édouard Philippe ».\n\nLe candidat d'Horizons rejette depuis le début le principe d'une primaire, réclamée par Gabriel Attal (Renaissance), Bruno Retailleau (LR) et David Lisnard. Le dîner organisé le 30 novembre au Sénat par Gérard Larcher n'a débouché sur aucun accord. Édouard Philippe, favorable à des débats, propose d'attendre février, mois où « chacun prendra ses responsabilités » ; un porte-parole de Bruno Retailleau a dénoncé sa « logique kamikaze ». Le 3 décembre à Ajaccio, Édouard Philippe avait écarté tout retrait.\n\nÀ la mi-novembre, les équipes d'Attal, Retailleau et Lisnard avaient esquissé une primaire ouverte à deux tours, par vote électronique, en janvier (17 et 24 ou 24 et 31 janvier), sans accord sur la participation éventuelle d'Éric Zemmour. Faute de primaire, 187 parlementaires de la droite et du centre ont appelé les quatre candidats à débattre le **12 janvier** : Philippe, Attal et Retailleau ont accepté ; Lisnard refuse les débats qui ne sont pas suivis d'un vote.",
-      "pour_comprendre": "Une **primaire** est un vote organisé avant la présidentielle pour désigner un candidat unique parmi plusieurs prétendants d'un même camp. Une primaire **ouverte** permet à tout électeur qui le souhaite d'y participer, souvent contre une petite somme et la signature d'une charte. La droite l'avait fait en 2016.\n\nL'enjeu : avec quatre candidats (Philippe, Attal, Retailleau, Lisnard), la droite et le centre risquent de disperser leurs voix et de ne qualifier personne pour le second tour.",
-      "citations": [
-        {
-          "texte": "Je continue de proposer une primaire ouverte",
-          "auteur": "David Lisnard, dans les journaux du groupe Ebra",
-          "source": {
-            "nom": "franceinfo (AFP) — « Chaque jour qui passe » rend la primaire « moins probable », estime Lisnard",
-            "url": "https://franceinfo.fr/elections/chaque-jour-qui-passe-rend-la-primaire-de-la-droite-et-du-centre-moins-probable-estime-david-lisnard_8327472.html",
-            "date": "2026-12-13"
-          }
-        },
-        {
-          "texte": "Je considère que la campagne est aujourd'hui pleinement lancée et je vais pleinement la jouer.",
-          "auteur": "Édouard Philippe, à Ajaccio, sur ICI RCFM",
-          "source": {
-            "nom": "franceinfo — Édouard Philippe écarte l'hypothèse d'un retrait",
-            "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/edouard-philippe-ecarte-l-hypothese-d-un-retrait-de-la-presidentielle-2027_8313318.html",
-            "date": "2026-12-03"
-          }
-        }
-      ],
-      "candidats": [
-        "david-lisnard",
-        "edouard-philippe",
-        "gabriel-attal",
-        "bruno-retailleau"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "franceinfo (AFP) — « Chaque jour qui passe » rend la primaire « moins probable », estime Lisnard",
-          "url": "https://franceinfo.fr/elections/chaque-jour-qui-passe-rend-la-primaire-de-la-droite-et-du-centre-moins-probable-estime-david-lisnard_8327472.html",
-          "date": "2026-12-13"
-        },
-        {
-          "nom": "Public Sénat — Primaire de la droite : « les divergences demeurent »",
-          "url": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-les-divergences-demeurent-gerard-larcher-ne-parvient-pas-a-mettre-daccord-edouard-philippe-et-david-lisnard",
-          "date": "2026-12-01"
-        },
-        {
-          "nom": "Public Sénat — Les équipes d'Attal, Retailleau et Lisnard s'alignent sur un vote en janvier",
-          "url": "https://www.publicsenat.fr/actualites/politique/primaire-les-equipes-dattal-retailleau-et-lisnard-salignent-sur-un-vote-en-janvier-moins-sur-le-cas-deric-zemmour",
-          "date": "2026-11-17"
-        },
-        {
-          "nom": "franceinfo — Édouard Philippe écarte l'hypothèse d'un retrait",
-          "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/edouard-philippe-ecarte-l-hypothese-d-un-retrait-de-la-presidentielle-2027_8313318.html",
-          "date": "2026-12-03"
-        }
-      ],
-      "publie_le": "2026-12-13T11:04:00+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-14-1230",
-      "partie": "presidentielle"
-    },
-    {
       "id": "2026-12-12-sondage-elabe-decembre",
       "rubrique": "sondage",
       "importance": 2,
@@ -3873,57 +3878,16 @@
   ],
   "onglets": {
     "monde": [
+      "2026-12-31-cachemire-avalanche-gurez",
+      "2027-01-01-ukraine-treve-violations",
       "2026-12-28-cuba-frappes-americaines",
       "2027-01-01-canada-droits-douane-auto",
       "2026-12-31-panama-martinelli-condamne",
-      "2026-12-31-cachemire-avalanche-gurez",
       "2026-12-31-ukraine-treve-nouvel-an",
       "2026-12-31-ukraine-echange-350-prisonniers",
       "2026-12-31-iran-nouvelles-frappes",
       "2026-12-31-finul-fin-mandat-guterres",
-      "2026-12-31-soudan-gedaref-cameraman",
-      "2026-12-29-ukraine-echange-700-prisonniers"
-    ],
-    "monde/Amériques": [
-      "2026-12-28-cuba-frappes-americaines",
-      "2027-01-01-canada-droits-douane-auto",
-      "2026-12-31-panama-martinelli-condamne",
-      "2026-12-27-cuba-pression-americaine",
-      "2026-12-26-bresil-incendie-retraite",
-      "2026-12-26-el-nino-bilans",
-      "2026-12-25-cuba-trump-intervention",
-      "2026-12-25-venezuela-seisme-bilan",
-      "2026-12-24-el-nino-amerique-du-sud",
-      "2026-12-22-cuba-exercices-militaires"
-    ],
-    "presidentielle": [
-      "2026-12-31-cyberattaque-permis-france-titres",
-      "2026-12-31-macron-derniers-voeux",
-      "2026-12-31-le-pen-financement-campagne",
-      "2026-12-31-roubache-demission",
-      "2026-12-30-budget-2027-conseil-constitutionnel",
-      "2026-12-30-cyberattaque-assemblee",
-      "2026-12-30-lisnard-mauvaise-passe",
-      "2026-12-30-parrainages-maire-dordogne",
-      "2026-12-28-cuba-reactions-candidats",
-      "2026-12-29-lisnard-demission-knafo"
-    ],
-    "presidentielle/coulisses": [
-      "2026-12-31-cyberattaque-permis-france-titres",
-      "2026-12-31-le-pen-financement-campagne",
-      "2026-12-31-roubache-demission",
-      "2026-12-30-budget-2027-conseil-constitutionnel",
-      "2026-12-30-cyberattaque-assemblee",
-      "2026-12-17-bayrou-relaxe-appel",
-      "2026-12-14-le-pen-cassation-qpc",
-      "2026-12-15-arnault-plaintes-diffamation",
-      "2026-12-14-budget-secu-49-3",
-      "2026-12-13-primaire-droite-centre-impasse"
-    ],
-    "presidentielle/discours": [
-      "2026-12-31-macron-derniers-voeux",
-      "2026-12-18-glucksmann-president-democrate",
-      "2026-12-13-meetings-lisnard-melenchon"
+      "2026-12-31-soudan-gedaref-cameraman"
     ],
     "monde/Asie": [
       "2026-12-31-cachemire-avalanche-gurez",
@@ -3938,6 +3902,7 @@
       "2026-12-16-ue-inde-accord-libre-echange"
     ],
     "monde/Europe": [
+      "2027-01-01-ukraine-treve-violations",
       "2026-12-31-ukraine-treve-nouvel-an",
       "2026-12-31-ukraine-echange-350-prisonniers",
       "2026-12-29-ukraine-echange-700-prisonniers",
@@ -3946,8 +3911,48 @@
       "2026-12-28-finlande-missile-kh101",
       "2026-12-28-allemagne-leverkusen-immeuble",
       "2026-12-27-serbie-presidentielle",
-      "2026-12-27-osce-presidences-accord",
-      "2026-12-26-russie-conscription-2027"
+      "2026-12-27-osce-presidences-accord"
+    ],
+    "monde/Amériques": [
+      "2026-12-28-cuba-frappes-americaines",
+      "2027-01-01-canada-droits-douane-auto",
+      "2026-12-31-panama-martinelli-condamne",
+      "2026-12-27-cuba-pression-americaine",
+      "2026-12-26-bresil-incendie-retraite",
+      "2026-12-26-el-nino-bilans",
+      "2026-12-25-cuba-trump-intervention",
+      "2026-12-25-venezuela-seisme-bilan",
+      "2026-12-24-el-nino-amerique-du-sud",
+      "2026-12-22-cuba-exercices-militaires"
+    ],
+    "presidentielle": [
+      "2027-01-01-hollande-glucksmann-vallaud",
+      "2026-12-31-cyberattaque-permis-france-titres",
+      "2026-12-31-macron-derniers-voeux",
+      "2026-12-31-le-pen-financement-campagne",
+      "2026-12-31-roubache-demission",
+      "2026-12-30-budget-2027-conseil-constitutionnel",
+      "2026-12-30-cyberattaque-assemblee",
+      "2026-12-30-lisnard-mauvaise-passe",
+      "2026-12-30-parrainages-maire-dordogne",
+      "2026-12-28-cuba-reactions-candidats"
+    ],
+    "presidentielle/coulisses": [
+      "2027-01-01-hollande-glucksmann-vallaud",
+      "2026-12-31-cyberattaque-permis-france-titres",
+      "2026-12-31-le-pen-financement-campagne",
+      "2026-12-31-roubache-demission",
+      "2026-12-30-budget-2027-conseil-constitutionnel",
+      "2026-12-30-cyberattaque-assemblee",
+      "2026-12-17-bayrou-relaxe-appel",
+      "2026-12-14-le-pen-cassation-qpc",
+      "2026-12-15-arnault-plaintes-diffamation",
+      "2026-12-14-budget-secu-49-3"
+    ],
+    "presidentielle/discours": [
+      "2026-12-31-macron-derniers-voeux",
+      "2026-12-18-glucksmann-president-democrate",
+      "2026-12-13-meetings-lisnard-melenchon"
     ],
     "positif": [
       "2026-12-31-ukraine-echange-350-prisonniers",
