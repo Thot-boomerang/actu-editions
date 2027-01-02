@@ -1,17 +1,91 @@
 {
   "schema_version": 1,
-  "genere_le": "2027-01-02T06:31:46+01:00",
+  "genere_le": "2027-01-02T11:44:49+01:00",
   "fenetre_jours": null,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2027-01-02-iran-golfe-petroliers",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 2,
+      "titre": "Iran : les Gardiens de la Révolution menacent les terminaux pétroliers du Golfe",
+      "chapo": "Après les frappes américano-israéliennes, Téhéran interdit aux pétroliers d'accoster dans le Golfe. Le Qatar suspend deux de ses ports et des compagnies aériennes annulent leurs vols.",
+      "resume": "Les Gardiens de la Révolution, l'armée idéologique de l'Iran, annoncent que **les pétroliers n'ont plus le droit d'accoster** dans les terminaux du Golfe et de la mer d'Oman à partir de 17 heures, heure de Téhéran, samedi 2 janvier, rapporte la télévision d'État iranienne citée par Al Jazeera. Tout terminal qui enfreint l'interdiction sera considéré comme une cible légitime.\n\nQatarEnergy a **suspendu les opérations de ses ports** de Ras Laffan et de Mesaieed. Elle a demandé à tous les navires, dont les transporteurs de pétrole et de gaz, de les quitter immédiatement, selon Al Jazeera.\n\nL'Iran dit avoir tiré des missiles et des drones vers Israël, le Koweït, le Qatar, l'Arabie saoudite et les Émirats arabes unis (franceinfo). À Dubaï, un ressortissant indien est mort et douze personnes ont été blessées par des débris d'un tir intercepté, indique le bureau des médias de l'émirat.\n\nL'Arabie saoudite dit avoir détruit cinq missiles balistiques iraniens tirés vers la région d'Al-Kharj. La Jordanie en annonce sept abattus, selon Al Jazeera.\n\nLe trafic aérien est perturbé. **Air France suspend ses vols** vers Dubaï, Tel-Aviv et Beyrouth jusqu'au 4 janvier inclus, et vers Riyad jusqu'au 28 février inclus, selon franceinfo. British Airways a annulé ses vols entre Londres et Tel-Aviv, Amman, Dubaï et Doha.",
+      "pour_comprendre": "Les **Gardiens de la Révolution** sont l'armée idéologique de la République islamique, distincte de l'armée régulière.\n\nPar le détroit d'Ormuz, passage entre le Golfe et la mer d'Oman, transite environ un cinquième du pétrole et du gaz naturel liquéfié mondiaux.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-iran"
+      ],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+          "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes",
+          "date": "2027-01-02"
+        },
+        {
+          "nom": "franceinfo — Air France suspend ses vols en partance et à destination de plusieurs pays du Moyen-Orient",
+          "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/air-france-suspend-ses-vols-en-partance-et-a-destination-de-plusieurs-pays-du-moyen-orient_8353394.html",
+          "date": "2027-01-02"
+        }
+      ],
+      "publie_le": "2027-01-02T11:19:57+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Détroit d'Ormuz",
+        "lat": 26.5,
+        "lon": 56.3,
+        "zoom": 5
+      },
+      "nouveau": true,
+      "edition_id": "2027-01-02-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2027-01-02-colombie-bombardement-guajira",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 2,
+      "titre": "Colombie : un bombardement de l'armée contre un groupe armé fait au moins 31 morts",
+      "chapo": "Le président Abelardo de la Espriella annonce ce bilan après une frappe aérienne dans le département de La Guajira, au nord du pays, dans la nuit du vendredi 1er janvier.",
+      "resume": "Vers 1 h 30, heure locale, vendredi 1er janvier, l'armée colombienne a bombardé **des cibles d'un groupe armé** dans le département de La Guajira. Le président Abelardo de la Espriella, qui passait la nuit dans une base militaire de la région, a ordonné l'attaque, rapporte 20 Minutes.\n\nLe bilan annoncé samedi 2 janvier est d'**au moins 31 morts**. Deux personnes ont été capturées et 24 armes saisies, selon Al Jazeera. Les corps sont encore en cours d'identification : les autorités n'ont pas dit si le chef du groupe, Fredy Castillo, en fait partie.\n\nLe groupe visé, les Autodefensas Conquistadoras de la Sierra Nevada (ACSN), est d'origine paramilitaire. Il vit du contrôle des routes du narcotrafic et de l'extorsion, précise 20 Minutes, et avait attaqué Santa Marta en septembre.\n\nLe même jour, un véhicule piégé a explosé devant une base militaire à Pamplona : une fillette de 10 ans et une femme âgée sont mortes, six personnes ont été blessées, selon Al Jazeera. L'armée attribue l'attaque à la guérilla de l'ELN.\n\nDepuis son entrée en fonction en août, le président a mis fin aux pourparlers avec les groupes armés. Selon Al Jazeera, c'est la **16e frappe aérienne en cinq mois** ; les autorités comptent 112 morts et 19 personnes capturées dans ces opérations.",
+      "pour_comprendre": "La Colombie est le premier producteur mondial de cocaïne. Soixante ans de conflit entre guérillas de gauche, paramilitaires et armée ont fait environ **450 000 morts**, selon un rapport de 2022 de la Commission de la vérité.\n\nLe prédécesseur d'Abelardo de la Espriella, Gustavo Petro, privilégiait le dialogue avec les groupes armés.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "20 Minutes — Ce que l'on sait du bombardement de l'armée colombienne qui a fait 31 morts",
+          "url": "https://www.20minutes.fr/monde/4273070-20270102-colombie-armee-bombarde-narcotrafiquants-moins-31-morts-passe-nuit-nouvel-an",
+          "date": "2027-01-02"
+        },
+        {
+          "nom": "Al Jazeera — Colombia's president says strike on drug trafficking group kills 31",
+          "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31",
+          "date": "2027-01-02"
+        }
+      ],
+      "publie_le": "2027-01-02T10:55:22+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "La Guajira, Colombie",
+        "lat": 11.5,
+        "lon": -72.5,
+        "zoom": 6
+      },
+      "nouveau": true,
+      "edition_id": "2027-01-02-1155",
+      "partie": "monde"
+    },
     {
       "id": "2027-01-02-iran-nouvelles-frappes",
       "rubrique": "monde",
       "region": "Moyen-Orient",
       "importance": 1,
       "titre": "Iran : les États-Unis et Israël reprennent leurs frappes, Téhéran riposte par des missiles",
-      "chapo": "Dans la nuit du vendredi 1er au samedi 2 janvier, de nouvelles explosions ont été signalées dans plusieurs villes iraniennes. L'Iran a tiré des missiles vers Israël et des pays du Golfe.",
-      "resume": "Des explosions ont secoué **Téhéran, Machhad et Ispahan** dans la nuit du vendredi 1er au samedi 2 janvier. Un journaliste de l'AFP présent dans la capitale iranienne rapporte que le souffle des déflagrations a fait trembler les fenêtres des immeubles.\n\nL'armée israélienne a confirmé une **« opération conjointe » avec les États-Unis**, baptisée « True Alliance ». Le commandement central américain a indiqué que l'attaque était toujours en cours et qu'une bombe GBU-43/B, surnommée « mère de toutes les bombes », avait été utilisée.\n\nL'Iran a répliqué par des tirs de missiles. Les sirènes ont retenti dans tout Israël : le service de secours Magen David Adom dit avoir soigné 40 personnes, surtout pour des blessures légères. L'Arabie saoudite affirme avoir abattu cinq missiles balistiques iraniens.\n\nSelon l'agence iranienne Tasnim, Saïd Jalili, conseiller du guide suprême, a été tué avec son épouse et son fils. Fox News et Axios rapportent, sans nom de source officielle, qu'Israël a tenté de tuer le guide suprême Mojtaba Khamenei à Machhad ; aucun des deux gouvernements ne l'a confirmé.\n\nL'agence iranienne Fars fait état de **deux morts et vingt blessés à Machhad**, dont un garçon de deux ans. Ces bilans ne sont pas vérifiés de façon indépendante.\n\nLe Royaume-Uni a retiré temporairement son personnel d'Iran vendredi 1er janvier. Selon Downing Street, Andy Burnham a demandé à Donald Trump d'envisager « toutes les alternatives à une action militaire ».\n\nLes ministres des Affaires étrangères du Pakistan, d'Égypte, d'Arabie saoudite, du Qatar et de Turquie doivent se rendre à Téhéran dimanche 3 janvier ; la tenue de cette visite est incertaine, selon Al Jazeera.",
+      "chapo": "Dans la nuit du vendredi 1er au samedi 2 janvier, les États-Unis et Israël ont frappé des sites dans tout le pays. Le sort du guide suprême Mojtaba Khamenei reste inconnu.",
+      "resume": "Des explosions ont touché **Téhéran, Machhad et Ispahan** dans la nuit du vendredi 1er au samedi 2 janvier. Selon le Croissant-Rouge iranien, au moins 27 des 31 provinces du pays ont été visées, rapporte franceinfo.\n\nL'armée israélienne affirme avoir frappé des « centaines » de sites avec plus de 200 avions, dans une **opération conjointe avec les États-Unis**. Le commandement central américain parle d'« opérations de combat de grande envergure » et dit avoir employé contre l'île de Farsi la bombe GBU-43, surnommée « mère de toutes les bombes ».\n\nDonald Trump dit avoir visé le guide suprême, **Mojtaba Khamenei**, et le chef des Gardiens de la Révolution, sans pouvoir dire s'ils sont morts. Au New York Times, il évoque une probabilité de « 50-50, peut-être 70-30 » (traduction). Israël dit chercher à savoir si le guide est mort.\n\nLa télévision d'État iranienne annonce la mort de **Saïd Jalili**, ancien négociateur nucléaire. Selon la chaîne iranienne IRIB, huit personnes ont été tuées et 68 blessées à Machhad, et quatre civils, dont deux enfants, à Bandar Abbas (BBC). Ces bilans ne sont pas vérifiés de façon indépendante.\n\nDonald Trump justifie les frappes par « le comportement toujours plus insolent de l'Iran » et par des projets d'assassinat visant des responsables américains. Ces accusations ne sont pas vérifiées de façon indépendante.\n\nLe président iranien, Massoud Pezeshkian, dénonce une « agression brutale ». L'Iran demande une réunion d'urgence du Conseil de sécurité de l'ONU, selon la BBC. Sa riposte dans le Golfe est détaillée dans un autre article.",
       "pour_comprendre": "La guerre a commencé le **28 février 2026**, quand les États-Unis et Israël ont attaqué l'Iran et tué le guide suprême Ali Khamenei. Son fils Mojtaba lui a succédé. Un cessez-le-feu a suivi en avril, puis Donald Trump l'a déclaré caduc le 8 juillet, selon Al Jazeera.\n\nLe détroit d'Ormuz, par où passe environ un cinquième du pétrole et du gaz naturel liquéfié mondiaux, reste au cœur des craintes : le baril de Brent a fini à 90,33 dollars jeudi 31 décembre, en hausse de 7,1 %. Les marchés pétroliers rouvrent dimanche 3 janvier.",
       "citations": [],
       "candidats": [],
@@ -20,22 +94,22 @@
       ],
       "sources": [
         {
+          "nom": "franceinfo — Les États-Unis et Israël ont lancé des bombardements massifs contre l'Iran dans la nuit, Téhéran riposte contre plusieurs pays du Golfe",
+          "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/les-etats-unis-et-israel-ont-lance-des-bombardements-massifs-contre-l-iran-dans-la-nuit-teheran-riposte-contre-plusieurs-pays-du-golfe_8353241.html",
+          "date": "2027-01-02"
+        },
+        {
+          "nom": "BBC — Iran war: What we know about US and Israel's latest strikes",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+          "date": "2027-01-02"
+        },
+        {
           "nom": "Al Jazeera — US and Israel attack Iran again: What we know so far",
           "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
           "date": "2027-01-02"
-        },
-        {
-          "nom": "20 Minutes — Les États-Unis et Israël lancent une nouvelle série de frappes en Iran",
-          "url": "https://www.20minutes.fr/monde/etats-unis/4273044-20270102-guerre-moyen-orient-etats-unis-israel-lancent-nouvelle-serie-frappes-contre-iran",
-          "date": "2027-01-02"
-        },
-        {
-          "nom": "Le Figaro (avec AFP) — Frappes en Iran : Washington a utilisé la « mère de toutes les bombes » contre Téhéran",
-          "url": "https://www.lefigaro.fr/international/frappes-en-iran-washington-a-utilise-la-mere-de-toutes-les-bombes-contre-teheran-20270102",
-          "date": "2027-01-02"
         }
       ],
-      "publie_le": "2027-01-02T05:35:00+01:00",
+      "publie_le": "2027-01-02T10:09:42+01:00",
       "image": {
         "type": "photo",
         "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2027-01-02-iran-nouvelles-frappes.jpg",
@@ -45,8 +119,156 @@
         "page": "https://commons.wikimedia.org/wiki/File:Northern_Tehran_skyline.jpg",
         "cadrage": 0.5
       },
+      "nouveau": false,
+      "edition_id": "2027-01-02-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2027-01-02-campagne-reprise-voeux",
+      "rubrique": "campagne",
+      "importance": 2,
+      "titre": "Présidentielle : après les vœux, les candidats reprennent la route",
+      "chapo": "À cent jours du premier tour, les candidats ont adressé leurs vœux les 31 décembre et 1er janvier. Meetings et déplacements sont annoncés dès la semaine du 4 janvier.",
+      "resume": "À cent jours du premier tour, **de nombreux candidats ont adressé leurs vœux** jeudi 31 décembre ou vendredi 1er janvier, rapporte franceinfo. Marine Le Pen veut « sortir du déni coupable et de l'inertie exaspérante dans lesquelles le pays est plongé ». Jean-Luc Mélenchon écrit : « Dans trois mois on change d'histoire. »\n\nDavid Lisnard promet de « délivrer l'Etat de ce qui l'encombre et de ceux qui le paralysent ». Raphaël Glucksmann souhaite « la France libre dans une Europe libre », Édouard Philippe met en avant « l'ordre et le progrès », Gabriel Attal appelle à « faire mentir ensemble les prévisions les plus sombres ».\n\nFabien Roussel souhaite une « année de changement, de paix et de fraternité ». Dominique de Villepin dénonce « la tentation de la radicalité ». Éric Zemmour dit entrer en 2027 « plein d'espoir ».\n\nLa reprise a lieu lundi 4 janvier avec le premier Conseil des ministres de l'année, selon LCP. Édouard Philippe présente le **mardi 5 janvier** ses propositions sur les finances publiques, inaugure mercredi 6 janvier son quartier général au Havre et tient un meeting à Arras le 24 janvier.\n\nJean-Luc Mélenchon réunit ses partisans à Montpellier le **9 janvier**. Marine Le Pen reprend ses déplacements la deuxième semaine de janvier et tient un meeting à Vannes le **16 janvier**. Raphaël Glucksmann se rend en Estonie, à la frontière russe, puis tient un rassemblement à Toulouse le **31 janvier**.",
+      "pour_comprendre": "Le **premier tour de l'élection présidentielle** est annoncé pour le dimanche 11 avril 2027, le second tour pour le dimanche 25 avril. Le décret qui convoque les électeurs est attendu fin janvier.",
+      "citations": [],
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "david-lisnard",
+        "raphael-glucksmann",
+        "edouard-philippe",
+        "gabriel-attal",
+        "fabien-roussel",
+        "dominique-de-villepin",
+        "eric-zemmour"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Entre critiques d'Emmanuel Macron, ambitions et promesses de renouveau, les candidats à l'élection présidentielle adressent leurs vœux pour 2027",
+          "url": "https://www.franceinfo.fr/elections/entre-critiques-d-emmanuel-macron-ambitions-et-promesses-de-renouveau-les-candidats-a-l-election-presidentielle-adressent-leurs-v-ux-pour-2027_8352263.html",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "LCP — Cyberattaques, agenda législatif, présidentielle : les enjeux de la rentrée politique",
+          "url": "https://lcp.fr/actualites/cyberattaques-agenda-legislatif-presidentielle-les-enjeux-de-la-rentree-politique-447494",
+          "date": "2027-01-02"
+        }
+      ],
+      "publie_le": "2027-01-02T08:34:33+01:00",
       "nouveau": true,
-      "edition_id": "2027-01-02-0655",
+      "edition_id": "2027-01-02-1155",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2027-01-02-remaniement-fin-fevrier",
+      "rubrique": "coulisses",
+      "importance": 2,
+      "titre": "Gouvernement : pas de remaniement avant la fin de la session parlementaire, le 28 février",
+      "chapo": "Sébastien Lecornu ne libérera pas tout de suite les ministres qui veulent faire campagne. La démission de Sabrina Agresti-Roubache ne doit pas en entraîner d'autres dans l'immédiat, selon franceinfo.",
+      "resume": "Le Premier ministre a tranché, en concertation avec le président : **pas de remaniement avant le 28 février**, date de la fin de la session parlementaire, rapporte franceinfo. Il ne libère donc pas tout de suite les ministres qui veulent se consacrer à la campagne présidentielle.\n\nPlusieurs textes restent à faire voter, dont la **loi logement**, la loi « casseur-payeur » et la régulation des réseaux sociaux pour les adolescents, sujet cher à Emmanuel Macron. Selon franceinfo, des poids lourds du gouvernement risquent de partir ensuite, comme Gérald Darmanin et Maud Bregeon, impliqués dans la campagne d'Édouard Philippe.\n\nLa ministre déléguée à l'Enseignement professionnel, Sabrina Agresti-Roubache, n'a pas voulu attendre : elle a démissionné jeudi 31 décembre. L'entourage du Premier ministre parle d'« un sujet RH d'une équipe en fin de course », sans message politique.\n\nLundi 4 janvier à 11 heures, Sébastien Lecornu présidera une **cellule interministérielle de crise sur les cyberattaques**, qui visent plusieurs sites de services publics, dont celui de l'Assemblée nationale, selon LCP. Il doit aussi annoncer des moyens supplémentaires pour l'Agence nationale de la sécurité des systèmes d'information (Anssi).\n\nÀ l'Assemblée, les députés reprennent leurs travaux mardi 5 janvier. Un débat sur la cybersécurité est prévu mercredi 6 janvier, puis des propositions de loi, notamment sur une règle d'or budgétaire dans la Constitution et sur la lutte contre le narcotrafic, d'après LCP.",
+      "pour_comprendre": "Un remaniement change la composition du gouvernement. Plusieurs ministres veulent le quitter pour soutenir un candidat à la présidentielle, dont le **premier tour est annoncé pour le 11 avril 2027**.\n\nLe gouvernement de Sébastien Lecornu n'a pas de majorité propre à l'Assemblée nationale : il doit faire voter ses textes un par un.",
+      "citations": [],
+      "candidats": [
+        "edouard-philippe"
+      ],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — Pourquoi un éventuel remaniement du gouvernement attendra la fin du mois de février",
+          "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/pourquoi-un-eventuel-remaniement-du-gouvernement-attendra-la-fin-du-mois-de-fevrier_8353295.html",
+          "date": "2027-01-02"
+        },
+        {
+          "nom": "LCP — Cyberattaques, agenda législatif, présidentielle : les enjeux de la rentrée politique",
+          "url": "https://lcp.fr/actualites/cyberattaques-agenda-legislatif-presidentielle-les-enjeux-de-la-rentree-politique-447494",
+          "date": "2027-01-02"
+        }
+      ],
+      "publie_le": "2027-01-02T08:16:44+01:00",
+      "nouveau": true,
+      "edition_id": "2027-01-02-1155",
+      "partie": "presidentielle"
+    },
+    {
+      "id": "2027-01-02-congres-democrates-guerre-iran",
+      "rubrique": "monde",
+      "region": "Amériques",
+      "importance": 2,
+      "titre": "États-Unis : les démocrates veulent utiliser leur majorité au Congrès contre la guerre en Iran",
+      "chapo": "Le nouveau Congrès entre en fonction dimanche 3 janvier, avec une majorité démocrate dans les deux chambres. Ses responsables annoncent des textes contre la guerre dès la semaine du 4 janvier.",
+      "resume": "Le 120e Congrès américain entre en fonction **dimanche 3 janvier**, avec une majorité démocrate dans les deux chambres après les élections de mi-mandat, rapporte franceinfo. Les nouvelles frappes sur l'Iran ont été lancées moins de quarante-huit heures avant, note Le Figaro.\n\nHakeem Jeffries, le chef des démocrates appelé à présider la Chambre des représentants, annonce que la Chambre fera avancer **un texte contraignant pour mettre fin à la guerre** en Iran au début de la semaine du 4 janvier, selon Al Jazeera.\n\nChuck Schumer, chef des démocrates au Sénat, dit que son parti utilisera tous les moyens constitutionnels pour encadrer Donald Trump et juge la guerre « désastreuse » (traduction).\n\nLe représentant Ro Khanna prévoit de déposer dimanche 3 janvier, avec une collègue, des articles de mise en accusation contre le président. Un vote est aussi prévu dans la semaine du 4 janvier sur le projet d'opérations militaires à Cuba, selon franceinfo.\n\nDonald Trump garde des pouvoirs importants, rappelle franceinfo : il peut gouverner par décret et exercer son droit de veto. Mais le Congrès, jusque-là très docile, pourra **bloquer des financements** et ouvrir des enquêtes.",
+      "pour_comprendre": "Aux États-Unis, le **Congrès** vote les lois et le budget. Il réunit la Chambre des représentants et le Sénat.\n\nLa mise en accusation (« impeachment ») est la première étape de la procédure de destitution d'un président : elle est votée par la Chambre, puis le Sénat juge.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "etats-unis-trump",
+        "guerre-iran"
+      ],
+      "sources": [
+        {
+          "nom": "franceinfo — Blocage des financements, commissions d'enquête… Comment les démocrates comptent entraver l'action de Donald Trump au Congrès",
+          "url": "https://www.franceinfo.fr/monde/usa/blocage-des-financements-commissions-d-enquete-comment-les-democrates-comptent-entraver-l-action-de-donald-trump-au-congres_8352557.html",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "Al Jazeera — Democrats pledge congressional push against new US-Israeli attacks on Iran",
+          "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran",
+          "date": "2027-01-02"
+        },
+        {
+          "nom": "Le Figaro — Donald Trump relance la guerre contre l'Iran et défie le Congrès démocrate (chapô public)",
+          "url": "https://www.lefigaro.fr/international/donald-trump-relance-la-guerre-contre-l-iran-et-defie-le-congres-democrate-20270102",
+          "date": "2027-01-02"
+        }
+      ],
+      "publie_le": "2027-01-02T07:01:19+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Washington, États-Unis",
+        "lat": 38.89,
+        "lon": -77.01,
+        "zoom": 7
+      },
+      "nouveau": true,
+      "edition_id": "2027-01-02-1155",
+      "partie": "monde"
+    },
+    {
+      "id": "2027-01-02-grece-reseaux-sociaux-15-ans",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 3,
+      "titre": "Grèce : les réseaux sociaux sont interdits aux moins de 15 ans depuis le 1er janvier",
+      "chapo": "La loi votée en octobre s'applique depuis vendredi 1er janvier. Athènes mise sur une application de vérification d'âge, alors que l'Union européenne prépare sa propre règle.",
+      "resume": "Depuis **vendredi 1er janvier**, les Grecs de moins de 15 ans n'ont plus le droit d'avoir un compte sur Instagram, TikTok, Facebook ou Snapchat, rapporte franceinfo. Les messageries ne sont pas concernées. Le Parlement avait adopté la loi le 23 octobre 2026.\n\nPour vérifier l'âge, la Grèce utilise le **Kids Wallet**, un outil numérique lancé en 2025. L'utilisateur scanne un code QR ; la plateforme reçoit seulement l'autorisation d'accès, pas la date de naissance, explique le ministre de la Gouvernance digitale, Dimitris Papastergiou.\n\nMeta et TikTok se sont engagés à appliquer les règles d'ici la fin février, notamment en désactivant les comptes existants de mineurs, selon le ministère grec cité par 20 Minutes. La loi prévoit des sanctions pour les entreprises qui ne s'y conforment pas.\n\nLes doutes portent sur l'efficacité. La psychologue pour adolescents Despina Zagka prédit, dans franceinfo, que l'interdiction ne fonctionnera pas sans encadrement parental, éducation numérique et dialogue, car les jeunes savent contourner les interdictions en ligne.\n\nLe Premier ministre, Kyriakos Mitsotakis, dit que la mesure s'applique « avec l'accord de la Commission européenne », qui travaille à une interdiction à l'échelle de l'Union européenne dans le projet de loi appelé « Kids Act », rapporte 20 Minutes.",
+      "pour_comprendre": "D'autres pays ont adopté ou annoncé des interdictions des réseaux sociaux pour les enfants, dont l'**Australie**, le Royaume-Uni, l'Italie, la France et la Norvège, selon 20 Minutes.\n\nSelon une étude de l'Université d'Athènes citée par franceinfo, 13 % des adolescents grecs de 11 à 15 ans ont un bien-être psychologique affecté par un usage intensif des réseaux sociaux.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "franceinfo — « Nous allons voir si c'est efficace » : la Grèce devient le premier pays européen à interdire les réseaux sociaux aux moins de 15 ans",
+          "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/nous-allons-voir-si-c-est-efficace-la-grece-devient-le-premier-pays-europeen-a-interdire-les-reseaux-sociaux-au-moins-de-15-ans_8352503.html",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "20 Minutes — C'est effectif, les Grecs de moins de 15 ans privés de réseaux sociaux",
+          "url": "https://www.20minutes.fr/monde/grece/4272962-20270102-grece-desormais-officiel-reseaux-sociaux-interdits-moins-15-ans",
+          "date": "2027-01-02"
+        }
+      ],
+      "publie_le": "2027-01-02T04:02:37+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Athènes, Grèce",
+        "lat": 37.98,
+        "lon": 23.73,
+        "zoom": 7
+      },
+      "nouveau": true,
+      "edition_id": "2027-01-02-1155",
       "partie": "monde"
     },
     {
@@ -1830,44 +2052,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-27-serbie-presidentielle",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 2,
-      "titre": "Serbie : Radomir Saicic, candidat des étudiants, élu président dès le premier tour",
-      "chapo": "Le professeur de chimie de 65 ans l'emporte avec 86,6 % des voix, selon des résultats préliminaires de la Liste étudiante. Seul un tiers environ des électeurs a voté.",
-      "resume": "« Je suis satisfait compte tenu du fait que nous avons décidé de consacrer toutes nos forces et nos ressources à l'aide aux victimes. » Dimanche 27 décembre, Radomir Saicic, 65 ans, **a été élu président de la Serbie dès le premier tour**, avec 86,6 % des voix selon des résultats préliminaires annoncés par la Liste étudiante.\n\nLa participation a été faible : **un tiers environ des électeurs** (autour de 33 % à la sortie des urnes, selon Le Figaro avec l'AFP), contre quelque 70 % aux législatives de novembre. Rasa Nedeljkov, de l'ONG indépendante CRTA, l'explique par le dernier week-end avant la Saint-Sylvestre et par une victoire quasi certaine.\n\nSes deux adversaires, d'anciens alliés du pouvoir sortant, ont obtenu 9 % (Ivica Dacic, ministre sortant de l'Intérieur) et 4,4 % (l'homme d'affaires Bogoljub Karic), selon la Liste étudiante. Le parti d'Aleksandar Vucic, qui a quitté la présidence pour briguer le poste de Premier ministre, n'a présenté personne.\n\nLe président serbe a surtout un rôle protocolaire, mais il dirige l'armée et dispose de prérogatives diplomatiques. Radomir Saicic dit qu'il faut attendre la fin de l'enquête sur **les explosions du 12 décembre** (20 morts) avant de conclure. Selon le New York Times, le renseignement militaire russe pourrait être impliqué ; Moscou dément.",
-      "pour_comprendre": "La Serbie est un pays des Balkans. La Liste étudiante est issue du mouvement de contestation mené par des étudiants contre la corruption, après l'effondrement d'un auvent de gare qui avait fait 16 morts en 2024. Elle contrôle le Parlement depuis novembre.\n\nLes résultats annoncés sont préliminaires et viennent de la Liste étudiante. Le Premier ministre pressenti est l'économiste Dejan Soskic, 59 ans, favorable aux réformes pour se rapprocher des standards européens, mais opposé aux sanctions contre la Russie, selon Le Figaro.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "Le Figaro (avec AFP) — Serbie : Radomir Saicic, le candidat des étudiants, élu président dès le premier tour avec 86,6 % des voix",
-          "url": "https://www.lefigaro.fr/international/serbie-la-liste-etudiante-revendique-la-victoire-de-son-candidat-radomir-saicic-a-la-presidentielle-20261227",
-          "date": "2026-12-27"
-        },
-        {
-          "nom": "franceinfo — Le mouvement étudiant revendique la victoire de son candidat Radomir Saicic à la présidentielle serbe",
-          "url": "https://www.franceinfo.fr/monde/europe/le-mouvement-etudiant-revendique-la-victoire-de-son-candidat-radomir-saicic-a-la-presidentielle-serbe_8346332.html",
-          "date": "2026-12-27"
-        }
-      ],
-      "publie_le": "2026-12-27T21:47:00+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-27-serbie-presidentielle.jpg",
-        "legende": "Le Parlement serbe, à Belgrade, en août 2021 (photo d'illustration)",
-        "credit": "Photo : George M. Groutas / Wikimedia Commons",
-        "licence": "CC BY 2.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Parliament%2C_Belgrade_-_Aug_22%2C_2021.jpg",
-        "cadrage": 0.4
-      },
-      "nouveau": false,
-      "edition_id": "2026-12-28-0655",
-      "partie": "monde"
-    },
-    {
       "id": "2026-12-27-cuba-pression-americaine",
       "rubrique": "monde",
       "region": "Amériques",
@@ -2228,55 +2412,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-26-liban-hezbollah-aeroport",
-      "rubrique": "monde",
-      "region": "Moyen-Orient",
-      "importance": 1,
-      "titre": "Liban : le Hezbollah bloque les routes de l'aéroport de Beyrouth après la trêve de Noël",
-      "chapo": "Des partisans du mouvement proche de l'Iran contestent la décision du gouvernement de renvoyer devant une juridiction d'exception l'affaire d'une demi-tonne d'explosifs saisie. Les vols ne sont pas touchés pour l'instant.",
-      "resume": "Pneus en flammes, camions de terre et de décombres en travers de la chaussée : samedi 26 décembre, des partisans du Hezbollah **ont bloqué toutes les routes menant à l'aéroport** de Beyrouth, selon un communiqué des organisateurs de la contestation. Des voyageurs ont rejoint l'aéroport ou en sont repartis à pied, valise à la main, rapportent franceinfo et 20 Minutes.\n\nSelon la chaîne Al-Manar, affiliée au mouvement, les gravats viendraient des frappes aériennes israéliennes qui ont visé son fief de la banlieue sud de Beyrouth au printemps.\n\nLa colère part d'une décision du gouvernement : porter l'affaire de **la saisie d'une demi-tonne d'explosifs** du Hezbollah devant la plus haute juridiction pénale d'exception du Liban. Le mouvement affirme que cette cargaison était destinée à sa lutte contre Israël, dont les forces occupent toujours une partie du sud du pays.\n\nLa contestation a commencé début décembre ; les partisans du Hezbollah avaient déjà bloqué plusieurs fois les principales artères de la capitale. Elle avait été suspendue pour Noël. Selon 20 Minutes, les vols n'étaient pas affectés le 26 décembre.\n\nVendredi 25 décembre, le président libanais Joseph Aoun avait appelé le Hezbollah à « privilégier la raison sur la logique de la force ». Il se dit **ouvert au dialogue**, à condition qu'il se déroule « sans conditions préalables », mais juge les décisions du gouvernement « irrévocables ».",
-      "pour_comprendre": "Le Hezbollah est un mouvement chiite libanais proche du régime iranien. Il est à la fois présent dans la vie politique du Liban et armé.\n\nLe Liban et Israël sont en conflit : les forces israéliennes occupent toujours une partie du sud du pays. C'est dans ce contexte que le gouvernement libanais traite la saisie d'explosifs que le mouvement dit destinés à sa lutte contre Israël.",
-      "citations": [
-        {
-          "texte": "Ce qui se passe dans les rues est inacceptable",
-          "auteur": "Joseph Aoun, président du Liban, vendredi 25 décembre",
-          "source": {
-            "nom": "franceinfo — Après une trêve à Noël, le Hezbollah bloque les accès à l'aéroport de Beyrouth",
-            "url": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html",
-            "date": "2026-12-26"
-          }
-        }
-      ],
-      "candidats": [],
-      "dossiers": [
-        "israel-gaza-liban"
-      ],
-      "sources": [
-        {
-          "nom": "franceinfo — Après une trêve à Noël, le Hezbollah bloque les accès à l'aéroport de Beyrouth",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html",
-          "date": "2026-12-26"
-        },
-        {
-          "nom": "20 Minutes — L'aéroport de Beyrouth à nouveau bloqué par le Hezbollah",
-          "url": "https://www.20minutes.fr/monde/4272154-20261226-liban-apres-treve-noel-hezbollah-bloque-nouveau-aeroport-beyrouth",
-          "date": "2026-12-26"
-        }
-      ],
-      "publie_le": "2026-12-26T16:37:35+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-liban-hezbollah-aeroport.jpg",
-        "legende": "Un Airbus A320 de la compagnie libanaise MEA à l'aéroport de Beyrouth, en 2013 (photo d'illustration)",
-        "credit": "Photo : abdallahh from Montréal, Canada / Wikimedia Commons",
-        "licence": "CC BY 2.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Airbus_A320_of_Middle_East_Airlines_at_Beirut_Rafic_Hariri_International_Airport.jpg"
-      },
-      "nouveau": false,
-      "edition_id": "2026-12-26-1955",
-      "partie": "monde"
-    },
-    {
       "id": "2026-12-26-bangladesh-hasina-retour",
       "rubrique": "monde",
       "region": "Asie",
@@ -2452,46 +2587,6 @@
       "nouveau": false,
       "edition_id": "2026-12-26-1955",
       "partie": "monde"
-    },
-    {
-      "id": "2026-12-26-riner-saint-ouen-guadeloupe",
-      "rubrique": "campagne",
-      "importance": 2,
-      "titre": "Teddy Riner sépare deux hommes dans la rue à Saint-Ouen, avant son premier meeting en Guadeloupe",
-      "chapo": "Une vidéo montre le judoka, candidat à la présidentielle, s'interposer dans une bagarre. Il confirme la scène et se rend samedi 26 décembre en Guadeloupe pour son premier meeting.",
-      "resume": "« Calme-toi. » Vendredi 25 décembre, une vidéo publiée par le blogueur Aqababe montre **Teddy Riner séparer deux hommes** qui se battent dans une rue de Saint-Ouen (Seine-Saint-Denis). Le judoka en ceinture un, l'emmène à l'écart, puis demande : « C'est bon les gars ? », rapportent Le Figaro et 20 Minutes.\n\nSelon le blogueur, les deux hommes lui étaient inconnus. Des internautes ont évoqué une mise en scène ; **le candidat a confirmé que la séquence était réelle**, sur X : « Je ne savais pas que j'étais filmé. »\n\nIl ajoute : « on n'assiste pas à la violence sans rien faire : on calme le jeu, on s'interpose quand il le faut ». Et fixe son cap : « apaiser, réconcilier, rassembler les Français ».\n\nTeddy Riner revient dans la campagne après plusieurs semaines de silence, selon Le Figaro. Il est attendu en Guadeloupe **samedi 26 décembre**, pour son premier meeting. Son slogan : « La France qu'on veut ».",
-      "pour_comprendre": "Teddy Riner, quintuple champion olympique de judo, s'est déclaré candidat à la présidentielle de 2027. Le premier tour aura lieu le 11 avril 2027, le second le 25 avril, selon l'Élysée.",
-      "citations": [
-        {
-          "texte": "Dans mes valeurs, dans mon éducation, sur le tatami comme dans la vie de tous les jours, on n'assiste pas à la violence sans rien faire : on calme le jeu, on s'interpose quand il le faut",
-          "auteur": "Teddy Riner, candidat à la présidentielle, sur X",
-          "source": {
-            "nom": "Le Figaro — « C'est bon les gars ? » : Teddy Riner s'interpose en pleine rue à Saint-Ouen pour stopper une bagarre",
-            "url": "https://www.lefigaro.fr/elections/presidentielles/c-est-bon-les-gars-teddy-riner-s-interpose-en-pleine-rue-a-saint-ouen-pour-stopper-une-bagarre-20261225",
-            "date": "2026-12-25"
-          }
-        }
-      ],
-      "candidats": [
-        "teddy-riner"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "Le Figaro — « C'est bon les gars ? » : Teddy Riner s'interpose en pleine rue à Saint-Ouen pour stopper une bagarre",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/c-est-bon-les-gars-teddy-riner-s-interpose-en-pleine-rue-a-saint-ouen-pour-stopper-une-bagarre-20261225",
-          "date": "2026-12-25"
-        },
-        {
-          "nom": "20 Minutes — Teddy Riner s'interpose dans une bagarre de rue à Saint-Ouen",
-          "url": "https://www.20minutes.fr/arts-stars/insolite/4272110-20261225-savais-filme-teddy-riner-interpose-bagarre-rue-saint-ouen",
-          "date": "2026-12-25"
-        }
-      ],
-      "publie_le": "2026-12-25T17:32:00+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-26-1955",
-      "partie": "presidentielle"
     },
     {
       "id": "2026-12-25-kinshasa-inondations",
@@ -2823,48 +2918,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-24-el-nino-amerique-du-sud",
-      "rubrique": "monde",
-      "region": "Amériques",
-      "importance": 2,
-      "titre": "Pérou, Paraguay, Bolivie : El Niño provoque coulées de boue et inondations meurtrières",
-      "chapo": "Au Pérou, un glissement de terrain a fait au moins 54 morts et 60 disparus. En Bolivie, au moins 25 mineurs piégés par une crue ont été secourus.",
-      "resume": "Lundi 21 décembre, dans la région de Puno, au sud-est du Pérou, une coulée de boue et de pierres a détruit 19 maisons et 2 kilomètres de route, puis recouvert des véhicules, dont deux bus, selon la BBC. **Au moins 54 personnes sont mortes et 60 sont portées disparues**, d'après le dernier bilan des autorités régionales, mercredi 23 décembre.\n\nDes proches fouillent la boue à la pioche et à la pelle. Un vendeur de 54 ans, Juan Vasquez, raconte à l'AFP avoir sauté par la fenêtre de son bus dans la boue. La présidente Keiko Fujimori a renoncé à un voyage aux États-Unis pour diriger les secours.\n\nAu Paraguay, le président Pedro Alliana a déclaré mercredi 23 décembre **une catastrophe climatique nationale pour 120 jours**. Plus de 200 000 personnes ont dû quitter leur domicile ou risquent l'évacuation, dont environ 70 000 à Asunción, selon Al Jazeera, d'après l'agence nationale d'urgence.\n\nEn Bolivie, selon Le Figaro, **au moins 25 mineurs** piégés mardi 22 décembre dans une mine d'or de Mapiri, à environ 300 kilomètres de La Paz, ont été secourus. Al Jazeera évoquait mercredi 34 mineurs bloqués sous terre dans la mine de San Lorenzo de Luriacani, au nord de La Paz : les articles lus ne disent pas s'il s'agit du même site.\n\nL'El Niño de 2026 est le plus fort depuis des décennies, voire des siècles, selon la BBC. Plus de 100 glissements de terrain ont eu lieu en 2026 dans les zones de montagne du Pérou ; l'un d'eux avait tué 25 personnes à Huancavelica dans la semaine du 14 décembre.",
-      "pour_comprendre": "El Niño est un phénomène climatique naturel : l'eau du Pacifique se réchauffe et les pluies changent. Il atteint en général son maximum en hiver dans l'hémisphère Nord ; Al Jazeera note que les fortes pluies arrivent avant ce pic.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "BBC — Peru landslide death toll jumps as rescue efforts continue",
-          "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo",
-          "date": "2026-12-24"
-        },
-        {
-          "nom": "Al Jazeera — Record El Nino unleashes deadly South American floods ahead of holidays",
-          "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays",
-          "date": "2026-12-23"
-        },
-        {
-          "nom": "Le Figaro — Bolivie : au moins 25 mineurs secourus après l'inondation d'une mine d'or",
-          "url": "https://www.lefigaro.fr/international/bolivie-au-moins-25-mineurs-secourus-apres-l-inondation-d-une-mine-d-or-20261224",
-          "date": "2026-12-24"
-        }
-      ],
-      "publie_le": "2026-12-24T04:45:00+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-24-el-nino-amerique-du-sud.jpg",
-        "legende": "Puno, dans les Andes péruviennes, en 2015 (photo d'illustration, région touchée par le glissement)",
-        "credit": "Photo : Diego Delso / Wikimedia Commons",
-        "licence": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Vista_de_Puno_y_el_Titicaca%2C_Per%C3%BA%2C_2015-08-01%2C_DD_53-54_PAN.JPG"
-      },
-      "nouveau": false,
-      "edition_id": "2026-12-24-1155",
-      "partie": "monde"
-    },
-    {
       "id": "2026-12-24-usa-chine-treve-commerciale",
       "rubrique": "monde",
       "region": "Monde",
@@ -3046,46 +3099,6 @@
       "nouveau": false,
       "edition_id": "2026-12-24-1155",
       "partie": "presidentielle"
-    },
-    {
-      "id": "2026-12-22-cuba-exercices-militaires",
-      "rubrique": "monde",
-      "region": "Amériques",
-      "importance": 2,
-      "titre": "Cuba : les États-Unis annoncent des exercices militaires près de la base de Guantánamo",
-      "chapo": "Le commandement américain parle d'entraînements maritimes et amphibies dans les Caraïbes, alors que les tensions montent avec La Havane.",
-      "resume": "Mardi 22 décembre, les forces américaines **mènent des exercices d'entraînement maritime et amphibie** dans les Caraïbes, « y compris à proximité de la base navale américaine de Guantánamo à Cuba », selon le commandement militaire américain pour la région (Southcom).\n\nCes manœuvres arrivent après les propos de Donald Trump. Vendredi 18 décembre, il a dit que « quelque chose de très spectaculaire et de positif » se produirait à Cuba dans les deux ans, « ou peut-être plus vite ».\n\nSamedi 19 décembre, le président cubain Miguel Díaz-Canel a promis « l'enfer sur terre » à tout agresseur éventuel.\n\nDepuis janvier, Cuba subit un **quasi-blocus pétrolier** américain, qui a paralysé le tourisme et les mines. Washington a aussi pris de nouvelles sanctions contre des dirigeants cubains. Plusieurs médias américains disent que l'administration Trump pousserait ces dirigeants à l'exil, selon l'AFP.",
-      "pour_comprendre": "Les États-Unis et Cuba s'opposent depuis la révolution de 1959. Les États-Unis gardent une base navale à Guantánamo, sur l'île, depuis plus d'un siècle. La pression a augmenté en 2026 après la capture du président vénézuélien Nicolas Maduro, grand allié de La Havane.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [
-        "cuba-venezuela",
-        "etats-unis-trump"
-      ],
-      "sources": [
-        {
-          "nom": "franceinfo — Les Etats-Unis annoncent mener des exercices militaires près de Cuba",
-          "url": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-annoncent-mener-des-exercices-militaires-pres-de-cuba_8340509.html",
-          "date": "2026-12-22"
-        },
-        {
-          "nom": "Le Figaro (AFP) — Washington annonce des exercices militaires à proximité de Cuba",
-          "url": "https://www.lefigaro.fr/international/washington-annonce-des-exercices-militaires-a-proximite-de-cuba-dans-un-contexte-de-tensions-croissantes-20261222",
-          "date": "2026-12-22"
-        }
-      ],
-      "publie_le": "2026-12-22T18:28:00+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-22-cuba-exercices-militaires.jpg",
-        "legende": "Un exercice amphibie du navire USS Iwo Jima dans les Caraïbes, le 6 décembre 2025 (photo d'illustration)",
-        "credit": "Photo : U.S. Navy Amphibious-Squadron-8 by Seaman Andrew Eggert / Wikimedia Commons",
-        "licence": "domaine public",
-        "page": "https://commons.wikimedia.org/wiki/File:USS_Iwo_Jima_Conducts_Amphibious_Assault_Exercise_(9454512).jpg"
-      },
-      "nouveau": false,
-      "edition_id": "2026-12-22-1955",
-      "partie": "monde"
     },
     {
       "id": "2026-12-22-ukraine-cessez-le-feu-fetes",
@@ -3771,46 +3784,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-15-arnault-plaintes-diffamation",
-      "rubrique": "coulisses",
-      "importance": 2,
-      "titre": "Mort de Quentin Deranque : le député LFI Raphaël Arnault porte plainte en diffamation contre Jordan Bardella et Marion Maréchal",
-      "chapo": "Le député insoumis, qui n'est à ce jour poursuivi dans aucune procédure sur la mort du militant identitaire, reproche aux deux responsables d'extrême droite des accusations qu'il juge calomnieuses.",
-      "resume": "Selon l'AFP, reprise par Le Figaro, Raphaël Arnault, député La France insoumise du Vaucluse et cofondateur de la Jeune Garde, a déposé vendredi 11 décembre deux plaintes avec constitution de partie civile pour diffamation contre Jordan Bardella, président du RN, et Marion Maréchal. Elles ont été remises au doyen des juges d'instruction du tribunal judiciaire de Paris, précise son avocate, Me Chirinne Ardakani.\n\nElle reproche à Jordan Bardella d'avoir désigné, le 7 décembre au journal de 20 heures de France 2, le député comme « le chef d'une milice qui organise des assassinats politiques ». Marion Maréchal aurait affirmé le lendemain sur LCI qu'il « savait » et « s'est félicité de cette agression », et appelé à ce qu'il soit « harcelé médiatiquement ». Les réponses des deux responsables ne figurent pas dans les articles consultés.\n\nQuentin Deranque, militant identitaire, a été lynché le 12 février près de Sciences Po Lyon et est mort le 14 février. Selon Le Figaro, Raphaël Arnault n'était pas présent mais avait été informé par des messages dans des boucles Signal de collaborateurs impliqués ; il a déclaré le 8 décembre n'être « responsable de rien ». Entendu librement le 29 octobre par la sous-direction antiterroriste, il ne fait à ce jour l'objet d'aucune poursuite. Deux de ses anciens collaborateurs, anciens cadres de la Jeune Garde (dissoute le 12 juin 2025), ont été mis en examen pour meurtre ou complicité et écroués.",
-      "pour_comprendre": "Une plainte **avec constitution de partie civile** permet à une personne qui s'estime victime de saisir directement un juge d'instruction pour qu'il enquête. Elle ne prouve pas que les faits sont établis : c'est au juge de décider de la suite. Les personnes visées sont présumées innocentes. La **diffamation** est une accusation qui porte atteinte à l'honneur d'une personne.",
-      "citations": [
-        {
-          "texte": "Ces accusations sont d'une extrême gravité et relèvent de la pure calomnie.",
-          "auteur": "Me Chirinne Ardakani, avocate de Raphaël Arnault",
-          "source": {
-            "nom": "Le Figaro (AFP) — Mort de Quentin Deranque : le député LFI Raphaël Arnault dépose plainte en diffamation contre Jordan Bardella et Marion Maréchal",
-            "url": "https://www.lefigaro.fr/faits-divers/mort-de-quentin-deranque-le-depute-lfi-raphael-arnault-depose-plainte-en-diffamation-contre-jordan-bardella-et-marion-marechal-20261215",
-            "date": "2026-12-15"
-          }
-        }
-      ],
-      "candidats": [
-        "jordan-bardella"
-      ],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "Le Figaro (AFP) — Mort de Quentin Deranque : le député LFI Raphaël Arnault dépose plainte en diffamation contre Jordan Bardella et Marion Maréchal",
-          "url": "https://www.lefigaro.fr/faits-divers/mort-de-quentin-deranque-le-depute-lfi-raphael-arnault-depose-plainte-en-diffamation-contre-jordan-bardella-et-marion-marechal-20261215",
-          "date": "2026-12-15"
-        },
-        {
-          "nom": "Le Monde — Raphaël Arnault dépose deux plaintes en diffamation contre Jordan Bardella et Marion Maréchal",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/15/raphael-arnault-depose-deux-plaintes-en-diffamation-contre-jordan-bardella-et-marion-marechal-apres-leurs-accusations-autour-de-la-mort-de-quentin-deranque_6821867_823448.html",
-          "date": "2026-12-15"
-        }
-      ],
-      "publie_le": "2026-12-15T16:50:22+01:00",
-      "nouveau": false,
-      "edition_id": "2026-12-15-1955",
-      "partie": "presidentielle"
-    },
-    {
       "id": "2026-12-13-meetings-lisnard-melenchon",
       "rubrique": "discours",
       "importance": 2,
@@ -3932,18 +3905,19 @@
   ],
   "onglets": {
     "monde": [
+      "2027-01-02-iran-golfe-petroliers",
+      "2027-01-02-colombie-bombardement-guajira",
       "2027-01-02-iran-nouvelles-frappes",
+      "2027-01-02-congres-democrates-guerre-iran",
+      "2027-01-02-grece-reseaux-sociaux-15-ans",
       "2027-01-01-ukraine-treve-violations",
       "2026-12-31-cachemire-avalanche-gurez",
       "2026-12-28-cuba-frappes-americaines",
       "2027-01-01-ue-gnl-russe-interdit",
-      "2027-01-01-canada-droits-douane-auto",
-      "2026-12-31-panama-martinelli-condamne",
-      "2026-12-31-ukraine-treve-nouvel-an",
-      "2026-12-31-ukraine-echange-350-prisonniers",
-      "2026-12-31-iran-nouvelles-frappes"
+      "2027-01-01-canada-droits-douane-auto"
     ],
     "monde/Moyen-Orient": [
+      "2027-01-02-iran-golfe-petroliers",
       "2027-01-02-iran-nouvelles-frappes",
       "2026-12-31-iran-nouvelles-frappes",
       "2026-12-31-finul-fin-mandat-guterres",
@@ -3952,10 +3926,58 @@
       "2026-12-30-irak-al-awja-retour",
       "2026-12-29-gaza-bilan-75000",
       "2026-12-27-liban-frappe-chef-hezbollah",
-      "2026-12-27-israel-manifestation-netanyahou",
-      "2026-12-26-liban-hezbollah-aeroport"
+      "2026-12-27-israel-manifestation-netanyahou"
+    ],
+    "monde/Amériques": [
+      "2027-01-02-colombie-bombardement-guajira",
+      "2027-01-02-congres-democrates-guerre-iran",
+      "2026-12-28-cuba-frappes-americaines",
+      "2027-01-01-canada-droits-douane-auto",
+      "2026-12-31-panama-martinelli-condamne",
+      "2026-12-27-cuba-pression-americaine",
+      "2026-12-26-bresil-incendie-retraite",
+      "2026-12-26-el-nino-bilans",
+      "2026-12-25-cuba-trump-intervention",
+      "2026-12-25-venezuela-seisme-bilan"
+    ],
+    "presidentielle": [
+      "2027-01-02-campagne-reprise-voeux",
+      "2027-01-02-remaniement-fin-fevrier",
+      "2027-01-01-lecornu-guyane-quinquennat",
+      "2027-01-01-hollande-glucksmann-vallaud",
+      "2026-12-31-cyberattaque-permis-france-titres",
+      "2026-12-31-macron-derniers-voeux",
+      "2026-12-31-le-pen-financement-campagne",
+      "2026-12-31-roubache-demission",
+      "2026-12-30-budget-2027-conseil-constitutionnel",
+      "2026-12-30-cyberattaque-assemblee"
+    ],
+    "presidentielle/campagne": [
+      "2027-01-02-campagne-reprise-voeux",
+      "2026-12-30-lisnard-mauvaise-passe",
+      "2026-12-30-parrainages-maire-dordogne",
+      "2026-12-28-cuba-reactions-candidats",
+      "2026-12-29-lisnard-demission-knafo",
+      "2026-12-29-parrainages-glucksmann-retailleau",
+      "2026-12-28-melenchon-cuba",
+      "2026-12-27-glucksmann-menace-russe",
+      "2026-12-27-riner-meeting-guadeloupe",
+      "2026-12-26-glucksmann-hollande-videos-ia"
+    ],
+    "presidentielle/coulisses": [
+      "2027-01-02-remaniement-fin-fevrier",
+      "2027-01-01-lecornu-guyane-quinquennat",
+      "2027-01-01-hollande-glucksmann-vallaud",
+      "2026-12-31-cyberattaque-permis-france-titres",
+      "2026-12-31-le-pen-financement-campagne",
+      "2026-12-31-roubache-demission",
+      "2026-12-30-budget-2027-conseil-constitutionnel",
+      "2026-12-30-cyberattaque-assemblee",
+      "2026-12-17-bayrou-relaxe-appel",
+      "2026-12-14-le-pen-cassation-qpc"
     ],
     "monde/Europe": [
+      "2027-01-02-grece-reseaux-sociaux-15-ans",
       "2027-01-01-ukraine-treve-violations",
       "2027-01-01-ue-gnl-russe-interdit",
       "2026-12-31-ukraine-treve-nouvel-an",
@@ -3964,8 +3986,7 @@
       "2026-12-30-ukraine-coupure-mineurs",
       "2026-12-29-espagne-feijoo-gouvernement",
       "2026-12-28-finlande-missile-kh101",
-      "2026-12-28-allemagne-leverkusen-immeuble",
-      "2026-12-27-serbie-presidentielle"
+      "2026-12-28-allemagne-leverkusen-immeuble"
     ],
     "monde/Asie": [
       "2026-12-31-cachemire-avalanche-gurez",
@@ -3978,42 +3999,6 @@
       "2026-12-18-inde-mine-charbon",
       "2026-12-18-sydney-rapport-bondi",
       "2026-12-16-ue-inde-accord-libre-echange"
-    ],
-    "monde/Amériques": [
-      "2026-12-28-cuba-frappes-americaines",
-      "2027-01-01-canada-droits-douane-auto",
-      "2026-12-31-panama-martinelli-condamne",
-      "2026-12-27-cuba-pression-americaine",
-      "2026-12-26-bresil-incendie-retraite",
-      "2026-12-26-el-nino-bilans",
-      "2026-12-25-cuba-trump-intervention",
-      "2026-12-25-venezuela-seisme-bilan",
-      "2026-12-24-el-nino-amerique-du-sud",
-      "2026-12-22-cuba-exercices-militaires"
-    ],
-    "presidentielle": [
-      "2027-01-01-lecornu-guyane-quinquennat",
-      "2027-01-01-hollande-glucksmann-vallaud",
-      "2026-12-31-cyberattaque-permis-france-titres",
-      "2026-12-31-macron-derniers-voeux",
-      "2026-12-31-le-pen-financement-campagne",
-      "2026-12-31-roubache-demission",
-      "2026-12-30-budget-2027-conseil-constitutionnel",
-      "2026-12-30-cyberattaque-assemblee",
-      "2026-12-30-lisnard-mauvaise-passe",
-      "2026-12-30-parrainages-maire-dordogne"
-    ],
-    "presidentielle/coulisses": [
-      "2027-01-01-lecornu-guyane-quinquennat",
-      "2027-01-01-hollande-glucksmann-vallaud",
-      "2026-12-31-cyberattaque-permis-france-titres",
-      "2026-12-31-le-pen-financement-campagne",
-      "2026-12-31-roubache-demission",
-      "2026-12-30-budget-2027-conseil-constitutionnel",
-      "2026-12-30-cyberattaque-assemblee",
-      "2026-12-17-bayrou-relaxe-appel",
-      "2026-12-14-le-pen-cassation-qpc",
-      "2026-12-15-arnault-plaintes-diffamation"
     ],
     "presidentielle/discours": [
       "2026-12-31-macron-derniers-voeux",
@@ -4041,18 +4026,6 @@
       "2026-12-23-kenya-ebola-fin-epidemie",
       "2026-12-21-soudan-nyala-drone",
       "2026-12-20-soudan-nyala-drones"
-    ],
-    "presidentielle/campagne": [
-      "2026-12-30-lisnard-mauvaise-passe",
-      "2026-12-30-parrainages-maire-dordogne",
-      "2026-12-28-cuba-reactions-candidats",
-      "2026-12-29-lisnard-demission-knafo",
-      "2026-12-29-parrainages-glucksmann-retailleau",
-      "2026-12-28-melenchon-cuba",
-      "2026-12-27-glucksmann-menace-russe",
-      "2026-12-27-riner-meeting-guadeloupe",
-      "2026-12-26-glucksmann-hollande-videos-ia",
-      "2026-12-26-riner-saint-ouen-guadeloupe"
     ],
     "monde/Monde": [
       "2026-12-30-ue-deforestation-entree-vigueur",
