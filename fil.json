@@ -1,9 +1,95 @@
 {
   "schema_version": 1,
-  "genere_le": "2027-01-01T19:33:46+01:00",
+  "genere_le": "2027-01-02T06:31:46+01:00",
   "fenetre_jours": null,
   "max_par_onglet": 10,
   "articles": [
+    {
+      "id": "2027-01-02-iran-nouvelles-frappes",
+      "rubrique": "monde",
+      "region": "Moyen-Orient",
+      "importance": 1,
+      "titre": "Iran : les États-Unis et Israël reprennent leurs frappes, Téhéran riposte par des missiles",
+      "chapo": "Dans la nuit du vendredi 1er au samedi 2 janvier, de nouvelles explosions ont été signalées dans plusieurs villes iraniennes. L'Iran a tiré des missiles vers Israël et des pays du Golfe.",
+      "resume": "Des explosions ont secoué **Téhéran, Machhad et Ispahan** dans la nuit du vendredi 1er au samedi 2 janvier. Un journaliste de l'AFP présent dans la capitale iranienne rapporte que le souffle des déflagrations a fait trembler les fenêtres des immeubles.\n\nL'armée israélienne a confirmé une **« opération conjointe » avec les États-Unis**, baptisée « True Alliance ». Le commandement central américain a indiqué que l'attaque était toujours en cours et qu'une bombe GBU-43/B, surnommée « mère de toutes les bombes », avait été utilisée.\n\nL'Iran a répliqué par des tirs de missiles. Les sirènes ont retenti dans tout Israël : le service de secours Magen David Adom dit avoir soigné 40 personnes, surtout pour des blessures légères. L'Arabie saoudite affirme avoir abattu cinq missiles balistiques iraniens.\n\nSelon l'agence iranienne Tasnim, Saïd Jalili, conseiller du guide suprême, a été tué avec son épouse et son fils. Fox News et Axios rapportent, sans nom de source officielle, qu'Israël a tenté de tuer le guide suprême Mojtaba Khamenei à Machhad ; aucun des deux gouvernements ne l'a confirmé.\n\nL'agence iranienne Fars fait état de **deux morts et vingt blessés à Machhad**, dont un garçon de deux ans. Ces bilans ne sont pas vérifiés de façon indépendante.\n\nLe Royaume-Uni a retiré temporairement son personnel d'Iran vendredi 1er janvier. Selon Downing Street, Andy Burnham a demandé à Donald Trump d'envisager « toutes les alternatives à une action militaire ».\n\nLes ministres des Affaires étrangères du Pakistan, d'Égypte, d'Arabie saoudite, du Qatar et de Turquie doivent se rendre à Téhéran dimanche 3 janvier ; la tenue de cette visite est incertaine, selon Al Jazeera.",
+      "pour_comprendre": "La guerre a commencé le **28 février 2026**, quand les États-Unis et Israël ont attaqué l'Iran et tué le guide suprême Ali Khamenei. Son fils Mojtaba lui a succédé. Un cessez-le-feu a suivi en avril, puis Donald Trump l'a déclaré caduc le 8 juillet, selon Al Jazeera.\n\nLe détroit d'Ormuz, par où passe environ un cinquième du pétrole et du gaz naturel liquéfié mondiaux, reste au cœur des craintes : le baril de Brent a fini à 90,33 dollars jeudi 31 décembre, en hausse de 7,1 %. Les marchés pétroliers rouvrent dimanche 3 janvier.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [
+        "guerre-iran"
+      ],
+      "sources": [
+        {
+          "nom": "Al Jazeera — US and Israel attack Iran again: What we know so far",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+          "date": "2027-01-02"
+        },
+        {
+          "nom": "20 Minutes — Les États-Unis et Israël lancent une nouvelle série de frappes en Iran",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4273044-20270102-guerre-moyen-orient-etats-unis-israel-lancent-nouvelle-serie-frappes-contre-iran",
+          "date": "2027-01-02"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Frappes en Iran : Washington a utilisé la « mère de toutes les bombes » contre Téhéran",
+          "url": "https://www.lefigaro.fr/international/frappes-en-iran-washington-a-utilise-la-mere-de-toutes-les-bombes-contre-teheran-20270102",
+          "date": "2027-01-02"
+        }
+      ],
+      "publie_le": "2027-01-02T05:35:00+01:00",
+      "image": {
+        "type": "photo",
+        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2027-01-02-iran-nouvelles-frappes.jpg",
+        "legende": "Le nord de Téhéran, en 2012 (photo d'illustration)",
+        "credit": "Photo : ninara / Wikimedia Commons",
+        "licence": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Northern_Tehran_skyline.jpg",
+        "cadrage": 0.5
+      },
+      "nouveau": true,
+      "edition_id": "2027-01-02-0655",
+      "partie": "monde"
+    },
+    {
+      "id": "2027-01-01-ukraine-treve-violations",
+      "rubrique": "monde",
+      "region": "Europe",
+      "importance": 2,
+      "titre": "Ukraine : la trêve du Nouvel An est terminée, alerte aux missiles à Kiev",
+      "chapo": "Le cessez-le-feu de 48 heures a pris fin vendredi 1er janvier à 23 h 01, heure de Kiev. Les deux camps s'accusent de milliers de violations ; l'Ukraine dénombre six civils tués.",
+      "resume": "La trêve du Nouvel An **s'est achevée vendredi 1er janvier à 23 h 01**, heure de Kiev. Quelques secondes avant, une alerte aérienne rouge, qui signale un risque de frappes de missiles, avait retenti dans la capitale, ont constaté des journalistes de l'AFP.\n\nL'état-major ukrainien a recensé **plus de 5 000 violations russes** et fait état de **six civils tués et quinze blessés**. Dans les dernières 24 heures de la trêve, il dit avoir noté 44 combats et 4 624 drones russes.\n\nMoscou accuse de son côté Kiev de violations : 420 d'abord, puis 4 007. Ces bilans viennent de chaque camp et ne sont pas vérifiés de façon indépendante.\n\nLe commandement américain en Europe (EUCOM) a qualifié la trêve d'« étape notable », en relevant qu'il n'y avait pas eu de frappes majeures à longue portée depuis son début.\n\nAprès la fin de la trêve de Noël, la Russie avait frappé Kiev avec des missiles balistiques. Une troisième trêve est prévue autour du Noël orthodoxe ; Al Jazeera la situe du 5 au 7 janvier.",
+      "pour_comprendre": "Depuis l'invasion russe de février 2022, la guerre dure depuis bientôt cinq ans. Sous médiation américaine, les deux camps ont convenu de trois courtes trêves pour les fêtes : Noël, Nouvel An et Noël orthodoxe.",
+      "citations": [],
+      "candidats": [],
+      "dossiers": [],
+      "sources": [
+        {
+          "nom": "Al Jazeera — Missile alerts issued across Ukraine after New Year ceasefire ends",
+          "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "Le Figaro (avec AFP) — Ukraine : la trêve du Nouvel an avec la Russie terminée, alerte aux missiles à Kiev",
+          "url": "https://www.lefigaro.fr/international/ukraine-la-treve-du-nouvel-an-terminee-alerte-aux-missiles-a-kiev-20270101",
+          "date": "2027-01-01"
+        },
+        {
+          "nom": "20 Minutes — Fin du GNL russe en Europe, Moscou et Kiev s'accusent de violer la trêve",
+          "url": "https://www.20minutes.fr/monde/ukraine/4273031-20270101-guerre-ukraine-fin-gnl-russe-europe-finlande-pointe-ennemi-moscou-kiev-accusent-treve",
+          "date": "2027-01-01"
+        }
+      ],
+      "publie_le": "2027-01-01T23:01:00+01:00",
+      "image": {
+        "type": "carte",
+        "lieu": "Kharkiv, Ukraine",
+        "lat": 49.99,
+        "lon": 36.23,
+        "zoom": 7
+      },
+      "nouveau": false,
+      "edition_id": "2027-01-02-0655",
+      "partie": "monde"
+    },
     {
       "id": "2026-12-31-cachemire-avalanche-gurez",
       "rubrique": "monde",
@@ -57,14 +143,14 @@
         "zoom": 8
       },
       "nouveau": false,
-      "edition_id": "2027-01-01-1955",
+      "edition_id": "2027-01-02-0655",
       "partie": "monde"
     },
     {
       "id": "2026-12-28-cuba-frappes-americaines",
       "rubrique": "monde",
       "region": "Amériques",
-      "importance": 1,
+      "importance": 2,
       "titre": "Cuba reconnaît fabriquer des drones « défensifs » sur le site bombardé par les États-Unis",
       "chapo": "Vendredi 1er janvier, le directeur d'un complexe militaire de La Havane a dit que 20 à 30 drones aériens et une cinquantaine de drones navals y étaient en préparation. Washington y voit des drones d'attaque.",
       "resume": "Vendredi 1er janvier, l'AFP et d'autres médias ont visité l'entreprise militaire Granma, dans le quartier Casablanca de La Havane, bombardée lundi 28 décembre. Son directeur, le capitaine Lazaro Hernandez Gomez, a reconnu que **Cuba y fabriquait des drones « aériens » et « navals »**, à vocation défensive.\n\n« Il y avait entre 20 et 30 drones aériens, sur lesquels nous étions en train de travailler. Et pour les drones navals, autour de 50 », a-t-il dit. Il insiste : « Nous ne travaillons pas avec un armement offensif ». Selon lui, le site a été touché par **16 bombes** ; Donald Trump avait parlé de 32 bombes guidées lancées contre Cuba le jour de l'attaque.\n\nLes militaires ont montré à la presse la carcasse d'un drone naval, un drone aérien légèrement endommagé et des fragments de matériel, rapporte Le Figaro (avec l'AFP).\n\nCôté américain, Donald Trump affirme que le site « construisait, assemblait et testait divers drones d'attaque ». L'ambassadeur américain à l'ONU, Mike Waltz, dit que ce programme menaçait des sites sensibles de Floride, dont deux centrales nucléaires, selon franceinfo. La CIA estime que **ces drones ne pouvaient pas atteindre le territoire américain**, selon CNN et CBS, cités par Le Figaro.\n\nLe président cubain, Miguel Díaz-Canel, a dit jeudi 31 décembre sur X croire à un « dialogue respectueux » avec les États-Unis, tout en affirmant la « ferme détermination » de Cuba à défendre la patrie. Le même jour, l'ancien président Raul Castro avait assuré que l'île pouvait « surmonter tous les obstacles ».",
@@ -181,7 +267,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:Boats_in_Havana_Harbor%2C_Cuba.jpg"
       },
       "nouveau": false,
-      "edition_id": "2027-01-01-1955",
+      "edition_id": "2027-01-02-0655",
       "partie": "monde"
     },
     {
@@ -218,55 +304,9 @@
         }
       ],
       "publie_le": "2027-01-01T12:19:00+01:00",
-      "nouveau": true,
-      "edition_id": "2027-01-01-1955",
-      "partie": "presidentielle"
-    },
-    {
-      "id": "2027-01-01-ukraine-treve-violations",
-      "rubrique": "monde",
-      "region": "Europe",
-      "importance": 2,
-      "titre": "Ukraine : la trêve du Nouvel An tient globalement, mais six civils ont été tués selon Kiev",
-      "chapo": "Le cessez-le-feu de 48 heures, entré en vigueur mercredi 30 décembre au soir, est fragile : l'armée ukrainienne recense 5 726 violations russes, Moscou en dénonce 420 côté ukrainien.",
-      "resume": "Vendredi 1er janvier à 8 heures, l'état-major ukrainien avait recensé **5 726 violations russes** de la trêve : 4 681 frappes de drones, 990 bombardements et 55 assauts. Elles ont fait **six morts civils et quinze blessés**, selon Kiev.\n\nLe ministère russe de la Défense avait fait état, jeudi 31 décembre, d'une baisse d'intensité des tirs, tout en accusant Kiev de « 420 violations » (artillerie et drones).\n\nÀ Kharkiv, selon le maire, deux frappes de drones ont tué un enfant dans une voiture jeudi 31 décembre et blessé son père et son autre enfant.\n\nJeudi 31 décembre aussi, un échange de prisonniers de guerre, « 350 pour 350 », a eu lieu, selon le ministère russe de la Défense. C'est la dernière étape d'un accord de novembre portant sur 3 404 personnes. Selon Kiev, 500 prisonniers de chaque camp pourraient encore être échangés vers le 7 janvier.\n\nLa trêve doit durer jusqu'au soir du vendredi 1er janvier. **Un troisième cessez-le-feu est prévu du 6 au 8 janvier**, pour le Noël orthodoxe.\n\nDans ses vœux, le président ukrainien Volodymyr Zelensky a comparé son pays à « une lionne blessée » qui se bat. Le commandant en chef de l'armée, Mykhaïlo Drapaty, a résumé : « Nous entrons dans l'année 2027 sans illusion ».",
-      "pour_comprendre": "Depuis l'invasion russe de février 2022, la guerre dure depuis bientôt cinq ans. Les deux camps ont convenu de courtes trêves pour les fêtes. Les bilans de violations viennent chacun d'un camp et ne sont pas vérifiés de façon indépendante.",
-      "citations": [
-        {
-          "texte": "Nous entrons dans l'année 2027 sans illusion",
-          "auteur": "Mykhaïlo Drapaty, commandant en chef de l'armée ukrainienne",
-          "source": {
-            "nom": "Le Figaro (avec AFP) — Ukraine : six morts civils déplorés, une trêve du Nouvel an fragile",
-            "url": "https://www.lefigaro.fr/international/ukraine-six-civils-tues-pendant-la-treve-en-raison-de-violations-commises-par-la-russie-20270101",
-            "date": "2027-01-01"
-          }
-        }
-      ],
-      "candidats": [],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "Le Figaro (avec AFP) — Ukraine : six morts civils déplorés, une trêve du Nouvel an fragile",
-          "url": "https://www.lefigaro.fr/international/ukraine-six-civils-tues-pendant-la-treve-en-raison-de-violations-commises-par-la-russie-20270101",
-          "date": "2027-01-01"
-        },
-        {
-          "nom": "franceinfo — En Ukraine, au moins six personnes ont été tuées lors de violations par Moscou de la trêve de Nouvel An, dénonce l'armée",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-trois-personnes-tuees-lors-de-violations-par-moscou-de-la-treve-de-nouvel-an-selon-kiev_8352242.html",
-          "date": "2027-01-01"
-        }
-      ],
-      "publie_le": "2027-01-01T11:30:00+01:00",
-      "image": {
-        "type": "carte",
-        "lieu": "Kharkiv, Ukraine",
-        "lat": 49.99,
-        "lon": 36.23,
-        "zoom": 7
-      },
       "nouveau": false,
-      "edition_id": "2027-01-01-1955",
-      "partie": "monde"
+      "edition_id": "2027-01-02-0655",
+      "partie": "presidentielle"
     },
     {
       "id": "2027-01-01-hollande-glucksmann-vallaud",
@@ -306,7 +346,7 @@
       ],
       "publie_le": "2027-01-01T10:10:00+01:00",
       "nouveau": false,
-      "edition_id": "2027-01-01-1955",
+      "edition_id": "2027-01-02-0655",
       "partie": "presidentielle"
     },
     {
@@ -344,7 +384,7 @@
       ],
       "publie_le": "2027-01-01T00:44:44+01:00",
       "nouveau": false,
-      "edition_id": "2027-01-01-1955",
+      "edition_id": "2027-01-02-0655",
       "partie": "presidentielle"
     },
     {
@@ -382,8 +422,8 @@
         "licence": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:07647_NOR_Hammerfest_Melkoya_LNG_Terminal_V-P.jpg"
       },
-      "nouveau": true,
-      "edition_id": "2027-01-01-1955",
+      "nouveau": false,
+      "edition_id": "2027-01-02-0655",
       "partie": "monde"
     },
     {
@@ -467,7 +507,7 @@
       ],
       "publie_le": "2026-12-31T20:56:52+01:00",
       "nouveau": false,
-      "edition_id": "2027-01-01-1955",
+      "edition_id": "2027-01-02-0655",
       "partie": "presidentielle"
     },
     {
@@ -587,7 +627,7 @@
       ],
       "publie_le": "2026-12-31T14:00:00+01:00",
       "nouveau": false,
-      "edition_id": "2027-01-01-1955",
+      "edition_id": "2027-01-02-0655",
       "partie": "presidentielle"
     },
     {
@@ -2275,43 +2315,6 @@
       "partie": "monde"
     },
     {
-      "id": "2026-12-26-riyad-missile-houthi",
-      "rubrique": "monde",
-      "region": "Moyen-Orient",
-      "importance": 2,
-      "titre": "Arabie saoudite : deux femmes tuées à Riyad par des débris d'un missile houthi intercepté",
-      "chapo": "La Défense civile saoudienne compte aussi 24 blessés. C'est la première attaque meurtrière dans la capitale depuis octobre.",
-      "resume": "Samedi 26 décembre, **deux femmes ont été tuées à Riyad**, l'une égyptienne et l'autre syrienne, par la chute de débris, après l'interception d'un missile tiré par les Houthis du Yémen. La Défense civile saoudienne compte aussi **24 blessés**, dont huit Saoudiens, et des dégâts matériels.\n\nSelon Le Figaro, qui reprend l'AFP, c'est la première attaque meurtrière dans la capitale saoudienne depuis la frappe du mouvement contre l'aéroport en octobre, qui avait fait 14 morts.\n\nLes Houthis disent de leur côté avoir visé deux centrales électriques de Riyad, rapporte Al Jazeera. Leur porte-parole militaire, Yahya Saree, a averti qu'ils continueraient tant que l'Arabie saoudite n'aurait pas cessé ses attaques au Yémen ni levé les restrictions sur les ports qu'ils contrôlent.\n\nAu Yémen, les combats se sont intensifiés. Selon un porte-parole du gouvernement yéménite, cité par Al Jazeera, une attaque houthie contre une école de Taïz qui abritait des déplacés a fait **sept morts et 60 blessés**. Les agences de l'ONU estiment que la reprise des combats a déplacé environ 440 000 personnes.",
-      "pour_comprendre": "Les Houthis sont un mouvement yéménite proche de l'Iran. Ils contrôlent Sanaa, la capitale du Yémen, depuis 2014, et combattent le gouvernement reconnu par la communauté internationale, que soutient l'Arabie saoudite.\n\nUne trêve conclue en avril 2022 avait apporté un calme relatif ; les combats ont repris en juillet, selon Al Jazeera.",
-      "citations": [],
-      "candidats": [],
-      "dossiers": [],
-      "sources": [
-        {
-          "nom": "Le Figaro (avec AFP) — Arabie saoudite : deux femmes tuées et 24 personnes blessées à Riyad suite à l'interception d'un missile houthi",
-          "url": "https://www.lefigaro.fr/flash-actu/arabie-saoudite-deux-femmes-tuees-et-24-personnes-blessees-a-riyad-suite-a-l-interception-d-un-missile-houthi-20261226",
-          "date": "2026-12-26"
-        },
-        {
-          "nom": "Al Jazeera — Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-          "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies",
-          "date": "2026-12-26"
-        }
-      ],
-      "publie_le": "2026-12-26T16:02:15+01:00",
-      "image": {
-        "type": "photo",
-        "url": "https://raw.githubusercontent.com/Thot-boomerang/actu-editions/main/images/2026-12-26-riyad-missile-houthi.jpg",
-        "legende": "L'horizon de Riyad, en Arabie saoudite, en 2018 (photo d'illustration)",
-        "credit": "Photo : B.alotaby / Wikimedia Commons",
-        "licence": "CC BY-SA 4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg"
-      },
-      "nouveau": false,
-      "edition_id": "2026-12-26-1955",
-      "partie": "monde"
-    },
-    {
       "id": "2026-12-26-bresil-incendie-retraite",
       "rubrique": "monde",
       "region": "Amériques",
@@ -3929,16 +3932,40 @@
   ],
   "onglets": {
     "monde": [
+      "2027-01-02-iran-nouvelles-frappes",
+      "2027-01-01-ukraine-treve-violations",
       "2026-12-31-cachemire-avalanche-gurez",
       "2026-12-28-cuba-frappes-americaines",
-      "2027-01-01-ukraine-treve-violations",
       "2027-01-01-ue-gnl-russe-interdit",
       "2027-01-01-canada-droits-douane-auto",
       "2026-12-31-panama-martinelli-condamne",
       "2026-12-31-ukraine-treve-nouvel-an",
       "2026-12-31-ukraine-echange-350-prisonniers",
+      "2026-12-31-iran-nouvelles-frappes"
+    ],
+    "monde/Moyen-Orient": [
+      "2027-01-02-iran-nouvelles-frappes",
       "2026-12-31-iran-nouvelles-frappes",
-      "2026-12-31-finul-fin-mandat-guterres"
+      "2026-12-31-finul-fin-mandat-guterres",
+      "2026-12-30-israel-residence-netanyahou",
+      "2026-12-30-turquie-s400-depart",
+      "2026-12-30-irak-al-awja-retour",
+      "2026-12-29-gaza-bilan-75000",
+      "2026-12-27-liban-frappe-chef-hezbollah",
+      "2026-12-27-israel-manifestation-netanyahou",
+      "2026-12-26-liban-hezbollah-aeroport"
+    ],
+    "monde/Europe": [
+      "2027-01-01-ukraine-treve-violations",
+      "2027-01-01-ue-gnl-russe-interdit",
+      "2026-12-31-ukraine-treve-nouvel-an",
+      "2026-12-31-ukraine-echange-350-prisonniers",
+      "2026-12-29-ukraine-echange-700-prisonniers",
+      "2026-12-30-ukraine-coupure-mineurs",
+      "2026-12-29-espagne-feijoo-gouvernement",
+      "2026-12-28-finlande-missile-kh101",
+      "2026-12-28-allemagne-leverkusen-immeuble",
+      "2026-12-27-serbie-presidentielle"
     ],
     "monde/Asie": [
       "2026-12-31-cachemire-avalanche-gurez",
@@ -3988,18 +4015,6 @@
       "2026-12-14-le-pen-cassation-qpc",
       "2026-12-15-arnault-plaintes-diffamation"
     ],
-    "monde/Europe": [
-      "2027-01-01-ukraine-treve-violations",
-      "2027-01-01-ue-gnl-russe-interdit",
-      "2026-12-31-ukraine-treve-nouvel-an",
-      "2026-12-31-ukraine-echange-350-prisonniers",
-      "2026-12-29-ukraine-echange-700-prisonniers",
-      "2026-12-30-ukraine-coupure-mineurs",
-      "2026-12-29-espagne-feijoo-gouvernement",
-      "2026-12-28-finlande-missile-kh101",
-      "2026-12-28-allemagne-leverkusen-immeuble",
-      "2026-12-27-serbie-presidentielle"
-    ],
     "presidentielle/discours": [
       "2026-12-31-macron-derniers-voeux",
       "2026-12-18-glucksmann-president-democrate",
@@ -4015,18 +4030,6 @@
       "2026-12-23-kenya-ebola-fin-epidemie",
       "2026-12-22-ukraine-cessez-le-feu-fetes",
       "2026-12-15-ukraine-echange-prisonniers"
-    ],
-    "monde/Moyen-Orient": [
-      "2026-12-31-iran-nouvelles-frappes",
-      "2026-12-31-finul-fin-mandat-guterres",
-      "2026-12-30-israel-residence-netanyahou",
-      "2026-12-30-turquie-s400-depart",
-      "2026-12-30-irak-al-awja-retour",
-      "2026-12-29-gaza-bilan-75000",
-      "2026-12-27-liban-frappe-chef-hezbollah",
-      "2026-12-27-israel-manifestation-netanyahou",
-      "2026-12-26-liban-hezbollah-aeroport",
-      "2026-12-26-riyad-missile-houthi"
     ],
     "monde/Afrique": [
       "2026-12-31-soudan-gedaref-cameraman",
